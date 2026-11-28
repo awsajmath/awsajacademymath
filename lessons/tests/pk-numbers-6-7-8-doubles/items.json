@@ -1,0 +1,1951 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "PK.CC.5",
+ "name": "Numbers 6, 7 & 8; Doubles",
+ "grade": "PK",
+ "strand": "Counting and Place Value",
+ "slug": "pk-numbers-6-7-8-doubles",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W18",
+   "lessons": [
+    {
+     "id": "PK_1_more",
+     "title": "1 more",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_1_less",
+     "title": "1 less",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Find_6_7_and_8",
+     "title": "Find 6, 7 and 8",
+     "week": "W13",
+     "codes": [
+      "K.CC.B.4",
+      "K.CC.B.5"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Represent_6_7_and_8",
+     "title": "Represent 6, 7 and 8",
+     "week": "W16",
+     "codes": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Composition_of_6_7_and_8",
+     "title": "Composition of 6, 7 and 8",
+     "week": "W17",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Make_pairs_odd_and_even",
+     "title": "Make pairs-odd and even",
+     "week": "W17",
+     "codes": [],
+     "tested": true
+    },
+    {
+     "id": "PK_Double_to_8_find_a_double",
+     "title": "Double to 8 (find a double)",
+     "week": "W17",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Double_to_8_make_a_double",
+     "title": "Double to 8 (make a double)",
+     "week": "W17",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Combine_2_groups",
+     "title": "Combine 2 groups",
+     "week": "W18",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Conceptual_subitising",
+     "title": "Conceptual subitising",
+     "week": "W18",
+     "codes": [
+      "K.CC.B.5",
+      "K.OA.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Represent_6_7_and_8 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard pre 3",
+      "rule": "ccss",
+      "msg": "K.CC.A.3: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard pre 3",
+      "rule": "ccss",
+      "msg": "K.CC.B.4: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Make_pairs_odd_and_even as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Double_to_8_find_a_double as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Conceptual_subitising as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Represent_6_7_and_8 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard post 3",
+      "rule": "ccss",
+      "msg": "K.CC.A.3: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard post 3",
+      "rule": "ccss",
+      "msg": "K.CC.B.4: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Make_pairs_odd_and_even as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Double_to_8_find_a_double as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Conceptual_subitising as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard",
+      "rule": "sampled",
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard",
+      "rule": "sampled",
+      "msg": "\"Find 6, 7 and 8\" (PK_Find_6_7_and_8, W13) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard",
+      "rule": "sampled",
+      "msg": "\"Composition of 6, 7 and 8\" (PK_Composition_of_6_7_and_8, W17) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard",
+      "rule": "sampled",
+      "msg": "\"Double to 8 (make a double)\" (PK_Double_to_8_make_a_double, W17) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-numbers-6-7-8-doubles/standard-pre.pdf",
+     "key": "pk-numbers-6-7-8-doubles/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_5-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Count the cars that stay. Color that number.",
+       "form_prompt": "Count the cars that stay. Color that number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 colored on the track",
+       "accept": [
+        "4 colored on the track"
+       ],
+       "paper_answer": "4 colored on the track",
+       "answer_full": "4 colored on the track",
+       "points": 1,
+       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-1.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W05",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5",
+        "3": "4"
+       }
+      },
+      {
+       "id": "PK_CC_5-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row.",
+       "form_prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "top",
+       "accept": [
+        "top"
+       ],
+       "paper_answer": "7: top row 5 and 2 below; the full top row is 5",
+       "answer_full": "7: top row 5 and 2 below; the full top row is 5",
+       "points": 1,
+       "help": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Represent_6_7_and_8",
+        "title": "Represent 6, 7 and 8",
+        "url": "/lessons/pk-represent-6-7-and-8/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.",
+       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6 is even",
+       "answer_full": "6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)",
+       "points": 1,
+       "help": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Make_pairs_odd_and_even",
+        "title": "Make pairs-odd and even",
+        "url": "/lessons/pk-make-pairs-odd-and-even/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Point to the double.",
+       "form_prompt": "Point to the double.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the 3 and 3 domino; double 4 is 8",
+       "accept": [
+        "the 3 and 3 domino; double 4 is 8",
+        "the 3 and 3 domino, double 4 is 8"
+       ],
+       "paper_answer": "the 3 and 3 domino; double 4 is 8",
+       "answer_full": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
+       "points": 1,
+       "help": "Say: \"Point to the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Point to the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Double_to_8_find_a_double",
+        "title": "Double to 8 (find a double)",
+        "url": "/lessons/pk-double-to-8-find-a-double/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "2 here and 3 here. How many altogether?",
+       "form_prompt": "2 here and 3 here. How many altogether?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "accept": [
+        "“2 and 3 make 5.” “There are 5 altogether.”",
+        "“2 and 3 make 5.” “there are 5 altogether.”"
+       ],
+       "paper_answer": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "answer_full": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "points": 1,
+       "help": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Combine_2_groups",
+        "title": "Combine 2 groups",
+        "url": "/lessons/pk-combine-2-groups/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "two_mats"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "7": "5"
+       }
+      },
+      {
+       "id": "PK_CC_5-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.B.5",
+        "K.OA.A.3"
+       ],
+       "prompt": "Say the parts and the whole. Then show 7 a different way.",
+       "form_prompt": "Say the parts and the whole. Then show 7 a different way.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“6 is a part and 1 is a part",
+       "accept": [
+        "“6 is a part and 1 is a part"
+       ],
+       "paper_answer": "“6 is a part and 1 is a part",
+       "answer_full": "“6 is a part and 1 is a part. The whole is 7.” A different way: for example 4 and 3, or 5 and 2",
+       "points": 1,
+       "help": "Say: \"Say the parts and the whole. Then show 7 a different way.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Say the parts and the whole. Then show 7 a different way.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Conceptual_subitising",
+        "title": "Conceptual subitising",
+        "url": "/lessons/pk-conceptual-subitising/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-numbers-6-7-8-doubles/standard-post.pdf",
+     "key": "pk-numbers-6-7-8-doubles/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_5-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Count the cars that stay. Color that number.",
+       "form_prompt": "Count the cars that stay. Color that number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 colored on the track",
+       "accept": [
+        "2 colored on the track"
+       ],
+       "paper_answer": "2 colored on the track",
+       "answer_full": "2 colored on the track",
+       "points": 1,
+       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-1.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W05",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "3": "2"
+       }
+      },
+      {
+       "id": "PK_CC_5-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the counters. Circle the number.",
+       "form_prompt": "Count the counters. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Count the counters. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the counters. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-2.png",
+       "source_lesson": {
+        "id": "PK_Represent_6_7_and_8",
+        "title": "Represent 6, 7 and 8",
+        "url": "/lessons/pk-represent-6-7-and-8/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "Draw a loop around each pair.",
+       "form_prompt": "Draw a loop around each pair. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 loops, each around 2 socks of one color",
+       "answer_full": "3 loops, each around 2 socks of one color",
+       "points": 1,
+       "help": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-3.png",
+       "source_lesson": {
+        "id": "PK_Make_pairs_odd_and_even",
+        "title": "Make pairs-odd and even",
+        "url": "/lessons/pk-make-pairs-odd-and-even/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Circle the double.",
+       "form_prompt": "Circle the double. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "top",
+       "accept": [
+        "top"
+       ],
+       "paper_answer": "the top domino",
+       "answer_full": "the top domino (2 and 2)",
+       "points": 1,
+       "help": "Say: \"Circle the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-4.png",
+       "source_lesson": {
+        "id": "PK_Double_to_8_find_a_double",
+        "title": "Double to 8 (find a double)",
+        "url": "/lessons/pk-double-to-8-find-a-double/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "2 here and 4 here. How many altogether?",
+       "form_prompt": "2 here and 4 here. How many altogether?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "accept": [
+        "“2 and 4 make 6.” “There are 6 altogether.”",
+        "“2 and 4 make 6.” “there are 6 altogether.”"
+       ],
+       "paper_answer": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "answer_full": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "points": 1,
+       "help": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-5.png",
+       "source_lesson": {
+        "id": "PK_Combine_2_groups",
+        "title": "Combine 2 groups",
+        "url": "/lessons/pk-combine-2-groups/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "two_mats"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "7": "6"
+       }
+      },
+      {
+       "id": "PK_CC_5-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.B.5",
+        "K.OA.A.3"
+       ],
+       "prompt": "Find the parts. Circle the whole.",
+       "form_prompt": "Find the parts. Circle the whole.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6 (5 and 1)",
+       "points": 1,
+       "help": "Say: \"Find the parts. Circle the whole.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the parts. Circle the whole.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-6.png",
+       "source_lesson": {
+        "id": "PK_Conceptual_subitising",
+        "title": "Conceptual subitising",
+        "url": "/lessons/pk-conceptual-subitising/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W18",
+   "lessons": [
+    {
+     "id": "PK_1_more",
+     "title": "1 more",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_1_less",
+     "title": "1 less",
+     "week": "W06",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Find_6_7_and_8",
+     "title": "Find 6, 7 and 8",
+     "week": "W13",
+     "codes": [
+      "K.CC.B.4",
+      "K.CC.B.5"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Represent_6_7_and_8",
+     "title": "Represent 6, 7 and 8",
+     "week": "W13",
+     "codes": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Composition_of_6_7_and_8",
+     "title": "Composition of 6, 7 and 8",
+     "week": "W16",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Make_pairs_odd_and_even",
+     "title": "Make pairs-odd and even",
+     "week": "W17",
+     "codes": [],
+     "tested": true
+    },
+    {
+     "id": "PK_Double_to_8_find_a_double",
+     "title": "Double to 8 (find a double)",
+     "week": "W17",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Double_to_8_make_a_double",
+     "title": "Double to 8 (make a double)",
+     "week": "W17",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Combine_2_groups",
+     "title": "Combine 2 groups",
+     "week": "W18",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Conceptual_subitising",
+     "title": "Conceptual subitising",
+     "week": "W18",
+     "codes": [
+      "K.CC.B.5",
+      "K.OA.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Represent_6_7_and_8 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority pre 3",
+      "rule": "ccss",
+      "msg": "K.CC.A.3: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority pre 3",
+      "rule": "ccss",
+      "msg": "K.CC.B.4: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Make_pairs_odd_and_even as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Double_to_8_find_a_double as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Conceptual_subitising as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Represent_6_7_and_8 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority post 3",
+      "rule": "ccss",
+      "msg": "K.CC.A.3: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority post 3",
+      "rule": "ccss",
+      "msg": "K.CC.B.4: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Make_pairs_odd_and_even as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Double_to_8_find_a_double as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Conceptual_subitising as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority",
+      "rule": "sampled",
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority",
+      "rule": "sampled",
+      "msg": "\"Find 6, 7 and 8\" (PK_Find_6_7_and_8, W13) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority",
+      "rule": "sampled",
+      "msg": "\"Composition of 6, 7 and 8\" (PK_Composition_of_6_7_and_8, W16) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority",
+      "rule": "sampled",
+      "msg": "\"Double to 8 (make a double)\" (PK_Double_to_8_make_a_double, W17) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-numbers-6-7-8-doubles/priority-pre.pdf",
+     "key": "pk-numbers-6-7-8-doubles/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_5-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Count the cars that stay. Color that number.",
+       "form_prompt": "Count the cars that stay. Color that number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 colored on the track",
+       "accept": [
+        "4 colored on the track"
+       ],
+       "paper_answer": "4 colored on the track",
+       "answer_full": "4 colored on the track",
+       "points": 1,
+       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-1.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W06",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5",
+        "3": "4"
+       }
+      },
+      {
+       "id": "PK_CC_5-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row.",
+       "form_prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "top",
+       "accept": [
+        "top"
+       ],
+       "paper_answer": "7: top row 5 and 2 below; the full top row is 5",
+       "answer_full": "7: top row 5 and 2 below; the full top row is 5",
+       "points": 1,
+       "help": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Represent_6_7_and_8",
+        "title": "Represent 6, 7 and 8",
+        "url": "/lessons/pk-represent-6-7-and-8/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.",
+       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6 is even",
+       "answer_full": "6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)",
+       "points": 1,
+       "help": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Make_pairs_odd_and_even",
+        "title": "Make pairs-odd and even",
+        "url": "/lessons/pk-make-pairs-odd-and-even/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Point to the double.",
+       "form_prompt": "Point to the double.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the 3 and 3 domino; double 4 is 8",
+       "accept": [
+        "the 3 and 3 domino; double 4 is 8",
+        "the 3 and 3 domino, double 4 is 8"
+       ],
+       "paper_answer": "the 3 and 3 domino; double 4 is 8",
+       "answer_full": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
+       "points": 1,
+       "help": "Say: \"Point to the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Point to the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Double_to_8_find_a_double",
+        "title": "Double to 8 (find a double)",
+        "url": "/lessons/pk-double-to-8-find-a-double/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "2 here and 3 here. How many altogether?",
+       "form_prompt": "2 here and 3 here. How many altogether?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "accept": [
+        "“2 and 3 make 5.” “There are 5 altogether.”",
+        "“2 and 3 make 5.” “there are 5 altogether.”"
+       ],
+       "paper_answer": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "answer_full": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "points": 1,
+       "help": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Combine_2_groups",
+        "title": "Combine 2 groups",
+        "url": "/lessons/pk-combine-2-groups/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "two_mats"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "7": "5"
+       }
+      },
+      {
+       "id": "PK_CC_5-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.B.5",
+        "K.OA.A.3"
+       ],
+       "prompt": "Say the parts and the whole. Then show 7 a different way.",
+       "form_prompt": "Say the parts and the whole. Then show 7 a different way.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“6 is a part and 1 is a part",
+       "accept": [
+        "“6 is a part and 1 is a part"
+       ],
+       "paper_answer": "“6 is a part and 1 is a part",
+       "answer_full": "“6 is a part and 1 is a part. The whole is 7.” A different way: for example 4 and 3, or 5 and 2",
+       "points": 1,
+       "help": "Say: \"Say the parts and the whole. Then show 7 a different way.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Say the parts and the whole. Then show 7 a different way.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Conceptual_subitising",
+        "title": "Conceptual subitising",
+        "url": "/lessons/pk-conceptual-subitising/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-numbers-6-7-8-doubles/priority-post.pdf",
+     "key": "pk-numbers-6-7-8-doubles/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_5-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Count the cars that stay. Color that number.",
+       "form_prompt": "Count the cars that stay. Color that number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 colored on the track",
+       "accept": [
+        "2 colored on the track"
+       ],
+       "paper_answer": "2 colored on the track",
+       "answer_full": "2 colored on the track",
+       "points": 1,
+       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-1.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W06",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "3": "2"
+       }
+      },
+      {
+       "id": "PK_CC_5-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the counters. Circle the number.",
+       "form_prompt": "Count the counters. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Count the counters. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the counters. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-2.png",
+       "source_lesson": {
+        "id": "PK_Represent_6_7_and_8",
+        "title": "Represent 6, 7 and 8",
+        "url": "/lessons/pk-represent-6-7-and-8/",
+        "week": "W13",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "Draw a loop around each pair.",
+       "form_prompt": "Draw a loop around each pair. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 loops, each around 2 socks of one color",
+       "answer_full": "3 loops, each around 2 socks of one color",
+       "points": 1,
+       "help": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-3.png",
+       "source_lesson": {
+        "id": "PK_Make_pairs_odd_and_even",
+        "title": "Make pairs-odd and even",
+        "url": "/lessons/pk-make-pairs-odd-and-even/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Circle the double.",
+       "form_prompt": "Circle the double. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "top",
+       "accept": [
+        "top"
+       ],
+       "paper_answer": "the top domino",
+       "answer_full": "the top domino (2 and 2)",
+       "points": 1,
+       "help": "Say: \"Circle the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-4.png",
+       "source_lesson": {
+        "id": "PK_Double_to_8_find_a_double",
+        "title": "Double to 8 (find a double)",
+        "url": "/lessons/pk-double-to-8-find-a-double/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "2 here and 4 here. How many altogether?",
+       "form_prompt": "2 here and 4 here. How many altogether?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "accept": [
+        "“2 and 4 make 6.” “There are 6 altogether.”",
+        "“2 and 4 make 6.” “there are 6 altogether.”"
+       ],
+       "paper_answer": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "answer_full": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "points": 1,
+       "help": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-5.png",
+       "source_lesson": {
+        "id": "PK_Combine_2_groups",
+        "title": "Combine 2 groups",
+        "url": "/lessons/pk-combine-2-groups/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "two_mats"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "7": "6"
+       }
+      },
+      {
+       "id": "PK_CC_5-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.B.5",
+        "K.OA.A.3"
+       ],
+       "prompt": "Find the parts. Circle the whole.",
+       "form_prompt": "Find the parts. Circle the whole.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6 (5 and 1)",
+       "points": 1,
+       "help": "Say: \"Find the parts. Circle the whole.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the parts. Circle the whole.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-6.png",
+       "source_lesson": {
+        "id": "PK_Conceptual_subitising",
+        "title": "Conceptual subitising",
+        "url": "/lessons/pk-conceptual-subitising/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W18",
+   "lessons": [
+    {
+     "id": "PK_1_more",
+     "title": "1 more",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_1_less",
+     "title": "1 less",
+     "week": "W06",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Find_6_7_and_8",
+     "title": "Find 6, 7 and 8",
+     "week": "W13",
+     "codes": [
+      "K.CC.B.4",
+      "K.CC.B.5"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Represent_6_7_and_8",
+     "title": "Represent 6, 7 and 8",
+     "week": "W16",
+     "codes": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Composition_of_6_7_and_8",
+     "title": "Composition of 6, 7 and 8",
+     "week": "W17",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Make_pairs_odd_and_even",
+     "title": "Make pairs-odd and even",
+     "week": "W17",
+     "codes": [],
+     "tested": true
+    },
+    {
+     "id": "PK_Double_to_8_find_a_double",
+     "title": "Double to 8 (find a double)",
+     "week": "W18",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Combine_2_groups",
+     "title": "Combine 2 groups",
+     "week": "W18",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 14,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Represent_6_7_and_8 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Composition_of_6_7_and_8 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential pre 4",
+      "rule": "ccss",
+      "msg": "K.CC.A.3: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential pre 4",
+      "rule": "ccss",
+      "msg": "K.CC.B.4: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Make_pairs_odd_and_even as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Double_to_8_find_a_double as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Represent_6_7_and_8 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Composition_of_6_7_and_8 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential post 4",
+      "rule": "ccss",
+      "msg": "K.CC.A.3: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential post 4",
+      "rule": "ccss",
+      "msg": "K.CC.B.4: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Make_pairs_odd_and_even as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Double_to_8_find_a_double as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential",
+      "rule": "sampled",
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential",
+      "rule": "sampled",
+      "msg": "\"Find 6, 7 and 8\" (PK_Find_6_7_and_8, W13) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-numbers-6-7-8-doubles/essential-pre.pdf",
+     "key": "pk-numbers-6-7-8-doubles/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_5-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Count the cars that stay. Color that number.",
+       "form_prompt": "Count the cars that stay. Color that number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 colored on the track",
+       "accept": [
+        "4 colored on the track"
+       ],
+       "paper_answer": "4 colored on the track",
+       "answer_full": "4 colored on the track",
+       "points": 1,
+       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-1.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W06",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5",
+        "3": "4"
+       }
+      },
+      {
+       "id": "PK_CC_5-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row.",
+       "form_prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "top",
+       "accept": [
+        "top"
+       ],
+       "paper_answer": "7: top row 5 and 2 below; the full top row is 5",
+       "answer_full": "7: top row 5 and 2 below; the full top row is 5",
+       "points": 1,
+       "help": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Represent_6_7_and_8",
+        "title": "Represent 6, 7 and 8",
+        "url": "/lessons/pk-represent-6-7-and-8/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "The whole is 6. How many spots on the other wing?",
+       "form_prompt": "The whole is 6. How many spots on the other wing?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (4 is a part and 2 is a part. The whole is 6.); then splits 6 counters 2 ways, for example 5 and 1, 3 and 3",
+       "points": 1,
+       "help": "Say: \"The whole is 6. How many spots on the other wing?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 6. How many spots on the other wing?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Composition_of_6_7_and_8",
+        "title": "Composition of 6, 7 and 8",
+        "url": "/lessons/pk-composition-of-6-7-and-8/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "_bug"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.",
+       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6 is even",
+       "answer_full": "6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)",
+       "points": 1,
+       "help": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Make_pairs_odd_and_even",
+        "title": "Make pairs-odd and even",
+        "url": "/lessons/pk-make-pairs-odd-and-even/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Point to the double.",
+       "form_prompt": "Point to the double.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the 3 and 3 domino; double 4 is 8",
+       "accept": [
+        "the 3 and 3 domino; double 4 is 8",
+        "the 3 and 3 domino, double 4 is 8"
+       ],
+       "paper_answer": "the 3 and 3 domino; double 4 is 8",
+       "answer_full": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
+       "points": 1,
+       "help": "Say: \"Point to the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Point to the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Double_to_8_find_a_double",
+        "title": "Double to 8 (find a double)",
+        "url": "/lessons/pk-double-to-8-find-a-double/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "2 here and 3 here. How many altogether?",
+       "form_prompt": "2 here and 3 here. How many altogether?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "accept": [
+        "“2 and 3 make 5.” “There are 5 altogether.”",
+        "“2 and 3 make 5.” “there are 5 altogether.”"
+       ],
+       "paper_answer": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "answer_full": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "points": 1,
+       "help": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Combine_2_groups",
+        "title": "Combine 2 groups",
+        "url": "/lessons/pk-combine-2-groups/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "two_mats"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "7": "5"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-numbers-6-7-8-doubles/essential-post.pdf",
+     "key": "pk-numbers-6-7-8-doubles/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_5-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Count the cars that stay. Color that number.",
+       "form_prompt": "Count the cars that stay. Color that number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 colored on the track",
+       "accept": [
+        "2 colored on the track"
+       ],
+       "paper_answer": "2 colored on the track",
+       "answer_full": "2 colored on the track",
+       "points": 1,
+       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-1.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W06",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "3": "2"
+       }
+      },
+      {
+       "id": "PK_CC_5-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the counters. Circle the number.",
+       "form_prompt": "Count the counters. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Count the counters. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the counters. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-2.png",
+       "source_lesson": {
+        "id": "PK_Represent_6_7_and_8",
+        "title": "Represent 6, 7 and 8",
+        "url": "/lessons/pk-represent-6-7-and-8/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Count the spots. Circle the whole.",
+       "form_prompt": "Count the spots. Circle the whole.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Count the spots. Circle the whole.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the spots. Circle the whole.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-3.png",
+       "source_lesson": {
+        "id": "PK_Composition_of_6_7_and_8",
+        "title": "Composition of 6, 7 and 8",
+        "url": "/lessons/pk-composition-of-6-7-and-8/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "Draw a loop around each pair.",
+       "form_prompt": "Draw a loop around each pair. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 loops, each around 2 socks of one color",
+       "answer_full": "3 loops, each around 2 socks of one color",
+       "points": 1,
+       "help": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-4.png",
+       "source_lesson": {
+        "id": "PK_Make_pairs_odd_and_even",
+        "title": "Make pairs-odd and even",
+        "url": "/lessons/pk-make-pairs-odd-and-even/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Circle the double.",
+       "form_prompt": "Circle the double. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "top",
+       "accept": [
+        "top"
+       ],
+       "paper_answer": "the top domino",
+       "answer_full": "the top domino (2 and 2)",
+       "points": 1,
+       "help": "Say: \"Circle the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-5.png",
+       "source_lesson": {
+        "id": "PK_Double_to_8_find_a_double",
+        "title": "Double to 8 (find a double)",
+        "url": "/lessons/pk-double-to-8-find-a-double/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_5-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "2 here and 4 here. How many altogether?",
+       "form_prompt": "2 here and 4 here. How many altogether?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "accept": [
+        "“2 and 4 make 6.” “There are 6 altogether.”",
+        "“2 and 4 make 6.” “there are 6 altogether.”"
+       ],
+       "paper_answer": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "answer_full": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "points": 1,
+       "help": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-6.png",
+       "source_lesson": {
+        "id": "PK_Combine_2_groups",
+        "title": "Combine 2 groups",
+        "url": "/lessons/pk-combine-2-groups/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "two_mats"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "7": "6"
+       }
+      }
+     ]
+    }
+   }
+  }
+ }
+}

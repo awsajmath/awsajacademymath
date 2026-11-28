@@ -6,12 +6,881 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 
 | Grade | Units | Tests | Questions | With new numbers | Gate FAIL |
 |---|---|---|---|---|---|
+| PK | 17 | 102 | 574 | 46 (8%) | 0 |
 | G2 | 10 | 60 | 398 | 220 (55%) | 0 |
 | G3 | 11 | 62 | 394 | 154 (39%) | 0 |
 | G4 | 13 | 74 | 496 | 234 (47%) | 0 |
 | G5 | 14 | 76 | 460 | 290 (63%) | 0 |
 
-No test (no lessons of their own on the calendar): PK.CC.1 Match, Sort & Compare, PK.G.1 Compare Size, Mass & Capacity; Patterns, PK.CC.2 Numbers 1, 2 & 3, PK.G.2 Circles & Triangles; Position, PK.CC.3 Numbers 4 & 5, PK.G.3 Shapes with 4 Sides; Day & Night, PK.CC.4 Numbers 0 to 5, PK.MD.1 Mass & Capacity, PK.CC.5 Numbers 6, 7 & 8; Doubles, PK.MD.2 Length, Height & Time, PK.CC.6 Numbers 9 & 10; Bonds to 10, PK.G.4 3-D Shapes & Patterns, PK.CC.7 Numbers Beyond 10 (to 20 & Beyond), PK.OA.1 Addition & Subtraction, PK.G.5 Compose & Decompose Shapes, PK.CC.8 Sharing & Grouping; Doubles, PK.G.6 Patterns, Position & Maps, PK.G.7 Consolidation: Patterns & Relationships, K.CC.1 Place Value within 10, K.CC.2 Place Value within 20, K.OA.3 Multiplication and Division, K.OA.1 Addition and Subtraction within 10, K.OA.2 Addition and Subtraction within 20, K.NBT.1 Place Value within 50, K.NBT.2 Place Value within 100, K.MD.1 Length and Height, K.MD.2 Mass and Volume, K.G.3 Position and Direction, K.G.1 Shape, K.G.2 Fractions, K.MD.3 Money, K.MD.4 Time, G1.OA.1 Addition and Subtraction, G1.NBT.1 Place Value, G1.G.1 Shape, G1.G.2 Fractions, G1.G.3 Position and Direction, G1.MD.2 Length and Height, G1.MD.3 Mass, Capacity and Temperature, G1.MD.4 Time, G1.MD.5 Statistics, G1.MD.1 Money, G1.OA.2 Multiplication and Division, G2.MD.2 Mass and Capacity, G2.NF.1 Fractions B, G3.G.2 Position and Direction, G4.NBT.5 Negative Numbers.
+No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Patterns & Relationships, K.CC.1 Place Value within 10, K.CC.2 Place Value within 20, K.OA.3 Multiplication and Division, K.OA.1 Addition and Subtraction within 10, K.OA.2 Addition and Subtraction within 20, K.NBT.1 Place Value within 50, K.NBT.2 Place Value within 100, K.MD.1 Length and Height, K.MD.2 Mass and Volume, K.G.3 Position and Direction, K.G.1 Shape, K.G.2 Fractions, K.MD.3 Money, K.MD.4 Time, G1.OA.1 Addition and Subtraction, G1.NBT.1 Place Value, G1.G.1 Shape, G1.G.2 Fractions, G1.G.3 Position and Direction, G1.MD.2 Length and Height, G1.MD.3 Mass, Capacity and Temperature, G1.MD.4 Time, G1.MD.5 Statistics, G1.MD.1 Money, G1.OA.2 Multiplication and Division, G2.MD.2 Mass and Capacity, G2.NF.1 Fractions B, G3.G.2 Position and Direction, G4.NBT.5 Negative Numbers.
+
+## PK.CC.1 Match, Sort & Compare
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 7 | 6 | 6 / 6 | 0 of 12 | W02 | 0 FAIL, 25 WARN |
+| Priority pacing | 7 | 6 | 6 / 6 | 0 of 12 | W02 | 0 FAIL, 25 WARN |
+| Essential pacing | 3 | 3 | 6 / 6 | 0 of 12 | W02 | 0 FAIL, 20 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Match objects | `PK_Match_objects` | W01 | K.MD.B.3 (readiness) | 1 (K.CC.C.6, K.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Match pictures and objects | `PK_Match_pictures_and_objects` | W01 | K.MD.B.3 (readiness) | 2 (K.CC.C.6, K.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Identify a set | `PK_Identify_a_set` | W01 | K.MD.B.3 (readiness) | 3 (K.CC.C.6, K.MD.B.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Sort objects to a type | `PK_Sort_objects_to_a_type` | W02 | K.MD.B.3 | sampled | sampled |
+| Explore sorting techniques | `PK_Explore_sorting_techniques` | W02 | K.MD.B.3 | 4 (K.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Create sorting rules | `PK_Create_sorting_rules` | W02 | K.MD.B.3 | 5 (K.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Compare amounts | `PK_Compare_amounts` | W02 | K.CC.C.6 | 6 (K.CC.C.6; You Do 2; as in the lesson, no number to change) | 6 (You Do 3) |
+
+- WARN ccss: PK.CC.1 Standard pre 1: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Standard pre 1: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Standard pre 2: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Standard pre 2: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Standard pre 3: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Standard pre 3: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Standard post 1: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Standard post 1: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Standard post 2: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Standard post 2: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Standard post 3: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Standard post 3: K.MD.B.3: the lesson has no code; the unit's code
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Match objects | `PK_Match_objects` | W01 | K.MD.B.3 (readiness) | 1 (K.CC.C.6, K.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Match pictures and objects | `PK_Match_pictures_and_objects` | W01 | K.MD.B.3 (readiness) | 2 (K.CC.C.6, K.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Identify a set | `PK_Identify_a_set` | W01 | K.MD.B.3 (readiness) | 3 (K.CC.C.6, K.MD.B.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Sort objects to a type | `PK_Sort_objects_to_a_type` | W02 | K.MD.B.3 | sampled | sampled |
+| Explore sorting techniques | `PK_Explore_sorting_techniques` | W02 | K.MD.B.3 | 4 (K.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Create sorting rules | `PK_Create_sorting_rules` | W02 | K.MD.B.3 | 5 (K.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Compare amounts | `PK_Compare_amounts` | W02 | K.CC.C.6 | 6 (K.CC.C.6; You Do 2; as in the lesson, no number to change) | 6 (You Do 3) |
+
+- WARN ccss: PK.CC.1 Priority pre 1: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Priority pre 1: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Priority pre 2: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Priority pre 2: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Priority pre 3: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Priority pre 3: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Priority post 1: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Priority post 1: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Priority post 2: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Priority post 2: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Priority post 3: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Priority post 3: K.MD.B.3: the lesson has no code; the unit's code
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Match objects | `PK_Match_objects` | W01 | K.MD.B.3 (readiness) | 1 (K.CC.C.6, K.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 2 (K.CC.C.6, K.MD.B.3; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Sort objects to a type | `PK_Sort_objects_to_a_type` | W01 | K.MD.B.3 | 3 (K.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 4 (K.MD.B.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Compare amounts | `PK_Compare_amounts` | W02 | K.CC.C.6 | 5 (K.CC.C.6; You Do 2; as in the lesson, no number to change); 6 (K.CC.C.6; You Do 3; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
+
+- WARN ccss: PK.CC.1 Essential pre 1: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Essential pre 1: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Essential pre 2: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Essential pre 2: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Essential post 1: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Essential post 1: K.MD.B.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Essential post 2: K.CC.C.6: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.1 Essential post 2: K.MD.B.3: the lesson has no code; the unit's code
+
+## PK.G.1 Compare Size, Mass & Capacity; Patterns
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 6 | 6 | 6 / 6 | 0 of 12 | W04 | 0 FAIL, 18 WARN |
+| Priority pacing | 4 | 4 | 6 / 6 | 0 of 12 | W04 | 0 FAIL, 16 WARN |
+| Essential pacing | 3 | 3 | 6 / 6 | 0 of 12 | W04 | 0 FAIL, 20 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Compare size | `PK_Compare_size` | W03 | K.MD.A.2 | 1 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Compare mass | `PK_Compare_mass` | W03 | K.MD.A.2 | 2 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Compare capacity | `PK_Compare_capacity` | W03 | K.MD.A.2 | 3 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Explore simple patterns | `PK_Explore_simple_patterns` | W03 | Pre-K readiness (patterns; leads to K.OA) | 4 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Copy and continue simple patterns | `PK_Copy_and_continue_simple_patterns` | W04 |  | 5 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Create simple patterns | `PK_Create_simple_patterns` | W04 |  | 6 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+- WARN ccss: PK.G.1 Standard pre 4: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Standard pre 5: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Standard pre 6: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Standard post 4: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Standard post 5: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Standard post 6: K.MD.A.2: the lesson has no code; the unit's code
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Compare size | `PK_Compare_size` | W03 | K.MD.A.2 | 1 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Compare mass | `PK_Compare_mass` | W03 | K.MD.A.2 | 3 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 4 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Explore simple patterns | `PK_Explore_simple_patterns` | W04 | Pre-K readiness (patterns; leads to K.OA) | 5 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Copy and continue simple patterns | `PK_Copy_and_continue_simple_patterns` | W04 |  | 6 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+- WARN ccss: PK.G.1 Priority pre 5: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Priority pre 6: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Priority post 5: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Priority post 6: K.MD.A.2: the lesson has no code; the unit's code
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Compare size | `PK_Compare_size` | W03 | K.MD.A.2 | 1 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Explore simple patterns | `PK_Explore_simple_patterns` | W03 | Pre-K readiness (patterns; leads to K.OA) | 3 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 4 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Copy and continue simple patterns | `PK_Copy_and_continue_simple_patterns` | W04 |  | 5 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 6 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
+
+- WARN ccss: PK.G.1 Essential pre 3: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Essential pre 4: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Essential pre 5: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Essential pre 6: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Essential post 3: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Essential post 4: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Essential post 5: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.1 Essential post 6: K.MD.A.2: the lesson has no code; the unit's code
+
+## PK.CC.2 Numbers 1, 2 & 3
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 6 | 6 | 6 / 6 | 2 of 12 | W06 | 0 FAIL, 10 WARN |
+| Priority pacing | 6 | 6 | 6 / 6 | 2 of 12 | W06 | 0 FAIL, 10 WARN |
+| Essential pacing | 6 | 6 | 6 / 6 | 2 of 12 | W06 | 0 FAIL, 10 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Find 1, 2 and 3 | `PK_Find_1_2_and_3` | W04 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Subitise 1, 2 and 3 | `PK_Subitise_1_2_and_3` | W04 | K.CC.B.5 | 2 (K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Represent 1, 2 and 3 | `PK_Represent_1_2_and_3` | W05 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 4 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 4 (You Do 2) |
+| 1 less | `PK_1_less` | W05 | K.CC.B.4 | 5 (K.CC.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
+| Composition of 1, 2 and 3 | `PK_Composition_of_1_2_and_3` | W06 | K.OA.A.3 | 6 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Find 1, 2 and 3 | `PK_Find_1_2_and_3` | W04 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Subitise 1, 2 and 3 | `PK_Subitise_1_2_and_3` | W04 | K.CC.B.5 | 2 (K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Represent 1, 2 and 3 | `PK_Represent_1_2_and_3` | W05 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 4 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 4 (You Do 2) |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 5 (K.CC.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
+| Composition of 1, 2 and 3 | `PK_Composition_of_1_2_and_3` | W06 | K.OA.A.3 | 6 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Find 1, 2 and 3 | `PK_Find_1_2_and_3` | W04 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Subitise 1, 2 and 3 | `PK_Subitise_1_2_and_3` | W04 | K.CC.B.5 | 2 (K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Represent 1, 2 and 3 | `PK_Represent_1_2_and_3` | W05 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 4 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 4 (You Do 2) |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 5 (K.CC.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
+| Composition of 1, 2 and 3 | `PK_Composition_of_1_2_and_3` | W06 | K.OA.A.3 | 6 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+## PK.G.2 Circles & Triangles; Position
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 4 | 4 | 6 / 6 | 0 of 12 | W07 | 0 FAIL, 12 WARN |
+| Priority pacing | 3 | 3 | 6 / 6 | 0 of 12 | W07 | 0 FAIL, 12 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W07 | 0 FAIL, 8 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Identify and name circles and triangles | `PK_Identify_and_name_circles_and_triangles` | W06 | K.G.A.2 | 1 (K.G.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.G.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Compare circles and triangles | `PK_Compare_circles_and_triangles` | W06 | K.G.B.4 | 3 (K.G.B.4; Exit ticket 1; as in the lesson, no number to change); 4 (K.G.B.4; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Shapes in the environment | `PK_Shapes_in_the_environment` | W07 | K.G.A.1 | 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Describe position | `PK_Describe_position` | W07 | K.G.A.1 | 6 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Identify and name circles and triangles | `PK_Identify_and_name_circles_and_triangles` | W06 | K.G.A.2 | 1 (K.G.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.G.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Shapes in the environment | `PK_Shapes_in_the_environment` | W07 | K.G.A.1 | 3 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 4 (K.G.A.1; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Describe position | `PK_Describe_position` | W07 | K.G.A.1 | 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Identify and name circles and triangles | `PK_Identify_and_name_circles_and_triangles` | W06 | K.G.A.2 | 1 (K.G.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.G.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Describe position | `PK_Describe_position` | W07 | K.G.A.1 | 3 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 4 (K.G.A.1; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+
+## PK.CC.3 Numbers 4 & 5
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 7 | 6 | 6 / 6 | 2 of 12 | W09 | 0 FAIL, 11 WARN |
+| Priority pacing | 7 | 6 | 6 / 6 | 2 of 12 | W09 | 0 FAIL, 11 WARN |
+| Essential pacing | 7 | 6 | 6 / 6 | 2 of 12 | W09 | 0 FAIL, 11 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 2) |
+| 1 less | `PK_1_less` | W05 | K.CC.B.4 | sampled | sampled |
+| Find 4 and 5 | `PK_Find_4_and_5` | W07 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Subitise 4 and 5 | `PK_Subitise_4_and_5` | W08 | K.CC.B.5 | 3 (K.CC.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
+| Represent 4 and 5 | `PK_Represent_4_and_5` | W08 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Composition of 4 and 5 | `PK_Composition_of_4_and_5` | W09 | K.OA.A.3 | 5 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Composition of 1 - 5 | `PK_Composition_of_1_5` | W09 | K.OA.A.3 | 6 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 2) |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
+| Find 4 and 5 | `PK_Find_4_and_5` | W07 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Subitise 4 and 5 | `PK_Subitise_4_and_5` | W08 | K.CC.B.5 | 3 (K.CC.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
+| Represent 4 and 5 | `PK_Represent_4_and_5` | W08 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Composition of 4 and 5 | `PK_Composition_of_4_and_5` | W09 | K.OA.A.3 | 5 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Composition of 1 - 5 | `PK_Composition_of_1_5` | W09 | K.OA.A.3 | 6 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 2) |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
+| Find 4 and 5 | `PK_Find_4_and_5` | W07 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Subitise 4 and 5 | `PK_Subitise_4_and_5` | W07 | K.CC.B.5 | 3 (K.CC.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
+| Represent 4 and 5 | `PK_Represent_4_and_5` | W08 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Composition of 4 and 5 | `PK_Composition_of_4_and_5` | W09 | K.OA.A.3 | 5 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Composition of 1 - 5 | `PK_Composition_of_1_5` | W09 | K.OA.A.3 | 6 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+## PK.G.3 Shapes with 4 Sides; Day & Night
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 4 | 4 | 6 / 6 | 0 of 12 | W10 | 0 FAIL, 16 WARN |
+| Priority pacing | 3 | 3 | 6 / 6 | 0 of 12 | W10 | 0 FAIL, 20 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W10 | 0 FAIL, 16 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Shapes in the environment | `PK_Shapes_in_the_environment` | W07 | K.G.A.1 | 1 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (K.G.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Identify and name shapes with 4 sides | `PK_Identify_and_name_shapes_with_4_sides` | W09 | K.G.A.2 | 3 (K.G.A.2; Exit ticket 1; as in the lesson, no number to change); 4 (K.G.A.2; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Combine shapes with 4 sides | `PK_Combine_shapes_with_4_sides` | W09 | K.G.B.6 | 5 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| My day and night | `PK_My_day_and_night` | W10 |  | 6 (K.G.A.1, K.G.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+- WARN ccss: PK.G.3 Standard pre 6: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Standard pre 6: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Standard post 6: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Standard post 6: K.G.A.2: the lesson has no code; the unit's code
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Shapes in the environment | `PK_Shapes_in_the_environment` | W07 | K.G.A.1 | 1 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (K.G.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Identify and name shapes with 4 sides | `PK_Identify_and_name_shapes_with_4_sides` | W09 | K.G.A.2 | 3 (K.G.A.2; Exit ticket 1; as in the lesson, no number to change); 4 (K.G.A.2; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| My day and night | `PK_My_day_and_night` | W10 |  | 5 (K.G.A.1, K.G.A.2; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1, K.G.A.2; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
+
+- WARN ccss: PK.G.3 Priority pre 5: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Priority pre 5: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Priority pre 6: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Priority pre 6: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Priority post 5: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Priority post 5: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Priority post 6: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Priority post 6: K.G.A.2: the lesson has no code; the unit's code
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Identify and name shapes with 4 sides | `PK_Identify_and_name_shapes_with_4_sides` | W09 | K.G.A.2 | 1 (K.G.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.G.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| My day and night | `PK_My_day_and_night` | W10 |  | 3 (K.G.A.1, K.G.A.2; Exit ticket 1; as in the lesson, no number to change); 4 (K.G.A.1, K.G.A.2; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+
+- WARN ccss: PK.G.3 Essential pre 3: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Essential pre 3: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Essential pre 4: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Essential pre 4: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Essential post 3: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Essential post 3: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Essential post 4: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.3 Essential post 4: K.G.A.2: the lesson has no code; the unit's code
+
+## PK.CC.4 Numbers 0 to 5
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 8 | 6 | 6 / 6 | 2 of 12 | W12 | 0 FAIL, 12 WARN |
+| Priority pacing | 8 | 6 | 6 / 6 | 2 of 12 | W12 | 0 FAIL, 12 WARN |
+| Essential pacing | 8 | 6 | 6 / 6 | 2 of 12 | W12 | 0 FAIL, 12 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 2) |
+| 1 less | `PK_1_less` | W05 | K.CC.B.4 | sampled | sampled |
+| Introduce zero | `PK_Introduce_zero` | W10 | K.CC.A.3, K.CC.B.4 | 2 (K.CC.A.3, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Find 0 to 5 | `PK_Find_0_to_5` | W10 | K.CC.B.4, K.CC.B.5 | 3 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Subitise 0 to 5 | `PK_Subitise_0_to_5` | W11 | K.CC.B.5 | sampled | sampled |
+| Represent 0 to 5 | `PK_Represent_0_to_5` | W11 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Composition | `PK_Composition` | W12 | K.OA.A.3 | 5 (K.OA.A.3; You Do 3; numbers changed) | 5 (You Do 3) |
+| Conceptual subitising to 5 | `PK_Conceptual_subitising_to_5` | W12 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 2) |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
+| Introduce zero | `PK_Introduce_zero` | W10 | K.CC.A.3, K.CC.B.4 | 2 (K.CC.A.3, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Find 0 to 5 | `PK_Find_0_to_5` | W10 | K.CC.B.4, K.CC.B.5 | 3 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Subitise 0 to 5 | `PK_Subitise_0_to_5` | W11 | K.CC.B.5 | sampled | sampled |
+| Represent 0 to 5 | `PK_Represent_0_to_5` | W11 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Composition | `PK_Composition` | W12 | K.OA.A.3 | 5 (K.OA.A.3; You Do 3; numbers changed) | 5 (You Do 3) |
+| Conceptual subitising to 5 | `PK_Conceptual_subitising_to_5` | W12 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 2) |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
+| Introduce zero | `PK_Introduce_zero` | W10 | K.CC.A.3, K.CC.B.4 | 2 (K.CC.A.3, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Find 0 to 5 | `PK_Find_0_to_5` | W10 | K.CC.B.4, K.CC.B.5 | 3 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Subitise 0 to 5 | `PK_Subitise_0_to_5` | W11 | K.CC.B.5 | sampled | sampled |
+| Represent 0 to 5 | `PK_Represent_0_to_5` | W11 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Composition | `PK_Composition` | W12 | K.OA.A.3 | 5 (K.OA.A.3; You Do 3; numbers changed) | 5 (You Do 3) |
+| Conceptual subitising to 5 | `PK_Conceptual_subitising_to_5` | W12 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+## PK.MD.1 Mass & Capacity
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 4 | 4 | 6 / 6 | 0 of 12 | W13 | 0 FAIL, 12 WARN |
+| Priority pacing | 2 | 2 | 4 / 4 | 0 of 8 | W13 | 0 FAIL, 8 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W13 | 0 FAIL, 8 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Compare mass | `PK_Compare_mass` | W03 | K.MD.A.2 | 1 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Compare capacity | `PK_Compare_capacity` | W03 | K.MD.A.2 | 3 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 4 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Find a balance | `PK_Find_a_balance` | W12 | K.MD.A.2 | 5 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Explore capacity | `PK_Explore_capacity` | W13 | K.MD.A.1 | 6 (K.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Compare mass | `PK_Compare_mass` | W03 | K.MD.A.2 | 1 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Explore capacity | `PK_Explore_capacity` | W13 | K.MD.A.1 | 3 (K.MD.A.1; Exit ticket 1; as in the lesson, no number to change); 4 (K.MD.A.1; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Compare mass | `PK_Compare_mass` | W13 | K.MD.A.2 | 1 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Explore capacity | `PK_Explore_capacity` | W13 | K.MD.A.1 | 3 (K.MD.A.1; Exit ticket 1; as in the lesson, no number to change); 4 (K.MD.A.1; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+
+## PK.CC.5 Numbers 6, 7 & 8; Doubles
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 10 | 6 | 6 / 6 | 4 of 12 | W18 | 0 FAIL, 16 WARN |
+| Priority pacing | 10 | 6 | 6 / 6 | 4 of 12 | W18 | 0 FAIL, 16 WARN |
+| Essential pacing | 8 | 6 | 6 / 6 | 4 of 12 | W18 | 0 FAIL, 14 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | sampled | sampled |
+| 1 less | `PK_1_less` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
+| Find 6, 7 and 8 | `PK_Find_6_7_and_8` | W13 | K.CC.B.4, K.CC.B.5 | sampled | sampled |
+| Represent 6, 7 and 8 | `PK_Represent_6_7_and_8` | W16 | K.CC.A.3, K.CC.B.5 | 2 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Composition of 6, 7 and 8 | `PK_Composition_of_6_7_and_8` | W17 | K.OA.A.3 | sampled | sampled |
+| Make pairs-odd and even | `PK_Make_pairs_odd_and_even` | W17 |  | 3 (K.CC.A.3, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Double to 8 (find a double) | `PK_Double_to_8_find_a_double` | W17 | K.OA.A.1 | 4 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Double to 8 (make a double) | `PK_Double_to_8_make_a_double` | W17 | K.OA.A.1 | sampled | sampled |
+| Combine 2 groups | `PK_Combine_2_groups` | W18 | K.OA.A.1, K.OA.A.2 | 5 (K.OA.A.1, K.OA.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
+| Conceptual subitising | `PK_Conceptual_subitising` | W18 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+- WARN ccss: PK.CC.5 Standard pre 3: K.CC.A.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.5 Standard pre 3: K.CC.B.4: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.5 Standard post 3: K.CC.A.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.5 Standard post 3: K.CC.B.4: the lesson has no code; the unit's code
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | sampled | sampled |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
+| Find 6, 7 and 8 | `PK_Find_6_7_and_8` | W13 | K.CC.B.4, K.CC.B.5 | sampled | sampled |
+| Represent 6, 7 and 8 | `PK_Represent_6_7_and_8` | W13 | K.CC.A.3, K.CC.B.5 | 2 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Composition of 6, 7 and 8 | `PK_Composition_of_6_7_and_8` | W16 | K.OA.A.3 | sampled | sampled |
+| Make pairs-odd and even | `PK_Make_pairs_odd_and_even` | W17 |  | 3 (K.CC.A.3, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Double to 8 (find a double) | `PK_Double_to_8_find_a_double` | W17 | K.OA.A.1 | 4 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Double to 8 (make a double) | `PK_Double_to_8_make_a_double` | W17 | K.OA.A.1 | sampled | sampled |
+| Combine 2 groups | `PK_Combine_2_groups` | W18 | K.OA.A.1, K.OA.A.2 | 5 (K.OA.A.1, K.OA.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
+| Conceptual subitising | `PK_Conceptual_subitising` | W18 | K.CC.B.5, K.OA.A.3 | 6 (K.CC.B.5, K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+- WARN ccss: PK.CC.5 Priority pre 3: K.CC.A.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.5 Priority pre 3: K.CC.B.4: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.5 Priority post 3: K.CC.A.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.5 Priority post 3: K.CC.B.4: the lesson has no code; the unit's code
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | sampled | sampled |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
+| Find 6, 7 and 8 | `PK_Find_6_7_and_8` | W13 | K.CC.B.4, K.CC.B.5 | sampled | sampled |
+| Represent 6, 7 and 8 | `PK_Represent_6_7_and_8` | W16 | K.CC.A.3, K.CC.B.5 | 2 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Composition of 6, 7 and 8 | `PK_Composition_of_6_7_and_8` | W17 | K.OA.A.3 | 3 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Make pairs-odd and even | `PK_Make_pairs_odd_and_even` | W17 |  | 4 (K.CC.A.3, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Double to 8 (find a double) | `PK_Double_to_8_find_a_double` | W18 | K.OA.A.1 | 5 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Combine 2 groups | `PK_Combine_2_groups` | W18 | K.OA.A.1, K.OA.A.2 | 6 (K.OA.A.1, K.OA.A.2; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
+
+- WARN ccss: PK.CC.5 Essential pre 4: K.CC.A.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.5 Essential pre 4: K.CC.B.4: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.5 Essential post 4: K.CC.A.3: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.5 Essential post 4: K.CC.B.4: the lesson has no code; the unit's code
+
+## PK.MD.2 Length, Height & Time
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 6 | 6 | 6 / 6 | 0 of 12 | W19 | 0 FAIL, 20 WARN |
+| Priority pacing | 3 | 3 | 6 / 6 | 0 of 12 | W19 | 0 FAIL, 20 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W19 | 0 FAIL, 8 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Explore length | `PK_Explore_length` | W18 | K.MD.A.1 | 1 (K.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Compare length | `PK_Compare_length` | W18 | K.MD.A.2 | 2 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Explore height | `PK_Explore_height` | W19 | K.MD.A.1 | 3 (K.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Compare height | `PK_Compare_height` | W19 | K.MD.A.2 | 4 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Talk about time | `PK_Talk_about_time` | W19 |  | 5 (K.MD.A.1, K.MD.A.2; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
+| Order and sequence time | `PK_Order_and_sequence_time` | W19 |  | 6 (K.MD.A.1, K.MD.A.2; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
+
+- WARN ccss: PK.MD.2 Standard pre 5: K.MD.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Standard pre 5: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Standard pre 6: K.MD.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Standard pre 6: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Standard post 5: K.MD.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Standard post 5: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Standard post 6: K.MD.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Standard post 6: K.MD.A.2: the lesson has no code; the unit's code
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Compare length | `PK_Compare_length` | W18 | K.MD.A.2 | 1 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Compare height | `PK_Compare_height` | W18 | K.MD.A.2 | 3 (K.MD.A.2; You Do 1; as in the lesson, no number to change); 4 (K.MD.A.2; You Do 2; as in the lesson, no number to change) | 3 (You Do 3); 4 (Exit ticket 1) |
+| Order and sequence time | `PK_Order_and_sequence_time` | W19 |  | 5 (K.MD.A.1, K.MD.A.2; You Do 1; as in the lesson, no number to change); 6 (K.MD.A.1, K.MD.A.2; You Do 2; as in the lesson, no number to change) | 5 (You Do 3); 6 (Exit ticket 1) |
+
+- WARN ccss: PK.MD.2 Priority pre 5: K.MD.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Priority pre 5: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Priority pre 6: K.MD.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Priority pre 6: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Priority post 5: K.MD.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Priority post 5: K.MD.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Priority post 6: K.MD.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.MD.2 Priority post 6: K.MD.A.2: the lesson has no code; the unit's code
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Compare length | `PK_Compare_length` | W18 | K.MD.A.2 | 1 (K.MD.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.MD.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Compare height | `PK_Compare_height` | W19 | K.MD.A.2 | 3 (K.MD.A.2; You Do 1; as in the lesson, no number to change); 4 (K.MD.A.2; You Do 2; as in the lesson, no number to change) | 3 (You Do 3); 4 (Exit ticket 1) |
+
+## PK.CC.6 Numbers 9 & 10; Bonds to 10
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 13 | 6 | 6 / 6 | 4 of 12 | W24 | 0 FAIL, 15 WARN |
+| Priority pacing | 13 | 6 | 6 / 6 | 4 of 12 | W24 | 0 FAIL, 15 WARN |
+| Essential pacing | 9 | 6 | 6 / 6 | 4 of 12 | W24 | 0 FAIL, 11 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | sampled | sampled |
+| 1 less | `PK_1_less` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
+| Find 9 and 10 | `PK_Find_9_and_10` | W20 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Compare numbers to 10 | `PK_Compare_numbers_to_10` | W20 | K.CC.C.6, K.CC.C.7 | 3 (K.CC.C.6, K.CC.C.7; You Do 1; numbers changed) | 3 (You Do 1) |
+| Represent 9 and 10 | `PK_Represent_9_and_10` | W20 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; You Do 1; as in the lesson, no number to change) | 4 (You Do 3) |
+| Conceptual subitising to 10 | `PK_Conceptual_subitising_to_10` | W20 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
+| Composition to 10 | `PK_Composition_to_10` | W22 | K.OA.A.3 | sampled | sampled |
+| Bonds to 10 (2 parts) | `PK_Bonds_to_10_2_parts` | W22 | K.OA.A.3, K.OA.A.4 | 5 (K.OA.A.3, K.OA.A.4; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Make arrangements of 10 | `PK_Make_arrangements_of_10` | W22 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
+| Bonds to 10 (3 parts) | `PK_Bonds_to_10_3_parts` | W23 | K.OA.A.1, K.OA.A.4 | 6 (K.OA.A.1, K.OA.A.4; You Do 1; as in the lesson, no number to change) | 6 (You Do 3) |
+| Doubles to 10 (find a double) | `PK_Doubles_to_10_find_a_double` | W23 | K.OA.A.1 | sampled | sampled |
+| Doubles to 10 (make a double) | `PK_Doubles_to_10_make_a_double` | W23 | K.OA.A.1 | sampled | sampled |
+| Explore even and odd | `PK_Explore_even_and_odd` | W24 |  | sampled | sampled |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | sampled | sampled |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
+| Find 9 and 10 | `PK_Find_9_and_10` | W20 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Compare numbers to 10 | `PK_Compare_numbers_to_10` | W20 | K.CC.C.6, K.CC.C.7 | 3 (K.CC.C.6, K.CC.C.7; You Do 1; numbers changed) | 3 (You Do 1) |
+| Represent 9 and 10 | `PK_Represent_9_and_10` | W20 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; You Do 1; as in the lesson, no number to change) | 4 (You Do 3) |
+| Conceptual subitising to 10 | `PK_Conceptual_subitising_to_10` | W21 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
+| Composition to 10 | `PK_Composition_to_10` | W22 | K.OA.A.3 | sampled | sampled |
+| Bonds to 10 (2 parts) | `PK_Bonds_to_10_2_parts` | W22 | K.OA.A.3, K.OA.A.4 | 5 (K.OA.A.3, K.OA.A.4; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Make arrangements of 10 | `PK_Make_arrangements_of_10` | W23 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
+| Bonds to 10 (3 parts) | `PK_Bonds_to_10_3_parts` | W23 | K.OA.A.1, K.OA.A.4 | 6 (K.OA.A.1, K.OA.A.4; You Do 1; as in the lesson, no number to change) | 6 (You Do 3) |
+| Doubles to 10 (find a double) | `PK_Doubles_to_10_find_a_double` | W23 | K.OA.A.1 | sampled | sampled |
+| Doubles to 10 (make a double) | `PK_Doubles_to_10_make_a_double` | W24 | K.OA.A.1 | sampled | sampled |
+| Explore even and odd | `PK_Explore_even_and_odd` | W24 |  | sampled | sampled |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | sampled | sampled |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
+| Find 9 and 10 | `PK_Find_9_and_10` | W20 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Compare numbers to 10 | `PK_Compare_numbers_to_10` | W20 | K.CC.C.6, K.CC.C.7 | 3 (K.CC.C.6, K.CC.C.7; You Do 1; numbers changed) | 3 (You Do 1) |
+| Represent 9 and 10 | `PK_Represent_9_and_10` | W21 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; You Do 1; as in the lesson, no number to change) | 4 (You Do 3) |
+| Conceptual subitising to 10 | `PK_Conceptual_subitising_to_10` | W21 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
+| Composition to 10 | `PK_Composition_to_10` | W23 | K.OA.A.3 | 5 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Bonds to 10 (2 parts) | `PK_Bonds_to_10_2_parts` | W23 | K.OA.A.3, K.OA.A.4 | 6 (K.OA.A.3, K.OA.A.4; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+| Make arrangements of 10 | `PK_Make_arrangements_of_10` | W24 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
+
+## PK.G.4 3-D Shapes & Patterns
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 7 | 6 | 6 / 6 | 0 of 12 | W27 | 0 FAIL, 25 WARN |
+| Priority pacing | 4 | 4 | 6 / 6 | 0 of 12 | W27 | 0 FAIL, 16 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W27 | 0 FAIL, 16 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Recognize and name 3-D shapes | `PK_Recognise_and_name_3_D_shapes` | W24 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; You Do 1; as in the lesson, no number to change) | 1 (You Do 2) |
+| Find 2-D shapes within 3-D shapes | `PK_Find_2_D_shapes_within_3_D_shapes` | W24 | K.G.A.3, K.G.B.4 | 2 (K.G.A.3, K.G.B.4; You Do 2; as in the lesson, no number to change) | 2 (You Do 3) |
+| Use 3-D shapes for tasks | `PK_Use_3_D_shapes_for_tasks` | W25 | K.G.B.4 | 3 (K.G.B.4; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| 3-D shapes in the environment | `PK_3_D_shapes_in_the_environment` | W26 | K.G.A.1 | sampled | sampled |
+| Identify more complex patterns | `PK_Identify_more_complex_patterns` | W26 |  | 4 (K.G.A.1, K.G.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Copy and continue patterns | `PK_Copy_and_continue_patterns` | W26 |  | 5 (K.G.A.1, K.G.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Patterns in the environment | `PK_Patterns_in_the_environment` | W27 |  | 6 (K.G.A.1, K.G.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+- WARN ccss: PK.G.4 Standard pre 4: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Standard pre 4: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Standard pre 5: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Standard pre 5: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Standard pre 6: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Standard pre 6: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Standard post 4: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Standard post 4: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Standard post 5: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Standard post 5: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Standard post 6: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Standard post 6: K.G.A.2: the lesson has no code; the unit's code
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Recognize and name 3-D shapes | `PK_Recognise_and_name_3_D_shapes` | W24 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; You Do 1; as in the lesson, no number to change); 2 (K.G.A.2, K.G.A.3; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
+| Find 2-D shapes within 3-D shapes | `PK_Find_2_D_shapes_within_3_D_shapes` | W25 | K.G.A.3, K.G.B.4 | 3 (K.G.A.3, K.G.B.4; You Do 2; as in the lesson, no number to change); 4 (K.G.A.3, K.G.B.4; You Do 3; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| 3-D shapes in the environment | `PK_3_D_shapes_in_the_environment` | W26 | K.G.A.1 | 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Copy and continue patterns | `PK_Copy_and_continue_patterns` | W27 |  | 6 (K.G.A.1, K.G.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+- WARN ccss: PK.G.4 Priority pre 6: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Priority pre 6: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Priority post 6: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Priority post 6: K.G.A.2: the lesson has no code; the unit's code
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Recognize and name 3-D shapes | `PK_Recognise_and_name_3_D_shapes` | W24 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; You Do 1; as in the lesson, no number to change); 2 (K.G.A.2, K.G.A.3; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
+| Copy and continue patterns | `PK_Copy_and_continue_patterns` | W25 |  | 3 (K.G.A.1, K.G.A.2; Exit ticket 1; as in the lesson, no number to change); 4 (K.G.A.1, K.G.A.2; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+
+- WARN ccss: PK.G.4 Essential pre 3: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Essential pre 3: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Essential pre 4: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Essential pre 4: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Essential post 3: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Essential post 3: K.G.A.2: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Essential post 4: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.4 Essential post 4: K.G.A.2: the lesson has no code; the unit's code
+
+## PK.CC.7 Numbers Beyond 10 (to 20 & Beyond)
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 6 | 6 | 6 / 6 | 0 of 12 | W28 | 0 FAIL, 12 WARN |
+| Priority pacing | 6 | 6 | 6 / 6 | 0 of 12 | W28 | 0 FAIL, 12 WARN |
+| Essential pacing | 6 | 6 | 6 / 6 | 0 of 12 | W28 | 0 FAIL, 12 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Build numbers beyond 10 (10 -13) | `PK_Build_numbers_beyond_10_10_13` | W27 | K.CC.B.5, K.NBT.A.1 | 1 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Continue patterns beyond 10 (10-13) | `PK_Continue_patterns_beyond_10_10_13` | W27 | K.CC.A.2, K.CC.B.4 | 2 (K.CC.A.2, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Build numbers beyond 10 (14-20) | `PK_Build_numbers_beyond_10_14_20` | W27 | K.CC.B.5, K.NBT.A.1 | 3 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Continue patterns beyond 10 (14-20) | `PK_Continue_patterns_beyond_10_14_20` | W28 | K.CC.A.2, K.CC.B.4 | 4 (K.CC.A.2, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Verbal counting beyond 20 | `PK_Verbal_counting_beyond_20` | W28 | K.CC.A.1 | 5 (K.CC.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Verbal counting patterns | `PK_Verbal_counting_patterns` | W28 | K.CC.A.1, K.CC.A.2 | 6 (K.CC.A.1, K.CC.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Build numbers beyond 10 (10 -13) | `PK_Build_numbers_beyond_10_10_13` | W27 | K.CC.B.5, K.NBT.A.1 | 1 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Continue patterns beyond 10 (10-13) | `PK_Continue_patterns_beyond_10_10_13` | W27 | K.CC.A.2, K.CC.B.4 | 2 (K.CC.A.2, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Build numbers beyond 10 (14-20) | `PK_Build_numbers_beyond_10_14_20` | W27 | K.CC.B.5, K.NBT.A.1 | 3 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Continue patterns beyond 10 (14-20) | `PK_Continue_patterns_beyond_10_14_20` | W28 | K.CC.A.2, K.CC.B.4 | 4 (K.CC.A.2, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Verbal counting beyond 20 | `PK_Verbal_counting_beyond_20` | W28 | K.CC.A.1 | 5 (K.CC.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Verbal counting patterns | `PK_Verbal_counting_patterns` | W28 | K.CC.A.1, K.CC.A.2 | 6 (K.CC.A.1, K.CC.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Build numbers beyond 10 (10 -13) | `PK_Build_numbers_beyond_10_10_13` | W27 | K.CC.B.5, K.NBT.A.1 | 1 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Continue patterns beyond 10 (10-13) | `PK_Continue_patterns_beyond_10_10_13` | W27 | K.CC.A.2, K.CC.B.4 | 2 (K.CC.A.2, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Build numbers beyond 10 (14-20) | `PK_Build_numbers_beyond_10_14_20` | W27 | K.CC.B.5, K.NBT.A.1 | 3 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Continue patterns beyond 10 (14-20) | `PK_Continue_patterns_beyond_10_14_20` | W28 | K.CC.A.2, K.CC.B.4 | 4 (K.CC.A.2, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Verbal counting beyond 20 | `PK_Verbal_counting_beyond_20` | W28 | K.CC.A.1 | 5 (K.CC.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Verbal counting patterns | `PK_Verbal_counting_patterns` | W28 | K.CC.A.1, K.CC.A.2 | 6 (K.CC.A.1, K.CC.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+## PK.OA.1 Addition & Subtraction
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 4 | 4 | 6 / 6 | 0 of 12 | W29 | 0 FAIL, 12 WARN |
+| Priority pacing | 4 | 4 | 6 / 6 | 0 of 12 | W29 | 0 FAIL, 12 WARN |
+| Essential pacing | 3 | 3 | 6 / 6 | 0 of 12 | W29 | 0 FAIL, 12 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Add more | `PK_Add_more` | W29 | K.OA.A.1, K.OA.A.2 | 1 (K.OA.A.1, K.OA.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.OA.A.1, K.OA.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| How many did I add | `PK_How_many_did_I_add` | W29 | K.OA.A.1, K.OA.A.2 | 3 (K.OA.A.1, K.OA.A.2; You Do 1; as in the lesson, no number to change); 4 (K.OA.A.1, K.OA.A.2; You Do 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
+| Take away | `PK_Take_away` | W29 | K.OA.A.1, K.OA.A.2 | 5 (K.OA.A.1, K.OA.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| How many did I take away | `PK_How_many_did_I_take_away` | W29 | K.OA.A.1, K.OA.A.2 | 6 (K.OA.A.1, K.OA.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Add more | `PK_Add_more` | W29 | K.OA.A.1, K.OA.A.2 | 1 (K.OA.A.1, K.OA.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.OA.A.1, K.OA.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| How many did I add | `PK_How_many_did_I_add` | W29 | K.OA.A.1, K.OA.A.2 | 3 (K.OA.A.1, K.OA.A.2; You Do 1; as in the lesson, no number to change); 4 (K.OA.A.1, K.OA.A.2; You Do 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
+| Take away | `PK_Take_away` | W29 | K.OA.A.1, K.OA.A.2 | 5 (K.OA.A.1, K.OA.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| How many did I take away | `PK_How_many_did_I_take_away` | W29 | K.OA.A.1, K.OA.A.2 | 6 (K.OA.A.1, K.OA.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Add more | `PK_Add_more` | W29 | K.OA.A.1, K.OA.A.2 | 1 (K.OA.A.1, K.OA.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.OA.A.1, K.OA.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| How many did I add | `PK_How_many_did_I_add` | W29 | K.OA.A.1, K.OA.A.2 | 3 (K.OA.A.1, K.OA.A.2; You Do 1; as in the lesson, no number to change); 4 (K.OA.A.1, K.OA.A.2; You Do 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
+| How many did I take away | `PK_How_many_did_I_take_away` | W29 | K.OA.A.1, K.OA.A.2 | 5 (K.OA.A.1, K.OA.A.2; Exit ticket 1; as in the lesson, no number to change); 6 (K.OA.A.1, K.OA.A.2; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 1) |
+
+## PK.G.5 Compose & Decompose Shapes
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 8 | 6 | 6 / 6 | 0 of 12 | W32 | 0 FAIL, 14 WARN |
+| Priority pacing | 6 | 6 | 6 / 6 | 0 of 12 | W32 | 0 FAIL, 12 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W32 | 0 FAIL, 8 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Find 2-D shapes within 3-D shapes | `PK_Find_2_D_shapes_within_3_D_shapes` | W24 | K.G.A.3, K.G.B.4 | 1 (K.G.A.3, K.G.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 3) |
+| Select shapes for a purpose | `PK_Select_shapes_for_a_purpose` | W30 | K.G.B.4 | 2 (K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Rotate shapes | `PK_Rotate_shapes` | W30 | K.G.A.2 | 3 (K.G.A.2; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Manipulate shapes | `PK_Manipulate_shapes` | W30 | K.G.B.6 | sampled | sampled |
+| Explain shape arrangements | `PK_Explain_shape_arrangements` | W31 | K.G.B.6 | 4 (K.G.B.6; You Do 1; as in the lesson, no number to change) | 4 (You Do 3) |
+| Compose shapes | `PK_Compose_shapes` | W31 | K.G.B.6 | 5 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Decompose shapes | `PK_Decompose_shapes` | W31 | K.G.B.6 | sampled | sampled |
+| Copy 2-D shape pictures | `PK_Copy_2_D_shape_pictures` | W32 | K.G.B.6 | 6 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Find 2-D shapes within 3-D shapes | `PK_Find_2_D_shapes_within_3_D_shapes` | W25 | K.G.A.3, K.G.B.4 | 1 (K.G.A.3, K.G.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 3) |
+| Select shapes for a purpose | `PK_Select_shapes_for_a_purpose` | W30 | K.G.B.4 | 2 (K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Rotate shapes | `PK_Rotate_shapes` | W30 | K.G.A.2 | 3 (K.G.A.2; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Manipulate shapes | `PK_Manipulate_shapes` | W31 | K.G.B.6 | 4 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Compose shapes | `PK_Compose_shapes` | W31 | K.G.B.6 | 5 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Decompose shapes | `PK_Decompose_shapes` | W32 | K.G.B.6 | 6 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Compose shapes | `PK_Compose_shapes` | W30 | K.G.B.6 | 1 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change); 2 (K.G.B.6; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Decompose shapes | `PK_Decompose_shapes` | W31 | K.G.B.6 | 3 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change); 4 (K.G.B.6; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+
+## PK.CC.8 Sharing & Grouping; Doubles
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 6 | 6 | 6 / 6 | 2 of 12 | W34 | 0 FAIL, 16 WARN |
+| Priority pacing | 4 | 4 | 6 / 6 | 2 of 12 | W34 | 0 FAIL, 20 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W34 | 0 FAIL, 12 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Explore sharing | `PK_Explore_sharing` | W32 | K.CC.B.5 (readiness) | 1 (K.OA.A.1; You Do 2; numbers changed) | 1 (You Do 2) |
+| Sharing | `PK_Sharing` | W33 | K.CC.B.5 (readiness) | 2 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Explore grouping | `PK_Explore_grouping` | W33 | K.CC.B.5 (readiness) | 3 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Grouping | `PK_Grouping` | W33 | K.OA.A.1 | 4 (K.OA.A.1; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Even and odd sharing | `PK_Even_and_odd_sharing` | W34 | K.OA.A.3 | 5 (K.OA.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
+| Play with and build doubles | `PK_Play_with_and_build_doubles` | W34 | K.OA.A.1 | 6 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+- WARN ccss: PK.CC.8 Standard pre 1: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Standard pre 2: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Standard pre 3: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Standard post 1: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Standard post 2: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Standard post 3: K.OA.A.1: the lesson has no code; the unit's code
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Explore sharing | `PK_Explore_sharing` | W32 | K.CC.B.5 (readiness) | 1 (K.OA.A.1; You Do 2; numbers changed); 2 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 1) |
+| Sharing | `PK_Sharing` | W32 | K.CC.B.5 (readiness) | 3 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change); 4 (K.OA.A.1; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Explore grouping | `PK_Explore_grouping` | W33 | K.CC.B.5 (readiness) | 5 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Grouping | `PK_Grouping` | W34 | K.OA.A.1 | 6 (K.OA.A.1; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
+
+- WARN ccss: PK.CC.8 Priority pre 1: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Priority pre 2: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Priority pre 3: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Priority pre 4: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Priority pre 5: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Priority post 1: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Priority post 2: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Priority post 3: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Priority post 4: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Priority post 5: K.OA.A.1: the lesson has no code; the unit's code
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Sharing | `PK_Sharing` | W32 | K.CC.B.5 (readiness) | 1 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (K.OA.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Grouping | `PK_Grouping` | W33 | K.OA.A.1 | 3 (K.OA.A.1; You Do 1; as in the lesson, no number to change); 4 (K.OA.A.1; You Do 2; as in the lesson, no number to change) | 3 (You Do 3); 4 (You Do 2) |
+
+- WARN ccss: PK.CC.8 Essential pre 1: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Essential pre 2: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Essential post 1: K.OA.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.CC.8 Essential post 2: K.OA.A.1: the lesson has no code; the unit's code
+
+## PK.G.6 Patterns, Position & Maps
+
+| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
+|---|---|---|---|---|---|---|
+| Standard pacing | 10 | 6 | 6 / 6 | 0 of 12 | W39 | 0 FAIL, 32 WARN |
+| Priority pacing | 5 | 5 | 5 / 5 | 0 of 10 | W39 | 0 FAIL, 18 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W39 | 0 FAIL, 16 WARN |
+
+### Standard pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Identify units of repeating patterns | `PK_Identify_units_of_repeating_patterns` | W34 |  | 1 (K.G.A.1, K.G.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Create own pattern rules | `PK_Create_own_pattern_rules` | W35 |  | sampled | sampled |
+| Explore own pattern rules | `PK_Explore_own_pattern_rules` | W35 |  | 2 (K.G.A.1, K.G.B.5; You Do 1; as in the lesson, no number to change) | 2 (You Do 3) |
+| Replicate and build scenes and constructions | `PK_Replicate_and_build_scenes_and_constructions` | W35 | K.G.B.5 | sampled | sampled |
+| Describe positions | `PK_Describe_positions` | W36 | K.G.A.1 | 3 (K.G.A.1; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Give instructions to build | `PK_Give_instructions_to_build` | W36 | K.G.A.1 | sampled | sampled |
+| Explore mapping | `PK_Explore_mapping` | W37 | K.G.A.1 | 4 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Represent maps with models | `PK_Represent_maps_with_models` | W37 |  | 5 (K.G.A.1, K.G.B.5; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Create own maps from familiar places | `PK_Create_own_maps_from_familiar_places` | W37 |  | sampled | sampled |
+| Create own maps and plans from story situations | `PK_Create_own_maps_and_plans_from_story_situations` | W39 |  | 6 (K.G.A.1, K.G.B.5; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+
+- WARN ccss: PK.G.6 Standard pre 1: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard pre 1: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard pre 2: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard pre 2: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard pre 5: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard pre 5: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard pre 6: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard pre 6: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard post 1: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard post 1: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard post 2: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard post 2: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard post 5: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard post 5: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard post 6: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Standard post 6: K.G.B.5: the lesson has no code; the unit's code
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Identify units of repeating patterns | `PK_Identify_units_of_repeating_patterns` | W34 |  | 1 (K.G.A.1, K.G.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Create own pattern rules | `PK_Create_own_pattern_rules` | W35 |  | 2 (K.G.A.1, K.G.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Replicate and build scenes and constructions | `PK_Replicate_and_build_scenes_and_constructions` | W36 | K.G.B.5 | 3 (K.G.B.5; You Do 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Describe positions | `PK_Describe_positions` | W37 | K.G.A.1 | 4 (K.G.A.1; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Explore mapping | `PK_Explore_mapping` | W39 | K.G.A.1 | 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+
+- WARN ccss: PK.G.6 Priority pre 1: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Priority pre 1: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Priority pre 2: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Priority pre 2: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Priority post 1: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Priority post 1: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Priority post 2: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Priority post 2: K.G.B.5: the lesson has no code; the unit's code
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Identify units of repeating patterns | `PK_Identify_units_of_repeating_patterns` | W34 |  | 1 (K.G.A.1, K.G.B.5; Exit ticket 1; as in the lesson, no number to change); 2 (K.G.A.1, K.G.B.5; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Describe positions | `PK_Describe_positions` | W35 | K.G.A.1 | 3 (K.G.A.1; You Do 1; as in the lesson, no number to change); 4 (K.G.A.1; You Do 2; as in the lesson, no number to change) | 3 (You Do 3); 4 (Exit ticket 1) |
+
+- WARN ccss: PK.G.6 Essential pre 1: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Essential pre 1: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Essential pre 2: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Essential pre 2: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Essential post 1: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Essential post 1: K.G.B.5: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Essential post 2: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: PK.G.6 Essential post 2: K.G.B.5: the lesson has no code; the unit's code
 
 ## G2.NBT.1 Place Value
 

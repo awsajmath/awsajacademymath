@@ -202,6 +202,1408 @@
   "generated": "2026-11-28",
   "units": [
    {
+    "unit": "PK.CC.1",
+    "name": "Match, Sort & Compare",
+    "grade": "PK",
+    "strand": "Counting and Place Value",
+    "items": "pk-match-sort-compare/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W02",
+      "lessons": [
+       "PK_Match_objects",
+       "PK_Match_pictures_and_objects",
+       "PK_Identify_a_set",
+       "PK_Sort_objects_to_a_type",
+       "PK_Explore_sorting_techniques",
+       "PK_Create_sorting_rules",
+       "PK_Compare_amounts"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-match-sort-compare/standard-pre.pdf",
+        "key": "pk-match-sort-compare/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-match-sort-compare/standard-post.pdf",
+        "key": "pk-match-sort-compare/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W02",
+      "lessons": [
+       "PK_Match_objects",
+       "PK_Match_pictures_and_objects",
+       "PK_Identify_a_set",
+       "PK_Sort_objects_to_a_type",
+       "PK_Explore_sorting_techniques",
+       "PK_Create_sorting_rules",
+       "PK_Compare_amounts"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-match-sort-compare/priority-pre.pdf",
+        "key": "pk-match-sort-compare/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-match-sort-compare/priority-post.pdf",
+        "key": "pk-match-sort-compare/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W02",
+      "lessons": [
+       "PK_Match_objects",
+       "PK_Sort_objects_to_a_type",
+       "PK_Compare_amounts"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-match-sort-compare/essential-pre.pdf",
+        "key": "pk-match-sort-compare/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-match-sort-compare/essential-post.pdf",
+        "key": "pk-match-sort-compare/essential-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.G.1",
+    "name": "Compare Size, Mass & Capacity; Patterns",
+    "grade": "PK",
+    "strand": "Measurement",
+    "items": "pk-compare-size-mass-capacity-patterns/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W04",
+      "lessons": [
+       "PK_Compare_size",
+       "PK_Compare_mass",
+       "PK_Compare_capacity",
+       "PK_Explore_simple_patterns",
+       "PK_Copy_and_continue_simple_patterns",
+       "PK_Create_simple_patterns"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-compare-size-mass-capacity-patterns/standard-pre.pdf",
+        "key": "pk-compare-size-mass-capacity-patterns/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-compare-size-mass-capacity-patterns/standard-post.pdf",
+        "key": "pk-compare-size-mass-capacity-patterns/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W04",
+      "lessons": [
+       "PK_Compare_size",
+       "PK_Compare_mass",
+       "PK_Explore_simple_patterns",
+       "PK_Copy_and_continue_simple_patterns"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-compare-size-mass-capacity-patterns/priority-pre.pdf",
+        "key": "pk-compare-size-mass-capacity-patterns/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-compare-size-mass-capacity-patterns/priority-post.pdf",
+        "key": "pk-compare-size-mass-capacity-patterns/priority-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W04",
+      "lessons": [
+       "PK_Compare_size",
+       "PK_Explore_simple_patterns",
+       "PK_Copy_and_continue_simple_patterns"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-compare-size-mass-capacity-patterns/essential-pre.pdf",
+        "key": "pk-compare-size-mass-capacity-patterns/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-compare-size-mass-capacity-patterns/essential-post.pdf",
+        "key": "pk-compare-size-mass-capacity-patterns/essential-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.CC.2",
+    "name": "Numbers 1, 2 & 3",
+    "grade": "PK",
+    "strand": "Counting and Place Value",
+    "items": "pk-numbers-1-2-3/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W06",
+      "lessons": [
+       "PK_Find_1_2_and_3",
+       "PK_Subitise_1_2_and_3",
+       "PK_Represent_1_2_and_3",
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Composition_of_1_2_and_3"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-1-2-3/standard-pre.pdf",
+        "key": "pk-numbers-1-2-3/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-1-2-3/standard-post.pdf",
+        "key": "pk-numbers-1-2-3/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W06",
+      "lessons": [
+       "PK_Find_1_2_and_3",
+       "PK_Subitise_1_2_and_3",
+       "PK_Represent_1_2_and_3",
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Composition_of_1_2_and_3"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-1-2-3/priority-pre.pdf",
+        "key": "pk-numbers-1-2-3/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-1-2-3/priority-post.pdf",
+        "key": "pk-numbers-1-2-3/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W06",
+      "lessons": [
+       "PK_Find_1_2_and_3",
+       "PK_Subitise_1_2_and_3",
+       "PK_Represent_1_2_and_3",
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Composition_of_1_2_and_3"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-1-2-3/essential-pre.pdf",
+        "key": "pk-numbers-1-2-3/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-1-2-3/essential-post.pdf",
+        "key": "pk-numbers-1-2-3/essential-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.G.2",
+    "name": "Circles & Triangles; Position",
+    "grade": "PK",
+    "strand": "Geometry",
+    "items": "pk-circles-triangles-position/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W07",
+      "lessons": [
+       "PK_Identify_and_name_circles_and_triangles",
+       "PK_Compare_circles_and_triangles",
+       "PK_Shapes_in_the_environment",
+       "PK_Describe_position"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-circles-triangles-position/standard-pre.pdf",
+        "key": "pk-circles-triangles-position/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-circles-triangles-position/standard-post.pdf",
+        "key": "pk-circles-triangles-position/standard-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W07",
+      "lessons": [
+       "PK_Identify_and_name_circles_and_triangles",
+       "PK_Shapes_in_the_environment",
+       "PK_Describe_position"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-circles-triangles-position/priority-pre.pdf",
+        "key": "pk-circles-triangles-position/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-circles-triangles-position/priority-post.pdf",
+        "key": "pk-circles-triangles-position/priority-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W07",
+      "lessons": [
+       "PK_Identify_and_name_circles_and_triangles",
+       "PK_Describe_position"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-circles-triangles-position/essential-pre.pdf",
+        "key": "pk-circles-triangles-position/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-circles-triangles-position/essential-post.pdf",
+        "key": "pk-circles-triangles-position/essential-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.CC.3",
+    "name": "Numbers 4 & 5",
+    "grade": "PK",
+    "strand": "Counting and Place Value",
+    "items": "pk-numbers-4-5/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W09",
+      "lessons": [
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Find_4_and_5",
+       "PK_Subitise_4_and_5",
+       "PK_Represent_4_and_5",
+       "PK_Composition_of_4_and_5",
+       "PK_Composition_of_1_5"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-4-5/standard-pre.pdf",
+        "key": "pk-numbers-4-5/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-4-5/standard-post.pdf",
+        "key": "pk-numbers-4-5/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W09",
+      "lessons": [
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Find_4_and_5",
+       "PK_Subitise_4_and_5",
+       "PK_Represent_4_and_5",
+       "PK_Composition_of_4_and_5",
+       "PK_Composition_of_1_5"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-4-5/priority-pre.pdf",
+        "key": "pk-numbers-4-5/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-4-5/priority-post.pdf",
+        "key": "pk-numbers-4-5/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W09",
+      "lessons": [
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Find_4_and_5",
+       "PK_Subitise_4_and_5",
+       "PK_Represent_4_and_5",
+       "PK_Composition_of_4_and_5",
+       "PK_Composition_of_1_5"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-4-5/essential-pre.pdf",
+        "key": "pk-numbers-4-5/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-4-5/essential-post.pdf",
+        "key": "pk-numbers-4-5/essential-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.G.3",
+    "name": "Shapes with 4 Sides; Day & Night",
+    "grade": "PK",
+    "strand": "Geometry",
+    "items": "pk-shapes-with-4-sides-day-night/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W10",
+      "lessons": [
+       "PK_Shapes_in_the_environment",
+       "PK_Identify_and_name_shapes_with_4_sides",
+       "PK_Combine_shapes_with_4_sides",
+       "PK_My_day_and_night"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-shapes-with-4-sides-day-night/standard-pre.pdf",
+        "key": "pk-shapes-with-4-sides-day-night/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-shapes-with-4-sides-day-night/standard-post.pdf",
+        "key": "pk-shapes-with-4-sides-day-night/standard-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W10",
+      "lessons": [
+       "PK_Shapes_in_the_environment",
+       "PK_Identify_and_name_shapes_with_4_sides",
+       "PK_My_day_and_night"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-shapes-with-4-sides-day-night/priority-pre.pdf",
+        "key": "pk-shapes-with-4-sides-day-night/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-shapes-with-4-sides-day-night/priority-post.pdf",
+        "key": "pk-shapes-with-4-sides-day-night/priority-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W10",
+      "lessons": [
+       "PK_Identify_and_name_shapes_with_4_sides",
+       "PK_My_day_and_night"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-shapes-with-4-sides-day-night/essential-pre.pdf",
+        "key": "pk-shapes-with-4-sides-day-night/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-shapes-with-4-sides-day-night/essential-post.pdf",
+        "key": "pk-shapes-with-4-sides-day-night/essential-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.CC.4",
+    "name": "Numbers 0 to 5",
+    "grade": "PK",
+    "strand": "Counting and Place Value",
+    "items": "pk-numbers-0-to-5/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W12",
+      "lessons": [
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Introduce_zero",
+       "PK_Find_0_to_5",
+       "PK_Subitise_0_to_5",
+       "PK_Represent_0_to_5",
+       "PK_Composition",
+       "PK_Conceptual_subitising_to_5"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-0-to-5/standard-pre.pdf",
+        "key": "pk-numbers-0-to-5/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-0-to-5/standard-post.pdf",
+        "key": "pk-numbers-0-to-5/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W12",
+      "lessons": [
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Introduce_zero",
+       "PK_Find_0_to_5",
+       "PK_Subitise_0_to_5",
+       "PK_Represent_0_to_5",
+       "PK_Composition",
+       "PK_Conceptual_subitising_to_5"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-0-to-5/priority-pre.pdf",
+        "key": "pk-numbers-0-to-5/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-0-to-5/priority-post.pdf",
+        "key": "pk-numbers-0-to-5/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W12",
+      "lessons": [
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Introduce_zero",
+       "PK_Find_0_to_5",
+       "PK_Subitise_0_to_5",
+       "PK_Represent_0_to_5",
+       "PK_Composition",
+       "PK_Conceptual_subitising_to_5"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-0-to-5/essential-pre.pdf",
+        "key": "pk-numbers-0-to-5/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-0-to-5/essential-post.pdf",
+        "key": "pk-numbers-0-to-5/essential-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.MD.1",
+    "name": "Mass & Capacity",
+    "grade": "PK",
+    "strand": "Measurement",
+    "items": "pk-mass-capacity/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W13",
+      "lessons": [
+       "PK_Compare_mass",
+       "PK_Compare_capacity",
+       "PK_Find_a_balance",
+       "PK_Explore_capacity"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-mass-capacity/standard-pre.pdf",
+        "key": "pk-mass-capacity/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-mass-capacity/standard-post.pdf",
+        "key": "pk-mass-capacity/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W13",
+      "lessons": [
+       "PK_Compare_mass",
+       "PK_Explore_capacity"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-mass-capacity/priority-pre.pdf",
+        "key": "pk-mass-capacity/priority-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-mass-capacity/priority-post.pdf",
+        "key": "pk-mass-capacity/priority-post-key.pdf",
+        "items": 4,
+        "pages": 1
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W13",
+      "lessons": [
+       "PK_Compare_mass",
+       "PK_Explore_capacity"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-mass-capacity/essential-pre.pdf",
+        "key": "pk-mass-capacity/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-mass-capacity/essential-post.pdf",
+        "key": "pk-mass-capacity/essential-post-key.pdf",
+        "items": 4,
+        "pages": 1
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.CC.5",
+    "name": "Numbers 6, 7 & 8; Doubles",
+    "grade": "PK",
+    "strand": "Counting and Place Value",
+    "items": "pk-numbers-6-7-8-doubles/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W18",
+      "lessons": [
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Find_6_7_and_8",
+       "PK_Represent_6_7_and_8",
+       "PK_Composition_of_6_7_and_8",
+       "PK_Make_pairs_odd_and_even",
+       "PK_Double_to_8_find_a_double",
+       "PK_Double_to_8_make_a_double",
+       "PK_Combine_2_groups",
+       "PK_Conceptual_subitising"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-6-7-8-doubles/standard-pre.pdf",
+        "key": "pk-numbers-6-7-8-doubles/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-6-7-8-doubles/standard-post.pdf",
+        "key": "pk-numbers-6-7-8-doubles/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W18",
+      "lessons": [
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Find_6_7_and_8",
+       "PK_Represent_6_7_and_8",
+       "PK_Composition_of_6_7_and_8",
+       "PK_Make_pairs_odd_and_even",
+       "PK_Double_to_8_find_a_double",
+       "PK_Double_to_8_make_a_double",
+       "PK_Combine_2_groups",
+       "PK_Conceptual_subitising"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-6-7-8-doubles/priority-pre.pdf",
+        "key": "pk-numbers-6-7-8-doubles/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-6-7-8-doubles/priority-post.pdf",
+        "key": "pk-numbers-6-7-8-doubles/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W18",
+      "lessons": [
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Find_6_7_and_8",
+       "PK_Represent_6_7_and_8",
+       "PK_Composition_of_6_7_and_8",
+       "PK_Make_pairs_odd_and_even",
+       "PK_Double_to_8_find_a_double",
+       "PK_Combine_2_groups"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-6-7-8-doubles/essential-pre.pdf",
+        "key": "pk-numbers-6-7-8-doubles/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-6-7-8-doubles/essential-post.pdf",
+        "key": "pk-numbers-6-7-8-doubles/essential-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.MD.2",
+    "name": "Length, Height & Time",
+    "grade": "PK",
+    "strand": "Measurement",
+    "items": "pk-length-height-time/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W19",
+      "lessons": [
+       "PK_Explore_length",
+       "PK_Compare_length",
+       "PK_Explore_height",
+       "PK_Compare_height",
+       "PK_Talk_about_time",
+       "PK_Order_and_sequence_time"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-length-height-time/standard-pre.pdf",
+        "key": "pk-length-height-time/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-length-height-time/standard-post.pdf",
+        "key": "pk-length-height-time/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W19",
+      "lessons": [
+       "PK_Compare_length",
+       "PK_Compare_height",
+       "PK_Order_and_sequence_time"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-length-height-time/priority-pre.pdf",
+        "key": "pk-length-height-time/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-length-height-time/priority-post.pdf",
+        "key": "pk-length-height-time/priority-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W19",
+      "lessons": [
+       "PK_Compare_length",
+       "PK_Compare_height"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-length-height-time/essential-pre.pdf",
+        "key": "pk-length-height-time/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-length-height-time/essential-post.pdf",
+        "key": "pk-length-height-time/essential-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.CC.6",
+    "name": "Numbers 9 & 10; Bonds to 10",
+    "grade": "PK",
+    "strand": "Counting and Place Value",
+    "items": "pk-numbers-9-10-bonds-to-10/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W24",
+      "lessons": [
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Find_9_and_10",
+       "PK_Compare_numbers_to_10",
+       "PK_Represent_9_and_10",
+       "PK_Conceptual_subitising_to_10",
+       "PK_Composition_to_10",
+       "PK_Bonds_to_10_2_parts",
+       "PK_Make_arrangements_of_10",
+       "PK_Bonds_to_10_3_parts",
+       "PK_Doubles_to_10_find_a_double",
+       "PK_Doubles_to_10_make_a_double",
+       "PK_Explore_even_and_odd"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-9-10-bonds-to-10/standard-pre.pdf",
+        "key": "pk-numbers-9-10-bonds-to-10/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-9-10-bonds-to-10/standard-post.pdf",
+        "key": "pk-numbers-9-10-bonds-to-10/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W24",
+      "lessons": [
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Find_9_and_10",
+       "PK_Compare_numbers_to_10",
+       "PK_Represent_9_and_10",
+       "PK_Conceptual_subitising_to_10",
+       "PK_Composition_to_10",
+       "PK_Bonds_to_10_2_parts",
+       "PK_Make_arrangements_of_10",
+       "PK_Bonds_to_10_3_parts",
+       "PK_Doubles_to_10_find_a_double",
+       "PK_Doubles_to_10_make_a_double",
+       "PK_Explore_even_and_odd"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-9-10-bonds-to-10/priority-pre.pdf",
+        "key": "pk-numbers-9-10-bonds-to-10/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-9-10-bonds-to-10/priority-post.pdf",
+        "key": "pk-numbers-9-10-bonds-to-10/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W24",
+      "lessons": [
+       "PK_1_more",
+       "PK_1_less",
+       "PK_Find_9_and_10",
+       "PK_Compare_numbers_to_10",
+       "PK_Represent_9_and_10",
+       "PK_Conceptual_subitising_to_10",
+       "PK_Composition_to_10",
+       "PK_Bonds_to_10_2_parts",
+       "PK_Make_arrangements_of_10"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-9-10-bonds-to-10/essential-pre.pdf",
+        "key": "pk-numbers-9-10-bonds-to-10/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-9-10-bonds-to-10/essential-post.pdf",
+        "key": "pk-numbers-9-10-bonds-to-10/essential-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.G.4",
+    "name": "3-D Shapes & Patterns",
+    "grade": "PK",
+    "strand": "Geometry",
+    "items": "pk-3-d-shapes-patterns/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W27",
+      "lessons": [
+       "PK_Recognise_and_name_3_D_shapes",
+       "PK_Find_2_D_shapes_within_3_D_shapes",
+       "PK_Use_3_D_shapes_for_tasks",
+       "PK_3_D_shapes_in_the_environment",
+       "PK_Identify_more_complex_patterns",
+       "PK_Copy_and_continue_patterns",
+       "PK_Patterns_in_the_environment"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-3-d-shapes-patterns/standard-pre.pdf",
+        "key": "pk-3-d-shapes-patterns/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-3-d-shapes-patterns/standard-post.pdf",
+        "key": "pk-3-d-shapes-patterns/standard-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W27",
+      "lessons": [
+       "PK_Recognise_and_name_3_D_shapes",
+       "PK_Find_2_D_shapes_within_3_D_shapes",
+       "PK_3_D_shapes_in_the_environment",
+       "PK_Copy_and_continue_patterns"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-3-d-shapes-patterns/priority-pre.pdf",
+        "key": "pk-3-d-shapes-patterns/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-3-d-shapes-patterns/priority-post.pdf",
+        "key": "pk-3-d-shapes-patterns/priority-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W27",
+      "lessons": [
+       "PK_Recognise_and_name_3_D_shapes",
+       "PK_Copy_and_continue_patterns"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-3-d-shapes-patterns/essential-pre.pdf",
+        "key": "pk-3-d-shapes-patterns/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-3-d-shapes-patterns/essential-post.pdf",
+        "key": "pk-3-d-shapes-patterns/essential-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.CC.7",
+    "name": "Numbers Beyond 10 (to 20 & Beyond)",
+    "grade": "PK",
+    "strand": "Counting and Place Value",
+    "items": "pk-numbers-beyond-10-to-20-beyond/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W28",
+      "lessons": [
+       "PK_Build_numbers_beyond_10_10_13",
+       "PK_Continue_patterns_beyond_10_10_13",
+       "PK_Build_numbers_beyond_10_14_20",
+       "PK_Continue_patterns_beyond_10_14_20",
+       "PK_Verbal_counting_beyond_20",
+       "PK_Verbal_counting_patterns"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-beyond-10-to-20-beyond/standard-pre.pdf",
+        "key": "pk-numbers-beyond-10-to-20-beyond/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-beyond-10-to-20-beyond/standard-post.pdf",
+        "key": "pk-numbers-beyond-10-to-20-beyond/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W28",
+      "lessons": [
+       "PK_Build_numbers_beyond_10_10_13",
+       "PK_Continue_patterns_beyond_10_10_13",
+       "PK_Build_numbers_beyond_10_14_20",
+       "PK_Continue_patterns_beyond_10_14_20",
+       "PK_Verbal_counting_beyond_20",
+       "PK_Verbal_counting_patterns"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-beyond-10-to-20-beyond/priority-pre.pdf",
+        "key": "pk-numbers-beyond-10-to-20-beyond/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-beyond-10-to-20-beyond/priority-post.pdf",
+        "key": "pk-numbers-beyond-10-to-20-beyond/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W28",
+      "lessons": [
+       "PK_Build_numbers_beyond_10_10_13",
+       "PK_Continue_patterns_beyond_10_10_13",
+       "PK_Build_numbers_beyond_10_14_20",
+       "PK_Continue_patterns_beyond_10_14_20",
+       "PK_Verbal_counting_beyond_20",
+       "PK_Verbal_counting_patterns"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-numbers-beyond-10-to-20-beyond/essential-pre.pdf",
+        "key": "pk-numbers-beyond-10-to-20-beyond/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-numbers-beyond-10-to-20-beyond/essential-post.pdf",
+        "key": "pk-numbers-beyond-10-to-20-beyond/essential-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.OA.1",
+    "name": "Addition & Subtraction",
+    "grade": "PK",
+    "strand": "Addition and Subtraction",
+    "items": "pk-addition-subtraction/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W29",
+      "lessons": [
+       "PK_Add_more",
+       "PK_How_many_did_I_add",
+       "PK_Take_away",
+       "PK_How_many_did_I_take_away"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-addition-subtraction/standard-pre.pdf",
+        "key": "pk-addition-subtraction/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-addition-subtraction/standard-post.pdf",
+        "key": "pk-addition-subtraction/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W29",
+      "lessons": [
+       "PK_Add_more",
+       "PK_How_many_did_I_add",
+       "PK_Take_away",
+       "PK_How_many_did_I_take_away"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-addition-subtraction/priority-pre.pdf",
+        "key": "pk-addition-subtraction/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-addition-subtraction/priority-post.pdf",
+        "key": "pk-addition-subtraction/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W29",
+      "lessons": [
+       "PK_Add_more",
+       "PK_How_many_did_I_add",
+       "PK_How_many_did_I_take_away"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-addition-subtraction/essential-pre.pdf",
+        "key": "pk-addition-subtraction/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-addition-subtraction/essential-post.pdf",
+        "key": "pk-addition-subtraction/essential-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.G.5",
+    "name": "Compose & Decompose Shapes",
+    "grade": "PK",
+    "strand": "Geometry",
+    "items": "pk-compose-decompose-shapes/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W32",
+      "lessons": [
+       "PK_Find_2_D_shapes_within_3_D_shapes",
+       "PK_Select_shapes_for_a_purpose",
+       "PK_Rotate_shapes",
+       "PK_Manipulate_shapes",
+       "PK_Explain_shape_arrangements",
+       "PK_Compose_shapes",
+       "PK_Decompose_shapes",
+       "PK_Copy_2_D_shape_pictures"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-compose-decompose-shapes/standard-pre.pdf",
+        "key": "pk-compose-decompose-shapes/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-compose-decompose-shapes/standard-post.pdf",
+        "key": "pk-compose-decompose-shapes/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W32",
+      "lessons": [
+       "PK_Find_2_D_shapes_within_3_D_shapes",
+       "PK_Select_shapes_for_a_purpose",
+       "PK_Rotate_shapes",
+       "PK_Manipulate_shapes",
+       "PK_Compose_shapes",
+       "PK_Decompose_shapes"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-compose-decompose-shapes/priority-pre.pdf",
+        "key": "pk-compose-decompose-shapes/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-compose-decompose-shapes/priority-post.pdf",
+        "key": "pk-compose-decompose-shapes/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W32",
+      "lessons": [
+       "PK_Compose_shapes",
+       "PK_Decompose_shapes"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-compose-decompose-shapes/essential-pre.pdf",
+        "key": "pk-compose-decompose-shapes/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-compose-decompose-shapes/essential-post.pdf",
+        "key": "pk-compose-decompose-shapes/essential-post-key.pdf",
+        "items": 4,
+        "pages": 1
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.CC.8",
+    "name": "Sharing & Grouping; Doubles",
+    "grade": "PK",
+    "strand": "Multiplication, Division, Operations",
+    "items": "pk-sharing-grouping-doubles/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W34",
+      "lessons": [
+       "PK_Explore_sharing",
+       "PK_Sharing",
+       "PK_Explore_grouping",
+       "PK_Grouping",
+       "PK_Even_and_odd_sharing",
+       "PK_Play_with_and_build_doubles"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-sharing-grouping-doubles/standard-pre.pdf",
+        "key": "pk-sharing-grouping-doubles/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-sharing-grouping-doubles/standard-post.pdf",
+        "key": "pk-sharing-grouping-doubles/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W34",
+      "lessons": [
+       "PK_Explore_sharing",
+       "PK_Sharing",
+       "PK_Explore_grouping",
+       "PK_Grouping"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-sharing-grouping-doubles/priority-pre.pdf",
+        "key": "pk-sharing-grouping-doubles/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "pk-sharing-grouping-doubles/priority-post.pdf",
+        "key": "pk-sharing-grouping-doubles/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W34",
+      "lessons": [
+       "PK_Sharing",
+       "PK_Grouping"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-sharing-grouping-doubles/essential-pre.pdf",
+        "key": "pk-sharing-grouping-doubles/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-sharing-grouping-doubles/essential-post.pdf",
+        "key": "pk-sharing-grouping-doubles/essential-post-key.pdf",
+        "items": 4,
+        "pages": 1
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "PK.G.6",
+    "name": "Patterns, Position & Maps",
+    "grade": "PK",
+    "strand": "Geometry",
+    "items": "pk-patterns-position-maps/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W39",
+      "lessons": [
+       "PK_Identify_units_of_repeating_patterns",
+       "PK_Create_own_pattern_rules",
+       "PK_Explore_own_pattern_rules",
+       "PK_Replicate_and_build_scenes_and_constructions",
+       "PK_Describe_positions",
+       "PK_Give_instructions_to_build",
+       "PK_Explore_mapping",
+       "PK_Represent_maps_with_models",
+       "PK_Create_own_maps_from_familiar_places",
+       "PK_Create_own_maps_and_plans_from_story_situations"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-patterns-position-maps/standard-pre.pdf",
+        "key": "pk-patterns-position-maps/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-patterns-position-maps/standard-post.pdf",
+        "key": "pk-patterns-position-maps/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W39",
+      "lessons": [
+       "PK_Identify_units_of_repeating_patterns",
+       "PK_Create_own_pattern_rules",
+       "PK_Replicate_and_build_scenes_and_constructions",
+       "PK_Describe_positions",
+       "PK_Explore_mapping"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-patterns-position-maps/priority-pre.pdf",
+        "key": "pk-patterns-position-maps/priority-pre-key.pdf",
+        "items": 5,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-patterns-position-maps/priority-post.pdf",
+        "key": "pk-patterns-position-maps/priority-post-key.pdf",
+        "items": 5,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W39",
+      "lessons": [
+       "PK_Identify_units_of_repeating_patterns",
+       "PK_Describe_positions"
+      ],
+      "files": {
+       "pre": {
+        "paper": "pk-patterns-position-maps/essential-pre.pdf",
+        "key": "pk-patterns-position-maps/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "pk-patterns-position-maps/essential-post.pdf",
+        "key": "pk-patterns-position-maps/essential-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
     "unit": "G2.NBT.1",
     "name": "Place Value",
     "grade": "G2",
@@ -4116,91 +5518,6 @@
    }
   ],
   "no_test": [
-   {
-    "unit": "PK.CC.1",
-    "name": "Match, Sort & Compare",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.G.1",
-    "name": "Compare Size, Mass & Capacity; Patterns",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.CC.2",
-    "name": "Numbers 1, 2 & 3",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.G.2",
-    "name": "Circles & Triangles; Position",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.CC.3",
-    "name": "Numbers 4 & 5",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.G.3",
-    "name": "Shapes with 4 Sides; Day & Night",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.CC.4",
-    "name": "Numbers 0 to 5",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.MD.1",
-    "name": "Mass & Capacity",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.CC.5",
-    "name": "Numbers 6, 7 & 8; Doubles",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.MD.2",
-    "name": "Length, Height & Time",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.CC.6",
-    "name": "Numbers 9 & 10; Bonds to 10",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.G.4",
-    "name": "3-D Shapes & Patterns",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.CC.7",
-    "name": "Numbers Beyond 10 (to 20 & Beyond)",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.OA.1",
-    "name": "Addition & Subtraction",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.G.5",
-    "name": "Compose & Decompose Shapes",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.CC.8",
-    "name": "Sharing & Grouping; Doubles",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "PK.G.6",
-    "name": "Patterns, Position & Maps",
-    "why": "no lessons of its own on the calendar"
-   },
    {
     "unit": "PK.G.7",
     "name": "Consolidation: Patterns & Relationships",

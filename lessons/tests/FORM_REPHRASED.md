@@ -1,0 +1,350 @@
+# Google Form versions of the questions
+
+Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
+
+## Rephrased (95)
+
+| Test | Item | Paper | Form | Form answer |
+|---|---|---|---|---|
+| pk-3-d-shapes-patterns | standard-pre 5 | 1. Show the same pattern. 2. Show the next 2. | 1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number. | 2 |
+| pk-3-d-shapes-patterns | standard-post 6 | Circle the pattern. | Circle the pattern. Which one? Type top or bottom. | top |
+| pk-3-d-shapes-patterns | priority-pre 6 | 1. Show the same pattern. 2. Show the next 2. | 1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number. | 2 |
+| pk-3-d-shapes-patterns | essential-pre 3 | 1. Show the same pattern. 2. Show the next 2. | 1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number. | 2 |
+| pk-addition-subtraction | standard-post 5 | Draw an X on 1 apple. Circle how many are left. | Draw an X on 1 apple. Circle how many are left. Which one? Type left, middle or right. | left |
+| pk-addition-subtraction | priority-post 5 | Draw an X on 1 apple. Circle how many are left. | Draw an X on 1 apple. Circle how many are left. Which one? Type left, middle or right. | left |
+| pk-circles-triangles-position | standard-post 2 | Color the circles. | Color the circles. How many do you color? Type the number. | 3 |
+| pk-circles-triangles-position | standard-post 4 | Color all the triangles. | Color all the triangles. How many do you color? Type the number. | 3 |
+| pk-circles-triangles-position | standard-post 6 | Circle the cat on the table. | Circle the cat on the table. Which one? Type top or bottom. | bottom |
+| pk-circles-triangles-position | priority-pre 6 | Circle the cat on the table. | Circle the cat on the table. Which one? Type top or bottom. | bottom |
+| pk-circles-triangles-position | priority-post 2 | Color the circles. | Color the circles. How many do you color? Type the number. | 3 |
+| pk-circles-triangles-position | priority-post 6 | Draw a ball on the table. | Draw a ball on the table. Which one? Type top or bottom. | top |
+| pk-circles-triangles-position | essential-pre 4 | Circle the cat on the table. | Circle the cat on the table. Which one? Type top or bottom. | bottom |
+| pk-circles-triangles-position | essential-post 2 | Color the circles. | Color the circles. How many do you color? Type the number. | 3 |
+| pk-circles-triangles-position | essential-post 4 | Draw a ball on the table. | Draw a ball on the table. Which one? Type top or bottom. | top |
+| pk-compare-size-mass-capacity-patterns | standard-pre 1 | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right. | left |
+| pk-compare-size-mass-capacity-patterns | standard-post 6 | Color a pattern. Use 2 colors. | Color a pattern. Use 2 colors. How many do you color? Type the number. | 2 |
+| pk-compare-size-mass-capacity-patterns | priority-pre 1 | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right. | left |
+| pk-compare-size-mass-capacity-patterns | essential-pre 1 | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right. | left |
+| pk-compose-decompose-shapes | standard-pre 5 | Show the triangle with shapes. Count the pieces. | Show the triangle with shapes. Count the pieces. How many do you show? Type the number. | 2 |
+| pk-compose-decompose-shapes | standard-post 6 | Circle the copy that is the same. | Circle the copy that is the same. Which one? Type left, middle or right. | right |
+| pk-compose-decompose-shapes | priority-pre 5 | Show the triangle with shapes. Count the pieces. | Show the triangle with shapes. Count the pieces. How many do you show? Type the number. | 2 |
+| pk-compose-decompose-shapes | essential-pre 1 | Show the triangle with shapes. Count the pieces. | Show the triangle with shapes. Count the pieces. How many do you show? Type the number. | 2 |
+| pk-length-height-time | standard-pre 5 | Circle the timer that has finished. | Circle the timer that has finished. Which one? Type left, middle or right. | right |
+| pk-mass-capacity | standard-post 3 | Circle the full cup. | Circle the full cup. Which one? Type left, middle or right. | middle |
+| pk-mass-capacity | standard-post 6 | Color the water. Fill the glass to the top. | Color the water. Fill the glass to the top. Which one? Type left, middle or right. | right |
+| pk-mass-capacity | priority-pre 4 | Color the water. Fill the glass to the top. | Color the water. Fill the glass to the top. Which one? Type left, middle or right. | right |
+| pk-mass-capacity | priority-post 4 | Draw stones. Fill the jug to the top. | Draw stones. Fill the jug to the top. Which one? Type top or bottom. | top |
+| pk-mass-capacity | essential-pre 4 | Color the water. Fill the glass to the top. | Color the water. Fill the glass to the top. Which one? Type left, middle or right. | right |
+| pk-mass-capacity | essential-post 4 | Draw stones. Fill the jug to the top. | Draw stones. Fill the jug to the top. Which one? Type top or bottom. | top |
+| pk-match-sort-compare | standard-pre 3 | Circle the lunch box that is a set. | Circle the lunch box that is a set. Which one? Type first, second or third. | second |
+| pk-match-sort-compare | standard-pre 6 | Circle the set with fewer. | Circle the set with fewer. How many do you circle? Type the number. | 1 |
+| pk-match-sort-compare | standard-post 4 | Circle all the big buttons. | Circle all the big buttons. How many do you circle? Type the number. | 3 |
+| pk-match-sort-compare | priority-pre 3 | Circle the lunch box that is a set. | Circle the lunch box that is a set. Which one? Type first, second or third. | second |
+| pk-match-sort-compare | priority-pre 6 | Circle the set with fewer. | Circle the set with fewer. How many do you circle? Type the number. | 1 |
+| pk-match-sort-compare | priority-post 4 | Circle all the big buttons. | Circle all the big buttons. How many do you circle? Type the number. | 3 |
+| pk-match-sort-compare | essential-pre 4 | Circle all the acorns. | Circle all the acorns. How many do you circle? Type the number. | 3 |
+| pk-match-sort-compare | essential-pre 5 | Circle the set with fewer. | Circle the set with fewer. How many do you circle? Type the number. | 1 |
+| pk-match-sort-compare | essential-post 3 | Circle all the star buttons. | Circle all the star buttons. How many do you circle? Type the number. | 3 |
+| pk-match-sort-compare | essential-post 5 | Circle the set with fewer. | Circle the set with fewer. How many do you circle? Type the number. | 1 |
+| pk-numbers-0-to-5 | standard-post 6 | Circle how many altogether. | Circle how many altogether. How many do you circle? Type the number. | 3 |
+| pk-numbers-0-to-5 | priority-post 6 | Circle how many altogether. | Circle how many altogether. How many do you circle? Type the number. | 3 |
+| pk-numbers-0-to-5 | essential-post 6 | Circle how many altogether. | Circle how many altogether. How many do you circle? Type the number. | 3 |
+| pk-numbers-1-2-3 | standard-post 2 | Circle the plates with 2 dots. | Circle the plates with 2 dots. Which one? Type first, second or third. | first |
+| pk-numbers-1-2-3 | priority-post 2 | Circle the plates with 2 dots. | Circle the plates with 2 dots. Which one? Type first, second or third. | first |
+| pk-numbers-1-2-3 | essential-post 2 | Circle the plates with 2 dots. | Circle the plates with 2 dots. Which one? Type first, second or third. | first |
+| pk-numbers-4-5 | standard-post 4 | Draw 5 candles on the cake. | Draw 5 candles on the cake. How many do you draw? Type the number. | 5 |
+| pk-numbers-4-5 | priority-post 4 | Draw 5 candles on the cake. | Draw 5 candles on the cake. How many do you draw? Type the number. | 5 |
+| pk-numbers-4-5 | essential-post 4 | Draw 5 candles on the cake. | Draw 5 candles on the cake. How many do you draw? Type the number. | 5 |
+| pk-numbers-6-7-8-doubles | standard-pre 2 | 1. Build 7 on the ten frame. 2. Find how many in the top row. | 1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom. | top |
+| pk-numbers-6-7-8-doubles | standard-pre 3 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number. | 6 |
+| pk-numbers-6-7-8-doubles | standard-post 4 | Circle the double. | Circle the double. Which one? Type top or bottom. | top |
+| pk-numbers-6-7-8-doubles | priority-pre 2 | 1. Build 7 on the ten frame. 2. Find how many in the top row. | 1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom. | top |
+| pk-numbers-6-7-8-doubles | priority-pre 3 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number. | 6 |
+| pk-numbers-6-7-8-doubles | priority-post 4 | Circle the double. | Circle the double. Which one? Type top or bottom. | top |
+| pk-numbers-6-7-8-doubles | essential-pre 2 | 1. Build 7 on the ten frame. 2. Find how many in the top row. | 1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom. | top |
+| pk-numbers-6-7-8-doubles | essential-pre 4 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number. | 6 |
+| pk-numbers-6-7-8-doubles | essential-post 5 | Circle the double. | Circle the double. Which one? Type top or bottom. | top |
+| pk-numbers-9-10-bonds-to-10 | standard-pre 4 | Draw 9 counters on the ten frame. | Draw 9 counters on the ten frame. How many do you draw? Type the number. | 9 |
+| pk-numbers-9-10-bonds-to-10 | standard-pre 5 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number. | 10 |
+| pk-numbers-9-10-bonds-to-10 | standard-post 2 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
+| pk-numbers-9-10-bonds-to-10 | standard-post 4 | Circle the bead string that shows 9. | Circle the bead string that shows 9. Which one? Type top or bottom. | bottom |
+| pk-numbers-9-10-bonds-to-10 | standard-post 5 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
+| pk-numbers-9-10-bonds-to-10 | priority-pre 4 | Draw 9 counters on the ten frame. | Draw 9 counters on the ten frame. How many do you draw? Type the number. | 9 |
+| pk-numbers-9-10-bonds-to-10 | priority-pre 5 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number. | 10 |
+| pk-numbers-9-10-bonds-to-10 | priority-post 2 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
+| pk-numbers-9-10-bonds-to-10 | priority-post 4 | Circle the bead string that shows 9. | Circle the bead string that shows 9. Which one? Type top or bottom. | bottom |
+| pk-numbers-9-10-bonds-to-10 | priority-post 5 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
+| pk-numbers-9-10-bonds-to-10 | essential-pre 4 | Draw 9 counters on the ten frame. | Draw 9 counters on the ten frame. How many do you draw? Type the number. | 9 |
+| pk-numbers-9-10-bonds-to-10 | essential-pre 6 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number. | 10 |
+| pk-numbers-9-10-bonds-to-10 | essential-post 2 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
+| pk-numbers-9-10-bonds-to-10 | essential-post 4 | Circle the bead string that shows 9. | Circle the bead string that shows 9. Which one? Type top or bottom. | bottom |
+| pk-numbers-9-10-bonds-to-10 | essential-post 6 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
+| pk-numbers-beyond-10-to-20-beyond | standard-post 2 | Circle the number that comes after 11. | Circle the number that comes after 11. How many do you circle? Type the number. | 12 |
+| pk-numbers-beyond-10-to-20-beyond | standard-post 6 | Circle the number that comes after 39. | Circle the number that comes after 39. How many do you circle? Type the number. | 40 |
+| pk-numbers-beyond-10-to-20-beyond | priority-post 2 | Circle the number that comes after 11. | Circle the number that comes after 11. How many do you circle? Type the number. | 12 |
+| pk-numbers-beyond-10-to-20-beyond | priority-post 6 | Circle the number that comes after 39. | Circle the number that comes after 39. How many do you circle? Type the number. | 40 |
+| pk-numbers-beyond-10-to-20-beyond | essential-post 2 | Circle the number that comes after 11. | Circle the number that comes after 11. How many do you circle? Type the number. | 12 |
+| pk-numbers-beyond-10-to-20-beyond | essential-post 6 | Circle the number that comes after 39. | Circle the number that comes after 39. How many do you circle? Type the number. | 40 |
+| pk-patterns-position-maps | standard-pre 3 | Circle the dog under the bench. | Circle the dog under the bench. Which one? Type left, middle or right. | right |
+| pk-patterns-position-maps | priority-pre 3 | Circle the copy that is the same. | Circle the copy that is the same. Which one? Type left, middle or right. | right |
+| pk-patterns-position-maps | priority-pre 4 | Circle the dog under the bench. | Circle the dog under the bench. Which one? Type left, middle or right. | right |
+| pk-patterns-position-maps | priority-post 3 | Color the tower the same. | Color the tower the same. Which one? Type top or bottom. | bottom |
+| pk-patterns-position-maps | essential-pre 3 | Circle the dog under the bench. | Circle the dog under the bench. Which one? Type left, middle or right. | right |
+| pk-shapes-with-4-sides-day-night | standard-pre 3 | Circle the shapes with 4 sides. | Circle the shapes with 4 sides. How many do you circle? Type the number. | 4 |
+| pk-shapes-with-4-sides-day-night | standard-pre 6 | Circle what we do at night. | Circle what we do at night. Which one? Type first, second or third. | first |
+| pk-shapes-with-4-sides-day-night | priority-pre 3 | Circle the shapes with 4 sides. | Circle the shapes with 4 sides. How many do you circle? Type the number. | 4 |
+| pk-shapes-with-4-sides-day-night | priority-pre 5 | Circle what we do at night. | Circle what we do at night. Which one? Type first, second or third. | first |
+| pk-shapes-with-4-sides-day-night | essential-pre 1 | Circle the shapes with 4 sides. | Circle the shapes with 4 sides. How many do you circle? Type the number. | 4 |
+| pk-shapes-with-4-sides-day-night | essential-pre 3 | Circle what we do at night. | Circle what we do at night. Which one? Type first, second or third. | first |
+| pk-sharing-grouping-doubles | standard-pre 3 | Draw 2 sheep in each field. Count the fields you use. | Draw 2 sheep in each field. Count the fields you use. How many do you draw? Type the number. | 3 |
+| pk-sharing-grouping-doubles | standard-pre 5 | Draw the 4 counters on the 2 plates. | Draw the 4 counters on the 2 plates. How many do you draw? Type the number. | 2 |
+| pk-sharing-grouping-doubles | priority-pre 5 | Draw 2 sheep in each field. Count the fields you use. | Draw 2 sheep in each field. Count the fields you use. How many do you draw? Type the number. | 3 |
+| pk-sharing-grouping-doubles | priority-post 2 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
+| pk-sharing-grouping-doubles | essential-post 3 | 1. Circle groups of 3. 2. Color the one left over. | 1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right. | left |
+
+## Paper only: the teacher marks the paper copy and enters right / wrong (242)
+
+| Test | Item | Paper | Answer |
+|---|---|---|---|
+| pk-3-d-shapes-patterns | standard-pre 1 | Circle the cylinder. | the cylinder |
+| pk-3-d-shapes-patterns | standard-pre 2 | Circle the shape of a cube face. | the square |
+| pk-3-d-shapes-patterns | standard-pre 3 | Circle the shape that will roll down the ramp. | the cylinder |
+| pk-3-d-shapes-patterns | standard-pre 4 | 1. Show the same pattern. 2. Show the part that repeats. | clap, clap, stamp; the part that repeats is clap, clap, stamp |
+| pk-3-d-shapes-patterns | standard-pre 6 | Circle the pattern. Say: “This is a ___ pattern.” | the star, moon fabric |
+| pk-3-d-shapes-patterns | standard-post 1 | Circle the cube. | the cube |
+| pk-3-d-shapes-patterns | standard-post 2 | Match each shape to its print. | cube to square, cylinder to circle, cuboid to rectangle |
+| pk-3-d-shapes-patterns | standard-post 3 | Circle the best shape for a ball game. | the sphere |
+| pk-3-d-shapes-patterns | standard-post 4 | Circle the part that repeats. | duck, duck, fish |
+| pk-3-d-shapes-patterns | standard-post 5 | Color the next bead. | blue |
+| pk-3-d-shapes-patterns | priority-pre 1 | Circle the cylinder. | the cylinder |
+| pk-3-d-shapes-patterns | priority-pre 2 | Circle the cube. | the cube |
+| pk-3-d-shapes-patterns | priority-pre 3 | Circle the shape of a cube face. | the square |
+| pk-3-d-shapes-patterns | priority-pre 4 | Match each shape to its print. | cube to square, cylinder to circle, cuboid to rectangle |
+| pk-3-d-shapes-patterns | priority-post 1 | Circle the shapes that roll. | the sphere and the cylinder |
+| pk-3-d-shapes-patterns | priority-post 3 | Circle the shape of a cube face. | the square |
+| pk-3-d-shapes-patterns | priority-post 4 | Match each shape to its print. | cube to square, cylinder to circle, cuboid to rectangle |
+| pk-3-d-shapes-patterns | priority-post 5 | Circle the things that are spheres. | the ball and the orange |
+| pk-3-d-shapes-patterns | priority-post 6 | Color the next bead. | blue |
+| pk-3-d-shapes-patterns | essential-pre 1 | Circle the cylinder. | the cylinder |
+| pk-3-d-shapes-patterns | essential-pre 2 | Circle the cube. | the cube |
+| pk-3-d-shapes-patterns | essential-pre 4 | Color the next bead. | blue |
+| pk-3-d-shapes-patterns | essential-post 1 | Circle the shapes that roll. | the sphere and the cylinder |
+| pk-3-d-shapes-patterns | essential-post 3 | Color the cubes under it. Show the same pattern. | red, yellow, yellow, red, yellow, yellow |
+| pk-3-d-shapes-patterns | essential-post 4 | Draw the next 2. | banana, banana |
+| pk-circles-triangles-position | standard-pre 2 | Circle the triangles. | the 1st and 3rd shapes |
+| pk-circles-triangles-position | standard-pre 4 | Circle the shape that is different. | the circle |
+| pk-circles-triangles-position | standard-post 3 | Match the same shapes. | circle to circle, triangle to triangle |
+| pk-circles-triangles-position | standard-post 5 | Circle the things that are circles. | the wheel and the button |
+| pk-circles-triangles-position | priority-pre 2 | Circle the triangles. | the 1st and 3rd shapes |
+| pk-circles-triangles-position | priority-pre 4 | Circle the things that are circles. | the wheel and the button |
+| pk-circles-triangles-position | priority-post 4 | Match each one to its shape. | orange to the circle, tent to the triangle |
+| pk-circles-triangles-position | priority-post 5 | Color the duck under the chair. | the duck under the chair |
+| pk-circles-triangles-position | essential-pre 2 | Circle the triangles. | the 1st and 3rd shapes |
+| pk-circles-triangles-position | essential-post 3 | Color the duck under the chair. | the duck under the chair |
+| pk-compare-size-mass-capacity-patterns | standard-pre 3 | Show the cup that holds more. Say: “The ___ holds more.” | the big cup. “The big cup holds more.” |
+| pk-compare-size-mass-capacity-patterns | standard-pre 4 | Show a pattern. Say: “This is a ___ pattern.” | any shirt named: stripy, spotty or flower pattern |
+| pk-compare-size-mass-capacity-patterns | standard-pre 6 | Color a pattern. Use these 2 colors. | any AB pattern: red, yellow, red, yellow ... “I have used red and yellow to make my pattern.” |
+| pk-compare-size-mass-capacity-patterns | standard-post 1 | Circle the big ball. | the big ball |
+| pk-compare-size-mass-capacity-patterns | standard-post 2 | Circle the heavier one. | the melon |
+| pk-compare-size-mass-capacity-patterns | standard-post 3 | Circle the one that holds more. | the bucket |
+| pk-compare-size-mass-capacity-patterns | standard-post 4 | Circle the spotty T-shirt. | the spotty T-shirt |
+| pk-compare-size-mass-capacity-patterns | standard-post 5 | Color the next cube. | red |
+| pk-compare-size-mass-capacity-patterns | priority-pre 2 | Circle the big ball. | the big ball |
+| pk-compare-size-mass-capacity-patterns | priority-pre 4 | Circle the heavier one. | the melon |
+| pk-compare-size-mass-capacity-patterns | priority-pre 5 | Show a pattern. Say: “This is a ___ pattern.” | any shirt named: stripy, spotty or flower pattern |
+| pk-compare-size-mass-capacity-patterns | priority-post 1 | Circle the small camel. | the small camel |
+| pk-compare-size-mass-capacity-patterns | priority-post 2 | Match each bear to its cup. Draw a line. | the big bear to the big cup; the small bear to the small cup |
+| pk-compare-size-mass-capacity-patterns | priority-post 3 | Circle the lighter one. | the feather |
+| pk-compare-size-mass-capacity-patterns | priority-post 4 | Circle the heavier one. | the key |
+| pk-compare-size-mass-capacity-patterns | priority-post 5 | Circle the spotty T-shirt. | the spotty T-shirt |
+| pk-compare-size-mass-capacity-patterns | priority-post 6 | Color the next cube. | red |
+| pk-compare-size-mass-capacity-patterns | essential-pre 2 | Circle the big ball. | the big ball |
+| pk-compare-size-mass-capacity-patterns | essential-pre 3 | Show a pattern. Say: “This is a ___ pattern.” | any shirt named: stripy, spotty or flower pattern |
+| pk-compare-size-mass-capacity-patterns | essential-pre 4 | Circle the spotty T-shirt. | the spotty T-shirt |
+| pk-compare-size-mass-capacity-patterns | essential-pre 6 | Color the next cube. | red |
+| pk-compare-size-mass-capacity-patterns | essential-post 1 | Circle the small camel. | the small camel |
+| pk-compare-size-mass-capacity-patterns | essential-post 2 | Match each bear to its cup. Draw a line. | the big bear to the big cup; the small bear to the small cup |
+| pk-compare-size-mass-capacity-patterns | essential-post 3 | Match the same patterns. Draw a line. | stripy to stripy, spotty to spotty, star to star |
+| pk-compare-size-mass-capacity-patterns | essential-post 4 | Circle the check pattern. | the check pattern |
+| pk-compare-size-mass-capacity-patterns | essential-post 5 | Circle what comes next. | the car |
+| pk-compare-size-mass-capacity-patterns | essential-post 6 | Color to copy the pattern. | red, yellow, red, yellow |
+| pk-compose-decompose-shapes | standard-pre 1 | Circle the shape of a cube face. | the square |
+| pk-compose-decompose-shapes | standard-pre 3 | Circle the shape that fits the door. | the rectangle |
+| pk-compose-decompose-shapes | standard-pre 4 | Circle the shape next to the circle. | the orange square |
+| pk-compose-decompose-shapes | standard-post 1 | Match each shape to its print. | cube to square, cylinder to circle, cuboid to rectangle |
+| pk-compose-decompose-shapes | standard-post 2 | Circle the shape that does not belong. | the blue circle |
+| pk-compose-decompose-shapes | standard-post 3 | Circle the shape that fits the space. | the triangle |
+| pk-compose-decompose-shapes | standard-post 4 | Circle the shape between the 2 circles. | the orange square |
+| pk-compose-decompose-shapes | priority-pre 1 | Circle the shape of a cube face. | the square |
+| pk-compose-decompose-shapes | priority-pre 3 | Circle the shape that fits the door. | the rectangle |
+| pk-compose-decompose-shapes | priority-pre 4 | Circle the shape that fits the space. | the triangle; the child turns it to fit and says “I turned it.” |
+| pk-compose-decompose-shapes | priority-post 1 | Match each shape to its print. | cube to square, cylinder to circle, cuboid to rectangle |
+| pk-compose-decompose-shapes | priority-post 2 | Circle the shape that does not belong. | the blue circle |
+| pk-compose-decompose-shapes | priority-post 3 | Circle the shape that fits the space. | the triangle |
+| pk-compose-decompose-shapes | priority-post 4 | Circle the shape that fits the space. | the triangle |
+| pk-compose-decompose-shapes | essential-post 2 | Circle the 2 shapes that make the triangle. | the red shape and the green triangle |
+| pk-compose-decompose-shapes | essential-post 4 | Circle the shape the 2 triangles make. | the big triangle |
+| pk-length-height-time | standard-pre 3 | 1. Show the tall tower. 2. Show the short tower. | tall: green tower; short: yellow tower. “The green tower is tall.” Then builds a tower taller than the teacher's |
+| pk-length-height-time | standard-pre 4 | Circle the taller one. | the tree |
+| pk-length-height-time | standard-pre 6 | Circle what comes first. | the bread |
+| pk-length-height-time | standard-post 1 | Circle the long one. | the snake |
+| pk-length-height-time | standard-post 2 | Circle the longer worm. | the pink worm |
+| pk-length-height-time | standard-post 3 | Circle the tall tree. | the big tree |
+| pk-length-height-time | standard-post 4 | Circle the shorter tower. | the blue tower |
+| pk-length-height-time | standard-post 6 | Circle what happens next. | the flower |
+| pk-length-height-time | priority-pre 2 | Circle the longer worm. | the pink worm |
+| pk-length-height-time | priority-pre 3 | Circle the taller one. | the tree |
+| pk-length-height-time | priority-pre 4 | Circle the shorter tower. | the blue tower |
+| pk-length-height-time | priority-pre 5 | Circle what comes first. | the bread |
+| pk-length-height-time | priority-pre 6 | Circle what happens next. | the flower |
+| pk-length-height-time | priority-post 1 | Circle the shorter pencil. | the purple pencil |
+| pk-length-height-time | priority-post 2 | Circle the 2 ribbons that are the same length. | the red ribbon and the green ribbon |
+| pk-length-height-time | priority-post 3 | Circle the tallest flower. | the yellow flower |
+| pk-length-height-time | essential-pre 2 | Circle the longer worm. | the pink worm |
+| pk-length-height-time | essential-pre 3 | Circle the taller one. | the tree |
+| pk-length-height-time | essential-pre 4 | Circle the shorter tower. | the blue tower |
+| pk-length-height-time | essential-post 1 | Circle the shorter pencil. | the purple pencil |
+| pk-length-height-time | essential-post 2 | Circle the 2 ribbons that are the same length. | the red ribbon and the green ribbon |
+| pk-length-height-time | essential-post 3 | Circle the tallest flower. | the yellow flower |
+| pk-mass-capacity | standard-pre 2 | Circle the heavier one. | the melon |
+| pk-mass-capacity | standard-pre 3 | Show the cup that holds more. Say: “The ___ holds more.” | the big cup. “The big cup holds more.” |
+| pk-mass-capacity | standard-pre 4 | Circle the one that holds more. | the bucket |
+| pk-mass-capacity | standard-pre 6 | 1. Fill the cup with stones. Count. 2. Circle the one that holds more. | The cup holds about 3 or 4 stones |
+| pk-mass-capacity | standard-post 1 | Circle the lighter one. | the feather |
+| pk-mass-capacity | standard-post 2 | Circle the heavier one. | the key |
+| pk-mass-capacity | standard-post 4 | Match each toy to a box it fits in. Draw a line. | the big teddy to the big box; the small ball to the small box |
+| pk-mass-capacity | priority-pre 2 | Circle the heavier one. | the melon |
+| pk-mass-capacity | priority-pre 3 | 1. Fill the cup with stones. Count. 2. Circle the one that holds more. | The cup holds about 3 or 4 stones |
+| pk-mass-capacity | priority-post 1 | Circle the lighter one. | the feather |
+| pk-mass-capacity | priority-post 2 | Circle the heavier one. | the key |
+| pk-mass-capacity | essential-pre 2 | Circle the heavier one. | the melon |
+| pk-mass-capacity | essential-pre 3 | 1. Fill the cup with stones. Count. 2. Circle the one that holds more. | The cup holds about 3 or 4 stones |
+| pk-mass-capacity | essential-post 1 | Circle the lighter one. | the feather |
+| pk-mass-capacity | essential-post 2 | Circle the heavier one. | the key |
+| pk-match-sort-compare | standard-pre 4 | Sort the buttons. Say: “I sorted by ___.” | any one way |
+| pk-match-sort-compare | standard-post 1 | Circle the match. | the duck |
+| pk-match-sort-compare | standard-post 2 | Circle the card that matches. | the mug card |
+| pk-match-sort-compare | standard-post 3 | Draw the missing apple. | an apple drawn in the empty space |
+| pk-match-sort-compare | standard-post 5 | Circle the odd one out. | the ball |
+| pk-match-sort-compare | standard-post 6 | Match each mug to a spoon. Circle the set with more. | lines from 2 spoons to 2 mugs; 2 mugs have no spoon; circle the mugs |
+| pk-match-sort-compare | priority-pre 4 | Sort the buttons. Say: “I sorted by ___.” | any one way |
+| pk-match-sort-compare | priority-post 1 | Circle the match. | the duck |
+| pk-match-sort-compare | priority-post 2 | Circle the card that matches. | the mug card |
+| pk-match-sort-compare | priority-post 3 | Draw the missing apple. | an apple drawn in the empty space |
+| pk-match-sort-compare | priority-post 5 | Circle the odd one out. | the ball |
+| pk-match-sort-compare | priority-post 6 | Match each mug to a spoon. Circle the set with more. | lines from 2 spoons to 2 mugs; 2 mugs have no spoon; circle the mugs |
+| pk-match-sort-compare | essential-pre 2 | Circle the match. | the duck |
+| pk-match-sort-compare | essential-pre 3 | Sort. Say: “These are ___. These are not ___.” | cars and not cars |
+| pk-match-sort-compare | essential-pre 6 | Match each mug to a spoon. Circle the set with more. | lines from 2 spoons to 2 mugs; 2 mugs have no spoon; circle the mugs |
+| pk-match-sort-compare | essential-post 1 | Match. Draw a line. | ball to ball, cat to cat, apple to apple |
+| pk-match-sort-compare | essential-post 2 | Circle the match. | the red apple |
+| pk-match-sort-compare | essential-post 4 | Match each one to its hoop. Draw a line. | leaves to the leaf hoop, stones to the stone hoop |
+| pk-match-sort-compare | essential-post 6 | Match each mug to a spoon. Circle the set with more. | lines from 2 spoons to 2 mugs; 2 mugs have no spoon; circle the mugs |
+| pk-numbers-0-to-5 | standard-pre 2 | Circle the picture that shows zero. | the empty plate; the child says “There are zero dates.” |
+| pk-numbers-0-to-5 | standard-pre 3 | Circle the card that shows zero. | the empty card; on each card: 4, 0, 2 |
+| pk-numbers-0-to-5 | standard-pre 5 | Color 1 red. Color 3 yellow. | 1 red and 3 yellow; the whole is 4 |
+| pk-numbers-0-to-5 | standard-pre 6 | Show what you see. | “I see 1 and 4 |
+| pk-numbers-0-to-5 | standard-post 2 | Circle the bowl with zero fish. | the empty bowl |
+| pk-numbers-0-to-5 | standard-post 4 | Match the same number. | the five frame of 2 to 2; 5 fingers to 5 |
+| pk-numbers-0-to-5 | standard-post 5 | Color 1 red. Color 2 yellow. | 1 red and 2 yellow; the whole is 3 |
+| pk-numbers-0-to-5 | priority-pre 2 | Circle the picture that shows zero. | the empty plate; the child says “There are zero dates.” |
+| pk-numbers-0-to-5 | priority-pre 3 | Circle the card that shows zero. | the empty card; on each card: 4, 0, 2 |
+| pk-numbers-0-to-5 | priority-pre 5 | Color 1 red. Color 3 yellow. | 1 red and 3 yellow; the whole is 4 |
+| pk-numbers-0-to-5 | priority-pre 6 | Show what you see. | “I see 1 and 4 |
+| pk-numbers-0-to-5 | priority-post 2 | Circle the bowl with zero fish. | the empty bowl |
+| pk-numbers-0-to-5 | priority-post 4 | Match the same number. | the five frame of 2 to 2; 5 fingers to 5 |
+| pk-numbers-0-to-5 | priority-post 5 | Color 1 red. Color 2 yellow. | 1 red and 2 yellow; the whole is 3 |
+| pk-numbers-0-to-5 | essential-pre 2 | Circle the picture that shows zero. | the empty plate; the child says “There are zero dates.” |
+| pk-numbers-0-to-5 | essential-pre 3 | Circle the card that shows zero. | the empty card; on each card: 4, 0, 2 |
+| pk-numbers-0-to-5 | essential-pre 5 | Color 1 red. Color 3 yellow. | 1 red and 3 yellow; the whole is 4 |
+| pk-numbers-0-to-5 | essential-pre 6 | Show what you see. | “I see 1 and 4 |
+| pk-numbers-0-to-5 | essential-post 2 | Circle the bowl with zero fish. | the empty bowl |
+| pk-numbers-0-to-5 | essential-post 4 | Match the same number. | the five frame of 2 to 2; 5 fingers to 5 |
+| pk-numbers-0-to-5 | essential-post 5 | Color 1 red. Color 2 yellow. | 1 red and 2 yellow; the whole is 3 |
+| pk-numbers-1-2-3 | standard-pre 1 | Circle the cards that show 2. | the 2 stars and the hand with 2 fingers. “There are 2 stars.” |
+| pk-numbers-1-2-3 | standard-pre 3 | Put 3 counters on the five frame. | 3 counters; touch-counts: “There are 3 altogether.” |
+| pk-numbers-1-2-3 | standard-pre 6 | Put 3 cubes in the 2 hoops. | any split, e.g. “3 is made up of 1 and 2.” |
+| pk-numbers-1-2-3 | standard-post 1 | Circle the cards that show 3. | the 3 apples and the 3 ducks |
+| pk-numbers-1-2-3 | standard-post 6 | Draw 3 sheep in the 2 fields. | any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3 |
+| pk-numbers-1-2-3 | priority-pre 1 | Circle the cards that show 2. | the 2 stars and the hand with 2 fingers. “There are 2 stars.” |
+| pk-numbers-1-2-3 | priority-pre 3 | Put 3 counters on the five frame. | 3 counters; touch-counts: “There are 3 altogether.” |
+| pk-numbers-1-2-3 | priority-pre 6 | Put 3 cubes in the 2 hoops. | any split, e.g. “3 is made up of 1 and 2.” |
+| pk-numbers-1-2-3 | priority-post 1 | Circle the cards that show 3. | the 3 apples and the 3 ducks |
+| pk-numbers-1-2-3 | priority-post 6 | Draw 3 sheep in the 2 fields. | any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3 |
+| pk-numbers-1-2-3 | essential-pre 1 | Circle the cards that show 2. | the 2 stars and the hand with 2 fingers. “There are 2 stars.” |
+| pk-numbers-1-2-3 | essential-pre 3 | Put 3 counters on the five frame. | 3 counters; touch-counts: “There are 3 altogether.” |
+| pk-numbers-1-2-3 | essential-pre 6 | Put 3 cubes in the 2 hoops. | any split, e.g. “3 is made up of 1 and 2.” |
+| pk-numbers-1-2-3 | essential-post 1 | Circle the cards that show 3. | the 3 apples and the 3 ducks |
+| pk-numbers-1-2-3 | essential-post 6 | Draw 3 sheep in the 2 fields. | any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3 |
+| pk-numbers-4-5 | standard-pre 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 4 to 4 fingers |
+| pk-numbers-4-5 | standard-post 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 2 to 2 fingers |
+| pk-numbers-4-5 | priority-pre 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 4 to 4 fingers |
+| pk-numbers-4-5 | priority-post 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 2 to 2 fingers |
+| pk-numbers-4-5 | essential-pre 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 4 to 4 fingers |
+| pk-numbers-4-5 | essential-post 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 2 to 2 fingers |
+| pk-numbers-6-7-8-doubles | standard-post 3 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
+| pk-numbers-6-7-8-doubles | priority-post 3 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
+| pk-numbers-6-7-8-doubles | essential-post 4 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
+| pk-numbers-9-10-bonds-to-10 | standard-pre 3 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | standard-post 3 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | priority-pre 3 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | priority-post 3 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | essential-pre 3 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | essential-post 3 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | essential-post 5 | Circle 2 plates that make 5. | 3 and 2 |
+| pk-numbers-beyond-10-to-20-beyond | standard-pre 1 | Build 13. Say: “13 has 10 and ___.” | 10 and 3: “13 has 10 and 3.” |
+| pk-numbers-beyond-10-to-20-beyond | standard-pre 3 | Color 16 cubes. Say: “16 has 10 and ___.” | 10 cubes and 6 more: “16 has 10 and 6.” |
+| pk-numbers-beyond-10-to-20-beyond | priority-pre 1 | Build 13. Say: “13 has 10 and ___.” | 10 and 3: “13 has 10 and 3.” |
+| pk-numbers-beyond-10-to-20-beyond | priority-pre 3 | Color 16 cubes. Say: “16 has 10 and ___.” | 10 cubes and 6 more: “16 has 10 and 6.” |
+| pk-numbers-beyond-10-to-20-beyond | essential-pre 1 | Build 13. Say: “13 has 10 and ___.” | 10 and 3: “13 has 10 and 3.” |
+| pk-numbers-beyond-10-to-20-beyond | essential-pre 3 | Color 16 cubes. Say: “16 has 10 and ___.” | 10 cubes and 6 more: “16 has 10 and 6.” |
+| pk-patterns-position-maps | standard-pre 1 | Show the repeat. Say: “The repeat is ___.” | red, blue, blue |
+| pk-patterns-position-maps | standard-pre 2 | Draw the same pattern. | shell, stone, shell, stone |
+| pk-patterns-position-maps | standard-post 1 | Circle the repeat. | the stone, shell card |
+| pk-patterns-position-maps | standard-post 2 | Color the jewels. Show the same pattern. | purple, red, green |
+| pk-patterns-position-maps | standard-post 3 | Circle the fruit under the bananas. | the strawberries |
+| pk-patterns-position-maps | standard-post 4 | Circle the playground. | the playground |
+| pk-patterns-position-maps | standard-post 5 | Circle the tree on the map and the model. | the tree on the map and the tree on the model |
+| pk-patterns-position-maps | standard-post 6 | Draw the way to Grandma's house. | a line traced along the path to Grandma's house |
+| pk-patterns-position-maps | priority-pre 1 | Show the repeat. Say: “The repeat is ___.” | red, blue, blue |
+| pk-patterns-position-maps | priority-pre 2 | Color a necklace with your rule. Say: “My rule is ___.” | any rule repeated |
+| pk-patterns-position-maps | priority-post 1 | Circle the repeat. | the stone, shell card |
+| pk-patterns-position-maps | priority-post 2 | Color the plate: blue, yellow. | blue, yellow, blue, yellow, blue, yellow around the plate |
+| pk-patterns-position-maps | priority-post 4 | Circle the fruit under the bananas. | the strawberries |
+| pk-patterns-position-maps | priority-post 5 | Circle the playground. | the playground |
+| pk-patterns-position-maps | essential-pre 1 | Show the repeat. Say: “The repeat is ___.” | red, blue, blue |
+| pk-patterns-position-maps | essential-pre 2 | Circle the repeat. | the stone, shell card |
+| pk-patterns-position-maps | essential-pre 4 | Circle the fruit under the bananas. | the strawberries |
+| pk-patterns-position-maps | essential-post 1 | Draw a loop around 1 repeat. | a loop around yellow, yellow, green |
+| pk-patterns-position-maps | essential-post 2 | Color the repeat. Then color it again. | green, red, blue; green, red, blue |
+| pk-patterns-position-maps | essential-post 3 | Draw a ball in front of the school. | a ball drawn at the front of the school |
+| pk-shapes-with-4-sides-day-night | standard-pre 2 | Circle the things that are circles. | the wheel and the button |
+| pk-shapes-with-4-sides-day-night | standard-pre 4 | Circle the square. | the square |
+| pk-shapes-with-4-sides-day-night | standard-post 2 | Match each one to its shape. | orange to the circle, tent to the triangle |
+| pk-shapes-with-4-sides-day-night | standard-post 3 | Color the shapes with 4 sides. | the rectangle and the square |
+| pk-shapes-with-4-sides-day-night | standard-post 4 | Circle the rectangle. | the tall rectangle |
+| pk-shapes-with-4-sides-day-night | standard-post 5 | Circle the shape they make. | the square |
+| pk-shapes-with-4-sides-day-night | standard-post 6 | Circle what we do at night. | the pajamas |
+| pk-shapes-with-4-sides-day-night | priority-pre 2 | Circle the things that are circles. | the wheel and the button |
+| pk-shapes-with-4-sides-day-night | priority-pre 4 | Circle the square. | the square |
+| pk-shapes-with-4-sides-day-night | priority-pre 6 | Circle what we do at night. | the pajamas |
+| pk-shapes-with-4-sides-day-night | priority-post 2 | Match each one to its shape. | orange to the circle, tent to the triangle |
+| pk-shapes-with-4-sides-day-night | priority-post 3 | Color the shapes with 4 sides. | the rectangle and the square |
+| pk-shapes-with-4-sides-day-night | priority-post 4 | Circle the rectangle. | the tall rectangle |
+| pk-shapes-with-4-sides-day-night | priority-post 5 | Circle what we do in the day. | the breakfast bowl |
+| pk-shapes-with-4-sides-day-night | priority-post 6 | Match each picture to day or night. | the bed to night |
+| pk-shapes-with-4-sides-day-night | essential-pre 2 | Circle the square. | the square |
+| pk-shapes-with-4-sides-day-night | essential-pre 4 | Circle what we do at night. | the pajamas |
+| pk-shapes-with-4-sides-day-night | essential-post 1 | Color the shapes with 4 sides. | the rectangle and the square |
+| pk-shapes-with-4-sides-day-night | essential-post 2 | Circle the rectangle. | the tall rectangle |
+| pk-shapes-with-4-sides-day-night | essential-post 3 | Circle what we do in the day. | the breakfast bowl |
+| pk-shapes-with-4-sides-day-night | essential-post 4 | Match each picture to day or night. | the bed to night |
+| pk-sharing-grouping-doubles | standard-pre 4 | Draw 2 raisins on each biscuit. | 2 raisins on each of the 3 biscuits |
+| pk-sharing-grouping-doubles | standard-pre 6 | Show double 4. Count it. | 4 and 4 make 8: “Double 4 is 8.” |
+| pk-sharing-grouping-doubles | standard-post 4 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |
+| pk-sharing-grouping-doubles | standard-post 6 | Draw the same spots on the other wing. | 2 spots drawn; double 2 is 4 |
+| pk-sharing-grouping-doubles | priority-pre 6 | Draw 2 raisins on each biscuit. | 2 raisins on each of the 3 biscuits |
+| pk-sharing-grouping-doubles | priority-post 6 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |
+| pk-sharing-grouping-doubles | essential-pre 3 | Draw 2 raisins on each biscuit. | 2 raisins on each of the 3 biscuits |
+| pk-sharing-grouping-doubles | essential-pre 4 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |
+| pk-sharing-grouping-doubles | essential-post 4 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |

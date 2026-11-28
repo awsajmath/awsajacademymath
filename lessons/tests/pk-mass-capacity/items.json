@@ -1,0 +1,1323 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "PK.MD.1",
+ "name": "Mass & Capacity",
+ "grade": "PK",
+ "strand": "Measurement",
+ "slug": "pk-mass-capacity",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W13",
+   "lessons": [
+    {
+     "id": "PK_Compare_mass",
+     "title": "Compare mass",
+     "week": "W03",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Compare_capacity",
+     "title": "Compare capacity",
+     "week": "W03",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Find_a_balance",
+     "title": "Find a balance",
+     "week": "W12",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Explore_capacity",
+     "title": "Explore capacity",
+     "week": "W13",
+     "codes": [
+      "K.MD.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compare_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Find_a_balance as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Compare_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Compare_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Find_a_balance as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Explore_capacity as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-mass-capacity/standard-pre.pdf",
+     "key": "pk-mass-capacity/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_MD_1-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
+       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“The book is heavier than the pencil.”",
+       "accept": [
+        "“The book is heavier than the pencil.”",
+        "“the book is heavier than the pencil.”"
+       ],
+       "paper_answer": "“The book is heavier than the pencil.”",
+       "answer_full": "“The book is heavier than the pencil.”",
+       "points": 1,
+       "help": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "hands"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the melon",
+       "answer_full": "the melon (its side is down)",
+       "points": 1,
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Show the cup that holds more. Say: “The ___ holds more.”",
+       "form_prompt": "Show the cup that holds more. Say: “The ___ holds more.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the big cup. “The big cup holds more.”",
+       "answer_full": "the big cup. “The big cup holds more.”",
+       "points": 1,
+       "help": "Say: \"Show the cup that holds more. Say: “The ___ holds more.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show the cup that holds more. Say: “The ___ holds more.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/pk-compare-capacity/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "cups"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the one that holds more.",
+       "form_prompt": "Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the bucket",
+       "answer_full": "the bucket (right)",
+       "points": 1,
+       "help": "Say: \"Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/pk-compare-capacity/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Count the cubes. Circle the number.",
+       "form_prompt": "Count the cubes. Circle the number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
+       "accept": [
+        "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
+        "3: “the mass of the plum is 3 cubes.” heavier objects need more cubes"
+       ],
+       "paper_answer": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
+       "answer_full": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes.",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Find_a_balance",
+        "title": "Find a balance",
+        "url": "/lessons/pk-find-a-balance/",
+        "week": "W12",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "1. Fill the cup with stones. Count. 2. Circle the one that holds more.",
+       "form_prompt": "1. Fill the cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "The cup holds about 3 or 4 stones",
+       "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+       "points": 1,
+       "help": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-mass-capacity/standard-post.pdf",
+     "key": "pk-mass-capacity/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_MD_1-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the lighter one.",
+       "form_prompt": "Circle the lighter one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the feather",
+       "answer_full": "the feather (its side is up)",
+       "points": 1,
+       "help": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W03",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the key",
+       "answer_full": "the key (its side is down)",
+       "points": 1,
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W03",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the full cup.",
+       "form_prompt": "Circle the full cup. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "middle",
+       "accept": [
+        "middle"
+       ],
+       "paper_answer": "the middle cup",
+       "answer_full": "the middle cup",
+       "points": 1,
+       "help": "Say: \"Circle the full cup.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the full cup.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-3.png",
+       "source_lesson": {
+        "id": "PK_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/pk-compare-capacity/",
+        "week": "W03",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Match each toy to a box it fits in. Draw a line.",
+       "form_prompt": "Match each toy to a box it fits in. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the big teddy to the big box; the small ball to the small box",
+       "answer_full": "the big teddy to the big box; the small ball to the small box",
+       "points": 1,
+       "help": "Say: \"Match each toy to a box it fits in. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each toy to a box it fits in. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-4.png",
+       "source_lesson": {
+        "id": "PK_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/pk-compare-capacity/",
+        "week": "W03",
+        "problem": "You Do 3",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Count the cubes. Circle the number.",
+       "form_prompt": "Count the cubes. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-5.png",
+       "source_lesson": {
+        "id": "PK_Find_a_balance",
+        "title": "Find a balance",
+        "url": "/lessons/pk-find-a-balance/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Color the water. Fill the glass to the top.",
+       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "the glass colored blue right to the top",
+       "answer_full": "the glass colored blue right to the top",
+       "points": 1,
+       "help": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-6.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W13",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W13",
+   "lessons": [
+    {
+     "id": "PK_Compare_mass",
+     "title": "Compare mass",
+     "week": "W03",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Explore_capacity",
+     "title": "Explore capacity",
+     "week": "W13",
+     "codes": [
+      "K.MD.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Explore_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Explore_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Explore_capacity as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-mass-capacity/priority-pre.pdf",
+     "key": "pk-mass-capacity/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "PK_MD_1-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
+       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“The book is heavier than the pencil.”",
+       "accept": [
+        "“The book is heavier than the pencil.”",
+        "“the book is heavier than the pencil.”"
+       ],
+       "paper_answer": "“The book is heavier than the pencil.”",
+       "answer_full": "“The book is heavier than the pencil.”",
+       "points": 1,
+       "help": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "hands"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the melon",
+       "answer_full": "the melon (its side is down)",
+       "points": 1,
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "1. Fill the cup with stones. Count. 2. Circle the one that holds more.",
+       "form_prompt": "1. Fill the cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "The cup holds about 3 or 4 stones",
+       "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+       "points": 1,
+       "help": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Color the water. Fill the glass to the top.",
+       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "the glass colored blue right to the top",
+       "answer_full": "the glass colored blue right to the top",
+       "points": 1,
+       "help": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W13",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-mass-capacity/priority-post.pdf",
+     "key": "pk-mass-capacity/priority-post-key.pdf",
+     "pages": 1,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "PK_MD_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the lighter one.",
+       "form_prompt": "Circle the lighter one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the feather",
+       "answer_full": "the feather (its side is up)",
+       "points": 1,
+       "help": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-post-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W03",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the key",
+       "answer_full": "the key (its side is down)",
+       "points": 1,
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-post-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W03",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Count the shells in the jug. Circle the number.",
+       "form_prompt": "Count the shells in the jug. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Count the shells in the jug. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the shells in the jug. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-post-3.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Draw stones. Fill the jug to the top.",
+       "form_prompt": "Draw stones. Fill the jug to the top. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "top",
+       "accept": [
+        "top"
+       ],
+       "paper_answer": "stones drawn up to the top of the jug",
+       "answer_full": "stones drawn up to the top of the jug (about 2 more)",
+       "points": 1,
+       "help": "Say: \"Draw stones. Fill the jug to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw stones. Fill the jug to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-post-4.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W13",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W13",
+   "lessons": [
+    {
+     "id": "PK_Compare_mass",
+     "title": "Compare mass",
+     "week": "W13",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Explore_capacity",
+     "title": "Explore capacity",
+     "week": "W13",
+     "codes": [
+      "K.MD.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Explore_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Explore_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Explore_capacity as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-mass-capacity/essential-pre.pdf",
+     "key": "pk-mass-capacity/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "PK_MD_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
+       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“The book is heavier than the pencil.”",
+       "accept": [
+        "“The book is heavier than the pencil.”",
+        "“the book is heavier than the pencil.”"
+       ],
+       "paper_answer": "“The book is heavier than the pencil.”",
+       "answer_full": "“The book is heavier than the pencil.”",
+       "points": 1,
+       "help": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "hands"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the melon",
+       "answer_full": "the melon (its side is down)",
+       "points": 1,
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W13",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "1. Fill the cup with stones. Count. 2. Circle the one that holds more.",
+       "form_prompt": "1. Fill the cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "The cup holds about 3 or 4 stones",
+       "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+       "points": 1,
+       "help": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Color the water. Fill the glass to the top.",
+       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "the glass colored blue right to the top",
+       "answer_full": "the glass colored blue right to the top",
+       "points": 1,
+       "help": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W13",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-mass-capacity/essential-post.pdf",
+     "key": "pk-mass-capacity/essential-post-key.pdf",
+     "pages": 1,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "PK_MD_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the lighter one.",
+       "form_prompt": "Circle the lighter one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the feather",
+       "answer_full": "the feather (its side is up)",
+       "points": 1,
+       "help": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the key",
+       "answer_full": "the key (its side is down)",
+       "points": 1,
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W13",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Count the shells in the jug. Circle the number.",
+       "form_prompt": "Count the shells in the jug. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Count the shells in the jug. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the shells in the jug. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Draw stones. Fill the jug to the top.",
+       "form_prompt": "Draw stones. Fill the jug to the top. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "top",
+       "accept": [
+        "top"
+       ],
+       "paper_answer": "stones drawn up to the top of the jug",
+       "answer_full": "stones drawn up to the top of the jug (about 2 more)",
+       "points": 1,
+       "help": "Say: \"Draw stones. Fill the jug to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw stones. Fill the jug to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-post-4.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W13",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

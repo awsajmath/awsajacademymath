@@ -1,0 +1,1698 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "PK.G.6",
+ "name": "Patterns, Position & Maps",
+ "grade": "PK",
+ "strand": "Geometry",
+ "slug": "pk-patterns-position-maps",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W39",
+   "lessons": [
+    {
+     "id": "PK_Identify_units_of_repeating_patterns",
+     "title": "Identify units of repeating patterns",
+     "week": "W34",
+     "codes": [],
+     "tested": true
+    },
+    {
+     "id": "PK_Create_own_pattern_rules",
+     "title": "Create own pattern rules",
+     "week": "W35",
+     "codes": [],
+     "tested": false
+    },
+    {
+     "id": "PK_Explore_own_pattern_rules",
+     "title": "Explore own pattern rules",
+     "week": "W35",
+     "codes": [],
+     "tested": true
+    },
+    {
+     "id": "PK_Replicate_and_build_scenes_and_constructions",
+     "title": "Replicate and build scenes and constructions",
+     "week": "W35",
+     "codes": [
+      "K.G.B.5"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Describe_positions",
+     "title": "Describe positions",
+     "week": "W36",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Give_instructions_to_build",
+     "title": "Give instructions to build",
+     "week": "W36",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Explore_mapping",
+     "title": "Explore mapping",
+     "week": "W37",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Represent_maps_with_models",
+     "title": "Represent maps with models",
+     "week": "W37",
+     "codes": [],
+     "tested": true
+    },
+    {
+     "id": "PK_Create_own_maps_from_familiar_places",
+     "title": "Create own maps from familiar places",
+     "week": "W37",
+     "codes": [],
+     "tested": false
+    },
+    {
+     "id": "PK_Create_own_maps_and_plans_from_story_situations",
+     "title": "Create own maps and plans from story situations",
+     "week": "W39",
+     "codes": [],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 32,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 1",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 1",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Identify_units_of_repeating_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 2",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 2",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Explore_own_pattern_rules as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Describe_positions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_mapping as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 5",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 5",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Represent_maps_with_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 6",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 6",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Create_own_maps_and_plans_from_story_situations as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 1",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 1",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Identify_units_of_repeating_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 2",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 2",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Explore_own_pattern_rules as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Describe_positions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Explore_mapping as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 5",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 5",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Represent_maps_with_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 6",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 6",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Create_own_maps_and_plans_from_story_situations as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard",
+      "rule": "sampled",
+      "msg": "\"Create own pattern rules\" (PK_Create_own_pattern_rules, W35) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard",
+      "rule": "sampled",
+      "msg": "\"Replicate and build scenes and constructions\" (PK_Replicate_and_build_scenes_and_constructions, W35) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard",
+      "rule": "sampled",
+      "msg": "\"Give instructions to build\" (PK_Give_instructions_to_build, W36) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Standard",
+      "rule": "sampled",
+      "msg": "\"Create own maps from familiar places\" (PK_Create_own_maps_from_familiar_places, W37) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-patterns-position-maps/standard-pre.pdf",
+     "key": "pk-patterns-position-maps/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_G_6-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Show the repeat. Say: “The repeat is ___.”",
+       "form_prompt": "Show the repeat. Say: “The repeat is ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "red, blue, blue",
+       "answer_full": "red, blue, blue (“The repeat is red, blue, blue.”)",
+       "points": 1,
+       "help": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Identify_units_of_repeating_patterns",
+        "title": "Identify units of repeating patterns",
+        "url": "/lessons/pk-identify-units-of-repeating-patterns/",
+        "week": "W34",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Draw the same pattern.",
+       "form_prompt": "Draw the same pattern. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "shell, stone, shell, stone",
+       "answer_full": "shell, stone, shell, stone",
+       "points": 1,
+       "help": "Say: \"Draw the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Explore_own_pattern_rules",
+        "title": "Explore own pattern rules",
+        "url": "/lessons/pk-explore-own-pattern-rules/",
+        "week": "W35",
+        "problem": "You Do 1",
+        "helper": "fit"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the dog under the bench.",
+       "form_prompt": "Circle the dog under the bench. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "the picture on the right",
+       "answer_full": "the picture on the right",
+       "points": 1,
+       "help": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W36",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "1. Find 1 thing on the map. 2. Find the road.",
+       "form_prompt": "1. Find 1 thing on the map. 2. Find the road.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "names a place",
+       "accept": [
+        "names a place"
+       ],
+       "paper_answer": "names a place",
+       "answer_full": "names a place (school, playground, parking lot, road, soccer field, garden); points to the road: “The road is below the parking lot.”",
+       "points": 1,
+       "help": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Explore_mapping",
+        "title": "Explore mapping",
+        "url": "/lessons/pk-explore-mapping/",
+        "week": "W37",
+        "problem": "Exit ticket 1",
+        "helper": "M"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "1. Find the house on the map. 2. Find it on the model.",
+       "form_prompt": "1. Find the house on the map. 2. Find it on the model.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "points to the house on both; “The house is next to the tree.”",
+       "accept": [
+        "points to the house on both; “The house is next to the tree.”",
+        "points to the house on both, “The house is next to the tree.”",
+        "points to the house on both; “the house is next to the tree.”"
+       ],
+       "paper_answer": "points to the house on both; “The house is next to the tree.”",
+       "answer_full": "points to the house on both; “The house is next to the tree.”",
+       "points": 1,
+       "help": "Say: \"1. Find the house on the map. 2. Find it on the model.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Find the house on the map. 2. Find it on the model.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Represent_maps_with_models",
+        "title": "Represent maps with models",
+        "url": "/lessons/pk-represent-maps-with-models/",
+        "week": "W37",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Find the end of the map path.",
+       "form_prompt": "Find the end of the map path.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "to the park. “I followed the map",
+       "accept": [
+        "to the park. “I followed the map",
+        "to the park. “i followed the map"
+       ],
+       "paper_answer": "to the park. “I followed the map",
+       "answer_full": "to the park. “I followed the map. It led me to the park.” “Next to the path is the shop.”",
+       "points": 1,
+       "help": "Say: \"Find the end of the map path.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the end of the map path.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Create_own_maps_and_plans_from_story_situations",
+        "title": "Create own maps and plans from story situations",
+        "url": "/lessons/pk-create-own-maps-and-plans-from-story-situations/",
+        "week": "W39",
+        "problem": "Exit ticket 1",
+        "helper": "_sm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-patterns-position-maps/standard-post.pdf",
+     "key": "pk-patterns-position-maps/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_G_6-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Circle the repeat.",
+       "form_prompt": "Circle the repeat. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the stone, shell card",
+       "answer_full": "the stone, shell card (on the left)",
+       "points": 1,
+       "help": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-post-1.png",
+       "source_lesson": {
+        "id": "PK_Identify_units_of_repeating_patterns",
+        "title": "Identify units of repeating patterns",
+        "url": "/lessons/pk-identify-units-of-repeating-patterns/",
+        "week": "W34",
+        "problem": "You Do 1",
+        "helper": "fit"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Color the jewels. Show the same pattern.",
+       "form_prompt": "Color the jewels. Show the same pattern. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "purple, red, green",
+       "answer_full": "purple, red, green",
+       "points": 1,
+       "help": "Say: \"Color the jewels. Show the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the jewels. Show the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-post-2.png",
+       "source_lesson": {
+        "id": "PK_Explore_own_pattern_rules",
+        "title": "Explore own pattern rules",
+        "url": "/lessons/pk-explore-own-pattern-rules/",
+        "week": "W35",
+        "problem": "You Do 3",
+        "helper": "fit"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the fruit under the bananas.",
+       "form_prompt": "Circle the fruit under the bananas. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the strawberries",
+       "answer_full": "the strawberries (the middle shelf)",
+       "points": 1,
+       "help": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-post-3.png",
+       "source_lesson": {
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W36",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the playground.",
+       "form_prompt": "Circle the playground. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the playground",
+       "answer_full": "the playground (the orange place with the slide), below the road",
+       "points": 1,
+       "help": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-post-4.png",
+       "source_lesson": {
+        "id": "PK_Explore_mapping",
+        "title": "Explore mapping",
+        "url": "/lessons/pk-explore-mapping/",
+        "week": "W37",
+        "problem": "You Do 1",
+        "helper": "M"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Circle the tree on the map and the model.",
+       "form_prompt": "Circle the tree on the map and the model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the tree on the map and the tree on the model",
+       "answer_full": "the tree on the map and the tree on the model (both next to the house)",
+       "points": 1,
+       "help": "Say: \"Circle the tree on the map and the model.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the tree on the map and the model.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-post-5.png",
+       "source_lesson": {
+        "id": "PK_Represent_maps_with_models",
+        "title": "Represent maps with models",
+        "url": "/lessons/pk-represent-maps-with-models/",
+        "week": "W37",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Draw the way to Grandma's house.",
+       "form_prompt": "Draw the way to Grandma's house. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a line traced along the path to Grandma's house",
+       "answer_full": "a line traced along the path to Grandma's house",
+       "points": 1,
+       "help": "Say: \"Draw the way to Grandma's house.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the way to Grandma's house.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-post-6.png",
+       "source_lesson": {
+        "id": "PK_Create_own_maps_and_plans_from_story_situations",
+        "title": "Create own maps and plans from story situations",
+        "url": "/lessons/pk-create-own-maps-and-plans-from-story-situations/",
+        "week": "W39",
+        "problem": "You Do 1",
+        "helper": "story_map2"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W39",
+   "lessons": [
+    {
+     "id": "PK_Identify_units_of_repeating_patterns",
+     "title": "Identify units of repeating patterns",
+     "week": "W34",
+     "codes": [],
+     "tested": true
+    },
+    {
+     "id": "PK_Create_own_pattern_rules",
+     "title": "Create own pattern rules",
+     "week": "W35",
+     "codes": [],
+     "tested": true
+    },
+    {
+     "id": "PK_Replicate_and_build_scenes_and_constructions",
+     "title": "Replicate and build scenes and constructions",
+     "week": "W36",
+     "codes": [
+      "K.G.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Describe_positions",
+     "title": "Describe positions",
+     "week": "W37",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Explore_mapping",
+     "title": "Explore mapping",
+     "week": "W39",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 18,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority pre 1",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority pre 1",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Identify_units_of_repeating_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority pre 2",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority pre 2",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Create_own_pattern_rules as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Replicate_and_build_scenes_and_constructions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Describe_positions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_mapping as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority post 1",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority post 1",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Identify_units_of_repeating_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority post 2",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority post 2",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Create_own_pattern_rules as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Replicate_and_build_scenes_and_constructions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Describe_positions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Explore_mapping as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-patterns-position-maps/priority-pre.pdf",
+     "key": "pk-patterns-position-maps/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "PK_G_6-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Show the repeat. Say: “The repeat is ___.”",
+       "form_prompt": "Show the repeat. Say: “The repeat is ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "red, blue, blue",
+       "answer_full": "red, blue, blue (“The repeat is red, blue, blue.”)",
+       "points": 1,
+       "help": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Identify_units_of_repeating_patterns",
+        "title": "Identify units of repeating patterns",
+        "url": "/lessons/pk-identify-units-of-repeating-patterns/",
+        "week": "W34",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Color a necklace with your rule. Say: “My rule is ___.”",
+       "form_prompt": "Color a necklace with your rule. Say: “My rule is ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any rule repeated",
+       "answer_full": "any rule repeated (e.g. red, red, blue 3 times); child says “My rule is red, red, blue.”",
+       "points": 1,
+       "help": "Say: \"Color a necklace with your rule. Say: “My rule is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color a necklace with your rule. Say: “My rule is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Create_own_pattern_rules",
+        "title": "Create own pattern rules",
+        "url": "/lessons/pk-create-own-pattern-rules/",
+        "week": "W35",
+        "problem": "Exit ticket 1",
+        "helper": "plate_ring"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "prompt": "Circle the copy that is the same.",
+       "form_prompt": "Circle the copy that is the same. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "the picture on the right",
+       "answer_full": "the picture on the right (the ball is in front of the house)",
+       "points": 1,
+       "help": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Replicate_and_build_scenes_and_constructions",
+        "title": "Replicate and build scenes and constructions",
+        "url": "/lessons/pk-replicate-and-build-scenes-and-constructions/",
+        "week": "W36",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the dog under the bench.",
+       "form_prompt": "Circle the dog under the bench. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "the picture on the right",
+       "answer_full": "the picture on the right",
+       "points": 1,
+       "help": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W37",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "1. Find 1 thing on the map. 2. Find the road.",
+       "form_prompt": "1. Find 1 thing on the map. 2. Find the road.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "names a place",
+       "accept": [
+        "names a place"
+       ],
+       "paper_answer": "names a place",
+       "answer_full": "names a place (school, playground, parking lot, road, soccer field, garden); points to the road: “The road is below the parking lot.”",
+       "points": 1,
+       "help": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Explore_mapping",
+        "title": "Explore mapping",
+        "url": "/lessons/pk-explore-mapping/",
+        "week": "W39",
+        "problem": "Exit ticket 1",
+        "helper": "M"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-patterns-position-maps/priority-post.pdf",
+     "key": "pk-patterns-position-maps/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "PK_G_6-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Circle the repeat.",
+       "form_prompt": "Circle the repeat. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the stone, shell card",
+       "answer_full": "the stone, shell card (on the left)",
+       "points": 1,
+       "help": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-post-1.png",
+       "source_lesson": {
+        "id": "PK_Identify_units_of_repeating_patterns",
+        "title": "Identify units of repeating patterns",
+        "url": "/lessons/pk-identify-units-of-repeating-patterns/",
+        "week": "W34",
+        "problem": "You Do 1",
+        "helper": "fit"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Color the plate: blue, yellow.",
+       "form_prompt": "Color the plate: blue, yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "blue, yellow, blue, yellow, blue, yellow around the plate",
+       "answer_full": "blue, yellow, blue, yellow, blue, yellow around the plate",
+       "points": 1,
+       "help": "Say: \"Color the plate: blue, yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the plate: blue, yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-post-2.png",
+       "source_lesson": {
+        "id": "PK_Create_own_pattern_rules",
+        "title": "Create own pattern rules",
+        "url": "/lessons/pk-create-own-pattern-rules/",
+        "week": "W35",
+        "problem": "You Do 1",
+        "helper": "fit"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "prompt": "Color the tower the same.",
+       "form_prompt": "Color the tower the same. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "green at the bottom, red in the middle, blue at the top",
+       "answer_full": "green at the bottom, red in the middle, blue at the top",
+       "points": 1,
+       "help": "Say: \"Color the tower the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the tower the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-post-3.png",
+       "source_lesson": {
+        "id": "PK_Replicate_and_build_scenes_and_constructions",
+        "title": "Replicate and build scenes and constructions",
+        "url": "/lessons/pk-replicate-and-build-scenes-and-constructions/",
+        "week": "W36",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the fruit under the bananas.",
+       "form_prompt": "Circle the fruit under the bananas. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the strawberries",
+       "answer_full": "the strawberries (the middle shelf)",
+       "points": 1,
+       "help": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-post-4.png",
+       "source_lesson": {
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W37",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the playground.",
+       "form_prompt": "Circle the playground. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the playground",
+       "answer_full": "the playground (the orange place with the slide), below the road",
+       "points": 1,
+       "help": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-post-5.png",
+       "source_lesson": {
+        "id": "PK_Explore_mapping",
+        "title": "Explore mapping",
+        "url": "/lessons/pk-explore-mapping/",
+        "week": "W39",
+        "problem": "You Do 1",
+        "helper": "M"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W39",
+   "lessons": [
+    {
+     "id": "PK_Identify_units_of_repeating_patterns",
+     "title": "Identify units of repeating patterns",
+     "week": "W34",
+     "codes": [],
+     "tested": true
+    },
+    {
+     "id": "PK_Describe_positions",
+     "title": "Describe positions",
+     "week": "W35",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential pre 1",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential pre 1",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Identify_units_of_repeating_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential pre 2",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential pre 2",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Identify_units_of_repeating_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Describe_positions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Describe_positions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential post 1",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential post 1",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Identify_units_of_repeating_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential post 2",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential post 2",
+      "rule": "ccss",
+      "msg": "K.G.B.5: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Identify_units_of_repeating_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Describe_positions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.6 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Describe_positions as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-patterns-position-maps/essential-pre.pdf",
+     "key": "pk-patterns-position-maps/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "PK_G_6-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Show the repeat. Say: “The repeat is ___.”",
+       "form_prompt": "Show the repeat. Say: “The repeat is ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "red, blue, blue",
+       "answer_full": "red, blue, blue (“The repeat is red, blue, blue.”)",
+       "points": 1,
+       "help": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Identify_units_of_repeating_patterns",
+        "title": "Identify units of repeating patterns",
+        "url": "/lessons/pk-identify-units-of-repeating-patterns/",
+        "week": "W34",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Circle the repeat.",
+       "form_prompt": "Circle the repeat. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the stone, shell card",
+       "answer_full": "the stone, shell card (on the left)",
+       "points": 1,
+       "help": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Identify_units_of_repeating_patterns",
+        "title": "Identify units of repeating patterns",
+        "url": "/lessons/pk-identify-units-of-repeating-patterns/",
+        "week": "W34",
+        "problem": "You Do 1",
+        "helper": "fit"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the dog under the bench.",
+       "form_prompt": "Circle the dog under the bench. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "the picture on the right",
+       "answer_full": "the picture on the right",
+       "points": 1,
+       "help": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W35",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the fruit under the bananas.",
+       "form_prompt": "Circle the fruit under the bananas. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the strawberries",
+       "answer_full": "the strawberries (the middle shelf)",
+       "points": 1,
+       "help": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W35",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-patterns-position-maps/essential-post.pdf",
+     "key": "pk-patterns-position-maps/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "PK_G_6-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Draw a loop around 1 repeat.",
+       "form_prompt": "Draw a loop around 1 repeat. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a loop around yellow, yellow, green",
+       "answer_full": "a loop around yellow, yellow, green",
+       "points": 1,
+       "help": "Say: \"Draw a loop around 1 repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a loop around 1 repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-post-1.png",
+       "source_lesson": {
+        "id": "PK_Identify_units_of_repeating_patterns",
+        "title": "Identify units of repeating patterns",
+        "url": "/lessons/pk-identify-units-of-repeating-patterns/",
+        "week": "W34",
+        "problem": "You Do 2",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.B.5"
+       ],
+       "prompt": "Color the repeat. Then color it again.",
+       "form_prompt": "Color the repeat. Then color it again. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "green, red, blue; green, red, blue",
+       "answer_full": "green, red, blue; green, red, blue",
+       "points": 1,
+       "help": "Say: \"Color the repeat. Then color it again.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the repeat. Then color it again.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-post-2.png",
+       "source_lesson": {
+        "id": "PK_Identify_units_of_repeating_patterns",
+        "title": "Identify units of repeating patterns",
+        "url": "/lessons/pk-identify-units-of-repeating-patterns/",
+        "week": "W34",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Draw a ball in front of the school.",
+       "form_prompt": "Draw a ball in front of the school. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a ball drawn at the front of the school",
+       "answer_full": "a ball drawn at the front of the school (on the grass)",
+       "points": 1,
+       "help": "Say: \"Draw a ball in front of the school.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a ball in front of the school.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-post-3.png",
+       "source_lesson": {
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W35",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_6-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Find the ball. Explain: “It is in between the ___ and the ___.”",
+       "form_prompt": "Find the ball. Explain: “It is in between the ___ and the ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“The ball is in between the slide and the swing.”",
+       "accept": [
+        "“The ball is in between the slide and the swing.”",
+        "“the ball is in between the slide and the swing.”"
+       ],
+       "paper_answer": "“The ball is in between the slide and the swing.”",
+       "answer_full": "“The ball is in between the slide and the swing.”",
+       "points": 1,
+       "help": "Say: \"Find the ball. Explain: “It is in between the ___ and the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the ball. Explain: “It is in between the ___ and the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-post-4.png",
+       "source_lesson": {
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W35",
+        "problem": "Exit ticket 1",
+        "helper": "playground"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}
