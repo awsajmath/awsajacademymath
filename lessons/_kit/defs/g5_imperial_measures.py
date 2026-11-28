@@ -276,3 +276,89 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# doublenumberline convert ratiotable barmodel ruler (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 4, "cols": 12, "split": 10}, {"k": "multchart", "col": 12, "hit": [4, 12]}, {"k": "areamodel", "a": 12, "b": 4, "split": "place"}],
+        [{"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 10]}, {"k": "doublenumberline", "top": {"from": 0, "to": 10, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 16, "step": 8, "label": "km"}, "pairs": [[5, 8], [10, 16]]}, {"k": "ratiotable", "rows": ["miles", "km"], "pairs": [[5, 8], [10, 16]], "moves": True}],
+        [{"k": "column", "op": "÷", "a": 2450, "b": 5}, {"k": "barmodel", "mode": "share", "total": 2450, "groups": 5, "each": 490}, {"k": "pvchart", "digits": "2450", "cols": ["Th", "H", "T", "O"]}],
+        [{"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 200, "step": 100, "label": "cm"}, "pairs": [[1, 100], [2, 200]]}, {"k": "ratiotable", "rows": ["m", "cm"], "pairs": [[1, 100], [2, 200]], "moves": True}],
+    ],
+    "prereq": [
+        [{"k": "array", "rows": 5, "cols": 12, "split": 10}, {"k": "multchart", "col": 12, "hit": [5, 12]}, {"k": "areamodel", "a": 12, "b": 5, "split": "place"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 16, "total": 48, "unit": ""}, {"k": "array", "rows": 3, "cols": 16, "split": 10}, {"k": "barbuilder", "story": "16 × 3 =", "target": {"mode": "equal", "groups": 3, "each": 16, "total": 48, "unit": "", "k": "barmodel"}}],
+        [{"k": "convert", "pair": "lb-oz", "rows": [1, 2, 3, 4]}, {"k": "ruler", "unit": "cm", "length": 30}],
+    ],
+    "ido": [
+        [{"k": "convert", "pair": "km-m", "rows": [1, 2, 3, 4]}, {"k": "ruler", "unit": "in", "length": 12}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 10, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 120, "step": 12, "label": "in"}, "pairs": [[1, 12], [2, 24], [10, 120]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 10]}, {"k": "ratiotable", "rows": ["ft", "in"], "pairs": [[1, 12], [2, 24], [10, 120]], "moves": True}],
+        [{"k": "convert", "pair": "lb-oz", "rows": [1, 5, 10, 15]}, {"k": "ratiotable", "rows": ["lb", "oz"], "pairs": [[1, 16], [5, 80], [10, 160], [15, 240]], "moves": True}, {"k": "barmodel", "mode": "group", "total": 240, "each": 16, "groups": 15}],
+    ],
+    "wedo": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "gallons"}, "bottom": {"from": 0, "to": 40, "step": 8, "label": "pints"}, "pairs": [[1, 8], [5, 40]]}, {"k": "convert", "from": "gallons", "to": "pints", "factor": 8, "rows": [1, 5]}, {"k": "ratiotable", "rows": ["gallons", "pints"], "pairs": [[1, 8], [5, 40]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 60, "step": 12, "label": "in"}, "pairs": [[1, 12], [5, 60]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 5]}, {"k": "ratiotable", "rows": ["ft", "in"], "pairs": [[1, 12], [5, 60]], "moves": True}],
+        [{"k": "convert", "pair": "lb-oz", "rows": [1, 6, 14]}, {"k": "ratiotable", "rows": ["lb", "oz"], "pairs": [[1, 16], [6, 96], [14, 224]], "moves": True}],
+        [{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4]}, {"k": "ruler", "unit": "cm", "length": 10, "mm": True, "start": 0, "end": 2.5}],
+    ],
+    "youdo": [
+        [{"k": "convert", "pair": "ft-in", "rows": [1, 2, 3, 4]}, {"k": "ruler", "unit": "in", "length": 12}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "lb"}, "bottom": {"from": 0, "to": 16, "step": 16, "label": "oz"}, "pairs": [[1, 16]]}, {"k": "convert", "pair": "lb-oz", "rows": [1]}, {"k": "ratiotable", "rows": ["lb", "oz"], "pairs": [[1, 16]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "gallons"}, "bottom": {"from": 0, "to": 24, "step": 8, "label": "pints"}, "pairs": [[1, 8], [3, 24]]}, {"k": "convert", "from": "gallons", "to": "pints", "factor": 8, "rows": [1, 3]}, {"k": "ratiotable", "rows": ["gallons", "pints"], "pairs": [[1, 8], [3, 24]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 6, "step": 1, "label": "gallons"}, "bottom": {"from": 0, "to": 48, "step": 8, "label": "pints"}, "pairs": [[1, 8], [6, 48]]}, {"k": "convert", "from": "gallons", "to": "pints", "factor": 8, "rows": [1, 6]}, {"k": "ratiotable", "rows": ["gallons", "pints"], "pairs": [[1, 8], [6, 48]], "moves": True}],
+        [{"k": "convert", "pair": "ft-in", "rows": [1, 2, 20]}, {"k": "ratiotable", "rows": ["ft", "in"], "pairs": [[1, 12], [2, 24], [20, 240]], "moves": True}, {"k": "barmodel", "mode": "equal", "groups": 20, "each": 12, "total": 240, "unit": "inches"}],
+        [{"k": "convert", "from": "gallons", "to": "pints", "factor": 8, "rows": [1, 25, 26]}, {"k": "ratiotable", "rows": ["gallons", "pints"], "pairs": [[1, 8], [25, 200], [26, 208]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "lb"}, "bottom": {"from": 0, "to": 112, "step": 16, "label": "oz"}, "pairs": [[1, 16], [7, 112]]}, {"k": "convert", "pair": "lb-oz", "rows": [1, 7]}, {"k": "ratiotable", "rows": ["lb", "oz"], "pairs": [[1, 16], [7, 112]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 36, "step": 12, "label": "in"}, "pairs": [[1, 12], [3, 36]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 3]}, {"k": "ratiotable", "rows": ["ft", "in"], "pairs": [[1, 12], [3, 36]], "moves": True}],
+        [{"k": "barbuilder", "story": "A tank holds 16 gallons. It is one quarter full. 1. Find the gallons in the tank. 2. Convert to pints.", "target": {"mode": "share", "total": 16, "groups": 4, "each": 4, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 16, "groups": 4, "each": 4}, {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "gallons"}, "bottom": {"from": 0, "to": 32, "step": 8, "label": "pints"}, "pairs": [[1, 8], [4, 32]]}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 60, "step": 12, "label": "in"}, "pairs": [[1, 12], [5, 60]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 5]}, {"k": "ratiotable", "rows": ["ft", "in"], "pairs": [[1, 12], [5, 60]], "moves": True}],
+        [{"k": "barbuilder", "story": "A recipe needs 2 pounds 4 ounces of flour. How many ounces is that?", "target": {"mode": "equal", "groups": 2, "each": 16, "total": 32, "unit": "ounces", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 16, "total": 32, "unit": "ounces"}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "lb"}, "bottom": {"from": 0, "to": 32, "step": 16, "label": "oz"}, "pairs": [[1, 16], [2, 32]]}],
+    ],
+    "exit": [
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 84, "step": 12, "label": "in"}, "pairs": [[1, 12], [7, 84]]}, {"k": "convert", "pair": "ft-in", "rows": [1, 7]}, {"k": "ratiotable", "rows": ["ft", "in"], "pairs": [[1, 12], [7, 84]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 10, "step": 1, "label": "lb"}, "bottom": {"from": 0, "to": 160, "step": 16, "label": "oz"}, "pairs": [[1, 16], [10, 160]]}, {"k": "convert", "pair": "lb-oz", "rows": [1, 10]}, {"k": "ratiotable", "rows": ["lb", "oz"], "pairs": [[1, 16], [10, 160]], "moves": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 48, "rows": 12}, {"k": "array", "rows": 4, "cols": 12, "split": 10}),
+        ({"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": [5, 10]}, {"k": "doublenumberline", "top": {"from": 0, "to": 10, "step": 5, "label": "miles"}, "bottom": {"from": 0, "to": 16, "step": 8, "label": "km"}, "pairs": [[5, 8], [10, 16]]}),
+        ({"k": "pvchart", "digits": "2450", "cols": ["Th", "H", "T", "O"]}, {"k": "barmodel", "mode": "share", "total": 2450, "groups": 5, "each": 490}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 60, "rows": 12}, {"k": "array", "rows": 5, "cols": 12, "split": 10}),
+        ({"k": "pvchart", "digits": "16", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 16, "total": 48, "unit": ""}),
+        ({"k": "ruler", "unit": "cm", "length": 30}, {"k": "convert", "pair": "lb-oz", "rows": [1, 2, 3, 4]}),
+    ],
+    "ido": [
+        ({"k": "ruler", "unit": "in", "length": 12}, {"k": "convert", "pair": "km-m", "rows": [1, 2, 3, 4]}),
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 2, 10]}, {"k": "barmodel", "mode": "equal", "groups": 10, "each": 12, "total": 120, "unit": "inches"}),
+        ({"k": "barmodel", "mode": "group", "total": 240, "each": 16, "groups": 15}, {"k": "convert", "pair": "lb-oz", "rows": [1, 5, 10, 15]}),
+    ],
+    "wedo": [
+        ({"k": "equalgroups", "groups": 5, "each": 8, "total": 40}, {"k": "barmodel", "mode": "group", "total": 40, "each": 8, "groups": 5}),
+        ({"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 8}, {"k": "convert", "pair": "ft-in", "rows": [1, 5]}),
+        ({"k": "convert", "pair": "lb-oz", "rows": [1, 6, 14]}, {"k": "ratiotable", "rows": ["lb", "oz"], "pairs": [[1, 16], [6, 96], [14, 224]], "moves": True}),
+        ({"k": "ruler", "unit": "cm", "length": 10, "mm": True, "start": 0, "end": 2.5}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4]}),
+    ],
+    "youdo": [
+        ({"k": "ruler", "unit": "in", "length": 12}, {"k": "convert", "pair": "ft-in", "rows": [1, 2, 3, 4]}),
+        ({"k": "convert", "pair": "lb-oz", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "lb"}, "bottom": {"from": 0, "to": 16, "step": 16, "label": "oz"}, "pairs": [[1, 16]]}),
+        ({"k": "equalgroups", "groups": 3, "each": 8, "total": 24}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 8, "total": 24, "unit": "pints"}),
+        ({"k": "equalgroups", "groups": 6, "each": 8, "total": 48}, {"k": "barmodel", "mode": "group", "total": 48, "each": 8, "groups": 6}),
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 2, 20]}, {"k": "barmodel", "mode": "equal", "groups": 20, "each": 12, "total": 240, "unit": "inches"}),
+        ({"k": "convert", "from": "gallons", "to": "pints", "factor": 8, "rows": [1, 25, 26]}, {"k": "ratiotable", "rows": ["gallons", "pints"], "pairs": [[1, 8], [25, 200], [26, 208]], "moves": True}),
+        ({"k": "convert", "pair": "lb-oz", "rows": [1, 7]}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 16, "total": 112, "unit": "ounces"}),
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 3]}, {"k": "numberline", "from": 30, "to": 42, "step": 1, "marks": [36, 40]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "barmodel", "mode": "share", "total": 16, "groups": 4, "each": 4}),
+        ({"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 2.5}, {"k": "convert", "pair": "ft-in", "rows": [1, 5]}),
+        ({"k": "equalgroups", "groups": 2, "each": 16, "total": 32}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 16, "total": 32, "unit": "ounces"}),
+    ],
+    "exit": [
+        ({"k": "convert", "pair": "ft-in", "rows": [1, 7]}, {"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "ft"}, "bottom": {"from": 0, "to": 84, "step": 12, "label": "in"}, "pairs": [[1, 12], [7, 84]]}),
+        ({"k": "convert", "pair": "lb-oz", "rows": [1, 10]}, {"k": "doublenumberline", "top": {"from": 0, "to": 10, "step": 1, "label": "lb"}, "bottom": {"from": 0, "to": 160, "step": 16, "label": "oz"}, "pairs": [[1, 16], [10, 160]]}),
+    ],
+})

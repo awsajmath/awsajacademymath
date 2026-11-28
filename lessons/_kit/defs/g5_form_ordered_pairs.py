@@ -324,3 +324,79 @@ L["warm4_guides"] = [
        (["Fill 2 jugs of 1 L and one to 400 mL.", "Count: 1,000, 2,000, 2,400 mL."], ["Bar: 1,000 + 1,000 + 400.", "Total 2,400 mL."], "“Each liter is 1,000 milliliters.”")),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# coordgrid datatable ruletable gridmap numberline (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8}, {"k": "areamodel", "a": 7, "b": 8, "split": [[7], [5, 3]]}],
+        [{"k": "numberline", "from": 3400, "to": 3500, "step": 10, "labels": [3400, 3450, 3500], "marks": [3452]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3452}, {"k": "zoomline", "n": "3,452", "round": "100"}],
+        [{"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": "?", "answer": 6}, {"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "barbuilder", "story": "¾ of 24 =", "target": {"mode": "share", "total": 24, "groups": 4, "each": "?", "answer": 6, "k": "barmodel"}}],
+        [{"k": "convert", "pair": "l-ml", "rows": [1, 2]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1000, 1000, 400], "answer": 2400, "unit": "mL"}, {"k": "doublenumberline", "top": {"from": 0, "to": 2, "step": 1, "label": "L"}, "bottom": {"from": 0, "to": 2000, "step": 1000, "label": "ml"}, "pairs": [[1, 1000], [2, 2000]]}],
+    ],
+    "prereq": [
+        [{"k": "coordgrid", "xmax": 8, "ymax": 8, "points": [[2, 6, ""]], "plot": True}, {"k": "gridmap", "coords": True, "cols": 8, "rows": 8, "start": [0, 0], "route": "2 right, 6 up", "char": "bot"}],
+        [{"k": "numberline", "from": 0, "to": 12, "step": 3, "jumps": [[0, 3, "+ 3"], [3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"]]}, {"k": "hundred", "start": 0, "end": 100, "shade": [0, 3, 6], "hide": [9]}, {"k": "countingstick", "step": 3, "from": 0, "ask": 3}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[4, 8, ""]], "plot": False}, {"k": "gridmap", "cols": 10, "rows": 10, "start": [0, 0], "goal": [4, 8], "mode": "arrows", "coords": True}],
+    ],
+    "ido": [
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 0, ""], [1, 2, ""], [2, 4, ""], [3, 6, ""], [4, 8, ""]], "plot": True}, {"k": "datatable", "corner": "", "cols": ["0", "1", "2", "3", "4"], "rows": ["x: add 1", "y: add 2"], "data": [["0", "1", "2", "3", "4"], ["?", "?", "?", "?", "?"]], "answers": ["0", "2", "4", "6", "8"]}, {"k": "linegraph", "xs": [0, 1, 2, 3, 4], "ys": [0, 2, 4, 6, 8]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 0, ""], [1, 2, ""], [2, 4, ""], [3, 6, ""], [4, 8, ""]], "plot": True}, {"k": "datatable", "corner": "", "cols": ["0", "1", "2", "3", "4"], "rows": ["x: add 1", "y: add 2"], "data": [["0", "1", "2", "3", "4"], ["?", "?", "?", "?", "?"]], "answers": ["0", "2", "4", "6", "8"]}, {"k": "linegraph", "xs": [0, 1, 2, 3, 4], "ys": [0, 2, 4, 6, 8]}],
+    ],
+    "wedo": [
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 0, ""], [2, 1, ""], [4, 2, ""], [6, 3, ""], [8, 4, ""]], "plot": True}, {"k": "datatable", "corner": "", "cols": ["0", "2", "4", "6", "8"], "rows": ["x: add 2", "y: add 1"], "data": [["0", "2", "4", "6", "8"], ["?", "?", "?", "?", "?"]], "answers": ["0", "1", "2", "3", "4"]}, {"k": "linegraph", "xs": [0, 2, 4, 6, 8], "ys": [0, 1, 2, 3, 4]}],
+        [{"k": "coordgrid", "xmax": 5, "ymax": 5, "points": [[1, 2, ""], [2, 1, ""]], "plot": False}, {"k": "datatable", "cols": ["1", "2"], "rows": ["x", "y"], "data": [[1, 2], [2, 1]]}, {"k": "linegraph", "xs": [1, 2], "ys": [2, 1]}],
+        [{"k": "coordgrid", "xmax": 12, "ymax": 24, "points": [[0, 0, ""], [3, 6, ""], [6, 12, ""], [9, 18, ""], [12, 24, ""]], "plot": True}, {"k": "datatable", "corner": "", "cols": ["0", "3", "6", "9", "12"], "rows": ["x: add 3", "y: add 6"], "data": [["0", "3", "6", "9", "12"], ["?", "?", "?", "?", "?"]], "answers": ["0", "6", "12", "18", "24"]}, {"k": "linegraph", "xs": [0, 3, 6, 9, 12], "ys": [0, 6, 12, 18, 24]}],
+    ],
+    "youdo": [
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 0, ""], [1, 3, ""], [2, 6, ""], [3, 9, ""]]}, {"k": "datatable", "corner": "", "cols": ["0", "1", "2", "3"], "rows": ["x: add 1", "y: add 3"], "data": [["0", "1", "2", "3"], ["?", "?", "?", "?"]], "answers": ["0", "3", "6", "9"]}, {"k": "ruletable", "rule": "× 3", "inputs": [0, 1, 2, 3]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 0, ""], [3, 2, ""], [6, 4, ""], [9, 6, ""]], "plot": True}, {"k": "datatable", "cols": ["1", "2", "3", "4"], "rows": ["x", "y"], "data": [[0, 3, 6, 9], [0, 2, 4, 6]]}, {"k": "gridmap", "coords": True, "cols": 10, "rows": 10, "toPlot": [[0, 0, ""], [3, 2, ""], [6, 4, ""], [9, 6, ""]], "char": "none"}],
+        [{"k": "datatable", "corner": "", "cols": ["0", "1", "2"], "rows": ["x: add 1", "y: add 4"], "data": [["0", "1", "2"], ["?", "?", "?"]], "answers": ["0", "4", "8"]}, {"k": "numberline", "from": 0, "to": 8, "step": 4, "jumps": [[0, 4, "+ 4"], [4, 8, "+ 4"]]}],
+        [{"k": "coordgrid", "xmax": 12, "ymax": 12, "points": [[6, 12, ""], [6, 3, ""]], "plot": False}, {"k": "datatable", "corner": "", "cols": ["0", "3", "6"], "rows": ["x: add 3", "y: add 6"], "data": [["0", "3", "6"], ["?", "?", "?"]], "answers": ["0", "6", "12"]}, {"k": "linegraph", "xs": [6, 6], "ys": [3, 12]}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 0, ""], [2, 3, ""], [4, 6, ""], [6, 9, ""]]}, {"k": "datatable", "cols": ["1", "2", "3", "4"], "rows": ["x", "y"], "data": [[0, 2, 4, 6], ["?", "?", "?", "?"]], "answers": [0, 3, 6, 9]}, {"k": "gridmap", "coords": True, "cols": 10, "rows": 10, "items": [[0, 0, ""], [2, 3, ""], [4, 6, ""], [6, 9, ""]], "char": "none"}],
+        [{"k": "datatable", "corner": "", "cols": ["0", "1", "2", "3", "4"], "rows": ["x: add 1", "y: add 5"], "data": [["0", "1", "2", "3", "4"], ["?", "?", "?", "?", "?"]], "answers": ["0", "5", "10", "15", "20"]}, {"k": "coins", "bills": [5, 5, 5, 5], "price": "QR 20", "grade": "Grade 5"}],
+        [{"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 3, 7], "outputs": [3, 6, 9, "?"]}, {"k": "numberline", "from": 0, "to": 21, "step": 3, "jumps": [[0, 3, "+ 3"], [3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"], [12, 15, "+ 3"], [15, 18, "+ 3"], [18, 21, "+ 3"]]}, {"k": "functionmachine", "input": 1, "rules": ["× 3"], "output": "?"}],
+        [{"k": "coordgrid", "xmax": 10, "ymax": 20, "points": [[0, 0, ""], [2, 4, ""], [4, 8, ""], [6, 12, ""], [8, 16, ""], [10, 20, ""]], "plot": True}, {"k": "datatable", "corner": "", "cols": ["0", "2", "4", "6", "8", "10"], "rows": ["x: add 2", "y: add 4"], "data": [["0", "2", "4", "6", "8", "10"], ["?", "?", "?", "?", "?", "?"]], "answers": ["0", "4", "8", "12", "16", "20"]}, {"k": "linegraph", "xs": [0, 2, 4, 6, 8, 10], "ys": [0, 4, 8, 12, 16, 20]}],
+    ],
+    "exit": [
+        [{"k": "coordgrid", "xmax": 10, "ymax": 20, "points": [[0, 0, ""], [2, 6, ""], [4, 12, ""], [6, 18, ""]], "plot": True}, {"k": "datatable", "corner": "", "cols": ["0", "2", "4", "6"], "rows": ["x: add 2", "y: add 6"], "data": [["0", "2", "4", "6"], ["?", "?", "?", "?"]], "answers": ["0", "6", "12", "18"]}, {"k": "ruletable", "rule": "× 3", "inputs": [0, 2, 4, 6]}],
+        [{"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 3], "outputs": [3, 6, 9], "hideRule": True}, {"k": "functionmachine", "input": 1, "rules": ["× 3"], "output": "?"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 56, "rows": 8}, {"k": "array", "rows": 7, "cols": 8}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3452}, {"k": "numberline", "from": 3400, "to": 3500, "step": 10, "labels": [3400, 3450, 3500], "marks": [3452]}),
+        ({"k": "sharemat", "total": 24, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": "?", "answer": 6}),
+        ({"k": "convert", "pair": "l-ml", "rows": [1, 2]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1000, 1000, 400], "answer": 2400, "unit": "mL"}),
+    ],
+    "prereq": [
+        ({"k": "coordgrid", "xmax": 8, "ymax": 8, "points": [[2, 6, ""]], "plot": True}, {"k": "gridmap", "coords": True, "cols": 8, "rows": 8, "start": [0, 0], "route": "2 right, 6 up", "char": "bot"}),
+        ({"k": "numberline", "from": 0, "to": 12, "step": 3, "jumps": [[0, 3, "+ 3"], [3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"]]}, {"k": "hundred", "start": 0, "end": 100, "shade": [0, 3, 6], "hide": [9]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[4, 8, ""]], "plot": False}, {"k": "gridmap", "cols": 10, "rows": 10, "start": [0, 0], "goal": [4, 8], "mode": "arrows", "coords": True}),
+    ],
+    "ido": [
+        ({"k": "datatable", "corner": "", "cols": ["0", "1", "2", "3", "4"], "rows": ["x: add 1", "y: add 2"], "data": [["0", "1", "2", "3", "4"], ["?", "?", "?", "?", "?"]], "answers": ["0", "2", "4", "6", "8"]}, {"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 0, ""], [1, 2, ""], [2, 4, ""], [3, 6, ""], [4, 8, ""]], "plot": True}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 0, ""], [1, 2, ""], [2, 4, ""], [3, 6, ""], [4, 8, ""]], "plot": True}, {"k": "datatable", "corner": "", "cols": ["0", "1", "2", "3", "4"], "rows": ["x: add 1", "y: add 2"], "data": [["0", "1", "2", "3", "4"], ["?", "?", "?", "?", "?"]], "answers": ["0", "2", "4", "6", "8"]}),
+    ],
+    "wedo": [
+        ({"k": "datatable", "corner": "", "cols": ["0", "2", "4", "6", "8"], "rows": ["x: add 2", "y: add 1"], "data": [["0", "2", "4", "6", "8"], ["?", "?", "?", "?", "?"]], "answers": ["0", "1", "2", "3", "4"]}, {"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 0, ""], [2, 1, ""], [4, 2, ""], [6, 3, ""], [8, 4, ""]], "plot": True}),
+        ({"k": "coordgrid", "xmax": 5, "ymax": 5, "points": [[1, 2, ""], [2, 1, ""]], "plot": False}, {"k": "datatable", "cols": ["1", "2"], "rows": ["x", "y"], "data": [[1, 2], [2, 1]]}),
+        ({"k": "datatable", "corner": "", "cols": ["0", "3", "6", "9", "12"], "rows": ["x: add 3", "y: add 6"], "data": [["0", "3", "6", "9", "12"], ["?", "?", "?", "?", "?"]], "answers": ["0", "6", "12", "18", "24"]}, {"k": "coordgrid", "xmax": 12, "ymax": 24, "points": [[0, 0, ""], [3, 6, ""], [6, 12, ""], [9, 18, ""], [12, 24, ""]], "plot": True}),
+    ],
+    "youdo": [
+        ({"k": "datatable", "corner": "", "cols": ["0", "1", "2", "3"], "rows": ["x: add 1", "y: add 3"], "data": [["0", "1", "2", "3"], ["?", "?", "?", "?"]], "answers": ["0", "3", "6", "9"]}, {"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 0, ""], [1, 3, ""], [2, 6, ""], [3, 9, ""]]}),
+        ({"k": "gridmap", "coords": True, "cols": 10, "rows": 10, "toPlot": [[0, 0, ""], [3, 2, ""], [6, 4, ""], [9, 6, ""]], "char": "none"}, {"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 0, ""], [3, 2, ""], [6, 4, ""], [9, 6, ""]], "plot": True}),
+        ({"k": "datatable", "corner": "", "cols": ["0", "1", "2"], "rows": ["x: add 1", "y: add 4"], "data": [["0", "1", "2"], ["?", "?", "?"]], "answers": ["0", "4", "8"]}, {"k": "numberline", "from": 0, "to": 8, "step": 4, "jumps": [[0, 4, "+ 4"], [4, 8, "+ 4"]]}),
+        ({"k": "datatable", "corner": "", "cols": ["0", "3", "6"], "rows": ["x: add 3", "y: add 6"], "data": [["0", "3", "6"], ["?", "?", "?"]], "answers": ["0", "6", "12"]}, {"k": "coordgrid", "xmax": 12, "ymax": 12, "points": [[6, 12, ""], [6, 3, ""]], "plot": False}),
+        ({"k": "gridmap", "coords": True, "cols": 10, "rows": 10, "items": [[0, 0, ""], [2, 3, ""], [4, 6, ""], [6, 9, ""]], "char": "none"}, {"k": "coordgrid", "xmax": 10, "ymax": 10, "points": [[0, 0, ""], [2, 3, ""], [4, 6, ""], [6, 9, ""]]}),
+        ({"k": "coins", "bills": [5, 5, 5, 5], "price": "QR 20", "grade": "Grade 5"}, {"k": "datatable", "corner": "", "cols": ["0", "1", "2", "3", "4"], "rows": ["x: add 1", "y: add 5"], "data": [["0", "1", "2", "3", "4"], ["?", "?", "?", "?", "?"]], "answers": ["0", "5", "10", "15", "20"]}),
+        ({"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 3, 7], "outputs": [3, 6, 9, "?"]}, {"k": "numberline", "from": 0, "to": 21, "step": 3, "jumps": [[0, 3, "+ 3"], [3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"], [12, 15, "+ 3"], [15, 18, "+ 3"], [18, 21, "+ 3"]]}),
+        ({"k": "coordgrid", "xmax": 10, "ymax": 20, "points": [[0, 0, ""], [2, 4, ""], [4, 8, ""], [6, 12, ""], [8, 16, ""], [10, 20, ""]], "plot": True}, {"k": "datatable", "corner": "", "cols": ["0", "2", "4", "6", "8", "10"], "rows": ["x: add 2", "y: add 4"], "data": [["0", "2", "4", "6", "8", "10"], ["?", "?", "?", "?", "?", "?"]], "answers": ["0", "4", "8", "12", "16", "20"]}),
+    ],
+    "exit": [
+        ({"k": "datatable", "corner": "", "cols": ["0", "2", "4", "6"], "rows": ["x: add 2", "y: add 6"], "data": [["0", "2", "4", "6"], ["?", "?", "?", "?"]], "answers": ["0", "6", "12", "18"]}, {"k": "coordgrid", "xmax": 10, "ymax": 20, "points": [[0, 0, ""], [2, 6, ""], [4, 12, ""], [6, 18, ""]], "plot": True}),
+        ({"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 3], "outputs": [3, 6, 9], "hideRule": True}, {"k": "functionmachine", "input": 1, "rules": ["× 3"], "output": "?"}),
+    ],
+})

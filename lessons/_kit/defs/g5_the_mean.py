@@ -243,3 +243,81 @@ _support(L, {
          support=SC(["Share 20 counters into 4 cups; take 3 cups: 15."], ["Bar of 20 in 4 parts; shade 3."], "“Quarters: 4 equal parts. We take 3.”",
                     [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}, {"k": "fractionbar", "den": 4, "shaded": 3}])),
 ])
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# cubes barmodel barchart (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 7, "area": 56, "answer": 8}],
+        [{"k": "angle", "deg": 130, "hideDeg": True}, {"k": "protractor", "deg": 130}],
+        [{"k": "column", "op": "+", "a": "4,250", "b": "1,875"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,250"}, {"k": "base10", "a": 4250, "b": 1875, "op": "+"}],
+        [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}, {"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "barbuilder", "target": {"mode": "share", "total": 20, "groups": 4, "each": 5, "k": "barmodel"}}],
+    ],
+    "prereq": [
+        [{"k": "cubes", "towers": [7, 3, 5]}, {"k": "barchart", "cats": ["A", "B", "C"], "vals": [7, 3, 5], "showValues": True}],
+        [{"k": "barmodel", "mode": "share", "total": 15, "groups": 3, "each": "?"}, {"k": "barbuilder", "story": "15 ÷ 3 =", "target": {"mode": "share", "total": 15, "groups": 3, "each": "?", "k": "barmodel"}}, {"k": "column", "op": "÷", "a": "15", "b": "3", "mode": "steps"}],
+        [{"k": "multchart"}, {"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "areamodel", "a": 4, "b": 6, "split": [[4], [5, 1]]}],
+    ],
+    "ido": [
+        [{"k": "cubes", "towers": [7, 3, 5]}, {"k": "barmodel", "mode": "share", "total": 15, "groups": 3, "each": "?"}, {"k": "barchart", "cats": ["1", "2", "3"], "vals": [7, 3, 5]}],
+        [{"k": "cubes", "towers": [3, 9, 6, 10]}, {"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?"}, {"k": "barchart", "cats": ["1", "2", "3", "4"], "vals": [3, 9, 6, 10]}],
+    ],
+    "wedo": [
+        [{"k": "cubes", "towers": [2, 6, 4]}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?"}, {"k": "barchart", "cats": ["1", "2", "3"], "vals": [2, 6, 4]}],
+        [{"k": "barmodel", "mode": "share", "total": 36, "groups": 3, "each": "?"}, {"k": "barchart", "cats": ["1", "2", "3"], "vals": [12, 15, 9]}, {"k": "barbuilder", "story": "Find the mean of 12, 15 and 9.", "target": {"mode": "share", "total": 36, "groups": 3, "each": "?", "k": "barmodel"}}],
+        [{"k": "cubes", "towers": [6, 6, 6, 6, 6]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 6, "total": "?"}, {"k": "barchart", "cats": ["A", "B", "C", "D", "E"], "vals": [6, 6, 6, 6, 6], "showValues": True}],
+        [{"k": "cubes", "towers": [3, 5, 10]}, {"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?"}, {"k": "barchart", "cats": ["A", "B", "C"], "vals": [3, 5, 10], "showValues": True}],
+    ],
+    "youdo": [
+        [{"k": "cubes", "towers": [6, 2, 4]}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?"}, {"k": "barchart", "cats": ["1", "2", "3"], "vals": [6, 2, 4]}],
+        [{"k": "barmodel", "mode": "share", "total": 60, "groups": 3, "each": "?"}, {"k": "barchart", "cats": ["1", "2", "3"], "vals": [10, 20, 30]}, {"k": "barbuilder", "story": "Find the mean of 10, 20 and 30.", "target": {"mode": "share", "total": 60, "groups": 3, "each": "?", "k": "barmodel"}}],
+        [{"k": "cubes", "towers": [5, 7, 9, 3]}, {"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": "?"}, {"k": "barchart", "cats": ["1", "2", "3", "4"], "vals": [5, 7, 9, 3]}],
+        [{"k": "barmodel", "mode": "share", "total": 800, "groups": 4, "each": "?"}, {"k": "barchart", "cats": ["1", "2", "3", "4"], "vals": [200, 150, 250, 200]}, {"k": "barbuilder", "story": "4 glasses hold 200 mL, 150 mL, 250 mL and 200 mL of juice. Find the mean.", "target": {"mode": "share", "total": 800, "groups": 4, "each": "?", "k": "barmodel"}}],
+        [{"k": "cubes", "towers": [3, 5, 4]}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?"}, {"k": "barchart", "cats": ["1", "2", "3"], "vals": [3, 5, 4]}],
+        [{"k": "cubes", "towers": [1, 3, 5, 7]}, {"k": "barmodel", "mode": "share", "total": 16, "groups": 4, "each": "?"}, {"k": "barchart", "cats": ["1", "2", "3", "4"], "vals": [1, 3, 5, 7]}],
+        [{"k": "cubes", "towers": [8, 8, 8]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 8, "total": "?"}, {"k": "barchart", "cats": ["A", "B", "C"], "vals": [8, 8, 8], "showValues": True}],
+        [{"k": "cubes", "towers": [3, 3, 3, 3, 3]}, {"k": "barmodel", "mode": "share", "total": 15, "groups": 5, "each": "?"}, {"k": "barchart", "cats": ["A", "B", "C", "D", "E"], "vals": [3, 3, 3, 3, 3], "showValues": True}],
+    ],
+    "exit": [
+        [{"k": "cubes", "towers": [4, 8, 9, 3]}, {"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": "?"}, {"k": "barchart", "cats": ["1", "2", "3", "4"], "vals": [4, 8, 9, 3]}],
+        [{"k": "cubes", "towers": [11, 11, 11, 11]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 11, "total": "?"}, {"k": "barchart", "cats": ["A", "B", "C", "D"], "vals": [11, 11, 11, 11], "showValues": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 56, "rows": 7}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}),
+        ({"k": "protractor", "deg": 130}, {"k": "angle", "deg": 130, "hideDeg": True}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,250"}, {"k": "column", "op": "+", "a": "4,250", "b": "1,875"}),
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": 5}),
+    ],
+    "prereq": [
+        ({"k": "cubes", "towers": [7, 3, 5]}, {"k": "numberline", "open": True, "from": 7, "to": 10, "jumps": [[7, 10, "+3"]]}),
+        ({"k": "sharemat", "total": 15, "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 15, "groups": 3, "each": "?"}),
+        ({"k": "counters", "n": 24, "rows": 4}, {"k": "array", "rows": 6, "cols": 4, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "cubes", "towers": [7, 3, 5]}, {"k": "barmodel", "mode": "share", "total": 15, "groups": 3, "each": "?"}),
+        ({"k": "cubes", "towers": [3, 9, 6, 10]}, {"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?"}),
+    ],
+    "wedo": [
+        ({"k": "cubes", "towers": [2, 6, 4]}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?"}),
+        ({"k": "sharemat", "total": 36, "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 36, "groups": 3, "each": "?"}),
+        ({"k": "cubes", "towers": [6, 6, 6, 6, 6]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 6, "total": "?"}),
+        ({"k": "cubes", "towers": [3, 5, 10]}, {"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?"}),
+    ],
+    "youdo": [
+        ({"k": "cubes", "towers": [6, 2, 4]}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?"}),
+        ({"k": "sharemat", "total": 60, "groups": 3, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 60, "groups": 3, "each": "?"}),
+        ({"k": "cubes", "towers": [5, 7, 9, 3]}, {"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": "?"}),
+        ({"k": "barmodel", "mode": "share", "total": 800, "groups": 4, "each": "?"}, {"k": "barchart", "cats": ["1", "2", "3", "4"], "vals": [200, 150, 250, 200]}),
+        ({"k": "cubes", "towers": [3, 5, 4]}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": "?"}),
+        ({"k": "cubes", "towers": [1, 3, 5, 7]}, {"k": "barmodel", "mode": "share", "total": 16, "groups": 4, "each": "?"}),
+        ({"k": "cubes", "towers": [8, 8, 8]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 8, "total": "?"}),
+        ({"k": "cubes", "towers": [3, 3, 3, 3, 3]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 3, "total": "?"}),
+    ],
+    "exit": [
+        ({"k": "cubes", "towers": [4, 8, 9, 3]}, {"k": "barmodel", "mode": "share", "total": 24, "groups": 4, "each": "?"}),
+        ({"k": "cubes", "towers": [11, 11, 11, 11]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 11, "total": "?"}),
+    ],
+})

@@ -288,3 +288,83 @@ L["warm4_guides"] = [
                       [{"k": "barmodel", "mode": "share", "total": 1248, "groups": 4, "each": "?", "answer": 312}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# geoboard grid array fractionbar (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "row": 8}, {"k": "array", "rows": 9, "cols": 8, "showTotal": True}, {"k": "areamodel", "a": 8, "b": 9, "split": [[8], [5, 4]]}],
+        [{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 6, "rows": 3}, {"k": "multchart", "col": 6, "hit": [3, 6]}],
+        [{"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": "ends", "marks": [3500, 3650]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,650"}, {"k": "zoomline", "n": "3500", "round": "1000"}],
+        [{"k": "column", "op": "÷", "a": "1,248", "b": 4, "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 1248, "groups": 4, "each": "?", "answer": 312}, {"k": "pvchart", "digits": "1,248", "cols": ["Th", "H", "T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "geoboard", "size": 6, "shapes": [[[0, 0], [5, 0], [0, 4]]], "show": ["area"]}, {"k": "grid", "cols": 5, "rows": 4}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}],
+        [{"k": "fractionbar", "den": 2, "shaded": 2}, {"k": "fractionstrips", "dens": [1, 2], "shade": {"2": 2}}, {"k": "numberline", "from": 0, "to": 1, "den": 2, "labels": "ends", "marks": [{"at": "2/2", "show": "?", "answer": "2/2"}]}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "total": 16}, {"k": "barbuilder", "story": "Half of 16 =", "target": {"mode": "equal", "groups": 2, "total": 16, "k": "barmodel"}}],
+    ],
+    "ido": [
+        [{"k": "geoboard", "size": 7, "shapes": [[[0, 0], [6, 0], [0, 5]]], "show": ["area"]}, {"k": "grid", "cols": 6, "rows": 5}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}],
+        [{"k": "geoboard", "size": 9, "shapes": [[[0, 0], [8, 0], [0, 4]]], "show": ["area"]}, {"k": "grid", "cols": 8, "rows": 4}, {"k": "array", "rows": 4, "cols": 8, "showTotal": True}],
+        [{"k": "geoboard", "size": 7, "shapes": [[[0, 0], [6, 0], [0, 5]]], "show": ["area"]}, {"k": "grid", "cols": 6, "rows": 5}, {"k": "array", "rows": 4, "cols": 4, "showTotal": True}],
+    ],
+    "wedo": [
+        [{"k": "geoboard", "size": 9, "shapes": [[[0, 0], [8, 0], [0, 7]]], "show": ["area"]}, {"k": "grid", "cols": 8, "rows": 7}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}],
+        [{"k": "geoboard", "size": 7, "shapes": [[[0, 0], [6, 0], [0, 4]]], "show": ["area"]}, {"k": "grid", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}],
+        [{"k": "geoboard", "size": 8, "shapes": [[[0, 0], [7, 0], [0, 5]]], "show": ["area"]}, {"k": "grid", "cols": 7, "rows": 5}, {"k": "array", "rows": 5, "cols": 7, "showTotal": True}],
+        [{"k": "geoboard", "size": 9, "shapes": [[[0, 0], [8, 0], [0, 6]]], "show": ["area"]}, {"k": "grid", "cols": 8, "rows": 6}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}],
+    ],
+    "youdo": [
+        [{"k": "geoboard", "size": 7, "shapes": [[[0, 0], [6, 0], [0, 5]]], "show": ["area"]}, {"k": "grid", "cols": 6, "rows": 5}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}],
+        [{"k": "geoboard", "size": 7, "shapes": [[[0, 0], [6, 0], [0, 3]]], "show": ["area"]}, {"k": "grid", "cols": 6, "rows": 3}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [0, 4]]], "show": ["area"]}, {"k": "grid", "cols": 4, "rows": 4}, {"k": "array", "rows": 4, "cols": 4, "showTotal": True}],
+        [{"k": "geoboard", "size": 9, "shapes": [[[0, 0], [8, 0], [0, 7]]], "show": ["area"]}, {"k": "grid", "cols": 8, "rows": 7}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}],
+        [{"k": "geoboard", "size": 11, "shapes": [[[0, 0], [10, 0], [0, 5]]], "show": ["area"]}, {"k": "grid", "cols": 10, "rows": 5}, {"k": "array", "rows": 5, "cols": 10, "showTotal": True}],
+        [{"k": "geoboard", "size": 10, "shapes": [[[0, 0], [9, 0], [0, 5]]], "show": ["area"]}, {"k": "grid", "cols": 9, "rows": 5}, {"k": "array", "rows": 5, "cols": 9, "showTotal": True}],
+        [{"k": "grid", "cols": 12, "rows": 6}, {"k": "array", "rows": 4, "cols": 4, "showTotal": True}, {"k": "perimeter", "sides": [12, 6, 12, 6], "show": "both", "units": True}],
+        [{"k": "geoboard", "size": 9, "shapes": [[[0, 0], [8, 0], [0, 6]]], "show": ["area"]}, {"k": "grid", "cols": 8, "rows": 6}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}],
+    ],
+    "exit": [
+        [{"k": "geoboard", "size": 7, "shapes": [[[0, 0], [6, 0], [0, 5]]], "show": ["area"]}, {"k": "grid", "cols": 6, "rows": 5}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}],
+        [{"k": "geoboard", "size": 9, "shapes": [[[0, 0], [8, 0], [0, 4]]], "show": ["area"]}, {"k": "grid", "cols": 8, "rows": 4}, {"k": "array", "rows": 4, "cols": 8, "showTotal": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 72, "rows": 8}, {"k": "array", "rows": 9, "cols": 8, "showTotal": True}),
+        ({"k": "areatiles", "cols": 6, "rows": 3}, {"k": "grid", "cols": 6, "rows": 3}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "3,650"}, {"k": "numberline", "from": 3000, "to": 4000, "step": 100, "labels": "ends", "marks": [3500, 3650]}),
+        ({"k": "barmodel", "mode": "share", "total": 1248, "groups": 4, "each": "?", "answer": 312}, {"k": "column", "op": "÷", "a": "1,248", "b": 4, "layout": "short"}),
+    ],
+    "prereq": [
+        ({"k": "areatiles", "cols": 4, "rows": 3}, {"k": "grid", "cols": 5, "rows": 4}),
+        ({"k": "fractionbar", "den": 2, "shaded": 2}, {"k": "numberline", "from": 0, "to": 1, "den": 2, "labels": "ends", "marks": [{"at": "2/2", "show": "?", "answer": "2/2"}]}),
+        ({"k": "sharemat", "total": 16, "groups": 2, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 16, "groups": 2, "each": "?", "answer": 8}),
+    ],
+    "ido": [
+        ({"k": "areatiles", "cols": 6, "rows": 5}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}),
+        ({"k": "areatiles", "cols": 8, "rows": 4}, {"k": "array", "rows": 4, "cols": 8, "showTotal": True}),
+        ({"k": "pvchart", "digits": "4", "cols": ["O"]}, {"k": "grid", "cols": 6, "rows": 5}),
+    ],
+    "wedo": [
+        ({"k": "areatiles", "cols": 8, "rows": 7}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}),
+        ({"k": "areatiles", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "areatiles", "cols": 7, "rows": 5}, {"k": "grid", "cols": 7, "rows": 5}),
+        ({"k": "counters", "n": 30, "rows": 6}, {"k": "grid", "cols": 8, "rows": 6}),
+    ],
+    "youdo": [
+        ({"k": "areatiles", "cols": 6, "rows": 5}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}),
+        ({"k": "areatiles", "cols": 6, "rows": 3}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}),
+        ({"k": "areatiles", "cols": 4, "rows": 4}, {"k": "grid", "cols": 4, "rows": 4}),
+        ({"k": "areatiles", "cols": 8, "rows": 7}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}),
+        ({"k": "areatiles", "cols": 10, "rows": 5}, {"k": "array", "rows": 5, "cols": 10, "showTotal": True}),
+        ({"k": "areatiles", "cols": 9, "rows": 5}, {"k": "grid", "cols": 9, "rows": 5}),
+        ({"k": "areatiles", "cols": 12, "rows": 6}, {"k": "grid", "cols": 12, "rows": 6}),
+        ({"k": "areatiles", "cols": 8, "rows": 6}, {"k": "grid", "cols": 8, "rows": 6}),
+    ],
+    "exit": [
+        ({"k": "areatiles", "cols": 6, "rows": 5}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}),
+        ({"k": "areatiles", "cols": 8, "rows": 4}, {"k": "array", "rows": 4, "cols": 8, "showTotal": True}),
+    ],
+})

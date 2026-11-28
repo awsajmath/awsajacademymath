@@ -365,3 +365,83 @@ L["warm4_guides"] = [
                      "“Divide by the denominator. Multiply by the numerator.”", [{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": "?", "answer": 6}, {"k": "fractionbar", "den": 5, "shaded": 2}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# shapes2d geoboard angle dots (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 6, "row": 9}, {"k": "array", "rows": 6, "cols": 9, "split": 5, "showTotal": True}, {"k": "areamodel", "a": 6, "b": 9, "split": [[6], [5, 4]]}],
+        [{"k": "volume", "l": 2, "w": 2, "h": 2, "unit": "cubes"}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}, {"k": "multchart", "col": 2, "hit": [2, 2]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [60, 70, "?"]}, {"k": "barbuilder", "target": {"mode": "partwhole", "whole": 180, "parts": [60, 70, "?"], "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": "?", "answer": 6}, {"k": "fractionbar", "den": 5, "shaded": 2}, {"k": "barbuilder", "target": {"mode": "share", "total": 30, "groups": 5, "each": "?", "answer": 6, "k": "barmodel"}}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "angle", "deg": 90}],
+        [{"k": "shapes2d", "shapes": ["trapezoid", "parallelogram"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[1, 0], [3, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": ["rhombus"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+    ],
+    "ido": [
+        [{"k": "shapes2d", "shapes": ["square"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": ["parallelogram", "rectangle", "rhombus", "square"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[1, 0], [5, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+    ],
+    "wedo": [
+        [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": ["parallelogram"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[1, 0], [5, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+    ],
+    "youdo": [
+        [{"k": "shapes2d", "shapes": ["rhombus"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": ["rhombus", "parallelogram"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": ["parallelogram", "rectangle"], "show": ["angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[1, 0], [5, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": ["square", "trapezoid", "rhombus", "kite", "rectangle"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": ["parallelogram"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[1, 0], [5, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+        [{"k": "shapes2d", "shapes": ["rhombus", "square"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+    ],
+    "exit": [
+        [{"k": "shapes2d", "shapes": ["square", "rectangle", "trapezoid", "rhombus", "parallelogram"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "dots"}],
+        [{"k": "shapes2d", "shapes": ["square", "rhombus"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "venn", "type": "carroll", "rules": ["4 right angles", "4 equal sides"], "items": ["square", "rectangle", "rhombus", "parallelogram", "trapezoid", "kite"]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 54, "rows": 9}, {"k": "array", "rows": 6, "cols": 9, "split": 5, "showTotal": True}),
+        ({"k": "volume", "l": 2, "w": 2, "h": 2, "layers": True, "unit": "cubes"}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}),
+        ({"k": "protractor", "deg": 180}, {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": [60, 70, "?"], "answer": 50}),
+        ({"k": "sharemat", "total": 30, "groups": 5, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 30, "groups": 5, "each": "?", "answer": 6}),
+    ],
+    "prereq": [
+        ({"k": "protractor", "deg": 90}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["angles"]}),
+        ({"k": "shapes2d", "shapes": ["trapezoid", "parallelogram"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[1, 0], [3, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["rhombus"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}),
+    ],
+    "ido": [
+        ({"k": "shapes2d", "shapes": ["square"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["parallelogram", "rectangle", "rhombus", "square"], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["parallelogram", "rectangle", "rhombus", "square"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[1, 0], [5, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}),
+    ],
+    "wedo": [
+        ({"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["parallelogram", "rectangle", "rhombus", "square"], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["angles"]}),
+        ({"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["rectangle", "square"], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["parallelogram", "rhombus", "rectangle"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["parallelogram"], "show": ["sides", "angles"]}),
+    ],
+    "youdo": [
+        ({"k": "shapes2d", "shapes": ["rhombus"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["parallelogram", "rectangle", "rhombus", "square"], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["rhombus", "parallelogram"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["rhombus", "parallelogram"], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["rectangle"], "show": ["angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["parallelogram", "rectangle"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["parallelogram", "rectangle"], "show": ["angles"]}),
+        ({"k": "shapes2d", "shapes": ["square", "trapezoid", "rhombus", "kite", "rectangle"], "show": ["sides"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}, "rhombus"], "show": ["sides"]}, {"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["parallelogram"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["parallelogram", "rectangle", "rhombus", "square"], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["square", "rectangle"], "show": ["angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}),
+        ({"k": "shapes2d", "shapes": ["rhombus", "square"], "show": ["sides", "angles"]}, {"k": "geoboard", "size": 6, "shapes": [[[2, 0], [4, 2], [2, 4], [0, 2]]], "show": ["sides", "angles"]}),
+    ],
+    "exit": [
+        ({"k": "geoboard", "size": 6, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "angles"]}, {"k": "dots"}),
+        ({"k": "shapes2d", "shapes": ["square", "rhombus"], "show": ["sides", "angles"]}, {"k": "shapes2d", "shapes": ["square", "rhombus"], "show": ["sides"]}),
+    ],
+})

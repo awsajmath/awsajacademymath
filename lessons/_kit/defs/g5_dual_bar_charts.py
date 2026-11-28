@@ -265,3 +265,83 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):
     _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barchart datatable numberline ruler (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 6, "hit": [8, 6]}, {"k": "equalgroups", "groups": 6, "each": 8, "total": 48}, {"k": "array", "rows": 8, "cols": 6, "showTotal": True}],
+        [{"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [3, 4]}],
+        [{"k": "volume", "l": 6, "w": 4, "h": 2, "layers": True}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 6, "hit": [4, 6]}],
+        [{"k": "column", "op": "+", "a": "3,425", "b": "2,750"}, {"k": "pvchart", "digits": "3,425", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 3425, "b": 2750, "op": "+"}],
+    ],
+    "prereq": [
+        [{"k": "barchart", "cats": ["Apples", "Dates", "Grapes"], "vals": [8, 6, 10], "step": 2, "max": 12}, {"k": "datatable", "cols": ["Apples", "Dates", "Grapes"], "rows": ["Number"], "data": [[8, 6, 10]]}, {"k": "numberline", "from": 0, "to": 12, "step": 2, "labels": "all"}],
+        [{"k": "numberline", "from": 0, "to": 10, "step": 2, "labels": "all"}, {"k": "countingstick", "step": 2, "from": 0, "ask": 4}, {"k": "hundred", "start": 1, "end": 100, "multiples": 2, "window": [1, 20]}],
+        [{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "13", "value": 13}, {"label": "8", "value": 8}], "diff": "?"}, {"k": "pvchart", "digits": "13", "cols": ["T", "O"]}],
+    ],
+    "ido": [
+        [{"k": "barchart", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [12, 9, 13, 10, 15], "step": 2, "max": 16, "vals2": [8, 11, 7, 10, 5], "series": ["School lunch", "Home lunch"], "axis": "Children"}, {"k": "datatable", "cols": ["Sun", "Mon", "Tue", "Wed", "Thu"], "rows": ["School lunch", "Home lunch"], "data": [[12, 9, 13, 10, 15], [8, 11, 7, 10, 5]]}, {"k": "numberline", "from": 0, "to": 16, "step": 2, "labels": "all"}],
+        [{"k": "barchart", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [12, 9, 13, 10, 15], "step": 2, "max": 16, "vals2": [8, 11, 7, 10, 5], "series": ["School lunch", "Home lunch"], "axis": "Children"}, {"k": "datatable", "cols": ["Sun", "Mon", "Tue", "Wed", "Thu"], "rows": ["School lunch", "Home lunch"], "data": [[12, 9, 13, 10, 15], [8, 11, 7, 10, 5]]}, {"k": "ruler"}],
+        [{"k": "barchart", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [12, 9, 13, 10, 15], "step": 2, "max": 16, "vals2": [8, 11, 7, 10, 5], "series": ["School lunch", "Home lunch"], "axis": "Children"}, {"k": "datatable", "cols": ["Sun", "Mon", "Tue", "Wed", "Thu"], "rows": ["School lunch", "Home lunch"], "data": [[12, 9, 13, 10, 15], [8, 11, 7, 10, 5]]}, {"k": "numberline", "from": 0, "to": 14, "step": 1, "labels": "all"}],
+    ],
+    "wedo": [
+        [{"k": "barchart", "cats": ["Jan", "Feb", "Mar", "Apr"], "vals": [600, 800, 700, 900], "step": 200, "max": 1000, "vals2": [400, 1000, 500, 600], "series": ["Adults", "Children"], "axis": "Visitors"}, {"k": "datatable", "cols": ["Jan", "Feb", "Mar", "Apr"], "rows": ["Adults", "Children"], "data": [[600, 800, 700, 900], [400, 1000, 500, 600]]}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}],
+        [{"k": "barchart", "cats": ["Jan", "Feb", "Mar", "Apr"], "vals": [600, 800, 700, 900], "step": 200, "max": 1000, "vals2": [400, 1000, 500, 600], "series": ["Adults", "Children"], "axis": "Visitors"}, {"k": "datatable", "cols": ["Jan", "Feb", "Mar", "Apr"], "rows": ["Adults", "Children"], "data": [[600, 800, 700, 900], [400, 1000, 500, 600]]}, {"k": "numberline", "from": 0, "to": 1000, "step": 200, "labels": "all"}],
+        [{"k": "barchart", "cats": ["A", "B", "C"], "vals": [400, 800, 600], "step": 200}, {"k": "datatable", "cols": ["A", "B", "C"], "rows": ["Number"], "data": [[400, 800, 600]]}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}],
+        [{"k": "barchart", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [8, 5, 13, 12], "step": 2, "max": 14, "vals2": [0, 0, 0, 0], "series": ["Class A", "Class B"], "axis": "Votes"}, {"k": "datatable", "cols": ["Blue", "Yellow", "Green", "Red"], "rows": ["Class A", "Class B"], "data": [[8, 5, 13, 12], [0, 0, 0, 0]]}, {"k": "numberline", "from": 0, "to": 14, "step": 2, "labels": "all"}],
+    ],
+    "youdo": [
+        [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "step": 2, "max": 16, "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "axis": "Students"}, {"k": "datatable", "cols": ["Football", "Basketball", "Swimming", "Running"], "rows": ["Grade 4", "Grade 5"], "data": [[14, 8, 10, 6], [10, 12, 6, 9]]}, {"k": "numberline", "from": 0, "to": 16, "step": 2, "labels": "all"}],
+        [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "step": 2, "max": 16, "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "axis": "Students"}, {"k": "datatable", "cols": ["Football", "Basketball", "Swimming", "Running"], "rows": ["Grade 4", "Grade 5"], "data": [[14, 8, 10, 6], [10, 12, 6, 9]]}, {"k": "numberline", "from": 0, "to": 16, "step": 2, "labels": "all"}],
+        [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "step": 2, "max": 16, "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "axis": "Students"}, {"k": "datatable", "cols": ["Football", "Basketball", "Swimming", "Running"], "rows": ["Grade 4", "Grade 5"], "data": [[14, 8, 10, 6], [10, 12, 6, 9]]}, {"k": "ruler"}],
+        [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "step": 2, "max": 16, "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "axis": "Students"}, {"k": "datatable", "cols": ["Football", "Basketball", "Swimming", "Running"], "rows": ["Grade 4", "Grade 5"], "data": [[14, 8, 10, 6], [10, 12, 6, 9]]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all"}],
+        [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "step": 2, "max": 16, "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "axis": "Students"}, {"k": "datatable", "cols": ["Grade 4", "Grade 5"], "rows": ["Football", "Basketball", "Swimming", "Running"], "data": [[14, 10], [8, 12], [10, 6], [6, 9]]}, {"k": "ruler"}],
+        [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "step": 2, "max": 16, "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "axis": "Students"}, {"k": "datatable", "cols": ["Football", "Basketball", "Swimming", "Running"], "rows": ["Grade 4", "Grade 5"], "data": [[14, 8, 10, 6], [10, 12, 6, 9]]}, {"k": "ruler"}],
+        [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "step": 2, "max": 16, "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "axis": "Students"}, {"k": "datatable", "cols": ["Grade 4", "Grade 5"], "rows": ["Football", "Swimming"], "data": [[14, 10], [10, 6]], "totals": "rows"}, {"k": "ruler"}],
+        [{"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "step": 2, "max": 16, "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "axis": "Students"}, {"k": "datatable", "cols": ["Football", "Basketball", "Swimming", "Running"], "rows": ["Grade 4", "Grade 5"], "data": [[14, 8, 10, 6], [10, 12, 6, 9]]}, {"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all"}],
+    ],
+    "exit": [
+        [{"k": "barchart", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [12, 9, 13, 10, 15], "step": 2, "max": 16, "vals2": [8, 11, 7, 10, 5], "series": ["School lunch", "Home lunch"], "axis": "Children"}, {"k": "datatable", "cols": ["Sun", "Mon", "Tue", "Wed", "Thu"], "rows": ["School lunch", "Home lunch"], "data": [[12, 9, 13, 10, 15], [8, 11, 7, 10, 5]]}, {"k": "numberline", "from": 0, "to": 16, "step": 2, "labels": "all"}],
+        [{"k": "barchart", "cats": ["Jan", "Feb", "Mar", "Apr"], "vals": [600, 800, 700, 900], "step": 200, "max": 1000, "vals2": [400, 1000, 500, 600], "series": ["Adults", "Children"], "axis": "Visitors"}, {"k": "datatable", "cols": ["Jan", "Feb", "Mar", "Apr"], "rows": ["Adults", "Children"], "data": [[600, 800, 700, 900], [400, 1000, 500, 600]]}, {"k": "numberline", "from": 0, "to": 1000, "step": 200, "labels": "all"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "sharemat", "total": 48, "groups": 6, "mode": "share"}, {"k": "array", "rows": 8, "cols": 6, "showTotal": True}),
+        ({"k": "volume", "l": 4, "w": 3, "h": 2, "layers": True}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "volume", "l": 6, "w": 4, "h": 2, "layers": True}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "pvchart", "digits": "3,425", "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "+", "a": "3,425", "b": "2,750"}),
+    ],
+    "prereq": [
+        ({"k": "cubes", "towers": [8, 6, 10]}, {"k": "barchart", "cats": ["Apples", "Dates", "Grapes"], "vals": [8, 6, 10], "step": 2, "max": 12}),
+        ({"k": "numberline", "from": 0, "to": 10, "step": 2, "labels": "all"}, {"k": "hundred", "start": 1, "end": 100, "multiples": 2, "window": [1, 20]}),
+        ({"k": "pvchart", "digits": "13", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all"}),
+    ],
+    "ido": [
+        ({"k": "ruler"}, {"k": "barchart", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [12, 9, 13, 10, 15], "vals2": [8, 11, 7, 10, 5], "series": ["School lunch", "Home lunch"], "step": 2, "max": 16, "axis": "Children"}),
+        ({"k": "ruler"}, {"k": "barchart", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [12, 9, 13, 10, 15], "vals2": [8, 11, 7, 10, 5], "series": ["School lunch", "Home lunch"], "step": 2, "max": 16, "axis": "Children"}),
+        ({"k": "ruler"}, {"k": "barchart", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [12, 9, 13, 10, 15], "vals2": [8, 11, 7, 10, 5], "series": ["School lunch", "Home lunch"], "step": 2, "max": 16, "axis": "Children"}),
+    ],
+    "wedo": [
+        ({"k": "ruler"}, {"k": "barchart", "cats": ["Jan", "Feb", "Mar", "Apr"], "vals": [600, 800, 700, 900], "vals2": [400, 1000, 500, 600], "series": ["Adults", "Children"], "step": 200, "max": 1000, "axis": "Visitors"}),
+        ({"k": "ruler"}, {"k": "barchart", "cats": ["Jan", "Feb", "Mar", "Apr"], "vals": [600, 800, 700, 900], "vals2": [400, 1000, 500, 600], "series": ["Adults", "Children"], "step": 200, "max": 1000, "axis": "Visitors"}),
+        ({"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}, {"k": "barchart", "cats": ["A", "B", "C"], "vals": [400, 800, 600], "step": 200}),
+        ({"k": "ruler"}, {"k": "barchart", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [8, 5, 13, 12], "vals2": [0, 0, 0, 0], "series": ["Class A", "Class B"], "step": 2, "max": 14, "axis": "Votes"}),
+    ],
+    "youdo": [
+        ({"k": "ruler"}, {"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "step": 2, "max": 16, "axis": "Students"}),
+        ({"k": "ruler"}, {"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "step": 2, "max": 16, "axis": "Students"}),
+        ({"k": "ruler"}, {"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "step": 2, "max": 16, "axis": "Students"}),
+        ({"k": "ruler"}, {"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "step": 2, "max": 16, "axis": "Students"}),
+        ({"k": "ruler"}, {"k": "datatable", "cols": ["Grade 4", "Grade 5"], "rows": ["Football", "Basketball", "Swimming", "Running"], "data": [[14, 10], [8, 12], [10, 6], [6, 9]]}),
+        ({"k": "ruler"}, {"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [6, 9]}),
+        ({"k": "ruler"}, {"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "step": 2, "max": 16, "axis": "Students"}),
+        ({"k": "ruler"}, {"k": "barchart", "cats": ["Football", "Basketball", "Swimming", "Running"], "vals": [14, 8, 10, 6], "vals2": [10, 12, 6, 9], "series": ["Grade 4", "Grade 5"], "step": 2, "max": 16, "axis": "Students"}),
+    ],
+    "exit": [
+        ({"k": "barchart", "cats": ["Sun", "Mon", "Tue", "Wed", "Thu"], "vals": [12, 9, 13, 10, 15], "vals2": [8, 11, 7, 10, 5], "series": ["School lunch", "Home lunch"], "step": 2, "max": 16, "axis": "Children"}, {"k": "numberline", "from": 0, "to": 16, "step": 2, "labels": "all"}),
+        ({"k": "barchart", "cats": ["Jan", "Feb", "Mar", "Apr"], "vals": [600, 800, 700, 900], "vals2": [400, 1000, 500, 600], "series": ["Adults", "Children"], "step": 200, "max": 1000, "axis": "Visitors"}, {"k": "numberline", "from": 0, "to": 1000, "step": 200, "labels": "all"}),
+    ],
+})

@@ -384,3 +384,77 @@ L["warm4_guides"] = [
                      "“Area is how many squares cover it.”", [{"k": "array", "rows": 7, "cols": 9, "showTotal": True}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# pvchart column base10 decimalgrid numberline (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "row": 7}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}, {"k": "areamodel", "a": 7, "b": 8, "split": [[7], [5, 3]]}],
+        [{"k": "fractionbar", "den": 5, "shaded": 3}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 3}}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "3/5", "show": "?", "answer": "3/5"}]}],
+        [{"k": "column", "op": "+", "a": "3,406", "b": "2,875", "mode": "steps"}, {"k": "pvchart", "digits": "3,406", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 3406, "b": 2875, "op": "+"}],
+        [{"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "grid", "cols": 9, "rows": 7}, {"k": "multchart", "col": 9, "hit": [7, 9]}],
+    ],
+    "prereq": [
+        [{"k": "pvchart", "digits": "3.1", "cols": ["O", "t"]}, {"k": "base10", "a": "3.1", "op": "show", "whole": "flat"}, {"k": "numberline", "from": 0, "to": 4, "step": 0.1, "decimals": 1, "labels": [0, 1, 2, 3, 4], "marks": [3.1]}],
+        [{"k": "pvchart", "digits": "0.10", "cols": ["O", "t", "h"]}, {"k": "base10", "a": "0.10", "op": "show", "whole": "flat"}, {"k": "decimalgrid", "shaded": 10}],
+        [{"k": "pvchart", "digits": "0.50", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "shaded": 50, "shaded2": 0}, {"k": "thousandgrid", "shaded": 500}],
+    ],
+    "ido": [
+        [{"k": "pvchart", "digits": "2.5", "cols": ["O", "t", "h"]}, {"k": "column", "op": "+", "a": "2.5", "b": "3.16", "mode": "steps"}, {"k": "base10", "a": "2.5", "b": "3.16", "op": "+", "whole": "flat"}],
+        [{"k": "pvchart", "digits": "3.18", "cols": ["O", "t", "h"]}, {"k": "column", "op": "-", "a": "3.18", "b": "1.6", "mode": "steps"}, {"k": "base10", "a": "3.18", "b": "1.6", "op": "-", "whole": "flat"}],
+    ],
+    "wedo": [
+        [{"k": "pvchart", "digits": "6.73", "cols": ["O", "t", "h"]}, {"k": "column", "op": "-", "a": "6.73", "b": "1.3", "mode": "steps"}, {"k": "base10", "a": "6.73", "b": "1.3", "op": "-", "whole": "flat"}],
+        [{"k": "pvchart", "digits": "15.027", "cols": ["T", "O", "t", "h", "th"]}, {"k": "column", "op": "+", "a": "15.027", "b": "9.58", "mode": "steps"}, {"k": "numberline", "open": True, "from": 15.027, "to": 24.607, "jumps": [[15.027, 24.607, "+9.58"]]}],
+        [{"k": "barbuilder", "story": "A bottle holds 1.5 L of water. Sara drinks 0.65 L. How much water is left?", "target": {"mode": "partwhole", "whole": 1.5, "parts": [0.65, "?"], "unit": "L", "answer": 0.85, "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 1.5, "parts": [0.65, "?"], "unit": "L", "answer": 0.85}, {"k": "pvchart", "digits": "1.5", "cols": ["O", "t", "h"]}],
+    ],
+    "youdo": [
+        [{"k": "pvchart", "digits": "12.35", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "+", "a": "12.35", "b": "4.12", "mode": "manual"}, {"k": "base10", "a": "12.35", "b": "4.12", "op": "+", "whole": "flat"}],
+        [{"k": "pvchart", "digits": "18.62", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "-", "a": "18.62", "b": "4.31", "mode": "manual"}, {"k": "base10", "a": "18.62", "b": "4.31", "op": "-", "whole": "flat"}],
+        [{"k": "pvchart", "digits": "6.48", "cols": ["O", "t", "h"]}, {"k": "column", "op": "+", "a": "6.48", "b": "2.35", "mode": "manual"}, {"k": "base10", "a": "6.48", "b": "2.35", "op": "+", "whole": "flat"}],
+        [{"k": "pvchart", "digits": "4.5", "cols": ["O", "t", "h"]}, {"k": "column", "op": "+", "a": "4.5", "b": "2.35", "mode": "steps"}, {"k": "base10", "a": "4.5", "b": "2.35", "op": "+", "whole": "flat"}],
+        [{"k": "pvchart", "digits": "23.42", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "-", "a": "23.42", "b": "1.06", "mode": "manual"}, {"k": "base10", "a": "23.42", "b": "1.06", "op": "-", "whole": "flat"}],
+        [{"k": "pvchart", "digits": "11.84", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "-", "a": "11.84", "b": "5.3", "mode": "steps"}, {"k": "base10", "a": "11.84", "b": "5.3", "op": "-", "whole": "flat"}],
+        [{"k": "barbuilder", "story": "Plank A is 0.56 m. Plank B is 1.12 m. Plank C is 0.145 m shorter than plank B. What is the total length of all three planks?", "target": {"mode": "compare", "bars": [{"label": "B", "value": 1.12}, {"label": "C", "value": 0.975}], "diff": 0.145, "unit": "m", "k": "barmodel"}}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "B", "value": 1.12}, {"label": "C", "value": 0.975}], "diff": 0.145, "unit": "m"}, {"k": "pvchart", "digits": "1.12", "cols": ["O", "t", "h", "th"]}],
+    ],
+    "exit": [
+        [{"k": "pvchart", "digits": "12.25", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "+", "a": "12.25", "b": "3.09", "mode": "manual"}, {"k": "base10", "a": "12.25", "b": "3.09", "op": "+", "whole": "flat"}],
+        [{"k": "pvchart", "digits": "12.25", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "-", "a": "12.25", "b": "3.09", "mode": "manual"}, {"k": "base10", "a": "12.25", "b": "3.09", "op": "-", "whole": "flat"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 56, "rows": 7}, {"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 3}}, {"k": "fractionbar", "den": 5, "shaded": 3}),
+        ({"k": "pvchart", "digits": "3,406", "cols": ["Th", "H", "T", "O"]}, {"k": "column", "op": "+", "a": "3,406", "b": "2,875", "mode": "steps"}),
+        ({"k": "areatiles", "cols": 9, "rows": 7}, {"k": "grid", "cols": 9, "rows": 7}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": "3.1", "cols": ["O", "t"]}, {"k": "numberline", "from": 0, "to": 4, "step": 0.1, "decimals": 1, "labels": [0, 1, 2, 3, 4], "marks": [3.1]}),
+        ({"k": "pvchart", "digits": "0.10", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "shaded": 10}),
+        ({"k": "pvchart", "digits": "0.50", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "shaded": 50}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "digits": "2.5", "cols": ["O", "t", "h"]}, {"k": "column", "op": "+", "a": "2.5", "b": "3.16", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "3.18", "cols": ["O", "t", "h"]}, {"k": "column", "op": "-", "a": "3.18", "b": "1.6", "mode": "steps"}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": "6.73", "cols": ["O", "t", "h"]}, {"k": "column", "op": "-", "a": "6.73", "b": "1.3", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "15.027", "cols": ["T", "O", "t", "h", "th"]}, {"k": "column", "op": "+", "a": "15.027", "b": "9.58", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "1.5", "cols": ["O", "t", "h"]}, {"k": "barmodel", "mode": "partwhole", "whole": 1.5, "parts": [0.65, "?"], "unit": "L", "answer": 0.85}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": "12.35", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "+", "a": "12.35", "b": "4.12", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "18.62", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "-", "a": "18.62", "b": "4.31", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "6.48", "cols": ["O", "t", "h"]}, {"k": "column", "op": "+", "a": "6.48", "b": "2.35", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "4.5", "cols": ["O", "t", "h"]}, {"k": "column", "op": "+", "a": "4.5", "b": "2.35", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "23.42", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "-", "a": "23.42", "b": "1.06", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "11.84", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "-", "a": "11.84", "b": "5.30", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "1.12", "cols": ["O", "t", "h", "th"]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "B", "value": 1.12}, {"label": "C", "value": 0.975}], "diff": 0.145, "unit": "m"}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "digits": "12.25", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "+", "a": "12.25", "b": "3.09", "mode": "steps"}),
+        ({"k": "pvchart", "digits": "12.25", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "-", "a": "12.25", "b": "3.09", "mode": "steps"}),
+    ],
+})

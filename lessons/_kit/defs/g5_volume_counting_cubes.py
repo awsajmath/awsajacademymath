@@ -261,3 +261,81 @@ L["warm4_guides"] = [
                   [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5204}, {"k": "numberline", "from": 1800, "to": 5300, "step": 100, "labels": [1867, 1900, 5200, 5204], "jumps": [[1867, 1900, "+ 33"], [1900, 5200, "+ 3,300"], [5200, 5204, "+ 4"]]}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# volume array grid multchart (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "hit": [7, 9]}, {"k": "array", "rows": 7, "cols": 9}, {"k": "areamodel", "a": 7, "b": 9, "split": [[7], [5, 4]]}],
+        [{"k": "convert", "pair": "min-s", "rows": [1, 2, 3]}, {"k": "timer"}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "min"}, "bottom": {"from": 0, "to": 180, "step": 60, "label": "s"}, "pairs": [[1, 60], [2, 120], [3, 180]]}],
+        [{"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3}, {"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "barbuilder", "story": "3 4 of 12 =", "target": {"mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3, "k": "barmodel"}}],
+        [{"k": "column", "op": "-", "a": "5,204", "b": "1,867"}, {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5204}, {"k": "base10", "a": 5204, "b": 1867, "op": "-"}],
+    ],
+    "prereq": [
+        [{"k": "volume", "l": 3, "w": 1, "h": 2, "unit": "cubes", "layers": True}, {"k": "array", "rows": 1, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [1, 3]}],
+        [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "grid", "cols": 4, "rows": 3}, {"k": "multchart", "col": 4, "hit": [3, 4]}],
+        [{"k": "array", "rows": 3, "cols": 12}, {"k": "multchart", "col": 3, "hit": [12, 3]}, {"k": "areamodel", "a": 12, "b": 3, "split": "place"}],
+    ],
+    "ido": [
+        [{"k": "volume", "l": 3, "w": 2, "h": 3, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [2, 3]}],
+        [{"k": "volume", "l": 3, "w": 2, "h": 1, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [2, 3]}],
+        [{"k": "volume", "l": 4, "w": 3, "h": 2, "unit": "cubes", "layers": True}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [3, 4]}],
+    ],
+    "wedo": [
+        [{"k": "volume", "l": 5, "w": 2, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 5, "hit": [2, 5]}],
+        [{"k": "volume", "l": 3, "w": 2, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [2, 3]}],
+        [{"k": "volume", "l": 3, "w": 3, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [3, 3]}],
+    ],
+    "youdo": [
+        [{"k": "volume", "l": 4, "w": 2, "h": 1, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [2, 4]}],
+        [{"k": "volume", "l": 2, "w": 2, "h": 3, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}, {"k": "multchart", "col": 2, "hit": [2, 2]}],
+        [{"k": "volume", "l": 3, "w": 2, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [2, 3]}],
+        [{"k": "volume", "l": 5, "w": 2, "h": 3, "unit": "cubes", "layers": True}, {"k": "array", "rows": 2, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 5, "hit": [2, 5]}],
+        [{"k": "volume", "l": 4, "w": 2, "h": 1, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [2, 4]}],
+        [{"k": "volume", "l": 3, "w": 2, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [2, 3]}],
+        [{"k": "volume", "l": 5, "w": 4, "h": 3, "unit": "cm³", "layers": True}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 5, "hit": [4, 5]}],
+        [{"k": "volume", "l": 4, "w": 3, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [3, 4]}],
+    ],
+    "exit": [
+        [{"k": "volume", "l": 3, "w": 3, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 3, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [3, 3]}],
+        [{"k": "volume", "l": 2, "w": 2, "h": 1, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}, {"k": "multchart", "col": 2, "hit": [2, 2]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 63, "rows": 9}, {"k": "array", "rows": 7, "cols": 9}),
+        ({"k": "convert", "pair": "min-s", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 60, "total": "?", "answer": 180}),
+        ({"k": "sharemat", "total": 12, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5204}, {"k": "numberline", "from": 1800, "to": 5300, "step": 100, "labels": [1867, 1900, 5200, 5204], "jumps": [[1867, 1900, "+ 33"], [1900, 5200, "+ 3,300"], [5200, 5204, "+ 4"]]}),
+    ],
+    "prereq": [
+        ({"k": "volume", "l": 3, "w": 1, "h": 2, "unit": "cubes", "layers": True}, {"k": "array", "rows": 1, "cols": 3, "showTotal": True}),
+        ({"k": "areatiles", "cols": 4, "rows": 3}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "pvchart", "digits": "12", "cols": ["T", "O"]}, {"k": "areamodel", "a": 12, "b": 3, "split": "place"}),
+    ],
+    "ido": [
+        ({"k": "volume", "l": 3, "w": 2, "h": 3, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "volume", "l": 3, "w": 2, "h": 1, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "volume", "l": 4, "w": 3, "h": 2, "unit": "cubes", "layers": True}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "volume", "l": 5, "w": 2, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 5, "showTotal": True}),
+        ({"k": "volume", "l": 3, "w": 2, "h": 1, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "volume", "l": 3, "w": 3, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 3, "cols": 3, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "volume", "l": 4, "w": 2, "h": 1, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}),
+        ({"k": "volume", "l": 2, "w": 2, "h": 3, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}),
+        ({"k": "volume", "l": 3, "w": 2, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "volume", "l": 5, "w": 2, "h": 3, "unit": "cubes", "layers": True}, {"k": "array", "rows": 2, "cols": 5, "showTotal": True}),
+        ({"k": "volume", "l": 4, "w": 2, "h": 1, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}),
+        ({"k": "volume", "l": 3, "w": 2, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "volume", "l": 5, "w": 4, "h": 3, "unit": "cubes", "layers": True}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}),
+        ({"k": "volume", "l": 4, "w": 3, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+    ],
+    "exit": [
+        ({"k": "volume", "l": 3, "w": 3, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 3, "cols": 3, "showTotal": True}),
+        ({"k": "volume", "l": 2, "w": 2, "h": 1, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}),
+    ],
+})

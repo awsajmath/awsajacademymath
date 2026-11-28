@@ -402,3 +402,83 @@ L["warm4_guides"] = [
 
 # the renderer reads each warm-up box guide from L["warm4"][i]["guide"]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# pvslide pvchart decimalgrid (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 8, "hit": [7, 8]}, {"k": "array", "rows": 7, "cols": 8}, {"k": "areamodel", "a": 7, "b": 8, "split": [[7], [5, 3]]}],
+        [{"k": "clock", "time": "7:45", "to": "8:30"}, {"k": "timeline", "start": "7:45", "end": "8:30", "ticks": 5}],
+        [{"k": "column", "op": "-", "a": "6,203", "b": "2,875"}, {"k": "pvchart", "digits": "6203", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 6203, "b": 2875, "op": "-"}],
+        [{"k": "grid", "cols": 11, "rows": 6}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 26}, {"k": "array", "rows": 6, "cols": 11, "showTotal": True}],
+    ],
+    "prereq": [
+        [{"k": "pvslide", "n": "32", "op": "×", "by": 100, "steps": True}, {"k": "pvchart", "digits": "32", "cols": ["Th", "H", "T", "O"]}, {"k": "arrowcards", "n": "32"}],
+        [{"k": "pvchart", "digits": "2.41", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "shaded": 41}, {"k": "numberline", "from": 2.4, "to": 2.5, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [2.41]}],
+        [{"k": "pvchart", "digits": "0.3", "cols": ["O", "t"]}, {"k": "decimalgrid", "grid": 100, "shaded": 30}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [0.3]}],
+    ],
+    "ido": [
+        [{"k": "pvslide", "n": "0.3", "op": "×", "by": 10, "steps": True}, {"k": "pvchart", "digits": "0.3", "cols": ["T", "O", "t"]}, {"k": "decimalgrid", "grid": 100, "shaded": 30}],
+        [{"k": "pvslide", "n": "3.12", "op": "×", "by": 100, "steps": True}, {"k": "pvchart", "digits": "3.12", "cols": ["H", "T", "O", "t", "h"]}, {"k": "numberline", "from": 3.1, "to": 3.2, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [3.12]}],
+        [{"k": "pvslide", "n": "3.12", "op": "×", "by": 1000, "steps": True}, {"k": "pvchart", "digits": "3.12", "cols": ["Th", "H", "T", "O", "t", "h"]}, {"k": "numberline", "from": 3.1, "to": 3.2, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [3.12]}],
+    ],
+    "wedo": [
+        [{"k": "pvslide", "n": "2.3", "op": "×", "by": 100, "steps": True}, {"k": "pvchart", "digits": "2.3", "cols": ["H", "T", "O", "t"]}, {"k": "numberline", "from": 2, "to": 3, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [2.3]}],
+        [{"k": "pvslide", "n": "4.4", "op": "×", "by": 10, "steps": True}, {"k": "pvchart", "digits": "4.4", "cols": ["Th", "H", "T", "O", "t"]}, {"k": "numberline", "from": 4, "to": 5, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [4.4]}],
+        [{"k": "pvchart", "digits": "8.4", "cols": ["H", "T", "O", "t"]}, {"k": "numberline", "from": 8, "to": 9, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [8.4]}, {"k": "base10", "a": "8.4", "op": "show", "whole": "flat"}],
+        [{"k": "pvslide", "n": "7.2", "op": "×", "by": 10, "steps": True}, {"k": "pvchart", "digits": "7.2", "cols": ["Th", "H", "T", "O", "t"]}, {"k": "numberline", "from": 7, "to": 8, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [7.2]}],
+    ],
+    "youdo": [
+        [{"k": "pvslide", "n": "5.7", "op": "×", "by": 10, "steps": True}, {"k": "pvchart", "digits": "5.7", "cols": ["T", "O", "t"]}, {"k": "numberline", "from": 5, "to": 6, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [5.7]}],
+        [{"k": "pvslide", "n": "3.6", "op": "×", "by": 100, "steps": True}, {"k": "pvchart", "digits": "3.6", "cols": ["H", "T", "O", "t"]}, {"k": "numberline", "from": 3, "to": 4, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [3.6]}],
+        [{"k": "pvslide", "n": "0.86", "op": "×", "by": 100, "steps": True}, {"k": "pvchart", "digits": "0.86", "cols": ["T", "O", "t", "h"]}, {"k": "decimalgrid", "grid": 100, "shaded": 86}],
+        [{"k": "pvslide", "n": "26.53", "op": "×", "by": 10, "steps": True}, {"k": "pvchart", "digits": "26.53", "cols": ["H", "T", "O", "t", "h"]}, {"k": "numberline", "from": 26.5, "to": 26.6, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [26.53]}],
+        [{"k": "pvslide", "n": "1.03", "op": "×", "by": 100, "steps": True}, {"k": "pvchart", "digits": "1.03", "cols": ["H", "T", "O", "t", "h"]}, {"k": "numberline", "from": 1.0, "to": 1.1, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [1.03]}],
+        [{"k": "pvslide", "n": "6.058", "op": "×", "by": 1000, "steps": True}, {"k": "pvchart", "digits": "6.058", "cols": ["Th", "H", "T", "O", "t", "h", "th"]}, {"k": "numberline", "from": 6.05, "to": 6.06, "step": 0.001, "decimals": 3, "labels": "ends", "marks": [6.058]}],
+        [{"k": "pvchart", "digits": "28.6", "cols": ["Th", "H", "T", "O", "t"]}, {"k": "numberline", "from": 28, "to": 29, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [28.6]}],
+        [{"k": "pvslide", "n": "2.5", "op": "×", "by": 10, "steps": True}, {"k": "pvchart", "digits": "0.4", "cols": ["H", "T", "O", "t"]}, {"k": "decimalgrid", "grid": 100, "shaded": 40}],
+    ],
+    "exit": [
+        [{"k": "pvslide", "n": "4.7", "op": "×", "by": 100, "steps": True}, {"k": "pvchart", "digits": "4.7", "cols": ["H", "T", "O", "t"]}, {"k": "numberline", "from": 4, "to": 5, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [4.7]}],
+        [{"k": "pvslide", "n": "0.629", "op": "×", "by": 1000, "steps": True}, {"k": "pvchart", "digits": "0.629", "cols": ["Th", "H", "T", "O", "t", "h", "th"]}, {"k": "numberline", "from": 0.62, "to": 0.63, "step": 0.001, "decimals": 3, "labels": "ends", "marks": [0.629]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 56, "rows": 8}, {"k": "array", "rows": 7, "cols": 8}),
+        ({"k": "clock", "time": "7:45", "to": "8:30"}, {"k": "timeline", "start": "7:45", "end": "8:30", "ticks": 5}),
+        ({"k": "pvchart", "digits": "6203", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 2800, "to": 6300, "step": 100, "labels": [2875, 3000, 6000, 6203], "jumps": [[2875, 3000, "+ 125"], [3000, 6000, "+ 3,000"], [6000, 6203, "+ 203"]]}),
+        ({"k": "areatiles", "cols": 11, "rows": 6}, {"k": "grid", "cols": 11, "rows": 6}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": "32", "cols": ["Th", "H", "T", "O"]}, {"k": "pvchart", "digits": "3200", "cols": ["Th", "H", "T", "O"]}),
+        ({"k": "pvchart", "digits": "2.41", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "shaded": 41}),
+        ({"k": "barmodel", "mode": "equal", "groups": 10, "each": 0.3, "total": "?", "answer": 3}, {"k": "pvchart", "digits": "0.3", "cols": ["O", "t"]}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "digits": "0.3", "cols": ["T", "O", "t"]}, {"k": "decimalgrid", "grid": 100, "shaded": 30}),
+        ({"k": "pvchart", "digits": "3.12", "cols": ["H", "T", "O", "t", "h"]}, {"k": "numberline", "from": 3.1, "to": 3.2, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [3.12]}),
+        ({"k": "pvchart", "digits": "3.12", "cols": ["Th", "H", "T", "O", "t", "h"]}, {"k": "numberline", "from": 3.1, "to": 3.2, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [3.12]}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": "2.3", "cols": ["H", "T", "O", "t"]}, {"k": "numberline", "from": 2, "to": 3, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [2.3]}),
+        ({"k": "pvchart", "digits": "4.4", "cols": ["Th", "H", "T", "O", "t"]}, {"k": "numberline", "from": 4, "to": 5, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [4.4]}),
+        ({"k": "pvchart", "digits": "8.4", "cols": ["H", "T", "O", "t"]}, {"k": "numberline", "from": 8, "to": 9, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [8.4]}),
+        ({"k": "pvchart", "digits": "720", "cols": ["Th", "H", "T", "O", "t"]}, {"k": "numberline", "from": 700, "to": 800, "step": 10, "labels": "ends", "marks": [720]}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": "5.7", "cols": ["T", "O", "t"]}, {"k": "numberline", "from": 5, "to": 6, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [5.7]}),
+        ({"k": "pvchart", "digits": "3.6", "cols": ["H", "T", "O", "t"]}, {"k": "numberline", "from": 3, "to": 4, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [3.6]}),
+        ({"k": "pvchart", "digits": "0.86", "cols": ["T", "O", "t", "h"]}, {"k": "decimalgrid", "grid": 100, "shaded": 86}),
+        ({"k": "pvchart", "digits": "26.53", "cols": ["H", "T", "O", "t", "h"]}, {"k": "numberline", "from": 26.5, "to": 26.6, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [26.53]}),
+        ({"k": "pvchart", "digits": "5.5", "cols": ["Th", "H", "T", "O", "t"]}, {"k": "numberline", "from": 1.0, "to": 1.1, "step": 0.01, "decimals": 2, "labels": "ends", "marks": [1.03]}),
+        ({"k": "pvchart", "digits": "6.058", "cols": ["Th", "H", "T", "O", "t", "h", "th"]}, {"k": "numberline", "from": 6.05, "to": 6.06, "step": 0.001, "decimals": 3, "labels": "ends", "marks": [6.058]}),
+        ({"k": "pvchart", "digits": "28.6", "cols": ["Th", "H", "T", "O", "t"]}, {"k": "numberline", "from": 28, "to": 29, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [28.6]}),
+        ({"k": "pvchart", "digits": "2.5", "cols": ["H", "T", "O", "t"]}, {"k": "decimalgrid", "grid": 100, "shaded": 40}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "digits": "4.7", "cols": ["H", "T", "O", "t"]}, {"k": "numberline", "from": 4, "to": 5, "step": 0.1, "decimals": 1, "labels": "ends", "marks": [4.7]}),
+        ({"k": "pvchart", "digits": "0.629", "cols": ["H", "T", "O", "t", "h", "th"]}, {"k": "numberline", "from": 0.62, "to": 0.63, "step": 0.001, "decimals": 3, "labels": "ends", "marks": [0.629]}),
+    ],
+})

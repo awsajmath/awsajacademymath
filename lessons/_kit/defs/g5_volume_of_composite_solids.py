@@ -339,3 +339,81 @@ L["warm4_guides"] = [
                    "“Counting up from 2,478 to 6,003 finds the difference.”", [{"k": "numberline", "from": 2000, "to": 6500, "step": 500, "labels": [2000, 4000, 6000], "jumps": [[2478, 2503, "+ 25"], [2503, 6003, "+ 3,500"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# volume barmodel array (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 6, "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6}, {"k": "areamodel", "a": 6, "b": 9, "split": [[6], [5, 4]]}],
+        [{"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}, {"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "barbuilder", "target": {"mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5, "k": "barmodel"}}],
+        [{"k": "decimalgrid", "shaded": 90}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.90"}, {"k": "thousandgrid", "shaded": 900}],
+        [{"k": "column", "op": "-", "a": "6,003", "b": "2,478"}, {"k": "numberline", "from": 2000, "to": 6500, "step": 500, "labels": [2000, 4000, 6000], "jumps": [[2478, 2503, "+ 25"], [2503, 6003, "+ 3,500"]]}, {"k": "pvchart", "digits": "6,003", "cols": ["Th", "H", "T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "volume", "l": 3, "w": 2, "h": 2, "unit": "cubes", "label": "Volume: 3 by 2 by 2"}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [2, 3]}],
+        [{"k": "volume", "l": 4, "w": 3, "h": 2, "unit": "cm³", "label": "Volume: 4 by 3 by 2"}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [3, 4]}],
+        [{"k": "volume", "l": 5, "w": 2, "h": 6, "unit": "cm³", "label": "Volume: 5 by 2 by 6"}, {"k": "array", "rows": 10, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 6, "hit": [10, 6]}],
+    ],
+    "ido": [
+        [{"k": "volume", "l": 3, "w": 2, "h": 2, "unit": "cubes", "label": "Prism A: 3 by 2 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 4], "unit": "cubes", "answer": 16}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}],
+        [{"k": "volume", "l": 3, "w": 4, "h": 5, "unit": "cm³", "label": "Prism A: 3 by 4 by 5"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [60, 32], "unit": "cm³", "answer": 92}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}],
+    ],
+    "wedo": [
+        [{"k": "volume", "l": 2, "w": 2, "h": 3, "unit": "cubes", "label": "Prism A: 2 by 2 by 3"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 6], "unit": "cubes", "answer": 18}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}],
+        [{"k": "volume", "l": 2, "w": 3, "h": 4, "unit": "cm³", "label": "Prism A: 2 by 3 by 4"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 30], "unit": "cm³", "answer": 54}, {"k": "array", "rows": 3, "cols": 2, "showTotal": True}],
+        [{"k": "volume", "l": 5, "w": 3, "h": 2, "unit": "cm³", "label": "Prism A: 5 by 3 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 12], "unit": "cm³", "answer": 42}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}],
+        [{"k": "volume", "l": 6, "w": 3, "h": 1, "unit": "m³", "label": "Prism A: 6 by 3 by 1"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [18, 9], "unit": "m³", "answer": 27}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}],
+    ],
+    "youdo": [
+        [{"k": "volume", "l": 2, "w": 2, "h": 2, "unit": "cubes", "label": "Prism A: 2 by 2 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 4], "unit": "cubes", "answer": 12}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}],
+        [{"k": "volume", "l": 2, "w": 2, "h": 3, "unit": "cm³", "label": "Prism A: 2 by 2 by 3"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 6], "unit": "cm³", "answer": 18}, {"k": "array", "rows": 2, "cols": 2, "showTotal": True}],
+        [{"k": "volume", "l": 4, "w": 2, "h": 1, "unit": "cm³", "label": "Prism A: 4 by 2 by 1"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 8], "unit": "cm³", "answer": 16}, {"k": "array", "rows": 2, "cols": 4, "showTotal": True}],
+        [{"k": "volume", "l": 3, "w": 5, "h": 4, "unit": "cm³", "label": "Prism A: 3 by 5 by 4"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [60, 40], "unit": "cm³", "answer": 100}, {"k": "array", "rows": 5, "cols": 3, "showTotal": True}],
+        [{"k": "volume", "l": 5, "w": 4, "h": 2, "unit": "m³", "label": "Prism A: 5 by 4 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 30], "unit": "m³", "answer": 70}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
+        [{"k": "volume", "l": 4, "w": 3, "h": 2, "unit": "cm³", "label": "Prism A: 4 by 3 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 20], "unit": "cm³", "answer": 44}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}],
+        [{"k": "volume", "l": 4, "w": 3, "h": 2, "unit": "cm³", "label": "Bottom prism: 4 by 3 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 18], "unit": "cm³", "answer": 42}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}],
+        [{"k": "volume", "l": 4, "w": 3, "h": 5, "unit": "cm³", "label": "Prism A: 4 by 3 by 5"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [60, 18], "unit": "cm³", "answer": 78}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}],
+    ],
+    "exit": [
+        [{"k": "volume", "l": 3, "w": 2, "h": 4, "unit": "cm³", "label": "Prism A: 3 by 2 by 4"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 8], "unit": "cm³", "answer": 32}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}],
+        [{"k": "volume", "l": 5, "w": 3, "h": 2, "unit": "cm³", "label": "Prism A: 5 by 3 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 18], "unit": "cm³", "answer": 48}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "counters", "n": 54, "rows": 6}, {"k": "array", "rows": 9, "cols": 6, "showTotal": True}),
+        ({"k": "sharemat", "total": 20, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.90"}, {"k": "decimalgrid", "shaded": 90}),
+        ({"k": "pvchart", "digits": "6,003", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 2000, "to": 6500, "step": 500, "labels": [2000, 4000, 6000], "jumps": [[2478, 2503, "+ 25"], [2503, 6003, "+ 3,500"]]}),
+    ],
+    "prereq": [
+        ({"k": "volume", "l": 3, "w": 2, "h": 2, "unit": "cubes", "label": "3 by 2 by 2"}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "volume", "l": 4, "w": 3, "h": 2, "unit": "cm³", "label": "4 by 3 by 2"}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "volume", "l": 5, "w": 2, "h": 6, "unit": "cm³", "label": "5 by 2 by 6"}, {"k": "multchart", "col": 6, "hit": [10, 6]}),
+    ],
+    "ido": [
+        ({"k": "volume", "l": 3, "w": 2, "h": 2, "unit": "cubes", "label": "Prism A: 3 by 2 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 4], "unit": "cubes", "answer": 16}),
+        ({"k": "volume", "l": 3, "w": 4, "h": 5, "unit": "cm³", "label": "Prism A: 3 by 4 by 5"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [60, 32], "unit": "cm³", "answer": 92}),
+    ],
+    "wedo": [
+        ({"k": "volume", "l": 2, "w": 2, "h": 3, "unit": "cubes", "label": "Prism A: 2 by 2 by 3"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 6], "unit": "cubes", "answer": 18}),
+        ({"k": "volume", "l": 2, "w": 3, "h": 4, "unit": "cm³", "label": "Prism A: 2 by 3 by 4"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 30], "unit": "cm³", "answer": 54}),
+        ({"k": "volume", "l": 5, "w": 3, "h": 2, "unit": "cm³", "label": "Prism A: 5 by 3 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 12], "unit": "cm³", "answer": 42}),
+        ({"k": "volume", "l": 6, "w": 3, "h": 1, "unit": "m³", "label": "Prism A: 6 by 3 by 1"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [18, 9], "unit": "m³", "answer": 27}),
+    ],
+    "youdo": [
+        ({"k": "volume", "l": 2, "w": 2, "h": 2, "unit": "cubes", "label": "Prism A: 2 by 2 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 4], "unit": "cubes", "answer": 12}),
+        ({"k": "volume", "l": 2, "w": 2, "h": 3, "unit": "cm³", "label": "Prism A: 2 by 2 by 3"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 6], "unit": "cm³", "answer": 18}),
+        ({"k": "volume", "l": 4, "w": 2, "h": 1, "unit": "cm³", "label": "Prism A: 4 by 2 by 1"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 8], "unit": "cm³", "answer": 16}),
+        ({"k": "volume", "l": 3, "w": 5, "h": 4, "unit": "cm³", "label": "Prism A: 3 by 5 by 4"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [60, 40], "unit": "cm³", "answer": 100}),
+        ({"k": "volume", "l": 5, "w": 4, "h": 2, "unit": "m³", "label": "Prism A: 5 by 4 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 30], "unit": "m³", "answer": 70}),
+        ({"k": "volume", "l": 4, "w": 3, "h": 2, "unit": "cm³", "label": "Prism A: 4 by 3 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 20], "unit": "cm³", "answer": 44}),
+        ({"k": "volume", "l": 4, "w": 3, "h": 2, "unit": "cm³", "label": "Prism A: 4 by 3 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 18], "unit": "cm³", "answer": 42}),
+        ({"k": "volume", "l": 4, "w": 3, "h": 5, "unit": "cm³", "label": "Prism A: 4 by 3 by 5"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [60, 18], "unit": "cm³", "answer": 78}),
+    ],
+    "exit": [
+        ({"k": "volume", "l": 3, "w": 2, "h": 4, "unit": "cm³", "label": "Prism A: 3 by 2 by 4"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [24, 8], "unit": "cm³", "answer": 32}),
+        ({"k": "volume", "l": 5, "w": 3, "h": 2, "unit": "cm³", "label": "Prism A: 5 by 3 by 2"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 18], "unit": "cm³", "answer": 48}),
+    ],
+})

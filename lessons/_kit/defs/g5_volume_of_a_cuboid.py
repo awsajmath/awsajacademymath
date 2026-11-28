@@ -250,3 +250,81 @@ L["warm4_guides"] = [
                      tools=[{"k": "pvchart", "cols": ["O", "t", "h"], "digits": 3.25}, {"k": "column", "op": "-", "a": 3.25, "b": 1.1}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# volume array column (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "row": 12, "col": 4}, {"k": "equalgroups", "groups": 4, "each": 12, "total": 48}, {"k": "array", "rows": 12, "cols": 4, "showTotal": True}],
+        [{"k": "numberline", "from": 3400, "to": 3500, "step": 10, "labels": [3400, 3450, 3500], "marks": [3462]}, {"k": "zoomline", "n": "3,462", "round": "100"}, {"k": "pvchart", "digits": "3,462", "cols": ["Th", "H", "T", "O"]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 3}, {"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 3}}, {"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": "ends", "marks": [{"at": "3/4", "show": "?", "answer": "3/4"}]}],
+        [{"k": "column", "op": "-", "a": 3.25, "b": 1.1}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": 3.25}, {"k": "base10", "a": 3.25, "b": 1.1, "op": "-", "whole": "flat"}],
+    ],
+    "prereq": [
+        [{"k": "volume", "l": 3, "w": 2, "h": 2, "unit": "cm³"}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [2, 3]}],
+        [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "grid", "cols": 6, "rows": 4}, {"k": "perimeter", "sides": [6, 4, 6, 4], "show": "both", "units": True}],
+        [{"k": "volume", "l": 4, "w": 5, "h": 3, "unit": "cubes"}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "column", "op": "x", "a": "4", "b": "5", "mode": "steps"}],
+    ],
+    "ido": [
+        [{"k": "volume", "l": 4, "w": 3, "h": 2, "unit": "cm³"}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [3, 4]}],
+        [{"k": "volume", "l": 6, "w": 4, "h": 8, "unit": "cm³"}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 6, "hit": [4, 6]}],
+        [{"k": "volume", "l": 5, "w": 3, "h": "?", "unit": "m³", "volume": 60}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "column", "op": "x", "a": "5", "b": "3", "mode": "steps"}],
+    ],
+    "wedo": [
+        [{"k": "volume", "l": 5, "w": 3, "h": 4, "unit": "cm³"}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 5, "hit": [3, 5]}],
+        [{"k": "volume", "l": 10, "w": 2, "h": 3, "unit": "cm³"}, {"k": "array", "rows": 2, "cols": 10, "showTotal": True}, {"k": "column", "op": "+", "a": "10", "b": "2", "mode": "steps"}],
+        [{"k": "volume", "l": 2, "w": 3, "h": 4, "unit": "cubes"}, {"k": "array", "rows": 3, "cols": 2, "showTotal": True}, {"k": "column", "op": "x", "a": "2", "b": "3", "mode": "steps"}],
+    ],
+    "youdo": [
+        [{"k": "volume", "l": 3, "w": 2, "h": 5, "unit": "cm³"}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [2, 3]}],
+        [{"k": "volume", "l": 10, "w": 4, "h": 2, "unit": "cm³"}, {"k": "array", "rows": 4, "cols": 10, "showTotal": True}, {"k": "multchart", "col": 10, "hit": [4, 10]}],
+        [{"k": "volume", "l": 6, "w": 5, "h": 2, "unit": "cm³"}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 6, "hit": [5, 6]}],
+        [{"k": "volume", "l": 7, "w": 5, "h": 3, "unit": "m³"}, {"k": "array", "rows": 5, "cols": 7, "showTotal": True}, {"k": "multchart", "col": 7, "hit": [5, 7]}],
+        [{"k": "volume", "l": 4, "w": 3, "h": 4, "unit": "cubes"}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [3, 4]}],
+        [{"k": "volume", "l": 6, "w": 3, "h": "?", "unit": "cm³", "volume": 72}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "column", "op": "x", "a": "6", "b": "3", "mode": "steps"}],
+        [{"k": "volume", "l": 5, "w": 5, "h": 5, "unit": "m³"}, {"k": "array", "rows": 5, "cols": 5, "showTotal": True}, {"k": "column", "op": "x", "a": "2", "b": "3", "mode": "steps"}],
+        [{"k": "volume", "l": 10, "w": 6, "h": 4, "unit": "cm³"}, {"k": "array", "rows": 6, "cols": 10, "showTotal": True}, {"k": "multchart", "col": 10, "hit": [6, 10]}],
+    ],
+    "exit": [
+        [{"k": "volume", "l": 5, "w": 4, "h": 6, "unit": "cm³"}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 5, "hit": [4, 5]}],
+        [{"k": "volume", "l": 9, "w": 8, "h": 7, "unit": "m³"}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}, {"k": "column", "op": "x", "a": 72, "b": 7}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "sharemat", "total": 48, "groups": 4, "mode": "share"}, {"k": "areamodel", "a": 12, "b": 4, "split": "place"}),
+        ({"k": "pvchart", "digits": "3,462", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 3400, "to": 3500, "step": 10, "labels": [3400, 3450, 3500], "marks": [3462]}),
+        ({"k": "pvchart", "digits": "4", "cols": ["O"]}, {"k": "fractionbar", "den": 4, "shaded": 3}),
+        ({"k": "pvchart", "cols": ["O", "t", "h"], "digits": 3.25}, {"k": "column", "op": "-", "a": 3.25, "b": 1.1}),
+    ],
+    "prereq": [
+        ({"k": "volume", "l": 3, "w": 2, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "areatiles", "cols": 6, "rows": 4}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "volume", "l": 4, "w": 5, "h": 3, "unit": "cubes", "layers": True}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "volume", "l": 4, "w": 3, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "volume", "l": 6, "w": 4, "h": 8, "unit": "cm³", "layers": True}, {"k": "array", "rows": 4, "cols": 6, "showTotal": True}),
+        ({"k": "volume", "l": 5, "w": 3, "h": "?", "unit": "m³", "volume": 60}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}),
+    ],
+    "wedo": [
+        ({"k": "volume", "l": 5, "w": 3, "h": 4, "unit": "cm³", "layers": True}, {"k": "array", "rows": 3, "cols": 5, "showTotal": True}),
+        ({"k": "volume", "l": 10, "w": 2, "h": 3, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 10, "showTotal": True}),
+        ({"k": "volume", "l": 2, "w": 3, "h": 4, "unit": "cubes", "layers": True}, {"k": "array", "rows": 3, "cols": 2, "showTotal": True}),
+    ],
+    "youdo": [
+        ({"k": "volume", "l": 3, "w": 2, "h": 5, "unit": "cm³", "layers": True}, {"k": "array", "rows": 2, "cols": 3, "showTotal": True}),
+        ({"k": "volume", "l": 10, "w": 4, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 4, "cols": 10, "showTotal": True}),
+        ({"k": "volume", "l": 6, "w": 5, "h": 2, "unit": "cm³", "layers": True}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}),
+        ({"k": "volume", "l": 7, "w": 5, "h": 3, "unit": "m³", "layers": True}, {"k": "array", "rows": 5, "cols": 7, "showTotal": True}),
+        ({"k": "volume", "l": 4, "w": 3, "h": 4, "unit": "cubes", "layers": True}, {"k": "array", "rows": 3, "cols": 4, "showTotal": True}),
+        ({"k": "volume", "l": 6, "w": 3, "h": "?", "unit": "cm³", "volume": 72}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}),
+        ({"k": "volume", "l": 2, "w": 3, "h": 4, "unit": "cubes", "layers": True}, {"k": "array", "rows": 5, "cols": 5, "showTotal": True}),
+        ({"k": "volume", "l": 10, "w": 6, "h": 4, "unit": "cm³", "layers": True}, {"k": "array", "rows": 6, "cols": 10, "showTotal": True}),
+    ],
+    "exit": [
+        ({"k": "volume", "l": 5, "w": 4, "h": 6, "unit": "cm³", "layers": True}, {"k": "array", "rows": 4, "cols": 5, "showTotal": True}),
+        ({"k": "volume", "l": 9, "w": 8, "h": 7, "unit": "m³", "layers": True}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}),
+    ],
+})

@@ -281,3 +281,83 @@ L["warm4_guides"] = [
                      tools=[{"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "marks": [4.67]}, {"k": "decimalgrid", "shaded": 67}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barmodel doublenumberline percentgrid decimalgrid column (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "column", "op": "÷", "a": 720, "b": 6, "layout": "short"}, {"k": "barmodel", "mode": "share", "total": 720, "groups": 6, "each": "?", "answer": 120}, {"k": "pvchart", "digits": "720", "cols": ["H", "T", "O"]}],
+        [{"k": "barmodel", "mode": "share", "total": 80, "groups": 4, "each": "?", "answer": 20}, {"k": "barbuilder", "story": "25% of 80 =", "target": {"mode": "share", "total": 80, "groups": 4, "each": "?", "answer": 20, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}, {"k": "equalgroups", "groups": 4, "each": 9, "total": 36}, {"k": "barbuilder", "story": "Solve. 4y = 36 y =", "target": {"mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9, "k": "barmodel"}}],
+        [{"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "marks": [4.67]}, {"k": "decimalgrid", "shaded": 67}, {"k": "zoomline", "n": "4.67"}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "share", "total": 350, "groups": 10, "each": 35.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 350, "step": 35, "label": "amount"}, "pairs": [[100, 350], [10, "?"]], "answers": [35]}, {"k": "percentgrid", "shaded": 10}],
+        [{"k": "barmodel", "mode": "share", "total": 100, "groups": 4, "each": 25.0}, {"k": "percentgrid", "shaded": 25}, {"k": "decimalgrid", "grid": 100, "shaded": 25}],
+        [{"k": "column", "op": "x", "a": "70", "b": "10", "mode": "steps"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "700"}, {"k": "base10", "a": 700, "op": "show"}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 2, "each": 250.0, "answer": 500}, {"k": "percentgrid", "shaded": 50}, {"k": "decimalgrid", "grid": 100, "shaded": 50}],
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 4, "each": 250.0, "answer": 1000}, {"k": "percentgrid", "shaded": 25}, {"k": "decimalgrid", "grid": 100, "shaded": 25}],
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 70.0, "answer": 700}, {"k": "percentgrid", "shaded": 30}, {"k": "decimalgrid", "grid": 100, "shaded": 30}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 342.0, "answer": 3420}, {"k": "percentgrid", "shaded": 10}, {"k": "decimalgrid", "grid": 100, "shaded": 10}],
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 200.0, "answer": 2000}, {"k": "percentgrid", "shaded": 10}, {"k": "decimalgrid", "grid": 100, "shaded": 10}],
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 30, "answer": 300}, {"k": "percentgrid", "shaded": 12}, {"k": "decimalgrid", "grid": 100, "shaded": 12}],
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 4, "each": 35.0, "answer": 140}, {"k": "percentgrid", "shaded": 25}, {"k": "decimalgrid", "grid": 100, "shaded": 25}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 4, "each": 60.0, "answer": 240}, {"k": "percentgrid", "shaded": 25}, {"k": "decimalgrid", "grid": 100, "shaded": 25}],
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 2, "each": 342.0, "answer": 684}, {"k": "percentgrid", "shaded": 50}, {"k": "decimalgrid", "grid": 100, "shaded": 50}],
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 15.0, "answer": 150}, {"k": "percentgrid", "shaded": 20}, {"k": "decimalgrid", "grid": 100, "shaded": 20}],
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 5, "each": 60.0, "answer": 300}, {"k": "percentgrid", "shaded": 20}, {"k": "barbuilder", "story": "Find the missing numbers.", "target": {"mode": "share", "total": "?", "groups": 5, "each": 60.0, "answer": 300, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "share", "total": 400, "groups": 4, "each": 100.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 300, "step": 30, "label": "amount"}, "pairs": [[100, 300], [100, "?"]], "answers": [300]}, {"k": "percentgrid", "shaded": 100}],
+        [{"k": "barmodel", "mode": "share", "total": 40, "groups": 4, "each": 10.0}, {"k": "doublenumberline", "top": {"from": 0, "to": 100, "step": 10, "label": "%"}, "bottom": {"from": 0, "to": 80, "step": 8, "label": "amount"}, "pairs": [[100, 80], [50, "?"]], "answers": [40]}, {"k": "percentgrid", "shaded": 50}],
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 47.0, "answer": 470}, {"k": "percentgrid", "shaded": 40}, {"k": "decimalgrid", "grid": 100, "shaded": 40}],
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 5.0, "answer": 50}, {"k": "percentgrid", "shaded": 60}, {"k": "decimalgrid", "grid": 100, "shaded": 60}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 4, "each": 45, "answer": 180}, {"k": "percentgrid", "shaded": 25}, {"k": "decimalgrid", "grid": 100, "shaded": 25}],
+        [{"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 60, "answer": 600}, {"k": "percentgrid", "shaded": 15}, {"k": "decimalgrid", "grid": 100, "shaded": 15}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "barmodel", "mode": "share", "total": 720, "groups": 6, "each": "?", "answer": 120}, {"k": "column", "op": "÷", "a": 720, "b": 6, "layout": "short"}),
+        ({"k": "barmodel", "mode": "share", "total": 80, "groups": 4, "each": "?", "answer": 20}, {"k": "barbuilder", "story": "25% of 80 =", "target": {"mode": "share", "total": 80, "groups": 4, "each": "?", "answer": 20, "k": "barmodel"}}),
+        ({"k": "sharemat", "total": 36, "groups": 4, "mode": "share"}, {"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}),
+        ({"k": "decimalgrid", "shaded": 67}, {"k": "numberline", "from": 4.6, "to": 4.7, "step": 0.01, "decimals": 2, "marks": [4.67]}),
+    ],
+    "prereq": [
+        ({"k": "barmodel", "mode": "share", "total": 350, "groups": 10, "each": "?", "answer": 35}, {"k": "barmodel", "mode": "share", "total": 350, "groups": 10, "each": 35.0}),
+        ({"k": "decimalgrid", "grid": 100, "shaded": 25}, {"k": "barmodel", "mode": "share", "total": 100, "groups": "?", "each": 25, "answer": 4}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 70}, {"k": "column", "op": "x", "a": "70", "b": "10", "mode": "steps"}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 2, "each": 250, "answer": 500}, {"k": "decimalgrid", "grid": 100, "shaded": 50}),
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 4, "each": 250, "answer": 1000}, {"k": "decimalgrid", "grid": 100, "shaded": 25}),
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 70, "answer": 700}, {"k": "decimalgrid", "grid": 100, "shaded": 30}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 342, "answer": 3420}, {"k": "decimalgrid", "grid": 100, "shaded": 10}),
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 200, "answer": 2000}, {"k": "decimalgrid", "grid": 100, "shaded": 10}),
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 30, "answer": 300}, {"k": "decimalgrid", "grid": 100, "shaded": 12}),
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 4, "each": 35, "answer": 140}, {"k": "decimalgrid", "grid": 100, "shaded": 25}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 4, "each": 60, "answer": 240}, {"k": "decimalgrid", "grid": 100, "shaded": 25}),
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 2, "each": 342, "answer": 684}, {"k": "decimalgrid", "grid": 100, "shaded": 50}),
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 5, "each": 30, "answer": 150}, {"k": "decimalgrid", "grid": 100, "shaded": 20}),
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 5, "each": 60, "answer": 300}, {"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 40, "answer": 400}),
+        ({"k": "barmodel", "mode": "share", "total": 400, "groups": "?", "each": 100, "answer": 4}, {"k": "barmodel", "mode": "share", "total": 300, "groups": "?", "each": 30, "answer": 10}),
+        ({"k": "barmodel", "mode": "share", "total": 80, "groups": 2, "each": "?", "answer": 40}, {"k": "barmodel", "mode": "share", "total": 40, "groups": 4, "each": "?", "answer": 10}),
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 47, "answer": 470}, {"k": "decimalgrid", "grid": 100, "shaded": 40}),
+        ({"k": "equalgroups", "groups": 10, "each": 5, "total": "?"}, {"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 5, "answer": 50}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 4, "each": 45, "answer": 180}, {"k": "decimalgrid", "grid": 100, "shaded": 25}),
+        ({"k": "barmodel", "mode": "share", "total": "?", "groups": 10, "each": 60, "answer": 600}, {"k": "decimalgrid", "grid": 100, "shaded": 15}),
+    ],
+})

@@ -327,3 +327,81 @@ L["warm4_guides"] = [
                    [{"k": "column", "op": "-", "a": "7003", "b": "2648"}])),
 ]
 for w_, g_ in zip(L["warm4"], L["warm4_guides"]): w_["guide"] = g_
+
+# ---------- best tools (G5 wave, 27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# barmodel expression multchart (lesson order); word problems: barbuilder (planned) then barmodel. Support: (concrete_tool, visual_tool).
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "hit": [9, 9]}, {"k": "array", "rows": 9, "cols": 9, "showTotal": True}, {"k": "areamodel", "mode": "divide", "a": "?", "b": 9, "area": 81, "answer": 9}],
+        [{"k": "array", "rows": 3, "cols": 7, "showTotal": True}, {"k": "multchart", "col": 7, "hit": [3, 7]}, {"k": "areamodel", "a": 3, "b": 7, "split": [[3], [5, 2]]}],
+        [{"k": "numberline", "from": 4800, "to": 4900, "step": 10, "labels": "all", "marks": [4850]}, {"k": "zoomline", "n": "4,850", "round": "100"}, {"k": "pvchart", "digits": "4,850", "cols": ["Th", "H", "T", "O"]}],
+        [{"k": "column", "op": "-", "a": "7003", "b": "2648"}, {"k": "pvchart", "digits": "7003", "cols": ["Th", "H", "T", "O"]}, {"k": "base10", "a": 7003, "b": 2648, "op": "-"}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 7], "answer": 12}, {"k": "expression", "expr": "(5 + 7) × 2", "steps": True, "model": True}, {"k": "barbuilder", "story": "(5 + 7) × 2 =", "target": {"mode": "partwhole", "whole": "?", "parts": [5, 7], "answer": 12, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 9, "total": "?", "answer": 18}, {"k": "multchart", "col": 2, "hit": [9, 2]}, {"k": "barbuilder", "story": "double 9 =", "target": {"mode": "equal", "groups": 2, "each": 9, "total": "?", "answer": 18, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 5], "answer": 9}, {"k": "expression", "expr": "4 × 5 4 + 5 5 − 4", "steps": True, "model": True}, {"k": "multchart", "col": 5, "hit": [4, 5]}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 7], "answer": 15}, {"k": "barbuilder", "story": "Write an expression: add 8 and 7, then multiply by 2.", "target": {"mode": "partwhole", "whole": "?", "parts": [8, 7], "answer": 15, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 1, "total": "?"}, {"k": "expression", "expr": "3 × (18,932 + 921)", "steps": True, "model": True}, {"k": "barbuilder", "story": "How does 3 × (18,932 + 921) compare with 18,932 + 921? Do not work it out.", "target": {"mode": "equal", "groups": 3, "each": 1, "total": "?", "k": "barmodel"}}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3, "?"], "answer": 7}, {"k": "barbuilder", "story": "Write an expression: subtract 3 from 10, then multiply by 4.", "target": {"mode": "partwhole", "whole": 10, "parts": [3, "?"], "answer": 7, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 9], "answer": 15}, {"k": "barbuilder", "story": "Write an expression: add 6 and 9, then divide by 3.", "target": {"mode": "partwhole", "whole": "?", "parts": [6, 9], "answer": 15, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [4, "?"], "answer": 8}, {"k": "expression", "expr": "5 × (12 − 4)", "steps": True, "model": True}, {"k": "barbuilder", "story": "Circle the words that match 5 × (12 − 4).", "target": {"mode": "partwhole", "whole": 12, "parts": [4, "?"], "answer": 8, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "share", "total": 1, "groups": 2, "each": "?"}, {"k": "expression", "expr": "(562 + 438) ÷ 2", "steps": True, "model": True}, {"k": "barbuilder", "story": "Compare (562 + 438) ÷ 2 with 562 + 438. Do not work it out.", "target": {"mode": "share", "total": 1, "groups": 2, "each": "?", "k": "barmodel"}}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 5], "answer": 9}, {"k": "barbuilder", "story": "Write an expression: add 4 and 5, then multiply by 3.", "target": {"mode": "partwhole", "whole": "?", "parts": [4, 5], "answer": 9, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [2, "?"], "answer": 7}, {"k": "barbuilder", "story": "Write an expression: subtract 2 from 9, then multiply by 6.", "target": {"mode": "partwhole", "whole": 9, "parts": [2, "?"], "answer": 7, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [20, 30], "answer": 50}, {"k": "expression", "expr": "2 × 20 + 30", "steps": True, "model": True}, {"k": "barbuilder", "story": "Circle the expression for “the sum of 20 and 30, then double it”.", "target": {"mode": "partwhole", "whole": "?", "parts": [20, 30], "answer": 50, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [6, "?"], "answer": 9}, {"k": "barbuilder", "story": "Write it in words.", "target": {"mode": "partwhole", "whole": 15, "parts": [6, "?"], "answer": 9, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 1, "total": "?"}, {"k": "expression", "expr": "4 × (2,345 + 678)", "steps": True, "model": True}, {"k": "barbuilder", "story": "Do not work it out. Complete the sentence.", "target": {"mode": "equal", "groups": 4, "each": 1, "total": "?", "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 73, "total": "?", "answer": 511}, {"k": "expression", "expr": "7 × (48 + 25)", "steps": True, "model": True}, {"k": "barbuilder", "story": "Circle the larger one. Do not work it out.", "target": {"mode": "equal", "groups": 7, "each": 73, "total": "?", "answer": 511, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20}, {"k": "barbuilder", "story": "Sam has 12 stickers. Sam gets 8 more. Then Sam shares them equally among 4 friends. Write one expression.", "target": {"mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 1625, "total": "?", "answer": 4875}, {"k": "expression", "expr": "(1,250 + 375) + 3", "steps": True, "model": True}, {"k": "barbuilder", "story": "Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Circle Yes or No. Fix the expression.", "target": {"mode": "equal", "groups": 3, "each": 1625, "total": "?", "answer": 4875, "k": "barmodel"}}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 6], "answer": 15}, {"k": "barbuilder", "story": "Write an expression: add 9 and 6, then multiply by 5.", "target": {"mode": "partwhole", "whole": "?", "parts": [9, 6], "answer": 15, "k": "barmodel"}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 1, "total": "?"}, {"k": "expression", "expr": "2 × (3,456 + 128)", "steps": True, "model": True}, {"k": "barbuilder", "story": "Do not work it out. How does 2 × (3,456 + 128) compare with 3,456 + 128?", "target": {"mode": "equal", "groups": 2, "each": 1, "total": "?", "k": "barmodel"}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "pvchart", "digits": "81", "cols": ["T", "O"]}, {"k": "array", "rows": 9, "cols": 9, "showTotal": True}),
+        ({"k": "counters", "n": 23, "rows": 23}, {"k": "array", "rows": 1, "cols": 23}),
+        ({"k": "pvchart", "digits": "4,850", "cols": ["Th", "H", "T", "O"]}, {"k": "numberline", "from": 4800, "to": 4900, "step": 10, "labels": "all", "marks": [4850]}),
+        ({"k": "base10", "a": 7003, "b": 2648, "op": "-"}, {"k": "column", "op": "-", "a": "7003", "b": "2648"}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": "5", "cols": ["O"]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 7], "answer": 12}),
+        ({"k": "equalgroups", "groups": 2, "each": 9, "total": "?"}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 9, "total": "?", "answer": 18}),
+        ({"k": "pvchart", "digits": "4", "cols": ["O"]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 5], "answer": 9}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 7], "answer": 15}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 15, "total": "?", "answer": 30}),
+        ({"k": "pvchart", "digits": "18,932", "cols": ["TTh", "Th", "H", "T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 1, "total": "?"}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3, "?"], "answer": 7}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 7, "total": "?", "answer": 28}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 9], "answer": 15}, {"k": "barmodel", "mode": "share", "total": 15, "groups": 3, "each": "?", "answer": 5}),
+        ({"k": "pvchart", "digits": "12", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [4, "?"], "answer": 8}),
+        ({"k": "pvchart", "digits": "562", "cols": ["H", "T", "O"]}, {"k": "barmodel", "mode": "share", "total": 1, "groups": 2, "each": "?"}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 5], "answer": 9}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 9, "total": "?", "answer": 27}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 9, "parts": [2, "?"], "answer": 7}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 7, "total": "?", "answer": 42}),
+        ({"k": "pvchart", "digits": "2", "cols": ["O"]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [20, 30], "answer": 50}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [6, "?"], "answer": 9}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 9, "total": "?", "answer": 18}),
+        ({"k": "pvchart", "digits": "2,345", "cols": ["Th", "H", "T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 1, "total": "?"}),
+        ({"k": "pvchart", "digits": "48", "cols": ["T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 73, "total": "?", "answer": 511}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 8], "answer": 20}, {"k": "barmodel", "mode": "share", "total": 20, "groups": 4, "each": "?", "answer": 5}),
+        ({"k": "pvchart", "digits": "1,250", "cols": ["Th", "H", "T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 1625, "total": "?", "answer": 4875}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 6], "answer": 15}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 15, "total": "?", "answer": 75}),
+        ({"k": "pvchart", "digits": "3,456", "cols": ["Th", "H", "T", "O"]}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 1, "total": "?"}),
+    ],
+})
