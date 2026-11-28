@@ -337,3 +337,6 @@ _sst(L, {
         ({"k": "barmodel", "mode": "share", "total": 6000, "groups": 100, "each": "?"}, {"k": "decimalgrid", "shaded": 99, "show": "hidden"}),
     ],
 })
+
+# Off-grade audit (Tim, 28 Nov: GCF/LCM and percent are Grade 6; "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 5 CCSS: Percentages are Grade 6 (6.RP.A.3); not in the K-5 CCSS."
