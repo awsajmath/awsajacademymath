@@ -38,8 +38,8 @@ def compute(kit, index):
     for g, G in P['grades'].items():
         gg = GID.get(g, g)
         for w in G['weeks']:
-            for tr in ('standard', 'priority', 'intervention'):
-                for st in (w['t'].get(tr) or {}).get('st', []):
+            for tr in ('standard', 'priority', 'essential'):   # Essential pacing (old key 'intervention' still read)
+                for st in (w['t'].get(tr) or w['t'].get({'essential': 'intervention'}.get(tr, tr)) or {}).get('st', []):
                     if st.get('f') in ('exam', 'map') or (st.get('g') and st.get('g') != gg): continue
                     cal.setdefault(gg, set()).add(norm(st.get('n')))
     out = {g: {} for g in GRADES}

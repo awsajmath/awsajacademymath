@@ -1,0 +1,44 @@
+{
+ "G1": {
+  "essential": 65,
+  "priority": 115,
+  "standard": 137,
+  "support_pills": 342
+ },
+ "G2": {
+  "essential": 85,
+  "priority": 125,
+  "standard": 158,
+  "support_pills": 389
+ },
+ "G3": {
+  "essential": 86,
+  "priority": 127,
+  "standard": 161,
+  "support_pills": 399
+ },
+ "G4": {
+  "essential": 100,
+  "priority": 126,
+  "standard": 167,
+  "support_pills": 410
+ },
+ "G5": {
+  "essential": 85,
+  "priority": 117,
+  "standard": 144,
+  "support_pills": 412
+ },
+ "K": {
+  "essential": 76,
+  "priority": 110,
+  "standard": 129,
+  "support_pills": 319
+ },
+ "PK": {
+  "essential": 71,
+  "priority": 96,
+  "standard": 119,
+  "support_pills": 569
+ }
+}
