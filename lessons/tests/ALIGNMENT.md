@@ -6,7 +6,7 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 
 | Grade | Units | Tests | Questions | With new numbers | Gate FAIL |
 |---|---|---|---|---|---|
-| PK | 17 | 102 | 574 | 46 (8%) | 0 |
+| PK | 17 | 102 | 574 | 28 (4%) | 0 |
 | G2 | 10 | 60 | 398 | 220 (55%) | 0 |
 | G3 | 11 | 62 | 394 | 154 (39%) | 0 |
 | G4 | 13 | 74 | 496 | 234 (47%) | 0 |
@@ -150,9 +150,9 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 6 | 6 | 6 / 6 | 2 of 12 | W06 | 0 FAIL, 10 WARN |
-| Priority pacing | 6 | 6 | 6 / 6 | 2 of 12 | W06 | 0 FAIL, 10 WARN |
-| Essential pacing | 6 | 6 | 6 / 6 | 2 of 12 | W06 | 0 FAIL, 10 WARN |
+| Standard pacing | 6 | 6 | 6 / 6 | 0 of 12 | W06 | 0 FAIL, 12 WARN |
+| Priority pacing | 6 | 6 | 6 / 6 | 0 of 12 | W06 | 0 FAIL, 12 WARN |
+| Essential pacing | 6 | 6 | 6 / 6 | 0 of 12 | W06 | 0 FAIL, 12 WARN |
 
 ### Standard pacing
 
@@ -161,8 +161,8 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Find 1, 2 and 3 | `PK_Find_1_2_and_3` | W04 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Subitise 1, 2 and 3 | `PK_Subitise_1_2_and_3` | W04 | K.CC.B.5 | 2 (K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Represent 1, 2 and 3 | `PK_Represent_1_2_and_3` | W05 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 4 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 4 (You Do 2) |
-| 1 less | `PK_1_less` | W05 | K.CC.B.4 | 5 (K.CC.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 4 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| 1 less | `PK_1_less` | W05 | K.CC.B.4 | 5 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
 | Composition of 1, 2 and 3 | `PK_Composition_of_1_2_and_3` | W06 | K.OA.A.3 | 6 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
 ### Priority pacing
@@ -172,8 +172,8 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Find 1, 2 and 3 | `PK_Find_1_2_and_3` | W04 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Subitise 1, 2 and 3 | `PK_Subitise_1_2_and_3` | W04 | K.CC.B.5 | 2 (K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Represent 1, 2 and 3 | `PK_Represent_1_2_and_3` | W05 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 4 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 4 (You Do 2) |
-| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 5 (K.CC.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 4 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 5 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
 | Composition of 1, 2 and 3 | `PK_Composition_of_1_2_and_3` | W06 | K.OA.A.3 | 6 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
 ### Essential pacing
@@ -183,8 +183,8 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Find 1, 2 and 3 | `PK_Find_1_2_and_3` | W04 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Subitise 1, 2 and 3 | `PK_Subitise_1_2_and_3` | W04 | K.CC.B.5 | 2 (K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Represent 1, 2 and 3 | `PK_Represent_1_2_and_3` | W05 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 4 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 4 (You Do 2) |
-| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 5 (K.CC.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 4 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 5 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
 | Composition of 1, 2 and 3 | `PK_Composition_of_1_2_and_3` | W06 | K.OA.A.3 | 6 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
 ## PK.G.2 Circles & Triangles; Position
@@ -231,7 +231,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 2) |
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | 1 less | `PK_1_less` | W05 | K.CC.B.4 | sampled | sampled |
 | Find 4 and 5 | `PK_Find_4_and_5` | W07 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Subitise 4 and 5 | `PK_Subitise_4_and_5` | W08 | K.CC.B.5 | 3 (K.CC.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
@@ -243,7 +243,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 2) |
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
 | Find 4 and 5 | `PK_Find_4_and_5` | W07 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Subitise 4 and 5 | `PK_Subitise_4_and_5` | W08 | K.CC.B.5 | 3 (K.CC.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
@@ -255,7 +255,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 2) |
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
 | Find 4 and 5 | `PK_Find_4_and_5` | W07 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Subitise 4 and 5 | `PK_Subitise_4_and_5` | W07 | K.CC.B.5 | 3 (K.CC.B.5; You Do 2; numbers changed) | 3 (You Do 2) |
@@ -330,7 +330,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 2) |
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | 1 less | `PK_1_less` | W05 | K.CC.B.4 | sampled | sampled |
 | Introduce zero | `PK_Introduce_zero` | W10 | K.CC.A.3, K.CC.B.4 | 2 (K.CC.A.3, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Find 0 to 5 | `PK_Find_0_to_5` | W10 | K.CC.B.4, K.CC.B.5 | 3 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
@@ -343,7 +343,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 2) |
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
 | Introduce zero | `PK_Introduce_zero` | W10 | K.CC.A.3, K.CC.B.4 | 2 (K.CC.A.3, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Find 0 to 5 | `PK_Find_0_to_5` | W10 | K.CC.B.4, K.CC.B.5 | 3 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
@@ -356,7 +356,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; as in the lesson, no number to change) | 1 (You Do 2) |
+| 1 more | `PK_1_more` | W05 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
 | Introduce zero | `PK_Introduce_zero` | W10 | K.CC.A.3, K.CC.B.4 | 2 (K.CC.A.3, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Find 0 to 5 | `PK_Find_0_to_5` | W10 | K.CC.B.4, K.CC.B.5 | 3 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
@@ -400,16 +400,16 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 10 | 6 | 6 / 6 | 4 of 12 | W18 | 0 FAIL, 16 WARN |
-| Priority pacing | 10 | 6 | 6 / 6 | 4 of 12 | W18 | 0 FAIL, 16 WARN |
-| Essential pacing | 8 | 6 | 6 / 6 | 4 of 12 | W18 | 0 FAIL, 14 WARN |
+| Standard pacing | 10 | 6 | 6 / 6 | 2 of 12 | W18 | 0 FAIL, 18 WARN |
+| Priority pacing | 10 | 6 | 6 / 6 | 2 of 12 | W18 | 0 FAIL, 18 WARN |
+| Essential pacing | 8 | 6 | 6 / 6 | 2 of 12 | W18 | 0 FAIL, 16 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | 1 more | `PK_1_more` | W05 | K.CC.B.4 | sampled | sampled |
-| 1 less | `PK_1_less` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
+| 1 less | `PK_1_less` | W05 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Find 6, 7 and 8 | `PK_Find_6_7_and_8` | W13 | K.CC.B.4, K.CC.B.5 | sampled | sampled |
 | Represent 6, 7 and 8 | `PK_Represent_6_7_and_8` | W16 | K.CC.A.3, K.CC.B.5 | 2 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Composition of 6, 7 and 8 | `PK_Composition_of_6_7_and_8` | W17 | K.OA.A.3 | sampled | sampled |
@@ -429,7 +429,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | 1 more | `PK_1_more` | W05 | K.CC.B.4 | sampled | sampled |
-| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Find 6, 7 and 8 | `PK_Find_6_7_and_8` | W13 | K.CC.B.4, K.CC.B.5 | sampled | sampled |
 | Represent 6, 7 and 8 | `PK_Represent_6_7_and_8` | W13 | K.CC.A.3, K.CC.B.5 | 2 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Composition of 6, 7 and 8 | `PK_Composition_of_6_7_and_8` | W16 | K.OA.A.3 | sampled | sampled |
@@ -449,7 +449,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | 1 more | `PK_1_more` | W05 | K.CC.B.4 | sampled | sampled |
-| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Find 6, 7 and 8 | `PK_Find_6_7_and_8` | W13 | K.CC.B.4, K.CC.B.5 | sampled | sampled |
 | Represent 6, 7 and 8 | `PK_Represent_6_7_and_8` | W16 | K.CC.A.3, K.CC.B.5 | 2 (K.CC.A.3, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Composition of 6, 7 and 8 | `PK_Composition_of_6_7_and_8` | W17 | K.OA.A.3 | 3 (K.OA.A.3; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
@@ -518,23 +518,23 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 13 | 6 | 6 / 6 | 4 of 12 | W24 | 0 FAIL, 15 WARN |
-| Priority pacing | 13 | 6 | 6 / 6 | 4 of 12 | W24 | 0 FAIL, 15 WARN |
-| Essential pacing | 9 | 6 | 6 / 6 | 4 of 12 | W24 | 0 FAIL, 11 WARN |
+| Standard pacing | 13 | 6 | 6 / 6 | 2 of 12 | W24 | 0 FAIL, 17 WARN |
+| Priority pacing | 13 | 6 | 6 / 6 | 2 of 12 | W24 | 0 FAIL, 17 WARN |
+| Essential pacing | 9 | 6 | 6 / 6 | 2 of 12 | W24 | 0 FAIL, 13 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | 1 more | `PK_1_more` | W05 | K.CC.B.4 | sampled | sampled |
-| 1 less | `PK_1_less` | W05 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
-| Find 9 and 10 | `PK_Find_9_and_10` | W20 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
-| Compare numbers to 10 | `PK_Compare_numbers_to_10` | W20 | K.CC.C.6, K.CC.C.7 | 3 (K.CC.C.6, K.CC.C.7; You Do 1; numbers changed) | 3 (You Do 1) |
-| Represent 9 and 10 | `PK_Represent_9_and_10` | W20 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; You Do 1; as in the lesson, no number to change) | 4 (You Do 3) |
+| 1 less | `PK_1_less` | W05 | K.CC.B.4 | sampled | sampled |
+| Find 9 and 10 | `PK_Find_9_and_10` | W20 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Compare numbers to 10 | `PK_Compare_numbers_to_10` | W20 | K.CC.C.6, K.CC.C.7 | 2 (K.CC.C.6, K.CC.C.7; You Do 1; numbers changed) | 2 (You Do 1) |
+| Represent 9 and 10 | `PK_Represent_9_and_10` | W20 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; You Do 1; as in the lesson, no number to change) | 3 (You Do 3) |
 | Conceptual subitising to 10 | `PK_Conceptual_subitising_to_10` | W20 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
 | Composition to 10 | `PK_Composition_to_10` | W22 | K.OA.A.3 | sampled | sampled |
-| Bonds to 10 (2 parts) | `PK_Bonds_to_10_2_parts` | W22 | K.OA.A.3, K.OA.A.4 | 5 (K.OA.A.3, K.OA.A.4; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
-| Make arrangements of 10 | `PK_Make_arrangements_of_10` | W22 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
+| Bonds to 10 (2 parts) | `PK_Bonds_to_10_2_parts` | W22 | K.OA.A.3, K.OA.A.4 | 4 (K.OA.A.3, K.OA.A.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Make arrangements of 10 | `PK_Make_arrangements_of_10` | W22 | K.CC.B.5, K.OA.A.3 | 5 (K.CC.B.5, K.OA.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
 | Bonds to 10 (3 parts) | `PK_Bonds_to_10_3_parts` | W23 | K.OA.A.1, K.OA.A.4 | 6 (K.OA.A.1, K.OA.A.4; You Do 1; as in the lesson, no number to change) | 6 (You Do 3) |
 | Doubles to 10 (find a double) | `PK_Doubles_to_10_find_a_double` | W23 | K.OA.A.1 | sampled | sampled |
 | Doubles to 10 (make a double) | `PK_Doubles_to_10_make_a_double` | W23 | K.OA.A.1 | sampled | sampled |
@@ -545,14 +545,14 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | 1 more | `PK_1_more` | W05 | K.CC.B.4 | sampled | sampled |
-| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
-| Find 9 and 10 | `PK_Find_9_and_10` | W20 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
-| Compare numbers to 10 | `PK_Compare_numbers_to_10` | W20 | K.CC.C.6, K.CC.C.7 | 3 (K.CC.C.6, K.CC.C.7; You Do 1; numbers changed) | 3 (You Do 1) |
-| Represent 9 and 10 | `PK_Represent_9_and_10` | W20 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; You Do 1; as in the lesson, no number to change) | 4 (You Do 3) |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | sampled | sampled |
+| Find 9 and 10 | `PK_Find_9_and_10` | W20 | K.CC.B.4, K.CC.B.5 | 1 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Compare numbers to 10 | `PK_Compare_numbers_to_10` | W20 | K.CC.C.6, K.CC.C.7 | 2 (K.CC.C.6, K.CC.C.7; You Do 1; numbers changed) | 2 (You Do 1) |
+| Represent 9 and 10 | `PK_Represent_9_and_10` | W20 | K.CC.A.3, K.CC.B.5 | 3 (K.CC.A.3, K.CC.B.5; You Do 1; as in the lesson, no number to change) | 3 (You Do 3) |
 | Conceptual subitising to 10 | `PK_Conceptual_subitising_to_10` | W21 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
 | Composition to 10 | `PK_Composition_to_10` | W22 | K.OA.A.3 | sampled | sampled |
-| Bonds to 10 (2 parts) | `PK_Bonds_to_10_2_parts` | W22 | K.OA.A.3, K.OA.A.4 | 5 (K.OA.A.3, K.OA.A.4; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
-| Make arrangements of 10 | `PK_Make_arrangements_of_10` | W23 | K.CC.B.5, K.OA.A.3 | sampled | sampled |
+| Bonds to 10 (2 parts) | `PK_Bonds_to_10_2_parts` | W22 | K.OA.A.3, K.OA.A.4 | 4 (K.OA.A.3, K.OA.A.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Make arrangements of 10 | `PK_Make_arrangements_of_10` | W23 | K.CC.B.5, K.OA.A.3 | 5 (K.CC.B.5, K.OA.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
 | Bonds to 10 (3 parts) | `PK_Bonds_to_10_3_parts` | W23 | K.OA.A.1, K.OA.A.4 | 6 (K.OA.A.1, K.OA.A.4; You Do 1; as in the lesson, no number to change) | 6 (You Do 3) |
 | Doubles to 10 (find a double) | `PK_Doubles_to_10_find_a_double` | W23 | K.OA.A.1 | sampled | sampled |
 | Doubles to 10 (make a double) | `PK_Doubles_to_10_make_a_double` | W24 | K.OA.A.1 | sampled | sampled |
@@ -563,7 +563,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | 1 more | `PK_1_more` | W05 | K.CC.B.4 | sampled | sampled |
-| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
+| 1 less | `PK_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Find 9 and 10 | `PK_Find_9_and_10` | W20 | K.CC.B.4, K.CC.B.5 | 2 (K.CC.B.4, K.CC.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Compare numbers to 10 | `PK_Compare_numbers_to_10` | W20 | K.CC.C.6, K.CC.C.7 | 3 (K.CC.C.6, K.CC.C.7; You Do 1; numbers changed) | 3 (You Do 1) |
 | Represent 9 and 10 | `PK_Represent_9_and_10` | W21 | K.CC.A.3, K.CC.B.5 | 4 (K.CC.A.3, K.CC.B.5; You Do 1; as in the lesson, no number to change) | 4 (You Do 3) |

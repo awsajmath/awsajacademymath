@@ -385,7 +385,7 @@
         "paper": "pk-numbers-1-2-3/standard-pre.pdf",
         "key": "pk-numbers-1-2-3/standard-pre-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "pk-numbers-1-2-3/standard-post.pdf",
@@ -410,7 +410,7 @@
         "paper": "pk-numbers-1-2-3/priority-pre.pdf",
         "key": "pk-numbers-1-2-3/priority-pre-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "pk-numbers-1-2-3/priority-post.pdf",
@@ -435,7 +435,7 @@
         "paper": "pk-numbers-1-2-3/essential-pre.pdf",
         "key": "pk-numbers-1-2-3/essential-pre-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "pk-numbers-1-2-3/essential-post.pdf",
@@ -1048,13 +1048,13 @@
         "paper": "pk-numbers-9-10-bonds-to-10/standard-pre.pdf",
         "key": "pk-numbers-9-10-bonds-to-10/standard-pre-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "pk-numbers-9-10-bonds-to-10/standard-post.pdf",
         "key": "pk-numbers-9-10-bonds-to-10/standard-post-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -1080,13 +1080,13 @@
         "paper": "pk-numbers-9-10-bonds-to-10/priority-pre.pdf",
         "key": "pk-numbers-9-10-bonds-to-10/priority-pre-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "pk-numbers-9-10-bonds-to-10/priority-post.pdf",
         "key": "pk-numbers-9-10-bonds-to-10/priority-post-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        }
       }
      },

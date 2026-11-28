@@ -124,8 +124,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 18,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "PK.CC.5 Standard pre 2",
@@ -161,6 +167,12 @@
       "where": "PK.CC.5 Standard pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of PK_Conceptual_subitising as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
@@ -238,20 +250,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Count the cars that stay. Color that number.",
-       "form_prompt": "Count the cars that stay. Color that number.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "4 colored on the track",
+       "answer": "4",
        "accept": [
-        "4 colored on the track"
+        "4"
        ],
-       "paper_answer": "4 colored on the track",
-       "answer_full": "4 colored on the track",
+       "paper_answer": "4",
+       "answer_full": "4 (“1 less than 5 is 4”); 2 is before 3, so 1 less than 3 is 2",
        "points": 1,
-       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-1.png",
@@ -260,14 +272,11 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W05",
-        "problem": "You Do 2",
-        "helper": "_w"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "5",
-        "3": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "PK_CC_5-standard-pre-2",
@@ -463,20 +472,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Count the cars that stay. Color that number.",
-       "form_prompt": "Count the cars that stay. Color that number.",
-       "form": "as on paper",
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2 colored on the track",
+       "answer": "left",
        "accept": [
-        "2 colored on the track"
+        "left"
        ],
-       "paper_answer": "2 colored on the track",
-       "answer_full": "2 colored on the track",
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
        "points": 1,
-       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-1.png",
@@ -485,14 +494,11 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W05",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "_w"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "3": "2"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "PK_CC_5-standard-post-2",
@@ -776,8 +782,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 18,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "PK.CC.5 Priority pre 2",
@@ -813,6 +825,12 @@
       "where": "PK.CC.5 Priority pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of PK_Conceptual_subitising as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
@@ -890,20 +908,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Count the cars that stay. Color that number.",
-       "form_prompt": "Count the cars that stay. Color that number.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "4 colored on the track",
+       "answer": "4",
        "accept": [
-        "4 colored on the track"
+        "4"
        ],
-       "paper_answer": "4 colored on the track",
-       "answer_full": "4 colored on the track",
+       "paper_answer": "4",
+       "answer_full": "4 (“1 less than 5 is 4”); 2 is before 3, so 1 less than 3 is 2",
        "points": 1,
-       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-1.png",
@@ -912,14 +930,11 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W06",
-        "problem": "You Do 2",
-        "helper": "_w"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "5",
-        "3": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "PK_CC_5-priority-pre-2",
@@ -1115,20 +1130,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Count the cars that stay. Color that number.",
-       "form_prompt": "Count the cars that stay. Color that number.",
-       "form": "as on paper",
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2 colored on the track",
+       "answer": "left",
        "accept": [
-        "2 colored on the track"
+        "left"
        ],
-       "paper_answer": "2 colored on the track",
-       "answer_full": "2 colored on the track",
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
        "points": 1,
-       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-1.png",
@@ -1137,14 +1152,11 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W06",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "_w"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "3": "2"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "PK_CC_5-priority-post-2",
@@ -1409,8 +1421,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 16,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "PK.CC.5 Essential pre 2",
@@ -1446,6 +1464,12 @@
       "where": "PK.CC.5 Essential pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of PK_Double_to_8_find_a_double as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.5 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1511,20 +1535,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Count the cars that stay. Color that number.",
-       "form_prompt": "Count the cars that stay. Color that number.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "4 colored on the track",
+       "answer": "4",
        "accept": [
-        "4 colored on the track"
+        "4"
        ],
-       "paper_answer": "4 colored on the track",
-       "answer_full": "4 colored on the track",
+       "paper_answer": "4",
+       "answer_full": "4 (“1 less than 5 is 4”); 2 is before 3, so 1 less than 3 is 2",
        "points": 1,
-       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-1.png",
@@ -1533,14 +1557,11 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W06",
-        "problem": "You Do 2",
-        "helper": "_w"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "5",
-        "3": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "PK_CC_5-essential-pre-2",
@@ -1735,20 +1756,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Count the cars that stay. Color that number.",
-       "form_prompt": "Count the cars that stay. Color that number.",
-       "form": "as on paper",
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2 colored on the track",
+       "answer": "left",
        "accept": [
-        "2 colored on the track"
+        "left"
        ],
-       "paper_answer": "2 colored on the track",
-       "answer_full": "2 colored on the track",
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
        "points": 1,
-       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-1.png",
@@ -1757,14 +1778,11 @@
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
         "week": "W06",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "_w"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "3": "2"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "PK_CC_5-essential-post-2",

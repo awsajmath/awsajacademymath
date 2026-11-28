@@ -114,7 +114,7 @@
       "level": "WARN",
       "where": "PK.CC.4 Standard pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_1_more as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_1_more as the lesson has it"
      },
      {
       "level": "WARN",
@@ -198,20 +198,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "2 balls, 1 more. Circle how many.",
-       "form_prompt": "2 balls, 1 more. Circle how many.",
-       "form": "as on paper",
+       "prompt": "Put 1 more counter. Point to how many now on the track.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "4",
        "accept": [
-        "3"
+        "4"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "4",
+       "answer_full": "4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5",
        "points": 1,
-       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-1.png",
@@ -220,8 +220,8 @@
         "title": "1 more",
         "url": "/lessons/pk-1-more/",
         "week": "W05",
-        "problem": "You Do 2",
-        "helper": "_w"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -717,7 +717,7 @@
       "level": "WARN",
       "where": "PK.CC.4 Priority pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_1_more as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_1_more as the lesson has it"
      },
      {
       "level": "WARN",
@@ -801,20 +801,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "2 balls, 1 more. Circle how many.",
-       "form_prompt": "2 balls, 1 more. Circle how many.",
-       "form": "as on paper",
+       "prompt": "Put 1 more counter. Point to how many now on the track.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "4",
        "accept": [
-        "3"
+        "4"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "4",
+       "answer_full": "4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5",
        "points": 1,
-       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-1.png",
@@ -823,8 +823,8 @@
         "title": "1 more",
         "url": "/lessons/pk-1-more/",
         "week": "W05",
-        "problem": "You Do 2",
-        "helper": "_w"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1320,7 +1320,7 @@
       "level": "WARN",
       "where": "PK.CC.4 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_1_more as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_1_more as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1404,20 +1404,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "2 balls, 1 more. Circle how many.",
-       "form_prompt": "2 balls, 1 more. Circle how many.",
-       "form": "as on paper",
+       "prompt": "Put 1 more counter. Point to how many now on the track.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "4",
        "accept": [
-        "3"
+        "4"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "4",
+       "answer_full": "4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5",
        "points": 1,
-       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-1.png",
@@ -1426,8 +1426,8 @@
         "title": "1 more",
         "url": "/lessons/pk-1-more/",
         "week": "W05",
-        "problem": "You Do 2",
-        "helper": "_w"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

@@ -72,7 +72,7 @@
   "findings": []
  },
  "PK.CC.2 standard-pre": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
   "warn": 2,
   "findings": []
@@ -84,7 +84,7 @@
   "findings": []
  },
  "PK.CC.2 priority-pre": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
   "warn": 2,
   "findings": []
@@ -96,7 +96,7 @@
   "findings": []
  },
  "PK.CC.2 essential-pre": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
   "warn": 2,
   "findings": []
@@ -146,7 +146,7 @@
  "PK.CC.3 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "PK.CC.3 standard-post": {
@@ -158,7 +158,7 @@
  "PK.CC.3 priority-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "PK.CC.3 priority-post": {
@@ -170,7 +170,7 @@
  "PK.CC.3 essential-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "PK.CC.3 essential-post": {
@@ -218,7 +218,7 @@
  "PK.CC.4 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "PK.CC.4 standard-post": {
@@ -230,7 +230,7 @@
  "PK.CC.4 priority-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "PK.CC.4 priority-post": {
@@ -242,7 +242,7 @@
  "PK.CC.4 essential-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "PK.CC.4 essential-post": {
@@ -360,39 +360,39 @@
   "findings": []
  },
  "PK.CC.6 standard-pre": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
   "warn": 4,
   "findings": []
  },
  "PK.CC.6 standard-post": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 4,
+  "warn": 3,
   "findings": []
  },
  "PK.CC.6 priority-pre": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
   "warn": 4,
   "findings": []
  },
  "PK.CC.6 priority-post": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 4,
+  "warn": 3,
   "findings": []
  },
  "PK.CC.6 essential-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 5,
+  "warn": 6,
   "findings": []
  },
  "PK.CC.6 essential-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 4,
+  "warn": 5,
   "findings": []
  },
  "PK.G.4 standard-pre": {

@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (95)
+## Rephrased (118)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -46,36 +46,59 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-match-sort-compare | essential-pre 5 | Circle the set with fewer. | Circle the set with fewer. How many do you circle? Type the number. | 1 |
 | pk-match-sort-compare | essential-post 3 | Circle all the star buttons. | Circle all the star buttons. How many do you circle? Type the number. | 3 |
 | pk-match-sort-compare | essential-post 5 | Circle the set with fewer. | Circle the set with fewer. How many do you circle? Type the number. | 1 |
+| pk-numbers-0-to-5 | standard-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many do you put? Type the number. | 4 |
 | pk-numbers-0-to-5 | standard-post 6 | Circle how many altogether. | Circle how many altogether. How many do you circle? Type the number. | 3 |
+| pk-numbers-0-to-5 | priority-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many do you put? Type the number. | 4 |
 | pk-numbers-0-to-5 | priority-post 6 | Circle how many altogether. | Circle how many altogether. How many do you circle? Type the number. | 3 |
+| pk-numbers-0-to-5 | essential-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many do you put? Type the number. | 4 |
 | pk-numbers-0-to-5 | essential-post 6 | Circle how many altogether. | Circle how many altogether. How many do you circle? Type the number. | 3 |
+| pk-numbers-1-2-3 | standard-pre 4 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many do you put? Type the number. | 4 |
+| pk-numbers-1-2-3 | standard-pre 5 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number. | 4 |
 | pk-numbers-1-2-3 | standard-post 2 | Circle the plates with 2 dots. | Circle the plates with 2 dots. Which one? Type first, second or third. | first |
+| pk-numbers-1-2-3 | standard-post 5 | Cross out 1 balloon. | Cross out 1 balloon. Which one? Type left, middle or right. | left |
+| pk-numbers-1-2-3 | priority-pre 4 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many do you put? Type the number. | 4 |
+| pk-numbers-1-2-3 | priority-pre 5 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number. | 4 |
 | pk-numbers-1-2-3 | priority-post 2 | Circle the plates with 2 dots. | Circle the plates with 2 dots. Which one? Type first, second or third. | first |
+| pk-numbers-1-2-3 | priority-post 5 | Cross out 1 balloon. | Cross out 1 balloon. Which one? Type left, middle or right. | left |
+| pk-numbers-1-2-3 | essential-pre 4 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many do you put? Type the number. | 4 |
+| pk-numbers-1-2-3 | essential-pre 5 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number. | 4 |
 | pk-numbers-1-2-3 | essential-post 2 | Circle the plates with 2 dots. | Circle the plates with 2 dots. Which one? Type first, second or third. | first |
+| pk-numbers-1-2-3 | essential-post 5 | Cross out 1 balloon. | Cross out 1 balloon. Which one? Type left, middle or right. | left |
+| pk-numbers-4-5 | standard-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many do you put? Type the number. | 4 |
 | pk-numbers-4-5 | standard-post 4 | Draw 5 candles on the cake. | Draw 5 candles on the cake. How many do you draw? Type the number. | 5 |
+| pk-numbers-4-5 | priority-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many do you put? Type the number. | 4 |
 | pk-numbers-4-5 | priority-post 4 | Draw 5 candles on the cake. | Draw 5 candles on the cake. How many do you draw? Type the number. | 5 |
+| pk-numbers-4-5 | essential-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many do you put? Type the number. | 4 |
 | pk-numbers-4-5 | essential-post 4 | Draw 5 candles on the cake. | Draw 5 candles on the cake. How many do you draw? Type the number. | 5 |
+| pk-numbers-6-7-8-doubles | standard-pre 1 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number. | 4 |
 | pk-numbers-6-7-8-doubles | standard-pre 2 | 1. Build 7 on the ten frame. 2. Find how many in the top row. | 1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom. | top |
 | pk-numbers-6-7-8-doubles | standard-pre 3 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number. | 6 |
+| pk-numbers-6-7-8-doubles | standard-post 1 | Cross out 1 balloon. | Cross out 1 balloon. Which one? Type left, middle or right. | left |
 | pk-numbers-6-7-8-doubles | standard-post 4 | Circle the double. | Circle the double. Which one? Type top or bottom. | top |
+| pk-numbers-6-7-8-doubles | priority-pre 1 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number. | 4 |
 | pk-numbers-6-7-8-doubles | priority-pre 2 | 1. Build 7 on the ten frame. 2. Find how many in the top row. | 1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom. | top |
 | pk-numbers-6-7-8-doubles | priority-pre 3 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number. | 6 |
+| pk-numbers-6-7-8-doubles | priority-post 1 | Cross out 1 balloon. | Cross out 1 balloon. Which one? Type left, middle or right. | left |
 | pk-numbers-6-7-8-doubles | priority-post 4 | Circle the double. | Circle the double. Which one? Type top or bottom. | top |
+| pk-numbers-6-7-8-doubles | essential-pre 1 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number. | 4 |
 | pk-numbers-6-7-8-doubles | essential-pre 2 | 1. Build 7 on the ten frame. 2. Find how many in the top row. | 1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom. | top |
 | pk-numbers-6-7-8-doubles | essential-pre 4 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number. | 6 |
+| pk-numbers-6-7-8-doubles | essential-post 1 | Cross out 1 balloon. | Cross out 1 balloon. Which one? Type left, middle or right. | left |
 | pk-numbers-6-7-8-doubles | essential-post 5 | Circle the double. | Circle the double. Which one? Type top or bottom. | top |
-| pk-numbers-9-10-bonds-to-10 | standard-pre 4 | Draw 9 counters on the ten frame. | Draw 9 counters on the ten frame. How many do you draw? Type the number. | 9 |
-| pk-numbers-9-10-bonds-to-10 | standard-pre 5 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number. | 10 |
-| pk-numbers-9-10-bonds-to-10 | standard-post 2 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
-| pk-numbers-9-10-bonds-to-10 | standard-post 4 | Circle the bead string that shows 9. | Circle the bead string that shows 9. Which one? Type top or bottom. | bottom |
-| pk-numbers-9-10-bonds-to-10 | standard-post 5 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
-| pk-numbers-9-10-bonds-to-10 | priority-pre 4 | Draw 9 counters on the ten frame. | Draw 9 counters on the ten frame. How many do you draw? Type the number. | 9 |
-| pk-numbers-9-10-bonds-to-10 | priority-pre 5 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number. | 10 |
-| pk-numbers-9-10-bonds-to-10 | priority-post 2 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
-| pk-numbers-9-10-bonds-to-10 | priority-post 4 | Circle the bead string that shows 9. | Circle the bead string that shows 9. Which one? Type top or bottom. | bottom |
-| pk-numbers-9-10-bonds-to-10 | priority-post 5 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
+| pk-numbers-9-10-bonds-to-10 | standard-pre 3 | Draw 9 counters on the ten frame. | Draw 9 counters on the ten frame. How many do you draw? Type the number. | 9 |
+| pk-numbers-9-10-bonds-to-10 | standard-pre 4 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number. | 10 |
+| pk-numbers-9-10-bonds-to-10 | standard-post 1 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
+| pk-numbers-9-10-bonds-to-10 | standard-post 3 | Circle the bead string that shows 9. | Circle the bead string that shows 9. Which one? Type top or bottom. | bottom |
+| pk-numbers-9-10-bonds-to-10 | standard-post 4 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
+| pk-numbers-9-10-bonds-to-10 | priority-pre 3 | Draw 9 counters on the ten frame. | Draw 9 counters on the ten frame. How many do you draw? Type the number. | 9 |
+| pk-numbers-9-10-bonds-to-10 | priority-pre 4 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number. | 10 |
+| pk-numbers-9-10-bonds-to-10 | priority-post 1 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
+| pk-numbers-9-10-bonds-to-10 | priority-post 3 | Circle the bead string that shows 9. | Circle the bead string that shows 9. Which one? Type top or bottom. | bottom |
+| pk-numbers-9-10-bonds-to-10 | priority-post 4 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
+| pk-numbers-9-10-bonds-to-10 | essential-pre 1 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number. | 4 |
 | pk-numbers-9-10-bonds-to-10 | essential-pre 4 | Draw 9 counters on the ten frame. | Draw 9 counters on the ten frame. How many do you draw? Type the number. | 9 |
 | pk-numbers-9-10-bonds-to-10 | essential-pre 6 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number. | 10 |
+| pk-numbers-9-10-bonds-to-10 | essential-post 1 | Cross out 1 balloon. | Cross out 1 balloon. Which one? Type left, middle or right. | left |
 | pk-numbers-9-10-bonds-to-10 | essential-post 2 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
 | pk-numbers-9-10-bonds-to-10 | essential-post 4 | Circle the bead string that shows 9. | Circle the bead string that shows 9. Which one? Type top or bottom. | bottom |
 | pk-numbers-9-10-bonds-to-10 | essential-post 6 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
@@ -285,10 +308,10 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-numbers-6-7-8-doubles | standard-post 3 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
 | pk-numbers-6-7-8-doubles | priority-post 3 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
 | pk-numbers-6-7-8-doubles | essential-post 4 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
-| pk-numbers-9-10-bonds-to-10 | standard-pre 3 | Circle the group with more. | the balls |
-| pk-numbers-9-10-bonds-to-10 | standard-post 3 | Circle the group with more. | the balls |
-| pk-numbers-9-10-bonds-to-10 | priority-pre 3 | Circle the group with more. | the balls |
-| pk-numbers-9-10-bonds-to-10 | priority-post 3 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | standard-pre 2 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | standard-post 2 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | priority-pre 2 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | priority-post 2 | Circle the group with more. | the balls |
 | pk-numbers-9-10-bonds-to-10 | essential-pre 3 | Circle the group with more. | the balls |
 | pk-numbers-9-10-bonds-to-10 | essential-post 3 | Circle the group with more. | the balls |
 | pk-numbers-9-10-bonds-to-10 | essential-post 5 | Circle 2 plates that make 5. | 3 and 2 |
