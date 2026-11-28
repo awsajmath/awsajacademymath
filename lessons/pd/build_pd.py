@@ -68,7 +68,7 @@ GUIDES = [
                          'The record suggests groups from the strand scores. You can change them.']),
         ('Printouts', ['Any real Form result can be printed from the record when you need it.']),
     ]),
-    ('promethean', 'Lesson flow on the Promethean board', '45 minutes of maths, shown on the board.', [
+    ('promethean', 'Lesson flow on the Promethean board', '45 minutes of math, shown on the board.', [
         ('The flow', ['5 minutes: launch, warm-up on the board.',
                       '36 minutes: teach the model, then practice. Whole class, or rotations: 2 of 18 minutes, 3 of 12 or 4 of 9.',
                       '4 minutes: exit ticket.']),
@@ -125,7 +125,7 @@ table{border-collapse:collapse;width:100%;font-size:17px;margin:6px 0 0} td,th{b
 ''' + NOTE + '''
 <main>
 <div class="bar"><a href="index.html">All PD guides</a> <button onclick="print()">Print this page</button></div>
-<h1>Lesson flow: 45 minutes of maths</h1>
+<h1>Lesson flow: 45 minutes of math</h1>
 <p class="sub">For teachers and instructional assistants. Whole class or groups: three groups is one option, not a requirement.</p>
 <div class="row"><div class="min">5 min</div><div><h2>Launch</h2><ul><li>Warm-up on the Promethean board.</li><li>Say the "I can" sentence together.</li></ul></div></div>
 <div class="row"><div class="min">36 min</div><div><h2>Teach and practice</h2><ul><li>Model (I do), together (we do), on your own (you do).</li><li>Groups: each adult uses the lesson's Group view.</li></ul>
