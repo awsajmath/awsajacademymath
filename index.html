@@ -489,7 +489,9 @@ function MaTopBar({ route, onGo }) {
         React.createElement(MaIc, { n: pageOn ? pageOn[2] : "school" }), pageOn ? pageOn[1] : "Whole school", React.createElement(MaIc, { n: "down", s: 18 })),
       open && React.createElement("div", { role: "menu", "aria-label": "Whole school", style: { position: "absolute", top: "calc(100% + 6px)", left: 0, zIndex: 950, minWidth: 260, background: "var(--paper)", border: "1px solid var(--line)", borderRadius: 14, boxShadow: "0 14px 40px rgba(20,16,12,.22)", padding: 6 } },
         MA_PAGES.map(([p, label, icon]) => React.createElement("button", { key: p, role: "menuitem", "data-page": p, onClick: () => { setOpen(false); onGo({ p }); },
-          style: Object.assign({}, MA_B, { width: "100%", justifyContent: "flex-start", border: 0, minHeight: 48, background: curP === p ? "var(--bg)" : "transparent" }) }, React.createElement(MaIc, { n: icon }), label)))),
+          style: Object.assign({}, MA_B, { width: "100%", justifyContent: "flex-start", border: 0, minHeight: 48, background: curP === p ? "var(--bg)" : "transparent" }) }, React.createElement(MaIc, { n: icon }), label)),
+        React.createElement("a", { role: "menuitem", href: "lessons/pd/", "data-act": "pd", onClick: () => setOpen(false),
+          style: Object.assign({}, MA_B, { width: "100%", justifyContent: "flex-start", border: 0, borderTop: "1px solid var(--line)", borderRadius: 0, minHeight: 48, background: "transparent" }) }, React.createElement(MaIc, { n: "teach" }), "PD guides"))),
     React.createElement("span", { style: { flex: 1 } }),
     React.createElement(TextSize, null));
 }
