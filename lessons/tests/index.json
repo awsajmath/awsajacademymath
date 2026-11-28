@@ -2546,6 +2546,764 @@
     }
    },
    {
+    "unit": "G1.OA.1",
+    "name": "Addition and Subtraction",
+    "grade": "G1",
+    "strand": "Addition and Subtraction",
+    "items": "g1-addition-and-subtraction/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W03",
+      "lessons": [
+       "G1_Bonds_to_10",
+       "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+       "G1_Related_facts",
+       "G1_Add_and_subtract_1s",
+       "G1_Add_by_making_10",
+       "G1_Add_three_1digit_numbers",
+       "G1_Subtract_across_10",
+       "G1_Compare_number_sentences",
+       "G1_Missing_number_problems",
+       "G1_Word_problems_within_20_bar_models"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-addition-and-subtraction/standard-pre.pdf",
+        "key": "g1-addition-and-subtraction/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-addition-and-subtraction/standard-post.pdf",
+        "key": "g1-addition-and-subtraction/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W04",
+      "lessons": [
+       "G1_Bonds_to_10",
+       "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+       "G1_Related_facts",
+       "G1_Add_and_subtract_1s",
+       "G1_Add_by_making_10",
+       "G1_Add_three_1digit_numbers",
+       "G1_Subtract_across_10",
+       "G1_Compare_number_sentences",
+       "G1_Missing_number_problems",
+       "G1_Word_problems_within_20_bar_models"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-addition-and-subtraction/priority-pre.pdf",
+        "key": "g1-addition-and-subtraction/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-addition-and-subtraction/priority-post.pdf",
+        "key": "g1-addition-and-subtraction/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W04",
+      "lessons": [
+       "G1_Bonds_to_10",
+       "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+       "G1_Add_by_making_10",
+       "G1_Subtract_across_10",
+       "G1_Missing_number_problems",
+       "G1_Word_problems_within_20_bar_models"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-addition-and-subtraction/essential-pre.pdf",
+        "key": "g1-addition-and-subtraction/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-addition-and-subtraction/essential-post.pdf",
+        "key": "g1-addition-and-subtraction/essential-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G1.NBT.1",
+    "name": "Place Value",
+    "grade": "G1",
+    "strand": "Counting and Place Value",
+    "items": "g1-place-value/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W09",
+      "lessons": [
+       "G1_Numbers_to_20",
+       "G1_Count_objects_to_100_by_making_10s",
+       "G1_Recognise_tens_and_ones",
+       "G1_Use_a_place_value_chart",
+       "G1_Partition_numbers_to_100",
+       "G1_Write_numbers_to_100_in_words",
+       "G1_Flexibly_partition_numbers_to_100",
+       "G1_Write_numbers_to_100_in_expanded_form",
+       "G1_10s_on_the_number_line_to_100",
+       "G1_10s_and_1s_on_the_number_line_to_100",
+       "G1_Estimate_numbers_on_a_number_line",
+       "G1_Compare_objects",
+       "G1_Compare_numbers",
+       "G1_Order_objects_and_numbers",
+       "G1_Count_in_2s_5s_and_10s",
+       "G1_Count_in_3s",
+       "G1_Count_on_to_120"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-place-value/standard-pre.pdf",
+        "key": "g1-place-value/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-place-value/standard-post.pdf",
+        "key": "g1-place-value/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W09",
+      "lessons": [
+       "G1_Numbers_to_20",
+       "G1_Count_objects_to_100_by_making_10s",
+       "G1_Recognise_tens_and_ones",
+       "G1_Use_a_place_value_chart",
+       "G1_Partition_numbers_to_100",
+       "G1_Write_numbers_to_100_in_words",
+       "G1_Flexibly_partition_numbers_to_100",
+       "G1_Write_numbers_to_100_in_expanded_form",
+       "G1_10s_on_the_number_line_to_100",
+       "G1_10s_and_1s_on_the_number_line_to_100",
+       "G1_Estimate_numbers_on_a_number_line",
+       "G1_Compare_numbers",
+       "G1_Order_objects_and_numbers",
+       "G1_Count_in_2s_5s_and_10s",
+       "G1_Count_in_3s",
+       "G1_Count_on_to_120"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-place-value/priority-pre.pdf",
+        "key": "g1-place-value/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-place-value/priority-post.pdf",
+        "key": "g1-place-value/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W09",
+      "lessons": [
+       "G1_Numbers_to_20",
+       "G1_Count_objects_to_100_by_making_10s",
+       "G1_Recognise_tens_and_ones",
+       "G1_Use_a_place_value_chart",
+       "G1_Partition_numbers_to_100",
+       "G1_Flexibly_partition_numbers_to_100",
+       "G1_10s_on_the_number_line_to_100",
+       "G1_10s_and_1s_on_the_number_line_to_100",
+       "G1_Compare_numbers",
+       "G1_Order_objects_and_numbers",
+       "G1_Count_in_2s_5s_and_10s",
+       "G1_Count_on_to_120"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-place-value/essential-pre.pdf",
+        "key": "g1-place-value/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-place-value/essential-post.pdf",
+        "key": "g1-place-value/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G1.G.1",
+    "name": "Shape",
+    "grade": "G1",
+    "strand": "Geometry",
+    "items": "g1-shape/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W15",
+      "lessons": [
+       "G1_Count_sides_on_2D_shapes",
+       "G1_Count_vertices_on_2D_shapes",
+       "G1_Draw_2D_shapes",
+       "G1_Sort_2D_shapes",
+       "G1_Count_faces_on_3D_shapes",
+       "G1_Count_edges_on_3D_shapes",
+       "G1_Count_vertices_on_3D_shapes",
+       "G1_Sort_3D_shapes",
+       "G1_Make_patterns_with_2D_and_3D_shapes",
+       "G1_Recognise_2D_and_3D_shapes"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-shape/standard-pre.pdf",
+        "key": "g1-shape/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-shape/standard-post.pdf",
+        "key": "g1-shape/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W15",
+      "lessons": [
+       "G1_Count_sides_on_2D_shapes",
+       "G1_Count_vertices_on_2D_shapes",
+       "G1_Sort_2D_shapes",
+       "G1_Count_faces_on_3D_shapes",
+       "G1_Sort_3D_shapes",
+       "G1_Make_patterns_with_2D_and_3D_shapes",
+       "G1_Recognise_2D_and_3D_shapes"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-shape/priority-pre.pdf",
+        "key": "g1-shape/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-shape/priority-post.pdf",
+        "key": "g1-shape/priority-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W15",
+      "lessons": [
+       "G1_Count_sides_on_2D_shapes",
+       "G1_Count_vertices_on_2D_shapes",
+       "G1_Sort_2D_shapes",
+       "G1_Make_patterns_with_2D_and_3D_shapes",
+       "G1_Recognise_2D_and_3D_shapes"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-shape/essential-pre.pdf",
+        "key": "g1-shape/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 4
+       },
+       "post": {
+        "paper": "g1-shape/essential-post.pdf",
+        "key": "g1-shape/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G1.G.2",
+    "name": "Fractions",
+    "grade": "G1",
+    "strand": "Fractions, Decimals and Percentages",
+    "items": "g1-fractions/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W18",
+      "lessons": [
+       "G1_Introduction_to_parts_and_whole",
+       "G1_Equal_and_unequal_parts",
+       "G1_Recognise_a_half",
+       "G1_Find_a_half",
+       "G1_Recognise_a_quarter",
+       "G1_Find_a_quarter",
+       "G1_Find_the_whole",
+       "G1_Unit_fractions",
+       "G1_Recognise_three_quarters"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-fractions/standard-pre.pdf",
+        "key": "g1-fractions/standard-pre-key.pdf",
+        "items": 8,
+        "pages": 4
+       },
+       "post": {
+        "paper": "g1-fractions/standard-post.pdf",
+        "key": "g1-fractions/standard-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W19",
+      "lessons": [
+       "G1_Introduction_to_parts_and_whole",
+       "G1_Equal_and_unequal_parts",
+       "G1_Recognise_a_half",
+       "G1_Find_a_half",
+       "G1_Recognise_a_quarter",
+       "G1_Find_a_quarter",
+       "G1_Find_the_whole",
+       "G1_Unit_fractions",
+       "G1_Recognise_three_quarters"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-fractions/priority-pre.pdf",
+        "key": "g1-fractions/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 4
+       },
+       "post": {
+        "paper": "g1-fractions/priority-post.pdf",
+        "key": "g1-fractions/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W19",
+      "lessons": [
+       "G1_Introduction_to_parts_and_whole",
+       "G1_Equal_and_unequal_parts",
+       "G1_Recognise_a_half",
+       "G1_Find_a_half",
+       "G1_Recognise_a_quarter",
+       "G1_Find_a_quarter",
+       "G1_Find_the_whole",
+       "G1_Recognise_three_quarters"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-fractions/essential-pre.pdf",
+        "key": "g1-fractions/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 4
+       },
+       "post": {
+        "paper": "g1-fractions/essential-post.pdf",
+        "key": "g1-fractions/essential-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G1.G.3",
+    "name": "Position and Direction",
+    "grade": "G1",
+    "strand": "Geometry",
+    "items": "g1-position-and-direction/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W20",
+      "lessons": [
+       "G1_Compose_and_recompose_shapes",
+       "G1_Language_of_position",
+       "G1_Describe_movement",
+       "G1_Describe_turns",
+       "G1_Describe_movement_and_turns",
+       "G1_Shape_patterns_with_turns"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-position-and-direction/standard-pre.pdf",
+        "key": "g1-position-and-direction/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-position-and-direction/standard-post.pdf",
+        "key": "g1-position-and-direction/standard-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W20",
+      "lessons": [
+       "G1_Compose_and_recompose_shapes",
+       "G1_Language_of_position",
+       "G1_Describe_movement",
+       "G1_Describe_turns"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-position-and-direction/priority-pre.pdf",
+        "key": "g1-position-and-direction/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 4
+       },
+       "post": {
+        "paper": "g1-position-and-direction/priority-post.pdf",
+        "key": "g1-position-and-direction/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W20",
+      "lessons": [
+       "G1_Compose_and_recompose_shapes",
+       "G1_Language_of_position",
+       "G1_Describe_turns"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-position-and-direction/essential-pre.pdf",
+        "key": "g1-position-and-direction/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-position-and-direction/essential-post.pdf",
+        "key": "g1-position-and-direction/essential-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G1.MD.2",
+    "name": "Length and Height",
+    "grade": "G1",
+    "strand": "Measurement",
+    "items": "g1-length-and-height/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W21",
+      "lessons": [
+       "G1_Measure_in_centimetres",
+       "G1_Compare_lengths_and_heights",
+       "G1_Order_lengths_and_heights"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-length-and-height/standard-pre.pdf",
+        "key": "g1-length-and-height/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-length-and-height/standard-post.pdf",
+        "key": "g1-length-and-height/standard-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W21",
+      "lessons": [
+       "G1_Measure_in_centimetres",
+       "G1_Compare_lengths_and_heights",
+       "G1_Order_lengths_and_heights"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-length-and-height/priority-pre.pdf",
+        "key": "g1-length-and-height/priority-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-length-and-height/priority-post.pdf",
+        "key": "g1-length-and-height/priority-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W22",
+      "lessons": [
+       "G1_Measure_in_centimetres",
+       "G1_Compare_lengths_and_heights",
+       "G1_Order_lengths_and_heights"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-length-and-height/essential-pre.pdf",
+        "key": "g1-length-and-height/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-length-and-height/essential-post.pdf",
+        "key": "g1-length-and-height/essential-post-key.pdf",
+        "items": 6,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G1.MD.3",
+    "name": "Mass, Capacity and Temperature",
+    "grade": "G1",
+    "strand": "Measurement",
+    "items": "g1-mass-capacity-and-temperature/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W22",
+      "lessons": [
+       "G1_Compare_mass",
+       "G1_Compare_volume_and_capacity"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-mass-capacity-and-temperature/standard-pre.pdf",
+        "key": "g1-mass-capacity-and-temperature/standard-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g1-mass-capacity-and-temperature/standard-post.pdf",
+        "key": "g1-mass-capacity-and-temperature/standard-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W22",
+      "lessons": [
+       "G1_Compare_mass",
+       "G1_Compare_volume_and_capacity"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-mass-capacity-and-temperature/priority-pre.pdf",
+        "key": "g1-mass-capacity-and-temperature/priority-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g1-mass-capacity-and-temperature/priority-post.pdf",
+        "key": "g1-mass-capacity-and-temperature/priority-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W23",
+      "lessons": [
+       "G1_Compare_mass",
+       "G1_Compare_volume_and_capacity"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-mass-capacity-and-temperature/essential-pre.pdf",
+        "key": "g1-mass-capacity-and-temperature/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g1-mass-capacity-and-temperature/essential-post.pdf",
+        "key": "g1-mass-capacity-and-temperature/essential-post-key.pdf",
+        "items": 4,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G1.MD.4",
+    "name": "Time",
+    "grade": "G1",
+    "strand": "Measurement",
+    "items": "g1-time/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W23",
+      "lessons": [
+       "G1_Oclock_and_half_past",
+       "G1_Hours_in_a_day",
+       "G1_Minutes_in_an_hour"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-time/standard-pre.pdf",
+        "key": "g1-time/standard-pre-key.pdf",
+        "items": 6,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g1-time/standard-post.pdf",
+        "key": "g1-time/standard-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W23",
+      "lessons": [
+       "G1_Oclock_and_half_past"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-time/priority-pre.pdf",
+        "key": "g1-time/priority-pre-key.pdf",
+        "items": 3,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g1-time/priority-post.pdf",
+        "key": "g1-time/priority-post-key.pdf",
+        "items": 3,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W23",
+      "lessons": [
+       "G1_Oclock_and_half_past"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-time/essential-pre.pdf",
+        "key": "g1-time/essential-pre-key.pdf",
+        "items": 3,
+        "pages": 2
+       },
+       "post": {
+        "paper": "g1-time/essential-post.pdf",
+        "key": "g1-time/essential-post-key.pdf",
+        "items": 3,
+        "pages": 2
+       }
+      }
+     }
+    }
+   },
+   {
+    "unit": "G1.MD.5",
+    "name": "Statistics",
+    "grade": "G1",
+    "strand": "Statistics and Data",
+    "items": "g1-statistics/items.json",
+    "versions": {
+     "standard": {
+      "test_week": "W25",
+      "lessons": [
+       "G1_Make_tally_charts",
+       "G1_Tables",
+       "G1_Block_diagrams",
+       "G1_Draw_pictograms_1_1",
+       "G1_Interpret_pictograms_1_1"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-statistics/standard-pre.pdf",
+        "key": "g1-statistics/standard-pre-key.pdf",
+        "items": 5,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-statistics/standard-post.pdf",
+        "key": "g1-statistics/standard-post-key.pdf",
+        "items": 5,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W25",
+      "lessons": [
+       "G1_Make_tally_charts",
+       "G1_Tables",
+       "G1_Draw_pictograms_1_1",
+       "G1_Interpret_pictograms_1_1"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-statistics/priority-pre.pdf",
+        "key": "g1-statistics/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 4
+       },
+       "post": {
+        "paper": "g1-statistics/priority-post.pdf",
+        "key": "g1-statistics/priority-post-key.pdf",
+        "items": 8,
+        "pages": 3
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W25",
+      "lessons": [
+       "G1_Make_tally_charts",
+       "G1_Draw_pictograms_1_1",
+       "G1_Interpret_pictograms_1_1"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g1-statistics/essential-pre.pdf",
+        "key": "g1-statistics/essential-pre-key.pdf",
+        "items": 6,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g1-statistics/essential-post.pdf",
+        "key": "g1-statistics/essential-post-key.pdf",
+        "items": 6,
+        "pages": 3
+       }
+      }
+     }
+    }
+   },
+   {
     "unit": "G2.NBT.1",
     "name": "Place Value",
     "grade": "G2",
@@ -6478,51 +7236,6 @@
    {
     "unit": "K.MD.4",
     "name": "Time",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G1.OA.1",
-    "name": "Addition and Subtraction",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G1.NBT.1",
-    "name": "Place Value",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G1.G.1",
-    "name": "Shape",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G1.G.2",
-    "name": "Fractions",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G1.G.3",
-    "name": "Position and Direction",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G1.MD.2",
-    "name": "Length and Height",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G1.MD.3",
-    "name": "Mass, Capacity and Temperature",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G1.MD.4",
-    "name": "Time",
-    "why": "no lessons of its own on the calendar"
-   },
-   {
-    "unit": "G1.MD.5",
-    "name": "Statistics",
     "why": "no lessons of its own on the calendar"
    },
    {

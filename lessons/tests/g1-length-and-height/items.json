@@ -1,0 +1,1648 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G1.MD.2",
+ "name": "Length and Height",
+ "grade": "G1",
+ "strand": "Measurement",
+ "slug": "g1-length-and-height",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W21",
+   "lessons": [
+    {
+     "id": "G1_Measure_in_centimetres",
+     "title": "Measure length with cubes",
+     "week": "W20",
+     "codes": [
+      "1.MD.A.2",
+      "1.MD.A.1",
+      "2.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Compare_lengths_and_heights",
+     "title": "Compare lengths and heights",
+     "week": "W21",
+     "codes": [
+      "1.MD.A.1",
+      "2.MD.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Order_lengths_and_heights",
+     "title": "Order lengths and heights",
+     "week": "W21",
+     "codes": [
+      "1.MD.A.1",
+      "2.MD.A.4"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Order_lengths_and_heights as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-length-and-height/standard-pre.pdf",
+     "key": "g1-length-and-height/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_MD_2-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.A.2",
+        "1.MD.A.1"
+       ],
+       "prompt": "How many cubes long is the marker?",
+       "form_prompt": "How many cubes long is the marker?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 cubes",
+       "accept": [
+        "8 cubes",
+        "8"
+       ],
+       "paper_answer": "8 cubes",
+       "answer_full": "8 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "hm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8"
+       }
+      },
+      {
+       "id": "G1_MD_2-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.A.2",
+        "1.MD.A.1"
+       ],
+       "prompt": "How many cubes long is the eraser?",
+       "form_prompt": "How many cubes long is the eraser?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "6 cubes",
+       "accept": [
+        "6 cubes",
+        "6"
+       ],
+       "paper_answer": "6 cubes",
+       "answer_full": "6 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "hm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6"
+       }
+      },
+      {
+       "id": "G1_MD_2-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Measure both. Write <, > or =.",
+       "form_prompt": "Measure both. Write <, > or =. 11 cm ___ 7 cm",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
+       "points": 1,
+       "help": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"11 cm blank 7 cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"11 cm blank 7 cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "rulers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the lengths. Start with the shortest.",
+       "form_prompt": "Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "C; ,; A",
+       "accept": [
+        "C; ,; A",
+        "C, ,, A",
+        "c; ,; a"
+       ],
+       "paper_answer": "C, A, B",
+       "answer_full": "C, A, B",
+       "points": 1,
+       "help": "Say: \"Order the lengths. Start with the shortest.\" Point to the picture. Read the answer line: \"blank blank blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Point to the picture. Read the answer line: \"blank blank blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "strips"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the heights. Start with the shortest.",
+       "form_prompt": "Order the heights. Start with the shortest. 5 cm · 8 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5; 8",
+       "accept": [
+        "2; 5; 8",
+        "2, 5, 8"
+       ],
+       "paper_answer": "2 cm, 5 cm, 8 cm",
+       "answer_full": "2 cm, 5 cm, 8 cm",
+       "points": 1,
+       "help": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"5 cm · 8 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"5 cm · 8 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "5",
+        "9": "8"
+       }
+      },
+      {
+       "id": "G1_MD_2-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the lines from longest to shortest. Write the letters.",
+       "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "B; A; C",
+       "accept": [
+        "B; A; C",
+        "B, A, C",
+        "b; a; c"
+       ],
+       "paper_answer": "B, A, C",
+       "answer_full": "B, A, C",
+       "points": 1,
+       "help": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "lines_abc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-length-and-height/standard-post.pdf",
+     "key": "g1-length-and-height/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_MD_2-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.A.2",
+        "1.MD.A.1"
+       ],
+       "prompt": "How many cubes long is the marker?",
+       "form_prompt": "How many cubes long is the marker?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "7 cubes",
+       "accept": [
+        "7 cubes",
+        "7"
+       ],
+       "paper_answer": "7 cubes",
+       "answer_full": "7 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-1.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "hm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7"
+       }
+      },
+      {
+       "id": "G1_MD_2-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.A.2",
+        "1.MD.A.1"
+       ],
+       "prompt": "How many cubes long is the eraser?",
+       "form_prompt": "How many cubes long is the eraser?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "2 cubes",
+       "accept": [
+        "2 cubes",
+        "2"
+       ],
+       "paper_answer": "2 cubes",
+       "answer_full": "2 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-2.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "hm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2"
+       }
+      },
+      {
+       "id": "G1_MD_2-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Circle the word.",
+       "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "shorter",
+       "answer_full": "shorter",
+       "points": 1,
+       "help": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "You Do 1",
+        "helper": "strips"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Measure both. Write <, > or =.",
+       "form_prompt": "Measure both. Write <, > or =. 9 cm ___ 6 cm",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
+       "points": 1,
+       "help": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"9 cm blank 6 cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"9 cm blank 6 cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "You Do 3",
+        "helper": "rulers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the heights. Start with the shortest.",
+       "form_prompt": "Order the heights. Start with the shortest. 7 cm · 8 cm · 6 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 7; 8",
+       "accept": [
+        "6; 7; 8",
+        "6, 7, 8"
+       ],
+       "paper_answer": "6 cm, 7 cm, 8 cm",
+       "answer_full": "6 cm, 7 cm, 8 cm",
+       "points": 1,
+       "help": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 6 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 6 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "6": "7",
+        "9": "8"
+       }
+      },
+      {
+       "id": "G1_MD_2-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the lines from shortest to longest. Write the letters.",
+       "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "A; C; B",
+       "accept": [
+        "A; C; B",
+        "A, C, B",
+        "a; c; b"
+       ],
+       "paper_answer": "A, C, B",
+       "answer_full": "A, C, B",
+       "points": 1,
+       "help": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-6.png",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W21",
+        "problem": "You Do 1",
+        "helper": "lines_abc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W21",
+   "lessons": [
+    {
+     "id": "G1_Measure_in_centimetres",
+     "title": "Measure length with cubes",
+     "week": "W20",
+     "codes": [
+      "1.MD.A.2",
+      "1.MD.A.1",
+      "2.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Compare_lengths_and_heights",
+     "title": "Compare lengths and heights",
+     "week": "W21",
+     "codes": [
+      "1.MD.A.1",
+      "2.MD.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Order_lengths_and_heights",
+     "title": "Order lengths and heights",
+     "week": "W21",
+     "codes": [
+      "1.MD.A.1",
+      "2.MD.A.4"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Order_lengths_and_heights as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-length-and-height/priority-pre.pdf",
+     "key": "g1-length-and-height/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_MD_2-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.A.2",
+        "1.MD.A.1"
+       ],
+       "prompt": "How many cubes long is the marker?",
+       "form_prompt": "How many cubes long is the marker?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 cubes",
+       "accept": [
+        "8 cubes",
+        "8"
+       ],
+       "paper_answer": "8 cubes",
+       "answer_full": "8 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "hm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8"
+       }
+      },
+      {
+       "id": "G1_MD_2-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.A.2",
+        "1.MD.A.1"
+       ],
+       "prompt": "How many cubes long is the eraser?",
+       "form_prompt": "How many cubes long is the eraser?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "6 cubes",
+       "accept": [
+        "6 cubes",
+        "6"
+       ],
+       "paper_answer": "6 cubes",
+       "answer_full": "6 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "hm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6"
+       }
+      },
+      {
+       "id": "G1_MD_2-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Measure both. Write <, > or =.",
+       "form_prompt": "Measure both. Write <, > or =. 11 cm ___ 7 cm",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
+       "points": 1,
+       "help": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"11 cm blank 7 cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"11 cm blank 7 cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "rulers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the lengths. Start with the shortest.",
+       "form_prompt": "Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "C; ,; A",
+       "accept": [
+        "C; ,; A",
+        "C, ,, A",
+        "c; ,; a"
+       ],
+       "paper_answer": "C, A, B",
+       "answer_full": "C, A, B",
+       "points": 1,
+       "help": "Say: \"Order the lengths. Start with the shortest.\" Point to the picture. Read the answer line: \"blank blank blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Point to the picture. Read the answer line: \"blank blank blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "strips"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the heights. Start with the shortest.",
+       "form_prompt": "Order the heights. Start with the shortest. 5 cm · 8 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5; 8",
+       "accept": [
+        "2; 5; 8",
+        "2, 5, 8"
+       ],
+       "paper_answer": "2 cm, 5 cm, 8 cm",
+       "answer_full": "2 cm, 5 cm, 8 cm",
+       "points": 1,
+       "help": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"5 cm · 8 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"5 cm · 8 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "5",
+        "9": "8"
+       }
+      },
+      {
+       "id": "G1_MD_2-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the lines from longest to shortest. Write the letters.",
+       "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "B; A; C",
+       "accept": [
+        "B; A; C",
+        "B, A, C",
+        "b; a; c"
+       ],
+       "paper_answer": "B, A, C",
+       "answer_full": "B, A, C",
+       "points": 1,
+       "help": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "lines_abc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-length-and-height/priority-post.pdf",
+     "key": "g1-length-and-height/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_MD_2-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.A.2",
+        "1.MD.A.1"
+       ],
+       "prompt": "How many cubes long is the marker?",
+       "form_prompt": "How many cubes long is the marker?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "7 cubes",
+       "accept": [
+        "7 cubes",
+        "7"
+       ],
+       "paper_answer": "7 cubes",
+       "answer_full": "7 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-1.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "hm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7"
+       }
+      },
+      {
+       "id": "G1_MD_2-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.A.2",
+        "1.MD.A.1"
+       ],
+       "prompt": "How many cubes long is the eraser?",
+       "form_prompt": "How many cubes long is the eraser?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "2 cubes",
+       "accept": [
+        "2 cubes",
+        "2"
+       ],
+       "paper_answer": "2 cubes",
+       "answer_full": "2 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-2.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "hm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2"
+       }
+      },
+      {
+       "id": "G1_MD_2-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Circle the word.",
+       "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "shorter",
+       "answer_full": "shorter",
+       "points": 1,
+       "help": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "You Do 1",
+        "helper": "strips"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Measure both. Write <, > or =.",
+       "form_prompt": "Measure both. Write <, > or =. 9 cm ___ 6 cm",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
+       "points": 1,
+       "help": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"9 cm blank 6 cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"9 cm blank 6 cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "You Do 3",
+        "helper": "rulers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the heights. Start with the shortest.",
+       "form_prompt": "Order the heights. Start with the shortest. 7 cm · 8 cm · 6 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 7; 8",
+       "accept": [
+        "6; 7; 8",
+        "6, 7, 8"
+       ],
+       "paper_answer": "6 cm, 7 cm, 8 cm",
+       "answer_full": "6 cm, 7 cm, 8 cm",
+       "points": 1,
+       "help": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 6 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 6 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "6": "7",
+        "9": "8"
+       }
+      },
+      {
+       "id": "G1_MD_2-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the lines from shortest to longest. Write the letters.",
+       "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "A; C; B",
+       "accept": [
+        "A; C; B",
+        "A, C, B",
+        "a; c; b"
+       ],
+       "paper_answer": "A, C, B",
+       "answer_full": "A, C, B",
+       "points": 1,
+       "help": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-6.png",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W21",
+        "problem": "You Do 1",
+        "helper": "lines_abc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W22",
+   "lessons": [
+    {
+     "id": "G1_Measure_in_centimetres",
+     "title": "Measure length with cubes",
+     "week": "W20",
+     "codes": [
+      "1.MD.A.2",
+      "1.MD.A.1",
+      "2.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Compare_lengths_and_heights",
+     "title": "Compare lengths and heights",
+     "week": "W21",
+     "codes": [
+      "1.MD.A.1",
+      "2.MD.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Order_lengths_and_heights",
+     "title": "Order lengths and heights",
+     "week": "W22",
+     "codes": [
+      "1.MD.A.1",
+      "2.MD.A.4"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Order_lengths_and_heights as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-length-and-height/essential-pre.pdf",
+     "key": "g1-length-and-height/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_MD_2-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.A.2",
+        "1.MD.A.1"
+       ],
+       "prompt": "How many cubes long is the marker?",
+       "form_prompt": "How many cubes long is the marker?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 cubes",
+       "accept": [
+        "8 cubes",
+        "8"
+       ],
+       "paper_answer": "8 cubes",
+       "answer_full": "8 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "hm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8"
+       }
+      },
+      {
+       "id": "G1_MD_2-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.A.2",
+        "1.MD.A.1"
+       ],
+       "prompt": "How many cubes long is the eraser?",
+       "form_prompt": "How many cubes long is the eraser?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "6 cubes",
+       "accept": [
+        "6 cubes",
+        "6"
+       ],
+       "paper_answer": "6 cubes",
+       "answer_full": "6 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "hm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6"
+       }
+      },
+      {
+       "id": "G1_MD_2-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Measure both. Write <, > or =.",
+       "form_prompt": "Measure both. Write <, > or =. 11 cm ___ 7 cm",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
+       "points": 1,
+       "help": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"11 cm blank 7 cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"11 cm blank 7 cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "rulers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the lengths. Start with the shortest.",
+       "form_prompt": "Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "C; ,; A",
+       "accept": [
+        "C; ,; A",
+        "C, ,, A",
+        "c; ,; a"
+       ],
+       "paper_answer": "C, A, B",
+       "answer_full": "C, A, B",
+       "points": 1,
+       "help": "Say: \"Order the lengths. Start with the shortest.\" Point to the picture. Read the answer line: \"blank blank blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Point to the picture. Read the answer line: \"blank blank blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "strips"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the heights. Start with the shortest.",
+       "form_prompt": "Order the heights. Start with the shortest. 5 cm · 8 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5; 8",
+       "accept": [
+        "2; 5; 8",
+        "2, 5, 8"
+       ],
+       "paper_answer": "2 cm, 5 cm, 8 cm",
+       "answer_full": "2 cm, 5 cm, 8 cm",
+       "points": 1,
+       "help": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"5 cm · 8 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"5 cm · 8 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "5",
+        "9": "8"
+       }
+      },
+      {
+       "id": "G1_MD_2-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the lines from longest to shortest. Write the letters.",
+       "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "B; A; C",
+       "accept": [
+        "B; A; C",
+        "B, A, C",
+        "b; a; c"
+       ],
+       "paper_answer": "B, A, C",
+       "answer_full": "B, A, C",
+       "points": 1,
+       "help": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "lines_abc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-length-and-height/essential-post.pdf",
+     "key": "g1-length-and-height/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_MD_2-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.A.2",
+        "1.MD.A.1"
+       ],
+       "prompt": "How many cubes long is the marker?",
+       "form_prompt": "How many cubes long is the marker?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "7 cubes",
+       "accept": [
+        "7 cubes",
+        "7"
+       ],
+       "paper_answer": "7 cubes",
+       "answer_full": "7 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-1.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "hm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7"
+       }
+      },
+      {
+       "id": "G1_MD_2-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.A.2",
+        "1.MD.A.1"
+       ],
+       "prompt": "How many cubes long is the eraser?",
+       "form_prompt": "How many cubes long is the eraser?",
+       "form": "as on paper",
+       "kind": "measure",
+       "choices": [],
+       "answer": "2 cubes",
+       "accept": [
+        "2 cubes",
+        "2"
+       ],
+       "paper_answer": "2 cubes",
+       "answer_full": "2 cubes",
+       "points": 1,
+       "help": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-2.png",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "hm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2"
+       }
+      },
+      {
+       "id": "G1_MD_2-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Circle the word.",
+       "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "shorter",
+       "answer_full": "shorter",
+       "points": 1,
+       "help": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "You Do 1",
+        "helper": "strips"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Measure both. Write <, > or =.",
+       "form_prompt": "Measure both. Write <, > or =. 9 cm ___ 6 cm",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
+       "points": 1,
+       "help": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"9 cm blank 6 cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"9 cm blank 6 cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/g1-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "You Do 3",
+        "helper": "rulers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the heights. Start with the shortest.",
+       "form_prompt": "Order the heights. Start with the shortest. 7 cm · 8 cm · 6 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 7; 8",
+       "accept": [
+        "6; 7; 8",
+        "6, 7, 8"
+       ],
+       "paper_answer": "6 cm, 7 cm, 8 cm",
+       "answer_full": "6 cm, 7 cm, 8 cm",
+       "points": 1,
+       "help": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 6 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 6 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "6": "7",
+        "9": "8"
+       }
+      },
+      {
+       "id": "G1_MD_2-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Order the lines from shortest to longest. Write the letters.",
+       "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "A; C; B",
+       "accept": [
+        "A; C; B",
+        "A, C, B",
+        "a; c; b"
+       ],
+       "paper_answer": "A, C, B",
+       "answer_full": "A, C, B",
+       "points": 1,
+       "help": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-6.png",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "lines_abc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

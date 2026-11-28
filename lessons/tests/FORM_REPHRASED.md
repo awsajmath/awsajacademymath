@@ -2,10 +2,80 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (185)
+## Rephrased (255)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
+| g1-addition-and-subtraction | standard-pre 1 | Complete the facts. | Complete the facts. 3 + 8 = (a) ___ 11 − 8 = (b) ___ Type the answers in order, with a ; between them. | 11; 3 |
+| g1-addition-and-subtraction | standard-pre 4 | Find 9 + 3. Fill the ten frame first. | Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 2; 12 |
+| g1-addition-and-subtraction | standard-post 1 | Complete the facts. | Complete the facts. 3 + 7 = (a) ___ 10 − 7 = (b) ___ Type the answers in order, with a ; between them. | 10; 3 |
+| g1-addition-and-subtraction | standard-post 4 | Find 6 + 5. Fill the ten frame first. | Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 4; 1; 11 |
+| g1-addition-and-subtraction | priority-pre 1 | Complete the facts. | Complete the facts. 3 + 8 = (a) ___ 11 − 8 = (b) ___ Type the answers in order, with a ; between them. | 11; 3 |
+| g1-addition-and-subtraction | priority-pre 4 | Find 9 + 3. Fill the ten frame first. | Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 2; 12 |
+| g1-addition-and-subtraction | priority-post 1 | Complete the facts. | Complete the facts. 3 + 7 = (a) ___ 10 − 7 = (b) ___ Type the answers in order, with a ; between them. | 10; 3 |
+| g1-addition-and-subtraction | priority-post 4 | Find 6 + 5. Fill the ten frame first. | Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 4; 1; 11 |
+| g1-addition-and-subtraction | essential-pre 2 | Complete the facts. | Complete the facts. 3 + 8 = (a) ___ 11 − 8 = (b) ___ Type the answers in order, with a ; between them. | 11; 3 |
+| g1-addition-and-subtraction | essential-pre 3 | Find 9 + 3. Fill the ten frame first. | Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 2; 12 |
+| g1-addition-and-subtraction | essential-post 2 | Complete the facts. | Complete the facts. 3 + 7 = (a) ___ 10 − 7 = (b) ___ Type the answers in order, with a ; between them. | 10; 3 |
+| g1-addition-and-subtraction | essential-post 3 | Find 6 + 5. Fill the ten frame first. | Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 4; 1; 11 |
+| g1-addition-and-subtraction | essential-post 4 | Find 15 − 7. Get to 10 first. | Find 15 − 7. Get to 10 first. 15 − 5 = (a) ___ 10 − 2 = (b) ___ Type the answers in order, with a ; between them. | 10; 8 |
+| g1-fractions | standard-pre 8 | 1. Color three quarters of the circle. 2. Write the fraction. | 1. Color three quarters of the circle. 2. Write the fraction. (a) ___ (b) ___ Type the answers in order, with a ; between them. | a; ny |
+| g1-fractions | priority-pre 8 | 1. Color three quarters of the circle. 2. Write the fraction. | 1. Color three quarters of the circle. 2. Write the fraction. (a) ___ (b) ___ Type the answers in order, with a ; between them. | a; ny |
+| g1-fractions | essential-pre 8 | 1. Color three quarters of the circle. 2. Write the fraction. | 1. Color three quarters of the circle. 2. Write the fraction. (a) ___ (b) ___ Type the answers in order, with a ; between them. | a; ny |
+| g1-length-and-height | standard-pre 4 | Order the lengths. Start with the shortest. | Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them. | C; ,; A |
+| g1-length-and-height | standard-pre 5 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 5 cm · 8 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 2; 5; 8 |
+| g1-length-and-height | standard-pre 6 | Order the lines from longest to shortest. Write the letters. | Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | B; A; C |
+| g1-length-and-height | standard-post 5 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 7 cm · 8 cm · 6 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 6; 7; 8 |
+| g1-length-and-height | standard-post 6 | Order the lines from shortest to longest. Write the letters. | Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; B |
+| g1-length-and-height | priority-pre 4 | Order the lengths. Start with the shortest. | Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them. | C; ,; A |
+| g1-length-and-height | priority-pre 5 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 5 cm · 8 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 2; 5; 8 |
+| g1-length-and-height | priority-pre 6 | Order the lines from longest to shortest. Write the letters. | Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | B; A; C |
+| g1-length-and-height | priority-post 5 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 7 cm · 8 cm · 6 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 6; 7; 8 |
+| g1-length-and-height | priority-post 6 | Order the lines from shortest to longest. Write the letters. | Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; B |
+| g1-length-and-height | essential-pre 4 | Order the lengths. Start with the shortest. | Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them. | C; ,; A |
+| g1-length-and-height | essential-pre 5 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 5 cm · 8 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 2; 5; 8 |
+| g1-length-and-height | essential-pre 6 | Order the lines from longest to shortest. Write the letters. | Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | B; A; C |
+| g1-length-and-height | essential-post 5 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 7 cm · 8 cm · 6 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 6; 7; 8 |
+| g1-length-and-height | essential-post 6 | Order the lines from shortest to longest. Write the letters. | Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; B |
+| g1-place-value | standard-pre 2 | Complete the sentences. | Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them. | 0; 7; 7 |
+| g1-place-value | standard-pre 7 | Write <, > or =. | Write <, > or =. 63 (a) ___ 29 32 (b) ___ 59 Type the answers in order, with a ; between them. | 32; 59 |
+| g1-place-value | standard-pre 8 | Count in 5s. Fill in the missing numbers. | Count in 5s. Fill in the missing numbers. 40, 45, 50, (a) ___ , (b) ___ , 65 Type the answers in order, with a ; between them. | 55; 60 |
+| g1-place-value | standard-post 2 | Complete the sentences. | Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them. | 0; 8; 8 |
+| g1-place-value | standard-post 7 | Write <, > or =. | Write <, > or =. 73 (a) ___ 19 32 (b) ___ 59 Type the answers in order, with a ; between them. | 32; 59 |
+| g1-place-value | standard-post 8 | Count in 5s. Fill in the missing numbers. | Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them. | 85; 90 |
+| g1-place-value | priority-pre 2 | Complete the sentences. | Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them. | 0; 7; 7 |
+| g1-place-value | priority-pre 6 | Write <, > or =. | Write <, > or =. 63 (a) ___ 29 32 (b) ___ 59 Type the answers in order, with a ; between them. | 32; 59 |
+| g1-place-value | priority-pre 7 | Write from greatest to smallest: 93, 67, 90 | Write from greatest to smallest: 93, 67, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 93; 90; 67 |
+| g1-place-value | priority-pre 8 | Count in 3s. Fill in the missing numbers. | Count in 3s. Fill in the missing numbers. 43, 46, 49, (a) ___ , (b) ___ , 58 Type the answers in order, with a ; between them. | 52; 55 |
+| g1-place-value | priority-post 2 | Complete the sentences. | Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them. | 0; 8; 8 |
+| g1-place-value | priority-post 6 | Write <, > or =. | Write <, > or =. 73 (a) ___ 19 32 (b) ___ 59 Type the answers in order, with a ; between them. | 32; 59 |
+| g1-place-value | priority-post 7 | Write from greatest to smallest: 93, 27, 90 | Write from greatest to smallest: 93, 27, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 93; 90; 27 |
+| g1-place-value | priority-post 8 | Count in 3s. Fill in the missing numbers. | Count in 3s. Fill in the missing numbers. 73, 76, 79, (a) ___ , (b) ___ , 88 Type the answers in order, with a ; between them. | 82; 85 |
+| g1-place-value | essential-pre 6 | Write <, > or =. | Write <, > or =. 63 (a) ___ 29 32 (b) ___ 59 Type the answers in order, with a ; between them. | 32; 59 |
+| g1-place-value | essential-pre 7 | Write from greatest to smallest: 93, 67, 90 | Write from greatest to smallest: 93, 67, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 93; 90; 67 |
+| g1-place-value | essential-pre 8 | Count in 5s. Fill in the missing numbers. | Count in 5s. Fill in the missing numbers. 40, 45, 50, (a) ___ , (b) ___ , 65 Type the answers in order, with a ; between them. | 55; 60 |
+| g1-place-value | essential-post 6 | Write <, > or =. | Write <, > or =. 73 (a) ___ 19 32 (b) ___ 59 Type the answers in order, with a ; between them. | 32; 59 |
+| g1-place-value | essential-post 7 | Write from greatest to smallest: 93, 27, 90 | Write from greatest to smallest: 93, 27, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 93; 90; 27 |
+| g1-place-value | essential-post 8 | Count in 5s. Fill in the missing numbers. | Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them. | 85; 90 |
+| g1-position-and-direction | priority-pre 6 | The counter moves to the star. Complete the moves. | The counter moves to the star. Complete the moves. (a) ___ squares up (b) ___ squares right Type the answers in order, with a ; between them. | 5; ; 3 |
+| g1-position-and-direction | priority-post 6 | The counter moves to the star. Complete the moves. | The counter moves to the star. Complete the moves. (a) ___ squares up (b) ___ squares right Type the answers in order, with a ; between them. | 4; ; 3 |
+| g1-shape | standard-pre 2 | Count the vertices. | Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them. | 5; 6 |
+| g1-shape | standard-pre 4 | How many faces on each? | How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them. | cuboid 6 faces |
+| g1-shape | priority-pre 2 | Count the vertices. | Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them. | 5; 6 |
+| g1-shape | priority-pre 4 | How many faces on each? | How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them. | cuboid 6 faces |
+| g1-shape | essential-pre 3 | Count the vertices. | Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them. | 5; 6 |
+| g1-shape | essential-post 1 | Count the sides of each shape. | Count the sides of each shape. A pentagon has (a) ___ sides. A triangle has (b) ___ sides. Type the answers in order, with a ; between them. | 5; 3 |
+| g1-shape | essential-post 3 | Count the vertices. | Count the vertices. A pentagon has (a) ___ vertices. A triangle has (b) ___ vertices. Type the answers in order, with a ; between them. | 5; 3 |
+| g1-shape | essential-post 6 | Sort: 4 sides or not 4 sides. | Sort: 4 sides or not 4 sides. How many do you sort? Type the number. | 4 |
+| g1-statistics | standard-pre 3 | Shade 3 blocks for red. | Shade 3 blocks for red. How many parts do you shade? Type the number. | 3 |
+| g1-statistics | standard-post 3 | Shade 5 blocks for red. | Shade 5 blocks for red. How many parts do you shade? Type the number. | 5 |
+| g1-time | standard-pre 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 6; 6:30 |
+| g1-time | standard-pre 6 | Complete. | Complete. 1 hour: (a) ___ minutes A quarter of an hour: (b) ___ minutes Type the answers in order, with a ; between them. | 60; 15 |
+| g1-time | standard-post 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 9; 9:30 |
+| g1-time | priority-pre 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 6; 6:30 |
+| g1-time | priority-post 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 9; 9:30 |
+| g1-time | essential-pre 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 6; 6:30 |
+| g1-time | essential-post 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 9; 9:30 |
 | k-addition-and-subtraction-within-10 | standard-pre 1 | The parts are 2 and 5. Write the number sentence. | The parts are 2 and 5. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 5; 7 |
 | k-addition-and-subtraction-within-10 | standard-pre 6 | Finish the subtract facts. | Finish the subtract facts. 7 − 4 = (a) ___ 7 − 3 = (b) ___ Type the answers in order, with a ; between them. | 3,; 4 |
 | k-addition-and-subtraction-within-10 | standard-pre 7 | 7 counters. 3 are taken away. Write the subtraction. | 7 counters. 3 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 3; 4 |
@@ -192,10 +262,39 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-sharing-grouping-doubles | priority-post 2 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 | pk-sharing-grouping-doubles | essential-post 3 | 1. Circle groups of 3. 2. Color the one left over. | 1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right. | left |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (307)
+## Paper only: the teacher marks the paper copy and enters right / wrong (336)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
+| g1-fractions | standard-post 7 | Circle the unit fractions. | 1/2 and 1/4 |
+| g1-fractions | priority-post 7 | Circle the unit fractions. | 1/2 and 1/4 |
+| g1-length-and-height | standard-post 3 | Circle the word. | shorter |
+| g1-length-and-height | priority-post 3 | Circle the word. | shorter |
+| g1-length-and-height | essential-post 3 | Circle the word. | shorter |
+| g1-position-and-direction | standard-pre 2 | Circle 2 words. | book and can |
+| g1-position-and-direction | standard-post 6 | Draw the next shape. | an arrow pointing up |
+| g1-position-and-direction | priority-pre 3 | Circle 2 words. | book and can |
+| g1-position-and-direction | priority-pre 4 | Circle the thing to the left of the ball. | the apple |
+| g1-position-and-direction | priority-post 4 | Circle the animal between the cat and the frog. | the bird |
+| g1-position-and-direction | essential-pre 3 | Circle 2 words. | book and can |
+| g1-position-and-direction | essential-pre 4 | Circle the thing to the left of the ball. | the apple |
+| g1-position-and-direction | essential-post 4 | Circle the animal between the cat and the frog. | the bird |
+| g1-shape | standard-pre 3 | Draw a shape with 5 straight sides. Name it. | pentagon |
+| g1-shape | essential-post 5 | Sort: triangles and pentagons. | triangles: A, D, F |
+| g1-statistics | standard-pre 4 | Complete the pictogram. Use the numbers. | blue 6, red 5 circles |
+| g1-statistics | standard-post 4 | Complete the pictogram. Use the numbers. | blue 3, red 2 circles |
+| g1-statistics | priority-pre 2 | Draw tally marks for 14. | 2 gates and 4 marks |
+| g1-statistics | priority-pre 5 | Complete the pictogram. Use the numbers. | blue 6, red 5 circles |
+| g1-statistics | priority-post 5 | Complete the pictogram. Use the numbers. | blue 3, red 2 circles |
+| g1-statistics | essential-pre 2 | Draw tally marks for 14. | 2 gates and 4 marks |
+| g1-statistics | essential-pre 3 | Complete the pictogram. Use the numbers. | blue 6, red 5 circles |
+| g1-statistics | essential-post 3 | Complete the pictogram. Use the numbers. | blue 3, red 2 circles |
+| g1-time | standard-pre 2 | Draw the hands. Show 5:30. | minute hand to 5; hour hand halfway between 5 and 7 |
+| g1-time | standard-post 2 | Draw the hands. Show 4:30. | minute hand to 4; hour hand halfway between 4 and 7 |
+| g1-time | priority-pre 2 | Draw the hands. Show 5:30. | minute hand to 5; hour hand halfway between 5 and 7 |
+| g1-time | priority-post 2 | Draw the hands. Show 4:30. | minute hand to 4; hour hand halfway between 4 and 7 |
+| g1-time | essential-pre 2 | Draw the hands. Show 5:30. | minute hand to 5; hour hand halfway between 5 and 7 |
+| g1-time | essential-post 2 | Draw the hands. Show 4:30. | minute hand to 4; hour hand halfway between 4 and 7 |
 | k-length-and-height | standard-pre 3 | Circle all the words for the butterfly. | light, small, short |
 | k-length-and-height | priority-pre 3 | Circle all the words for the butterfly. | light, small, short |
 | k-length-and-height | essential-pre 3 | Circle all the words for the butterfly. | light, small, short |
