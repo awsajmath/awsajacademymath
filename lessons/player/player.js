@@ -1407,7 +1407,7 @@
       if (!b) { b = { kind, label, parts: [] }; blocks.push(b); } return b; };
     [...el.childNodes].forEach(n => {
       if (n.nodeType === 3 && !n.textContent.trim()) return;
-      if (n.nodeType === 1 && n.matches('.gph, .gqh, .gbest')) return top.push(n);     // best tools: first, under the heading
+      if (n.nodeType === 1 && n.matches('.gph, .gqh, .gbest, .gnopencil')) return top.push(n);     // best tools: first, under the heading (✋ nopencil.js places its strip)
       if (n.nodeType === 1 && n.matches('.gtools')) return tools.push(n);
       if (n.nodeType === 1 && n.matches('.gsupport, .gnopencil')) return sup.push(n);       // Visual / concrete support card, No-pencil way: last (nav.js moves them to Additional supports)
       if (n.nodeType === 1 && n.tagName === 'H4') {
@@ -1967,5 +1967,7 @@
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
       const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };
       let t = 0; const wait = () => sheetPages.length > (m ? m.p : 0) ? done() : (++t < 150 && setTimeout(wait, 100)); wait(); } };
+  // ✋ No-pencil way (nopencil.js, handoff/team/NOPENCIL.md): guide strips, the board's tap-to-answer and the answer cards
+  if (PLAYER_DIR && !window.AwsajNopencil) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'nopencil.js'; document.body.appendChild(sc); }
   if (APLUS && PLAYER_DIR && !window.AwsajAplus) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'aplus.js'; document.body.appendChild(sc); }
 })();
