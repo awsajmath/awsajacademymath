@@ -564,7 +564,7 @@
 
   /* ================================================================ the floating window (a player .panel) */
   const navTop = () => (window.AwsajNav && window.AwsajNav.top && !document.body.classList.contains('dock-zoom')) ? window.AwsajNav.top : 0;
-  const area = () => ({ l: 4, t: navTop() + 4, r: window.innerWidth - 4, b: window.innerHeight - 64 - 4 });
+  const area = () => (window.AwsajAplus && window.AwsajAplus.area ? window.AwsajAplus.area() : { l: 4, t: navTop() + 4, r: window.innerWidth - 4, b: window.innerHeight - 64 - 4 });   // A+: between its header and bar
   // the problem in view (the picked one, the You Do pop-up, the sheet's problem): the window tries not to cover it
   function problemRect() {
     const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || document.querySelector('#sheet .sfocus') || document.querySelector('#stage section.on .picked');

@@ -94,15 +94,38 @@ Touch + Context tool redesign comes next, in waves); they are wrapped in the new
 
 Screenshots (deviceScaleFactor 1): `qa/aplus/*.jpg` (`node aplus_test.js PORT --shots`).
 
+## Closed after the first build (28 Nov, branch `aplus-tk`)
+
+- **The kit tools in A+.** With ⚙ "New tools (beta)" on (the default; A+ Settings → Tools has the same switch), every tool
+  that has a kit version (lessons/player/tk) opens as the kit tool in A+ too, in every place: its tab, a band, a split,
+  floating or (none yet) on the problem. The kit window is the same `AwsajTK.open` → `AwsajTK.mount` window as in the classic
+  dock, adopted by A+: it is never scaled (A+ `fitTool` leaves it alone; its ResizeObserver redraws it to its box), its
+  title bar is the A+ size (52 px, 44 px buttons; the title words and then A− / A+ hide in a narrow tab: container queries),
+  its ⇲ handle shows only when it floats (inside the window, never under the bar), a floating kit window remembers its size
+  as well as its place, `tk.js` keeps a floating window inside the A+ area (`area()` asks `AwsajAplus.area()`: the one
+  tk.js change), and the kit tools follow the A+ theme (`html[data-tk-theme]` = the A+ light / dark). Pop out, shadow tab
+  in / out to the same place and size, drag to any edge, Tidy: as for the old tools.
+- **Overlay tools turn.** The classic dock has no rotation, so a simple ⟳ handle (bottom-left of a tool on the problem):
+  drag round to turn (5° steps, snaps to 0 / 90 / 180 / 270), double tap = straight. Remembered per tool
+  (`awsajPlayer:aplus:rot:<tool>`); in a tab, a band or floating the tool is straight.
+- **PDF view: magic pens and 💬.** 🪄 / ✨ on a PDF page act on the sheet page under it (the same place: `magic.js`
+  `locate()`), and A+ mirrors the marks onto the PDF page (one SVG over the picture, under the ink; a MutationObserver on
+  each sheet page keeps it in step, so Undo and Clear work). The marks are the sheet's: the Sheet view shows the same ones.
+  💬 by each problem as on the sheet (it opens the same note about that problem).
+- **Two tabs at once.** ⊟ in the deck's tab bar (or ▾ → Two tabs at once): the tab you were on and the one before it (or
+  a tool tab) show together, **side by side** when the screen leaves the problem 560 px beside a 720 px deck (1366 and
+  wider; the deck widens, its edge resizes the pair), else one above the other (1160). A tap on a tab puts it in the first
+  half; a tap on the second swaps them; ⊟ again = one tab. Remembered per lesson.
+- Tests: `aplus_test.js` "gaps" (g2-hundreds at every size and theme; `--gaps-only`, `--no-gaps`, `--gaps slug`).
+
 ## Known gaps (next)
 
-- **Tool internals** are unchanged (the WY tool redesign comes next): many tools' own buttons are under 44 px, some
-  tools scroll inside their window (number line, bar model), and their pictures stay light in dark mode.
-- No "two tabs at once" (the mockup's ⊟ split of the deck) and the Guide / Support / Contents tabs cannot float.
-- The PDF view has no magic pens (they work on the slides and the sheet view) and no 💬 marks by its problems (the sheet
-  view has them); its problem map is the sheet's (`sheetMap`), so a frame can be a little off where the PDF and
-  sheet.html lay out differently.
-- The overlay tools (ruler, protractor, angle) are see-through windows placed on the problem; they do not rotate yet.
+- **Tool internals**: only the tools rebuilt in the kit so far have the new insides (waves 1–2); the others are the old
+  tools in the A+ window (small buttons inside, light pictures in dark mode).
+- The Guide / Support / Contents tabs cannot float.
+- The PDF's problem map is the sheet's (`sheetMap`), so a frame, a 💬 or a magic mark can be a little off where the PDF and
+  sheet.html lay out differently; a PDF-only lesson (no sheet.html) has no magic pens on the PDF.
+- A turned overlay tool's own drags follow the turn only where the tool reads its pointer in SVG coordinates.
 - A drag to a screen edge docks a tool (by design); the classic pl1 test "drag must not resize" and the 3-tools column
   test therefore fail in A+ (see the test results in the hand-off).
 - Feedback, print, You Do pop-up, Extra Practice and keyboard keys are the classic ones, pressed from the new bar.

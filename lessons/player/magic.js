@@ -101,6 +101,19 @@
   function locate(x, y) {
     const el = document.elementFromPoint(x, y); if (!el) return null;
     if (el.closest('#bar, #penpal, #mgPal, .ap-ui, #guide, .panel, #ydhead, #fbm, #more, #notes, #toast, #manip')) return null;
+    // the A+ PDF view (a picture of the sheet): the tap goes to the same place on the sheet page under it (kept hidden);
+    // A+ mirrors the marks onto the PDF page
+    const pp = el.closest('#appdf .appage');
+    if (pp) {
+      const sp = document.querySelectorAll('#sheet .spage')[[...document.querySelectorAll('#appdf .appage')].indexOf(pp)];
+      const fr = sp && sp.querySelector('iframe.hframe'); if (!fr || !fr.contentDocument) return null;
+      const a = pp.getBoundingClientRect(), s = sp.getBoundingClientRect(), r = fr.getBoundingClientRect(); if (!a.width || !s.width || !r.width) return null;
+      const X = s.left + (x - a.left) / a.width * s.width, Y = s.top + (y - a.top) / a.height * s.height;
+      const lx = (X - r.left) * fr.offsetWidth / r.width, ly = (Y - r.top) * fr.offsetHeight / r.height;
+      const d = fr.contentDocument, t = d.elementFromPoint(lx, ly); if (!t) return null;
+      addCss(d);
+      return { doc: d, x: lx, y: ly, el: t, kind: 'sheet', page: [...document.querySelectorAll('#sheet .spage')].indexOf(sp), root: d.body };
+    }
     if (pmode() === 'sheet') {
       const pg = el.closest('#sheet .spage'); if (!pg) return null;
       const fr = pg.querySelector('iframe.hframe'); if (!fr || !fr.contentDocument) return null;
@@ -681,6 +694,6 @@
     return o;
   }
 
-  window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, audit, auditSlide, solve, sheetAns, slideAns, clear: clearHere };
+  window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, audit, auditSlide, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
   sync();
 })();
