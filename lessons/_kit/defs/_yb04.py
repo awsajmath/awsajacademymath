@@ -3,6 +3,7 @@ and whole amounts, multiply three numbers, divide by 10, informal written method
 number by a 1-digit number; G4: multi-step addition and subtraction problems).
 Not a lesson (the leading underscore keeps it from auto-loading). Big, plain, uncluttered pictures for SPED / ELL students.
 Every picture uses svg._svg (width, height, viewBox)."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 from lessons import BOX, SBOX, _gd as _gd0  # noqa: F401
 
@@ -11,7 +12,7 @@ INK = "#222"
 ORANGE = "#e07b00"
 BLUE = "#2f6fd1"
 PVF = {"Th": "#e8def8", "H": "#d9ecf9", "T": "#dff2d8", "O": "#fff3c4"}
-PVC = {"Th": "#7a4fb5", "H": "#2f6fd1", "T": "#3a9a3a", "O": "#e0a100"}
+PVC = {k: _PV[k] for k in ("Th", "H", "T", "O")}
 PVN = {"Th": "Thousands", "H": "Hundreds", "T": "Tens", "O": "Ones"}
 PVV = {"Th": "1,000", "H": "100", "T": "10", "O": "1"}
 
@@ -226,7 +227,7 @@ def pv_rows(h, t, o, times, r=15, cw=None, gap=6):
                 cx = x0 + j * (2 * r + gap)
                 fs = r * (0.78 if k == "H" else 0.95)
                 b += (f'<circle cx="{cx:.1f}" cy="{cy}" r="{r}" fill="{PVC[k]}" stroke="{INK}" stroke-width="1.3"/>'
-                      + T(cx, cy + fs * .36, PVV[k], round(fs, 1), "700", "#fff"))
+                      + T(cx, cy + fs * .36, PVV[k], round(fs, 1), "700", "#222" if k == "T" else "#fff"))
     return svg._svg(W, H, b)
 
 

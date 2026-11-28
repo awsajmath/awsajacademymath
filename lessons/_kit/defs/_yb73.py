@@ -12,6 +12,7 @@ Re-exports the yb64 note and sheet helpers and adds big, plain pictures:
   bar_more   a bar of equal parts (a known fact) with 1 more part added (or taken away)
   rods       tens rods and ones cubes (base 10), standing up
 Every picture uses svg._svg."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 from lessons import BOX, SBOX, lines, yes_no  # noqa: F401
 from defs._yb64 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, choices,  # noqa: F401
@@ -157,8 +158,8 @@ def straws(t, o, h=150, sw=9, gap=4, bgap=30):
 
 # ---------------------------------------------------------------- decimal place value chart
 DH = {"T": ("Tens", "#fdeebd", "#f2b705", "10"), "O": ("Ones", "#f8cfca", "#e04a3a", "1"),
-      "t": ("Tenths", "#d3e3f8", "#2f6fd1", "0.1"), "h": ("Hundredths", "#e6dcf3", "#7b4fb3", "0.01"),
-      "th": ("Thousandths", "#d8f0e6", "#2f8f6a", "0.001")}
+      "t": ("Tenths", _DECT["t"], _DEC["t"], "0.1"), "h": ("Hundredths", _DECT["h"], _DEC["h"], "0.01"),
+      "th": ("Thousandths", _DECT["th"], _DEC["th"], "0.001")}
 
 
 def dchart(cols, vals, mode="counters", cw=150, r=19, rh=None, fs=52, short=False):

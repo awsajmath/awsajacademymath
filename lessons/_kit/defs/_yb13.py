@@ -5,6 +5,7 @@ Not a lesson (the leading underscore stops auto-loading).
 Decimal colors follow the place value counters: ones red, tenths yellow, hundredths green (tens orange).
 Coordinate grids come from defs._g5_coordinates.grid (x blue, y red); grid_plus adds shapes and filled polygons on top.
 Every drawing with a blank to fill carries data-write="1"."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import re
 import svg
 from lessons import BOX, SBOX, _gd  # noqa: F401
@@ -17,8 +18,8 @@ INK = "#222"
 RED = "#d12f2f"
 WR = lambda s: s if 'data-write' in s[:120] else s.replace('<svg ', '<svg data-write="1" ', 1)
 
-HEAD = {"T": ("Tens", "#f6c58f"), "O": ("Ones", "#f4a3a0"), "t": ("Tenths", "#fbe38a"), "h": ("Hundredths", "#bfe3a8")}
-CNT = {"T": ("10", "#f08a24", "#fff"), "O": ("1", "#e2473f", "#fff"), "t": ("0.1", "#f5c518", "#222"), "h": ("0.01", "#3fae49", "#fff")}
+HEAD = {"T": ("Tens", _PVT["T"]), "O": ("Ones", _PVT["O"]), "t": ("Tenths", _DECT["t"]), "h": ("Hundredths", _DECT["h"])}
+CNT = {"T": ("10", _PV["T"], "#222"), "O": ("1", _PV["O"], "#fff"), "t": ("0.1", _DEC["t"], "#fff"), "h": ("0.01", _DEC["h"], "#fff")}
 
 
 def T(x, y, t, fs=24, w="700", fill=INK, anchor="middle"):

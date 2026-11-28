@@ -5,6 +5,7 @@ integer). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb66 note and sheet helpers and adds big, plain pictures: a place value chart with any columns (digits or
 counters, one column highlighted), a number line with any start, end and number of intervals (labels, red arrows,
 answer boxes), mixed-color cube rows and object groups to circle from. Every picture uses svg._svg."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 from lessons import BOX, SBOX  # noqa: F401
 from defs._yb66 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, choices,  # noqa: F401
@@ -16,7 +17,7 @@ F = 'font-family="Andika, sans-serif"'
 HFILL = "#dcebfa"
 HOT = "#fff1a8"
 CC = {"M": "#c9b6ea", "HTh": "#f6c7d6", "TTh": "#bfe3c4", "Th": "#e3d7f3", "H": "#d6ecd0", "T": "#fdeebd", "O": "#f8cfca"}
-CR = {"M": "#6b46a8", "HTh": "#c2185b", "TTh": "#2e7d32", "Th": "#7b4fb3", "H": "#3f9b3a", "T": "#d69e00", "O": "#e04a3a"}
+CR = dict(_PV)
 VAL = {"M": "1,000,000", "HTh": "100,000", "TTh": "10,000", "Th": "1,000", "H": "100", "T": "10", "O": "1"}
 COLS6 = ("HTh", "TTh", "Th", "H", "T", "O")
 COLS7 = ("M", "HTh", "TTh", "Th", "H", "T", "O")

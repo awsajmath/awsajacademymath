@@ -5,6 +5,7 @@ Not a lesson file (leading underscore).
 Teacher-note helpers come from defs/_yb05.py (intros, fit_boxes, warm_guide). Pictures: place value charts with
 digits (whole numbers and decimals, an arrow showing the digits move), place value charts with counters for
 comparing, number lines to 10,000 and a Gattegno chart. Every picture uses svg._svg (width, height, viewBox)."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 from lessons import BOX, SBOX, choices, _gd  # noqa: F401
 from defs._yb05 import intros, fit_boxes, warm_guide, B  # noqa: F401
@@ -12,9 +13,9 @@ from defs._yb05 import intros, fit_boxes, warm_guide, B  # noqa: F401
 F = "Andika, sans-serif"
 INK = "#222"
 # WRM place value colors (counters and column heads)
-COL = {"TTh": ("#7b4fb3", "#e6dcf3"), "Th": ("#2f6fd1", "#d3e3f8"), "H": ("#3f9b3a", "#d6ecd0"),
-       "T": ("#f2b705", "#fdeebd"), "O": ("#e04a3a", "#f8cfca"), "Tth": ("#2f6fd1", "#d3e3f8"),
-       "Hth": ("#7b4fb3", "#e6dcf3"), "Thth": ("#3f9b3a", "#d6ecd0")}
+COL = {"TTh": (_PV["TTh"], _PVT["TTh"]), "Th": ("#2f6fd1", "#d3e3f8"), "H": ("#3f9b3a", "#d6ecd0"),
+       "T": ("#f2b705", "#fdeebd"), "O": ("#e04a3a", "#f8cfca"), "Tth": (_DEC["t"], _DECT["t"]),
+       "Hth": (_DEC["h"], _DECT["h"]), "Thth": (_DEC["th"], _DECT["th"])}
 NAME = {"TTh": "TTh", "Th": "Th", "H": "H", "T": "T", "O": "O", "Tth": "Tth", "Hth": "Hth", "Thth": "Thth"}
 VAL = {"Th": "1,000", "H": "100", "T": "10", "O": "1", "Tth": "0.1", "Hth": "0.01"}
 ORANGE = "#e07b00"

@@ -2,6 +2,7 @@
 Find 1, 10 or 100 more or less, Number line to 1,000, Roman numerals to 12; G3 Correspondence problems; and the
 upgraded G2 Odd and even numbers, Reasoning about multiplication, The 4 times-table).
 Not a lesson (name starts with _). Big, simple, uncluttered pictures for SPED / ELL students."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 from lessons import BOX, SBOX, _gd
 from defs._cc_b1 import w4, fr, frs, big, choices, vis, W, cstack, pv_table, b10  # noqa: F401
@@ -52,11 +53,11 @@ def label(pic, text, fs=22):
 # ---------------------------------------------------------------- place value
 def hto_chart(h, t, o, cw=110, ch=124, r=14, blank=False):
     """a big hundreds / tens / ones chart with place value counters (100, 10, 1), up to 9 in a column (3 x 3)."""
-    cols = [("Hundreds", h, "#f6c6c6", "100"), ("Tens", t, "#cfe3f7", "10"), ("Ones", o, "#d6ecd0", "1")]
+    cols = [("Hundreds", h, "H", "100"), ("Tens", t, "T", "10"), ("Ones", o, "O", "1")]
     body = ""
     for i, (head, n, col, lab) in enumerate(cols):
         x = 4 + i * cw
-        body += (f'<rect x="{x}" y="4" width="{cw}" height="36" fill="{col}" stroke="{INK}" stroke-width="2"/>'
+        body += (f'<rect x="{x}" y="4" width="{cw}" height="36" fill="{_PVT[col]}" stroke="{INK}" stroke-width="2"/>'
                  f'<text x="{x + cw / 2}" y="29" {_F} font-size="19" font-weight="700" text-anchor="middle">{head}</text>'
                  f'<rect x="{x}" y="40" width="{cw}" height="{ch}" fill="white" stroke="{INK}" stroke-width="2"/>')
         if blank:
@@ -64,8 +65,8 @@ def hto_chart(h, t, o, cw=110, ch=124, r=14, blank=False):
         for j in range(n):
             cx = x + cw / 2 + (j % 3 - 1) * (2 * r + 6)
             cy = 40 + 8 + r + (j // 3) * (2 * r + 8)
-            body += (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{col}" stroke="{INK}" stroke-width="1.6"/>'
-                     f'<text x="{cx}" y="{cy + 5}" {_F} font-size="{12 if lab == "100" else 13}" font-weight="700" text-anchor="middle">{lab}</text>')
+            body += (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{_PV[col]}" stroke="{INK}" stroke-width="1.6"/>'
+                     f'<text x="{cx}" y="{cy + 5}" {_F} font-size="{12 if lab == "100" else 13}" font-weight="700" fill="{"#222" if col == "T" else "white"}" text-anchor="middle">{lab}</text>')
     return svg._svg(8 + 3 * cw, 44 + ch, body)
 
 

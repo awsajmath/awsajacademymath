@@ -2,6 +2,7 @@
 and one tenth, multiply and divide multiples of 10, add tenths and hundredths, points lines segments rays, line plots
 with fractions, angles are additive, customary capacity). Not a lesson (the leading underscore keeps it from loading).
 Every picture uses svg._svg (width, height, viewBox). Pictures students write into carry data-write="1"."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import math
 from fractions import Fraction as Fr
 import svg
@@ -229,7 +230,7 @@ def hlist(vals, fs=26, gap=22, title=None, box=True):
 
 # ---------------------------------------------------------------- place value (G4)
 PVH = {"M": "M", "HTh": "HTh", "TTh": "TTh", "Th": "Th", "H": "H", "T": "T", "O": "O"}
-PVC = {"HTh": "#e7d4f5", "TTh": "#d6ecd0", "Th": "#fde2c8", "H": "#f9d5dc", "T": "#d3e6f8", "O": "#fff3b8"}
+PVC = {k: _PVT[k] for k in ("HTh", "TTh", "Th", "H", "T", "O")}
 
 
 def pvchart(rows, heads=("Th", "H", "T", "O"), cw=92, rh=74, fs=40, hot=(), arrows=(), side=None):

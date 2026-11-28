@@ -2,6 +2,7 @@
 K column form within 5, K sort and count, K build/draw shapes, K compose shapes, G1 bar models within 20,
 G1 compose and recompose shapes, G2 numbers to 1,000 in words and expanded form, G2 inches and feet.
 Not a lesson (name starts with _). Big, simple, uncluttered pictures for SPED / ELL students."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import math
 import random
 import svg
@@ -359,7 +360,7 @@ def cubes(cells, s=40, color="blue"):
 def pv_table(h=None, t=None, o=None, cw=110, hh=70, fs=40):
     """a hundreds / tens / ones chart with digits (None = a box to write in)."""
     heads = ("Hundreds", "Tens", "Ones")
-    cols_ = ("#f9d7a6", "#cfe3f7", "#f8c9c9")
+    cols_ = (_PVT["H"], _PVT["T"], _PVT["O"])
     body = ""
     for i, (hd, v) in enumerate(zip(heads, (h, t, o))):
         x = 4 + i * cw

@@ -8,10 +8,11 @@ Big, plain pictures:
   plank  a long bar with its length on top and a part cut off (a measure story)
 Money pictures come from defs/_yb50_money.py (plain QR notes, plain coins labeled 0.25, 0.10 ...).
 Every picture uses svg._svg."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 from defs._yb70 import svgw, T, INK, RED, BLU, GREY  # noqa: F401
 from defs._yb37_dec import HEADS as _H, RING as _R
 
-HEADC = {"T": ("T", "#fdeebd"), "O": ("O", "#f8cfca"), "t": ("t", "#d6ecd0"), "h": ("h", "#d7e6f7"), "th": ("th", "#e3d7f3")}
+HEADC = {"T": ("T", _PVT["T"]), "O": ("O", _PVT["O"]), "t": ("t", _DECT["t"]), "h": ("h", _DECT["h"]), "th": ("th", _DECT["th"])}
 PH = "#1f6fd1"
 
 

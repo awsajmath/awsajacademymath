@@ -8,9 +8,10 @@ from defs._g4_problems import _t, GREEN, LGREEN, LORANGE
 
 RED = "#C0392B"
 YEL = "#fff1a8"
-CNT = {"100": ("#2E7D32", "white"), "10": ("#f2c300", "#222"), "1": ("#d9534f", "white"),
-       "0.1": ("#f2c300", "#222"), "0.01": ("#2E7D32", "white"), "0.001": ("#1f6fb2", "white")}
-PVH = {"Tens": "#f6e0a8", "Ones": "#f4b6b0", "Tenths": "#fbe7a1", "Hundredths": "#cfe8cf", "Thousandths": "#cfe2f3"}
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
+CNT = {"100": (_PV["H"], "white"), "10": (_PV["T"], "#222"), "1": (_PV["O"], "white"),
+       "0.1": (_DEC["t"], "white"), "0.01": (_DEC["h"], "white"), "0.001": (_DEC["th"], "white")}
+PVH = {"Tens": _PVT["T"], "Ones": _PVT["O"], "Tenths": _DECT["t"], "Hundredths": _DECT["h"], "Thousandths": _DECT["th"]}
 VAL = {"Tens": "10", "Ones": "1", "Tenths": "0.1", "Hundredths": "0.01", "Thousandths": "0.001"}
 
 
