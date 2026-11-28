@@ -491,7 +491,7 @@ def _np_pics(e):
     """the PK picture (defs/_pk_a.pkpic, assets/pictures) for each picture choice, match item and sort item that has one:
     e["pics"] = {name: svg}. The board's tap cards and cards.pdf draw them; names with no picture show as words."""
     names = []
-    if e.get('card') == 'picture': names += [str(x) for x in e.get('choices') or []]
+    if e.get('card') in ('picture', 'word'): names += [str(x) for x in e.get('choices') or []]
     for x, y in e.get('pairs') or []: names += [str(x), str(y)]
     for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
     try:
@@ -499,7 +499,13 @@ def _np_pics(e):
     except Exception:
         return e
     pics = {}
+    if e.get('card') == 'word':                       # Tim (K-G2): word cards get a small picture beside the word
+        import wordpics
+        for w in names:
+            p = wordpics.wordpic(w)
+            if p: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{p}</svg>'
     for w in names:
+        if w in pics: continue
         for k in (w.split()[-1], w.split()[-1].rstrip('s'), w.replace(' ', '')):
             try:
                 svg = pkpic(k, 50, 50, 84)
