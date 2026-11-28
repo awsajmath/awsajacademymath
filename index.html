@@ -575,17 +575,18 @@ function MaWhenHead() {
 function MaAssessWhen({ grade, b, compact }) {
   const a = maUseAssess(), A = window.AwsajAssess;
   if (!a || !A) return null;
-  const us = A.siteUnits(a.IU, grade, b);
-  if (!us.length) return null;
+  const us = A.siteUnits(a.IU, grade, b), pu = ((PAC.grades[grade] || {}).units || {})[b];
+  if (!us.length && (!pu || pu.kind === "enrich")) return null;     // spare weeks and enrichment: no unit assessments
   const fs = compact ? 13.5 : 15.5, T = a.T;
   const slugs = [...new Set(us.map(u => u.strand_slug).filter(Boolean))];
   const vers = us.map(u => ({ u, t: A.unitTests(T, u.unit) })).filter(x => x.t.length);
   const files = [vers.length ? vers.map(({ u, t }) => t.map(v => React.createElement(MaTestRow, { key: u.unit + v.version, id: u.unit + " " + v.version, label: (us.length > 1 ? u.unit + " · " : "") + v.version, links: v.links })))
       : React.createElement("p", { key: "none", style: { fontSize: 14, color: "var(--ink-2)", margin: "2px 0 6px" } }, "The lesson tests for this unit are not built yet."),
-    slugs.map(sl => { const u = us.find(x => x.strand_slug === sl);
+    slugs.length ? slugs.map(sl => { const u = us.find(x => x.strand_slug === sl), of = us.filter(x => x.strand_slug === sl).map(x => x.unit + (x.name ? " " + x.name : "")).join(", ");
       return React.createElement(React.Fragment, { key: sl },
-        React.createElement(MaTestRow, { label: "Strand test · " + (u.strand || sl), links: A.strandTest(T, sl), empty: "not published yet" }),
-        React.createElement("p", { style: { fontSize: 14, color: "var(--ink-2)", margin: "0 0 4px" } }, "Rung tests: on the ", React.createElement("a", { href: "lessons/intervention/" + sl + "/", target: "_blank", rel: "noreferrer" }, (u.strand || sl) + " strand page"), ", on each grade rung.")); })];
+        React.createElement(MaTestRow, { label: (us.length > 1 ? of + " · " : "") + (u.strand || sl) + " strand test", links: A.strandTest(T, sl), empty: "not published yet" }),
+        React.createElement("p", { style: { fontSize: 14, color: "var(--ink-2)", margin: "0 0 4px" } }, "Rung tests: on the ", React.createElement("a", { href: "lessons/intervention/" + sl + "/", target: "_blank", rel: "noreferrer" }, (u.strand || sl) + " strand page"), ", on each grade rung.")); })
+      : React.createElement("p", { key: "nostrand", style: { fontSize: 14, color: "var(--ink-2)", margin: "2px 0 6px" } }, "The strand tests and rung tests are on the ", React.createElement("a", { href: "lessons/intervention/", target: "_blank", rel: "noreferrer" }, "Intervention strand pages"), ".")];
   const gl = React.createElement("p", { style: { fontSize: fs, margin: "4px 0" } }, React.createElement("b", null, "Grade level pathway: "), A.WHEN.grade.join(" "));
   const iv = React.createElement("p", { style: { fontSize: fs, margin: "4px 0" } }, React.createElement("b", null, "Intervention pathway: "), A.WHEN.intervention.join(" "));
   if (compact) return React.createElement("section", { "data-assess-when": b, style: { background: "var(--paper)", borderBottom: "1px solid var(--line)", padding: "6px 12px" } },
@@ -601,13 +602,13 @@ function MaStrand({ s, by, draft }) {
   const nX = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.connection).length, 0), nC = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical).length, 0), nA = s.rungs.reduce((a, r) => a + r.steps.length, 0);
   const a = maUseAssess(), A = window.AwsajAssess, T = a ? a.T : {};
   const when = a && A ? React.createElement("section", { id: "maStrandWhen", style: MA_WHEN_BOX }, React.createElement(MaWhenHead, null),
-    React.createElement("p", { style: { fontSize: 15.5, margin: "4px 0" } }, React.createElement("b", null, "Intervention pathway: "), A.WHEN.intervention.join(" "), " Use Form A and Form B of the strand test in turn, so a student does not see the same questions twice in a row."),
+    React.createElement("p", { style: { fontSize: 15.5, margin: "4px 0" } }, React.createElement("b", null, "Intervention pathway: "), A.WHEN.intervention.join(" ")),
     React.createElement("p", { style: { fontSize: 15.5, margin: "4px 0" } }, React.createElement("b", null, "Grade level pathway: "), A.WHEN.grade.join(" ")),
     React.createElement(MaTestRow, { label: "Strand test · " + s.name, links: A.strandTest(T, s.id), empty: "not published yet" })) : null;
   const rungTests = r => { if (!a || !A) return null;
     const ut = A.unitIds(T, s.id, r.grade).map(id => A.unitTests(T, id, "Standard")[0]).filter(Boolean);
     return React.createElement("div", { "data-rung-tests": r.grade, style: { background: "var(--bg)", borderRadius: 10, padding: "2px 10px", margin: "4px 0 6px" } },
-      React.createElement(MaTestRow, { label: "Rung tests", links: A.rungTests(T, s.id, r.grade) }),
+      React.createElement(MaTestRow, { label: "Rung tests", links: A.rungTests(T, s.id, r.grade, s.name) }),
       ut.length ? React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", margin: "6px 0" } }, React.createElement("b", { style: { fontSize: 15, marginRight: 4 } }, "Grade-level unit tests (optional)"),
         ut.map(u => React.createElement("span", { key: u.unit, "data-unit-tests": u.unit, style: { display: "inline-flex", alignItems: "center", gap: 6, flexWrap: "wrap", marginRight: 10 } }, React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, u.unit, u.name ? " · " + u.name : ""),
           u.links.map(l => React.createElement("a", { key: l.href, href: l.href, target: "_blank", rel: "noreferrer", style: MA_TB }, l.label))))) : null); };

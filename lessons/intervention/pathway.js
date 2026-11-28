@@ -35,11 +35,11 @@
     const tl = l => `<a class="pw-btn pw-tb" href="${ROOT}${esc(l.href)}" target="_blank" rel="noreferrer">${esc(l.label)}</a>`;
     const st0 = A ? A.strandTest(T, s.id) : [];
     const when = `<section class="pw-when" id="pw-when"><h2>${ic('info', 20)} When to give the assessments</h2>
-      <p><b>Intervention pathway</b> (this page): ${A ? A.WHEN.intervention.map(esc).join(' ') : ''} Use Form A and Form B of the strand test in turn, so a student does not see the same questions twice in a row.</p>
+      <p><b>Intervention pathway</b> (this page): ${A ? A.WHEN.intervention.map(esc).join(' ') : ''}</p>
       <p><b>Grade level pathway</b>: ${A ? A.WHEN.grade.map(esc).join(' ') : ''}</p>
       <div class="pw-tl"><b>Strand test (${esc(s.name)})</b>${st0.length ? st0.map(tl).join('') : '<span class="pw-nb">not published yet</span>'}</div></section>`;
     const rungTests = r => { if (!A) return '';
-      const rt = A.rungTests(T, s.id, r.grade);
+      const rt = A.rungTests(T, s.id, r.grade, s.name);
       const ut = A.unitIds(T, s.id, r.grade).map(id => A.unitTests(T, id, 'Standard')[0]).filter(Boolean);
       return `<div class="pw-tests" data-rung-tests="${r.grade}"><div class="pw-tl"><b>Rung tests</b>${rt.length ? rt.map(tl).join('') : '<span class="pw-nb">not built yet</span>'}</div>` +
         (ut.length ? `<div class="pw-tl pw-opt-tests"><b>Grade-level unit tests (optional)</b>${ut.map(u => `<span class="pw-ut"><span>${esc(u.unit)}${u.name ? ' · ' + esc(u.name) : ''}</span>${u.links.map(tl).join('')}</span>`).join('')}</div>` : '') + `</div>`; };

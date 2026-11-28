@@ -74,14 +74,14 @@
   }
 
   // the Intervention rung tests of one strand and grade: any index entry with kind "rung"
-  function rungTests(T, slug, grade) {
-    const found = [], g = normG(grade);
+  function rungTests(T, slug, grade, name) {
+    const found = [], g = normG(grade), nm = String(name || '').toLowerCase();
     (function walk(o) {
       if (Array.isArray(o)) { o.forEach(walk); return; }
       if (!o || typeof o !== 'object') return;
       if (o.kind === 'rung') {
         const sl = String(o.strand_slug || o.slug || o.strand || o.id || o.dir || '').toLowerCase();
-        const okS = sl === slug || sl.indexOf('rung-' + slug + '-') === 0 || sl.indexOf(slug) >= 0;
+        const okS = sl === slug || (nm && sl === nm) || sl.indexOf('rung-' + slug + '-') === 0 || sl.indexOf(slug) >= 0;
         const og = normG(o.grade || o.rung || (sl.match(/-(pk|k|g?\d)\/?$/) || [])[1]);
         if (okS && og === g) { found.push(o); return; }
       }
