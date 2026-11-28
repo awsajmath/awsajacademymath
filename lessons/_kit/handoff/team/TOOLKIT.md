@@ -148,4 +148,4 @@ Set-up shapes (every one in `lessons/_kit/defs`, tested by part K of `tools_plan
 
 Not built (gaps): barbuilder `tiny` (wrong model beside), typed fractions in the builder (keypad has no fraction entry), story-number ↔ part two-way highlight is one way; areamodel base-ten shading in sketch mode and the column method beside it; doublenumberline `write` mode; zoomline thousandths stop at 3 lines. In a narrow A+ tab the pictures (1100 units wide) scale down.
 
-`tools_planned_a_test.js` (28 Nov 2026): 1,985 passed / 0 failed. Re-run: w0 1,308 / 0, w1a 2,428 / 0, w1b 1,334 / 0, w2 (ONLY=A) 681 / 0, besttools 266 / 0 (as on the base commit), pl1 all pass. Screenshots: `qa/planned_a/`.
+`tools_planned_a_test.js` (28 Nov 2026): 1,985 passed / 0 failed. Re-run: w0 1,308 / 0, w1a 2,428 / 0, w1b 1,334 / 0, w2 (ONLY=A) 681 / 0, besttools 266 / 0 (as on the base commit), pl1 all pass, aplus_test --quick 4,598 / 0. Screenshots: `qa/planned_a/`.
