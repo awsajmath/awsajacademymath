@@ -290,3 +290,84 @@ L["warm4_guides"] = [
                      tools=[{"k": "tenframe", "count": 5, "count2": 5}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[0, 2, "+2"], [2, 5, "+3"], [5, 10, "+5"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 6, "count2": 4}, {"k": "partwhole", "whole": 10, "parts": [6, 4]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 10, "+4"]]}],
+        [{"k": "tenframe", "count": 10, "count2": 4}, {"k": "bundles", "tens": 1, "ones": 4}, {"k": "partwhole", "whole": 14, "parts": [10, 4]}],
+        [{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "tenframe", "count": 5, "count2": 5}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[0, 2, "+2"], [2, 5, "+3"], [5, 10, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [2, 3, 5], "answer": 10}],
+    ],
+    "prereq": [
+        [{"k": "tenframe", "count": 5, "count2": 4}, {"k": "partwhole", "whole": 9, "parts": [5, "?"]}, {"k": "counters", "n": 9}],
+        [{"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}, {"k": "tenframe", "count": 8, "count2": 5}, {"k": "partwhole", "whole": "?", "parts": [8, 5], "answer": 13}],
+        [{"k": "numberline", "from": 0, "to": 20, "jumps": [[12, 8, "−4"]]}, {"k": "tenframe", "count": 10, "count2": 2}, {"k": "partwhole", "whole": 12, "parts": [4, "?"], "answer": 8}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 5]}, {"k": "barbuilder", "story": "Sara has 8 red pens. Sara has 5 blue pens. Find how many pens in all.", "target": {"mode": "partwhole", "whole": "?", "parts": [8, 5]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [8, 13], "jumps": [[8, 13, "+5"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [6, "?"]}, {"k": "barbuilder", "story": "There are 15 dates. Ali eats 6. Find how many dates are left.", "target": {"mode": "partwhole", "whole": 15, "parts": [6, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[15, 9, "−6"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Mona", "value": 7}, {"label": "Omar", "value": 12}], "diff": "?"}, {"k": "barbuilder", "story": "Omar has 12 stickers. Mona has 7 stickers. Find how many more stickers Omar has.", "target": {"mode": "compare", "bars": [{"label": "Mona", "value": 7}, {"label": "Omar", "value": 12}], "diff": "?"}}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 12, "+5"]]}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 7]}, {"k": "barbuilder", "story": "9 children are on a bus. 7 more get on. Find how many children are on the bus now.", "target": {"mode": "partwhole", "whole": "?", "parts": [9, 7]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 16], "jumps": [[9, 16, "+7"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 14, "parts": [5, "?"]}, {"k": "barbuilder", "story": "There are 14 balloons. 5 pop. Find how many balloons are left.", "target": {"mode": "partwhole", "whole": 14, "parts": [5, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[14, 9, "−5"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 11, "parts": [6, "?"]}, {"k": "barbuilder", "story": "Huda has 6 books. Huda gets some more. Now Huda has 11 books. Find how many books Huda got.", "target": {"mode": "partwhole", "whole": 11, "parts": [6, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[6, 11, "+5"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 10}, {"label": "Sam", "value": "?"}], "diff": 4}, {"k": "barbuilder", "story": "Ben has 10 cars. Sam has 4 more cars than Ben. Find how many cars Sam has.", "target": {"mode": "compare", "bars": [{"label": "Ben", "value": 10}, {"label": "Sam", "value": "?"}], "diff": 4}}, {"k": "numberline", "from": 0, "to": 20, "marks": [10, 14], "jumps": [[10, 14, "+4"]]}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 6]}, {"k": "barbuilder", "story": "There are 7 green apples and 6 red apples. Find how many apples in all.", "target": {"mode": "partwhole", "whole": "?", "parts": [7, 6]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [7, 13], "jumps": [[7, 13, "+6"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [4, "?"]}, {"k": "barbuilder", "story": "There are 12 birds. 4 fly away. Find how many birds are left.", "target": {"mode": "partwhole", "whole": 12, "parts": [4, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [8, 12], "jumps": [[12, 8, "−4"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 9]}, {"k": "barbuilder", "story": "Rami has 5 red cubes and 9 blue cubes. Find how many cubes in all.", "target": {"mode": "partwhole", "whole": "?", "parts": [5, 9]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 14], "jumps": [[9, 14, "+5"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 17, "parts": [8, "?"]}, {"k": "barbuilder", "story": "There are 17 children. 8 are boys. Find how many are girls.", "target": {"mode": "partwhole", "whole": 17, "parts": [8, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 17], "jumps": [[17, 9, "−8"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Lin", "value": 9}, {"label": "Ana", "value": 16}], "diff": "?"}, {"k": "barbuilder", "story": "Ana has 16 stickers. Lin has 9 stickers. Find how many fewer stickers Lin has.", "target": {"mode": "compare", "bars": [{"label": "Lin", "value": 9}, {"label": "Ana", "value": 16}], "diff": "?"}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 16], "jumps": [[9, 16, "+7"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 8]}, {"k": "barbuilder", "story": "Write the numbers in the bar model. There are 7 red cars and 8 blue cars. Find how many cars in all.", "target": {"mode": "partwhole", "whole": "?", "parts": [7, 8]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [8, 15], "jumps": [[8, 15, "+7"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": ["?", 6]}, {"k": "barbuilder", "story": "Some fish are in a tank. 6 more fish go in. Now there are 13 fish. Find how many fish were in the tank at first.", "target": {"mode": "partwhole", "whole": 13, "parts": ["?", 6]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [7, 13], "jumps": [[13, 7, "−6"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [9, "?"]}, {"k": "barbuilder", "story": "There are 18 cookies. 9 are eaten. Tiny writes 18 + 9 = 27. Circle True or False.", "target": {"mode": "partwhole", "whole": 18, "parts": [9, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 18], "jumps": [[18, 9, "−9"]]}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [11, 3]}, {"k": "barbuilder", "story": "Write the numbers in the bar model. There are 11 pencils. Ali brings 3 more. Find how many pencils there are now.", "target": {"mode": "partwhole", "whole": "?", "parts": [11, 3]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [11, 14], "jumps": [[11, 14, "+3"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [7, "?"]}, {"k": "barbuilder", "story": "There are 16 cups. 7 cups break. Find how many cups are left.", "target": {"mode": "partwhole", "whole": 16, "parts": [7, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 16], "jumps": [[16, 9, "−7"]]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 6, "count2": 4}, {"k": "partwhole", "whole": 10, "parts": [6, 4]}),
+        ({"k": "tenframe", "count": 10, "count2": 4}, {"k": "bundles", "tens": 1, "ones": 4}),
+        ({"k": "shapes2d", "shape": "triangle", "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}),
+        ({"k": "tenframe", "count": 5, "count2": 5}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[0, 2, "+2"], [2, 5, "+3"], [5, 10, "+5"]]}),
+    ],
+    "prereq": [
+        ({"k": "cube", "towers": [5, 4]}, {"k": "partwhole", "whole": 9, "parts": [5, "?"]}),
+        ({"k": "tenframe", "count": 8, "count2": 5}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}),
+        ({"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[12, 10, "−2"], [10, 8, "−2"]]}),
+    ],
+    "ido": [
+        ({"k": "cube", "towers": [8, 5]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [8, 5]}),
+        ({"k": "cube", "towers": [6, 9]}, {"k": "barmodel", "mode": "partwhole", "whole": 15, "parts": [6, "?"]}),
+        ({"k": "cube", "towers": [7, 12]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Mona", "value": 7}, {"label": "Omar", "value": 12}], "diff": "?"}),
+    ],
+    "wedo": [
+        ({"k": "cube", "towers": [9, 7]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [9, 7]}),
+        ({"k": "cube", "towers": [5, 9]}, {"k": "barmodel", "mode": "partwhole", "whole": 14, "parts": [5, "?"]}),
+        ({"k": "cube", "towers": [6, 5]}, {"k": "barmodel", "mode": "partwhole", "whole": 11, "parts": [6, "?"]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Ben", "value": 10}, {"label": "Sam", "value": "?"}], "diff": 4}, {"k": "tenframe", "count": 10, "count2": 4}),
+    ],
+    "youdo": [
+        ({"k": "cube", "towers": [7, 6]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 6]}),
+        ({"k": "cube", "towers": [4, 8]}, {"k": "barmodel", "mode": "partwhole", "whole": 12, "parts": [4, "?"]}),
+        ({"k": "cube", "towers": [5, 9]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [5, 9]}),
+        ({"k": "cube", "towers": [8, 9]}, {"k": "barmodel", "mode": "partwhole", "whole": 17, "parts": [8, "?"]}),
+        ({"k": "cube", "towers": [9, 16]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Lin", "value": 9}, {"label": "Ana", "value": 16}], "diff": "?"}),
+        ({"k": "cube", "towers": [7, 8]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 8]}),
+        ({"k": "counters", "n": 13}, {"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": ["?", 6]}),
+        ({"k": "cube", "towers": [9, 9]}, {"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [9, "?"]}),
+    ],
+    "exit": [
+        ({"k": "cube", "towers": [11, 3]}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [11, 3]}),
+        ({"k": "cube", "towers": [7, 9]}, {"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [7, "?"]}),
+    ],
+})

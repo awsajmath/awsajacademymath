@@ -326,3 +326,82 @@ L["warm4_guides"] = [
                      say="“2 tens and 5 ones is 25.”", tools=[{"k": "bundles", "tens": 2, "ones": 5}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "tenframe", "count": 9, "count2": 4}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 13, "+3"]]}, {"k": "partwhole", "whole": "?", "parts": [9, 4], "answer": 13}],
+        [{"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [38], "jumps": [[38, 40, "+2"]]}, {"k": "numbertrack", "from": 30, "to": 40, "marker": 38}, {"k": "base10", "a": 38, "b": 2, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "bundles", "tens": 2, "ones": 5}, {"k": "base10", "a": 25, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 25}],
+    ],
+    "prereq": [
+        [{"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}, {"k": "hundred", "end": 100, "shade": [45]}],
+        [{"k": "numberline", "from": 30, "to": 40, "labels": "ends", "marks": [{"at": 33, "show": "?"}], "answer": 33}, {"k": "numbertrack", "from": 30, "to": 40, "marker": 30}],
+        [{"k": "compare", "a": 14, "b": 20}, {"k": "base10", "a": 14, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 1, "ones": 4}],
+    ],
+    "ido": [
+        [{"k": "compare", "a": 65, "b": 25}, {"k": "base10", "a": 65, "b": 25, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 5}],
+        [{"k": "compare", "a": 81, "b": 18}, {"k": "base10", "a": 81, "b": 18, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 1, "ones": 8}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 35, "to": 45, "labels": "all", "marks": [38, 41]}, {"k": "compare", "a": 41, "b": 38}, {"k": "base10", "a": 41, "b": 38, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "compare", "a": 47, "b": 91}, {"k": "base10", "a": 47, "b": 91, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 7}],
+        [{"k": "compare", "a": 54, "b": 52}, {"k": "base10", "a": 54, "b": 52, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 4}],
+        [{"k": "compare", "a": 67, "b": 87}, {"k": "base10", "a": 67, "b": 87, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 7}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 20, "to": 30, "labels": "all", "marks": [23, 27]}, {"k": "compare", "a": 27, "b": 23}, {"k": "base10", "a": 27, "b": 23, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "compare", "a": 31, "b": 34}, {"k": "base10", "a": 31, "b": 34, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 1}],
+        [{"k": "compare", "a": 56, "b": 65}, {"k": "base10", "a": 56, "b": 65, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 6}],
+        [{"k": "compare", "a": 19, "b": 90}, {"k": "base10", "a": 19, "b": 90, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 8, "ones": 0}],
+        [{"k": "base10", "a": 48, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 8}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "marks": [15, 48, 60]}],
+        [{"k": "compare", "a": 50, "b": 57}, {"k": "base10", "a": 50, "b": 57, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 0}],
+        [{"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [32, 35]}, {"k": "numbertrack", "from": 30, "to": 40}],
+        [{"k": "compare", "a": 33, "b": 30}, {"k": "base10", "a": 33, "b": 30, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 13}],
+    ],
+    "exit": [
+        [{"k": "compare", "a": 93, "b": 39}, {"k": "base10", "a": 93, "b": 39, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 9, "ones": 3}],
+        [{"k": "compare", "a": 90, "b": 9}, {"k": "base10", "a": 90, "b": 9, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 9, "ones": 0}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}),
+        ({"k": "tenframe", "count": 9, "count2": 4}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[9, 10, "+1"], [10, 13, "+3"]]}),
+        ({"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [38], "jumps": [[38, 40, "+2"], [38, 30, "−8"]]}, {"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [38], "jumps": [[38, 40, "+2"]]}),
+        ({"k": "base10", "a": 25, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 5}),
+    ],
+    "prereq": [
+        ({"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}),
+        ({"k": "numberline", "from": 30, "to": 40, "labels": "ends", "marks": [{"at": 33, "show": "?"}], "answer": 33}, {"k": "numbertrack", "from": 30, "to": 40, "marker": 30}),
+        ({"k": "base10", "a": 14, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 10, "to": 30, "step": 1, "labels": "all", "marks": [14, 20]}),
+    ],
+    "ido": [
+        ({"k": "base10", "a": 65, "b": 25, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 20, "to": 70, "step": 10, "labels": "ends", "marks": [65, 25]}),
+        ({"k": "base10", "a": 81, "b": 18, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 10, "to": 90, "step": 10, "labels": "ends", "marks": [81, 18]}),
+    ],
+    "wedo": [
+        ({"k": "base10", "a": 41, "b": 38, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 30, "to": 50, "step": 1, "labels": "all", "marks": [41, 38]}),
+        ({"k": "base10", "a": 47, "b": 91, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 47, "b": 91}),
+        ({"k": "base10", "a": 54, "b": 52, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 50, "to": 60, "step": 1, "labels": "all", "marks": [54, 52]}),
+        ({"k": "base10", "a": 67, "b": 87, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 67, "b": 87}),
+    ],
+    "youdo": [
+        ({"k": "base10", "a": 27, "b": 23, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 20, "to": 30, "step": 1, "labels": "all", "marks": [27, 23]}),
+        ({"k": "base10", "a": 31, "b": 34, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 31, "b": 34}),
+        ({"k": "base10", "a": 56, "b": 65, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 50, "to": 70, "step": 1, "labels": "all", "marks": [56, 65]}),
+        ({"k": "base10", "a": 19, "b": 90, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 19, "b": 90}),
+        ({"k": "base10", "a": 48, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "marks": [15, 48, 60]}),
+        ({"k": "base10", "a": 50, "b": 57, "op": "show", "cols": ["T", "O"]}, {"k": "compare", "a": 50, "b": 57}),
+        ({"k": "numbertrack", "from": 30, "to": 40}, {"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [32, 35]}),
+        ({"k": "base10", "a": 33, "b": 30, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 13}),
+    ],
+    "exit": [
+        ({"k": "base10", "a": 93, "b": 39, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 30, "to": 100, "step": 10, "labels": "ends", "marks": [93, 39]}),
+        ({"k": "base10", "a": 90, "b": 9, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 9, "ones": 0}),
+    ],
+})

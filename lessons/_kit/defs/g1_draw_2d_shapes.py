@@ -288,3 +288,82 @@ L["warm4_guides"] = [
                      tools=[{"k": "bundles", "tens": 4, "ones": 1}, {"k": "numberline", "from": 10, "to": 45, "step": 5, "marks": [14, 40, 41]}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[10, 7, "−3"]]}, {"k": "partwhole", "whole": 10, "parts": [3, "?"], "answer": 7}],
+        [{"k": "clock", "time": "5:00", "to": "6:00"}, {"k": "timeline", "start": "5:00", "end": "6:00", "ticks": 30}],
+        [{"k": "unitmeasure", "mode": "height", "items": [{"name": "Ali", "len": 9}, {"name": "Omar", "len": 7}, {"name": "Sara", "len": 5}], "unit": "cubes"}, {"k": "numrods", "rods": [9, 7, 5]}, {"k": "cube", "towers": [9, 7, 5]}],
+        [{"k": "numberline", "from": 10, "to": 45, "step": 5, "marks": [14, 40, 41]}, {"k": "bundles", "tens": 4, "ones": 1}, {"k": "base10", "a": 41, "op": "show", "cols": ["T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": [{"name": "square", "rotate": 30}], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["square"]}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["hexagon"]}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+    ],
+    "ido": [
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides", "vertices"]}, {"k": "grid", "cols": 10, "rows": 6}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [0, 3], [3, 3]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["triangle", "right triangle"], "show": ["sides", "vertices"]}, {"k": "dots"}],
+    ],
+    "wedo": [
+        [{"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["hexagon", {"name": "hexagon", "regular": False}], "show": ["sides", "vertices"]}, {"k": "grid", "cols": 10, "rows": 6}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[2, 0], [3, 1], [2, 4], [1, 1]], [[1, 0], [3, 0], [4, 2], [0, 2]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["kite", "trapezoid"], "show": ["sides", "vertices"]}, {"k": "dots"}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["triangle", "pentagon"], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+    ],
+    "youdo": [
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides", "vertices"]}, {"k": "grid", "cols": 10, "rows": 6}],
+        [{"k": "geoboard", "size": 7, "shapes": [[[0, 0], [6, 0], [6, 2], [0, 2]]], "show": ["sides"]}, {"k": "grid", "cols": 6, "rows": 2}, {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["isosceles triangle"], "show": ["sides", "vertices"]}, {"k": "dots"}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides", "vertices"]}, {"k": "grid", "cols": 10, "rows": 6}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["hexagon", {"name": "hexagon", "regular": False}], "show": ["sides", "vertices"]}, {"k": "dots"}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 1], [4, 3], [3, 4], [1, 4], [0, 3], [0, 1]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["octagon"], "show": ["sides", "vertices"]}, {"k": "grid", "cols": 20, "rows": 6}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]], [[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["rectangle", "triangle", "square"], "show": ["sides", "vertices"]}, {"k": "dots"}],
+    ],
+    "exit": [
+        [{"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides", "vertices"]}, {"k": "grid", "cols": 10, "rows": 6}],
+        [{"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides", "vertices"]}, {"k": "dots"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10}, {"k": "dotcards", "n": 10, "layout": "frame"}),
+        ({"k": "clock", "time": "5:00", "to": "6:00"}, {"k": "clock", "time": "5:00", "digital": True}),
+        ({"k": "cube", "towers": [9, 7, 5]}, {"k": "unitmeasure", "mode": "height", "items": [{"name": "Ali", "len": 9}, {"name": "Omar", "len": 7}, {"name": "Sara", "len": 5}], "unit": "cubes"}),
+        ({"k": "base10", "a": 41, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 10, "to": 45, "step": 5, "marks": [14, 40, 41]}),
+    ],
+    "prereq": [
+        ({"k": "shapes2d", "shapes": [{"name": "square", "rotate": 30}], "show": ["sides", "vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "patternblocks", "pieces": ["hexagon"]}, {"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides", "vertices"]}),
+        ({"k": "shapes2d", "shapes": ["triangle"], "show": ["sides", "vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["sides", "vertices"]}),
+    ],
+    "ido": [
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides", "vertices"]}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [0, 3], [3, 3]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["sides", "vertices"]}),
+    ],
+    "wedo": [
+        ({"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides", "vertices"]}),
+        ({"k": "shapes2d", "shapes": ["triangle"], "show": ["sides", "vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["sides", "vertices"]}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[2, 0], [3, 1], [2, 4], [1, 1]], [[1, 0], [3, 0], [4, 2], [0, 2]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["kite", "trapezoid"], "show": ["sides", "vertices"]}),
+        ({"k": "shapes2d", "shapes": ["triangle", "pentagon"], "show": ["sides", "vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["sides", "vertices"]}),
+    ],
+    "youdo": [
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides", "vertices"]}),
+        ({"k": "geoboard", "size": 7, "shapes": [[[0, 0], [6, 0], [6, 2], [0, 2]]], "show": ["sides"]}, {"k": "grid", "cols": 6, "rows": 2}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["sides", "vertices"]}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "grid", "cols": 10, "rows": 6}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["hexagon"], "show": ["sides", "vertices"]}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["triangle"], "show": ["sides", "vertices"]}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 1], [4, 3], [3, 4], [1, 4], [0, 3], [0, 1]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["octagon"], "show": ["sides", "vertices"]}),
+        ({"k": "dots"}, {"k": "position"}),
+    ],
+    "exit": [
+        ({"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["sides", "vertices"]}, {"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides", "vertices"]}),
+        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides", "vertices"]}, {"k": "dots"}),
+    ],
+})

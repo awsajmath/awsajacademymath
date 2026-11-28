@@ -389,3 +389,84 @@ L["warm4_guides"] = [
                      tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 90, "show": "?"}]}, {"k": "bundles", "tens": 9, "ones": 0}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 7, "+7"], [7, 10, "+3"], [10, 14, "+4"]]}, {"k": "partwhole", "whole": "?", "parts": [7, 7], "answer": 14}],
+        [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["hexagon"]}],
+        [{"k": "bundles", "tens": 6, "ones": 2}, {"k": "pvchart", "cols": ["T", "O"], "digits": 62}, {"k": "base10", "a": 60, "b": 2, "op": "+", "cols": ["T", "O"], "answer": 62}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 90, "show": "?"}]}, {"k": "bundles", "tens": 9, "ones": 0}, {"k": "base10", "a": 90, "op": "show", "cols": ["T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "fractionbar", "den": 4, "shaded": 0}, {"k": "partition", "shape": "rectangle", "parts": 4}, {"k": "paperfold", "shape": "strip", "parts": 4}],
+        [{"k": "equalgroups", "groups": 2, "each": 5, "item": "counters"}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "counters", "n": 10}],
+        [{"k": "fractionbar", "den": 2, "shaded": 0}, {"k": "partition", "shape": "rectangle", "parts": 2}, {"k": "paperfold", "shape": "strip", "parts": 2}],
+    ],
+    "ido": [
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 3, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+    ],
+    "wedo": [
+        [{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 3, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}],
+        [{"k": "fractionbar", "den": 4, "shaded": 2}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 2}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 2}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+    ],
+    "youdo": [
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "fractionbar", "den": 5, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 5, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 5, "shade": 1}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 3, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "fractionbar", "den": 3, "shaded": 2}, {"k": "partition", "shape": "rectangle", "parts": 3, "shade": 2}, {"k": "paperfold", "shape": "strip", "parts": 3, "shade": 2}],
+    ],
+    "exit": [
+        [{"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 3, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 7, "+7"], [7, 10, "+3"], [10, 14, "+4"]]}),
+        ({"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}),
+        ({"k": "base10", "a": 60, "b": 2, "op": "+", "cols": ["T", "O"], "answer": 62}, {"k": "bundles", "tens": 6, "ones": 2}),
+        ({"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 90, "show": "?"}]}, {"k": "bundles", "tens": 9, "ones": 0}),
+    ],
+    "prereq": [
+        ({"k": "partition", "shape": "rectangle", "parts": 4}, {"k": "shapes2d", "shape": "triangle"}),
+        ({"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "dotcards", "n": 10, "layout": "scatter"}),
+        ({"k": "partition", "shape": "rectangle", "parts": 2}, {"k": "fractionbar", "den": 2, "shaded": 0}),
+    ],
+    "ido": [
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "counters", "n": 3}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+    ],
+    "wedo": [
+        ({"k": "counters", "n": 3}, {"k": "fractionbar", "den": 3, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 2}, {"k": "fractionbar", "den": 4, "shaded": 2}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+    ],
+    "youdo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "counters", "n": 4}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "fractionbar", "den": 5, "shaded": 1}, {"k": "fractioncircles", "den": 5, "shaded": 1}),
+        ({"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "shapes2d", "shapes": ["rectangle", "triangle", "circle"]}),
+        ({"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "sharemat", "total": 6, "groups": 3, "mode": "share"}, {"k": "fractionbar", "den": 3, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "shapes2d", "shape": "square"}),
+        ({"k": "fractionbar", "den": 3, "shaded": 2}, {"k": "fractioncircles", "den": 3, "shaded": 2}),
+    ],
+    "exit": [
+        ({"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}, {"k": "fractionbar", "den": 3, "shaded": 1}),
+        ({"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+    ],
+})

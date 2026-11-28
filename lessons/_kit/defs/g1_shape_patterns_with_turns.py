@@ -275,3 +275,82 @@ L["warm4_guides"] = [
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numberline", "from": 5, "to": 15, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}, {"k": "partwhole", "whole": "?", "parts": [6, 7], "answer": 13}],
+        [{"k": "clock", "time": "9:30"}, {"k": "fractioncircles", "den": 2, "shaded": 1}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}, {"k": "base10", "a": 50, "b": 20, "op": "-", "cols": ["T", "O"], "answer": 30}],
+    ],
+    "prereq": [
+        [{"k": "turns", "start": "up", "turn": "half", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "patternmaker", "pattern": "AB", "items": "shapes"}, {"k": "actionpattern", "pattern": "AB", "actions": ["clap", "stamp"], "repeats": 2}],
+    ],
+    "ido": [
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "shapes2d", "shapes": [{"name": "triangle", "rotate": 90}]}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+    ],
+    "wedo": [
+        [{"k": "turns", "start": "down", "turn": "half"}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "down", "mode": "turns"}],
+        [{"k": "turns", "start": "down", "turn": "quarter", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "down", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "patternmaker", "pattern": "AB", "items": "shapes"}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+    ],
+    "youdo": [
+        [{"k": "turns", "start": "down", "turn": "half"}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "down", "mode": "turns"}],
+        [{"k": "turns", "start": "down", "turn": "quarter", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "down", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "half", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "turns", "start": "down", "turn": "quarter", "dir": "clockwise"}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "down", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 3}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+        [{"k": "shapes2d", "shapes": [{"name": "square", "rotate": 90}]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["square"]}],
+        [{"k": "turns", "start": "up", "turn": "half"}, {"k": "fractioncircles", "den": 4, "shaded": 2}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+    ],
+    "exit": [
+        [{"k": "turns", "start": "down", "turn": "quarter", "dir": "counterclockwise", "char": "arrow"}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "down", "mode": "turns"}],
+        [{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numberline", "from": 5, "to": 15, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}),
+        ({"k": "clock", "time": "9:30"}, {"k": "clock", "time": "9:30", "digital": True}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "jumps": [[50, 40, "−10"], [40, 30, "−10"]]}),
+    ],
+    "prereq": [
+        ({"k": "turns", "start": "up", "turn": "half", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "patternmaker", "pattern": "AB", "items": "shapes"}, {"k": "actionpattern", "pattern": "AB", "actions": ["clap", "stamp"], "repeats": 2}),
+    ],
+    "ido": [
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}, {"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True}),
+    ],
+    "wedo": [
+        ({"k": "turns", "start": "up", "turn": "half", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+        ({"k": "turns", "start": "down", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}),
+    ],
+    "youdo": [
+        ({"k": "turns", "start": "down", "turn": "half", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+        ({"k": "turns", "start": "down", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "turns", "start": "up", "turn": "half", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "turns", "start": "down", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "turns", "start": "up", "turn": "three-quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 3}),
+        ({"k": "shapes2d", "shapes": [{"name": "square", "rotate": 90}]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}),
+        ({"k": "turns", "start": "up", "turn": "half", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+    ],
+    "exit": [
+        ({"k": "turns", "start": "down", "turn": "quarter", "dir": "counterclockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}),
+    ],
+})

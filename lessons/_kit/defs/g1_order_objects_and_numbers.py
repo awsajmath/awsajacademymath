@@ -321,3 +321,84 @@ warm_guides(L, [
       S(["Make a floor number line: 0, 10, 20 ... 100.", "Walk in 10s. Stop at 40."], ["Draw 4 sticks of 10.", "Count in 10s: 10, 20, 30, 40."], "“Count in 10s to the arrow: 40.”", [NL(0, 100, step=10, marks=[40])])),
 ])
 L["warm4"][1]["a"] = "1 quarter"  # no slash fraction on the answer slide
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "partwhole", "whole": "?", "parts": [6, 4, 3], "answer": 13}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[6, 10, "+4"], [10, 13, "+3"]]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+        [{"k": "tenframe", "count": 8, "frames": 2}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[8, 10, "+2"]]}, {"k": "counters", "n": 8, "rows": 5}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [40]}, {"k": "bundles", "tens": 4, "ones": 0}, {"k": "hundred", "end": 100, "shade": [40]}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 40, "to": 60, "marks": [45, 54]}, {"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 5}],
+        [{"k": "numberline", "from": 30, "to": 90, "marks": [38, 83]}, {"k": "base10", "a": 38, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 8}],
+        [{"k": "base10", "a": 26, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 6}, {"k": "hundred", "end": 100, "shade": [26]}],
+    ],
+    "ido": [
+        [{"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [32, 35, 40]}, {"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 5}],
+        [{"k": "numberline", "from": 55, "to": 70, "marks": [64, 58, 68]}, {"k": "base10", "a": 64, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 4}],
+        [{"k": "numberline", "from": 40, "to": 50, "marks": [49, 45, 47]}, {"k": "base10", "a": 49, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 9}],
+    ],
+    "wedo": [
+        [{"k": "numberline", "from": 10, "to": 60, "step": 5, "marks": [19, 54, 56]}, {"k": "base10", "a": 54, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 4}],
+        [{"k": "numberline", "from": 75, "to": 90, "marks": [87, 78, 83]}, {"k": "base10", "a": 87, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 8, "ones": 7}],
+        [{"k": "base10", "a": 48, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 8}, {"k": "hundred", "shade": [14, 48, 84]}],
+        [{"k": "numberline", "from": 10, "to": 80, "marks": [57, 12, 49, 75, 59]}, {"k": "base10", "a": 57, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 7}],
+    ],
+    "youdo": [
+        [{"k": "numberline", "from": 15, "to": 30, "labels": "all", "marks": [17, 22, 26]}, {"k": "base10", "a": 22, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 2}],
+        [{"k": "numberline", "from": 20, "to": 30, "marks": [27, 22, 30]}, {"k": "base10", "a": 27, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 7}],
+        [{"k": "numberline", "from": 10, "to": 50, "marks": [50, 15, 35]}, {"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 0}],
+        [{"k": "numberline", "from": 60, "to": 70, "marks": [68, 61, 64]}, {"k": "base10", "a": 68, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 6, "ones": 8}],
+        [{"k": "numberline", "from": 10, "to": 60, "step": 5, "marks": [18, 23, 45, 55]}, {"k": "base10", "a": 23, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 3}],
+        [{"k": "numberline", "from": 0, "to": 50, "marks": [31, 42, 29, 36, 9]}, {"k": "base10", "a": 31, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 1}],
+        [{"k": "base10", "a": 24, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 4}, {"k": "hundred", "end": 100, "shade": [24]}],
+        [{"k": "base10", "a": 24, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 4}, {"k": "hundred", "shade": [24, 49, 92]}],
+    ],
+    "exit": [
+        [{"k": "numberline", "from": 30, "to": 80, "step": 5, "marks": [73, 37, 70]}, {"k": "base10", "a": 73, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 7, "ones": 3}],
+        [{"k": "base10", "a": 58, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 8}, {"k": "hundred", "shade": [8, 58, 85]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "tenframe", "count": 10, "count2": 3, "frames": 2}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+        ({"k": "tenframe", "count": 8, "frames": 2}, {"k": "tenframe", "count": 8, "count2": 2}),
+        ({"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [40]}, {"k": "bundles", "tens": 4, "ones": 0}),
+    ],
+    "prereq": [
+        ({"k": "base10", "a": 45, "op": "show", "cols": ["T", "O"]}, {"k": "hundred", "shade": [45, 54]}),
+        ({"k": "base10", "a": 38, "op": "show", "cols": ["T", "O"]}, {"k": "hundred", "shade": [38, 83]}),
+        ({"k": "base10", "a": 26, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 6}),
+    ],
+    "ido": [
+        ({"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 30, "to": 40, "labels": "all", "marks": [32, 35, 40]}),
+        ({"k": "base10", "a": 64, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 50, "to": 70, "step": 1, "labels": "all", "marks": [64, 58, 68]}),
+        ({"k": "base10", "a": 49, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 40, "to": 50, "step": 1, "labels": "all", "marks": [49, 45, 47]}),
+    ],
+    "wedo": [
+        ({"k": "base10", "a": 54, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 10, "to": 60, "step": 5, "marks": [19, 54, 56]}),
+        ({"k": "base10", "a": 87, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 70, "to": 90, "step": 1, "labels": "all", "marks": [87, 78, 83]}),
+        ({"k": "bundles", "tens": 4, "ones": 8}, {"k": "bundles", "tens": 1, "ones": 4}),
+        ({"k": "base10", "a": 57, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 10, "to": 80, "step": 5, "marks": [57, 12, 49, 75, 59]}),
+    ],
+    "youdo": [
+        ({"k": "base10", "a": 22, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 15, "to": 30, "labels": "all", "marks": [17, 22, 26]}),
+        ({"k": "base10", "a": 27, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 20, "to": 40, "step": 1, "labels": "all", "marks": [27, 22, 30]}),
+        ({"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 10, "to": 60, "step": 5, "marks": [50, 15, 35]}),
+        ({"k": "base10", "a": 68, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 60, "to": 70, "step": 1, "labels": "all", "marks": [68, 61, 64]}),
+        ({"k": "base10", "a": 23, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 10, "to": 60, "step": 5, "marks": [18, 23, 45, 55]}),
+        ({"k": "base10", "a": 31, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "marks": [31, 42, 29, 36, 9]}),
+        ({"k": "base10", "a": 24, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 4}),
+        ({"k": "base10", "a": 24, "op": "show", "cols": ["T", "O"]}, {"k": "pvchart", "digits": 49, "cols": ["T", "O"]}),
+    ],
+    "exit": [
+        ({"k": "base10", "a": 73, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 30, "to": 80, "step": 5, "marks": [73, 37, 70]}),
+        ({"k": "hundred", "shade": [8, 58, 85]}, {"k": "hundred", "end": 100, "shade": [58]}),
+    ],
+})

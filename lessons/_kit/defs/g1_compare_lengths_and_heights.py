@@ -17,7 +17,7 @@ WARM4 = [
     calc("6 + 7 =", "13", "Add within 20", "fluency"),
     Wm(wq("How long is the pencil?", ruler_cm("pencil", 6, n=8), "{B} cm"), "6 cm", "How long is the pencil?", "Length", "last week"),
     Wm(wq("Write &lt;, &gt; or =.", None, "41 {B} 19"), ">", "41 ___ 19", "Compare numbers", "last month"),
-    dict(q='<p class="big">65 − 23</p>', a="42", slide="65 − 23 = ___ (column method)", strand="Subtract 2-digit numbers", when="last term", calc=True),
+    dict(q='<p class="big">9 − 4 =</p>', a="5", slide="9 − 4 = ___", strand="Subtract within 10", when="last term", calc=True),   # 27 Nov: was 65 − 23 (2-digit, not a review item)
 ]
 
 L = dict(
@@ -78,7 +78,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will measure 2 things and compare them. We use longer, shorter and taller."
-finish_warm(L, WARM4, "Give cubes for box 1, a ruler for box 2, a hundred square for box 3 and base ten for box 4.")
+finish_warm(L, WARM4, "Give cubes for box 1, a ruler for box 2, a hundred square for box 3 and a ten frame for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 3 · Step 3 · Compare lengths and heights"
 L["guide_url"] = "https://drive.google.com/file/d/1Zj66oiG6psJ7RluYTCG3XlbHLtGUVMRs/view"
@@ -245,8 +245,90 @@ warm_guides(L, [
       "Frame: “41 is greater than 19.”", "Build both with rods and cubes.", "Writing < (9 is big). Response: “Which has more tens?”", [_C(41, 19), BUN(41), BUN(19)],
       S(["Build 41 and 19 with rods and cubes.", "41 has 3 more rods."], ["Find 41 and 19 on a hundred square.", "41 comes later: it is greater."], "“More tens means greater.”",
         [BUN(41), BUN(19), HUND([19, 41])])),
-    W("In this box we subtract 23 from 65.", ["Ones: 5 − 3 = 2.", "Tens: 6 − 2 = 4.", "Write 42."], "Subtract the ones, then the tens.",
-      "Frame: “65 − 23 = ___.”", "Build 65 with base ten.", "Writing 48 (adding). Response: “Take away. The answer is less than 65.”", [COL("-", 65, 23), BUN(65)],
-      S(["Build 65 with rods and cubes.", "Take away 3 cubes, then 2 rods.", "Count: 42."], ["Draw 6 sticks and 5 dots.", "Cross out 3 dots and 2 sticks. 42 left."],
-        "“Ones first, then tens.”", [BUN(65), COL("-", 65, 23)])),
+    W("In this box we take 4 away from 9.", ["Show 9 on a ten frame.", "Take 4 away.", "Count what is left: 5."], "Take away: the answer is less than 9.",
+      "Frame: “9 − 4 = ___.”", "Use 9 real counters on a ten frame.", "Writing 13 (adding). Response: “Take away. The answer is less than 9.”",
+      [{"k": "tenframe", "count": 9}, NL(0, 10, [9, 5, "−4"])],
+      S(["Put 9 counters on a ten frame.", "Take 4 off.", "Count: 5 left."], ["Draw 9 dots.", "Cross out 4. 5 left."],
+        "“9 take away 4 is 5.”", [{"k": "tenframe", "count": 9}, NL(0, 10, [9, 5, "−4"])])),
 ])
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 7, "frames": 2, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}, {"k": "partwhole", "whole": "?", "parts": [6, 7], "answer": 13}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 6, "length": 8}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}],
+        [{"k": "compare", "a": 41, "b": 19, "towers": False}, {"k": "bundles", "tens": 4, "ones": 1}, {"k": "hundred", "shade": [19, 41]}],
+        [{"k": "tenframe", "count": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[9, 5, "−4"]]}, {"k": "partwhole", "whole": 9, "parts": [4, "?"], "answer": 5}],
+    ],
+    "prereq": [
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "crayon", "len": 5, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 5, "object": "crayon"}],
+        [{"k": "cube", "towers": [9, 6]}, {"k": "compare", "a": 9, "b": 6, "towers": False}, {"k": "numberline", "from": 0, "to": 10, "marks": [6, 9]}],
+        [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "items": [{"name": "bottle", "len": 3, "color": "blue"}, {"name": "plant", "len": 5, "color": "green"}]}, {"k": "numrods", "rods": [3, 5]}, {"k": "cube", "towers": [3, 5]}],
+    ],
+    "ido": [
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "ribbon", "len": 7, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "cube", "towers": [7, 10]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 7, "object": "ribbon"}],
+        [{"k": "compare", "a": 41, "b": 19, "towers": False}, {"k": "numberline", "from": 10, "to": 50, "marks": [41, 19]}, {"k": "bundles", "tens": 4, "ones": 1}],
+        [{"k": "compare", "a": 300, "b": 3, "towers": False}, {"k": "numberline", "from": 0, "to": 310, "marks": [300, 3]}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}],
+    ],
+    "wedo": [
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "crayon", "len": 8, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "cube", "towers": [8, 5]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 8, "object": "crayon"}],
+        [{"k": "unitmeasure", "mode": "length", "unit": "cubes", "items": [{"name": "A", "len": 12, "color": "red"}, {"name": "B", "len": 9, "color": "blue"}]}, {"k": "cube", "towers": [12, 9]}, {"k": "compare", "a": 12, "b": 9, "towers": False}],
+        [{"k": "unitmeasure", "mode": "length", "unit": "cubes", "items": [{"name": "A", "len": 9, "color": "red"}, {"name": "B", "len": 4, "color": "blue"}, {"name": "C", "len": 12, "color": "green"}]}, {"k": "cube", "towers": [9, 4, 12]}, {"k": "compare", "a": 4, "b": 9, "towers": False}],
+        [{"k": "compare", "a": 200, "b": 15, "towers": False}, {"k": "numberline", "from": 10, "to": 210, "marks": [200, 15]}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}],
+    ],
+    "youdo": [
+        [{"k": "unitmeasure", "mode": "length", "unit": "cubes", "items": [{"name": "A", "len": 6, "color": "yellow"}, {"name": "B", "len": 11, "color": "green"}]}, {"k": "cube", "towers": [6, 11]}, {"k": "compare", "a": 6, "b": 11, "towers": False}],
+        [{"k": "cube", "towers": [14, 17]}, {"k": "compare", "a": 14, "b": 17, "towers": False}, {"k": "numberline", "from": 10, "to": 20, "marks": [14, 17]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 9, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "cube", "towers": [9, 6]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 9, "object": "pencil"}],
+        [{"k": "compare", "a": 60, "b": 60, "towers": False}, {"k": "numberline", "from": 60, "to": 70, "marks": [60, 60]}, {"k": "bundles", "tens": 6, "ones": 0}],
+        [{"k": "compare", "a": 52, "b": 25, "towers": False}, {"k": "numberline", "from": 20, "to": 60, "marks": [52, 25]}, {"k": "bundles", "tens": 5, "ones": 2}],
+        [{"k": "cube", "towers": [12, 10]}, {"k": "compare", "a": 12, "b": 10, "towers": False}, {"k": "numberline", "from": 0, "to": 25, "marks": [8, 10, 12, 21]}],
+        [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "items": [{"name": "tree", "len": 5, "color": "green"}, {"name": "building", "len": 7, "color": "blue"}, {"name": "door", "len": 2, "color": "brown"}]}, {"k": "numrods", "rods": [5, 7, 2]}, {"k": "cube", "towers": [5, 7, 2]}],
+        [{"k": "compare", "a": 800, "b": 10, "towers": False}, {"k": "numberline", "from": 10, "to": 810, "marks": [800, 10]}, {"k": "convert", "pair": "m-cm", "rows": [1, 8]}],
+    ],
+    "exit": [
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "stick", "len": 11, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "cube", "towers": [11, 7]}, {"k": "ruler", "unit": "cm", "start": 0, "end": 11, "length": 15, "object": "stick"}],
+        [{"k": "unitmeasure", "mode": "length", "unit": "cubes", "items": [{"name": "A", "len": 10, "color": "red"}, {"name": "B", "len": 13, "color": "blue"}, {"name": "C", "len": 6, "color": "green"}]}, {"k": "cube", "towers": [10, 13, 6]}, {"k": "numberline", "from": 0, "to": 15, "marks": [6, 10, 13]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 7, "frames": 2, "count2": 6}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}),
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 6, "length": 8}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}),
+        ({"k": "base10", "a": 41, "b": 19, "op": "show", "cols": ["T", "O"]}, {"k": "hundred", "shade": [19, 41]}),
+        ({"k": "tenframe", "count": 9}, {"k": "dotcards", "n": 9, "layout": "frame"}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 5, "length": 15, "object": "crayon"}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 5, "object": "crayon"}),
+        ({"k": "cube", "towers": [9, 6]}, {"k": "compare", "a": 9, "b": 6, "towers": False}),
+        ({"k": "unitmeasure", "mode": "height", "unit": "cubes", "items": [{"name": "bottle", "len": 3, "color": "blue"}, {"name": "plant", "len": 5, "color": "green"}]}, {"k": "numrods", "rods": [3, 5]}),
+    ],
+    "ido": [
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 7, "length": 15, "object": "ribbon"}, {"k": "ruler", "unit": "cm", "start": 0, "end": 10, "length": 15, "object": "pencil"}),
+        ({"k": "base10", "a": 41, "b": 19, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 1}),
+        ({"k": "bundles", "tens": 30, "ones": 0}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}),
+    ],
+    "wedo": [
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 8, "length": 15, "object": "crayon"}, {"k": "ruler", "unit": "cm", "start": 0, "end": 5, "length": 15, "object": "stick"}),
+        ({"k": "unitmeasure", "mode": "length", "unit": "cubes", "items": [{"name": "A", "len": 12, "color": "red"}, {"name": "B", "len": 9, "color": "blue"}]}, {"k": "compare", "a": 12, "b": 9, "towers": False}),
+        ({"k": "unitmeasure", "mode": "length", "unit": "cubes", "items": [{"name": "A", "len": 9, "color": "red"}, {"name": "B", "len": 4, "color": "blue"}, {"name": "C", "len": 12, "color": "green"}]}, {"k": "numberline", "from": 0, "to": 15, "marks": [4, 9, 12]}),
+        ({"k": "bundles", "tens": 20, "ones": 0}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}),
+    ],
+    "youdo": [
+        ({"k": "unitmeasure", "mode": "length", "unit": "cubes", "items": [{"name": "A", "len": 6, "color": "yellow"}, {"name": "B", "len": 11, "color": "green"}]}, {"k": "compare", "a": 6, "b": 11, "towers": False}),
+        ({"k": "cube", "towers": [14, 17]}, {"k": "numberline", "from": 10, "to": 20, "marks": [14, 17]}),
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 9, "length": 15, "object": "pencil"}, {"k": "ruler", "unit": "cm", "start": 0, "end": 6, "length": 15, "object": "ribbon"}),
+        ({"k": "bundles", "tens": 6, "ones": 0}, {"k": "compare", "a": 60, "b": 60, "towers": False}),
+        ({"k": "base10", "a": 52, "b": 25, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 2}),
+        ({"k": "numberline", "from": 0, "to": 25, "marks": [8, 10, 12, 21]}, {"k": "numberline", "from": 0, "to": 20, "marks": [12, 10]}),
+        ({"k": "cube", "towers": [5, 7, 2]}, {"k": "unitmeasure", "mode": "height", "unit": "cubes", "items": [{"name": "tree", "len": 5, "color": "green"}, {"name": "building", "len": 7, "color": "blue"}, {"name": "door", "len": 2, "color": "brown"}]}),
+        ({"k": "bundles", "tens": 80, "ones": 0}, {"k": "convert", "pair": "m-cm", "rows": [1, 8]}),
+    ],
+    "exit": [
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 11, "length": 15, "object": "stick"}, {"k": "ruler", "unit": "cm", "start": 0, "end": 7, "length": 15, "object": "crayon"}),
+        ({"k": "unitmeasure", "mode": "length", "unit": "cubes", "items": [{"name": "A", "len": 10, "color": "red"}, {"name": "B", "len": 13, "color": "blue"}, {"name": "C", "len": 6, "color": "green"}]}, {"k": "numberline", "from": 0, "to": 15, "marks": [6, 10, 13]}),
+    ],
+})

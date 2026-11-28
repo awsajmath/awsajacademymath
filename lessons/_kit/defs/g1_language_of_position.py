@@ -286,3 +286,84 @@ L["warm4_guides"] = [
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8, "count2": 7}, {"k": "numberline", "from": 5, "to": 20, "marks": [8, 15], "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [8, 7], "answer": 15}],
+        [{"k": "hundred", "multiples": 5, "window": [1, 30]}, {"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}, {"k": "countingstick", "step": 5, "from": 0}],
+        [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["hexagon"]}],
+        [{"k": "fractionbar", "den": 4, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}, {"k": "placescene", "scene": "table", "ask": "Which one is the triangle?", "hide": True}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}],
+        [{"k": "position", "obj": "teddy"}, {"k": "placescene", "scene": "table", "ask": "Is the cat on or under the table?", "hide": True}],
+        [{"k": "position", "obj": "ball"}, {"k": "placescene", "scene": "table", "ask": "Which one is in the middle?", "hide": True}, {"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "ball"], [1, 0, "car"], [2, 0, "cat"]], "char": "none"}],
+    ],
+    "ido": [
+        [{"k": "gridmap", "cols": 4, "rows": 1, "items": [[0, 0, "circle"], [1, 0, "triangle"], [2, 0, "square"], [3, 0, "star"]], "char": "none"}, {"k": "placescene", "scene": "table", "ask": "Circle the shape to the left of the square.", "hide": True}, {"k": "shapes2d", "shapes": ["circle", "triangle", "square", "star"]}],
+        [{"k": "position", "obj": "cup"}, {"k": "placescene", "scene": "table", "ask": "Circle the word.", "hide": True}, {"k": "gridmap", "cols": 1, "rows": 2, "items": [[0, 1, "triangle"], [0, 0, "square"]], "char": "none"}],
+        [{"k": "position", "obj": "car"}, {"k": "placescene", "scene": "table", "ask": "Circle 2 words.", "hide": True}, {"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "cup"], [1, 0, "car"], [2, 0, "bucket"]], "char": "none"}],
+    ],
+    "wedo": [
+        [{"k": "position", "obj": "ball"}, {"k": "placescene", "scene": "table", "ask": "Circle the animal to the right of the frog.", "hide": True}, {"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "dog"], [1, 0, "frog"], [2, 0, "cat"]], "char": "none"}],
+        [{"k": "position", "obj": "ball"}, {"k": "placescene", "scene": "table", "ask": "Circle the word.", "hide": True}, {"k": "gridmap", "cols": 1, "rows": 2, "items": [[0, 1, "book"], [0, 0, "ball"]], "char": "none"}],
+        [{"k": "position", "obj": "apple"}, {"k": "placescene", "scene": "table", "ask": "Tiny says: “The pear is to the right of the ball.” Circle True or False.", "hide": True}, {"k": "gridmap", "cols": 2, "rows": 1, "items": [[0, 0, "pear"], [1, 0, "ball"]], "char": "none"}],
+        [{"k": "gridmap", "size": 3, "items": [[1, 1, "ball"], [0, 0, "car"]], "char": "star", "start": [0, 2], "mode": "arrows"}, {"k": "placescene", "scene": "table", "ask": "Draw a star above the ball.", "hide": True}],
+    ],
+    "youdo": [
+        [{"k": "position", "obj": "apple"}, {"k": "placescene", "scene": "table", "ask": "Circle the thing to the left of the ball.", "hide": True}, {"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "apple"], [1, 0, "ball"], [2, 0, "car"]], "char": "none"}],
+        [{"k": "position", "obj": "ball"}, {"k": "placescene", "scene": "table", "ask": "Circle the word.", "hide": True}, {"k": "gridmap", "cols": 1, "rows": 2, "items": [[0, 1, "cat"], [0, 0, "dog"]], "char": "none"}],
+        [{"k": "position", "obj": "ball"}, {"k": "placescene", "scene": "table", "ask": "Circle the animal between the cat and the frog.", "hide": True}, {"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "cat"], [1, 0, "bird"], [2, 0, "frog"]], "char": "none"}],
+        [{"k": "gridmap", "cols": 2, "rows": 1, "items": [[0, 0, "square"], [1, 0, "circle"]], "char": "none"}, {"k": "placescene", "scene": "table", "ask": "Tiny says: “The circle is to the left of the square.” Circle True or False.", "hide": True}, {"k": "shapes2d", "shapes": ["square", "circle"]}],
+        [{"k": "position", "obj": "teddy"}, {"k": "placescene", "scene": "table", "ask": "Look at the cat. Circle the word.", "hide": True}],
+        [{"k": "gridmap", "size": 3, "items": [[1, 1, "car"], [0, 2, "star"]], "char": "ball", "start": [0, 0], "mode": "arrows"}, {"k": "placescene", "scene": "table", "ask": "Draw a circle to the right of the car.", "hide": True}],
+        [{"k": "gridmap", "cols": 1, "rows": 4, "items": [[0, 3, "yellow"], [0, 2, "red"], [0, 1, "blue"], [0, 0, "green"]], "char": "none"}, {"k": "placescene", "scene": "table", "ask": "Color the tower. 1. Green is at the bottom. 2. Yellow is on top. 3. Red is below yellow. 4. Blue is between green and red.", "hide": True}, {"k": "cube"}],
+        [{"k": "gridmap", "cols": 5, "rows": 1, "items": [[0, 0, "triangle"], [1, 0, "circle"], [2, 0, "square"], [3, 0, "star"], [4, 0, "heart"]], "char": "none"}, {"k": "placescene", "scene": "table", "ask": "Find the shape. It is to the right of the circle. It is to the left of the star.", "hide": True}, {"k": "shapes2d", "shapes": ["triangle", "circle", "square", "star"]}],
+    ],
+    "exit": [
+        [{"k": "gridmap", "cols": 2, "rows": 1, "items": [[0, 0, "apple"], [1, 0, "banana"]], "char": "none"}, {"k": "placescene", "scene": "table", "ask": "Tiny says: “The apple is to the right of the banana.” Circle True or False.", "hide": True}],
+        [{"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "book"], [1, 0, "ball"], [2, 0, "can"]], "char": "none"}, {"k": "placescene", "scene": "table", "ask": "Circle 2 words.", "hide": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8, "count2": 7}, {"k": "numberline", "from": 5, "to": 20, "marks": [8, 15], "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}),
+        ({"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]]}, {"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": "ends"}),
+        ({"k": "patternblocks", "pieces": ["hexagon"]}, {"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 4, "shade": 1}, {"k": "fractionbar", "den": 4, "shaded": 1}),
+    ],
+    "prereq": [
+        ({"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}),
+        ({"k": "position", "obj": "teddy"}, {"k": "placescene", "scene": "table", "ask": "Is the cat on or under the table?", "hide": True}),
+        ({"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "ball"], [1, 0, "car"], [2, 0, "cat"]], "char": "none"}, {"k": "position", "obj": "ball"}),
+    ],
+    "ido": [
+        ({"k": "gridmap", "cols": 4, "rows": 1, "items": [[0, 0, "circle"], [1, 0, "triangle"], [2, 0, "square"], [3, 0, "star"]], "char": "none"}, {"k": "shapes2d", "shapes": ["circle", "triangle", "square", "star"]}),
+        ({"k": "gridmap", "cols": 1, "rows": 2, "items": [[0, 1, "triangle"], [0, 0, "square"]], "char": "none"}, {"k": "position", "obj": "cup"}),
+        ({"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "cup"], [1, 0, "car"], [2, 0, "bucket"]], "char": "none"}, {"k": "position", "obj": "car"}),
+    ],
+    "wedo": [
+        ({"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "dog"], [1, 0, "frog"], [2, 0, "cat"]], "char": "none"}, {"k": "position", "obj": "ball"}),
+        ({"k": "gridmap", "cols": 1, "rows": 2, "items": [[0, 1, "book"], [0, 0, "ball"]], "char": "none"}, {"k": "position", "obj": "ball"}),
+        ({"k": "gridmap", "cols": 2, "rows": 1, "items": [[0, 0, "pear"], [1, 0, "ball"]], "char": "none"}, {"k": "position", "obj": "apple"}),
+        ({"k": "gridmap", "size": 3, "items": [[1, 1, "ball"], [0, 0, "car"]], "char": "star", "start": [1, 2], "mode": "arrows"}, {"k": "gridmap", "size": 3, "items": [[1, 1, "ball"], [0, 0, "car"]], "char": "star", "start": [0, 2], "mode": "arrows"}),
+    ],
+    "youdo": [
+        ({"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "apple"], [1, 0, "ball"], [2, 0, "car"]], "char": "none"}, {"k": "position", "obj": "apple"}),
+        ({"k": "gridmap", "cols": 1, "rows": 2, "items": [[0, 1, "cat"], [0, 0, "dog"]], "char": "none"}, {"k": "position", "obj": "ball"}),
+        ({"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "cat"], [1, 0, "bird"], [2, 0, "frog"]], "char": "none"}, {"k": "position", "obj": "ball"}),
+        ({"k": "gridmap", "cols": 2, "rows": 1, "items": [[0, 0, "square"], [1, 0, "circle"]], "char": "none"}, {"k": "shapes2d", "shapes": ["square", "circle"]}),
+        ({"k": "position", "obj": "teddy"}, {"k": "placescene", "scene": "table", "ask": "Look at the cat. Circle the word.", "hide": True}),
+        ({"k": "gridmap", "size": 3, "items": [[1, 1, "car"], [0, 2, "star"]], "char": "circle", "start": [2, 1], "mode": "arrows"}, {"k": "gridmap", "size": 3, "items": [[1, 1, "car"], [0, 2, "star"]], "char": "ball", "start": [0, 0], "mode": "arrows"}),
+        ({"k": "cube"}, {"k": "gridmap", "cols": 1, "rows": 4, "items": [[0, 3, "yellow"], [0, 2, "red"], [0, 1, "blue"], [0, 0, "green"]], "char": "none"}),
+        ({"k": "shapes2d", "shapes": ["triangle", "circle", "square", "star"]}, {"k": "gridmap", "cols": 5, "rows": 1, "items": [[0, 0, "triangle"], [1, 0, "circle"], [2, 0, "square"], [3, 0, "star"], [4, 0, "heart"]], "char": "none"}),
+    ],
+    "exit": [
+        ({"k": "gridmap", "cols": 2, "rows": 1, "items": [[0, 0, "apple"], [1, 0, "banana"]], "char": "none"}, {"k": "placescene", "scene": "table", "ask": "Tiny says: “The apple is to the right of the banana.” Circle True or False.", "hide": True}),
+        ({"k": "gridmap", "cols": 3, "rows": 1, "items": [[0, 0, "book"], [1, 0, "ball"], [2, 0, "can"]], "char": "none"}, {"k": "placescene", "scene": "table", "ask": "Circle 2 words.", "hide": True}),
+    ],
+})

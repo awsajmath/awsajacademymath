@@ -293,3 +293,82 @@ warm_guides(L, [
       S(["Build 32 with rods and cubes.", "Add 4 rods. Count in 10s from 32: 42, 52, 62, 72."], ["Find 32 on a hundred square.", "Go down 4 rows: 72."], "“Only the tens change.”",
         [BUN(72), HUND([32, 42, 52, 62, 72])])),
 ])
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "frames": 2}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[10, 6, "−4"]]}, {"k": "partwhole", "whole": 10, "parts": [4, "?"], "answer": 6}],
+        [{"k": "numberline", "from": 12, "to": 20, "jumps": [[14, 16, "+2"], [16, 18, "+2"]]}, {"k": "hundred", "shade": [14, 16, 18]}, {"k": "numbertrack", "from": 12, "to": 20}],
+        [{"k": "bundles", "tens": 2, "ones": 6}, {"k": "pvchart", "digits": 26, "cols": ["T", "O"]}, {"k": "base10", "a": 26, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "bundles", "tens": 3, "ones": 2}, {"k": "hundred", "shade": [32, 42, 52, 62, 72]}, {"k": "base10", "a": 32, "b": 40, "op": "+", "cols": ["T", "O"], "answer": 72}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d", "shapes": ["triangle"]}, {"k": "shapes3d", "shapes": ["square pyramid"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone", "square pyramid"], "objects": ["box", "party hat", "tin"]}],
+        [{"k": "patternmaker", "pattern": "AB", "items": "colors"}, {"k": "actionpattern", "pattern": "AB", "actions": ["clap", "stamp"], "repeats": 2}],
+    ],
+    "ido": [
+        [{"k": "patternmaker", "pattern": "AB", "items": "shapes"}, {"k": "actionpattern", "pattern": "AB", "actions": ["clap", "stamp"], "repeats": 2}],
+        [{"k": "patternmaker", "pattern": "ABC", "items": "shapes"}, {"k": "shapes3d", "shapes": ["cone", "cuboid", "square pyramid"]}, {"k": "actionpattern", "pattern": "ABC", "actions": ["clap", "stamp", "tap"], "repeats": 2}],
+    ],
+    "wedo": [
+        [{"k": "patternmaker", "pattern": "ABC", "items": "shapes"}, {"k": "shapes3d", "shapes": ["cube", "sphere", "cylinder"]}, {"k": "actionpattern", "pattern": "ABC", "actions": ["clap", "stamp", "tap"], "repeats": 2}],
+        [{"k": "patternmaker", "pattern": "ABC", "items": "shape"}, {"k": "shapes2d", "shapes": ["rectangle", "square", "triangle"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "patternmaker", "pattern": "ABC", "items": "shapes", "mistake": 5}, {"k": "shapes3d", "shapes": ["cube", "cone", "sphere", "square pyramid"]}, {"k": "actionpattern", "pattern": "ABC", "actions": ["clap", "stamp", "tap"], "repeats": 2}],
+        [{"k": "patternmaker", "pattern": "ABB", "items": "shape"}, {"k": "actionpattern", "pattern": "ABB", "actions": ["clap", "stamp"], "repeats": 2}],
+    ],
+    "youdo": [
+        [{"k": "patternmaker", "pattern": "AB", "items": "shapes"}, {"k": "actionpattern", "pattern": "AB", "actions": ["clap", "stamp"], "repeats": 2}],
+        [{"k": "patternmaker", "pattern": "AB", "items": "shapes"}, {"k": "shapes3d", "shapes": ["cube", "sphere"]}, {"k": "actionpattern", "pattern": "AB", "actions": ["clap", "stamp"], "repeats": 2}],
+        [{"k": "patternmaker", "pattern": "AAB", "items": "shapes"}, {"k": "actionpattern", "pattern": "AAB", "actions": ["clap", "stamp"], "repeats": 2}],
+        [{"k": "patternmaker", "pattern": "ABC", "items": "shapes"}, {"k": "shapes3d", "shapes": ["cylinder", "sphere", "cone"]}, {"k": "actionpattern", "pattern": "ABC", "actions": ["clap", "stamp", "tap"], "repeats": 2}],
+        [{"k": "patternmaker", "pattern": "AB", "items": "shape"}, {"k": "shapes2d", "shapes": ["triangle", {"name": "triangle", "rotate": 180}]}, {"k": "patternblocks", "pieces": ["triangle", "triangle"]}],
+        [{"k": "patternmaker", "pattern": "ABC", "items": "colors"}, {"k": "actionpattern", "pattern": "ABC", "actions": ["clap", "stamp", "tap"], "repeats": 2}],
+        [{"k": "patternmaker", "pattern": "AB", "items": "shapes", "repeats": 5, "blanks": 0}, {"k": "actionpattern", "pattern": "AB", "actions": ["clap", "stamp"], "repeats": 2}, {"k": "numbertrack", "from": 1, "to": 10}],
+        [{"k": "patternmaker", "pattern": "ABB", "items": "shapes"}, {"k": "shapes3d", "shapes": ["cylinder", "square pyramid"]}, {"k": "actionpattern", "pattern": "ABB", "actions": ["clap", "stamp"], "repeats": 2}],
+    ],
+    "exit": [
+        [{"k": "patternmaker", "pattern": "ABC", "items": "shapes"}, {"k": "actionpattern", "pattern": "ABC", "actions": ["clap", "stamp", "tap"], "repeats": 2}],
+        [{"k": "patternmaker", "pattern": "ABC", "items": "shapes", "repeats": 3, "blanks": 1}, {"k": "actionpattern", "pattern": "ABC", "actions": ["clap", "stamp", "tap"], "repeats": 2}, {"k": "numbertrack", "from": 1, "to": 10}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "frames": 2}, {"k": "tenframe", "count": 10}),
+        ({"k": "numberline", "from": 12, "to": 20, "jumps": [[14, 16, "+2"], [16, 18, "+2"]]}, {"k": "hundred", "shade": [14, 16, 18]}),
+        ({"k": "base10", "a": 26, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 6}),
+        ({"k": "base10", "a": 32, "b": 40, "op": "+", "cols": ["T", "O"], "answer": 72}, {"k": "hundred", "shade": [32, 42, 52, 62, 72]}),
+    ],
+    "prereq": [
+        ({"k": "shapes3d", "shapes": ["square pyramid"]}, {"k": "shapes2d", "shapes": ["triangle"]}),
+        ({"k": "shapes3d", "shapes": ["cylinder", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone", "square pyramid"], "objects": ["box", "party hat", "tin"]}),
+        ({"k": "patternmaker", "pattern": "AB", "items": "colors"}, {"k": "actionpattern", "pattern": "AB", "actions": ["clap", "stamp"], "repeats": 2}),
+    ],
+    "ido": [
+        ({"k": "patternmaker", "pattern": "AB", "items": "shapes"}, {"k": "actionpattern", "pattern": "AB", "actions": ["clap", "stamp"], "repeats": 2}),
+        ({"k": "shapes3d", "shapes": ["cone", "cuboid", "square pyramid"]}, {"k": "patternmaker", "pattern": "ABC", "items": "shapes"}),
+    ],
+    "wedo": [
+        ({"k": "shapes3d", "shapes": ["cube", "sphere", "cylinder"]}, {"k": "numbertrack", "from": 1, "to": 6}),
+        ({"k": "shapes2d", "shapes": ["rectangle", "square", "triangle"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]], [[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}),
+        ({"k": "shapes3d", "shapes": ["cube", "cone", "sphere", "square pyramid"]}, {"k": "patternmaker", "pattern": "ABC", "items": "shapes", "mistake": 5}),
+        ({"k": "patternmaker", "pattern": "ABB", "items": "shape"}, {"k": "actionpattern", "pattern": "ABB", "actions": ["clap", "stamp"], "repeats": 2}),
+    ],
+    "youdo": [
+        ({"k": "patternmaker", "pattern": "AB", "items": "shapes"}, {"k": "actionpattern", "pattern": "AB", "actions": ["clap", "stamp"], "repeats": 2}),
+        ({"k": "shapes3d", "shapes": ["cube", "sphere"]}, {"k": "patternmaker", "pattern": "AB", "items": "shapes"}),
+        ({"k": "patternmaker", "pattern": "AAB", "items": "shapes"}, {"k": "actionpattern", "pattern": "AAB", "actions": ["clap", "stamp"], "repeats": 2}),
+        ({"k": "shapes3d", "shapes": ["cylinder", "sphere", "cone"]}, {"k": "patternmaker", "pattern": "ABC", "items": "shapes"}),
+        ({"k": "patternmaker", "pattern": "AB", "items": "shape"}, {"k": "shapes2d", "shapes": ["triangle", {"name": "triangle", "rotate": 180}]}),
+        ({"k": "patternmaker", "pattern": "ABC", "items": "colors"}, {"k": "actionpattern", "pattern": "ABC", "actions": ["clap", "stamp", "tap"], "repeats": 2}),
+        ({"k": "patternmaker", "pattern": "AB", "items": "shapes", "repeats": 5, "blanks": 0}, {"k": "numbertrack", "from": 1, "to": 10}),
+        ({"k": "shapes3d", "shapes": ["cylinder", "square pyramid"]}, {"k": "patternmaker", "pattern": "ABB", "items": "shapes"}),
+    ],
+    "exit": [
+        ({"k": "patternmaker", "pattern": "ABC", "items": "shapes"}, {"k": "actionpattern", "pattern": "ABC", "actions": ["clap", "stamp", "tap"], "repeats": 2}),
+        ({"k": "patternmaker", "pattern": "ABC", "items": "shapes", "repeats": 3, "blanks": 1}, {"k": "numbertrack", "from": 1, "to": 10}),
+    ],
+})

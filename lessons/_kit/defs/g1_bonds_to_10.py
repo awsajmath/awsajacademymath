@@ -32,7 +32,7 @@ def tfl(text):
 
 WARM4 = [
     calc("6 + 3 =", "9", "Addition", "fluency"),
-    Wm(wq("Write the fraction that is shaded.", rect_parts([1, 1], shaded=(0,), w=200, h=90), "{B}"), "1/2", "Write the fraction that is shaded.", "Fractions", "last week"),
+    Wm(wq("Write the fraction that is shaded.", rect_parts([1, 1], shaded=(0,), w=200, h=90), "{B}"), "1 half", "Write the fraction that is shaded.", "Fractions", "last week"),
     Wm(big("4 tens and 3 ones = {B}"), "43", "4 tens and 3 ones = ___", "Place value", "last month"),
     Wm(wq("Write the number the arrow is on.", nl100(70), "{B}"), "70", "Write the number the arrow is on.", "Number line", "last term"),
 ]
@@ -302,3 +302,82 @@ L["warm4_guides"] = [
                      say="“7 jumps of 10 is 70.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 70, "show": "?"}]}, {"k": "bundles", "tens": 7, "ones": 0}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 9, "+3"]]}, {"k": "partwhole", "whole": "?", "parts": [6, 3], "answer": 9}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "bundles", "tens": 4, "ones": 3}, {"k": "pvchart", "cols": ["T", "O"], "digits": 43}, {"k": "base10", "a": 43, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 70, "show": "?"}]}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "base10", "a": 70, "op": "show", "cols": ["T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "tenframe", "count": 3}, {"k": "partwhole", "whole": 5, "parts": [3, "?"]}, {"k": "partmat", "whole": 5, "parts": [3, 2], "start": "whole", "hide": "part"}],
+        [{"k": "tenframe", "count": 6}, {"k": "rekenrek", "beads": 20, "show": 6}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[4, 6, "+2"]]}],
+        [{"k": "tenframe", "count": 12, "frames": 2}, {"k": "rekenrek", "beads": 20, "show": 12}, {"k": "counters", "n": 12, "rows": 5}],
+    ],
+    "ido": [
+        [{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [7, 3]}, {"k": "partmat", "whole": 10, "parts": [7, 3], "start": "whole"}],
+        [{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": "?", "parts": [10, 0], "answer": 10}, {"k": "partmat", "whole": 10, "parts": [10, 0], "start": "parts"}],
+    ],
+    "wedo": [
+        [{"k": "tenframe", "count": 8}, {"k": "partwhole", "whole": 10, "parts": [5, 5]}, {"k": "partmat", "whole": 10, "parts": [5, 5], "start": "whole"}],
+        [{"k": "tenframe", "count": 1}, {"k": "partwhole", "whole": 10, "parts": [1, 9]}, {"k": "partmat", "whole": 1, "parts": [1, 0], "start": "parts"}],
+        [{"k": "tenframe", "count": 8}, {"k": "partwhole", "whole": 10, "parts": [2, 8]}, {"k": "partmat", "whole": 10, "parts": [2, 8], "start": "whole"}],
+        [{"k": "tenframe", "count": 10}, {"k": "rekenrek", "beads": 20, "show": 10}, {"k": "column", "op": "+", "a": 6, "b": 4, "mode": "manual"}],
+    ],
+    "youdo": [
+        [{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [6, 4]}, {"k": "partmat", "whole": 10, "parts": [6, 4], "start": "whole"}],
+        [{"k": "tenframe", "count": 9}, {"k": "partwhole", "whole": 10, "parts": [9, 1]}, {"k": "partmat", "whole": 10, "parts": [9, 1], "start": "whole"}],
+        [{"k": "tenframe", "count": 5}, {"k": "partwhole", "whole": 10, "parts": [3, 7]}, {"k": "partmat", "whole": 10, "parts": [3, 7], "start": "whole"}],
+        [{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [2, 8]}, {"k": "partmat", "whole": 10, "parts": [2, 8], "start": "whole"}],
+        [{"k": "tenframe", "count": 10}, {"k": "rekenrek", "beads": 20, "show": 10}, {"k": "counters", "n": 10, "rows": 5}],
+        [{"k": "tenframe", "count": 10}, {"k": "rekenrek", "beads": 20, "show": 10}, {"k": "counters", "n": 10, "rows": 5}],
+        [{"k": "numberline", "from": 0, "to": 14, "jumps": [[14, 10, "−4"], [10, 6, "−4"]]}, {"k": "column", "op": "+", "a": 6, "b": 2, "mode": "manual"}, {"k": "numbertrack", "from": 0, "to": 14}],
+        [{"k": "tenframe", "count": 3}, {"k": "partwhole", "whole": 10, "parts": [7, 3]}, {"k": "partmat", "whole": 10, "parts": [7, 3], "start": "whole"}],
+    ],
+    "exit": [
+        [{"k": "tenframe", "count": 3}, {"k": "partwhole", "whole": 10, "parts": [3, 7]}, {"k": "partmat", "whole": 10, "parts": [3, 7], "start": "whole"}],
+        [{"k": "tenframe", "count": 10}, {"k": "rekenrek", "beads": 20, "show": 10}, {"k": "column", "op": "+", "a": 2, "b": 8, "mode": "manual"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 9, "+3"]]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "base10", "a": 43, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 3}),
+        ({"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [{"at": 70, "show": "?"}]}, {"k": "bundles", "tens": 7, "ones": 0}),
+    ],
+    "prereq": [
+        ({"k": "counters", "n": 3, "rows": 5}, {"k": "dotcards", "n": 3, "layout": "frame"}),
+        ({"k": "tenframe", "count": 6}, {"k": "dotcards", "n": 6, "layout": "frame"}),
+        ({"k": "tenframe", "count": 12, "frames": 2}, {"k": "counters", "n": 12, "rows": 5}),
+    ],
+    "ido": [
+        ({"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 10, "parts": [7, 3]}),
+        ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 10, "count2": 0}),
+    ],
+    "wedo": [
+        ({"k": "tenframe", "count": 8}, {"k": "partwhole", "whole": 10, "parts": [5, 5]}),
+        ({"k": "tenframe", "count": 1}, {"k": "partwhole", "whole": 10, "parts": [1, 9]}),
+        ({"k": "tenframe", "count": 8}, {"k": "partwhole", "whole": 10, "parts": [8, 2]}),
+        ({"k": "tenframe", "count": 10}, {"k": "column", "op": "+", "a": 6, "b": 4, "mode": "manual"}),
+    ],
+    "youdo": [
+        ({"k": "tenframe", "count": 6}, {"k": "partwhole", "whole": 10, "parts": [6, 4]}),
+        ({"k": "tenframe", "count": 9}, {"k": "partwhole", "whole": 10, "parts": [9, 1]}),
+        ({"k": "tenframe", "count": 5}, {"k": "partwhole", "whole": 10, "parts": [3, 7]}),
+        ({"k": "tenframe", "count": 2}, {"k": "partwhole", "whole": 10, "parts": [2, 8]}),
+        ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 9}),
+        ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 9}),
+        ({"k": "column", "op": "+", "a": 6, "b": 2, "mode": "manual"}, {"k": "numberline", "from": 0, "to": 14, "jumps": [[14, 10, "−4"], [10, 6, "−4"]]}),
+        ({"k": "tenframe", "count": 3}, {"k": "partwhole", "whole": 10, "parts": [3, 7]}),
+    ],
+    "exit": [
+        ({"k": "tenframe", "count": 3}, {"k": "partwhole", "whole": 10, "parts": [3, 7]}),
+        ({"k": "tenframe", "count": 10}, {"k": "column", "op": "+", "a": 2, "b": 8, "mode": "manual"}),
+    ],
+})

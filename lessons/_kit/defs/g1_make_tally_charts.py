@@ -314,3 +314,84 @@ finish(L)
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "numberline", "from": 0, "to": 12, "step": 2, "labels": "all", "jumps": [[6, 8, "+2"], [8, 10, "+2"]]}, {"k": "hundred", "multiples": 2, "window": [1, 20]}, {"k": "numbertrack", "from": 0, "to": 12}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "pvchart", "cols": ["T", "O"], "digits": 47}, {"k": "bundles", "tens": 4, "ones": 7}, {"k": "base10", "a": 47, "op": "show", "cols": ["T", "O"]}],
+        [{"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}, {"k": "base10", "a": 30, "b": 20, "op": "+", "cols": ["T", "O"], "answer": 50}],
+    ],
+    "prereq": [
+        [{"k": "numbertrack", "from": 0, "to": 30}, {"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}],
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 2}, {"k": "partwhole", "whole": 12, "parts": [10, 2]}, {"k": "rekenrek", "beads": 20, "show": 12}],
+        [{"k": "objects", "items": [{"kind": "ball", "n": 4}]}, {"k": "objects", "items": [{"kind": "ball", "n": 4}, {"kind": "cube", "n": 3}]}],
+    ],
+    "ido": [
+        [{"k": "tally", "n": 8, "hide": True}, {"k": "counters", "n": 8}, {"k": "numbertrack", "from": 0, "to": 30}],
+        [{"k": "tally", "n": 12, "hide": True}, {"k": "counters", "n": 12}, {"k": "tenframe", "count": 12, "frames": 2}],
+        [{"k": "tally", "cats": ["square", "triangle", "circle"], "counts": [0, 0, 0]}, {"k": "pictogram", "cats": ["square", "triangle", "circle"], "vals": [0, 0, 0], "key": 1}, {"k": "objects", "items": [{"kind": "cube", "n": 5}, {"kind": "ball", "n": 3}]}],
+    ],
+    "wedo": [
+        [{"k": "tally", "n": 17, "hide": True}, {"k": "counters", "n": 17}, {"k": "numbertrack", "from": 0, "to": 30}],
+        [{"k": "tally", "n": 6, "hide": True}, {"k": "counters", "n": 6}, {"k": "tenframe", "count": 6}],
+        [{"k": "tally", "cats": ["square", "triangle", "circle"], "counts": [0, 0, 0]}, {"k": "pictogram", "cats": ["square", "triangle", "circle"], "vals": [0, 0, 0], "key": 1}, {"k": "objects", "items": [{"kind": "cube", "n": 6}, {"kind": "ball", "n": 4}]}],
+        [{"k": "tally", "cats": ["square", "triangle", "circle"], "counts": [6, 8, 4]}, {"k": "pictogram", "cats": ["square", "triangle", "circle"], "vals": [6, 8, 4], "key": 1}, {"k": "cube", "towers": [8, 6]}],
+    ],
+    "youdo": [
+        [{"k": "tally", "n": 9, "hide": True}, {"k": "counters", "n": 9}, {"k": "tenframe", "count": 9}],
+        [{"k": "tally", "n": 7, "hide": True}, {"k": "counters", "n": 7}, {"k": "tenframe", "count": 7}],
+        [{"k": "tally", "n": 13, "hide": True}, {"k": "counters", "n": 13}, {"k": "tenframe", "count": 13, "frames": 2}],
+        [{"k": "tally", "cats": ["apple", "banana", "pear"], "counts": [11, 0, 6], "hide": True}, {"k": "pictogram", "cats": ["apple", "banana", "pear"], "vals": [11, 0, 6], "key": 1}, {"k": "counters", "n": 11}],
+        [{"k": "tally", "cats": ["apple", "banana", "pear"], "counts": [11, 0, 6], "hide": True}, {"k": "datatable", "cols": ["Total"], "rows": ["square", "triangle", "circle"], "data": [[6], [8], [4]], "corner": "Shape"}, {"k": "cube", "towers": [6, 8, 4]}],
+        [{"k": "tally", "cats": ["square", "triangle", "circle"], "counts": [6, 8, 4]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "squares", "value": 6}, {"label": "circles", "value": 4}], "diff": "?", "answer": 2}, {"k": "pictogram", "cats": ["square", "triangle", "circle"], "vals": [6, 8, 4], "key": 1}],
+        [{"k": "tally", "cats": ["star", "circle"], "counts": [0, 0]}, {"k": "pictogram", "cats": ["star", "circle"], "vals": [0, 0], "key": 1}, {"k": "counters", "n": 9}],
+        [{"k": "tally", "n": 6, "hide": True}, {"k": "counters", "n": 6}, {"k": "tenframe", "count": 6}],
+    ],
+    "exit": [
+        [{"k": "tally", "n": 14, "hide": True}, {"k": "counters", "n": 14}, {"k": "tenframe", "count": 14, "frames": 2}],
+        [{"k": "tally", "n": 11, "hide": True}, {"k": "counters", "n": 11}, {"k": "tenframe", "count": 11, "frames": 2}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "hundred", "multiples": 2, "window": [1, 20]}, {"k": "numberline", "from": 0, "to": 12, "step": 2, "labels": "all", "jumps": [[6, 8, "+2"], [8, 10, "+2"]]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "base10", "a": 47, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 4, "ones": 7}),
+        ({"k": "numberline", "from": 0, "to": 60, "step": 10, "labels": "all", "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}, {"k": "numberline", "from": 30, "to": 50, "step": 10, "labels": "all", "jumps": [[30, 50, "+20"]]}),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}, {"k": "numberline", "from": 0, "to": 30}),
+        ({"k": "tenframe", "count": 10, "count2": 2}, {"k": "tenframe", "count": 10, "frames": 2, "count2": 2}),
+        ({"k": "objects", "items": [{"kind": "ball", "n": 4}, {"kind": "cube", "n": 3}]}, {"k": "objects", "items": [{"kind": "ball", "n": 4}]}),
+    ],
+    "ido": [
+        ({"k": "tally", "n": 8, "hide": True}, {"k": "counters", "n": 8}),
+        ({"k": "tally", "n": 12, "hide": True}, {"k": "counters", "n": 12}),
+        ({"k": "tally", "cats": ["square", "triangle", "circle"], "counts": [5, 7, 3], "hide": True}, {"k": "objects", "items": [{"kind": "cube", "n": 5}, {"kind": "star", "n": 7}, {"kind": "ball", "n": 3}]}),
+    ],
+    "wedo": [
+        ({"k": "tally", "n": 17, "hide": True}, {"k": "counters", "n": 17}),
+        ({"k": "tally", "n": 6, "hide": True}, {"k": "counters", "n": 6}),
+        ({"k": "tally", "cats": ["square", "triangle", "circle"], "counts": [6, 8, 4], "hide": True}, {"k": "objects", "items": [{"kind": "cube", "n": 6}, {"kind": "star", "n": 8}, {"kind": "ball", "n": 4}]}),
+        ({"k": "cube", "towers": [8, 6]}, {"k": "tally", "cats": ["square", "triangle", "circle"], "counts": [6, 8, 4]}),
+    ],
+    "youdo": [
+        ({"k": "tally", "n": 9, "hide": True}, {"k": "counters", "n": 9}),
+        ({"k": "tally", "n": 7, "hide": True}, {"k": "counters", "n": 7}),
+        ({"k": "tally", "n": 13, "hide": True}, {"k": "counters", "n": 13}),
+        ({"k": "tally", "cats": ["apple", "banana", "pear"], "counts": [11, 8, 6], "hide": True}, {"k": "tally", "cats": ["apple", "banana", "pear"], "counts": [11, 0, 6], "hide": True}),
+        ({"k": "cube", "towers": [6, 8, 4]}, {"k": "partwhole", "whole": "?", "parts": [6, 8, 4]}),
+        ({"k": "cube", "towers": [6, 4]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "squares", "value": 6}, {"label": "circles", "value": 4}], "diff": "?", "answer": 2}),
+        ({"k": "tally", "cats": ["star", "circle"], "counts": [9, 5], "hide": True}, {"k": "objects", "items": [{"kind": "star", "n": 9}, {"kind": "ball", "n": 5}]}),
+        ({"k": "tally", "n": 6, "hide": True}, {"k": "counters", "n": 6}),
+    ],
+    "exit": [
+        ({"k": "tally", "n": 14, "hide": True}, {"k": "counters", "n": 14}),
+        ({"k": "tally", "n": 11, "hide": True}, {"k": "counters", "n": 11}),
+    ],
+})
