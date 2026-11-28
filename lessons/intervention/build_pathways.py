@@ -58,6 +58,7 @@ def build():
     sl = {l['slug']: l for l in S.site_lessons()}
     ix = {l['path'].strip('/').split('/')[-1] for l in json.load(open(os.path.join(ROOT, 'lessons', 'index.json')))['lessons']}
     ct = S.calendar_tracks()
+    pw = S.power_steps()      # critical path (Tim, 28 Nov): the power standards highlighted on the pacing guide
     pos = {x['step']: i for i, x in enumerate(pre)}          # prereq.json order = unit (calendar) then WRM order
     by = {}
     for x in pre:
@@ -68,11 +69,14 @@ def build():
         u = U.get(x['unit']) if x['unit'] else None
         by.setdefault((slug_of[x['strand']], x['grade']), []).append(dict(
             step=x['step'], kind='core' if 'essential' in tracks else 'optional', title=x['title'],
+            critical=S.norm(l['title'] if l else x['title']) in pw.get(x['grade'], set()),
             ccss=', '.join(x['ccss']), unit=x['unit'], unit_name=u['name'] if u else None, pacings=tracks,
             requires=x['requires'], chain=x['chain'], built=x['step'] in ix, lessons=[l['id']] if l else []))
     rungs = {}
     for k, st in by.items():   # prereq.json order is unit (calendar) then WRM step, so each step follows the steps it requires
-        st.sort(key=lambda s: (s['kind'] != 'core', pos[s['step']]))
+        st.sort(key=lambda s: pos[s['step']])     # prerequisite order: the critical path and the full chain read the same way
+        if not any(x['critical'] for x in st):   # no power standards marked for this grade (PK4): its Essential pacing steps
+            for x in st: x['critical'] = x['kind'] == 'core'; x['critical_from'] = 'essential'
         for i, s in enumerate(st):
             s['level'] = i + 1
         rungs[k] = st
@@ -92,7 +96,7 @@ def main():
                  'placed by their unit). Core steps first (on the grade\'s Essential pacing), then optional steps (Standard or Priority '
                  'pacing only, or on no pacing); within each, prerequisite order from strands/prereq.json. Lesson ids are from '
                  'lessons/index.json. Built by lessons/intervention/build_pathways.py: do not hand-edit.',
-        'schema': '{draft, about, grades, strands: [{id, name, icon, about, rungs: [{grade, name, steps: [{level, step, kind: core|optional, '
+        'schema': '{draft, about, grades, strands: [{id, name, icon, about, rungs: [{grade, name, steps: [{level, step, kind: core|optional, critical (power standard), '
                   'title, ccss, unit, unit_name, pacings, requires, chain, built, lessons: [lesson id]}]}]}]}',
         'grades': GNAME,
         'strands': out,

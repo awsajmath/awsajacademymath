@@ -116,6 +116,20 @@ def calendar_tracks():
     return out
 
 
+def power_steps():
+    """{grade: set(norm title)}: the grade's own steps marked as power standards on the pacing guide (the yellow highlight, st.p)."""
+    P = site_data()['PACING']
+    out = {}
+    for g, G in P['grades'].items():
+        gg = GID.get(g, g)
+        for w in G['weeks']:
+            for tr in TRACKS:
+                for st in track(w, tr).get('st', []):
+                    if st.get('f') in ('exam', 'map') or (st.get('g') and st.get('g') != gg) or not st.get('p'): continue
+                    out.setdefault(gg, set()).add(norm(st.get('n')))
+    return out
+
+
 def site_lessons():
     """Published, non-enrichment lessons: [{slug, id, title, grade, ccss[], wrm, block}] in lessons.py order."""
     sys.path.insert(0, KIT)

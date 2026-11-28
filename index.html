@@ -549,17 +549,23 @@ function MaIntervention() {
         style: { minHeight: 104, borderRadius: 16, cursor: "pointer", fontFamily: "inherit", textAlign: "left", padding: "12px 14px", display: "flex", flexDirection: "column", gap: 6,
           border: x.id === sid ? "3px solid var(--ink)" : "1px solid var(--line-2)", background: x.id === sid ? "var(--bg)" : "var(--paper)", color: "var(--ink)" } },
         React.createElement(MaIc, { n: x.icon, s: 26 }), React.createElement("b", { style: { fontSize: 17, lineHeight: 1.2 } }, x.name),
-        React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, x.rungs.length, " grades · ", nSteps(x), " steps")))),
+        React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, x.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical).length, 0), " critical · ", nSteps(x), " in the full chain")))),
     s ? React.createElement(MaStrand, { s, by: d.by, draft: d.pw.draft })
       : React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)", margin: "12px 0 0" } }, "Choose a strand to see its ladder: one rung per grade, PK4 to Grade 5, with the lessons for each step."));
 }
 function MaStrand({ s, by, draft }) {
-  return React.createElement("div", { id: "maStrand", "data-strand-view": s.id, style: { marginTop: 18 } },
+  // Critical path (the power standards on the pacing guide, Tim 28 Nov) or the full chain; remembered on this device
+  const [full, setFull] = React.useState(() => { try { return localStorage.getItem("awsajPathway:view") === "full"; } catch (e) { return false; } });
+  const pick = f => { setFull(f); try { localStorage.setItem("awsajPathway:view", f ? "full" : "crit"); } catch (e) { } };
+  const nC = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical).length, 0), nA = s.rungs.reduce((a, r) => a + r.steps.length, 0);
+  const vb = (f, t, sub) => React.createElement("button", { type: "button", "data-view": f ? "full" : "crit", "aria-pressed": full === f, onClick: () => pick(f), style: { font: "inherit", border: 0, borderLeft: f ? "2px solid var(--ink)" : 0, background: full === f ? "var(--ink)" : "var(--paper)", color: full === f ? "var(--paper)" : "var(--ink)", padding: "8px 16px", minHeight: 56, textAlign: "left", cursor: "pointer", display: "flex", flexDirection: "column", gap: 2 } }, React.createElement("b", { style: { fontSize: 16 } }, t), React.createElement("span", { style: { fontSize: 13, opacity: .85 } }, sub));
+  return React.createElement("div", { id: "maStrand", "data-strand-view": s.id, "data-view": full ? "full" : "crit", style: { marginTop: 18 } },
     React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", margin: "0 0 4px" } },
       React.createElement("h3", { style: { fontSize: 22, margin: 0, display: "flex", alignItems: "center", gap: 10 } }, React.createElement(MaIc, { n: s.icon, s: 24 }), s.name),
       React.createElement("span", { style: { fontSize: 15, color: "var(--ink-2)", marginRight: "auto" } }, "PK4 to Grade 5, low to high"),
       React.createElement("a", { href: "lessons/intervention/" + s.id + "/", "data-act": "strandpage", style: Object.assign({}, MA_B, { fontSize: 15 }) }, "Open this ladder as a page")),
     s.about && React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)", margin: "0 0 6px" } }, s.about),
+    React.createElement("div", { role: "group", "aria-label": "Which steps", style: { display: "inline-flex", border: "2px solid var(--ink)", borderRadius: 14, overflow: "hidden", margin: "4px 0 12px" } }, vb(false, "Critical path", nC + " power standard steps"), vb(true, "Full chain", "all " + nA + " steps")),
     draft && React.createElement("p", { id: "maDraft", style: { fontSize: 14, color: "var(--ink-2)", margin: "0 0 10px" } }, React.createElement("b", null, "Draft:"), " chains being built. The steps will be ordered into prerequisite chains in a later phase."),
     React.createElement("ol", { style: { listStyle: "none", margin: 0, padding: 0, display: "grid", gap: 10 } },
       s.rungs.map(r => { const g = GRADE_BY_ID[r.grade];
@@ -567,13 +573,13 @@ function MaStrand({ s, by, draft }) {
           React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 12, marginBottom: 4 } },
             React.createElement("span", { style: { minWidth: 46, height: 46, borderRadius: 12, display: "grid", placeItems: "center", padding: "0 6px", background: g ? g.color : "var(--bg)", color: g ? g.tone : "var(--ink)", fontWeight: 800, fontSize: 18 } }, g ? maShort(g) : r.grade),
             React.createElement("b", { style: { fontSize: 18 } }, r.name),
-            React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, r.steps.filter(x => x.kind === "core").length, " core · ", r.steps.filter(x => x.kind === "optional").length, " optional")),
+            React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, r.steps.filter(x => x.critical).length, " critical · ", r.steps.length, " in the full chain")),
           React.createElement("ol", { style: { listStyle: "none", margin: 0, padding: 0 } },
-            r.steps.map(st => React.createElement("li", { key: st.level, "data-step": st.level, "data-kind": st.kind, style: { borderTop: "1px solid var(--line)", padding: "8px 0" } },
+            r.steps.filter(st => full || st.critical).map(st => React.createElement("li", { key: st.level, "data-step": st.level, "data-kind": st.kind, "data-critical": st.critical ? 1 : 0, style: { borderTop: "1px solid var(--line)", padding: "8px 0" } },
               React.createElement("div", { style: { display: "flex", gap: 10, alignItems: "baseline", flexWrap: "wrap", marginBottom: 6 } },
                 React.createElement("span", { className: "mono", style: { fontSize: 13, color: "var(--ink-2)" } }, st.ccss),
-                st.kind === "optional" && React.createElement("span", { style: { fontSize: 13, fontWeight: 700, border: "1px solid var(--line-2)", borderRadius: 8, padding: "1px 8px", color: "var(--ink-2)" } }, "Optional"),
-                React.createElement("span", { style: { fontSize: 15.5, lineHeight: 1.35, color: st.kind === "optional" ? "var(--ink-2)" : "var(--ink)" } }, st.title)),
+                st.critical && React.createElement("span", { title: st.critical_from ? "Essential pacing step (no power standards are marked for this grade)" : "Power standard on the pacing guide", style: { fontSize: 13, fontWeight: 700, background: "#F6C96A", color: "#1A1614", borderRadius: 999, padding: "1px 10px" } }, "Critical"),
+                React.createElement("span", { style: { fontSize: 15.5, lineHeight: 1.35, color: "var(--ink)" } }, st.title)),
               React.createElement("div", { style: { display: "flex", gap: 8, flexWrap: "wrap" } },
                 st.lessons.map(id => { const l = by[id];
                   return l ? React.createElement("a", { key: id, href: l.path + "#slides", target: "_blank", rel: "noreferrer", "data-lesson": id, title: "Open the lesson: " + l.title, style: Object.assign({}, MA_B, { fontSize: 15, minHeight: 50, padding: "0 12px", whiteSpace: "normal", textAlign: "left" }) }, React.createElement(MaIc, { n: "play", s: 16 }), l.title)
