@@ -60,7 +60,10 @@ async function send(p, rec, tag, note) {
   await p.fill('#fbText', note || 'fb2 test note (mock tracker)');
   await p.click('#fbSend');
   for (let i = 0; i < 40 && rec.posts.length === n; i++) await p.waitForTimeout(50);
-  return rec.posts[rec.posts.length - 1];
+  const it = rec.posts[rec.posts.length - 1];
+  // tool values travel as JSON text (the tracker refuses student-like field names inside objects)
+  if (it) ['toolCfg', 'toolState'].forEach(k => { if (typeof it[k] === 'string') { try { it[k] = JSON.parse(it[k]); } catch (e) { } } });
+  return it;
 }
 // the fields every note carries
 function common(it, L, tag, msg) {
@@ -140,8 +143,6 @@ function common(it, L, tag, msg) {
     let d = await dlg(p);
     ok(d.open && d.scope === 'tool', `${slug}: piece 💬 opens tool feedback ${JSON.stringify(d)}`);
     let it = await send(p, rec, 'Wrong numbers');
-    // tool values travel as JSON text (the tracker refuses student-like field names inside objects)
-    if (it) ['toolCfg', 'toolState'].forEach(k => { if (typeof it[k] === 'string') { try { it[k] = JSON.parse(it[k]); } catch (e) { } } });
     common(it, L, 'Wrong numbers', `${slug} pieces`);
     ok(it && it.type === 'tool' && it.tool === 'counters' && it.toolCfg && it.toolCfg.n === 6 && it.toolState && it.toolState.pieces === 6 && it.toolState.red === 6,
       `${slug}: pieces payload ${it && JSON.stringify([it.tool, it.toolCfg, it.toolState])}`);
