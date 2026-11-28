@@ -50,7 +50,7 @@ NUMWORDS = re.compile(r'\b(two|three|four|five|six|seven|eight|nine|ten|eleven|t
 POS_WORDS = re.compile(r'\b(left|right|middle|first|second|third|top|bottom|[a-d]\))|^\s*[A-Da-d]\b', re.I)
 TIME_WORDS = re.compile(r"o['’]clock|half past|quarter (?:past|to)", re.I)
 # a number token in a string: digits with optional thousands commas and decimals, not inside a word ("3D", "x2", "10s")
-TOK = re.compile(r'(?<![\w#.,\-−])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?![\w²³]|,\d{3})')
+TOK = re.compile(r'(?<![\w#.,])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?![\w²³]|,\d{3})')
 
 
 def F(x, d=1): return Fraction(int(x) if isinstance(x, str) else x, d)
@@ -703,6 +703,7 @@ class Plan:
             if self.gn <= 0 and n > self.vmax: return False        # PK and K: never past the problem's own biggest number
             if v <= 10 and n > 10: return False
             if self.gn <= 1 and v <= 20 and n > 20: return False
+            if self.gn == 1 and v <= 120 and n > 120: return False       # Grade 1 counts to 120 (1.NBT.A.1)
         smalls = [v for v in self.order if 1 < v < 10 and v.denominator == 1]
         bigs = [v for v in self.order if v >= 10 and v.denominator == 1]
         for y in smalls:
