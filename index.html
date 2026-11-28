@@ -612,6 +612,40 @@ function MaIvPanel({ grade, b }) {
     }));
 }
 
+// ---------- Group planner (HANDOFF_STREAMS 4.4): a group is ONLY its level taught (PK to G5), its stream and who teaches it.
+// No student names, no text fields. 1 group (whole class) to 4 groups; three groups is one option, not a requirement.
+const MA_LEVELS = ["PK", "K", "G1", "G2", "G3", "G4", "G5"];
+const MA_FLOW = { 1: "5 min launch · 36 min whole class · 4 min exit", 2: "5 min launch · 2 rotations of 18 min · 4 min exit", 3: "5 min launch · 3 rotations of 12 min · 4 min exit", 4: "5 min launch · 4 rotations of 9 min · 4 min exit" };
+function maPlanLines(groups) {
+  let gl = 0, iv = 0; const nGL = groups.filter(g => g.stream === "grade").length;
+  return groups.map(g => { const who = g.by === "ia" ? "Instructional assistant" : "Teacher";
+    if (g.stream === "grade") { gl++; return (nGL > 1 ? "Grade level group " + gl : "Grade level stream") + ": " + g.level + ", " + who; }
+    return "Intervention group " + "ABCD"[iv++] + ": " + g.level + ", " + who; });
+}
+function MaGroupPlanner({ grade }) {
+  const key = "awsaj_groups_" + grade, def = n => Array.from({ length: n }, (_, i) => ({ stream: i ? "intervention" : "grade", level: grade, by: i === 1 ? "ia" : "teacher" }));
+  const [groups, setGroups] = React.useState(() => { try { const v = JSON.parse(maGet(key, "null")); if (Array.isArray(v) && v.length >= 1 && v.length <= 4) return v.map(g => ({ stream: g.stream === "intervention" ? "intervention" : "grade", level: MA_LEVELS.includes(g.level) ? g.level : grade, by: g.by === "ia" ? "ia" : "teacher" })); } catch (e) { } return def(1); });
+  const [copied, setCopied] = React.useState(false);
+  const save = v => { setGroups(v); maSet(key, JSON.stringify(v)); setCopied(false); };
+  const setN = n => save(groups.length >= n ? groups.slice(0, n) : groups.concat(def(n).slice(groups.length)));
+  const upd = (i, k, v) => save(groups.map((g, j) => (j === i ? Object.assign({}, g, { [k]: v }) : g)));
+  const lines = maPlanLines(groups);
+  const seg = (on, label, onClick, attrs) => React.createElement("button", Object.assign({ key: label, onClick, "aria-pressed": on, style: Object.assign({}, MA_B, { minHeight: 44, fontSize: 15, padding: "0 12px", background: on ? "var(--ink)" : "var(--paper)", color: on ? "#FBF7EF" : "var(--ink)" }) }, attrs), label);
+  const sel = { minHeight: 44, fontSize: 15, borderRadius: 10, border: "1px solid var(--line-2)", background: "var(--paper)", color: "var(--ink)", padding: "0 8px", fontFamily: "inherit" };
+  return React.createElement("details", { id: "maPlanner", style: { border: "1px solid var(--line)", borderRadius: 14, background: "var(--paper)", padding: "10px 14px", marginTop: 10 } },
+    React.createElement("summary", { style: { cursor: "pointer", fontSize: 19, fontWeight: 700, minHeight: 44, display: "flex", alignItems: "center", gap: 8 } }, React.createElement(MaIc, { n: "info", s: 20 }), "Group planner"),
+    React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)", margin: "2px 0 8px" } }, "Plan by level, stream and who teaches. Whole class is fine: three groups is one option, not a requirement."),
+    React.createElement("div", { style: { display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap", marginBottom: 8 } }, React.createElement("b", { style: { fontSize: 15 } }, "Groups:"),
+      [1, 2, 3, 4].map(n => seg(groups.length === n, n === 1 ? "Whole class" : String(n), () => setN(n), { "data-ngroups": n }))),
+    React.createElement("ol", { style: { listStyle: "none", margin: 0, padding: 0, display: "grid", gap: 6 } }, groups.map((g, i) => React.createElement("li", { key: i, "data-group": i, style: { display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" } },
+      React.createElement("select", { "aria-label": "Stream", "data-f": "stream", value: g.stream, onChange: e => upd(i, "stream", e.target.value), style: sel }, React.createElement("option", { value: "grade" }, "Grade level stream"), React.createElement("option", { value: "intervention" }, "Intervention stream")),
+      React.createElement("select", { "aria-label": "Level taught", "data-f": "level", value: g.level, onChange: e => upd(i, "level", e.target.value), style: sel }, MA_LEVELS.map(l => React.createElement("option", { key: l, value: l }, l))),
+      React.createElement("select", { "aria-label": "Taught by", "data-f": "by", value: g.by, onChange: e => upd(i, "by", e.target.value), style: sel }, React.createElement("option", { value: "teacher" }, "Teacher"), React.createElement("option", { value: "ia" }, "Instructional assistant"))))),
+    React.createElement("pre", { id: "maPlanLines", style: { fontFamily: "inherit", fontSize: 16, background: "var(--bg)", borderRadius: 10, padding: "8px 12px", margin: "10px 0 6px", whiteSpace: "pre-wrap" } }, lines.join("\n")),
+    React.createElement("p", { id: "maPlanFlow", style: { fontSize: 15, margin: "0 0 8px" } }, React.createElement("b", null, "Lesson flow (45 min): "), MA_FLOW[groups.length]),
+    React.createElement("button", { "data-act": "copyplan", onClick: () => { try { navigator.clipboard.writeText(lines.join("\n")); } catch (e) { } setCopied(true); }, style: Object.assign({}, MA_B, { minHeight: 44, fontSize: 15 }) }, copied ? "Copied" : "Copy the lines"));
+}
+
 // ---------- a grade: units and their lessons side by side
 function maStepsOf(pg, b) {
   const wn = x => parseInt(String(x).slice(1), 10), u = pg.units[b], out = [];
@@ -652,7 +686,8 @@ function MaGradeLessons({ grade }) {
             cl.sheet && React.createElement("a", { href: cl.sheet, target: "_blank", rel: "noreferrer", title: "The student sheet (PDF)", style: MA_B }, React.createElement(MaIc, { n: "sheet", s: 18 }), "Sheet"),
             React.createElement("a", { href: cl.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": cl.path, title: "Open the lesson", style: MA_PRI }, React.createElement(MaIc, { n: "play", s: 18 }), "Open"))
             : React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, "Not built yet")); }),
-      React.createElement(MaIvPanel, { key: grade.id + sel, grade: grade.id, b: sel })));
+      React.createElement(MaIvPanel, { key: grade.id + sel, grade: grade.id, b: sel }),
+      React.createElement(MaGroupPlanner, { key: "gp" + grade.id, grade: grade.id })));
 }
 
 // ---------- My Teaching: "My settings" (the rare actions in one place)
