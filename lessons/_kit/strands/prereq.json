@@ -185,10 +185,10 @@
     "K.CC.C.6"
    ],
    "requires": [
-    "pk-create-sorting-rules"
+    "pk-match-objects"
    ],
    "requires_kind": {
-    "pk-create-sorting-rules": "wrm-order"
+    "pk-match-objects": "review-d15"
    },
    "chain": []
   },
@@ -586,10 +586,10 @@
     "K.OA.A.2"
    ],
    "requires": [
-    "pk-double-to-8-make-a-double"
+    "pk-composition-of-6-7-and-8"
    ],
    "requires_kind": {
-    "pk-double-to-8-make-a-double": "wrm-order"
+    "pk-composition-of-6-7-and-8": "review-d15"
    },
    "chain": []
   },
@@ -958,12 +958,8 @@
    "ccss": [
     "K.G.A.1"
    ],
-   "requires": [
-    "pk-shapes-in-the-environment"
-   ],
-   "requires_kind": {
-    "pk-shapes-in-the-environment": "wrm-order"
-   },
+   "requires": [],
+   "requires_kind": {},
    "chain": []
   },
   {
@@ -1003,12 +999,8 @@
    "strand": "Geometry",
    "grade": "PK",
    "ccss": [],
-   "requires": [
-    "pk-combine-shapes-with-4-sides"
-   ],
-   "requires_kind": {
-    "pk-combine-shapes-with-4-sides": "wrm-order"
-   },
+   "requires": [],
+   "requires_kind": {},
    "chain": []
   },
   {
@@ -1086,10 +1078,10 @@
    "grade": "PK",
    "ccss": [],
    "requires": [
-    "pk-use-3-d-shapes-for-tasks"
+    "pk-copy-and-continue-simple-patterns"
    ],
    "requires_kind": {
-    "pk-use-3-d-shapes-for-tasks": "wrm-order"
+    "pk-copy-and-continue-simple-patterns": "review-d15"
    },
    "chain": []
   },
@@ -1323,10 +1315,10 @@
     "K.G.A.1"
    ],
    "requires": [
-    "pk-replicate-and-build-scenes-and-constructions"
+    "pk-describe-position"
    ],
    "requires_kind": {
-    "pk-replicate-and-build-scenes-and-constructions": "wrm-order"
+    "pk-describe-position": "review-d15"
    },
    "chain": []
   },
@@ -1497,10 +1489,10 @@
     "K.MD.A.2"
    ],
    "requires": [
-    "pk-compare-capacity"
+    "pk-compare-mass"
    ],
    "requires_kind": {
-    "pk-compare-capacity": "wrm-order"
+    "pk-compare-mass": "review-d15"
    },
    "chain": []
   },
@@ -1578,10 +1570,10 @@
     "K.MD.A.1"
    ],
    "requires": [
-    "pk-find-a-balance"
+    "pk-compare-capacity"
    ],
    "requires_kind": {
-    "pk-find-a-balance": "wrm-order"
+    "pk-compare-capacity": "review-d15"
    },
    "chain": []
   },
@@ -2493,11 +2485,11 @@
    ],
    "requires": [
     "k-count-on-from-any-number",
-    "pk-1-less"
+    "pk-1-more"
    ],
    "requires_kind": {
     "k-count-on-from-any-number": "wrm-order",
-    "pk-1-less": "cross-grade"
+    "pk-1-more": "review-d15"
    },
    "chain": [
     {
@@ -2515,11 +2507,11 @@
    "ccss": [],
    "requires": [
     "k-1-more",
-    "pk-build-numbers-beyond-10-10-13"
+    "pk-1-less"
    ],
    "requires_kind": {
     "k-1-more": "wrm-order",
-    "pk-build-numbers-beyond-10-10-13": "cross-grade"
+    "pk-1-less": "review-d15"
    },
    "chain": [
     {
@@ -2609,11 +2601,11 @@
    "ccss": [],
    "requires": [
     "k-fewer-more-same",
-    "pk-bonds-to-10-3-parts"
+    "pk-compare-numbers-to-10"
    ],
    "requires_kind": {
     "k-fewer-more-same": "wrm-order",
-    "pk-bonds-to-10-3-parts": "cross-grade"
+    "pk-compare-numbers-to-10": "review-d15"
    },
    "chain": [
     {
@@ -2655,11 +2647,11 @@
    "ccss": [],
    "requires": [
     "k-compare-numbers",
-    "pk-match-objects"
+    "pk-compare-numbers-to-10"
    ],
    "requires_kind": {
     "k-compare-numbers": "wrm-order",
-    "pk-match-objects": "cross-grade"
+    "pk-compare-numbers-to-10": "review-d15"
    },
    "chain": [
     {
@@ -2821,12 +2813,12 @@
     "1.NBT.B.3"
    ],
    "requires": [
-    "k-estimate-on-a-number-line-to-20",
-    "pk-compare-numbers-to-10"
+    "pk-compare-numbers-to-10",
+    "k-count-within-20"
    ],
    "requires_kind": {
-    "k-estimate-on-a-number-line-to-20": "wrm-order",
-    "pk-compare-numbers-to-10": "cross-grade"
+    "pk-compare-numbers-to-10": "cross-grade",
+    "k-count-within-20": "review-d15"
    },
    "chain": [
     {
@@ -2968,12 +2960,12 @@
     "K.CC.B.4"
    ],
    "requires": [
-    "k-estimate-on-a-number-line-to-50",
-    "pk-1-less"
+    "pk-1-less",
+    "k-count-from-20-to-50"
    ],
    "requires_kind": {
-    "k-estimate-on-a-number-line-to-50": "wrm-order",
-    "pk-1-less": "cross-grade"
+    "pk-1-less": "cross-grade",
+    "k-count-from-20-to-50": "review-d15"
    },
    "chain": [
     {
@@ -3620,11 +3612,9 @@
     "K.MD.A.2"
    ],
    "requires": [
-    "k-sort-into-categories-count-each-group-and-find-the-total",
     "pk-compare-height"
    ],
    "requires_kind": {
-    "k-sort-into-categories-count-each-group-and-find-the-total": "wrm-order",
     "pk-compare-height": "cross-grade"
    },
    "chain": [
@@ -3716,11 +3706,9 @@
     "K.MD.A.1"
    ],
    "requires": [
-    "k-compare-mass",
     "pk-explore-capacity"
    ],
    "requires_kind": {
-    "k-compare-mass": "wrm-order",
     "pk-explore-capacity": "cross-grade"
    },
    "chain": [
@@ -4016,11 +4004,13 @@
    ],
    "requires": [
     "g1-related-facts",
-    "k-subtraction-finding-the-difference"
+    "k-add-by-counting-on-within-20",
+    "k-subtraction-counting-back"
    ],
    "requires_kind": {
     "g1-related-facts": "wrm-order",
-    "k-subtraction-finding-the-difference": "cross-grade"
+    "k-add-by-counting-on-within-20": "review-d15",
+    "k-subtraction-counting-back": "review-d15"
    },
    "chain": [
     {
@@ -4045,11 +4035,11 @@
    ],
    "requires": [
     "g1-add-and-subtract-1s",
-    "k-doubles"
+    "k-number-bonds-to-10"
    ],
    "requires_kind": {
     "g1-add-and-subtract-1s": "wrm-order",
-    "k-doubles": "cross-grade"
+    "k-number-bonds-to-10": "review-d15"
    },
    "chain": [
     {
@@ -4101,12 +4091,12 @@
     "1.OA.A.1"
    ],
    "requires": [
-    "g1-add-three-1-digit-numbers",
-    "k-missing-number-problems"
+    "k-missing-number-problems",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
    ],
    "requires_kind": {
-    "g1-add-three-1-digit-numbers": "wrm-order",
-    "k-missing-number-problems": "cross-grade"
+    "k-missing-number-problems": "cross-grade",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20": "review-d15"
    },
    "chain": [
     {
@@ -4130,11 +4120,11 @@
    ],
    "requires": [
     "g1-solve-one-step-word-problems-within-20-using-bar-models",
-    "k-doubles"
+    "k-number-bonds-to-10"
    ],
    "requires_kind": {
     "g1-solve-one-step-word-problems-within-20-using-bar-models": "wrm-order",
-    "k-doubles": "cross-grade"
+    "k-number-bonds-to-10": "review-d15"
    },
    "chain": [
     {
@@ -4245,11 +4235,11 @@
    ],
    "requires": [
     "g1-bonds-to-100-tens",
-    "k-doubles"
+    "k-number-bonds-to-10"
    ],
    "requires_kind": {
     "g1-bonds-to-100-tens": "wrm-order",
-    "k-doubles": "cross-grade"
+    "k-number-bonds-to-10": "review-d15"
    },
    "chain": [
     {
@@ -4274,11 +4264,11 @@
    ],
    "requires": [
     "g1-add-to-the-next-10",
-    "k-doubles"
+    "k-number-bonds-to-10"
    ],
    "requires_kind": {
     "g1-add-to-the-next-10": "wrm-order",
-    "k-doubles": "cross-grade"
+    "k-number-bonds-to-10": "review-d15"
    },
    "chain": [
     {
@@ -4302,11 +4292,11 @@
    ],
    "requires": [
     "g1-add-across-a-10",
-    "k-add-by-counting-on-within-20"
+    "k-partition-into-tens-and-ones"
    ],
    "requires_kind": {
     "g1-add-across-a-10": "wrm-order",
-    "k-add-by-counting-on-within-20": "cross-grade"
+    "k-partition-into-tens-and-ones": "review-d15"
    },
    "chain": [
     {
@@ -4331,11 +4321,11 @@
    ],
    "requires": [
     "g1-10-more-10-less",
-    "k-add-and-subtract-within-5-written-vertically-column-form"
+    "k-tens-to-100"
    ],
    "requires_kind": {
     "g1-10-more-10-less": "wrm-order",
-    "k-add-and-subtract-within-5-written-vertically-column-form": "cross-grade"
+    "k-tens-to-100": "review-d15"
    },
    "chain": [
     {
@@ -4359,11 +4349,11 @@
    ],
    "requires": [
     "g1-add-and-subtract-10s",
-    "k-add-or-subtract-1-or-2"
+    "k-partition-into-tens-and-ones"
    ],
    "requires_kind": {
     "g1-add-and-subtract-10s": "wrm-order",
-    "k-add-or-subtract-1-or-2": "cross-grade"
+    "k-partition-into-tens-and-ones": "review-d15"
    },
    "chain": [
     {
@@ -4387,11 +4377,11 @@
    ],
    "requires": [
     "g1-add-two-2-digit-numbers-not-across-a-10",
-    "k-add-or-subtract-1-or-2"
+    "k-partition-into-tens-and-ones"
    ],
    "requires_kind": {
     "g1-add-two-2-digit-numbers-not-across-a-10": "wrm-order",
-    "k-add-or-subtract-1-or-2": "cross-grade"
+    "k-partition-into-tens-and-ones": "review-d15"
    },
    "chain": [
     {
@@ -4756,12 +4746,12 @@
     "1.NBT.B.3"
    ],
    "requires": [
-    "g1-estimate-numbers-on-a-number-line",
-    "k-compare-numbers-to-20"
+    "k-compare-numbers-to-20",
+    "g1-recognise-tens-and-ones"
    ],
    "requires_kind": {
-    "g1-estimate-numbers-on-a-number-line": "wrm-order",
-    "k-compare-numbers-to-20": "cross-grade"
+    "k-compare-numbers-to-20": "cross-grade",
+    "g1-recognise-tens-and-ones": "review-d15"
    },
    "chain": [
     {
@@ -4925,10 +4915,10 @@
     "1.G.A.3"
    ],
    "requires": [
-    "pk-even-and-odd-sharing"
+    "pk-composition-to-10"
    ],
    "requires_kind": {
-    "pk-even-and-odd-sharing": "cross-grade"
+    "pk-composition-to-10": "review-d15"
    },
    "chain": [
     {
@@ -4953,11 +4943,11 @@
    ],
    "requires": [
     "g1-introduction-to-parts-and-whole",
-    "pk-even-and-odd-sharing"
+    "pk-sharing"
    ],
    "requires_kind": {
     "g1-introduction-to-parts-and-whole": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "pk-sharing": "review-d15"
    },
    "chain": [
     {
@@ -4981,12 +4971,10 @@
     "1.G.A.3"
    ],
    "requires": [
-    "g1-equal-and-unequal-parts",
-    "pk-even-and-odd-sharing"
+    "g1-equal-and-unequal-parts"
    ],
    "requires_kind": {
-    "g1-equal-and-unequal-parts": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "g1-equal-and-unequal-parts": "wrm-order"
    },
    "chain": [
     {
@@ -5039,12 +5027,10 @@
     "1.G.A.3"
    ],
    "requires": [
-    "g1-find-a-half",
-    "pk-even-and-odd-sharing"
+    "g1-find-a-half"
    ],
    "requires_kind": {
-    "g1-find-a-half": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "g1-find-a-half": "wrm-order"
    },
    "chain": [
     {
@@ -5069,11 +5055,11 @@
    ],
    "requires": [
     "g1-recognise-a-quarter",
-    "pk-even-and-odd-sharing"
+    "pk-sharing"
    ],
    "requires_kind": {
     "g1-recognise-a-quarter": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "pk-sharing": "review-d15"
    },
    "chain": [
     {
@@ -5097,12 +5083,10 @@
     "1.G.A.3"
    ],
    "requires": [
-    "g1-find-a-quarter",
-    "pk-even-and-odd-sharing"
+    "g1-find-a-quarter"
    ],
    "requires_kind": {
-    "g1-find-a-quarter": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "g1-find-a-quarter": "wrm-order"
    },
    "chain": [
     {
@@ -5126,12 +5110,10 @@
     "1.G.A.3"
    ],
    "requires": [
-    "g1-find-the-whole",
-    "pk-even-and-odd-sharing"
+    "g1-find-the-whole"
    ],
    "requires_kind": {
-    "g1-find-the-whole": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "g1-find-the-whole": "wrm-order"
    },
    "chain": [
     {
@@ -5155,12 +5137,10 @@
     "1.G.A.3"
    ],
    "requires": [
-    "g1-unit-fractions",
-    "pk-even-and-odd-sharing"
+    "g1-unit-fractions"
    ],
    "requires_kind": {
-    "g1-unit-fractions": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "g1-unit-fractions": "wrm-order"
    },
    "chain": [
     {
@@ -5299,11 +5279,11 @@
    ],
    "requires": [
     "g1-sort-2d-shapes",
-    "k-patterns-with-2d-and-3d-shapes"
+    "k-recognise-and-name-3d-shapes"
    ],
    "requires_kind": {
     "g1-sort-2d-shapes": "wrm-order",
-    "k-patterns-with-2d-and-3d-shapes": "cross-grade"
+    "k-recognise-and-name-3d-shapes": "review-d15"
    },
    "chain": [
     {
@@ -5327,11 +5307,11 @@
    ],
    "requires": [
     "g1-count-faces-on-3d-shapes",
-    "k-patterns-with-2d-and-3d-shapes"
+    "k-recognise-and-name-2d-shapes"
    ],
    "requires_kind": {
     "g1-count-faces-on-3d-shapes": "wrm-order",
-    "k-patterns-with-2d-and-3d-shapes": "cross-grade"
+    "k-recognise-and-name-2d-shapes": "review-d15"
    },
    "chain": [
     {
@@ -5356,11 +5336,11 @@
    ],
    "requires": [
     "g1-recognise-2d-and-3d-shapes",
-    "k-patterns-with-2d-and-3d-shapes"
+    "k-recognise-and-name-3d-shapes"
    ],
    "requires_kind": {
     "g1-recognise-2d-and-3d-shapes": "wrm-order",
-    "k-patterns-with-2d-and-3d-shapes": "cross-grade"
+    "k-recognise-and-name-3d-shapes": "review-d15"
    },
    "chain": [
     {
@@ -5385,11 +5365,11 @@
    ],
    "requires": [
     "g1-count-edges-on-3d-shapes",
-    "k-patterns-with-2d-and-3d-shapes"
+    "k-recognise-and-name-3d-shapes"
    ],
    "requires_kind": {
     "g1-count-edges-on-3d-shapes": "wrm-order",
-    "k-patterns-with-2d-and-3d-shapes": "cross-grade"
+    "k-recognise-and-name-3d-shapes": "review-d15"
    },
    "chain": [
     {
@@ -5414,11 +5394,11 @@
    ],
    "requires": [
     "g1-count-vertices-on-3d-shapes",
-    "k-sort-2d-shapes"
+    "k-sort-3-d-shapes"
    ],
    "requires_kind": {
     "g1-count-vertices-on-3d-shapes": "wrm-order",
-    "k-sort-2d-shapes": "cross-grade"
+    "k-sort-3-d-shapes": "review-d15"
    },
    "chain": [
     {
@@ -5469,10 +5449,10 @@
     "1.G.A.2"
    ],
    "requires": [
-    "k-sort-2d-shapes"
+    "k-compose-shapes-from-smaller-shapes"
    ],
    "requires_kind": {
-    "k-sort-2d-shapes": "cross-grade"
+    "k-compose-shapes-from-smaller-shapes": "review-d15"
    },
    "chain": [
     {
@@ -5774,10 +5754,10 @@
     "1.MD.B.3"
    ],
    "requires": [
-    "k-months-of-the-year"
+    "k-count-within-20"
    ],
    "requires_kind": {
-    "k-months-of-the-year": "cross-grade"
+    "k-count-within-20": "review-d15"
    },
    "chain": [
     {
@@ -5801,12 +5781,10 @@
     "2.MD.C.7"
    ],
    "requires": [
-    "g1-o-clock-and-half-past",
-    "k-months-of-the-year"
+    "g1-o-clock-and-half-past"
    ],
    "requires_kind": {
-    "g1-o-clock-and-half-past": "wrm-order",
-    "k-months-of-the-year": "cross-grade"
+    "g1-o-clock-and-half-past": "wrm-order"
    },
    "chain": [
     {
@@ -5831,11 +5809,11 @@
    ],
    "requires": [
     "g1-hours-in-a-day",
-    "k-months-of-the-year"
+    "g1-count-in-2s-5s-and-10s"
    ],
    "requires_kind": {
     "g1-hours-in-a-day": "wrm-order",
-    "k-months-of-the-year": "cross-grade"
+    "g1-count-in-2s-5s-and-10s": "review-d15"
    },
    "chain": [
     {
@@ -5996,12 +5974,12 @@
     "2.MD.D.10"
    ],
    "requires": [
-    "g1-block-diagrams",
-    "k-sort-objects"
+    "k-sort-objects",
+    "g1-make-tally-charts"
    ],
    "requires_kind": {
-    "g1-block-diagrams": "wrm-order",
-    "k-sort-objects": "cross-grade"
+    "k-sort-objects": "cross-grade",
+    "g1-make-tally-charts": "review-d15"
    },
    "chain": [
     {
@@ -6118,11 +6096,11 @@
    ],
    "requires": [
     "g2-add-and-subtract-10s",
-    "g1-mixed-addition-and-subtraction"
+    "g1-add-and-subtract-10s"
    ],
    "requires_kind": {
     "g2-add-and-subtract-10s": "wrm-order",
-    "g1-mixed-addition-and-subtraction": "cross-grade"
+    "g1-add-and-subtract-10s": "review-d15"
    },
    "chain": [
     {
@@ -6762,11 +6740,9 @@
     "2.OA.B.2"
    ],
    "requires": [
-    "g2-add-up-to-four-two-digit-numbers",
     "g1-bonds-to-10"
    ],
    "requires_kind": {
-    "g2-add-up-to-four-two-digit-numbers": "wrm-order",
     "g1-bonds-to-10": "cross-grade"
    },
    "chain": [
@@ -7178,11 +7154,9 @@
     "2.NBT.A.1"
    ],
    "requires": [
-    "g2-count-in-50s",
     "g1-10s-on-the-number-line-to-100"
    ],
    "requires_kind": {
-    "g2-count-in-50s": "wrm-order",
     "g1-10s-on-the-number-line-to-100": "cross-grade"
    },
    "chain": [
@@ -7276,10 +7250,12 @@
     "2.G.A.2"
    ],
    "requires": [
-    "g1-recognise-three-quarters"
+    "g1-compose-and-recompose-shapes",
+    "g1-equal-and-unequal-parts"
    ],
    "requires_kind": {
-    "g1-recognise-three-quarters": "cross-grade"
+    "g1-compose-and-recompose-shapes": "review-d15",
+    "g1-equal-and-unequal-parts": "review-d15"
    },
    "chain": [
     {
@@ -7496,11 +7472,11 @@
    ],
    "requires": [
     "g2-make-3d-shapes",
-    "g1-count-vertices-on-3d-shapes"
+    "g1-describe-turns"
    ],
    "requires_kind": {
     "g2-make-3d-shapes": "wrm-order",
-    "g1-count-vertices-on-3d-shapes": "cross-grade"
+    "g1-describe-turns": "review-d15"
    },
    "chain": [
     {
@@ -7560,10 +7536,10 @@
     "2.NBT.B.5"
    ],
    "requires": [
-    "g1-order-lengths-and-heights"
+    "g1-10s-and-1s-on-the-number-line-to-100"
    ],
    "requires_kind": {
-    "g1-order-lengths-and-heights": "cross-grade"
+    "g1-10s-and-1s-on-the-number-line-to-100": "review-d15"
    },
    "chain": [
     {
@@ -7755,12 +7731,12 @@
     "2.MD.B.5"
    ],
    "requires": [
-    "g2-compare-lengths",
-    "g1-order-lengths-and-heights"
+    "g1-order-lengths-and-heights",
+    "g2-measure-in-metres-and-centimetres"
    ],
    "requires_kind": {
-    "g2-compare-lengths": "wrm-order",
-    "g1-order-lengths-and-heights": "cross-grade"
+    "g1-order-lengths-and-heights": "cross-grade",
+    "g2-measure-in-metres-and-centimetres": "review-d15"
    },
    "chain": [
     {
@@ -7980,12 +7956,12 @@
     "2.MD.B.5"
    ],
    "requires": [
-    "g2-show-measurement-data-on-a-line-plot",
-    "g1-order-lengths-and-heights"
+    "g1-order-lengths-and-heights",
+    "g2-compare-lengths"
    ],
    "requires_kind": {
-    "g2-show-measurement-data-on-a-line-plot": "wrm-order",
-    "g1-order-lengths-and-heights": "cross-grade"
+    "g1-order-lengths-and-heights": "cross-grade",
+    "g2-compare-lengths": "review-d15"
    },
    "chain": [
     {
@@ -8044,10 +8020,10 @@
     "2.MD.C.8"
    ],
    "requires": [
-    "g1-minutes-in-an-hour"
+    "g1-count-in-2s-5s-and-10s"
    ],
    "requires_kind": {
-    "g1-minutes-in-an-hour": "cross-grade"
+    "g1-count-in-2s-5s-and-10s": "review-d15"
    },
    "chain": [
     {
@@ -8074,12 +8050,10 @@
     "2.MD.C.8"
    ],
    "requires": [
-    "g2-pounds-and-pence-us-dollars-cents",
-    "g1-minutes-in-an-hour"
+    "g2-pounds-and-pence-us-dollars-cents"
    ],
    "requires_kind": {
-    "g2-pounds-and-pence-us-dollars-cents": "wrm-order",
-    "g1-minutes-in-an-hour": "cross-grade"
+    "g2-pounds-and-pence-us-dollars-cents": "wrm-order"
    },
    "chain": [
     {
@@ -8107,11 +8081,11 @@
    ],
    "requires": [
     "g2-convert-pounds-and-pence-us-dollars-cents",
-    "g1-minutes-in-an-hour"
+    "g1-add-two-2-digit-numbers-across-a-10"
    ],
    "requires_kind": {
     "g2-convert-pounds-and-pence-us-dollars-cents": "wrm-order",
-    "g1-minutes-in-an-hour": "cross-grade"
+    "g1-add-two-2-digit-numbers-across-a-10": "review-d15"
    },
    "chain": [
     {
@@ -8138,12 +8112,10 @@
     "2.MD.C.8"
    ],
    "requires": [
-    "g2-add-money-us-dollars-cents",
-    "g1-minutes-in-an-hour"
+    "g2-add-money-us-dollars-cents"
    ],
    "requires_kind": {
-    "g2-add-money-us-dollars-cents": "wrm-order",
-    "g1-minutes-in-an-hour": "cross-grade"
+    "g2-add-money-us-dollars-cents": "wrm-order"
    },
    "chain": [
     {
@@ -8584,12 +8556,12 @@
     "2.OA.C.4"
    ],
    "requires": [
-    "g2-use-arrays",
-    "g1-count-in-2s-5s-and-10s"
+    "g1-count-in-2s-5s-and-10s",
+    "g2-multiplication-equal-groups"
    ],
    "requires_kind": {
-    "g2-use-arrays": "wrm-order",
-    "g1-count-in-2s-5s-and-10s": "cross-grade"
+    "g1-count-in-2s-5s-and-10s": "cross-grade",
+    "g2-multiplication-equal-groups": "review-d15"
    },
    "chain": [
     {
@@ -8750,11 +8722,9 @@
     "2.OA.C.3"
    ],
    "requires": [
-    "g2-multiply-by-4",
     "g1-count-in-2s-5s-and-10s"
    ],
    "requires_kind": {
-    "g2-multiply-by-4": "wrm-order",
     "g1-count-in-2s-5s-and-10s": "cross-grade"
    },
    "chain": [
@@ -8942,12 +8912,12 @@
     "2.MD.D.10"
    ],
    "requires": [
-    "g2-draw-pictograms",
-    "g1-interpret-pictograms-1-1"
+    "g1-interpret-pictograms-1-1",
+    "g1-block-diagrams"
    ],
    "requires_kind": {
-    "g2-draw-pictograms": "wrm-order",
-    "g1-interpret-pictograms-1-1": "cross-grade"
+    "g1-interpret-pictograms-1-1": "cross-grade",
+    "g1-block-diagrams": "review-d15"
    },
    "chain": [
     {
@@ -9105,11 +9075,11 @@
    ],
    "requires": [
     "g3-add-two-4-digit-numbers-one-exchange",
-    "g2-inverse-operations"
+    "g2-add-two-numbers-across-a-100"
    ],
    "requires_kind": {
     "g3-add-two-4-digit-numbers-one-exchange": "wrm-order",
-    "g2-inverse-operations": "cross-grade"
+    "g2-add-two-numbers-across-a-100": "review-d15"
    },
    "chain": [
     {
@@ -9177,11 +9147,11 @@
    ],
    "requires": [
     "g3-subtract-two-4-digit-numbers-one-exchange",
-    "g2-inverse-operations"
+    "g2-subtract-two-numbers-across-a-100"
    ],
    "requires_kind": {
     "g3-subtract-two-4-digit-numbers-one-exchange": "wrm-order",
-    "g2-inverse-operations": "cross-grade"
+    "g2-subtract-two-numbers-across-a-100": "review-d15"
    },
    "chain": [
     {
@@ -9395,11 +9365,11 @@
    ],
    "requires": [
     "g3-round-to-the-nearest-10",
-    "g2-number-line-to-100"
+    "g2-number-line-to-1000"
    ],
    "requires_kind": {
     "g3-round-to-the-nearest-10": "wrm-order",
-    "g2-number-line-to-100": "cross-grade"
+    "g2-number-line-to-1000": "review-d15"
    },
    "chain": [
     {
@@ -10509,10 +10479,12 @@
     "3.G.A.2"
    ],
    "requires": [
-    "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
+    "g2-understand-the-whole",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
    ],
    "requires_kind": {
-    "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit": "cross-grade"
+    "g2-understand-the-whole": "review-d15",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares": "review-d15"
    },
    "chain": [
     {
@@ -10543,10 +10515,10 @@
     "3.MD.C.5"
    ],
    "requires": [
-    "g2-solve-shorter-by-problems-using-bar-models"
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
    ],
    "requires_kind": {
-    "g2-solve-shorter-by-problems-using-bar-models": "cross-grade"
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares": "review-d15"
    },
    "chain": [
     {
@@ -10615,12 +10587,10 @@
     "3.MD.C.6"
    ],
    "requires": [
-    "g3-count-squares",
-    "g2-solve-shorter-by-problems-using-bar-models"
+    "g3-count-squares"
    ],
    "requires_kind": {
-    "g3-count-squares": "wrm-order",
-    "g2-solve-shorter-by-problems-using-bar-models": "cross-grade"
+    "g3-count-squares": "wrm-order"
    },
    "chain": [
     {
@@ -11263,12 +11233,12 @@
     "3.MD.B.4"
    ],
    "requires": [
-    "g3-perimeter-of-polygons",
-    "g2-measure-in-metres-and-centimetres"
+    "g2-measure-in-metres-and-centimetres",
+    "g3-fractions-on-a-number-line"
    ],
    "requires_kind": {
-    "g3-perimeter-of-polygons": "wrm-order",
-    "g2-measure-in-metres-and-centimetres": "cross-grade"
+    "g2-measure-in-metres-and-centimetres": "cross-grade",
+    "g3-fractions-on-a-number-line": "review-d15"
    },
    "chain": [
     {
@@ -12251,11 +12221,9 @@
     "3.OA.D.8"
    ],
    "requires": [
-    "g3-use-factor-pairs",
     "g2-multiplication-equal-groups"
    ],
    "requires_kind": {
-    "g3-use-factor-pairs": "wrm-order",
     "g2-multiplication-equal-groups": "cross-grade"
    },
    "chain": [
@@ -12468,11 +12436,11 @@
    ],
    "requires": [
     "g3-interpret-charts",
-    "g2-two-way-tables"
+    "g2-interpret-bar-charts"
    ],
    "requires_kind": {
     "g3-interpret-charts": "wrm-order",
-    "g2-two-way-tables": "cross-grade"
+    "g2-interpret-bar-charts": "review-d15"
    },
    "chain": [
     {
@@ -12822,10 +12790,10 @@
     "4.NBT.A.2"
    ],
    "requires": [
-    "g3-round-to-the-nearest-10-100-or-1000"
+    "g3-represent-numbers-to-1000"
    ],
    "requires_kind": {
-    "g3-round-to-the-nearest-10-100-or-1000": "cross-grade"
+    "g3-represent-numbers-to-1000": "review-d15"
    },
    "chain": [
     {
@@ -12861,11 +12829,11 @@
    ],
    "requires": [
     "g4-numbers-to-10000",
-    "g3-round-to-the-nearest-10-100-or-1000"
+    "g3-represent-numbers-to-1000"
    ],
    "requires_kind": {
     "g4-numbers-to-10000": "wrm-order",
-    "g3-round-to-the-nearest-10-100-or-1000": "cross-grade"
+    "g3-represent-numbers-to-1000": "review-d15"
    },
    "chain": [
     {
@@ -12901,11 +12869,11 @@
    ],
    "requires": [
     "g4-numbers-to-100000",
-    "g3-number-line-to-1000"
+    "g3-represent-numbers-to-1000"
    ],
    "requires_kind": {
     "g4-numbers-to-100000": "wrm-order",
-    "g3-number-line-to-1000": "cross-grade"
+    "g3-represent-numbers-to-1000": "review-d15"
    },
    "chain": [
     {
@@ -12941,11 +12909,11 @@
    ],
    "requires": [
     "g4-numbers-to-1000000",
-    "g3-number-line-to-1000"
+    "g3-represent-numbers-to-1000"
    ],
    "requires_kind": {
     "g4-numbers-to-1000000": "wrm-order",
-    "g3-number-line-to-1000": "cross-grade"
+    "g3-represent-numbers-to-1000": "review-d15"
    },
    "chain": [
     {
@@ -12982,11 +12950,11 @@
    ],
    "requires": [
     "g4-read-and-write-numbers-to-1000000",
-    "g3-round-to-the-nearest-10"
+    "g3-multiply-by-10"
    ],
    "requires_kind": {
     "g4-read-and-write-numbers-to-1000000": "wrm-order",
-    "g3-round-to-the-nearest-10": "cross-grade"
+    "g3-multiply-by-10": "review-d15"
    },
    "chain": [
     {
@@ -13022,11 +12990,11 @@
    ],
    "requires": [
     "g4-powers-of-10",
-    "g3-round-to-the-nearest-10-100-or-1000"
+    "g3-partition-numbers-to-1000"
    ],
    "requires_kind": {
     "g4-powers-of-10": "wrm-order",
-    "g3-round-to-the-nearest-10-100-or-1000": "cross-grade"
+    "g3-partition-numbers-to-1000": "review-d15"
    },
    "chain": [
     {
@@ -13142,11 +13110,11 @@
    ],
    "requires": [
     "g4-number-line-to-1000000",
-    "g3-round-to-the-nearest-10-100-or-1000"
+    "g3-number-line-to-1000"
    ],
    "requires_kind": {
     "g4-number-line-to-1000000": "wrm-order",
-    "g3-round-to-the-nearest-10-100-or-1000": "cross-grade"
+    "g3-number-line-to-1000": "review-d15"
    },
    "chain": [
     {
@@ -13343,11 +13311,11 @@
    ],
    "requires": [
     "g4-round-within-1000000",
-    "g3-round-to-the-nearest-10"
+    "g3-multiply-by-10"
    ],
    "requires_kind": {
     "g4-round-within-1000000": "wrm-order",
-    "g3-round-to-the-nearest-10": "cross-grade"
+    "g3-multiply-by-10": "review-d15"
    },
    "chain": [
     {
@@ -13385,11 +13353,11 @@
    ],
    "requires": [
     "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
-    "g3-round-to-the-nearest-10"
+    "g3-multiply-by-10"
    ],
    "requires_kind": {
     "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value": "wrm-order",
-    "g3-round-to-the-nearest-10": "cross-grade"
+    "g3-multiply-by-10": "review-d15"
    },
    "chain": [
     {
@@ -15601,11 +15569,11 @@
    ],
    "requires": [
     "g4-understand-and-use-degrees",
-    "g3-quadrilaterals"
+    "g2-right-angles"
    ],
    "requires_kind": {
     "g4-understand-and-use-degrees": "wrm-order",
-    "g3-quadrilaterals": "cross-grade"
+    "g2-right-angles": "review-d15"
    },
    "chain": [
     {
@@ -15882,11 +15850,13 @@
    ],
    "requires": [
     "g4-estimate-angles",
-    "g3-quadrilaterals"
+    "g3-quadrilaterals",
+    "g4-measure-angles-up-to-180"
    ],
    "requires_kind": {
     "g4-estimate-angles": "wrm-order",
-    "g3-quadrilaterals": "cross-grade"
+    "g3-quadrilaterals": "cross-grade",
+    "g4-measure-angles-up-to-180": "review-d15"
    },
    "chain": [
     {
@@ -16281,12 +16251,12 @@
     "4.MD.A.1"
    ],
    "requires": [
-    "g4-line-plots-with-fractions",
-    "g3-convert-between-pounds-and-pence"
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+    "g4-multiply-by-10-100-and-1000"
    ],
    "requires_kind": {
-    "g4-line-plots-with-fractions": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l": "review-d15",
+    "g4-multiply-by-10-100-and-1000": "review-d15"
    },
    "chain": [
     {
@@ -16322,11 +16292,11 @@
    ],
    "requires": [
     "g4-kilograms-and-kilometres",
-    "g3-convert-between-pounds-and-pence"
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
    ],
    "requires_kind": {
     "g4-kilograms-and-kilometres": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l": "review-d15"
    },
    "chain": [
     {
@@ -16361,12 +16331,10 @@
     "4.MD.A.1"
    ],
    "requires": [
-    "g4-millimetres-and-millilitres",
-    "g3-convert-between-pounds-and-pence"
+    "g4-millimetres-and-millilitres"
    ],
    "requires_kind": {
-    "g4-millimetres-and-millilitres": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g4-millimetres-and-millilitres": "wrm-order"
    },
    "chain": [
     {
@@ -16403,11 +16371,11 @@
    ],
    "requires": [
     "g4-customary-capacity-cups-pints-quarts-and-gallons",
-    "g3-convert-between-pounds-and-pence"
+    "g2-metres-centimetres-and-millimetres"
    ],
    "requires_kind": {
     "g4-customary-capacity-cups-pints-quarts-and-gallons": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g2-metres-centimetres-and-millimetres": "review-d15"
    },
    "chain": [
     {
@@ -16443,11 +16411,13 @@
    ],
    "requires": [
     "g4-convert-units-of-length",
-    "g3-convert-between-pounds-and-pence"
+    "g3-hours-minutes-and-seconds",
+    "g3-years-months-weeks-and-days"
    ],
    "requires_kind": {
     "g4-convert-units-of-length": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g3-hours-minutes-and-seconds": "review-d15",
+    "g3-years-months-weeks-and-days": "review-d15"
    },
    "chain": [
     {
@@ -16483,11 +16453,11 @@
    ],
    "requires": [
     "g4-convert-units-of-time",
-    "g3-convert-between-pounds-and-pence"
+    "g3-measure-to-the-half-and-quarter-inch"
    ],
    "requires_kind": {
     "g4-convert-units-of-time": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g3-measure-to-the-half-and-quarter-inch": "review-d15"
    },
    "chain": [
     {
@@ -16563,12 +16533,10 @@
     "4.MD.A.2"
    ],
    "requires": [
-    "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
-    "g3-convert-between-pounds-and-pence"
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
    ],
    "requires_kind": {
-    "g4-measurement-word-problems-distance-time-mass-money-and-capacity": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity": "wrm-order"
    },
    "chain": [
     {
@@ -16604,11 +16572,13 @@
    ],
    "requires": [
     "g4-convert-between-metric-and-imperial-units",
-    "g3-calculate-with-money-us-dollars-cents"
+    "g3-convert-from-the-24-hour-clock",
+    "g4-read-and-interpret-timetables"
    ],
    "requires_kind": {
     "g4-convert-between-metric-and-imperial-units": "wrm-order",
-    "g3-calculate-with-money-us-dollars-cents": "cross-grade"
+    "g3-convert-from-the-24-hour-clock": "review-d15",
+    "g4-read-and-interpret-timetables": "review-d15"
    },
    "chain": [
     {
@@ -17399,11 +17369,9 @@
     "4.OA.A.1"
    ],
    "requires": [
-    "g4-multiples-of-10-100-and-1000",
     "g3-correspondence-problems"
    ],
    "requires_kind": {
-    "g4-multiples-of-10-100-and-1000": "wrm-order",
     "g3-correspondence-problems": "cross-grade"
    },
    "chain": [
@@ -17479,12 +17447,12 @@
     "4.OA.A.3"
    ],
    "requires": [
-    "g4-efficient-division",
-    "g3-two-step-word-problems-with-the-four-operations"
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
    ],
    "requires_kind": {
-    "g4-efficient-division": "wrm-order",
-    "g3-two-step-word-problems-with-the-four-operations": "cross-grade"
+    "g3-two-step-word-problems-with-the-four-operations": "cross-grade",
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number": "review-d15"
    },
    "chain": [
     {
@@ -17519,12 +17487,12 @@
     "4.OA.A.3"
    ],
    "requires": [
-    "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
-    "g3-two-step-word-problems-with-the-four-operations"
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-divide-with-remainders"
    ],
    "requires_kind": {
-    "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier": "wrm-order",
-    "g3-two-step-word-problems-with-the-four-operations": "cross-grade"
+    "g3-two-step-word-problems-with-the-four-operations": "cross-grade",
+    "g4-divide-with-remainders": "review-d15"
    },
    "chain": [
     {
@@ -17639,11 +17607,13 @@
    ],
    "requires": [
     "g4-read-and-interpret-tables",
-    "g3-interpret-charts"
+    "g3-interpret-charts",
+    "g3-convert-from-the-24-hour-clock"
    ],
    "requires_kind": {
     "g4-read-and-interpret-tables": "wrm-order",
-    "g3-interpret-charts": "cross-grade"
+    "g3-interpret-charts": "cross-grade",
+    "g3-convert-from-the-24-hour-clock": "review-d15"
    },
    "chain": [
     {
@@ -17718,12 +17688,12 @@
     "4.OA.A.3"
    ],
    "requires": [
-    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
-    "g3-interpret-charts"
+    "g3-interpret-charts",
+    "g4-read-and-interpret-tables"
    ],
    "requires_kind": {
-    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle": "wrm-order",
-    "g3-interpret-charts": "cross-grade"
+    "g3-interpret-charts": "cross-grade",
+    "g4-read-and-interpret-tables": "review-d15"
    },
    "chain": [
     {
@@ -17803,11 +17773,11 @@
    ],
    "requires": [
     "g5-numbers-to-1000000",
-    "g4-numbers-to-10000"
+    "g4-numbers-to-1000000"
    ],
    "requires_kind": {
     "g5-numbers-to-1000000": "wrm-order",
-    "g4-numbers-to-10000": "cross-grade"
+    "g4-numbers-to-1000000": "review-d15"
    },
    "chain": [
     {
@@ -17936,11 +17906,11 @@
    ],
    "requires": [
     "g5-powers-of-10",
-    "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+    "g4-number-line-to-1000000"
    ],
    "requires_kind": {
     "g5-powers-of-10": "wrm-order",
-    "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value": "cross-grade"
+    "g4-number-line-to-1000000": "review-d15"
    },
    "chain": [
     {
@@ -18294,12 +18264,14 @@
     "5.NBT.A.2"
    ],
    "requires": [
-    "g5-round-decimals",
-    "g4-round-to-1-decimal-place"
+    "g4-thousandths-on-a-place-value-chart",
+    "g5-powers-of-10",
+    "g5-divide-by-10-100-and-1000"
    ],
    "requires_kind": {
-    "g5-round-decimals": "wrm-order",
-    "g4-round-to-1-decimal-place": "cross-grade"
+    "g4-thousandths-on-a-place-value-chart": "review-d15",
+    "g5-powers-of-10": "review-d15",
+    "g5-divide-by-10-100-and-1000": "review-d15"
    },
    "chain": [
     {
@@ -19509,11 +19481,11 @@
    ],
    "requires": [
     "g5-decimal-and-fraction-equivalents",
-    "g4-subtract-fractions"
+    "g4-convert-improper-fractions-to-mixed-numbers"
    ],
    "requires_kind": {
     "g5-decimal-and-fraction-equivalents": "wrm-order",
-    "g4-subtract-fractions": "cross-grade"
+    "g4-convert-improper-fractions-to-mixed-numbers": "review-d15"
    },
    "chain": [
     {
@@ -20046,11 +20018,9 @@
     "5.G.B.4"
    ],
    "requires": [
-    "g5-draw-shapes-accurately",
     "g4-regular-and-irregular-polygons"
    ],
    "requires_kind": {
-    "g5-draw-shapes-accurately": "wrm-order",
     "g4-regular-and-irregular-polygons": "cross-grade"
    },
    "chain": [
@@ -20221,10 +20191,12 @@
     "5.MD.A.1"
    ],
    "requires": [
-    "g4-convert-units-of-length"
+    "g4-convert-units-of-length",
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
    ],
    "requires_kind": {
-    "g4-convert-units-of-length": "cross-grade"
+    "g4-convert-units-of-length": "cross-grade",
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds": "review-d15"
    },
    "chain": [
     {
@@ -20308,11 +20280,13 @@
    ],
    "requires": [
     "g5-miles-and-kilometres",
-    "g4-convert-units-of-length"
+    "g4-convert-units-of-length",
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
    ],
    "requires_kind": {
     "g5-miles-and-kilometres": "wrm-order",
-    "g4-convert-units-of-length": "cross-grade"
+    "g4-convert-units-of-length": "cross-grade",
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds": "review-d15"
    },
    "chain": [
     {
@@ -20532,11 +20506,11 @@
    ],
    "requires": [
     "g5-volume-counting-cubes",
-    "g4-estimate-capacity"
+    "g4-area-of-rectangles"
    ],
    "requires_kind": {
     "g5-volume-counting-cubes": "wrm-order",
-    "g4-estimate-capacity": "cross-grade"
+    "g4-area-of-rectangles": "review-d15"
    },
    "chain": [
     {
@@ -20577,11 +20551,11 @@
    ],
    "requires": [
     "g5-volume-of-a-cuboid",
-    "g4-estimate-capacity"
+    "g4-area-of-compound-shapes"
    ],
    "requires_kind": {
     "g5-volume-of-a-cuboid": "wrm-order",
-    "g4-estimate-capacity": "cross-grade"
+    "g4-area-of-compound-shapes": "review-d15"
    },
    "chain": [
     {
@@ -20708,11 +20682,9 @@
     "5.NBT.B.5"
    ],
    "requires": [
-    "g5-add-and-subtract-integers",
     "g4-multiply-a-2-digit-number-by-a-2-digit-number"
    ],
    "requires_kind": {
-    "g5-add-and-subtract-integers": "wrm-order",
     "g4-multiply-a-2-digit-number-by-a-2-digit-number": "cross-grade"
    },
    "chain": [
@@ -21244,11 +21216,9 @@
     "4.NBT.A.3"
    ],
    "requires": [
-    "g5-common-multiples",
     "g4-round-to-check-answers"
    ],
    "requires_kind": {
-    "g5-common-multiples": "wrm-order",
     "g4-round-to-check-answers": "cross-grade"
    },
    "chain": [
@@ -22080,12 +22050,12 @@
     "5.G.A.2"
    ],
    "requires": [
-    "g5-the-mean",
-    "g4-two-way-tables"
+    "g4-two-way-tables",
+    "g5-the-first-quadrant"
    ],
    "requires_kind": {
-    "g5-the-mean": "wrm-order",
-    "g4-two-way-tables": "cross-grade"
+    "g4-two-way-tables": "cross-grade",
+    "g5-the-first-quadrant": "review-d15"
    },
    "chain": [
     {

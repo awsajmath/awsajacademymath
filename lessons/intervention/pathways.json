@@ -181,15 +181,7 @@
        ],
        "critical_from": "essential",
        "level": 6,
-       "grade_of": "PK",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "pk-compare-amounts",
-         "title": "Compare amounts",
-         "strand": "counting-place-value"
-        }
-       ]
+       "grade_of": "PK"
       },
       {
        "step": "pk-compare-amounts",
@@ -205,7 +197,7 @@
         "standard"
        ],
        "requires": [
-        "pk-create-sorting-rules"
+        "pk-match-objects"
        ],
        "chain": [],
        "built": true,
@@ -217,8 +209,8 @@
        "grade_of": "PK",
        "builds_on": [
         {
-         "step": "pk-create-sorting-rules",
-         "title": "Create sorting rules",
+         "step": "pk-match-objects",
+         "title": "Match objects",
          "strand": "counting-place-value",
          "grade": "PK"
         }
@@ -936,15 +928,7 @@
        ],
        "critical_from": "essential",
        "level": 30,
-       "grade_of": "PK",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "pk-combine-2-groups",
-         "title": "Combine 2 groups",
-         "strand": "counting-place-value"
-        }
-       ]
+       "grade_of": "PK"
       },
       {
        "step": "pk-combine-2-groups",
@@ -960,7 +944,7 @@
         "standard"
        ],
        "requires": [
-        "pk-double-to-8-make-a-double"
+        "pk-composition-of-6-7-and-8"
        ],
        "chain": [],
        "built": true,
@@ -972,8 +956,8 @@
        "grade_of": "PK",
        "builds_on": [
         {
-         "step": "pk-double-to-8-make-a-double",
-         "title": "Double to 8 (make a double)",
+         "step": "pk-composition-of-6-7-and-8",
+         "title": "Composition of 6, 7 and 8",
          "strand": "counting-place-value",
          "grade": "PK"
         }
@@ -1247,15 +1231,7 @@
        ],
        "critical_from": "essential",
        "level": 40,
-       "grade_of": "PK",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "k-less-than-greater-than-equal-to",
-         "title": "Less than, greater than, equal to",
-         "strand": "counting-place-value"
-        }
-       ]
+       "grade_of": "PK"
       },
       {
        "step": "pk-doubles-to-10-find-a-double",
@@ -1731,7 +1707,7 @@
        ],
        "requires": [
         "k-count-on-from-any-number",
-        "pk-1-less"
+        "pk-1-more"
        ],
        "chain": [
         {
@@ -1753,8 +1729,8 @@
          "grade": "K"
         },
         {
-         "step": "pk-1-less",
-         "title": "1 less",
+         "step": "pk-1-more",
+         "title": "1 more",
          "strand": "counting-place-value",
          "grade": "PK"
         }
@@ -1775,7 +1751,7 @@
        ],
        "requires": [
         "k-1-more",
-        "pk-build-numbers-beyond-10-10-13"
+        "pk-1-less"
        ],
        "chain": [
         {
@@ -1797,8 +1773,8 @@
          "grade": "K"
         },
         {
-         "step": "pk-build-numbers-beyond-10-10-13",
-         "title": "Build numbers beyond 10 (10 -13)",
+         "step": "pk-1-less",
+         "title": "1 less",
          "strand": "counting-place-value",
          "grade": "PK"
         }
@@ -1930,7 +1906,7 @@
        ],
        "requires": [
         "k-fewer-more-same",
-        "pk-bonds-to-10-3-parts"
+        "pk-compare-numbers-to-10"
        ],
        "chain": [
         {
@@ -1952,8 +1928,8 @@
          "grade": "K"
         },
         {
-         "step": "pk-bonds-to-10-3-parts",
-         "title": "Bonds to 10 (3 parts)",
+         "step": "pk-compare-numbers-to-10",
+         "title": "Compare numbers to 10",
          "strand": "counting-place-value",
          "grade": "PK"
         }
@@ -2017,7 +1993,7 @@
        ],
        "requires": [
         "k-compare-numbers",
-        "pk-match-objects"
+        "pk-compare-numbers-to-10"
        ],
        "chain": [
         {
@@ -2039,8 +2015,8 @@
          "grade": "K"
         },
         {
-         "step": "pk-match-objects",
-         "title": "Match objects",
+         "step": "pk-compare-numbers-to-10",
+         "title": "Compare numbers to 10",
          "strand": "counting-place-value",
          "grade": "PK"
         }
@@ -2243,15 +2219,7 @@
         "K_Estimate_on_a_number_line_to_20"
        ],
        "level": 19,
-       "grade_of": "K",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "k-compare-numbers-to-20",
-         "title": "Compare numbers to 20",
-         "strand": "counting-place-value"
-        }
-       ]
+       "grade_of": "K"
       },
       {
        "step": "k-compare-numbers-to-20",
@@ -2267,8 +2235,8 @@
         "standard"
        ],
        "requires": [
-        "k-estimate-on-a-number-line-to-20",
-        "pk-compare-numbers-to-10"
+        "pk-compare-numbers-to-10",
+        "k-count-within-20"
        ],
        "chain": [
         {
@@ -2284,16 +2252,16 @@
        "grade_of": "K",
        "builds_on": [
         {
-         "step": "k-estimate-on-a-number-line-to-20",
-         "title": "Estimate on a number line to 20",
-         "strand": "counting-place-value",
-         "grade": "K"
-        },
-        {
          "step": "pk-compare-numbers-to-10",
          "title": "Compare numbers to 10",
          "strand": "counting-place-value",
          "grade": "PK"
+        },
+        {
+         "step": "k-count-within-20",
+         "title": "Count within 20",
+         "strand": "counting-place-value",
+         "grade": "K"
         }
        ]
       },
@@ -2478,15 +2446,7 @@
         "K_Estimate_on_a_number_line_to_50"
        ],
        "level": 25,
-       "grade_of": "K",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "k-1-more-1-less",
-         "title": "1 more, 1 less",
-         "strand": "counting-place-value"
-        }
-       ]
+       "grade_of": "K"
       },
       {
        "step": "k-1-more-1-less",
@@ -2502,8 +2462,8 @@
         "standard"
        ],
        "requires": [
-        "k-estimate-on-a-number-line-to-50",
-        "pk-1-less"
+        "pk-1-less",
+        "k-count-from-20-to-50"
        ],
        "chain": [
         {
@@ -2519,16 +2479,16 @@
        "grade_of": "K",
        "builds_on": [
         {
-         "step": "k-estimate-on-a-number-line-to-50",
-         "title": "Estimate on a number line to 50",
-         "strand": "counting-place-value",
-         "grade": "K"
-        },
-        {
          "step": "pk-1-less",
          "title": "1 less",
          "strand": "counting-place-value",
          "grade": "PK"
+        },
+        {
+         "step": "k-count-from-20-to-50",
+         "title": "Count from 20 to 50",
+         "strand": "counting-place-value",
+         "grade": "K"
         }
        ]
       },
@@ -3025,13 +2985,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g1-make-tally-charts",
-         "title": "Make tally charts",
+         "step": "g1-interpret-pictograms-1-1",
+         "title": "Interpret pictograms (1-1)",
          "strand": "statistics-data"
         },
         {
-         "step": "g1-interpret-pictograms-1-1",
-         "title": "Interpret pictograms (1-1)",
+         "step": "g1-make-tally-charts",
+         "title": "Make tally charts",
          "strand": "statistics-data"
         },
         {
@@ -3146,7 +3106,15 @@
         "G1_Recognise_tens_and_ones"
        ],
        "level": 3,
-       "grade_of": "G1"
+       "grade_of": "G1",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g1-compare-objects",
+         "title": "Compare objects",
+         "strand": "counting-place-value"
+        }
+       ]
       },
       {
        "step": "g1-use-a-place-value-chart",
@@ -3300,13 +3268,13 @@
          "strand": "counting-place-value"
         },
         {
-         "step": "g2-partition-numbers-to-1000",
-         "title": "Partition numbers to 1,000",
+         "step": "g2-partition-numbers-to-100",
+         "title": "Partition numbers to 100",
          "strand": "counting-place-value"
         },
         {
-         "step": "g2-partition-numbers-to-100",
-         "title": "Partition numbers to 100",
+         "step": "g2-partition-numbers-to-1000",
+         "title": "Partition numbers to 1,000",
          "strand": "counting-place-value"
         }
        ]
@@ -3346,13 +3314,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g2-represent-numbers-to-1000",
-         "title": "Represent numbers to 1,000",
+         "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
          "strand": "counting-place-value"
         },
         {
-         "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
-         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+         "step": "g2-represent-numbers-to-1000",
+         "title": "Represent numbers to 1,000",
          "strand": "counting-place-value"
         },
         {
@@ -3436,7 +3404,15 @@
         "G1_10s_and_1s_on_the_number_line_to_100"
        ],
        "level": 10,
-       "grade_of": "G1"
+       "grade_of": "G1",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+         "strand": "measurement"
+        }
+       ]
       },
       {
        "step": "g1-estimate-numbers-on-a-number-line",
@@ -3481,11 +3457,6 @@
          "step": "g2-estimate-on-a-number-line-to-1000",
          "title": "Estimate on a number line to 1,000",
          "strand": "counting-place-value"
-        },
-        {
-         "step": "g1-compare-objects",
-         "title": "Compare objects",
-         "strand": "counting-place-value"
         }
        ]
       },
@@ -3502,8 +3473,8 @@
         "standard"
        ],
        "requires": [
-        "g1-estimate-numbers-on-a-number-line",
-        "k-compare-numbers-to-20"
+        "k-compare-numbers-to-20",
+        "g1-recognise-tens-and-ones"
        ],
        "chain": [
         {
@@ -3523,16 +3494,16 @@
        "grade_of": "G1",
        "builds_on": [
         {
-         "step": "g1-estimate-numbers-on-a-number-line",
-         "title": "Estimate numbers on a number line",
-         "strand": "counting-place-value",
-         "grade": "G1"
-        },
-        {
          "step": "k-compare-numbers-to-20",
          "title": "Compare numbers to 20",
          "strand": "counting-place-value",
          "grade": "K"
+        },
+        {
+         "step": "g1-recognise-tens-and-ones",
+         "title": "Recognize tens and ones",
+         "strand": "counting-place-value",
+         "grade": "G1"
         }
        ]
       },
@@ -3710,6 +3681,11 @@
        "connection": true,
        "needed_for": [
         {
+         "step": "g2-pounds-and-pence-us-dollars-cents",
+         "title": "Riyals and dirhams",
+         "strand": "measurement"
+        },
+        {
          "step": "g2-odd-and-even-numbers",
          "title": "Odd and even numbers",
          "strand": "multiplication-division-operations"
@@ -3718,6 +3694,11 @@
          "step": "g2-multiples-of-2",
          "title": "Multiples of 2",
          "strand": "multiplication-division-operations"
+        },
+        {
+         "step": "g1-minutes-in-an-hour",
+         "title": "Minutes in an hour",
+         "strand": "measurement"
         }
        ]
       },
@@ -4316,15 +4297,7 @@
         "G2_Count_in_50s"
        ],
        "level": 12,
-       "grade_of": "G2",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g2-number-line-to-100",
-         "title": "Number line to 100",
-         "strand": "counting-place-value"
-        }
-       ]
+       "grade_of": "G2"
       },
       {
        "step": "g2-number-line-to-100",
@@ -4339,7 +4312,6 @@
         "standard"
        ],
        "requires": [
-        "g2-count-in-50s",
         "g1-10s-on-the-number-line-to-100"
        ],
        "chain": [
@@ -4363,12 +4335,6 @@
        "level": 13,
        "grade_of": "G2",
        "builds_on": [
-        {
-         "step": "g2-count-in-50s",
-         "title": "Count in 50s",
-         "strand": "counting-place-value",
-         "grade": "G2"
-        },
         {
          "step": "g1-10s-on-the-number-line-to-100",
          "title": "10s on the number line to 100",
@@ -4526,7 +4492,30 @@
         "G3_Represent_numbers_to_1000"
        ],
        "level": 1,
-       "grade_of": "G3"
+       "grade_of": "G3",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g4-numbers-to-100000",
+         "title": "Numbers to 100,000",
+         "strand": "counting-place-value"
+        },
+        {
+         "step": "g4-numbers-to-1000000",
+         "title": "Numbers to 1,000,000",
+         "strand": "counting-place-value"
+        },
+        {
+         "step": "g4-numbers-to-10000",
+         "title": "Numbers to 10,000",
+         "strand": "counting-place-value"
+        },
+        {
+         "step": "g4-read-and-write-numbers-to-1000000",
+         "title": "Read and write numbers to 1,000,000",
+         "strand": "counting-place-value"
+        }
+       ]
       },
       {
        "step": "g3-partition-numbers-to-1000",
@@ -4575,6 +4564,11 @@
          "step": "g4-partition-numbers-to-1000000",
          "title": "Partition numbers to 1,000,000",
          "strand": "counting-place-value"
+        },
+        {
+         "step": "g4-10-100-1000-10000-100000-more-or-less",
+         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+         "strand": "counting-place-value"
         }
        ]
       },
@@ -4621,21 +4615,6 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g4-read-and-write-numbers-to-1000000",
-         "title": "Read and write numbers to 1,000,000",
-         "strand": "counting-place-value"
-        },
-        {
-         "step": "g4-numbers-to-1000000",
-         "title": "Numbers to 1,000,000",
-         "strand": "counting-place-value"
-        },
-        {
-         "step": "g4-number-line-to-1000000",
-         "title": "Number line to 1,000,000",
-         "strand": "counting-place-value"
-        },
-        {
          "step": "g4-compare-and-order-numbers-to-1000000",
          "title": "Compare and order numbers to 1,000,000",
          "strand": "counting-place-value"
@@ -4643,6 +4622,16 @@
         {
          "step": "g3-round-to-the-nearest-10",
          "title": "Round to the nearest 10",
+         "strand": "counting-place-value"
+        },
+        {
+         "step": "g4-compare-and-order-numbers-to-100000",
+         "title": "Compare and order numbers to 100,000",
+         "strand": "counting-place-value"
+        },
+        {
+         "step": "g4-number-line-to-1000000",
+         "title": "Number line to 1,000,000",
          "strand": "counting-place-value"
         }
        ]
@@ -4718,7 +4707,7 @@
        ],
        "requires": [
         "g3-round-to-the-nearest-10",
-        "g2-number-line-to-100"
+        "g2-number-line-to-1000"
        ],
        "chain": [
         {
@@ -4752,8 +4741,8 @@
          "grade": "G3"
         },
         {
-         "step": "g2-number-line-to-100",
-         "title": "Number line to 100",
+         "step": "g2-number-line-to-1000",
+         "title": "Number line to 1,000",
          "strand": "counting-place-value",
          "grade": "G2"
         }
@@ -4835,7 +4824,7 @@
         "standard"
        ],
        "requires": [
-        "g3-round-to-the-nearest-10-100-or-1000"
+        "g3-represent-numbers-to-1000"
        ],
        "chain": [
         {
@@ -4867,8 +4856,8 @@
        "grade_of": "G4",
        "builds_on": [
         {
-         "step": "g3-round-to-the-nearest-10-100-or-1000",
-         "title": "Round to the nearest 10, 100 or 1,000",
+         "step": "g3-represent-numbers-to-1000",
+         "title": "Represent numbers to 1,000",
          "strand": "counting-place-value",
          "grade": "G3"
         }
@@ -4889,7 +4878,7 @@
        ],
        "requires": [
         "g4-numbers-to-10000",
-        "g3-round-to-the-nearest-10-100-or-1000"
+        "g3-represent-numbers-to-1000"
        ],
        "chain": [
         {
@@ -4927,8 +4916,8 @@
          "grade": "G4"
         },
         {
-         "step": "g3-round-to-the-nearest-10-100-or-1000",
-         "title": "Round to the nearest 10, 100 or 1,000",
+         "step": "g3-represent-numbers-to-1000",
+         "title": "Represent numbers to 1,000",
          "strand": "counting-place-value",
          "grade": "G3"
         }
@@ -4949,7 +4938,7 @@
        ],
        "requires": [
         "g4-numbers-to-100000",
-        "g3-number-line-to-1000"
+        "g3-represent-numbers-to-1000"
        ],
        "chain": [
         {
@@ -4987,8 +4976,8 @@
          "grade": "G4"
         },
         {
-         "step": "g3-number-line-to-1000",
-         "title": "Number line to 1,000",
+         "step": "g3-represent-numbers-to-1000",
+         "title": "Represent numbers to 1,000",
          "strand": "counting-place-value",
          "grade": "G3"
         }
@@ -5009,7 +4998,7 @@
        ],
        "requires": [
         "g4-numbers-to-1000000",
-        "g3-number-line-to-1000"
+        "g3-represent-numbers-to-1000"
        ],
        "chain": [
         {
@@ -5047,8 +5036,8 @@
          "grade": "G4"
         },
         {
-         "step": "g3-number-line-to-1000",
-         "title": "Number line to 1,000",
+         "step": "g3-represent-numbers-to-1000",
+         "title": "Represent numbers to 1,000",
          "strand": "counting-place-value",
          "grade": "G3"
         }
@@ -5069,7 +5058,7 @@
        ],
        "requires": [
         "g4-read-and-write-numbers-to-1000000",
-        "g3-round-to-the-nearest-10"
+        "g3-multiply-by-10"
        ],
        "chain": [
         {
@@ -5107,9 +5096,9 @@
          "grade": "G4"
         },
         {
-         "step": "g3-round-to-the-nearest-10",
-         "title": "Round to the nearest 10",
-         "strand": "counting-place-value",
+         "step": "g3-multiply-by-10",
+         "title": "Multiply by 10",
+         "strand": "multiplication-division-operations",
          "grade": "G3"
         }
        ]
@@ -5129,7 +5118,7 @@
        ],
        "requires": [
         "g4-powers-of-10",
-        "g3-round-to-the-nearest-10-100-or-1000"
+        "g3-partition-numbers-to-1000"
        ],
        "chain": [
         {
@@ -5167,8 +5156,8 @@
          "grade": "G4"
         },
         {
-         "step": "g3-round-to-the-nearest-10-100-or-1000",
-         "title": "Round to the nearest 10, 100 or 1,000",
+         "step": "g3-partition-numbers-to-1000",
+         "title": "Partition numbers to 1,000",
          "strand": "counting-place-value",
          "grade": "G3"
         }
@@ -5308,7 +5297,7 @@
        ],
        "requires": [
         "g4-number-line-to-1000000",
-        "g3-round-to-the-nearest-10-100-or-1000"
+        "g3-number-line-to-1000"
        ],
        "chain": [
         {
@@ -5346,8 +5335,8 @@
          "grade": "G4"
         },
         {
-         "step": "g3-round-to-the-nearest-10-100-or-1000",
-         "title": "Round to the nearest 10, 100 or 1,000",
+         "step": "g3-number-line-to-1000",
+         "title": "Number line to 1,000",
          "strand": "counting-place-value",
          "grade": "G3"
         }
@@ -5607,7 +5596,7 @@
        ],
        "requires": [
         "g4-round-within-1000000",
-        "g3-round-to-the-nearest-10"
+        "g3-multiply-by-10"
        ],
        "chain": [
         {
@@ -5645,9 +5634,9 @@
          "grade": "G4"
         },
         {
-         "step": "g3-round-to-the-nearest-10",
-         "title": "Round to the nearest 10",
-         "strand": "counting-place-value",
+         "step": "g3-multiply-by-10",
+         "title": "Multiply by 10",
+         "strand": "multiplication-division-operations",
          "grade": "G3"
         }
        ]
@@ -5667,7 +5656,7 @@
        ],
        "requires": [
         "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
-        "g3-round-to-the-nearest-10"
+        "g3-multiply-by-10"
        ],
        "chain": [
         {
@@ -5705,9 +5694,9 @@
          "grade": "G4"
         },
         {
-         "step": "g3-round-to-the-nearest-10",
-         "title": "Round to the nearest 10",
-         "strand": "counting-place-value",
+         "step": "g3-multiply-by-10",
+         "title": "Multiply by 10",
+         "strand": "multiplication-division-operations",
          "grade": "G3"
         }
        ]
@@ -5790,7 +5779,7 @@
        ],
        "requires": [
         "g5-numbers-to-1000000",
-        "g4-numbers-to-10000"
+        "g4-numbers-to-1000000"
        ],
        "chain": [
         {
@@ -5832,8 +5821,8 @@
          "grade": "G5"
         },
         {
-         "step": "g4-numbers-to-10000",
-         "title": "Numbers to 10,000",
+         "step": "g4-numbers-to-1000000",
+         "title": "Numbers to 1,000,000",
          "strand": "counting-place-value",
          "grade": "G4"
         }
@@ -5982,7 +5971,7 @@
        ],
        "requires": [
         "g5-powers-of-10",
-        "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+        "g4-number-line-to-1000000"
        ],
        "chain": [
         {
@@ -6024,8 +6013,8 @@
          "grade": "G5"
         },
         {
-         "step": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
-         "title": "Place value: 10 times and one tenth of a digit's value",
+         "step": "g4-number-line-to-1000000",
+         "title": "Number line to 1,000,000",
          "strand": "counting-place-value",
          "grade": "G4"
         }
@@ -6483,13 +6472,33 @@
        "connection": true,
        "needed_for": [
         {
+         "step": "g1-bonds-to-100-tens",
+         "title": "Bonds to 100 (tens)",
+         "strand": "addition-subtraction"
+        },
+        {
          "step": "g1-bonds-to-10",
          "title": "Bonds to 10",
          "strand": "addition-subtraction"
         },
         {
-         "step": "g1-bonds-to-100-tens",
-         "title": "Bonds to 100 (tens)",
+         "step": "g1-add-to-the-next-10",
+         "title": "Add to the next 10",
+         "strand": "addition-subtraction"
+        },
+        {
+         "step": "g1-subtract-across-10",
+         "title": "Subtract across 10",
+         "strand": "addition-subtraction"
+        },
+        {
+         "step": "g1-add-across-a-10",
+         "title": "Add across a 10",
+         "strand": "addition-subtraction"
+        },
+        {
+         "step": "g1-add-by-making-10",
+         "title": "Add by making 10",
          "strand": "addition-subtraction"
         }
        ]
@@ -6889,8 +6898,8 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g1-10-more-10-less",
-         "title": "10 more, 10 less",
+         "step": "g1-add-and-subtract-1s",
+         "title": "Add and subtract 1s",
          "strand": "addition-subtraction"
         }
        ]
@@ -6923,30 +6932,7 @@
         "K_Doubles"
        ],
        "level": 20,
-       "grade_of": "K",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g1-add-across-a-10",
-         "title": "Add across a 10",
-         "strand": "addition-subtraction"
-        },
-        {
-         "step": "g1-subtract-across-10",
-         "title": "Subtract across 10",
-         "strand": "addition-subtraction"
-        },
-        {
-         "step": "g1-add-by-making-10",
-         "title": "Add by making 10",
-         "strand": "addition-subtraction"
-        },
-        {
-         "step": "g1-add-to-the-next-10",
-         "title": "Add to the next 10",
-         "strand": "addition-subtraction"
-        }
-       ]
+       "grade_of": "K"
       },
       {
        "step": "k-subtraction-counting-back",
@@ -6976,7 +6962,15 @@
         "K_Subtraction_counting_back"
        ],
        "level": 21,
-       "grade_of": "K"
+       "grade_of": "K",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g1-add-and-subtract-1s",
+         "title": "Add and subtract 1s",
+         "strand": "addition-subtraction"
+        }
+       ]
       },
       {
        "step": "k-subtraction-finding-the-difference",
@@ -7009,11 +7003,6 @@
        "grade_of": "K",
        "connection": true,
        "needed_for": [
-        {
-         "step": "g1-add-and-subtract-1s",
-         "title": "Add and subtract 1s",
-         "strand": "addition-subtraction"
-        },
         {
          "step": "g1-mixed-addition-and-subtraction",
          "title": "Mixed addition and subtraction",
@@ -7207,7 +7196,8 @@
        ],
        "requires": [
         "g1-related-facts",
-        "k-subtraction-finding-the-difference"
+        "k-add-by-counting-on-within-20",
+        "k-subtraction-counting-back"
        ],
        "chain": [
         {
@@ -7233,8 +7223,14 @@
          "grade": "G1"
         },
         {
-         "step": "k-subtraction-finding-the-difference",
-         "title": "Subtraction - finding the difference",
+         "step": "k-add-by-counting-on-within-20",
+         "title": "Add by counting on within 10",
+         "strand": "addition-subtraction",
+         "grade": "K"
+        },
+        {
+         "step": "k-subtraction-counting-back",
+         "title": "Subtraction - counting back",
          "strand": "addition-subtraction",
          "grade": "K"
         }
@@ -7255,7 +7251,7 @@
        ],
        "requires": [
         "g1-add-and-subtract-1s",
-        "k-doubles"
+        "k-number-bonds-to-10"
        ],
        "chain": [
         {
@@ -7281,8 +7277,8 @@
          "grade": "G1"
         },
         {
-         "step": "k-doubles",
-         "title": "Doubles",
+         "step": "k-number-bonds-to-10",
+         "title": "Number bonds to 10",
          "strand": "addition-subtraction",
          "grade": "K"
         }
@@ -7319,15 +7315,7 @@
         "G1_Add_three_1digit_numbers"
        ],
        "level": 6,
-       "grade_of": "G1",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
-         "title": "Solve one-step word problems within 20 using bar models",
-         "strand": "addition-subtraction"
-        }
-       ]
+       "grade_of": "G1"
       },
       {
        "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
@@ -7343,8 +7331,8 @@
         "standard"
        ],
        "requires": [
-        "g1-add-three-1-digit-numbers",
-        "k-missing-number-problems"
+        "k-missing-number-problems",
+        "g1-fact-families-addition-and-subtraction-bonds-within-20"
        ],
        "chain": [
         {
@@ -7364,16 +7352,16 @@
        "grade_of": "G1",
        "builds_on": [
         {
-         "step": "g1-add-three-1-digit-numbers",
-         "title": "Add three 1-digit numbers",
-         "strand": "addition-subtraction",
-         "grade": "G1"
-        },
-        {
          "step": "k-missing-number-problems",
          "title": "Missing number problems",
          "strand": "addition-subtraction",
          "grade": "K"
+        },
+        {
+         "step": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+         "title": "Fact families - addition and subtraction bonds within 20",
+         "strand": "addition-subtraction",
+         "grade": "G1"
         }
        ]
       },
@@ -7392,7 +7380,7 @@
        ],
        "requires": [
         "g1-solve-one-step-word-problems-within-20-using-bar-models",
-        "k-doubles"
+        "k-number-bonds-to-10"
        ],
        "chain": [
         {
@@ -7418,8 +7406,8 @@
          "grade": "G1"
         },
         {
-         "step": "k-doubles",
-         "title": "Doubles",
+         "step": "k-number-bonds-to-10",
+         "title": "Number bonds to 10",
          "strand": "addition-subtraction",
          "grade": "K"
         }
@@ -7562,7 +7550,7 @@
        ],
        "requires": [
         "g1-bonds-to-100-tens",
-        "k-doubles"
+        "k-number-bonds-to-10"
        ],
        "chain": [
         {
@@ -7588,8 +7576,8 @@
          "grade": "G1"
         },
         {
-         "step": "k-doubles",
-         "title": "Doubles",
+         "step": "k-number-bonds-to-10",
+         "title": "Number bonds to 10",
          "strand": "addition-subtraction",
          "grade": "K"
         }
@@ -7610,7 +7598,7 @@
        ],
        "requires": [
         "g1-add-to-the-next-10",
-        "k-doubles"
+        "k-number-bonds-to-10"
        ],
        "chain": [
         {
@@ -7636,8 +7624,8 @@
          "grade": "G1"
         },
         {
-         "step": "k-doubles",
-         "title": "Doubles",
+         "step": "k-number-bonds-to-10",
+         "title": "Number bonds to 10",
          "strand": "addition-subtraction",
          "grade": "K"
         }
@@ -7658,7 +7646,7 @@
        ],
        "requires": [
         "g1-add-across-a-10",
-        "k-add-by-counting-on-within-20"
+        "k-partition-into-tens-and-ones"
        ],
        "chain": [
         {
@@ -7684,9 +7672,9 @@
          "grade": "G1"
         },
         {
-         "step": "k-add-by-counting-on-within-20",
-         "title": "Add by counting on within 10",
-         "strand": "addition-subtraction",
+         "step": "k-partition-into-tens-and-ones",
+         "title": "Partition into tens and ones",
+         "strand": "counting-place-value",
          "grade": "K"
         }
        ]
@@ -7706,7 +7694,7 @@
        ],
        "requires": [
         "g1-10-more-10-less",
-        "k-add-and-subtract-within-5-written-vertically-column-form"
+        "k-tens-to-100"
        ],
        "chain": [
         {
@@ -7732,9 +7720,9 @@
          "grade": "G1"
         },
         {
-         "step": "k-add-and-subtract-within-5-written-vertically-column-form",
-         "title": "Add and subtract within 5 written vertically (column form)",
-         "strand": "addition-subtraction",
+         "step": "k-tens-to-100",
+         "title": "Tens to 100",
+         "strand": "counting-place-value",
          "grade": "K"
         }
        ]
@@ -7754,7 +7742,7 @@
        ],
        "requires": [
         "g1-add-and-subtract-10s",
-        "k-add-or-subtract-1-or-2"
+        "k-partition-into-tens-and-ones"
        ],
        "chain": [
         {
@@ -7780,9 +7768,9 @@
          "grade": "G1"
         },
         {
-         "step": "k-add-or-subtract-1-or-2",
-         "title": "Add or subtract 1 or 2",
-         "strand": "addition-subtraction",
+         "step": "k-partition-into-tens-and-ones",
+         "title": "Partition into tens and ones",
+         "strand": "counting-place-value",
          "grade": "K"
         }
        ]
@@ -7802,7 +7790,7 @@
        ],
        "requires": [
         "g1-add-two-2-digit-numbers-not-across-a-10",
-        "k-add-or-subtract-1-or-2"
+        "k-partition-into-tens-and-ones"
        ],
        "chain": [
         {
@@ -7828,9 +7816,9 @@
          "grade": "G1"
         },
         {
-         "step": "k-add-or-subtract-1-or-2",
-         "title": "Add or subtract 1 or 2",
-         "strand": "addition-subtraction",
+         "step": "k-partition-into-tens-and-ones",
+         "title": "Partition into tens and ones",
+         "strand": "counting-place-value",
          "grade": "K"
         }
        ]
@@ -8001,7 +7989,7 @@
        ],
        "requires": [
         "g2-add-and-subtract-10s",
-        "g1-mixed-addition-and-subtraction"
+        "g1-add-and-subtract-10s"
        ],
        "chain": [
         {
@@ -8031,8 +8019,8 @@
          "grade": "G2"
         },
         {
-         "step": "g1-mixed-addition-and-subtraction",
-         "title": "Mixed addition and subtraction",
+         "step": "g1-add-and-subtract-10s",
+         "title": "Add and subtract 10s",
          "strand": "addition-subtraction",
          "grade": "G1"
         }
@@ -8997,15 +8985,7 @@
         "G2_Add_up_to_four_two_digit_numbers"
        ],
        "level": 22,
-       "grade_of": "G2",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g2-apply-number-bonds-within-10",
-         "title": "Apply number bonds within 10",
-         "strand": "addition-subtraction"
-        }
-       ]
+       "grade_of": "G2"
       },
       {
        "step": "g2-apply-number-bonds-within-10",
@@ -9021,7 +9001,6 @@
         "standard"
        ],
        "requires": [
-        "g2-add-up-to-four-two-digit-numbers",
         "g1-bonds-to-10"
        ],
        "chain": [
@@ -9045,12 +9024,6 @@
        "level": 23,
        "grade_of": "G2",
        "builds_on": [
-        {
-         "step": "g2-add-up-to-four-two-digit-numbers",
-         "title": "Add up to four two-digit numbers",
-         "strand": "addition-subtraction",
-         "grade": "G2"
-        },
         {
          "step": "g1-bonds-to-10",
          "title": "Bonds to 10",
@@ -9130,7 +9103,7 @@
        ],
        "requires": [
         "g3-add-two-4-digit-numbers-one-exchange",
-        "g2-inverse-operations"
+        "g2-add-two-numbers-across-a-100"
        ],
        "chain": [
         {
@@ -9165,8 +9138,8 @@
          "grade": "G3"
         },
         {
-         "step": "g2-inverse-operations",
-         "title": "Inverse operations",
+         "step": "g2-add-two-numbers-across-a-100",
+         "title": "Add two numbers (across a 100)",
          "strand": "addition-subtraction",
          "grade": "G2"
         }
@@ -9244,7 +9217,7 @@
        ],
        "requires": [
         "g3-subtract-two-4-digit-numbers-one-exchange",
-        "g2-inverse-operations"
+        "g2-subtract-two-numbers-across-a-100"
        ],
        "chain": [
         {
@@ -9279,8 +9252,8 @@
          "grade": "G3"
         },
         {
-         "step": "g2-inverse-operations",
-         "title": "Inverse operations",
+         "step": "g2-subtract-two-numbers-across-a-100",
+         "title": "Subtract two numbers (across a 100)",
          "strand": "addition-subtraction",
          "grade": "G2"
         }
@@ -9985,48 +9958,8 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g1-introduction-to-parts-and-whole",
-         "title": "Introduction to parts and whole",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g1-recognise-a-half",
-         "title": "Recognize a half",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g1-recognise-a-quarter",
-         "title": "Recognize a quarter",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g1-equal-and-unequal-parts",
-         "title": "Equal and unequal parts",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
          "step": "g1-find-a-half",
          "title": "Find a half",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g1-unit-fractions",
-         "title": "Unit fractions",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g1-find-a-quarter",
-         "title": "Find a quarter",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g1-find-the-whole",
-         "title": "Find the whole",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g1-recognise-three-quarters",
-         "title": "Recognize three quarters",
          "strand": "fractions-decimals-percentages"
         }
        ]
@@ -10409,6 +10342,11 @@
        "connection": true,
        "needed_for": [
         {
+         "step": "g2-multiples-of-2",
+         "title": "Multiples of 2",
+         "strand": "multiplication-division-operations"
+        },
+        {
          "step": "g3-correspondence-problems",
          "title": "Correspondence problems",
          "strand": "multiplication-division-operations"
@@ -10451,15 +10389,7 @@
         "G2_Use_arrays"
        ],
        "level": 5,
-       "grade_of": "G2",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g2-multiples-of-2",
-         "title": "Multiples of 2",
-         "strand": "multiplication-division-operations"
-        }
-       ]
+       "grade_of": "G2"
       },
       {
        "step": "g2-multiples-of-2",
@@ -10475,8 +10405,8 @@
         "standard"
        ],
        "requires": [
-        "g2-use-arrays",
-        "g1-count-in-2s-5s-and-10s"
+        "g1-count-in-2s-5s-and-10s",
+        "g2-multiplication-equal-groups"
        ],
        "chain": [
         {
@@ -10500,16 +10430,16 @@
        "grade_of": "G2",
        "builds_on": [
         {
-         "step": "g2-use-arrays",
-         "title": "Use arrays",
-         "strand": "multiplication-division-operations",
-         "grade": "G2"
-        },
-        {
          "step": "g1-count-in-2s-5s-and-10s",
          "title": "Count in 2s, 5s and 10s",
          "strand": "counting-place-value",
          "grade": "G1"
+        },
+        {
+         "step": "g2-multiplication-equal-groups",
+         "title": "Multiplication - equal groups",
+         "strand": "multiplication-division-operations",
+         "grade": "G2"
         }
        ]
       },
@@ -10629,23 +10559,8 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g3-multiples-of-3",
-         "title": "Multiples of 3",
-         "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g3-the-3-6-and-9-times-tables",
-         "title": "The 3, 6 and 9 times-tables",
-         "strand": "multiplication-division-operations"
-        },
-        {
          "step": "g3-multiply-and-divide-by-9",
          "title": "Multiply and divide by 9",
-         "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g3-6-times-table-and-division-facts",
-         "title": "6 times-table and division facts",
          "strand": "multiplication-division-operations"
         },
         {
@@ -10656,6 +10571,21 @@
         {
          "step": "g3-9-times-table-and-division-facts",
          "title": "9 times-table and division facts",
+         "strand": "multiplication-division-operations"
+        },
+        {
+         "step": "g3-the-3-6-and-9-times-tables",
+         "title": "The 3, 6 and 9 times-tables",
+         "strand": "multiplication-division-operations"
+        },
+        {
+         "step": "g3-multiples-of-3",
+         "title": "Multiples of 3",
+         "strand": "multiplication-division-operations"
+        },
+        {
+         "step": "g3-6-times-table-and-division-facts",
+         "title": "6 times-table and division facts",
          "strand": "multiplication-division-operations"
         }
        ]
@@ -10696,15 +10626,7 @@
         "G2_Multiply_by_4"
        ],
        "level": 10,
-       "grade_of": "G2",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g2-odd-and-even-numbers",
-         "title": "Odd and even numbers",
-         "strand": "multiplication-division-operations"
-        }
-       ]
+       "grade_of": "G2"
       },
       {
        "step": "g2-odd-and-even-numbers",
@@ -10720,7 +10642,6 @@
         "standard"
        ],
        "requires": [
-        "g2-multiply-by-4",
         "g1-count-in-2s-5s-and-10s"
        ],
        "chain": [
@@ -10744,12 +10665,6 @@
        "level": 11,
        "grade_of": "G2",
        "builds_on": [
-        {
-         "step": "g2-multiply-by-4",
-         "title": "Multiply by 4",
-         "strand": "multiplication-division-operations",
-         "grade": "G2"
-        },
         {
          "step": "g1-count-in-2s-5s-and-10s",
          "title": "Count in 2s, 5s and 10s",
@@ -10843,13 +10758,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g3-multiply-and-divide-by-7",
-         "title": "Multiply and divide by 7",
+         "step": "g3-7-times-table-and-division-facts",
+         "title": "7 times-table and division facts",
          "strand": "multiplication-division-operations"
         },
         {
-         "step": "g3-7-times-table-and-division-facts",
-         "title": "7 times-table and division facts",
+         "step": "g3-multiply-and-divide-by-7",
+         "title": "Multiply and divide by 7",
          "strand": "multiplication-division-operations"
         }
        ]
@@ -11762,11 +11677,6 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
-         "title": "Multi-step word problems: divide and interpret the remainder",
-         "strand": "multiplication-division-operations"
-        },
-        {
          "step": "g4-solve-problems-with-multiplication-and-division",
          "title": "Solve problems with multiplication and division",
          "strand": "multiplication-division-operations"
@@ -11774,6 +11684,11 @@
         {
          "step": "g4-solve-problems-with-multiplication",
          "title": "Solve problems with multiplication",
+         "strand": "multiplication-division-operations"
+        },
+        {
+         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+         "title": "Multi-step word problems: divide and interpret the remainder",
          "strand": "multiplication-division-operations"
         }
        ]
@@ -11859,15 +11774,7 @@
         "G3_Use_factor_pairs"
        ],
        "level": 19,
-       "grade_of": "G3",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g3-correspondence-problems",
-         "title": "Correspondence problems",
-         "strand": "multiplication-division-operations"
-        }
-       ]
+       "grade_of": "G3"
       },
       {
        "step": "g3-correspondence-problems",
@@ -11882,7 +11789,6 @@
         "standard"
        ],
        "requires": [
-        "g3-use-factor-pairs",
         "g2-multiplication-equal-groups"
        ],
        "chain": [
@@ -11910,12 +11816,6 @@
        "level": 20,
        "grade_of": "G3",
        "builds_on": [
-        {
-         "step": "g3-use-factor-pairs",
-         "title": "Use factor pairs",
-         "strand": "multiplication-division-operations",
-         "grade": "G3"
-        },
         {
          "step": "g2-multiplication-equal-groups",
          "title": "Multiplication - equal groups",
@@ -12008,9 +11908,9 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g4-divide-by-10-100-and-1000",
-         "title": "Divide by 10, 100 and 1,000",
-         "strand": "multiplication-division-operations"
+         "step": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+         "title": "Place value: 10 times and one tenth of a digit's value",
+         "strand": "counting-place-value"
         },
         {
          "step": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
@@ -12018,8 +11918,23 @@
          "strand": "multiplication-division-operations"
         },
         {
+         "step": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+         "strand": "counting-place-value"
+        },
+        {
+         "step": "g4-powers-of-10",
+         "title": "Powers of 10",
+         "strand": "counting-place-value"
+        },
+        {
          "step": "g4-multiply-by-10-100-and-1000",
          "title": "Multiply by 10, 100 and 1,000",
+         "strand": "multiplication-division-operations"
+        },
+        {
+         "step": "g4-divide-by-10-100-and-1000",
+         "title": "Divide by 10, 100 and 1,000",
          "strand": "multiplication-division-operations"
         }
        ]
@@ -12555,6 +12470,11 @@
        "connection": true,
        "needed_for": [
         {
+         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+         "title": "Multi-step word problems: divide and interpret the remainder",
+         "strand": "multiplication-division-operations"
+        },
+        {
          "step": "g5-long-division-with-remainders",
          "title": "Long division with remainders",
          "strand": "multiplication-division-operations"
@@ -12603,15 +12523,7 @@
         "G4_Efficient_division"
        ],
        "level": 9,
-       "grade_of": "G4",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g4-solve-problems-with-multiplication",
-         "title": "Solve problems with multiplication",
-         "strand": "multiplication-division-operations"
-        }
-       ]
+       "grade_of": "G4"
       },
       {
        "step": "g4-multiples",
@@ -13043,15 +12955,7 @@
         "G4_Multiples_of_10_100_and_1000"
        ],
        "level": 18,
-       "grade_of": "G4",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g4-multiplicative-comparison-times-as-many",
-         "title": "Multiplicative comparison: times as many",
-         "strand": "multiplication-division-operations"
-        }
-       ]
+       "grade_of": "G4"
       },
       {
        "step": "g4-multiplicative-comparison-times-as-many",
@@ -13067,7 +12971,6 @@
         "standard"
        ],
        "requires": [
-        "g4-multiples-of-10-100-and-1000",
         "g3-correspondence-problems"
        ],
        "chain": [
@@ -13099,12 +13002,6 @@
        "level": 19,
        "grade_of": "G4",
        "builds_on": [
-        {
-         "step": "g4-multiples-of-10-100-and-1000",
-         "title": "Multiples of 10, 100 and 1,000",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        },
         {
          "step": "g3-correspondence-problems",
          "title": "Correspondence problems",
@@ -13157,15 +13054,7 @@
         "G4_Multiplicative_comparison_word_problems"
        ],
        "level": 20,
-       "grade_of": "G4",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
-         "title": "Multi-step word problems: divide and interpret the remainder",
-         "strand": "multiplication-division-operations"
-        }
-       ]
+       "grade_of": "G4"
       },
       {
        "step": "g4-solve-problems-with-multiplication",
@@ -13181,8 +13070,8 @@
         "standard"
        ],
        "requires": [
-        "g4-efficient-division",
-        "g3-two-step-word-problems-with-the-four-operations"
+        "g3-two-step-word-problems-with-the-four-operations",
+        "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
        ],
        "chain": [
         {
@@ -13214,16 +13103,16 @@
        "grade_of": "G4",
        "builds_on": [
         {
-         "step": "g4-efficient-division",
-         "title": "Efficient division",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        },
-        {
          "step": "g3-two-step-word-problems-with-the-four-operations",
          "title": "Two-step word problems with the four operations",
          "strand": "multiplication-division-operations",
          "grade": "G3"
+        },
+        {
+         "step": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+         "title": "Multiply up to a 4-digit number by a 1-digit number",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
         }
        ]
       },
@@ -13241,8 +13130,8 @@
         "standard"
        ],
        "requires": [
-        "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
-        "g3-two-step-word-problems-with-the-four-operations"
+        "g3-two-step-word-problems-with-the-four-operations",
+        "g4-divide-with-remainders"
        ],
        "chain": [
         {
@@ -13274,16 +13163,16 @@
        "grade_of": "G4",
        "builds_on": [
         {
-         "step": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
-         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-         "strand": "multiplication-division-operations",
-         "grade": "G4"
-        },
-        {
          "step": "g3-two-step-word-problems-with-the-four-operations",
          "title": "Two-step word problems with the four operations",
          "strand": "multiplication-division-operations",
          "grade": "G3"
+        },
+        {
+         "step": "g4-divide-with-remainders",
+         "title": "Divide with remainders",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
         }
        ]
       },
@@ -13401,15 +13290,7 @@
         "G5_Add_and_subtract_integers"
        ],
        "level": 1,
-       "grade_of": "G5",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
-         "title": "Multiply up to a 4-digit number by a 2-digit number",
-         "strand": "multiplication-division-operations"
-        }
-       ]
+       "grade_of": "G5"
       },
       {
        "step": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
@@ -13425,7 +13306,6 @@
         "standard"
        ],
        "requires": [
-        "g5-add-and-subtract-integers",
         "g4-multiply-a-2-digit-number-by-a-2-digit-number"
        ],
        "chain": [
@@ -13461,12 +13341,6 @@
        "level": 2,
        "grade_of": "G5",
        "builds_on": [
-        {
-         "step": "g5-add-and-subtract-integers",
-         "title": "Add and subtract integers",
-         "strand": "multiplication-division-operations",
-         "grade": "G5"
-        },
         {
          "step": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
          "title": "Multiply a 2-digit number by a 2-digit number",
@@ -14135,15 +14009,7 @@
        "built": true,
        "lessons": [],
        "level": 13,
-       "grade_of": "G5",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g5-mental-calculations-and-estimation",
-         "title": "Mental calculations and estimation",
-         "strand": "multiplication-division-operations"
-        }
-       ]
+       "grade_of": "G5"
       },
       {
        "step": "g5-mental-calculations-and-estimation",
@@ -14158,7 +14024,6 @@
         "standard"
        ],
        "requires": [
-        "g5-common-multiples",
         "g4-round-to-check-answers"
        ],
        "chain": [
@@ -14194,12 +14059,6 @@
        "level": 14,
        "grade_of": "G5",
        "builds_on": [
-        {
-         "step": "g5-common-multiples",
-         "title": "Common multiples",
-         "strand": "multiplication-division-operations",
-         "grade": "G5"
-        },
         {
          "step": "g4-round-to-check-answers",
          "title": "Round to check answers",
@@ -15165,7 +15024,7 @@
         "standard"
        ],
        "requires": [
-        "pk-even-and-odd-sharing"
+        "pk-composition-to-10"
        ],
        "chain": [
         {
@@ -15186,9 +15045,9 @@
        "grade_of": "G1",
        "builds_on": [
         {
-         "step": "pk-even-and-odd-sharing",
-         "title": "Even and odd sharing",
-         "strand": "multiplication-division-operations",
+         "step": "pk-composition-to-10",
+         "title": "Composition to 10",
+         "strand": "counting-place-value",
          "grade": "PK"
         }
        ]
@@ -15208,7 +15067,7 @@
        ],
        "requires": [
         "g1-introduction-to-parts-and-whole",
-        "pk-even-and-odd-sharing"
+        "pk-sharing"
        ],
        "chain": [
         {
@@ -15235,8 +15094,8 @@
          "grade": "G1"
         },
         {
-         "step": "pk-even-and-odd-sharing",
-         "title": "Even and odd sharing",
+         "step": "pk-sharing",
+         "title": "Sharing",
          "strand": "multiplication-division-operations",
          "grade": "PK"
         }
@@ -15256,8 +15115,7 @@
         "standard"
        ],
        "requires": [
-        "g1-equal-and-unequal-parts",
-        "pk-even-and-odd-sharing"
+        "g1-equal-and-unequal-parts"
        ],
        "chain": [
         {
@@ -15282,12 +15140,6 @@
          "title": "Equal and unequal parts",
          "strand": "fractions-decimals-percentages",
          "grade": "G1"
-        },
-        {
-         "step": "pk-even-and-odd-sharing",
-         "title": "Even and odd sharing",
-         "strand": "multiplication-division-operations",
-         "grade": "PK"
         }
        ]
       },
@@ -15354,8 +15206,7 @@
         "standard"
        ],
        "requires": [
-        "g1-find-a-half",
-        "pk-even-and-odd-sharing"
+        "g1-find-a-half"
        ],
        "chain": [
         {
@@ -15380,12 +15231,6 @@
          "title": "Find a half",
          "strand": "fractions-decimals-percentages",
          "grade": "G1"
-        },
-        {
-         "step": "pk-even-and-odd-sharing",
-         "title": "Even and odd sharing",
-         "strand": "multiplication-division-operations",
-         "grade": "PK"
         }
        ]
       },
@@ -15404,7 +15249,7 @@
        ],
        "requires": [
         "g1-recognise-a-quarter",
-        "pk-even-and-odd-sharing"
+        "pk-sharing"
        ],
        "chain": [
         {
@@ -15431,8 +15276,8 @@
          "grade": "G1"
         },
         {
-         "step": "pk-even-and-odd-sharing",
-         "title": "Even and odd sharing",
+         "step": "pk-sharing",
+         "title": "Sharing",
          "strand": "multiplication-division-operations",
          "grade": "PK"
         }
@@ -15452,8 +15297,7 @@
         "standard"
        ],
        "requires": [
-        "g1-find-a-quarter",
-        "pk-even-and-odd-sharing"
+        "g1-find-a-quarter"
        ],
        "chain": [
         {
@@ -15478,12 +15322,6 @@
          "title": "Find a quarter",
          "strand": "fractions-decimals-percentages",
          "grade": "G1"
-        },
-        {
-         "step": "pk-even-and-odd-sharing",
-         "title": "Even and odd sharing",
-         "strand": "multiplication-division-operations",
-         "grade": "PK"
         }
        ]
       },
@@ -15500,8 +15338,7 @@
         "standard"
        ],
        "requires": [
-        "g1-find-the-whole",
-        "pk-even-and-odd-sharing"
+        "g1-find-the-whole"
        ],
        "chain": [
         {
@@ -15526,12 +15363,6 @@
          "title": "Find the whole",
          "strand": "fractions-decimals-percentages",
          "grade": "G1"
-        },
-        {
-         "step": "pk-even-and-odd-sharing",
-         "title": "Even and odd sharing",
-         "strand": "multiplication-division-operations",
-         "grade": "PK"
         }
        ]
       },
@@ -15549,8 +15380,7 @@
         "standard"
        ],
        "requires": [
-        "g1-unit-fractions",
-        "pk-even-and-odd-sharing"
+        "g1-unit-fractions"
        ],
        "chain": [
         {
@@ -15575,12 +15405,6 @@
          "title": "Unit fractions",
          "strand": "fractions-decimals-percentages",
          "grade": "G1"
-        },
-        {
-         "step": "pk-even-and-odd-sharing",
-         "title": "Even and odd sharing",
-         "strand": "multiplication-division-operations",
-         "grade": "PK"
         }
        ]
       }
@@ -15604,7 +15428,8 @@
         "standard"
        ],
        "requires": [
-        "g1-recognise-three-quarters"
+        "g1-compose-and-recompose-shapes",
+        "g1-equal-and-unequal-parts"
        ],
        "chain": [
         {
@@ -15629,8 +15454,14 @@
        "grade_of": "G2",
        "builds_on": [
         {
-         "step": "g1-recognise-three-quarters",
-         "title": "Recognize three quarters",
+         "step": "g1-compose-and-recompose-shapes",
+         "title": "Compose and recompose shapes",
+         "strand": "geometry",
+         "grade": "G1"
+        },
+        {
+         "step": "g1-equal-and-unequal-parts",
+         "title": "Equal and unequal parts",
          "strand": "fractions-decimals-percentages",
          "grade": "G1"
         }
@@ -16039,13 +15870,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g4-subtract-two-mixed-numbers",
-         "title": "Subtract two mixed numbers",
+         "step": "g4-compare-fractions-less-than-1",
+         "title": "Compare fractions less than 1",
          "strand": "fractions-decimals-percentages"
         },
         {
-         "step": "g4-add-two-mixed-numbers",
-         "title": "Add two mixed numbers",
+         "step": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+         "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
          "strand": "fractions-decimals-percentages"
         },
         {
@@ -16059,13 +15890,38 @@
          "strand": "fractions-decimals-percentages"
         },
         {
+         "step": "g4-subtract-two-mixed-numbers",
+         "title": "Subtract two mixed numbers",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g4-add-fractions-within-1",
+         "title": "Add fractions within 1",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g3-measure-to-the-half-and-quarter-inch",
+         "title": "Measure to the half and quarter inch",
+         "strand": "measurement"
+        },
+        {
          "step": "g4-order-fractions-less-than-1",
          "title": "Order fractions less than 1",
          "strand": "fractions-decimals-percentages"
         },
         {
-         "step": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
-         "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
+         "step": "g4-add-to-a-mixed-number",
+         "title": "Add to a mixed number",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g4-add-fractions-with-total-greater-than-1",
+         "title": "Add fractions with total greater than 1",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g4-add-two-mixed-numbers",
+         "title": "Add two mixed numbers",
          "strand": "fractions-decimals-percentages"
         },
         {
@@ -16076,26 +15932,6 @@
         {
          "step": "g4-compare-and-order-fractions-greater-than-1",
          "title": "Compare and order fractions greater than 1",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g4-add-fractions-within-1",
-         "title": "Add fractions within 1",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g4-add-fractions-with-total-greater-than-1",
-         "title": "Add fractions with total greater than 1",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g4-add-to-a-mixed-number",
-         "title": "Add to a mixed number",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g4-compare-fractions-less-than-1",
-         "title": "Compare fractions less than 1",
          "strand": "fractions-decimals-percentages"
         }
        ]
@@ -18542,8 +18378,8 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g5-divide-by-a-decimal",
-         "title": "Divide by a decimal",
+         "step": "g5-multiply-decimals-by-integers",
+         "title": "Multiply decimals by integers",
          "strand": "fractions-decimals-percentages"
         },
         {
@@ -18557,18 +18393,18 @@
          "strand": "fractions-decimals-percentages"
         },
         {
-         "step": "g5-add-and-subtract-decimals",
-         "title": "Add and subtract decimals",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
          "step": "g5-divide-decimals-by-integers",
          "title": "Divide decimals by integers",
          "strand": "fractions-decimals-percentages"
         },
         {
-         "step": "g5-multiply-decimals-by-integers",
-         "title": "Multiply decimals by integers",
+         "step": "g5-divide-by-a-decimal",
+         "title": "Divide by a decimal",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g5-add-and-subtract-decimals",
+         "title": "Add and subtract decimals",
          "strand": "fractions-decimals-percentages"
         }
        ]
@@ -18620,6 +18456,11 @@
         {
          "step": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
          "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
+         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
          "strand": "fractions-decimals-percentages"
         },
         {
@@ -18804,15 +18645,7 @@
         "G4_Round_to_1_decimal_place"
        ],
        "level": 37,
-       "grade_of": "G4",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
-         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
-         "strand": "fractions-decimals-percentages"
-        }
-       ]
+       "grade_of": "G4"
       },
       {
        "step": "g4-understand-percentages",
@@ -19700,15 +19533,7 @@
         "G5_Round_decimals"
        ],
        "level": 5,
-       "grade_of": "G5",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
-         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
-         "strand": "fractions-decimals-percentages"
-        }
-       ]
+       "grade_of": "G5"
       },
       {
        "step": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
@@ -19724,8 +19549,9 @@
         "standard"
        ],
        "requires": [
-        "g5-round-decimals",
-        "g4-round-to-1-decimal-place"
+        "g4-thousandths-on-a-place-value-chart",
+        "g5-powers-of-10",
+        "g5-divide-by-10-100-and-1000"
        ],
        "chain": [
         {
@@ -19762,16 +19588,22 @@
        "grade_of": "G5",
        "builds_on": [
         {
-         "step": "g5-round-decimals",
-         "title": "Round decimals",
+         "step": "g4-thousandths-on-a-place-value-chart",
+         "title": "Thousandths on a place value chart",
          "strand": "fractions-decimals-percentages",
+         "grade": "G4"
+        },
+        {
+         "step": "g5-powers-of-10",
+         "title": "Powers of 10",
+         "strand": "counting-place-value",
          "grade": "G5"
         },
         {
-         "step": "g4-round-to-1-decimal-place",
-         "title": "Round to 1 decimal place",
-         "strand": "fractions-decimals-percentages",
-         "grade": "G4"
+         "step": "g5-divide-by-10-100-and-1000",
+         "title": "Divide by 10, 100 and 1,000",
+         "strand": "multiplication-division-operations",
+         "grade": "G5"
         }
        ]
       },
@@ -21221,7 +21053,7 @@
        ],
        "requires": [
         "g5-decimal-and-fraction-equivalents",
-        "g4-subtract-fractions"
+        "g4-convert-improper-fractions-to-mixed-numbers"
        ],
        "chain": [
         {
@@ -21264,8 +21096,8 @@
          "grade": "G5"
         },
         {
-         "step": "g4-subtract-fractions",
-         "title": "Subtract fractions",
+         "step": "g4-convert-improper-fractions-to-mixed-numbers",
+         "title": "Convert improper fractions to mixed numbers",
          "strand": "fractions-decimals-percentages",
          "grade": "G4"
         }
@@ -21673,8 +21505,8 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "pk-compare-mass-spring",
-         "title": "Compare mass",
+         "step": "pk-explore-capacity",
+         "title": "Explore capacity",
          "strand": "measurement"
         }
        ]
@@ -21726,7 +21558,7 @@
         "standard"
        ],
        "requires": [
-        "pk-compare-capacity"
+        "pk-compare-mass"
        ],
        "chain": [],
        "built": true,
@@ -21738,8 +21570,8 @@
        "grade_of": "PK",
        "builds_on": [
         {
-         "step": "pk-compare-capacity",
-         "title": "Compare capacity",
+         "step": "pk-compare-mass",
+         "title": "Compare mass",
          "strand": "measurement",
          "grade": "PK"
         }
@@ -21845,15 +21677,7 @@
        ],
        "critical_from": "essential",
        "level": 9,
-       "grade_of": "PK",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "pk-explore-capacity",
-         "title": "Explore capacity",
-         "strand": "measurement"
-        }
-       ]
+       "grade_of": "PK"
       },
       {
        "step": "pk-explore-capacity",
@@ -21869,7 +21693,7 @@
         "standard"
        ],
        "requires": [
-        "pk-find-a-balance"
+        "pk-compare-capacity"
        ],
        "chain": [],
        "built": true,
@@ -21881,8 +21705,8 @@
        "grade_of": "PK",
        "builds_on": [
         {
-         "step": "pk-find-a-balance",
-         "title": "Find a balance",
+         "step": "pk-compare-capacity",
+         "title": "Compare capacity",
          "strand": "measurement",
          "grade": "PK"
         }
@@ -22086,15 +21910,7 @@
         "K_Sort_count_find_total"
        ],
        "level": 1,
-       "grade_of": "K",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "k-compare-lengths-and-heights",
-         "title": "Compare lengths and heights",
-         "strand": "measurement"
-        }
-       ]
+       "grade_of": "K"
       },
       {
        "step": "k-compare-lengths-and-heights",
@@ -22110,7 +21926,6 @@
         "standard"
        ],
        "requires": [
-        "k-sort-into-categories-count-each-group-and-find-the-total",
         "pk-compare-height"
        ],
        "chain": [
@@ -22126,12 +21941,6 @@
        "level": 2,
        "grade_of": "K",
        "builds_on": [
-        {
-         "step": "k-sort-into-categories-count-each-group-and-find-the-total",
-         "title": "Sort into categories, count each group and find the total",
-         "strand": "measurement",
-         "grade": "K"
-        },
         {
          "step": "pk-compare-height",
          "title": "Compare height",
@@ -22248,15 +22057,7 @@
         "K_Compare_mass"
        ],
        "level": 5,
-       "grade_of": "K",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "k-full-and-empty",
-         "title": "Full and empty",
-         "strand": "measurement"
-        }
-       ]
+       "grade_of": "K"
       },
       {
        "step": "k-full-and-empty",
@@ -22270,7 +22071,6 @@
         "standard"
        ],
        "requires": [
-        "k-compare-mass",
         "pk-explore-capacity"
        ],
        "chain": [
@@ -22286,12 +22086,6 @@
        "level": 6,
        "grade_of": "K",
        "builds_on": [
-        {
-         "step": "k-compare-mass",
-         "title": "Compare mass",
-         "strand": "measurement",
-         "grade": "K"
-        },
         {
          "step": "pk-explore-capacity",
          "title": "Explore capacity",
@@ -22493,25 +22287,7 @@
         "K_Months_of_the_year"
        ],
        "level": 12,
-       "grade_of": "K",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g1-o-clock-and-half-past",
-         "title": "O'clock and half past",
-         "strand": "measurement"
-        },
-        {
-         "step": "g1-hours-in-a-day",
-         "title": "Hours in a day",
-         "strand": "measurement"
-        },
-        {
-         "step": "g1-minutes-in-an-hour",
-         "title": "Minutes in an hour",
-         "strand": "measurement"
-        }
-       ]
+       "grade_of": "K"
       }
      ]
     },
@@ -22737,7 +22513,7 @@
         "standard"
        ],
        "requires": [
-        "k-months-of-the-year"
+        "k-count-within-20"
        ],
        "chain": [
         {
@@ -22757,9 +22533,9 @@
        "grade_of": "G1",
        "builds_on": [
         {
-         "step": "k-months-of-the-year",
-         "title": "Months of the year",
-         "strand": "measurement",
+         "step": "k-count-within-20",
+         "title": "Count within 20",
+         "strand": "counting-place-value",
          "grade": "K"
         }
        ]
@@ -22776,8 +22552,7 @@
         "standard"
        ],
        "requires": [
-        "g1-o-clock-and-half-past",
-        "k-months-of-the-year"
+        "g1-o-clock-and-half-past"
        ],
        "chain": [
         {
@@ -22801,12 +22576,6 @@
          "title": "O'clock and half past",
          "strand": "measurement",
          "grade": "G1"
-        },
-        {
-         "step": "k-months-of-the-year",
-         "title": "Months of the year",
-         "strand": "measurement",
-         "grade": "K"
         }
        ]
       },
@@ -22823,7 +22592,7 @@
        ],
        "requires": [
         "g1-hours-in-a-day",
-        "k-months-of-the-year"
+        "g1-count-in-2s-5s-and-10s"
        ],
        "chain": [
         {
@@ -22849,10 +22618,10 @@
          "grade": "G1"
         },
         {
-         "step": "k-months-of-the-year",
-         "title": "Months of the year",
-         "strand": "measurement",
-         "grade": "K"
+         "step": "g1-count-in-2s-5s-and-10s",
+         "title": "Count in 2s, 5s and 10s",
+         "strand": "counting-place-value",
+         "grade": "G1"
         }
        ]
       },
@@ -22908,7 +22677,7 @@
         "standard"
        ],
        "requires": [
-        "g1-order-lengths-and-heights"
+        "g1-10s-and-1s-on-the-number-line-to-100"
        ],
        "chain": [
         {
@@ -22932,9 +22701,9 @@
        "grade_of": "G2",
        "builds_on": [
         {
-         "step": "g1-order-lengths-and-heights",
-         "title": "Order lengths and heights",
-         "strand": "measurement",
+         "step": "g1-10s-and-1s-on-the-number-line-to-100",
+         "title": "10s and 1s on the number line to 100",
+         "strand": "counting-place-value",
          "grade": "G1"
         }
        ]
@@ -23185,8 +22954,8 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g2-add-lengths",
-         "title": "Add lengths",
+         "step": "g2-solve-longer-by-problems-using-bar-models",
+         "title": "Solve 'longer by' problems using bar models",
          "strand": "measurement"
         }
        ]
@@ -23205,8 +22974,8 @@
         "standard"
        ],
        "requires": [
-        "g2-compare-lengths",
-        "g1-order-lengths-and-heights"
+        "g1-order-lengths-and-heights",
+        "g2-measure-in-metres-and-centimetres"
        ],
        "chain": [
         {
@@ -23230,16 +22999,16 @@
        "grade_of": "G2",
        "builds_on": [
         {
-         "step": "g2-compare-lengths",
-         "title": "Compare lengths",
-         "strand": "measurement",
-         "grade": "G2"
-        },
-        {
          "step": "g1-order-lengths-and-heights",
          "title": "Order lengths and heights",
          "strand": "measurement",
          "grade": "G1"
+        },
+        {
+         "step": "g2-measure-in-metres-and-centimetres",
+         "title": "Measure in meters and centimeters",
+         "strand": "measurement",
+         "grade": "G2"
         }
        ]
       },
@@ -23407,15 +23176,7 @@
         "G2_Measure_set_of_objects_nearest_unit"
        ],
        "level": 11,
-       "grade_of": "G2",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g3-partition-shapes-into-equal-areas",
-         "title": "Partition shapes into equal areas",
-         "strand": "measurement"
-        }
-       ]
+       "grade_of": "G2"
       },
       {
        "step": "g2-record-the-measurement-data-in-a-table",
@@ -23495,11 +23256,6 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g2-solve-longer-by-problems-using-bar-models",
-         "title": "Solve 'longer by' problems using bar models",
-         "strand": "measurement"
-        },
-        {
          "step": "g3-build-a-line-plot-from-inch-measurements",
          "title": "Build a line plot from inch measurements",
          "strand": "measurement"
@@ -23520,8 +23276,8 @@
         "standard"
        ],
        "requires": [
-        "g2-show-measurement-data-on-a-line-plot",
-        "g1-order-lengths-and-heights"
+        "g1-order-lengths-and-heights",
+        "g2-compare-lengths"
        ],
        "chain": [
         {
@@ -23545,16 +23301,16 @@
        "grade_of": "G2",
        "builds_on": [
         {
-         "step": "g2-show-measurement-data-on-a-line-plot",
-         "title": "Show measurement data on a line plot",
-         "strand": "measurement",
-         "grade": "G2"
-        },
-        {
          "step": "g1-order-lengths-and-heights",
          "title": "Order lengths and heights",
          "strand": "measurement",
          "grade": "G1"
+        },
+        {
+         "step": "g2-compare-lengths",
+         "title": "Compare lengths",
+         "strand": "measurement",
+         "grade": "G2"
         }
        ]
       },
@@ -23624,7 +23380,7 @@
         "standard"
        ],
        "requires": [
-        "g1-minutes-in-an-hour"
+        "g1-count-in-2s-5s-and-10s"
        ],
        "chain": [
         {
@@ -23648,9 +23404,9 @@
        "grade_of": "G2",
        "builds_on": [
         {
-         "step": "g1-minutes-in-an-hour",
-         "title": "Minutes in an hour",
-         "strand": "measurement",
+         "step": "g1-count-in-2s-5s-and-10s",
+         "title": "Count in 2s, 5s and 10s",
+         "strand": "counting-place-value",
          "grade": "G1"
         }
        ]
@@ -23669,8 +23425,7 @@
         "standard"
        ],
        "requires": [
-        "g2-pounds-and-pence-us-dollars-cents",
-        "g1-minutes-in-an-hour"
+        "g2-pounds-and-pence-us-dollars-cents"
        ],
        "chain": [
         {
@@ -23698,12 +23453,6 @@
          "title": "Riyals and dirhams",
          "strand": "measurement",
          "grade": "G2"
-        },
-        {
-         "step": "g1-minutes-in-an-hour",
-         "title": "Minutes in an hour",
-         "strand": "measurement",
-         "grade": "G1"
         }
        ]
       },
@@ -23722,7 +23471,7 @@
        ],
        "requires": [
         "g2-convert-pounds-and-pence-us-dollars-cents",
-        "g1-minutes-in-an-hour"
+        "g1-add-two-2-digit-numbers-across-a-10"
        ],
        "chain": [
         {
@@ -23752,9 +23501,9 @@
          "grade": "G2"
         },
         {
-         "step": "g1-minutes-in-an-hour",
-         "title": "Minutes in an hour",
-         "strand": "measurement",
+         "step": "g1-add-two-2-digit-numbers-across-a-10",
+         "title": "Add two 2-digit numbers (across a 10)",
+         "strand": "addition-subtraction",
          "grade": "G1"
         }
        ]
@@ -23773,8 +23522,7 @@
         "standard"
        ],
        "requires": [
-        "g2-add-money-us-dollars-cents",
-        "g1-minutes-in-an-hour"
+        "g2-add-money-us-dollars-cents"
        ],
        "chain": [
         {
@@ -23802,12 +23550,6 @@
          "title": "Add money (riyals and dirhams)",
          "strand": "measurement",
          "grade": "G2"
-        },
-        {
-         "step": "g1-minutes-in-an-hour",
-         "title": "Minutes in an hour",
-         "strand": "measurement",
-         "grade": "G1"
         }
        ]
       },
@@ -24177,7 +23919,8 @@
         "standard"
        ],
        "requires": [
-        "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
+        "g2-understand-the-whole",
+        "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
        ],
        "chain": [
         {
@@ -24205,9 +23948,15 @@
        "grade_of": "G3",
        "builds_on": [
         {
-         "step": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
-         "title": "Measure lengths of a set of objects to the nearest whole unit",
-         "strand": "measurement",
+         "step": "g2-understand-the-whole",
+         "title": "Understand the whole",
+         "strand": "fractions-decimals-percentages",
+         "grade": "G2"
+        },
+        {
+         "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+         "title": "Partition a rectangle into rows and columns of squares",
+         "strand": "fractions-decimals-percentages",
          "grade": "G2"
         }
        ]
@@ -24226,7 +23975,7 @@
         "standard"
        ],
        "requires": [
-        "g2-solve-shorter-by-problems-using-bar-models"
+        "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
        ],
        "chain": [
         {
@@ -24254,9 +24003,9 @@
        "grade_of": "G3",
        "builds_on": [
         {
-         "step": "g2-solve-shorter-by-problems-using-bar-models",
-         "title": "Solve 'shorter by' problems using bar models",
-         "strand": "measurement",
+         "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+         "title": "Partition a rectangle into rows and columns of squares",
+         "strand": "fractions-decimals-percentages",
          "grade": "G2"
         }
        ]
@@ -24324,8 +24073,7 @@
         "standard"
        ],
        "requires": [
-        "g3-count-squares",
-        "g2-solve-shorter-by-problems-using-bar-models"
+        "g3-count-squares"
        ],
        "chain": [
         {
@@ -24357,12 +24105,6 @@
          "title": "Count squares",
          "strand": "measurement",
          "grade": "G3"
-        },
-        {
-         "step": "g2-solve-shorter-by-problems-using-bar-models",
-         "title": "Solve 'shorter by' problems using bar models",
-         "strand": "measurement",
-         "grade": "G2"
         }
        ]
       },
@@ -24779,7 +24521,20 @@
         "G3_Measure_and_estimate_mass_and_liquid_volume"
        ],
        "level": 14,
-       "grade_of": "G3"
+       "grade_of": "G3",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g4-kilograms-and-kilometres",
+         "title": "Kilograms and kilometers",
+         "strand": "measurement"
+        },
+        {
+         "step": "g4-millimetres-and-millilitres",
+         "title": "Millimeters and milliliters",
+         "strand": "measurement"
+        }
+       ]
       },
       {
        "step": "g3-perimeter-of-polygons",
@@ -24819,15 +24574,7 @@
         "G3_Perimeter_of_polygons"
        ],
        "level": 15,
-       "grade_of": "G3",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g3-measure-to-the-half-and-quarter-inch",
-         "title": "Measure to the half and quarter inch",
-         "strand": "measurement"
-        }
-       ]
+       "grade_of": "G3"
       },
       {
        "step": "g3-compare-amounts-of-money",
@@ -25152,8 +24899,8 @@
         "standard"
        ],
        "requires": [
-        "g3-perimeter-of-polygons",
-        "g2-measure-in-metres-and-centimetres"
+        "g2-measure-in-metres-and-centimetres",
+        "g3-fractions-on-a-number-line"
        ],
        "chain": [
         {
@@ -25181,16 +24928,16 @@
        "grade_of": "G3",
        "builds_on": [
         {
-         "step": "g3-perimeter-of-polygons",
-         "title": "Perimeter of polygons",
-         "strand": "measurement",
-         "grade": "G3"
-        },
-        {
          "step": "g2-measure-in-metres-and-centimetres",
          "title": "Measure in meters and centimeters",
          "strand": "measurement",
          "grade": "G2"
+        },
+        {
+         "step": "g3-fractions-on-a-number-line",
+         "title": "Fractions on a number line",
+         "strand": "fractions-decimals-percentages",
+         "grade": "G3"
         }
        ]
       },
@@ -25362,45 +25109,7 @@
         "G3_Convert_between_pounds_and_pence"
        ],
        "level": 26,
-       "grade_of": "G3",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g4-kilograms-and-kilometres",
-         "title": "Kilograms and kilometers",
-         "strand": "measurement"
-        },
-        {
-         "step": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
-         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
-         "strand": "measurement"
-        },
-        {
-         "step": "g4-customary-capacity-cups-pints-quarts-and-gallons",
-         "title": "Customary capacity: cups, pints, quarts and gallons",
-         "strand": "measurement"
-        },
-        {
-         "step": "g4-convert-between-metric-and-imperial-units",
-         "title": "Convert between metric and imperial units",
-         "strand": "measurement"
-        },
-        {
-         "step": "g4-convert-units-of-time",
-         "title": "Convert units of time",
-         "strand": "measurement"
-        },
-        {
-         "step": "g4-millimetres-and-millilitres",
-         "title": "Millimeters and milliliters",
-         "strand": "measurement"
-        },
-        {
-         "step": "g4-convert-units-of-length",
-         "title": "Convert units of length",
-         "strand": "measurement"
-        }
-       ]
+       "grade_of": "G3"
       },
       {
        "step": "g3-estimate-with-money-us-dollars-cents",
@@ -25476,15 +25185,7 @@
         "G3_Calculate_with_money"
        ],
        "level": 28,
-       "grade_of": "G3",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g4-calculate-with-timetables",
-         "title": "Calculate with timetables",
-         "strand": "measurement"
-        }
-       ]
+       "grade_of": "G3"
       },
       {
        "step": "g3-solve-problems-with-money-us-dollars-cents",
@@ -25715,7 +25416,15 @@
         "G4_Area_of_rectangles"
        ],
        "level": 4,
-       "grade_of": "G4"
+       "grade_of": "G4",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g5-volume-of-a-cuboid",
+         "title": "Volume of a cuboid",
+         "strand": "measurement"
+        }
+       ]
       },
       {
        "step": "g4-area-of-compound-shapes",
@@ -25761,7 +25470,15 @@
         "G4_Area_of_compound_shapes"
        ],
        "level": 5,
-       "grade_of": "G4"
+       "grade_of": "G4",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g5-volume-of-composite-solids",
+         "title": "Volume of composite solids",
+         "strand": "measurement"
+        }
+       ]
       },
       {
        "step": "g4-estimate-area",
@@ -25850,15 +25567,7 @@
         "G4_Line_plots_with_fractions"
        ],
        "level": 7,
-       "grade_of": "G4",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g4-kilograms-and-kilometres",
-         "title": "Kilograms and kilometers",
-         "strand": "measurement"
-        }
-       ]
+       "grade_of": "G4"
       },
       {
        "step": "g4-kilograms-and-kilometres",
@@ -25874,8 +25583,8 @@
         "standard"
        ],
        "requires": [
-        "g4-line-plots-with-fractions",
-        "g3-convert-between-pounds-and-pence"
+        "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+        "g4-multiply-by-10-100-and-1000"
        ],
        "chain": [
         {
@@ -25907,16 +25616,16 @@
        "grade_of": "G4",
        "builds_on": [
         {
-         "step": "g4-line-plots-with-fractions",
-         "title": "Line plots with fractions",
-         "strand": "measurement",
-         "grade": "G4"
-        },
-        {
-         "step": "g3-convert-between-pounds-and-pence",
-         "title": "Convert between pounds and pence",
+         "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
          "strand": "measurement",
          "grade": "G3"
+        },
+        {
+         "step": "g4-multiply-by-10-100-and-1000",
+         "title": "Multiply by 10, 100 and 1,000",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
         }
        ]
       },
@@ -25934,7 +25643,7 @@
        ],
        "requires": [
         "g4-kilograms-and-kilometres",
-        "g3-convert-between-pounds-and-pence"
+        "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
        ],
        "chain": [
         {
@@ -25972,8 +25681,8 @@
          "grade": "G4"
         },
         {
-         "step": "g3-convert-between-pounds-and-pence",
-         "title": "Convert between pounds and pence",
+         "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
          "strand": "measurement",
          "grade": "G3"
         }
@@ -25993,8 +25702,7 @@
         "standard"
        ],
        "requires": [
-        "g4-millimetres-and-millilitres",
-        "g3-convert-between-pounds-and-pence"
+        "g4-millimetres-and-millilitres"
        ],
        "chain": [
         {
@@ -26030,12 +25738,6 @@
          "title": "Millimeters and milliliters",
          "strand": "measurement",
          "grade": "G4"
-        },
-        {
-         "step": "g3-convert-between-pounds-and-pence",
-         "title": "Convert between pounds and pence",
-         "strand": "measurement",
-         "grade": "G3"
         }
        ]
       },
@@ -26054,7 +25756,7 @@
        ],
        "requires": [
         "g4-customary-capacity-cups-pints-quarts-and-gallons",
-        "g3-convert-between-pounds-and-pence"
+        "g2-metres-centimetres-and-millimetres"
        ],
        "chain": [
         {
@@ -26092,10 +25794,10 @@
          "grade": "G4"
         },
         {
-         "step": "g3-convert-between-pounds-and-pence",
-         "title": "Convert between pounds and pence",
+         "step": "g2-metres-centimetres-and-millimetres",
+         "title": "Meters, centimeters and millimeters",
          "strand": "measurement",
-         "grade": "G3"
+         "grade": "G2"
         }
        ]
       },
@@ -26114,7 +25816,8 @@
        ],
        "requires": [
         "g4-convert-units-of-length",
-        "g3-convert-between-pounds-and-pence"
+        "g3-hours-minutes-and-seconds",
+        "g3-years-months-weeks-and-days"
        ],
        "chain": [
         {
@@ -26152,8 +25855,14 @@
          "grade": "G4"
         },
         {
-         "step": "g3-convert-between-pounds-and-pence",
-         "title": "Convert between pounds and pence",
+         "step": "g3-hours-minutes-and-seconds",
+         "title": "Hours, minutes and seconds",
+         "strand": "measurement",
+         "grade": "G3"
+        },
+        {
+         "step": "g3-years-months-weeks-and-days",
+         "title": "Years, months, weeks and days",
          "strand": "measurement",
          "grade": "G3"
         }
@@ -26174,7 +25883,7 @@
        ],
        "requires": [
         "g4-convert-units-of-time",
-        "g3-convert-between-pounds-and-pence"
+        "g3-measure-to-the-half-and-quarter-inch"
        ],
        "chain": [
         {
@@ -26212,8 +25921,8 @@
          "grade": "G4"
         },
         {
-         "step": "g3-convert-between-pounds-and-pence",
-         "title": "Convert between pounds and pence",
+         "step": "g3-measure-to-the-half-and-quarter-inch",
+         "title": "Measure to the half and quarter inch",
          "strand": "measurement",
          "grade": "G3"
         }
@@ -26292,8 +26001,7 @@
         "standard"
        ],
        "requires": [
-        "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
-        "g3-convert-between-pounds-and-pence"
+        "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
        ],
        "chain": [
         {
@@ -26329,12 +26037,6 @@
          "title": "Measurement word problems: distance, time, mass, money and capacity",
          "strand": "measurement",
          "grade": "G4"
-        },
-        {
-         "step": "g3-convert-between-pounds-and-pence",
-         "title": "Convert between pounds and pence",
-         "strand": "measurement",
-         "grade": "G3"
         }
        ]
       },
@@ -26353,7 +26055,8 @@
        ],
        "requires": [
         "g4-convert-between-metric-and-imperial-units",
-        "g3-calculate-with-money-us-dollars-cents"
+        "g3-convert-from-the-24-hour-clock",
+        "g4-read-and-interpret-timetables"
        ],
        "chain": [
         {
@@ -26391,10 +26094,16 @@
          "grade": "G4"
         },
         {
-         "step": "g3-calculate-with-money-us-dollars-cents",
-         "title": "Calculate with money (US: dollars & cents)",
+         "step": "g3-convert-from-the-24-hour-clock",
+         "title": "Convert from the 24 hour clock",
          "strand": "measurement",
          "grade": "G3"
+        },
+        {
+         "step": "g4-read-and-interpret-timetables",
+         "title": "Read and interpret timetables",
+         "strand": "statistics-data",
+         "grade": "G4"
         }
        ]
       },
@@ -26439,20 +26148,7 @@
         "G4_Estimate_capacity"
        ],
        "level": 17,
-       "grade_of": "G4",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g5-volume-of-composite-solids",
-         "title": "Volume of composite solids",
-         "strand": "measurement"
-        },
-        {
-         "step": "g5-volume-of-a-cuboid",
-         "title": "Volume of a cuboid",
-         "strand": "measurement"
-        }
-       ]
+       "grade_of": "G4"
       }
      ]
     },
@@ -26658,7 +26354,8 @@
         "standard"
        ],
        "requires": [
-        "g4-convert-units-of-length"
+        "g4-convert-units-of-length",
+        "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
        ],
        "chain": [
         {
@@ -26696,6 +26393,12 @@
         {
          "step": "g4-convert-units-of-length",
          "title": "Convert units of length",
+         "strand": "measurement",
+         "grade": "G4"
+        },
+        {
+         "step": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
          "strand": "measurement",
          "grade": "G4"
         }
@@ -26778,7 +26481,8 @@
        ],
        "requires": [
         "g5-miles-and-kilometres",
-        "g4-convert-units-of-length"
+        "g4-convert-units-of-length",
+        "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
        ],
        "chain": [
         {
@@ -26822,6 +26526,12 @@
         {
          "step": "g4-convert-units-of-length",
          "title": "Convert units of length",
+         "strand": "measurement",
+         "grade": "G4"
+        },
+        {
+         "step": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
          "strand": "measurement",
          "grade": "G4"
         }
@@ -27047,7 +26757,7 @@
        ],
        "requires": [
         "g5-volume-counting-cubes",
-        "g4-estimate-capacity"
+        "g4-area-of-rectangles"
        ],
        "chain": [
         {
@@ -27089,8 +26799,8 @@
          "grade": "G5"
         },
         {
-         "step": "g4-estimate-capacity",
-         "title": "Estimate capacity",
+         "step": "g4-area-of-rectangles",
+         "title": "Area of rectangles",
          "strand": "measurement",
          "grade": "G4"
         }
@@ -27111,7 +26821,7 @@
        ],
        "requires": [
         "g5-volume-of-a-cuboid",
-        "g4-estimate-capacity"
+        "g4-area-of-compound-shapes"
        ],
        "chain": [
         {
@@ -27153,8 +26863,8 @@
          "grade": "G5"
         },
         {
-         "step": "g4-estimate-capacity",
-         "title": "Estimate capacity",
+         "step": "g4-area-of-compound-shapes",
+         "title": "Area of compound shapes",
          "strand": "measurement",
          "grade": "G4"
         }
@@ -27293,15 +27003,7 @@
        ],
        "critical_from": "essential",
        "level": 3,
-       "grade_of": "PK",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "pk-describe-position",
-         "title": "Describe position",
-         "strand": "geometry"
-        }
-       ]
+       "grade_of": "PK"
       },
       {
        "step": "pk-describe-position",
@@ -27316,9 +27018,7 @@
         "priority",
         "standard"
        ],
-       "requires": [
-        "pk-shapes-in-the-environment"
-       ],
+       "requires": [],
        "chain": [],
        "built": true,
        "lessons": [
@@ -27327,14 +27027,7 @@
        "critical_from": "essential",
        "level": 4,
        "grade_of": "PK",
-       "builds_on": [
-        {
-         "step": "pk-shapes-in-the-environment",
-         "title": "Shapes in the environment",
-         "strand": "geometry",
-         "grade": "PK"
-        }
-       ]
+       "builds_on": []
       },
       {
        "step": "pk-identify-and-name-shapes-with-4-sides",
@@ -27381,15 +27074,7 @@
        ],
        "critical_from": "essential",
        "level": 6,
-       "grade_of": "PK",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "pk-my-day-and-night",
-         "title": "My day and night",
-         "strand": "geometry"
-        }
-       ]
+       "grade_of": "PK"
       },
       {
        "step": "pk-my-day-and-night",
@@ -27404,9 +27089,7 @@
         "priority",
         "standard"
        ],
-       "requires": [
-        "pk-combine-shapes-with-4-sides"
-       ],
+       "requires": [],
        "chain": [],
        "built": true,
        "lessons": [
@@ -27415,14 +27098,7 @@
        "critical_from": "essential",
        "level": 7,
        "grade_of": "PK",
-       "builds_on": [
-        {
-         "step": "pk-combine-shapes-with-4-sides",
-         "title": "Combine shapes with 4 sides",
-         "strand": "geometry",
-         "grade": "PK"
-        }
-       ]
+       "builds_on": []
       },
       {
        "step": "pk-recognise-and-name-3-d-shapes",
@@ -27517,15 +27193,7 @@
        ],
        "critical_from": "essential",
        "level": 11,
-       "grade_of": "PK",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "pk-copy-and-continue-patterns",
-         "title": "Copy and continue patterns",
-         "strand": "geometry"
-        }
-       ]
+       "grade_of": "PK"
       },
       {
        "step": "pk-copy-and-continue-patterns",
@@ -27541,7 +27209,7 @@
         "standard"
        ],
        "requires": [
-        "pk-use-3-d-shapes-for-tasks"
+        "pk-copy-and-continue-simple-patterns"
        ],
        "chain": [],
        "built": true,
@@ -27553,9 +27221,9 @@
        "grade_of": "PK",
        "builds_on": [
         {
-         "step": "pk-use-3-d-shapes-for-tasks",
-         "title": "Use 3-D shapes for tasks",
-         "strand": "geometry",
+         "step": "pk-copy-and-continue-simple-patterns",
+         "title": "Copy and continue simple patterns",
+         "strand": "measurement",
          "grade": "PK"
         }
        ]
@@ -27921,15 +27589,7 @@
        ],
        "critical_from": "essential",
        "level": 26,
-       "grade_of": "PK",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "pk-describe-positions",
-         "title": "Describe positions",
-         "strand": "geometry"
-        }
-       ]
+       "grade_of": "PK"
       },
       {
        "step": "pk-describe-positions",
@@ -27945,7 +27605,7 @@
         "standard"
        ],
        "requires": [
-        "pk-replicate-and-build-scenes-and-constructions"
+        "pk-describe-position"
        ],
        "chain": [],
        "built": true,
@@ -27957,8 +27617,8 @@
        "grade_of": "PK",
        "builds_on": [
         {
-         "step": "pk-replicate-and-build-scenes-and-constructions",
-         "title": "Replicate and build scenes and constructions",
+         "step": "pk-describe-position",
+         "title": "Describe position",
          "strand": "geometry",
          "grade": "PK"
         }
@@ -28332,7 +27992,25 @@
         "K_Recognise_and_name_3D_shapes"
        ],
        "level": 6,
-       "grade_of": "K"
+       "grade_of": "K",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g1-count-faces-on-3d-shapes",
+         "title": "Count faces on 3D shapes",
+         "strand": "geometry"
+        },
+        {
+         "step": "g1-count-vertices-on-3d-shapes",
+         "title": "Count vertices on 3D shapes",
+         "strand": "geometry"
+        },
+        {
+         "step": "g1-count-edges-on-3d-shapes",
+         "title": "Count edges on 3D shapes",
+         "strand": "geometry"
+        }
+       ]
       },
       {
        "step": "k-sort-3d-shapes",
@@ -28391,7 +28069,15 @@
         "K_Recognise_and_name_2D_shapes"
        ],
        "level": 8,
-       "grade_of": "K"
+       "grade_of": "K",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g1-recognise-2d-and-3d-shapes",
+         "title": "Recognize 2D and 3D shapes",
+         "strand": "geometry"
+        }
+       ]
       },
       {
        "step": "k-build-and-draw-shapes",
@@ -28459,7 +28145,15 @@
         "K_Compose_shapes"
        ],
        "level": 10,
-       "grade_of": "K"
+       "grade_of": "K",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g1-compose-and-recompose-shapes",
+         "title": "Compose and recompose shapes",
+         "strand": "geometry"
+        }
+       ]
       },
       {
        "step": "k-sort-2d-shapes",
@@ -28492,23 +28186,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g1-sort-2d-shapes",
-         "title": "Sort 2D shapes",
-         "strand": "geometry"
-        },
-        {
          "step": "g1-count-sides-on-2d-shapes",
          "title": "Count sides on 2D shapes",
          "strand": "geometry"
         },
         {
-         "step": "g1-sort-3d-shapes",
-         "title": "Sort 3D shapes",
-         "strand": "geometry"
-        },
-        {
-         "step": "g1-compose-and-recompose-shapes",
-         "title": "Compose and recompose shapes",
+         "step": "g1-sort-2d-shapes",
+         "title": "Sort 2D shapes",
          "strand": "geometry"
         },
         {
@@ -28544,30 +28228,7 @@
         "K_Patterns_with_2D_and_3D_shapes"
        ],
        "level": 12,
-       "grade_of": "K",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g1-count-edges-on-3d-shapes",
-         "title": "Count edges on 3D shapes",
-         "strand": "geometry"
-        },
-        {
-         "step": "g1-recognise-2d-and-3d-shapes",
-         "title": "Recognize 2D and 3D shapes",
-         "strand": "geometry"
-        },
-        {
-         "step": "g1-count-faces-on-3d-shapes",
-         "title": "Count faces on 3D shapes",
-         "strand": "geometry"
-        },
-        {
-         "step": "g1-count-vertices-on-3d-shapes",
-         "title": "Count vertices on 3D shapes",
-         "strand": "geometry"
-        }
-       ]
+       "grade_of": "K"
       },
       {
        "step": "k-sort-3-d-shapes",
@@ -28593,7 +28254,15 @@
         "K_Sort_3_D_shapes"
        ],
        "level": 13,
-       "grade_of": "K"
+       "grade_of": "K",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g1-sort-3d-shapes",
+         "title": "Sort 3D shapes",
+         "strand": "geometry"
+        }
+       ]
       }
      ]
     },
@@ -28798,7 +28467,7 @@
        ],
        "requires": [
         "g1-sort-2d-shapes",
-        "k-patterns-with-2d-and-3d-shapes"
+        "k-recognise-and-name-3d-shapes"
        ],
        "chain": [
         {
@@ -28824,8 +28493,8 @@
          "grade": "G1"
         },
         {
-         "step": "k-patterns-with-2d-and-3d-shapes",
-         "title": "Patterns with 2D and 3D shapes",
+         "step": "k-recognise-and-name-3d-shapes",
+         "title": "Recognize and name 3D shapes",
          "strand": "geometry",
          "grade": "K"
         }
@@ -28846,7 +28515,7 @@
        ],
        "requires": [
         "g1-count-faces-on-3d-shapes",
-        "k-patterns-with-2d-and-3d-shapes"
+        "k-recognise-and-name-2d-shapes"
        ],
        "chain": [
         {
@@ -28872,8 +28541,8 @@
          "grade": "G1"
         },
         {
-         "step": "k-patterns-with-2d-and-3d-shapes",
-         "title": "Patterns with 2D and 3D shapes",
+         "step": "k-recognise-and-name-2d-shapes",
+         "title": "Recognize and name 2D shapes",
          "strand": "geometry",
          "grade": "K"
         }
@@ -28892,7 +28561,7 @@
        ],
        "requires": [
         "g1-recognise-2d-and-3d-shapes",
-        "k-patterns-with-2d-and-3d-shapes"
+        "k-recognise-and-name-3d-shapes"
        ],
        "chain": [
         {
@@ -28918,8 +28587,8 @@
          "grade": "G1"
         },
         {
-         "step": "k-patterns-with-2d-and-3d-shapes",
-         "title": "Patterns with 2D and 3D shapes",
+         "step": "k-recognise-and-name-3d-shapes",
+         "title": "Recognize and name 3D shapes",
          "strand": "geometry",
          "grade": "K"
         }
@@ -28938,7 +28607,7 @@
        ],
        "requires": [
         "g1-count-edges-on-3d-shapes",
-        "k-patterns-with-2d-and-3d-shapes"
+        "k-recognise-and-name-3d-shapes"
        ],
        "chain": [
         {
@@ -28964,8 +28633,8 @@
          "grade": "G1"
         },
         {
-         "step": "k-patterns-with-2d-and-3d-shapes",
-         "title": "Patterns with 2D and 3D shapes",
+         "step": "k-recognise-and-name-3d-shapes",
+         "title": "Recognize and name 3D shapes",
          "strand": "geometry",
          "grade": "K"
         }
@@ -28985,7 +28654,7 @@
        ],
        "requires": [
         "g1-count-vertices-on-3d-shapes",
-        "k-sort-2d-shapes"
+        "k-sort-3-d-shapes"
        ],
        "chain": [
         {
@@ -29011,8 +28680,8 @@
          "grade": "G1"
         },
         {
-         "step": "k-sort-2d-shapes",
-         "title": "Sort 2D shapes",
+         "step": "k-sort-3-d-shapes",
+         "title": "Sort 3-D shapes",
          "strand": "geometry",
          "grade": "K"
         }
@@ -29066,7 +28735,7 @@
         "standard"
        ],
        "requires": [
-        "k-sort-2d-shapes"
+        "k-compose-shapes-from-smaller-shapes"
        ],
        "chain": [
         {
@@ -29086,8 +28755,8 @@
        "grade_of": "G1",
        "builds_on": [
         {
-         "step": "k-sort-2d-shapes",
-         "title": "Sort 2D shapes",
+         "step": "k-compose-shapes-from-smaller-shapes",
+         "title": "Compose shapes from smaller shapes",
          "strand": "geometry",
          "grade": "K"
         }
@@ -29195,6 +28864,11 @@
        "grade_of": "G1",
        "connection": true,
        "needed_for": [
+        {
+         "step": "g2-right-angles",
+         "title": "Right angles",
+         "strand": "geometry"
+        },
         {
          "step": "g2-turns-and-angles",
          "title": "Turns and angles",
@@ -29559,7 +29233,7 @@
        ],
        "requires": [
         "g2-make-3d-shapes",
-        "g1-count-vertices-on-3d-shapes"
+        "g1-describe-turns"
        ],
        "chain": [
         {
@@ -29589,8 +29263,8 @@
          "grade": "G2"
         },
         {
-         "step": "g1-count-vertices-on-3d-shapes",
-         "title": "Count vertices on 3D shapes",
+         "step": "g1-describe-turns",
+         "title": "Describe turns",
          "strand": "geometry",
          "grade": "G1"
         }
@@ -29941,7 +29615,7 @@
        ],
        "requires": [
         "g4-understand-and-use-degrees",
-        "g3-quadrilaterals"
+        "g2-right-angles"
        ],
        "chain": [
         {
@@ -29979,10 +29653,10 @@
          "grade": "G4"
         },
         {
-         "step": "g3-quadrilaterals",
-         "title": "Quadrilaterals",
+         "step": "g2-right-angles",
+         "title": "Right angles",
          "strand": "geometry",
-         "grade": "G3"
+         "grade": "G2"
         }
        ]
       },
@@ -30036,6 +29710,11 @@
         {
          "step": "g4-draw-lines-and-angles-accurately",
          "title": "Draw lines and angles accurately",
+         "strand": "geometry"
+        },
+        {
+         "step": "g4-lengths-and-angles-in-shapes",
+         "title": "Lengths and angles in shapes",
          "strand": "geometry"
         }
        ]
@@ -30316,7 +29995,8 @@
        ],
        "requires": [
         "g4-estimate-angles",
-        "g3-quadrilaterals"
+        "g3-quadrilaterals",
+        "g4-measure-angles-up-to-180"
        ],
        "chain": [
         {
@@ -30358,6 +30038,12 @@
          "title": "Quadrilaterals",
          "strand": "geometry",
          "grade": "G3"
+        },
+        {
+         "step": "g4-measure-angles-up-to-180",
+         "title": "Measure angles up to 180°",
+         "strand": "geometry",
+         "grade": "G4"
         }
        ]
       },
@@ -30657,15 +30343,7 @@
         "G5_Draw_shapes_accurately"
        ],
        "level": 4,
-       "grade_of": "G5",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-         "title": "Classify two-dimensional figures in a hierarchy",
-         "strand": "geometry"
-        }
-       ]
+       "grade_of": "G5"
       },
       {
        "step": "g5-classify-two-dimensional-figures-in-a-hierarchy",
@@ -30681,7 +30359,6 @@
         "standard"
        ],
        "requires": [
-        "g5-draw-shapes-accurately",
         "g4-regular-and-irregular-polygons"
        ],
        "chain": [
@@ -30717,12 +30394,6 @@
        "level": 5,
        "grade_of": "G5",
        "builds_on": [
-        {
-         "step": "g5-draw-shapes-accurately",
-         "title": "Draw shapes accurately",
-         "strand": "geometry",
-         "grade": "G5"
-        },
         {
          "step": "g4-regular-and-irregular-polygons",
          "title": "Regular and irregular polygons",
@@ -30856,8 +30527,8 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g1-draw-pictograms-1-1",
-         "title": "Draw pictograms (1-1)",
+         "step": "g2-interpret-bar-charts",
+         "title": "Interpret bar charts",
          "strand": "statistics-data"
         }
        ]
@@ -30876,8 +30547,8 @@
         "standard"
        ],
        "requires": [
-        "g1-block-diagrams",
-        "k-sort-objects"
+        "k-sort-objects",
+        "g1-make-tally-charts"
        ],
        "chain": [
         {
@@ -30898,16 +30569,16 @@
        "grade_of": "G1",
        "builds_on": [
         {
-         "step": "g1-block-diagrams",
-         "title": "Block diagrams",
-         "strand": "statistics-data",
-         "grade": "G1"
-        },
-        {
          "step": "k-sort-objects",
          "title": "Sort objects",
          "strand": "counting-place-value",
          "grade": "K"
+        },
+        {
+         "step": "g1-make-tally-charts",
+         "title": "Make tally charts",
+         "strand": "statistics-data",
+         "grade": "G1"
         }
        ]
       },
@@ -31048,15 +30719,7 @@
        ],
        "critical_from": "essential",
        "level": 2,
-       "grade_of": "G2",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g2-interpret-bar-charts",
-         "title": "Interpret bar charts",
-         "strand": "statistics-data"
-        }
-       ]
+       "grade_of": "G2"
       },
       {
        "step": "g2-interpret-bar-charts",
@@ -31072,8 +30735,8 @@
         "standard"
        ],
        "requires": [
-        "g2-draw-pictograms",
-        "g1-interpret-pictograms-1-1"
+        "g1-interpret-pictograms-1-1",
+        "g1-block-diagrams"
        ],
        "chain": [
         {
@@ -31098,14 +30761,14 @@
        "grade_of": "G2",
        "builds_on": [
         {
-         "step": "g2-draw-pictograms",
-         "title": "Draw pictograms",
-         "strand": "statistics-data",
-         "grade": "G2"
-        },
-        {
          "step": "g1-interpret-pictograms-1-1",
          "title": "Interpret pictograms (1-1)",
+         "strand": "statistics-data",
+         "grade": "G1"
+        },
+        {
+         "step": "g1-block-diagrams",
+         "title": "Block diagrams",
          "strand": "statistics-data",
          "grade": "G1"
         }
@@ -31236,15 +30899,7 @@
        ],
        "critical_from": "essential",
        "level": 6,
-       "grade_of": "G2",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g3-comparison-sum-and-difference",
-         "title": "Comparison, sum and difference",
-         "strand": "statistics-data"
-        }
-       ]
+       "grade_of": "G2"
       }
      ]
     },
@@ -31315,7 +30970,7 @@
        ],
        "requires": [
         "g3-interpret-charts",
-        "g2-two-way-tables"
+        "g2-interpret-bar-charts"
        ],
        "chain": [
         {
@@ -31349,8 +31004,8 @@
          "grade": "G3"
         },
         {
-         "step": "g2-two-way-tables",
-         "title": "Two-way tables",
+         "step": "g2-interpret-bar-charts",
+         "title": "Interpret bar charts",
          "strand": "statistics-data",
          "grade": "G2"
         }
@@ -31428,7 +31083,8 @@
        ],
        "requires": [
         "g4-read-and-interpret-tables",
-        "g3-interpret-charts"
+        "g3-interpret-charts",
+        "g3-convert-from-the-24-hour-clock"
        ],
        "chain": [
         {
@@ -31469,6 +31125,12 @@
          "step": "g3-interpret-charts",
          "title": "Interpret charts",
          "strand": "statistics-data",
+         "grade": "G3"
+        },
+        {
+         "step": "g3-convert-from-the-24-hour-clock",
+         "title": "Convert from the 24 hour clock",
+         "strand": "measurement",
          "grade": "G3"
         }
        ]
@@ -31517,15 +31179,7 @@
         "G4_Angles_are_additive"
        ],
        "level": 3,
-       "grade_of": "G4",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g4-two-way-tables",
-         "title": "Two-way tables",
-         "strand": "statistics-data"
-        }
-       ]
+       "grade_of": "G4"
       },
       {
        "step": "g4-two-way-tables",
@@ -31539,8 +31193,8 @@
         "standard"
        ],
        "requires": [
-        "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
-        "g3-interpret-charts"
+        "g3-interpret-charts",
+        "g4-read-and-interpret-tables"
        ],
        "chain": [
         {
@@ -31572,16 +31226,16 @@
        "grade_of": "G4",
        "builds_on": [
         {
-         "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
-         "title": "Angles are additive: find an unknown angle in a decomposed angle",
-         "strand": "statistics-data",
-         "grade": "G4"
-        },
-        {
          "step": "g3-interpret-charts",
          "title": "Interpret charts",
          "strand": "statistics-data",
          "grade": "G3"
+        },
+        {
+         "step": "g4-read-and-interpret-tables",
+         "title": "Read and interpret tables",
+         "strand": "statistics-data",
+         "grade": "G4"
         }
        ]
       }
@@ -31686,15 +31340,7 @@
         "G5_The_mean"
        ],
        "level": 2,
-       "grade_of": "G5",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g5-line-graphs",
-         "title": "Line graphs",
-         "strand": "statistics-data"
-        }
-       ]
+       "grade_of": "G5"
       },
       {
        "step": "g5-line-graphs",
@@ -31710,8 +31356,8 @@
         "standard"
        ],
        "requires": [
-        "g5-the-mean",
-        "g4-two-way-tables"
+        "g4-two-way-tables",
+        "g5-the-first-quadrant"
        ],
        "chain": [
         {
@@ -31747,16 +31393,16 @@
        "grade_of": "G5",
        "builds_on": [
         {
-         "step": "g5-the-mean",
-         "title": "The mean",
-         "strand": "statistics-data",
-         "grade": "G5"
-        },
-        {
          "step": "g4-two-way-tables",
          "title": "Two-way tables",
          "strand": "statistics-data",
          "grade": "G4"
+        },
+        {
+         "step": "g5-the-first-quadrant",
+         "title": "The first quadrant",
+         "strand": "geometry",
+         "grade": "G5"
         }
        ]
       }
