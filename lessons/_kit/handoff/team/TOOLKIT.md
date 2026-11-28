@@ -135,3 +135,18 @@ Tools (TOOL_AUDIT.md section 7, wave 2, plus `calendar` from the Time family): `
 - Not done: `rod`, `flat` (to become presets of the planned `base10` mat); `timer` (classroom timer, wave 4); `timeline`, `countmat`, `partmat`, `matchline` (planned, not built); `dice`, `rekenrek`, `numcards` (Number and counting family, waves 3-4).
 
 `tools_w2_test.js` (28 Nov 2026): 2,677 passed / 0 failed (A real lessons at 1920 light, 1366 dark, 1160 light; K 56 set-ups; B every tool at 1920 light and 1366 dark; C beta off, tips, mount, 1160 dark). Re-run: `tools_w0` 1,308 / 0, `tools_w1a` 2,428 / 0, `tools_w1b` 1,334 / 0, `pl1_player_test` all pass; `besttools_test` 80 / 22 failing exactly as on `drafts-w09` before this branch (its "other" lessons now have best tools, so the "falls back to Tools" checks are out of date). Screenshots: `qa/tools_w2/`.
+
+## 10. Planned tools, batch B (branch `planned-b`)
+
+Four planned tools built on the kit: `arrowcards` (Place value arrow cards), `countingstick` (Counting stick), `sharemat` (Share and group: deal one by one), `partmat` (Part-whole mat with counters). Files: `tk/pb.js` + `tk/pb.css` (shared: number words, counters / pictures, stacked fractions in any SVG text, and the four keys registered in `LESSON_TOOLS_EXTRA`, so the best-tools rows that named them as "coming soon" now open the real tool), `tk/pb_<key>.js` (one per tool); one loader line in `tools.js`. They are `EXISTING` in `tools_catalog.py` (its sync check now also reads `lessons/player/tk/*.js`); A+ places: `partmat` and `sharemat` split, `arrowcards` and `countingstick` tab. They have no old implementation, so ⚙ New tools (beta) off still opens them.
+
+Set-up shapes the lessons use (scanned from `lessons/_kit/defs`), all supported:
+
+| Tool | Shapes (uses) | Notes |
+|---|---|---|
+| `arrowcards` | `{n, split: true}` (540), `{n}` (154); n 2 to 9,999,999, number or string | Also `words`, `cols`, `target` (build mode), `blocks` (up to 999), `ask`, `"?"` + `answer`, decimals to 3 places. More than 7 digits opens 347 with a "Too big" note. Whole cards line up by their arrow at the ones, decimal cards at the point. |
+| `countingstick` | `{step}` (371), `{step, ask: [i]}` (225), `{step, from}` (97), `{step, from, ask: i}` (69) | `step: 0` (multiply by 0) draws every mark as 0; an asked mark past 10 makes the stick longer (up to 12 sections); fraction steps are stacked (mixed past 1), decimal steps are decimals. Also `hide`, `marks`. |
+| `sharemat` | `{total, groups, mode: "share"}` (+ `answer`, `pairs`, `item`, `plate`), `{total, each, mode: "group"}`, `{total, mode: "fair", pairs}`, `{mode: "fair", start, total, groups, item}` | `total: "?"` (find the whole, 25 uses) deals from a bag and counts the whole; `groups: 37` with total 0 draws 37 small plates (up to 40). Dealing stops when there is not enough for one each and flags the remainder. `answer` only fills the header's "?" (the picture is always the true deal). The words show the answer only once its header field is shown. |
+| `partmat` | `{whole, parts, start}` (142), `{whole, parts, start, hide: "part"}` (38), `{whole, parts, hide}`, `{whole, parts, kind: "ten", start}` | `hide: "part"` puts the second part under a cup (its counters go under it; tap to lift); a whole over 30 uses tens and ones; `"?"` parts are worked out (or `answer`). Also `side`, `facts`. |
+
+`tools_planned_b_test.js` (28 Nov 2026): see the final counts in the branch's last commit message; screenshots in `qa/planned_b/`.
