@@ -3,7 +3,7 @@
    cols, rows, shadeCols, shadeRows }.
    strip: opens creased into `parts` equal parts with the first `shade` parts shaded (the problem's numbers); `folds` opens flat
    paper and 👁 plays the folds (["half","half"] -> 4 parts); line: true lays the opened strip on a 0 to 1 number line (the
-   creases are the marks). square: cols / rows / shadeCols / shadeRows shade columns one way and rows the other, so the overlap
+   creases are the marks). square: `folds` opens flat and 👁 plays them, one way then the other; cols / rows / shadeCols / shadeRows shade columns one way and rows the other, so the overlap
    is a fraction of a fraction; a square with `parts` is folded both ways when it can be (2 = 2 × 1, 4 = 2 × 2, 6 = 3 × 2,
    8 = 4 × 2, 9 = 3 × 3, 16 = 4 × 4; otherwise `parts` columns). Folding is exact: parts are always equal.
    Gestures: drag the paper's edge grip over to fold it in half (animated); tap the grip -> fold in half / in 3 / open / flat;
@@ -33,7 +33,7 @@
         const a = new Array(c * r).fill(0), sc = clamp(int(cfg.shadeCols, 0), 0, c), sr = clamp(int(cfg.shadeRows, 0), 0, r), sh = clamp(int(cfg.shade, 0), 0, c * r);
         for (let y = 0; y < r; y++) for (let x = 0; x < c; x++) a[y * c + x] = (x < sc ? 1 : 0) | (y < sr ? 2 : 0);
         for (let i = 0; i < sh; i++) a[i] |= 1;
-        return { sq: true, c, r, fc: 1, fr: 1, on: a.join(''), lab: false, rev: {} };
+        return { sq: true, c, r, fc: 1, fr: 1, on: a.join(''), lab: false, plan, rev: {} };
       }
       const p = plan.length ? 1 : clamp(int(cfg.parts, cfg.den != null ? int(cfg.den, 2) : 2), 1, MAXP), sh = clamp(int(cfg.shade, 0), 0, p);
       return { sq: false, p, f: 1, on: '1'.repeat(sh) + '0'.repeat(p - sh), line: cfg.line === true, lab: true, plan, rev: {} };
@@ -71,7 +71,8 @@
     },
     answer(ctx, on) {
       const s = ctx.s;
-      if (on) { s.pre = { p: s.p, f: s.f, on: s.on, line: s.line }; if (!s.sq && s.plan && s.plan.length && s.p === 1) { const p = clamp(s.plan.reduce((a, m) => a * m, 1), 1, MAXP); s.p = p; s.f = 1; s.on = '0'.repeat(p); } else if (s.sq) { s.fc = s.fr = 1; } else s.f = 1; }
+      if (on) { s.pre = { p: s.p, f: s.f, on: s.on, line: s.line, c: s.c, r: s.r, fc: s.fc, fr: s.fr };
+        if (s.sq && s.plan && s.plan.length && s.c * s.r === 1) { s.plan.forEach((m, i) => { if (i % 2) s.r = Math.min(MAXC, s.r * m); else s.c = Math.min(MAXC, s.c * m); }); s.fc = s.fr = 1; s.on = '0'.repeat(s.c * s.r); return; } if (!s.sq && s.plan && s.plan.length && s.p === 1) { const p = clamp(s.plan.reduce((a, m) => a * m, 1), 1, MAXP); s.p = p; s.f = 1; s.on = '0'.repeat(p); } else if (s.sq) { s.fc = s.fr = 1; } else s.f = 1; }
       else if (s.pre) { Object.assign(s, s.pre); delete s.pre; }
     },
     summary(ctx) { const s = ctx.s; return s.sq ? { shape: 'square', cols: s.c, rows: s.r, folded: s.fc * s.fr, on: s.on, coloured: Object.keys(s.col).length, ink: s.ink.length } : { shape: 'strip', parts: s.p, folded: s.f, shaded: cnt(s), on: s.on, line: !!s.line, lab: !!s.lab, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
@@ -113,7 +114,7 @@
       if (s.sq) { const w = SQ / s.c, h = SQ / s.r, out = []; for (let y = 0; y < s.r; y++) for (let x = 0; x < s.c; x++) out.push([QX + x * w, QY + y * h, w, h]); return out; }
       const w = L / s.p; return Array.from({ length: s.p }, (_, i) => [X0 + i * w, SY, w, SH]);
     },
-    geo(s) { return s.sq ? { W: QX + SQ + 120, H: QY + SQ + 110 } : { W: X0 + L + 90, H: s.line && !this.folded(s) ? LY + 120 : SY + SH + 80 }; },
+    geo(s) { return s.sq ? { W: QX + SQ + 120, H: QY + SQ + 110 } : { W: X0 + L + 100, H: s.line && !this.folded(s) ? LY + 120 : SY + SH + 80 }; },
     fillOf(ctx, i, v) { const s = ctx.s; if (s.col['p' + i]) return s.col['p' + i]; return v & 1 ? SW_A : SW_B; },
     draw(ctx) {
       const { s, v } = ctx, { W, H } = this.geo(s), an = RM() ? null : ctx._anim; ctx._anim = null;
@@ -156,7 +157,7 @@
       }
       // the grips: drag one over to fold (strip: the right edge; square: the right edge and the bottom edge)
       const gp = this.grips(s);
-      gp.forEach(([x, y, d]) => { g += `<g data-grip="${d}" class="pf-grip${ctx.sel && ctx.sel.grip === d ? ' sel' : ''}"><circle class="w2-hit" cx="${x}" cy="${y}" r="40"/><circle class="pf-gc" cx="${x}" cy="${y}" r="30"/>` +
+      gp.forEach(([x, y, d]) => { g += `<g data-grip="${d}" class="pf-grip${ctx.sel && ctx.sel.grip === d ? ' sel' : ''}"><circle class="w2-hit" cx="${x}" cy="${y}" r="48"/><circle class="pf-gc" cx="${x}" cy="${y}" r="30"/>` +
         `${d === 'r' ? W2.arrow(x - 4, y + 12, x - 4, y - 13, { bend: -12, head: 13, w: 4, cls: 'pf-garr' }) : W2.arrow(x + 12, y + 4, x - 13, y + 4, { bend: 12, head: 13, w: 4, cls: 'pf-garr' })}</g>`; });
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="${s.sq ? 'Paper square' : 'Paper strip'}">${g}</svg>`;
       size(ctx, W, H);

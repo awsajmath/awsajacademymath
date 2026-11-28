@@ -228,7 +228,7 @@ const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
   }
   if (k === 'paperfold') {
     const sum = t.summary();
-    if (cfg.shape === 'square') { if (cfg.cols != null) return s.c === cfg.cols && s.r === cfg.rows && [...s.on].filter(x => +x & 1).length === cfg.shadeCols * cfg.rows && [...s.on].filter(x => +x & 2).length === cfg.shadeRows * cfg.cols;
+    if (cfg.shape === 'square') { if (cfg.folds) return s.c * s.r === 1; if (cfg.cols != null) return s.c === cfg.cols && s.r === cfg.rows && [...s.on].filter(x => +x & 1).length === cfg.shadeCols * cfg.rows && [...s.on].filter(x => +x & 2).length === cfg.shadeRows * cfg.cols;
       return s.c * s.r === n(cfg.parts, 4) && [...s.on].filter(x => x !== '0').length === n(cfg.shade, 0); }
     return sum.parts === (cfg.folds ? 1 : cl(n(cfg.parts, 2), 1, 30)) && sum.shaded === n(cfg.shade, 0) && sum.line === (cfg.line === true) && sum.folded === 1;
   }
@@ -309,7 +309,7 @@ const KCASES = [
   ['paperfold', { k: 'paperfold', shape: 'strip', parts: 10, shade: 7 }], ['paperfold', { k: 'paperfold', shape: 'strip', parts: 12, shade: 0 }], ['paperfold', { k: 'paperfold', shape: 'strip', parts: 28, shade: 16 }],
   ['paperfold', { k: 'paperfold', shape: 'strip', parts: 4, shade: 1, line: true }], ['paperfold', { k: 'paperfold', shape: 'strip', parts: 8, shade: 5, line: true }], ['paperfold', { k: 'paperfold', shape: 'strip', parts: 3, shade: 3, line: true }],
   ['paperfold', { k: 'paperfold', shape: 'strip', folds: ['half', 'half'], line: true }], ['paperfold', { k: 'paperfold', shape: 'strip', folds: ['half'], shade: 0, refold: true }],
-  ['paperfold', { k: 'paperfold', shape: 'square', parts: 4, shade: 1 }], ['paperfold', { k: 'paperfold', shape: 'square', parts: 2, shade: 1 }],
+  ['paperfold', { k: 'paperfold', shape: 'square', parts: 4, shade: 1 }], ['paperfold', { k: 'paperfold', shape: 'square', folds: ['half'] }], ['paperfold', { k: 'paperfold', shape: 'square', parts: 2, shade: 1 }],
   ['paperfold', { k: 'paperfold', shape: 'square', cols: 4, shadeCols: 3, rows: 5, shadeRows: 2 }], ['paperfold', { k: 'paperfold', shape: 'square', cols: 5, shadeCols: 4, rows: 3, shadeRows: 2 }],
   ['partition', { k: 'partition', shape: 'rectangle', parts: 2, shade: 1 }], ['partition', { k: 'partition', shape: 'rectangle', parts: 4, shade: 3 }], ['partition', { k: 'partition', shape: 'rectangle', parts: 4, unequal: true }],
   ['partition', { k: 'partition', shape: 'rectangle', parts: 5, unequal: true }], ['partition', { k: 'partition', shape: 'rectangle', parts: 2, ways: 2 }], ['partition', { k: 'partition', shape: 'rectangle', parts: 4, ways: 3 }],
