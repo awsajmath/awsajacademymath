@@ -676,7 +676,8 @@
    "counting-place-value": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
    "addition-subtraction": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
    "multiplication-division-operations": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
-   "fractions-decimals-percentages": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
+   "fractions-decimals-percentages": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
+   "geometry": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
   },
   "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.",
   "generated": "2026-11-28",
@@ -774,6 +775,25 @@
      "images": "strand-measurement/img/",
      "image_count": 42,
      "items": "strand-measurement/items.json"
+    }
+   },
+   {
+    "slug": "geometry",
+    "strand": "Geometry",
+    "files": {
+     "A": "strand-geometry/A.pdf",
+     "A_key": "strand-geometry/A-key.pdf",
+     "A_html": "strand-geometry/A.html",
+     "A_key_html": "strand-geometry/A-key.html",
+     "A_pages": 7,
+     "B": "strand-geometry/B.pdf",
+     "B_key": "strand-geometry/B-key.pdf",
+     "B_html": "strand-geometry/B.html",
+     "B_key_html": "strand-geometry/B-key.html",
+     "B_pages": 7,
+     "images": "strand-geometry/img/",
+     "image_count": 42,
+     "items": "strand-geometry/items.json"
     }
    }
   ]

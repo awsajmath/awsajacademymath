@@ -271,7 +271,7 @@ RENDER = {
     'GEOG5A1': dict(svg="quads_row(['rhombus', 'trapezoid'], marks=['arrows'], gap=14)"),
     'GEOG5A2': dict(svg="triangle_angles(48, 72)", work="frame(B('60'), '°')"),
     'GEOG5A3': dict(svg="RG([(1, 1, ''), (5, 1, ''), (5, 4, '')], lines=[([(1, 1), (5, 1), (5, 4)], False, '#888')], write=True)", work="frame('(', B('1'), ', ', B('4'), ')')"),
-    'GEOG5B1': dict(svg="quads_row(['kite', 'rectangle'], marks=['arrows'], gap=14)"),
+    'GEOG5B1': dict(svg="quads_row(['kite', 'rectangle'], marks=['arrows'], gap=14)", wide=True),
     'GEOG5B2': dict(svg="triangle_angles(35, 80)", work="frame(B('65'), '°')"),
     'GEOG5B3': dict(svg="RG([(2, 2, ''), (6, 2, ''), (6, 5, '')], lines=[([(2, 2), (6, 2), (6, 5)], False, '#888')], write=True)", work="frame('(', B('2'), ', ', B('5'), ')')"),
     # ------------------------------------------------------------ Statistics and Data

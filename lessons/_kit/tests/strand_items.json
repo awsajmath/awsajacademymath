@@ -10117,7 +10117,8 @@
    "lesson_visual": "g5-classify-two-dimensional-figures-in-a-hierarchy, Prereq 2; defs/g5_classify_two_dimensional_figures.py, quads_row([\"trapezoid\", \"parallelogram\"], marks=[\"arrows\"], gap=14): 2 lettered quadrilaterals in a row with parallel-side arrows",
    "changed_in_rework": "New item: no Grade 5 lesson in this strand asks about parallel or perpendicular lines; now the lesson's parallel-sides prerequisite; CCSS was 5.G.B.3",
    "render": {
-    "svg": "quads_row(['kite', 'rectangle'], marks=['arrows'], gap=14)"
+    "svg": "quads_row(['kite', 'rectangle'], marks=['arrows'], gap=14)",
+    "wide": true
    }
   },
   {
