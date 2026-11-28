@@ -26,7 +26,7 @@ const shotsDone = new Set();
 function cardWords(NP) {
   const w = new Set();
   Object.values(NP).forEach(e => {
-    if (e.card === 'number' || e.card === 'fingers') (e.choices || []).forEach(c => w.add(String(c)));
+    if (e.card === 'number' || e.card === 'fingers') (e.choices || []).forEach(c => w.add(typeof c === 'number' && c > 20 ? '9' : String(c)));  // above 20: digit cards 0-9 (G2)
     if (e.card === 'yesno') { w.add('yes'); w.add('no'); }
     if (e.card === 'samediff') { w.add('same'); w.add('different'); }
     if (e.card === 'morefewer') { w.add('more'); w.add('fewer'); }
@@ -56,7 +56,7 @@ function pdfText(file) {
       await pg.goto(`${BASE}${slug}/index.html?layout=${layout}`, { waitUntil: 'load' });
       await pg.waitForFunction(() => window.AwsajNopencil && window.AwsajNav && window.AwsajNav.toc && (!document.documentElement.classList.contains('aplus') || (window.AwsajAplus && window.AwsajAplus.ready !== false)), null, { timeout: 15000 }).catch(() => { });
       await pg.waitForTimeout(600);
-      const NP = await pg.evaluate(() => window.AwsajNopencil.NP);
+      const NP = (await pg.evaluate(() => window.AwsajNopencil && window.AwsajNopencil.NP)) || {};
       const keys = Object.keys(NP);
       ok(keys.length >= 10, `${vp} ${slug}: ${keys.length} problems have a No-pencil way`);
       if (w === 1366) {          // cards.pdf holds every needed card (checked once per lesson)

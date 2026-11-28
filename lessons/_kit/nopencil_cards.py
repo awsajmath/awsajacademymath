@@ -20,8 +20,8 @@ def needs(L):
             elif c in ('yesno', 'samediff', 'morefewer'):
                 if c not in pairs: pairs.append(c)
             elif c == 'word':
-                words += [w for w in e.get('choices') or [] if w not in words]
-                for w in e.get('choices') or []: wpics.setdefault(w, (e.get('pics') or {}).get(w))
+                for w in e.get('choices') or []:
+                    if w not in [x for x, _ in words]: words.append((w, (e.get('pics') or {}).get(w)))
             elif c == 'picture':
                 for w in e.get('choices') or []: pics.setdefault(w, (e.get('pics') or {}).get(w))
             for x, y in e.get('pairs') or []:
@@ -30,11 +30,14 @@ def needs(L):
             for g, items in (e.get('groups') or {}).items():
                 for w in items:
                     if (e.get('pics') or {}).get(w): pics.setdefault(w, e['pics'][w])
-    out = [('num', n, str(n)) for n in sorted(nums)]
+    out = [('num', n, str(n)) for n in sorted(nums) if n <= 20]
+    if any(n > 20 for n in nums):                 # G2: bigger numbers are made with digit cards (2 sets) and arrow cards
+        out += [('digit', d, str(d)) for d in list(range(10)) * 2]
+        if any(n >= 100 for n in nums): out += [('arrow', v, str(v)) for p in (100, 10, 1) for v in range(p, 10 * p, p)]
     PAIRS = {'yesno': [('yes', 'yes'), ('no', 'no')], 'samediff': [('same', 'same'), ('diff', 'different')],
              'morefewer': [('more', 'more'), ('fewer', 'fewer')]}
     for c in pairs: out += [('pair', k, lab) for k, lab in PAIRS[c]]
-    out += [('word', wpics.get(w), w) for w in words]
+    out += [('word', svg, w) for w, svg in words]
     out += [('pic', svg, w) for w, svg in pics.items()]
     return out
 
@@ -80,6 +83,13 @@ def _card(kind, val, label):
         fs = 54 if n <= 6 else 40 if n <= 9 else 32 if n <= 13 else 24
         col = ' col' if n > 9 else ''                      # long words: the picture above the word
         return f'<div class="card"><div class="wrow{col}">{pic}<div class="word" style="font-size:{fs}pt">{H.escape(label)}</div></div></div>'
+    if kind == 'digit':
+        return f'<div class="card dg"><div class="big">{val}</div></div>'
+    if kind == 'arrow':                       # place value arrow card: width by place, the arrow on the right
+        w = {3: 150, 2: 100, 1: 50}[len(label)]
+        return (f'<div class="ar"><svg viewBox="0 0 {w + 16} 64" width="{(w + 16) * 1.25:.0f}" height="80"><path d="M2 2 H{w} L{w + 14} 32 L{w} 62 H2 Z" '
+                f'fill="white" stroke="#111" stroke-width="2.5"/><text x="{w - 6}" y="46" font-size="40" font-weight="700" text-anchor="end" '
+                f'font-family="Andika,sans-serif">{val}</text></svg></div>')
     if label in COLORS:                       # a color: a cube to color in, with its name
         return (f'<div class="card"><svg viewBox="0 0 100 100" width="150" height="150"><rect x="14" y="14" width="72" height="72" rx="8" '
                 f'fill="{COLORS[label]}" stroke="#111" stroke-width="5"/></svg><div class="lab">{H.escape(label)}</div></div>')
@@ -108,6 +118,10 @@ body{{font-family:Andika,Lexend,sans-serif;color:#111;margin:0}}
 .tf2{{display:flex;flex-direction:column;gap:2mm;align-items:center}} .tf2 svg{{width:150px;height:auto}}
 .big.b2{{font-size:84pt}}
 .ft{{font-size:9pt;margin-top:2mm;color:#333}}
+.grid.dgs{{grid-template-columns:1fr 1fr 1fr 1fr;grid-auto-rows:50mm}}
+.dg .big{{font-size:90pt}}
+.ars{{display:flex;flex-wrap:wrap;gap:3mm 4mm;align-content:flex-start}}
+.ar{{border:1pt dashed #777;padding:1mm}}
 """
 
 
@@ -143,13 +157,23 @@ def build(L, out):
     """write out/cards.html and out/cards.pdf; returns the number of cards (0 = nothing written)."""
     cards = needs(L)
     if not cards: return 0
-    pages = [cards[i:i + PER_PAGE] for i in range(0, len(cards), PER_PAGE)]
+    big = [c for c in cards if c[0] not in ('digit', 'arrow')]
+    pages = [('grid', big[i:i + PER_PAGE]) for i in range(0, len(big), PER_PAGE)]
+    dg = [c for c in cards if c[0] == 'digit']
+    pages += [('grid dgs', dg[i:i + 20]) for i in range(0, len(dg), 20)]
+    ar = [c for c in cards if c[0] == 'arrow']
+    if ar: pages.append(('ars', ar))
+    master = ('Shared laminated master set: <a href="../cards/master.html">lessons/cards/master.html</a>.'
+              if L.get('grade') in ('Kindergarten', 'Grade 1', 'Grade 2') else '')
     body = ''
-    for k, pg in enumerate(pages):
+    for k, (cls, pg) in enumerate(pages):
+        tip = ('Digit cards: put them side by side to make a number.' if 'dgs' in cls else
+               'Arrow cards: lay the ones on the tens on the hundreds, arrows lined up, to make a number.' if cls == 'ars' else
+               'Cut on the dashed lines. The child holds up or points to a card to answer. Keep each set in an envelope.')
         body += (f'<div class="pg"><div class="hd"><b>&#9995; No-pencil answer cards &middot; {H.escape(L["title"])}</b>'
                  f'<span>{H.escape(L.get("grade", ""))} &middot; page {k + 1} of {len(pages)}</span></div>'
-                 f'<div class="grid">{"".join(_card(*c) for c in pg)}</div>'
-                 f'<div class="ft">Cut on the dashed lines. The child holds up or points to a card to answer. Keep each set in an envelope.</div></div>')
+                 f'<div class="{cls}">{"".join(_card(*c) for c in pg)}</div>'
+                 f'<div class="ft">{tip} {master}</div></div>')
     doc = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Answer cards &middot; {H.escape(L["title"])}</title><style>{CSS}</style></head><body>{body}</body></html>'
     open(os.path.join(out, 'cards.html'), 'w', encoding='utf-8').write(doc.replace(FONTS, '../player/fonts/'))
     from weasyprint import HTML
