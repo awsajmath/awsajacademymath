@@ -80,8 +80,12 @@ Input per problem: its slide text (or prompt), its answer `a`, its best tools (f
 Correct when = the problem's answer, shortened at a word to about 90 characters, after "Shows 4 (fingers or the 4
 card):", "Points to", "Builds it:", "Says it (or points while the adult says it):".
 
-PK result (1853 problems): point 785 (391 with tap zones or choices, 394 adult-checked), hold_up 346, build 293,
-tap 217, say 167, match 33, sort 12.
+PK result (1853 problems): point 776 (414 with tap zones or choices, 362 adult-checked), hold_up 366, build 281,
+tap 218, say 167, match 33, sort 12. Cards: fingers 289, number 218, yes/no 30, word 26, picture 17, same/different 4.
+Tests (28 Nov): nopencil_test.js 265 passed / 0 failed on 12 PK lessons (A+ and classic, 1366x768 and 1920x1080);
+pl1_player all pass; aplus_test --quick 4682 / 0; fb2_feedback 266 / 0; besttools 246 / 4 (the same 4 fail at the base
+commit: "a slide with a planned tool" on g3-fractions-on-a-number-line and g5-multiply-fractions-by-fractions).
+Gate: publish_main check + fractions + warnings empty for all 110 PK lessons (as at HEAD).
 
 ## Files
 - `lessons/_kit/lessons.py`: set_nopencil, nopencil_check, _np_pics. `lessons/_kit/nopencil_cards.py`: cards.html / .pdf.
@@ -116,7 +120,7 @@ tap 217, say 167, match 33, sort 12.
    `NOPENCIL_CARDS` in lessons.py, and the tile faces to `face()` in nopencil.js.
 
 ## For Tim to decide before K-G2
-- **Adult-checked points** (394 PK problems: "Find the cone", "Circle the heavier one" where the answer gives no position):
+- **Adult-checked points** (362 PK problems: "Find the cone", "Circle the heavier one" where the answer gives no position):
   the board shows the picture and an adult ✓. Add an explicit `at` by hand (about 2 minutes a lesson), or keep.
 - **Fingers or cards for 1 to 10**: hold_up uses fingers (cards printed too). Some teachers prefer cards only.
 - **Prompt voice**: prompts are for the child ("Point to the bigger group."); the adult reads them aloud. OK for K-G2?
