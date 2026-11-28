@@ -520,8 +520,8 @@
    "ccss_note": "nearest G1 code (the Sheet's codes were all above G1)",
    "review": [
     {
-     "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles) is the nearest G1 code: please confirm",
-     "flag": true
+     "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead",
+     "flag": false
     }
    ]
   },
@@ -566,8 +566,8 @@
    "ccss_note": "nearest G1 code (the Sheet's codes were all above G1)",
    "review": [
     {
-     "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles) is the nearest G1 code: please confirm",
-     "flag": true
+     "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead",
+     "flag": false
     }
    ]
   },
@@ -610,8 +610,8 @@
    "ccss_note": "nearest G1 code (the Sheet's codes were all above G1)",
    "review": [
     {
-     "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles) is the nearest G1 code: please confirm",
-     "flag": true
+     "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead",
+     "flag": false
     }
    ]
   },
@@ -656,8 +656,8 @@
    "ccss_note": "nearest G1 code (the Sheet's codes were all above G1)",
    "review": [
     {
-     "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles) is the nearest G1 code: please confirm",
-     "flag": true
+     "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead",
+     "flag": false
     }
    ]
   },
@@ -702,8 +702,8 @@
    "ccss_note": "nearest G1 code (the Sheet's codes were all above G1)",
    "review": [
     {
-     "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles) is the nearest G1 code: please confirm",
-     "flag": true
+     "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead",
+     "flag": false
     }
    ]
   },
@@ -746,8 +746,8 @@
    "ccss_note": "nearest G1 code (the Sheet's codes were all above G1)",
    "review": [
     {
-     "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles) is the nearest G1 code: please confirm",
-     "flag": true
+     "change": "all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; 1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead",
+     "flag": false
     }
    ]
   },
@@ -5258,8 +5258,8 @@
    "ccss_note": "readiness for 1.G.A.3: no K standard covers halves",
    "review": [
     {
-     "change": "1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) is the nearest K code: please confirm (or accept 1.G.A.3 as an above-grade readiness item)",
-     "flag": true
+     "change": "1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) with the note \"readiness for 1.G.A.3\": decided by the curriculum lead (K fractions kept)",
+     "flag": false
     }
    ]
   },
@@ -5303,8 +5303,8 @@
    "ccss_note": "readiness for 1.G.A.3: no K standard covers halves",
    "review": [
     {
-     "change": "the Sheet had no CCSS (\"None in CCSS\"); K.OA.A.3 (decompose 10 into pairs) fits half of 10: please confirm",
-     "flag": true
+     "change": "the Sheet had no CCSS (\"None in CCSS\"); K.OA.A.3 (decompose 10 into pairs) fits half of 10, with the note \"readiness for 1.G.A.3\": decided by the curriculum lead",
+     "flag": false
     }
    ]
   },
@@ -5350,8 +5350,8 @@
    "ccss_note": "readiness for 1.G.A.3: no K standard covers halves",
    "review": [
     {
-     "change": "1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) is the nearest K code: please confirm (or accept 1.G.A.3 as an above-grade readiness item)",
-     "flag": true
+     "change": "1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) with the note \"readiness for 1.G.A.3\": decided by the curriculum lead (K fractions kept)",
+     "flag": false
     }
    ]
   },
@@ -5396,8 +5396,8 @@
    "ccss_note": "readiness for 1.G.A.3: no K standard covers halves",
    "review": [
     {
-     "change": "1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) is the nearest K code: please confirm (or accept 1.G.A.3 as an above-grade readiness item)",
-     "flag": true
+     "change": "1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) with the note \"readiness for 1.G.A.3\": decided by the curriculum lead (K fractions kept)",
+     "flag": false
     }
    ]
   },
@@ -5441,8 +5441,8 @@
    "ccss_note": "readiness for 1.G.A.3: no K standard covers halves",
    "review": [
     {
-     "change": "no CCSS on the Sheet; K.OA.A.3 is within 10, so 12 cookies became 8 (Form A has 10): please confirm",
-     "flag": true
+     "change": "no CCSS on the Sheet; K.OA.A.3 is within 10, so 12 cookies became 8 (Form A has 10); code decided by the curriculum lead",
+     "flag": false
     }
    ]
   },
@@ -5488,8 +5488,8 @@
    "ccss_note": "readiness for 1.G.A.3: no K standard covers halves",
    "review": [
     {
-     "change": "1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) is the nearest K code: please confirm (or accept 1.G.A.3 as an above-grade readiness item)",
-     "flag": true
+     "change": "1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) with the note \"readiness for 1.G.A.3\": decided by the curriculum lead (K fractions kept)",
+     "flag": false
     }
    ]
   },

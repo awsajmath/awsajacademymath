@@ -33,9 +33,9 @@ FIX = {
     'MDOKA1': dict(ccss='K.CC.A.1', why=ABOVE + ' (2.NBT.A.2)'), 'MDOKB1': dict(ccss='K.CC.A.1', why=ABOVE + ' (2.NBT.A.2)'),
     'MDOKA2': dict(ccss='K.CC.A.1', why=ABOVE + ' (2.NBT.A.2)'), 'MDOKB2': dict(ccss='K.CC.A.1', why=ABOVE + ' (2.NBT.A.2)'),
     'MDOKA3': dict(ccss='K.OA.A.1', why=ABOVE + ' (1.OA.C.6)'), 'MDOKB3': dict(ccss='K.OA.A.1', why=ABOVE + ' (1.OA.C.6)'),
-    **{f'MDOG1{f}{n}': dict(ccss='1.OA.C.6', flag=True, ccss_note='nearest G1 code (the Sheet\'s codes were all above G1)',
+    **{f'MDOG1{f}{n}': dict(ccss='1.OA.C.6', ccss_note='nearest G1 code (the Sheet\'s codes were all above G1)',
                             why='all three Sheet codes (2.OA.C.3, 3.OA.A.1, 3.OA.A.2) are above G1 and the G1.OA.2 unit has no code; '
-                                '1.OA.C.6 (add and subtract within 20, doubles) is the nearest G1 code: please confirm')
+                                '1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead')
        for f in 'AB' for n in (1, 2, 3)},
     'MDOG2A2': dict(ccss='2.OA.C.4', why=ABOVE + ' (3.OA.A.1, 3.OA.C.7)'), 'MDOG2B2': dict(ccss='2.OA.C.4', why=ABOVE + ' (3.OA.A.1, 3.OA.C.7)'),
     'MDOG2A3': dict(ccss='2.NBT.A.2', why=ABOVE + ' (3.NBT.A.3)'), 'MDOG2B3': dict(ccss='2.NBT.A.2', why=ABOVE + ' (3.NBT.A.3)'),
@@ -73,17 +73,18 @@ FIX = {
     'FDPG1A1': dict(prompt='Circle yes or no: are the 4 parts equal?', why='two sentences in the prompt'),
     'FDPG1B1': dict(prompt='Circle yes or no: are the 4 parts equal?', why='two sentences in the prompt'),
     # Fractions, Decimals and Percentages
-    **{k: dict(ccss='K.G.B.6', ccss_note='readiness for 1.G.A.3: no K standard covers halves', flag=True,
-               why='1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) is the '
-                   'nearest K code: please confirm (or accept 1.G.A.3 as an above-grade readiness item)')
+    **{k: dict(ccss='K.G.B.6', ccss_note='readiness for 1.G.A.3: no K standard covers halves',
+               why='1.G.A.3 is above K and CCSS has no K fractions; K.G.B.6 (compose shapes: two halves make the whole) with '
+                   'the note "readiness for 1.G.A.3": decided by the curriculum lead (K fractions kept)')
        for k in ('FDPKA1', 'FDPKA3', 'FDPKB1', 'FDPKB3')},
-    'FDPKA2': dict(ccss='K.OA.A.3', ccss_note='readiness for 1.G.A.3: no K standard covers halves', flag=True,
-                   why='the Sheet had no CCSS ("None in CCSS"); K.OA.A.3 (decompose 10 into pairs) fits half of 10: please confirm'),
-    'FDPKB2': dict(ccss='K.OA.A.3', ccss_note='readiness for 1.G.A.3: no K standard covers halves', flag=True,
+    'FDPKA2': dict(ccss='K.OA.A.3', ccss_note='readiness for 1.G.A.3: no K standard covers halves',
+                   why='the Sheet had no CCSS ("None in CCSS"); K.OA.A.3 (decompose 10 into pairs) fits half of 10, with the note '
+                       '"readiness for 1.G.A.3": decided by the curriculum lead'),
+    'FDPKB2': dict(ccss='K.OA.A.3', ccss_note='readiness for 1.G.A.3: no K standard covers halves',
                    prompt='Share 8 cookies into 2 groups.', answer='4', accept='4 ; four ; 4 cookies ; 4cookies',
                    picture="8 cookies in 2 rows on the left, an arrow, 2 empty plates on the right; frame: Half of 8 is ___.",
                    read_aloud='Here are 8 cookies. Share them into 2 equal groups. Half of 8 is how many?',
-                   why='no CCSS on the Sheet; K.OA.A.3 is within 10, so 12 cookies became 8 (Form A has 10): please confirm'),
+                   why='no CCSS on the Sheet; K.OA.A.3 is within 10, so 12 cookies became 8 (Form A has 10); code decided by the curriculum lead'),
     'FDPG3A2': dict(ccss='3.NF.A.3.B', why=ABOVE + ' (4.NF.A.1)'), 'FDPG3B2': dict(ccss='3.NF.A.3.B', why=ABOVE + ' (4.NF.A.1)'),
     'FDPG4A3': dict(ccss='4.NF.C.7', why=ABOVE + ' (5.NBT.A.3)'), 'FDPG4B3': dict(ccss='4.NF.C.7', why=ABOVE + ' (5.NBT.A.3)'),
     # Measurement
