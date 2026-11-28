@@ -1,0 +1,125 @@
+# ✋ No-pencil way (PK pilot, 28 Nov)
+
+Tim (curriculum lead): "the lessons for grades PK-2 need to be designed whereby they can be taught to students who cannot
+write. So we will keep the writing/papers/sheets/assessments BUT ... the lesson/problems can be done without writing if
+needed, as well as having the additional supports you already have given ... a new name/place as it's a bit different
+than the visual concrete help." Name: **No-pencil way** (icon ✋). Pilot: all 110 PK lessons. Next: K, G1, G2.
+
+## What a teacher sees
+- **Guide**: every problem (4 warm-up boxes, checks, I Do, We Do, You Do, exit ticket) has a purple "✋ No-pencil way"
+  strip, next to (just before, never inside) its Visual / concrete support card: the mode (👉 Point, 👆 Tap, ✋ Hold up,
+  🧱 Build, 🗂 Sort, 🔗 Match, 💬 Say), the child's prompt (one short sentence), the choices, the sentence frame (say),
+  **Correct when** (one line for the adult or instructional assistant), and buttons: Open <tool> (pre-loaded with the
+  problem's numbers), ✋ On the board, 🖨 Answer cards.
+- **Slides**: ✋ in the bar (classic) or "✋ No-pencil" in the header (A+), on every slide that has a No-pencil way (key W).
+  It opens the problem as tap-to-answer on the board: big tiles (≥ 150 px) for numbers (with a ten-frame dot pattern),
+  yes / no, same / different, more / fewer, words, pictures and colors; or the problem's own picture with tap zones (the
+  pictures are found as columns or rows of drawn shapes; equal parts when they cannot be found); or cards to drag to
+  their match or group (tap a card, then its place, works too); or the sentence frame (say). Build opens the tool
+  pre-loaded with a banner showing the prompt. A right tap gets a gentle ✓ (1.6 s); a wrong one wobbles. No score is
+  kept, nothing is stored or sent. A slide with several problems (warm-up, You Do) shows tabs 1, 2, 3 ... (≥ 56 px).
+  Problems with no single right answer to tap (say, open points) show "Adult: ✓ Right / Try again".
+- **Answer cards**: lessons/<slug>/cards.pdf (and cards.html): the cards that lesson's No-pencil ways need, 6 per A4
+  page, dashed cut lines, black-and-white friendly: number cards (digit + ten frame of dots), yes ✓ / no ✗, same /
+  different, more / fewer, word cards, picture cards (the PK pictures, pictures.py / defs/_pk_a.pkpic) and color cards.
+  Linked from each guide strip, the A+ Lesson menu (Whole lesson) and the classic bar ("✋🖨 Cards" after Extra).
+
+## Data (lessons/_kit/lessons.py)
+`lessons.set_nopencil(L, {"warm": [4 entries], "prereq": [...], "ido": [...], "wedo": [...], "youdo": [...], "exit": [...]})`
+at the END of each def (after set_best / set_support_tools), one entry per problem in the def's final order; None skips.
+It checks every entry (`nopencil_check`), adds `pics` (PK pictures for picture choices, match and sort items) and `key`
+(the player's problem key: warm-0, pre-0, ido-0, wedo-0, youdo-0, exit-0), appends
+`<div class="gnopencil" data-np="JSON">` to the problem's note (ASCII JSON: the guide's quote styling must not touch it)
+and writes `L["nopencil"]` (render_site.py builds cards.pdf from it via nopencil_cards.py).
+
+| field | when | meaning |
+|---|---|---|
+| mode | always | point, tap, hold_up, build, sort, match, say |
+| prompt | always | one short child-facing sentence ("Point to the heavier one.") |
+| correct_when | always | one line for the adult: what counts as right (from the problem's answer) |
+| choices, answer | point (optional), tap, hold_up | the options incl. the right one (numbers, words, picture kinds, colors) |
+| card | tap, hold_up | number, fingers, yesno, samediff, morefewer, word, picture: the printed card set |
+| at | point | where the answer is on the picture: left, middle, right, top, bottom, or its place 1, 2, 3 ... in the row |
+| pairs | match | [[thing, its match], ...] (2 or more) |
+| groups | sort | {group: [things]} (2 or more groups) |
+| frame | say | a sentence frame with ___ |
+| tool | optional | a BUILT tool setup from tools_catalog.py, pre-loaded with the problem's numbers (build always has one) |
+
+Rules checked: no em dashes, never "TA" (instructional assistant), one sentence per prompt, answer in choices, tool
+key built (not planned). No student data anywhere.
+
+## Generator rules (scratch script, rule-based; then every lesson checked by hand)
+Input per problem: its slide text (or prompt), its answer `a`, its best tools (first BUILT one = the tool). The problem's
+**main sentence** is its last instruction or question. In order:
+1. **yes / no** (hold_up, card yesno): the answer starts yes / no / fair / not fair / double / not double and the problem
+   asks a question. Prompt "Show yes or no: is it fair?".
+2. **same / different, more / fewer** (hold_up cards) when the problem says "X or Y" with those words; **word cards**
+   (hold_up, card word) for any other "X or Y?" question whose answer starts with X or Y; "Compare ..." with no number →
+   say ("Tell me what you see.").
+3. **pattern next** (tap, card picture): "red, blue, red, ... what comes next" → the pattern's items as picture / color tiles.
+4. **match**: "match" / "draw a line" and the answer lists 2+ "X to Y" pairs.
+5. **sort**: "sort" and the answer lists 2+ "Group: a, b" groups (or "the straw goes in the long box"); otherwise say
+   "I sorted by ___.".
+6. **numbers**: the answer starts with a number and the main sentence asks how many / count / which number / comes
+   next / before / after / altogether / double / 1 more / 1 less. "Circle the number", "which number", "next", "after N"
+   → **tap** (choices: the answer and its neighbours, e.g. 3, 4, 5); otherwise **hold_up**: fingers for 1 to 10
+   ("Show how many apples on your fingers."), a number card for 0 and above 10. "What number is it?" with a quoted
+   answer uses the number in the quote; "4 counters drawn; 8 altogether" uses the last number.
+7. **build**: the main sentence starts draw / color / show / make / put / build / fold / cut / copy / order / ...
+   "Draw 2 more apples" → "Put 2 more counters."; "Draw counters to make 10" → "Put counters to make 10."; other draw /
+   color → "Use <material of the tool> to show ..." (counters on the ten frame, cubes, the bead string, shape blocks, a
+   counter on the map ...); other verbs keep the sentence (two short ones joined with ", then"). Color shapes / objects →
+   point instead.
+8. **say**: the main sentence asks what / where / why / how do / explain / tell / describe: the prompt becomes "Tell me
+   ..." (joined to "Point to the cone and tell me how you know." when there is a find), the frame is the problem's own
+   "___" frame or the answer's first quote with the key word (position, comparison word, else the last number) blanked.
+   "Find another way: 5 and ___" → say with that frame.
+9. **point** (everything else): "Circle / Find / Touch the X" → "Point to the X."; "Which X is Y?" → "Point to the X that
+   is Y."; `at` from the answer's (left / middle / right / top / bottom / first / second / last); "feather or brick"
+   in the problem → choices. No position and a quoted answer → say. No position at all → the adult checks.
+Correct when = the problem's answer, shortened at a word to about 90 characters, after "Shows 4 (fingers or the 4
+card):", "Points to", "Builds it:", "Says it (or points while the adult says it):".
+
+PK result (1853 problems): point 785 (391 with tap zones or choices, 394 adult-checked), hold_up 346, build 293,
+tap 217, say 167, match 33, sort 12.
+
+## Files
+- `lessons/_kit/lessons.py`: set_nopencil, nopencil_check, _np_pics. `lessons/_kit/nopencil_cards.py`: cards.html / .pdf.
+- `lessons/_kit/render_site.py`: LESSON.cards = "cards.pdf" (built when L has nopencil).
+- `lessons/player/nopencil.js` + `nopencil.css` (loaded by player.js). Player edits are one line each: player.js loads
+  the script and keeps `.gnopencil` at the top of a note (shapeHost); nav.js shapeHost does the same. Nothing in tk/*,
+  aplus.js or tools.js changed: the A+ header button and the Lesson-menu row are added by nopencil.js.
+- Defs: the `# ---------- No-pencil way` block at the end of each `defs/pk_*.py`.
+- Test: `lessons/_kit/handoff/team/tests/nopencil_test.js PORT [--shots DIR] [slugs]` (serve the repo root with
+  `python3 -m http.server PORT`). Screenshots: `lessons/_kit/handoff/team/qa/nopencil/`.
+
+## Scale to K, G1, G2 (exact steps)
+1. `cd lessons/_kit`; dump the grade's problems (id, slug, each problem's slide text / prompt, answer, best tools) from
+   `lessons.LESSONS` (grade "Kindergarten", "Grade 1", "Grade 2"), as the PK dump did (see "Generator rules"; the
+   scratch generator is not committed, re-create it from the rules above or ask the lead for the PK scratch copy).
+2. Generate entries per problem with the rules above. Grade notes: K like PK. G1 / G2: numbers above 10 are always number
+   cards (hold_up) or tap; add **base-ten build** (tool `base10` is planned, so use `rod` / `bundles` / `pvchart`),
+   number line tap (tap the point; choices = the answer and neighbours on the line), money (tap the coins: QR / dh
+   cards), time (tap the clock face among 3), fractions (tap the picture that shows 1/2), and "Correct when" for
+   2-step stories names both steps. Never a column method or written algorithm as a No-pencil way.
+3. Write the literal block at the end of every def (marker `# ---------- No-pencil way`, replaced if it exists):
+   `from lessons import set_nopencil` then `set_nopencil(L, {...})`, after set_best / set_support_tools / no_slash.
+4. Hand-check every lesson: print `q => MODE prompt [answer]` per problem; fix prompts that are not one short sentence,
+   build prompts that do not name a real material, and points whose answer position is wrong. Edit the def literal.
+5. Render in chunks of 10: `python3 render_site.py IDS` and ALWAYS `git checkout -- lessons/index.json` after.
+6. Gate: `import publish_main as P` → `P.check(x) + P.fractions(x)` and `P.warnings(x)` empty for each (no new failures
+   against HEAD).
+7. Tests: `node lessons/_kit/handoff/team/tests/nopencil_test.js PORT <10+ slugs>` (A+ and classic, 1366x768 and
+   1920x1080), then besttools_test.js, pl1_player_test.js PORT (then `git checkout -- lessons/_kit/handoff/team/qa/pl1`),
+   aplus_test.js PORT --quick, fb2_feedback_test.js.
+8. For G1-2 add the new card kinds to `nopencil_cards.py` (coin cards, clock cards, fraction picture cards) and to
+   `NOPENCIL_CARDS` in lessons.py, and the tile faces to `face()` in nopencil.js.
+
+## For Tim to decide before K-G2
+- **Adult-checked points** (394 PK problems: "Find the cone", "Circle the heavier one" where the answer gives no position):
+  the board shows the picture and an adult ✓. Add an explicit `at` by hand (about 2 minutes a lesson), or keep.
+- **Fingers or cards for 1 to 10**: hold_up uses fingers (cards printed too). Some teachers prefer cards only.
+- **Prompt voice**: prompts are for the child ("Point to the bigger group."); the adult reads them aloud. OK for K-G2?
+- **Word cards** (full / empty, heavy / light ...) print words only; PK children cannot read them: add a small picture?
+- **Cards per lesson vs one master set**: one sheet per lesson (asked for) repeats 1-10 often; a laminated master
+  set of 0-20 + yes/no + same/different could replace most of it.

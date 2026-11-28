@@ -352,6 +352,7 @@ ${main}${tw}</body></html>`;
       if (n.nodeType === 1 && n.matches('.gtools')) return tools.push(n);
       if (n.nodeType === 1 && n.matches('.gsupport')) return sup.push(n);
       if (n.nodeType === 1 && n.matches('.gbest')) return best.push(n);          // best tools: first
+      if (n.nodeType === 1 && n.matches('.gnopencil')) return best.push(n);      // ✋ No-pencil way (nopencil.js places its strip)
       if (n.nodeType === 1 && n.tagName === 'H4') {
         const t = n.textContent.trim(), k = noteKind(t);
         const sub = k[0] === 'oth' || GMAIN.test(t) || k[2].toLowerCase() === t.toLowerCase() ? '' : (GSUB[t.toLowerCase()] || t);
