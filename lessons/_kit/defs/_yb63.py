@@ -475,7 +475,7 @@ def dnl2(top, bot, labels, w=560, fs=34, lab_w=None, gap=90):
     lab_w = lab_w or max(len(labels[0]), len(labels[1])) * fs * 0.56 + 16
     n = len(top)
     x0, x1 = lab_w + 24, w - fs * 0.95 - 10
-    yt = fs + 18
+    yt = fs + 18 if None not in top else round(fs * 1.35 + 18)   # room for a write-in box (14 + 1.35 fs) above the top line
     yb = yt + gap
     b = ""
     for y, name in ((yt, labels[0]), (yb, labels[1])):

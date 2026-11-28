@@ -422,7 +422,7 @@ def W_(s):
 def share_bar(total, d, n=None, each=None, W=300, h=76, fs=30, counters=False, ask_total=False):
     """a fraction of a quantity: the whole bar (total written above) split into d equal parts; the first n parts
     shaded; each = the value written in every part (None = empty, "?" = red ? in the first part only)."""
-    x0, y0 = 8, 44
+    x0, y0 = 8, max(44, round(fs * 0.82) + 28)   # the total's digits (baseline y0-24) stay inside the top edge
     cw = W / d
     body = (f'<path d="M{x0},{y0-8} L{x0},{y0-18} L{x0+W},{y0-18} L{x0+W},{y0-8}" fill="none" stroke="{INK}" stroke-width="2.2"/>'
             + T(x0 + W / 2, y0 - 24, ("?" if ask_total else total), fs, "700", RED if ask_total else INK))

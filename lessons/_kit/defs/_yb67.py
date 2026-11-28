@@ -178,6 +178,10 @@ def _pan_items(items, cx, base, s=56, r=20):
 def abal(left, right, W_=560, s=56, fs=34, caps=None):
     """a level algebra balance: left / right = lists of letter cubes ("x") and counters (int = that many counters).
     Both pans are level: both sides are worth the same. caps: (left text, right text) under the pans."""
+    def width(items, r=20, per=5):             # the row _pan_items draws: cubes, a gap, up to 5 counters
+        ones = sum(i for i in items if isinstance(i, int)); cubes = sum(1 for i in items if not isinstance(i, int))
+        return cubes * (s + 8) + (12 if cubes and ones else 0) + min(ones, per) * (2 * r + 4)
+    W_ = max(W_, 2 * max(width(left), width(right)) + 24)   # each pan's row stays inside the picture
     off = W_ / 4
     cx = W_ / 2
     lb, lh = _pan_items(left, cx - off, 0, s)

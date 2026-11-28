@@ -1,0 +1,11 @@
+# Detector (b) clip: svg picture elements cut by their svg's edge (sweep.js, 1400x900, ink-measured text).
+# Re-run: python3 -m http.server PORT (repo root); node lessons/_kit/handoff/team/qa/pkset/clip_sweep.js PORT . out.json [slug,slug...]
+# 27 Nov, after the helper fixes on claude/confident-mccarthy-d5ifml. Before: 171 clipped elements in 65 lessons (of 935).
+# After (this branch alone): 56 clipped elements in 30 lessons (of 935).
+# 28 Nov, merged with drafts-w09 (pictures overhaul / unclip + these helper fixes): 5 clipped elements in 1 lessons (of 935).
+# columns: px past edge, side, lesson slide, element, text, [viewBox WxH]
+3.9	bottom	g5-form-expressions s12	text	y	[0 0 393.7199999999999 51.52 393.7199999999999x51.52]
+3.9	bottom	g5-form-expressions s12	text	y	[0 0 393.7199999999999 51.52 393.7199999999999x51.52]
+3.9	bottom	g5-form-expressions s12	text	y	[0 0 393.7199999999999 51.52 393.7199999999999x51.52]
+3.9	bottom	g5-form-expressions s12	text	y	[0 0 393.7199999999999 51.52 393.7199999999999x51.52]
+3.9	bottom	g5-form-expressions s12	text	y	[0 0 393.7199999999999 51.52 393.7199999999999x51.52]

@@ -99,11 +99,11 @@ def poly(pts, labels=None, unit="cm", scale=40, fs=30, fill=FILL, grid=False, ti
     Wd, Hd = max(bx) + pad - minx, max(by) + pad - miny
     b = ""
     if grid:
-        gx = minx - (minx % scale)
+        gx = minx + (-minx) % scale                    # first grid line inside the view (not one left of it)
         while gx <= minx + Wd:
             b += f'<line x1="{gx - minx:.1f}" y1="0" x2="{gx - minx:.1f}" y2="{Hd:.1f}" stroke="{GRIDC}" stroke-width="1.4"/>'
             gx += scale
-        gy = miny - (miny % scale)
+        gy = miny + (-miny) % scale
         while gy <= miny + Hd:
             b += f'<line x1="0" y1="{gy - miny:.1f}" x2="{Wd:.1f}" y2="{gy - miny:.1f}" stroke="{GRIDC}" stroke-width="1.4"/>'
             gy += scale

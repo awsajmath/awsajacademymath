@@ -59,7 +59,7 @@ def _item(it):
     return dict(p=it)
 
 
-def _body(it, ox, oy, size, sw=4):
+def _body(it, ox, oy, size, sw=4, vext=None):
     """draw one shape (polygon or circle / oval / semicircle) fitted in a size box at (ox, oy).
     item keys: p, fill, rings (True or 'num'), vline (x in shape units), dots [(x, y, color)], dash (outline only)."""
     it = _item(it)
@@ -107,6 +107,8 @@ def _body(it, ox, oy, size, sw=4):
         x, ya = T(vx, y0)
         _, yb = T(vx, y1)
         e = 0.14 * (yb - ya) + 8
+        if vext is not None:                   # the caller's room above/below the size box (pics: 6 px, not past the cell)
+            e = min(e, (size - (yb - ya)) / 2 + vext)
         b += (f'<line x1="{x:.1f}" y1="{ya-e:.1f}" x2="{x:.1f}" y2="{yb+e:.1f}" stroke="{RED}" stroke-width="4.5" '
               f'stroke-dasharray="11 8" stroke-linecap="round"/>')
     return b
@@ -122,6 +124,8 @@ def pic(it, size=180, fill=None, write=True, pad=None, **kw):
     w, h = x1 - x0, y1 - y0
     k = size / max(w, h)
     pd = pad if pad is not None else (44 if it.get("rings") == "num" else 30 if it.get("vline") is not None else 18)
+    if it.get("vline") is not None:            # room for the fold line past the shape (0.14 h + 8, see _body)
+        pd = max(pd, 0.14 * h * k + 12)
     W, H = w * k + 2 * pd, h * k + 2 * pd
     s = svg._svg(round(W), round(H), _body(it, pd - (size - w * k) / 2, pd - (size - h * k) / 2, size))
     return _w(s) if write else s
@@ -138,7 +142,7 @@ def pics(items, size=120, per=4, letters=True, box=None, gap=34, sw=3.8, write=T
     for n, it in enumerate(items):
         c, r = n % per, n // per
         x0, y0 = c * cw + gap / 2, r * ch + 8
-        body += _body(it, x0, y0 + lab, size, sw)
+        body += _body(it, x0, y0 + lab, size, sw, vext=6)
         if letters and box != "side":
             body += f'<text x="{x0+size/2:.1f}" y="{y0+24:.1f}" {_F} font-size="25" font-weight="700" text-anchor="middle">{chr(65+n)}</text>'
         if box == "under":

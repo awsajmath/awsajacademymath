@@ -150,7 +150,7 @@ def numbar(parts, vals=None, whole=None, w=360, h=64, fs=30, shade=(), qcol=RED)
         b += (f'<path d="M8,42 Q8,28 22,28 L{W_/2-12},28 Q{W_/2},28 {W_/2},16 Q{W_/2},28 {W_/2+12},28 L{W_-22},28 Q{W_-8},28 {W_-8},42" '
               f'fill="none" stroke="{INK}" stroke-width="2.4"/>')
         b += f'<text x="{W_/2}" y="12" {F} font-size="{fs}" font-weight="700" text-anchor="middle" fill="{qcol if whole == "?" else INK}">{whole}</text>'
-    y0 = -8 if whole is not None else 0
+    y0 = min(-8, int(12 - fs * 0.82) - 3) if whole is not None else 0   # room for the whole's digits above y=0 (fs 30+)
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w + 12}" height="{top + h + 6 - y0}" viewBox="0 {y0} {w + 12} {top + h + 6 - y0}">{b}</svg>'
 
 

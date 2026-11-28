@@ -275,7 +275,8 @@ def aline(lo, hi, step=1, label_every=None, arcs=(), w=680, fs=28, top=96, **k):
     cols = [BLU, ORANGE, GRN]
     for i, (a, c, lab) in enumerate(arcs):
         xa, xc = X(a), X(c)
-        hgt = min(top - 40, max(22, abs(xc - xa) * 0.32))
+        cap = top - 40 if lab is not None else top - 16 - fs * 1.25 - 3   # a write-in box above the arc stays inside
+        hgt = min(cap, max(22, abs(xc - xa) * 0.32))
         col = cols[i % 3]
         b += (f'<path d="M{xa:.1f},{top - 4} Q{(xa + xc) / 2:.1f},{top - 4 - 2 * hgt:.1f} {xc:.1f},{top - 4}" fill="none" '
               f'stroke="{col}" stroke-width="3.6"/>')

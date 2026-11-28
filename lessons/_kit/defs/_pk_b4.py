@@ -298,7 +298,7 @@ def pairs_row(n, kind="sock", s=80, gap=26, pgap=60, cols=None, loops=True):
     """n things set out in pairs (2, 2, 2 ...) with a loop round each pair; an odd one sits alone."""
     cols = cols or [RED, BLU, GRN, ORG, PUR]
     f = {"sock": sock, "shoe": shoe}.get(kind)
-    body, x = "", 4
+    body, x = "", 12 if loops else 4                  # a pair's loop starts 8 px left of it
     np_ = (n + 1) // 2
     for p in range(np_):
         m = 2 if 2 * p + 1 < n else 1
@@ -561,7 +561,7 @@ def sock_rows(rows, s=64, gap=18, pgap=40, vgap=26, loops=True):
     """socks in rows; each row is a list of groups, each group a list of colors (a group of 2 gets a loop)."""
     body, W_, y = "", 0, 4
     for row in rows:
-        x = 4
+        x = 12 if loops else 4                        # a pair's loop starts 8 px left of it
         for g in row:
             x0 = x
             for j, c in enumerate(g):

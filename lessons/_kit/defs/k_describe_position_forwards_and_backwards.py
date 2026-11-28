@@ -14,7 +14,8 @@ LR = pick("left", "right")
 
 def car_pic(face="right", kind="car", s=150):
     w = s * (1.6 if kind == "bus" else 1.1)
-    return nc(svgw(w, s * 0.95, car(w / 2, s * 0.92, s=s, face=face, kind=kind, arrow=True)))
+    top = s * 0.1 if kind == "bus" else 0       # a bus is taller: its arrow needs room above it
+    return nc(svgw(w, s * 0.95 + top, car(w / 2, s * 0.92 + top, s=s, face=face, kind=kind, arrow=True)))
 
 
 WARM4 = [
