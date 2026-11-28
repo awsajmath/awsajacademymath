@@ -135,3 +135,37 @@ Tools (TOOL_AUDIT.md section 7, wave 2, plus `calendar` from the Time family): `
 - Not done: `rod`, `flat` (to become presets of the planned `base10` mat); `timer` (classroom timer, wave 4); `timeline`, `countmat`, `partmat`, `matchline` (planned, not built); `dice`, `rekenrek`, `numcards` (Number and counting family, waves 3-4).
 
 `tools_w2_test.js` (28 Nov 2026): 2,677 passed / 0 failed (A real lessons at 1920 light, 1366 dark, 1160 light; K 56 set-ups; B every tool at 1920 light and 1366 dark; C beta off, tips, mount, 1160 dark). Re-run: `tools_w0` 1,308 / 0, `tools_w1a` 2,428 / 0, `tools_w1b` 1,334 / 0, `pl1_player_test` all pass; `besttools_test` 80 / 22 failing exactly as on `drafts-w09` before this branch (its "other" lessons now have best tools, so the "falls back to Tools" checks are out of date). Screenshots: `qa/tools_w2/`.
+
+## 10. Planned tools, part 1: base10, fractionstrips, countmat (branch `planned-1`)
+
+These are the three model tools from `../fable/TOOL_SPECS.md` (sections 3.1 to 3.3), now built on the kit: `lessons/player/tk/base10.js`, `fractionstrips.js` and `countmat.js`. Shared helpers and styles are in `tk/p1.js` and `tk/p1.css`: English number words and speech, the names of fraction parts, and the counting mat's pictures.
+
+**How they reach the lessons**
+- They are new keys with no old tool behind them. Each file registers itself in `LESSON_TOOLS_EXTRA`, so they open the kit tool even when "New tools (beta)" is off.
+- Every best-tools row and support card that already named them now opens the real tool. The player shows a grey "coming soon" chip only for keys it does not know.
+- `tools_catalog.py` moves them from PLANNED to EXISTING and now also scans `tk/*.js` when it checks which keys the player registers.
+- A+ places: base10 opens in split, fractionstrips in band, countmat in a tab.
+
+**Setups.** Every setup shape the lessons use (scanned from `lessons/_kit/defs`) works.
+
+`base10` (3,173 uses):
+- Shapes: `{a, op}` and `{a, b, op}`, with or without `cols`, `answer` and `whole`.
+- `op`: show, + or −. Show with `b` compares the two numbers.
+- Whole numbers up to 4 digits; the thousands place uses thousands cubes.
+- Decimals: a flat is 1 whole with `whole: "flat"`, or for any decimal with no `whole`.
+- Decimals with 3 places, or `whole: "cube"` with a decimal: the thousands cube is 1 whole.
+- Meanings I added where the spec is silent:
+  - `cols` is the smallest set of places. A place the number or the sum needs is added; the lessons contain `{a: 100, cols: ["T","O"]}`.
+  - `whole: "flat"` with whole numbers below Grade 4 gives whole-number blocks and a note.
+  - A `"?"` for a or b is worked out from `answer`.
+
+`fractionstrips` (1,157 uses):
+- Shapes: `{dens}`, with or without `shade` and `line`.
+- Meanings I added where the spec is silent:
+  - An improper or mixed `line` ("7/4", "2 3/4", "7 5/8", "107/10") makes the wall that many wholes long, up to 12. Parts too thin to label lose their labels.
+  - If no strip has a part end at the `line`, a strip for the line's own fraction is added.
+  - In `pieces`, "9/12" means 9 pieces of 1 twelfth.
+
+`countmat` (583 uses):
+- Shapes: `{n, kind, layout}`, plus `target` (count out onto a plate) and `done_side`.
+- n runs from 0 to 27, and the lessons use 42 different picture words. An unknown word is drawn as a counter.
