@@ -77,7 +77,9 @@ async function pilot0(pg, base, slug, vp) {
   // 3. planned chip: greyed "coming soon", popover with the purpose, feedback hook
   // a slide whose planned tool is still planned (a key the player does not register yet: built tools leave the "coming soon" chips)
   const pi = await slideWith(pg, `h.includes('data-meta') && !h.includes('class="gq"') && [...h.matchAll(/data-meta=[^>]*?&quot;([a-z0-9]+)&quot;: \\{&quot;name/g)].some(m => !window.AwsajPlayer.TOOLS[m[1]])`);
-  ok(pi >= 0, `${slug}: a slide with a planned tool`);
+  // the planned-a/b/c batches built this lesson's planned tools: then every data-meta tool must be a registered tool
+  const allBuilt = pi < 0 && (await slideWith(pg, `h.includes('data-meta')`)) >= 0;
+  ok(pi >= 0 || allBuilt, `${slug}: a slide with a planned tool${allBuilt ? ' (none left: all its planned tools are built)' : ''}`);
   if (pi >= 0) {
     await go(pg, base, slug, pi);
     await pg.evaluate(() => { if (!document.querySelector('#guideBody > .gbest-top .gbb.planned')) document.querySelectorAll('#guideBody details.gsupport').forEach(d => d.open = true); });
