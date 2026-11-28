@@ -4809,7 +4809,8 @@
    "render": {
     "svg": null,
     "work": "frame('QR ', B(A))",
-    "calc": true
+    "calc": true,
+    "wide": true
    },
    "ccss_note": "G5 has no whole-number add and subtract standard (Strand Map note)",
    "review": [
@@ -4941,7 +4942,8 @@
    "render": {
     "svg": null,
     "work": "frame('QR ', B(A))",
-    "calc": true
+    "calc": true,
+    "wide": true
    },
    "ccss_note": "G5 has no whole-number add and subtract standard (Strand Map note)",
    "review": [
@@ -6728,7 +6730,8 @@
    "lesson_visual": "pk-compare-size, You Do 1; defs/pk_compare_size.py, two_items(\"ball\", 70, 150): two balls side by side on one line, small on the left, big on the right. Item: two_items(\"ball\", 60, 140)",
    "changed_in_rework": "New sizes only (60 and 140 instead of 70 and 150), same layout as You Do 1; Visual matched to lesson",
    "render": {
-    "svg": "two_items('ball', 60, 140)"
+    "svg": "lettered(one('ball', 60), one('ball', 140), gap=60)",
+    "pre": "from tests.strand_pics import lettered, letters_left"
    }
   },
   {
@@ -6811,7 +6814,8 @@
    "lesson_visual": "pk-compare-length, We Do 4; defs/pk_compare_length.py, lengths([(\"ribbon\", 260, GRN, 0), (\"ribbon\", 380, PNK, 0), (\"ribbon\", 150, BLU, 0)]): three ribbons stacked, all starting at one dashed start line. Item: lengths([(\"ribbon\", 280, GRN, 0), (\"ribbon\", 360, PNK, 0), (\"ribbon\", 200, BLU, 0)])",
    "changed_in_rework": "Pencils changed to the lesson's ribbons, new lengths; Visual matched to lesson",
    "render": {
-    "svg": "lengths([('ribbon', 280, GRN, 0), ('ribbon', 360, PNK, 0), ('ribbon', 200, BLU, 0)])"
+    "svg": "letters_left(lengths([('ribbon', 280, GRN, 0), ('ribbon', 360, PNK, 0), ('ribbon', 200, BLU, 0)]), [36, 106, 176])",
+    "pre": "from tests.strand_pics import lettered, letters_left"
    }
   },
   {
@@ -6849,7 +6853,8 @@
    "lesson_visual": "pk-compare-size, You Do 2; defs/pk_compare_size.py, two_items(\"camel\", 160, 80, gap=60): two camels side by side on one line, big on the left, small on the right. Item: two_items(\"camel\", 140, 60, gap=60)",
    "changed_in_rework": "Boxes changed to the lesson's camels, new sizes; Visual matched to lesson",
    "render": {
-    "svg": "two_items('camel', 140, 60, gap=60)"
+    "svg": "lettered(one('camel', 140), one('camel', 60), gap=60)",
+    "pre": "from tests.strand_pics import lettered, letters_left"
    }
   },
   {
@@ -6932,7 +6937,7 @@
    "lesson_visual": "pk-compare-height, I Do 2; defs/pk_compare_height.py, heights([(\"tower\", 3, PUR), (\"tower\", 7, GRN), (\"tower\", 5, ORG)], gap=60): three cube towers standing on one ground line. Item: heights([(\"tower\", 5, PUR), (\"tower\", 3, GRN), (\"tower\", 8, ORG)], gap=60)",
    "changed_in_rework": "No",
    "render": {
-    "svg": "heights([('tower', 5, PUR), ('tower', 3, GRN), ('tower', 8, ORG)], gap=60)"
+    "svg": "heights([('tower', 5, PUR), ('tower', 3, GRN), ('tower', 8, ORG)], gap=60, labels=['A', 'B', 'C'])"
    }
   },
   {
@@ -10496,7 +10501,9 @@
    "changed_in_rework": "Visual matched to lesson: the lesson's cubes on a mat and in 2 hoops, 4 of each (old: toys in hoops)",
    "render": {
     "svg": "stack(side(mat([Y_, R_, R_, Y_, R_, Y_, R_, Y_], cols_=4), arrow(), hoops([[R_] * 4, [Y_] * 4], per=2)), rules(['color', 'shape']))",
-    "incircle": true
+    "incircle": true,
+    "minh": 55,
+    "wide": true
    }
   },
   {
@@ -10612,7 +10619,9 @@
    "changed_in_rework": "Visual matched to lesson: the lesson's big and small balls in 2 hoops, 4 in each (old: toys in hoops)",
    "render": {
     "svg": "stack(hoops([[('ball', RED, 1.0), ('ball', BLU, 1.0), ('ball', YEL, 1.0), ('ball', RED, 1.0)], [('ball', YEL, 0.5), ('ball', RED, 0.5), ('ball', BLU, 0.5), ('ball', BLU, 0.5)]], per=2), rules(['color', 'size']))",
-    "incircle": true
+    "incircle": true,
+    "minh": 55,
+    "wide": true
    }
   },
   {
@@ -10796,7 +10805,8 @@
    "lesson_visual": "g1-block-diagrams, You Do 4; defs/g1_block_diagrams.py, PET = blocks([\"cat\", \"dog\", \"fish\", \"bird\"], [6, 8, 2, 5], top=10, cw=84, cols=[...]): a block diagram, one colored column per pet, scale 0 to 10",
    "changed_in_rework": "Picture tweak: a block diagram only, as in the lesson (old picture mixed a table and a block diagram); bird added",
    "render": {
-    "svg": "blocks(['cat', 'dog', 'fish', 'bird'], [7, 4, 3, 6], top=10, cw=84)"
+    "svg": "blocks(['cat', 'dog', 'fish', 'bird'], [7, 4, 3, 6], top=10, cw=84)",
+    "minh": 70
    }
   },
   {
@@ -10904,7 +10914,8 @@
    "lesson_visual": "g1-block-diagrams, Exit 1; defs/g1_block_diagrams.py, blocks([\"yellow\", \"red\"], [11, 5], top=12, cw=110, bh=20, cols=[\"#ffd84d\", \"#ef7f6c\"]): a block diagram, a yellow column and a red column, scale 0 to 12",
    "changed_in_rework": "Visual matched to lesson: the lesson's yellow and red block diagram, 9 and 4 (old: football, swimming, running, not a lesson picture)",
    "render": {
-    "svg": "blocks(['yellow', 'red'], [9, 4], top=12, cw=110, bh=20, cols=['#ffd84d', '#ef7f6c'])"
+    "svg": "blocks(['yellow', 'red'], [9, 4], top=12, cw=110, bh=20, cols=['#ffd84d', '#ef7f6c'])",
+    "minh": 60
    }
   },
   {
@@ -10975,7 +10986,9 @@
    "lesson_visual": "g2-interpret-bar-charts, You Do 4; defs/g2_interpret_bar_charts.py, C5 = _ch(F5, 2, 12, ylab=\"books\", title=\"Books we read\", half=True), F5 = ([\"Ali\", \"Sara\", \"Omar\", \"Mona\"], [6, 10, 9, 4]): a vertical bar chart, one color per bar, scale up in 2s with thin halfway lines",
    "changed_in_rework": "Numbers and picture tweak earlier. Visual matched to lesson: now the lesson's Books we read chart (Ali, Sara, Omar, Mona) with new numbers (old: favorite fruit)",
    "render": {
-    "svg": "_ch((['Ali', 'Sara', 'Omar', 'Mona'], [8, 4, 11, 6]), 2, 12, ylab='books', title='Books we read', half=True)"
+    "svg": "_ch((['Ali', 'Sara', 'Omar', 'Mona'], [8, 4, 11, 6]), 2, 12, ylab='books', title='Books we read', half=True)",
+    "minh": 75,
+    "wide": true
    }
   },
   {
@@ -11082,7 +11095,9 @@
    "lesson_visual": "g2-interpret-bar-charts, You Do 4; defs/g2_interpret_bar_charts.py, C5 = _ch(F5, 2, 12, ylab=\"books\", title=\"Books we read\", half=True), F5 = ([\"Ali\", \"Sara\", \"Omar\", \"Mona\"], [6, 10, 9, 4]): a vertical bar chart, one color per bar, scale up in 2s with thin halfway lines",
    "changed_in_rework": "Rewritten earlier (old chart went up in 5s). Visual matched to lesson: now the lesson's Books we read chart with new numbers (old: favorite sport)",
    "render": {
-    "svg": "_ch((['Ali', 'Sara', 'Omar', 'Mona'], [7, 12, 6, 10]), 2, 12, ylab='books', title='Books we read', half=True)"
+    "svg": "_ch((['Ali', 'Sara', 'Omar', 'Mona'], [7, 12, 6, 10]), 2, 12, ylab='books', title='Books we read', half=True)",
+    "minh": 75,
+    "wide": true
    }
   },
   {
@@ -11153,7 +11168,8 @@
    "lesson_visual": "g3-comparison-sum-and-difference, Prereq 2; defs/g3_comparison_sum_and_difference.py, bar_graph([\"A\"], [6], 8, step=2, cw=70, gap=30, fs=34): one bar labeled A on a scale going up in 2s",
    "changed_in_rework": "New item: old one (add two bars) is a core lesson problem, not a prerequisite; now the lesson's own prereq",
    "render": {
-    "svg": "bar_graph(['A'], [10], 12, step=2, cw=70, gap=30, fs=34)"
+    "svg": "bar_graph(['A'], [10], 12, step=2, cw=70, gap=30, fs=34)",
+    "minh": 60
    }
   },
   {
@@ -11189,7 +11205,8 @@
    "lesson_visual": "g3-interpret-charts, You Do 4; defs/g3_interpret_charts.py, picgraph([\"Sara\", \"Omar\", \"Huda\"], [7, 4, 9], key=2, what=\"book\", col=\"#c59be6\"): a picture graph, one row per name, purple circles and half circles, Key: 1 circle = 2 books",
    "changed_in_rework": "Numbers and picture tweak earlier (key 2, circles). Visual matched to lesson: the lesson's names Sara, Omar and Huda (old: Lina, Omar, Mia)",
    "render": {
-    "svg": "picgraph(['Sara', 'Omar', 'Huda'], [11, 6, 8], key=2, what='book', col='#c59be6')"
+    "svg": "picgraph(['Sara', 'Omar', 'Huda'], [11, 6, 8], key=2, what='book', col='#c59be6')",
+    "minh": 45
    }
   },
   {
@@ -11226,7 +11243,8 @@
    "lesson_visual": "g3-comparison-sum-and-difference, You Do 2; defs/g3_comparison_sum_and_difference.py, FRUIT = bar_graph([\"Apple\", \"Banana\", \"Grape\", \"Orange\"], [12, 20, 6, 8], 20, step=2, every=4, cw=96, gap=24, ylab=\"Children\", fs=34, H=380): vertical bars, a gridline every 2, numbers every 4, no title",
    "changed_in_rework": "Rewritten: old chart went up in 10s, which no G3 lesson in this strand uses. Visual matched to lesson: title dropped, as the lesson chart has none",
    "render": {
-    "svg": "bar_graph(['Apple', 'Banana', 'Grape', 'Orange'], [10, 18, 14, 7], 20, step=2, every=4, cw=96, gap=24, ylab='Children', fs=34, H=380)"
+    "svg": "bar_graph(['Apple', 'Banana', 'Grape', 'Orange'], [10, 18, 14, 7], 20, step=2, every=4, cw=96, gap=24, ylab='Children', fs=34, H=380)",
+    "minh": 80
    }
   },
   {
@@ -11261,7 +11279,8 @@
    "lesson_visual": "g3-comparison-sum-and-difference, Prereq 2; defs/g3_comparison_sum_and_difference.py, bar_graph([\"A\"], [6], 8, step=2, cw=70, gap=30, fs=34): one bar labeled A on a scale going up in 2s",
    "changed_in_rework": "New item: old one (add two bars) is a core lesson problem, not a prerequisite; now the lesson's own prereq",
    "render": {
-    "svg": "bar_graph(['A'], [8], 10, step=2, cw=70, gap=30, fs=34)"
+    "svg": "bar_graph(['A'], [8], 10, step=2, cw=70, gap=30, fs=34)",
+    "minh": 60
    }
   },
   {
@@ -11297,7 +11316,8 @@
    "lesson_visual": "g3-interpret-charts, You Do 1; defs/g3_interpret_charts.py, picgraph([\"Apples\", \"Pears\", \"Dates\"], [8, 4, 6], key=2, col=\"#8fd18a\"): a picture graph, one row per fruit, green circles and half circles, Key: 1 circle = 2 children",
    "changed_in_rework": "Visual matched to lesson: the lesson's Apples, Pears, Dates picture graph with new numbers (old: cups of juice, not a lesson picture)",
    "render": {
-    "svg": "picgraph(['Apples', 'Pears', 'Dates'], [5, 10, 8], key=2, col='#8fd18a')"
+    "svg": "picgraph(['Apples', 'Pears', 'Dates'], [5, 10, 8], key=2, col='#8fd18a')",
+    "minh": 45
    }
   },
   {
@@ -11334,7 +11354,8 @@
    "lesson_visual": "g3-comparison-sum-and-difference, We Do 4; defs/g3_comparison_sum_and_difference.py, bar_graph([\"Blue\", \"Yellow\", \"Green\", \"Red\"], [8, 5, 13, 12], 16, step=2, every=4, cw=110, gap=30, ylab=\"Votes\", fs=34, H=330): vertical bars, a gridline every 2, numbers every 4, no title",
    "changed_in_rework": "Rewritten: old chart went up in 10s, which no G3 lesson in this strand uses. Visual matched to lesson: title dropped, as the lesson chart has none",
    "render": {
-    "svg": "bar_graph(['Blue', 'Yellow', 'Green', 'Red'], [6, 9, 16, 11], 20, step=2, every=4, cw=110, gap=30, ylab='Votes', fs=34, H=380)"
+    "svg": "bar_graph(['Blue', 'Yellow', 'Green', 'Red'], [6, 9, 16, 11], 20, step=2, every=4, cw=110, gap=30, ylab='Votes', fs=34, H=380)",
+    "minh": 80
    }
   },
   {
@@ -11459,7 +11480,8 @@
    "render": {
     "svg": "tab(None, [['Al Bahar', '07:45', '08:05', '08:45', '09:05'], ['Souq Road', '08:14', '–', '09:14', '09:36'], ['Park', '08:38', '08:57', '09:38', '09:59'], ['Museum', '08:55', '–', '–', '10:15'], ['City Center', '09:20', '09:31', '10:22', '10:34']], cw=[100] * 5, rh=54, fs=36, pad=24)",
     "pre": "from defs._yb59_tab import tab",
-    "work": "frame(B('1'), ' hour ', B('35'), ' minutes')"
+    "work": "frame(B('1'), ' hour ', B('35'), ' minutes')",
+    "minh": 60
    }
   },
   {
@@ -11584,7 +11606,8 @@
    "render": {
     "svg": "tab(None, [['Al Bahar', '09:20', '09:50', '10:20', '10:40'], ['Souq Road', '09:49', '–', '10:51', '11:12'], ['Park', '10:11', '10:34', '11:14', '11:35'], ['Museum', '10:27', '–', '–', '11:52'], ['City Center', '10:48', '11:15', '12:06', '12:10']], cw=[100] * 5, rh=54, fs=36, pad=24)",
     "pre": "from defs._yb59_tab import tab",
-    "work": "frame(B('1'), ' hour ', B('25'), ' minutes')"
+    "work": "frame(B('1'), ' hour ', B('25'), ' minutes')",
+    "minh": 60
    }
   },
   {
@@ -11623,7 +11646,8 @@
    "changed_in_rework": "New item: old one (add 3 four-digit numbers from a table) had no lesson source; now the line graph lesson's own prereq",
    "render": {
     "svg": "qgrid1(6, cell=40, pts={'P': (4, 3)}, fs=26)",
-    "work": "frame('(', B('4'), ', ', B('3'), ')')"
+    "work": "frame('(', B('4'), ', ', B('3'), ')')",
+    "minh": 60
    }
   },
   {
@@ -11663,7 +11687,9 @@
    "changed_in_rework": "Rewritten in the lesson's model: the bean plant graph on a 0 to 16 cm scale (old: a car trip on a 30s scale no lesson uses)",
    "render": {
     "svg": "lgraph(H6, [([3, 5, 6, 10, 13, 15], '#3f9b3a')], 16, 4, 'Time (weeks)', 'Height (cm)', title='A bean plant', minor=1, ph=200, fs=30, cw=80)",
-    "work": "frame(B('9'), ' cm')"
+    "work": "frame(B('9'), ' cm')",
+    "minh": 60,
+    "wide": true
    }
   },
   {
@@ -11737,7 +11763,8 @@
    "changed_in_rework": "New item: old one (add 3 four-digit numbers from a table) had no lesson source; now the line graph lesson's own prereq",
    "render": {
     "svg": "qgrid1(6, cell=40, pts={'P': (5, 4)}, fs=26)",
-    "work": "frame('(', B('5'), ', ', B('4'), ')')"
+    "work": "frame('(', B('5'), ', ', B('4'), ')')",
+    "minh": 60
    }
   },
   {
@@ -11777,7 +11804,9 @@
    "changed_in_rework": "Rewritten in the lesson's model: the bean plant graph on a 0 to 16 cm scale (old: a tank filling on a 20s scale no lesson uses)",
    "render": {
     "svg": "lgraph(H6, [([2, 3, 5, 8, 10, 13], '#3f9b3a')], 16, 4, 'Time (weeks)', 'Height (cm)', title='A bean plant', minor=1, ph=200, fs=30, cw=80)",
-    "work": "frame(B('7'), ' cm')"
+    "work": "frame(B('7'), ' cm')",
+    "minh": 60,
+    "wide": true
    }
   },
   {

@@ -669,5 +669,33 @@
     }
    }
   ]
+ },
+ "strand_tests": {
+  "layout_by_strand": {
+   "measurement": "1 PASS, 1 WARN only, 0 FAIL of 2 printed tests and rungs"
+  },
+  "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.",
+  "generated": "2026-11-28",
+  "strands": [
+   {
+    "slug": "measurement",
+    "strand": "Measurement",
+    "files": {
+     "A": "strand-measurement/A.pdf",
+     "A_key": "strand-measurement/A-key.pdf",
+     "A_html": "strand-measurement/A.html",
+     "A_key_html": "strand-measurement/A-key.html",
+     "A_pages": 7,
+     "B": "strand-measurement/B.pdf",
+     "B_key": "strand-measurement/B-key.pdf",
+     "B_html": "strand-measurement/B.html",
+     "B_key_html": "strand-measurement/B-key.html",
+     "B_pages": 7,
+     "images": "strand-measurement/img/",
+     "image_count": 42,
+     "items": "strand-measurement/items.json"
+    }
+   }
+  ]
  }
 }

@@ -80,14 +80,26 @@ def work_html(it):
 def to_test_item(it, n):
     """a render_test item (prompt, svg, work, keys) for one strand item."""
     work = work_html(it)
-    t = IT.I('', 'new', H.escape(it['prompt']), work, picture(it), ccss=' '.join(it['ccss']))
+    pic = picture(it)
+    if pic and it['render'].get('minh'):           # a chart that the packer would shrink past reading: a minimum height (mm)
+        head, rest = pic.split('>', 1)
+        pic = (re.sub(r'\sstyle="', f' style="min-height:{it["render"]["minh"]}mm;', head, count=1) if ' style="' in head
+               else head + f' style="min-height:{it["render"]["minh"]}mm"') + '>' + rest
+    t = IT.I('', 'new', H.escape(it['prompt']), work, pic, ccss=' '.join(it['ccss']))
     if it['render'].get('calc'): t['calc'] = True; t['a'] = it['answer']
     if it['render'].get('incircle') or not (t['keys'] or t['circle']): t['a'] = it['answer']
     svg_ = t.get('svg') or ''
     m = re.search(r'width="([\d.]+)"[^>]*height="([\d.]+)"', svg_[:400])
     if it['render'].get('wide') or (m and float(m.group(1)) / float(m.group(2)) >= WIDE_AR): t['wide'] = True
+    if t.get('wide') and svg_.startswith('<svg'): t['svg'] = svg_.replace('<svg', '<svg data-wide="1"', 1)
     t.update(id=it['id'], grade=it['grade'], src=it)
     return t
+
+
+def _cap_minh(html):
+    """R2._cap_minh (a min-height never makes a picture wider than a half cell), but a full-width item's picture may
+    be as wide as the full cell (165 mm)."""
+    return re.sub(r'<svg\b[^>]*>', lambda m: R2._cap_minh(m.group(0), 165 if 'data-wide="1"' in m.group(0) else 80), html)
 
 
 def build_html(slug, strand, form, ladder, key=False):
@@ -104,7 +116,7 @@ def build_html(slug, strand, form, ladder, key=False):
     def blk(inner, grow=False):
         inner = R2._num_space(inner, G_, 1, 180)
         inner = RH.stack_fracs(R2.flatten_svgs(R2.flexcells(inner)))
-        inner = R2._cap_minh(inner)
+        inner = _cap_minh(inner)
         blocks.append(f'<div class="blk{" grow" if grow else ""}">{inner}</div>')
     sc = ''.join(f'<span class="sc"><b>{g}</b> <span class="sbox"></span>/ 3</span>' for g in SL.GRADES)
     blk(f'<div class="scorestrip">{sc}<span class="ra">Read any item aloud.</span></div>')
@@ -157,7 +169,59 @@ def notes_html(strand, form, ladder):
             f'source lessons and the read-aloud script</small></h1>{lead}<table class="kt">{head}{"".join(rows)}</table>{rec}')
 
 
-def forms_json(slug, strand, items):
+IMG_W = 800                       # Form picture width in px (Google Forms shows an image up to about 740 px)
+IMG_MAX_H = 900
+
+
+def _svg_mm(svg_, w_mm=170.0, max_h=250.0):
+    """the svg with its root width/height set in mm (the picture fills a 170 mm page column, never taller than 250 mm)."""
+    m = re.search(r'viewBox="\s*[-\d.]+[ ,]+[-\d.]+[ ,]+([\d.]+)[ ,]+([\d.]+)"', svg_[:600])
+    if m: vw, vh = float(m.group(1)), float(m.group(2))
+    else:
+        m = re.search(r'width="([\d.]+)[^"]*"[^>]*height="([\d.]+)', svg_[:600]); vw, vh = float(m.group(1)), float(m.group(2))
+    w, h = w_mm, w_mm * vh / vw
+    if h > max_h: w, h = w * max_h / h, max_h
+    head, rest = svg_.split('>', 1)
+    head = re.sub(r'\s(width|height)="[^"]*"', '', head)
+    return f'{head} width="{w:.1f}mm" height="{h:.1f}mm">{rest}'
+
+
+def export_pngs(slug, items, d, fc):
+    """every item's picture as a PNG for the Google Form: img/<item id>.png, white background, cropped to the picture,
+    IMG_W px wide (a tall picture is capped at IMG_MAX_H px high). Returns {item id: site-relative path or None}."""
+    import subprocess, tempfile, glob
+    from PIL import Image, ImageChops
+    from weasyprint import HTML
+    its = [it for it in items if it['strand_slug'] == slug]
+    pics = [(it, picture(it)) for it in its]
+    pics = [(it, s) for it, s in pics if s]
+    out = {it['id']: None for it in its}
+    idir = os.path.join(d, 'img'); os.makedirs(idir, exist_ok=True)
+    for f in glob.glob(os.path.join(idir, '*.png')): os.remove(f)
+    css = ('@page { size: 190mm 270mm; margin: 10mm; } body { margin: 0; background: #fff; font-family: Lexend, sans-serif; } '
+           '.p { page-break-after: always; } svg { display: block; }')
+    body = ''.join(f'<div class="p">{RH.stack_fracs(_svg_mm(s))}</div>' for _, s in pics)
+    with tempfile.TemporaryDirectory() as tmp:
+        pdf = os.path.join(tmp, 'p.pdf')
+        HTML(string=f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>{body}</body></html>',
+             base_url=B).write_pdf(pdf, font_config=fc)
+        subprocess.run(['pdftoppm', '-r', '160', '-png', pdf, os.path.join(tmp, 'p')], check=True)
+        pages = sorted(glob.glob(os.path.join(tmp, 'p-*.png')), key=lambda x: int(re.search(r'-(\d+)\.png$', x).group(1)))
+        assert len(pages) == len(pics), f'{len(pages)} pages for {len(pics)} pictures'
+        for (it, _), pg in zip(pics, pages):
+            im = Image.open(pg).convert('RGB')
+            bb = ImageChops.difference(im, Image.new('RGB', im.size, (255, 255, 255))).getbbox()
+            if bb: im = im.crop(bb)
+            pad = 24
+            c = Image.new('RGB', (im.width + 2 * pad, im.height + 2 * pad), (255, 255, 255)); c.paste(im, (pad, pad)); im = c
+            k = min(IMG_W / im.width, IMG_MAX_H / im.height)
+            im = im.resize((max(1, round(im.width * k)), max(1, round(im.height * k))), Image.LANCZOS)
+            im.save(os.path.join(idir, f'{it["id"]}.png'), optimize=True)
+            out[it['id']] = f'lessons/tests/strand-{slug}/img/{it["id"]}.png'
+    return out
+
+
+def forms_json(slug, strand, items, images=None):
     out = dict(about='Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One '
                      'section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer.',
                strand=strand, slug=slug, pass_mark=P.PASS, grades=SL.GRADES, normalize=['strip', 'lowercase', 'collapse_spaces',
@@ -169,7 +233,7 @@ def forms_json(slug, strand, items):
             secs.append(dict(grade=r['grade'], title=GNAME[r['grade']], items=[
                 dict(id=it['id'], n=it['item'], ccss=it['ccss'], prompt=it['prompt'], kind=it['kind'], choices=it['choices'],
                      answer=it['answer'], accept=it['accept'], read_aloud=it['read_aloud'], picture=it['picture'],
-                     source_lesson=it['source_lesson']) for it in r['items']]))
+                     image=(images or {}).get(it['id']), source_lesson=it['source_lesson']) for it in r['items']]))
         out['forms'][f] = dict(name=FORM_NAME[f], sections=secs)
     return out
 
@@ -198,18 +262,28 @@ def build_strand(slug, items, fc, report):
         report.append(dict(unit=f'strand-{slug}', test=form, pdf=pdf, html=sh, pages=rep['pages'], cap=PAGE_CAP, design=DESIGN_PAGES,
                            rep=rep, doc=doc, kdoc=kdoc, items=len(its), grade=SCALE, its=its))
         files[form] = f'strand-{slug}/{form}.pdf'; files[form + '_key'] = f'strand-{slug}/{form}-key.pdf'
+        files[form + '_html'] = f'strand-{slug}/{form}.html'; files[form + '_key_html'] = f'strand-{slug}/{form}-key.html'
         files[form + '_pages'] = rep['pages']
-    json.dump(forms_json(slug, strand, items), open(os.path.join(d, 'items.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    images = export_pngs(slug, items, d, fc)
+    files['images'] = f'strand-{slug}/img/'; files['image_count'] = sum(1 for v in images.values() if v)
+    json.dump(forms_json(slug, strand, items, images), open(os.path.join(d, 'items.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     files['items'] = f'strand-{slug}/items.json'
     return strand, files
 
 
 def write_index(done, summary):
+    """merge the built strands into tests/index.json strand_tests (a one-strand run keeps the other strands' entries)."""
     p = os.path.join(OUT, 'index.json')
     data = json.load(open(p, encoding='utf-8')) if os.path.isfile(p) else {}
-    data['strand_tests'] = dict(about='Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items '
+    old = {s['slug']: s for s in (data.get('strand_tests') or {}).get('strands', [])}
+    lay = dict((data.get('strand_tests') or {}).get('layout_by_strand') or {})
+    for s_ in done: lay[s_] = summary
+    for s_, (n, f) in done.items(): old[s_] = dict(slug=s_, strand=n, files=f)
+    order = [s['slug'] for s in json.load(open(os.path.join(B, 'strands', 'units.json'), encoding='utf-8'))['strands']]
+    done = {s_: (old[s_]['strand'], old[s_]['files']) for s_ in order if s_ in old}
+    data['strand_tests'] = dict(layout_by_strand=lay,about='Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items '
                                       'per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.',
-                                generated=time.strftime('%Y-%m-%d'), layout=summary,
+                                generated=time.strftime('%Y-%m-%d'),
                                 strands=[dict(slug=s, strand=n, files=f) for s, (n, f) in done.items()])
     json.dump(data, open(p, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 
@@ -243,7 +317,7 @@ def main(argv):
     import check_test_layout as CL
     res = CL.check_all(report)
     print(CL.report_text(res))
-    if not want: write_index(done, CL.summary(res))
+    if done: write_index(done, CL.summary(res))
     return 1 if (nf or LF or CL.n_fail(res)) else 0
 
 

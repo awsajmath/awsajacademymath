@@ -52,6 +52,7 @@
        ],
        "read_aloud": "Look at the balls. Which ball is bigger? A or B?",
        "picture": "Two balls side by side on the same line: ball A is small, ball B is big",
+       "image": "lessons/tests/strand-measurement/img/MEA-PK-A1.png",
        "source_lesson": "pk-compare-size"
       },
       {
@@ -73,6 +74,7 @@
        ],
        "read_aloud": "Look at the balance. Which is heavier, the strawberry or the melon?",
        "picture": "A balance scale: a strawberry on the left pan that is up high, a melon on the right pan that hangs low",
+       "image": "lessons/tests/strand-measurement/img/MEA-PK-A2.png",
        "source_lesson": "pk-compare-mass"
       },
       {
@@ -95,6 +97,7 @@
        ],
        "read_aloud": "Look at the ribbons. They start at the same line. Which ribbon is the longest? A, B or C?",
        "picture": "Three ribbons stacked, all starting at one dashed start line: A is middle length, B is the longest, C is the shortest",
+       "image": "lessons/tests/strand-measurement/img/MEA-PK-A3.png",
        "source_lesson": "pk-compare-length"
       }
      ]
@@ -122,6 +125,7 @@
        ],
        "read_aloud": "The apple and the cubes balance. How many cubes balance the apple?",
        "picture": "A level seesaw scale: an apple on the left, a tower of 4 cubes on the right",
+       "image": "lessons/tests/strand-measurement/img/MEA-K-A1.png",
        "source_lesson": "k-compare-mass"
       },
       {
@@ -144,6 +148,7 @@
        ],
        "read_aloud": "Both trains start at the line. Which train is longer, A or B?",
        "picture": "Two cube trains lying flat, both starting at the same start line: train A is 5 cubes, train B is 8 cubes",
+       "image": "lessons/tests/strand-measurement/img/MEA-K-A2.png",
        "source_lesson": "k-compare-lengths-and-heights"
       },
       {
@@ -167,6 +172,7 @@
        ],
        "read_aloud": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
        "picture": "holds_row([('mug', 3, 'A'), ('bucket', 6, 'B')]): a mug (3 cups) and a bucket (6 cups), letters A and B",
+       "image": "lessons/tests/strand-measurement/img/MEA-K-A3.png",
        "source_lesson": "k-compare-capacity"
       }
      ]
@@ -195,6 +201,7 @@
        ],
        "read_aloud": "Look at the ruler. How long is the crayon in centimeters?",
        "picture": "A crayon lying on a centimeter ruler; the crayon starts at 0 and ends at 9",
+       "image": "lessons/tests/strand-measurement/img/MEA-G1-A1.png",
        "source_lesson": "g1-compare-lengths-and-heights"
       },
       {
@@ -216,6 +223,7 @@
        ],
        "read_aloud": "Look at the clock. What time is it?",
        "picture": "A clock face: the hour hand is halfway between 4 and 5, the minute hand points to 6",
+       "image": "lessons/tests/strand-measurement/img/MEA-G1-A2.png",
        "source_lesson": "g1-o-clock-and-half-past"
       },
       {
@@ -239,6 +247,7 @@
        ],
        "read_aloud": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
        "picture": "towers([5, 9, 7]): three cube towers A, B and C on one line (5, 9 and 7 cubes); 3 letter boxes",
+       "image": "lessons/tests/strand-measurement/img/MEA-G1-A3.png",
        "source_lesson": "g1-order-lengths-and-heights"
       }
      ]
@@ -269,6 +278,7 @@
        ],
        "read_aloud": "The crayon starts at 0. Which centimeter mark is the end closest to?",
        "picture": "A crayon on a centimeter ruler from 0 to 8; the crayon starts at 0 and ends between 5 and 6, much closer to 6",
+       "image": "lessons/tests/strand-measurement/img/MEA-G2-A1.png",
        "source_lesson": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
       },
       {
@@ -293,6 +303,7 @@
        ],
        "read_aloud": "The red ribbon is 63 centimeters. The blue ribbon is 38 centimeters. How many centimeters longer is the red ribbon?",
        "picture": "A comparison bar model: a bar for the blue ribbon (38 cm) and a longer bar for the red ribbon (63 cm), both from one start line, the gap marked ?",
+       "image": "lessons/tests/strand-measurement/img/MEA-G2-A2.png",
        "source_lesson": "g2-solve-longer-by-problems-using-bar-models"
       },
       {
@@ -317,6 +328,7 @@
        ],
        "read_aloud": "Here are 2 notes and 3 coins. How much money is there altogether, in riyals and dirhams?",
        "picture": "A 5 QR note, a 1 QR note, a 50 dh coin, a 25 dh coin and a 10 dh coin, each labeled with its value",
+       "image": "lessons/tests/strand-measurement/img/MEA-G2-A3.png",
        "source_lesson": "g2-pounds-and-pence-us-dollars-cents"
       }
      ]
@@ -345,6 +357,7 @@
        ],
        "read_aloud": "Look at the clock. What time is it?",
        "picture": "A clock face with minute marks: the hour hand is between 8 and 9, the minute hand points to 7",
+       "image": "lessons/tests/strand-measurement/img/MEA-G3-A1.png",
        "source_lesson": "g3-convert-between-analogue-and-digital-times"
       },
       {
@@ -369,6 +382,7 @@
        ],
        "read_aloud": "It is 2:45 in the afternoon. What time is it 35 minutes later?",
        "picture": "A time number line: 2:45 at the start, a jump of 15 minutes to 3:00, then a jump of 20 minutes to a blank end box",
+       "image": "lessons/tests/strand-measurement/img/MEA-G3-A2.png",
        "source_lesson": "g3-convert-between-analogue-and-digital-times"
       },
       {
@@ -393,6 +407,7 @@
        ],
        "read_aloud": "The rectangle is 8 centimeters long and 5 centimeters wide. What is the perimeter?",
        "picture": "A rectangle with sides labeled 8 cm and 5 cm",
+       "image": "lessons/tests/strand-measurement/img/MEA-G3-A3.png",
        "source_lesson": "g3-perimeter-of-a-rectangle"
       }
      ]
@@ -426,6 +441,7 @@
        ],
        "read_aloud": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
        "picture": "A grid of 1 cm squares with a shaded rectangle 5 squares long and 4 squares wide",
+       "image": "lessons/tests/strand-measurement/img/MEA-G4-A1.png",
        "source_lesson": "g4-area-of-rectangles"
       },
       {
@@ -452,6 +468,7 @@
        ],
        "read_aloud": "1 kilogram is 1,000 grams. Write 3 kilograms 450 grams in grams.",
        "picture": "A bar split into 4 parts: 1,000 g, 1,000 g, 1,000 g and 450 g, with the whole labeled 3 kg 450 g",
+       "image": "lessons/tests/strand-measurement/img/MEA-G4-A2.png",
        "source_lesson": "g4-kilograms-and-kilometres"
       },
       {
@@ -479,6 +496,7 @@
        ],
        "read_aloud": "The dashed line splits the shape into rectangle A and rectangle B. What is the area of the whole shape?",
        "picture": "An L-shape with all 6 sides labeled (going round: 3 cm, 4 cm, 6 cm, 3 cm, 9 cm, 7 cm); a dashed line splits it into rectangle A (3 cm by 7 cm) and rectangle B (6 cm by 3 cm)",
+       "image": "lessons/tests/strand-measurement/img/MEA-G4-A3.png",
        "source_lesson": "g4-area-of-compound-shapes"
       }
      ]
@@ -510,6 +528,7 @@
        ],
        "read_aloud": "Look at the prism and its layers. How many cubes make the prism?",
        "picture": "A rectangular prism built from unit cubes, 4 long, 2 wide and 2 high, shown next to its 2 layers set apart so every cube can be seen",
+       "image": "lessons/tests/strand-measurement/img/MEA-G5-A1.png",
        "source_lesson": "g5-volume-counting-cubes"
       },
       {
@@ -538,6 +557,7 @@
        ],
        "read_aloud": "The prism is 7 centimeters long, 2 centimeters wide and 3 centimeters high. What is the volume?",
        "picture": "A rectangular prism with edges labeled 7 cm, 2 cm and 3 cm",
+       "image": "lessons/tests/strand-measurement/img/MEA-G5-A2.png",
        "source_lesson": "g5-volume-of-a-cuboid"
       },
       {
@@ -562,6 +582,7 @@
        ],
        "read_aloud": "1 kilometer is 1,000 meters. Write 3,600 meters in kilometers.",
        "picture": "A conversion ladder: km, m, cm, mm from top to bottom, with × 1,000, × 100, × 10 going down and ÷ going up",
+       "image": "lessons/tests/strand-measurement/img/MEA-G5-A3.png",
        "source_lesson": "g5-convert-metric-measures"
       }
      ]
@@ -594,6 +615,7 @@
        ],
        "read_aloud": "Look at the camels. Which camel is smaller? A or B?",
        "picture": "Two camels side by side on the same line: camel A is big, camel B is small",
+       "image": "lessons/tests/strand-measurement/img/MEA-PK-B1.png",
        "source_lesson": "pk-compare-size"
       },
       {
@@ -615,6 +637,7 @@
        ],
        "read_aloud": "Look at the balance. Which is lighter, the feather or the book?",
        "picture": "A balance scale: a feather on the left pan that is up high, a book on the right pan that hangs low",
+       "image": "lessons/tests/strand-measurement/img/MEA-PK-B2.png",
        "source_lesson": "pk-compare-mass"
       },
       {
@@ -637,6 +660,7 @@
        ],
        "read_aloud": "Look at the towers. Which tower is the tallest? A, B or C?",
        "picture": "Three cube towers standing on the same line: A is 5 cubes, B is 3 cubes, C is 8 cubes",
+       "image": "lessons/tests/strand-measurement/img/MEA-PK-B3.png",
        "source_lesson": "pk-compare-height"
       }
      ]
@@ -664,6 +688,7 @@
        ],
        "read_aloud": "The car and the cubes balance. How many cubes balance the car?",
        "picture": "A level seesaw scale: a toy car on the left, 9 cubes on the right (a column of 5 and a column of 4)",
+       "image": "lessons/tests/strand-measurement/img/MEA-K-B1.png",
        "source_lesson": "k-compare-mass"
       },
       {
@@ -686,6 +711,7 @@
        ],
        "read_aloud": "Both trains start at the line. Which train is longer, A or B?",
        "picture": "Two cube trains lying flat, both starting at the same start line: train A is 9 cubes, train B is 6 cubes",
+       "image": "lessons/tests/strand-measurement/img/MEA-K-B2.png",
        "source_lesson": "k-compare-lengths-and-heights"
       },
       {
@@ -709,6 +735,7 @@
        ],
        "read_aloud": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
        "picture": "holds_row([('pot', 5, 'A'), ('glass', 2, 'B')]): a pot (5 cups) and a glass (2 cups), letters A and B",
+       "image": "lessons/tests/strand-measurement/img/MEA-K-B3.png",
        "source_lesson": "k-compare-capacity"
       }
      ]
@@ -737,6 +764,7 @@
        ],
        "read_aloud": "Look at the ruler. How long is the crayon in centimeters?",
        "picture": "A crayon lying on a centimeter ruler; the crayon starts at 0 and ends at 8",
+       "image": "lessons/tests/strand-measurement/img/MEA-G1-B1.png",
        "source_lesson": "g1-compare-lengths-and-heights"
       },
       {
@@ -758,6 +786,7 @@
        ],
        "read_aloud": "Look at the clock. What time is it?",
        "picture": "A clock face: the hour hand is halfway between 7 and 8, the minute hand points to 6",
+       "image": "lessons/tests/strand-measurement/img/MEA-G1-B2.png",
        "source_lesson": "g1-o-clock-and-half-past"
       },
       {
@@ -781,6 +810,7 @@
        ],
        "read_aloud": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
        "picture": "towers([8, 4, 6]): three cube towers A, B and C on one line (8, 4 and 6 cubes); 3 letter boxes",
+       "image": "lessons/tests/strand-measurement/img/MEA-G1-B3.png",
        "source_lesson": "g1-order-lengths-and-heights"
       }
      ]
@@ -811,6 +841,7 @@
        ],
        "read_aloud": "The crayon starts at 0. Which centimeter mark is the end closest to?",
        "picture": "A crayon on a centimeter ruler from 0 to 10; the crayon starts at 0 and ends between 8 and 9, closer to 8",
+       "image": "lessons/tests/strand-measurement/img/MEA-G2-B1.png",
        "source_lesson": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
       },
       {
@@ -835,6 +866,7 @@
        ],
        "read_aloud": "Hamad's ribbon is 45 centimeters. Mariam's ribbon is 82 centimeters. How many centimeters shorter is Hamad's ribbon?",
        "picture": "A comparison bar model: a bar for Hamad's ribbon (45 cm) and a longer bar for Mariam's ribbon (82 cm), both from one start line, the gap marked ?",
+       "image": "lessons/tests/strand-measurement/img/MEA-G2-B2.png",
        "source_lesson": "g2-solve-shorter-by-problems-using-bar-models"
       },
       {
@@ -859,6 +891,7 @@
        ],
        "read_aloud": "Here are 3 notes and 3 coins. How much money is there altogether, in riyals and dirhams?",
        "picture": "A 10 QR note, two 1 QR notes, two 25 dh coins and a 5 dh coin, each labeled with its value",
+       "image": "lessons/tests/strand-measurement/img/MEA-G2-B3.png",
        "source_lesson": "g2-pounds-and-pence-us-dollars-cents"
       }
      ]
@@ -886,6 +919,7 @@
        ],
        "read_aloud": "Look at the clock. What time is it?",
        "picture": "A clock face with minute marks: the hour hand is almost at 12, the minute hand points to 10",
+       "image": "lessons/tests/strand-measurement/img/MEA-G3-B1.png",
        "source_lesson": "g3-convert-between-analogue-and-digital-times"
       },
       {
@@ -910,6 +944,7 @@
        ],
        "read_aloud": "It is 4:35 in the afternoon. What time is it 40 minutes later?",
        "picture": "A time number line: 4:35 at the start, a jump of 25 minutes to 5:00, then a jump of 15 minutes to a blank end box",
+       "image": "lessons/tests/strand-measurement/img/MEA-G3-B2.png",
        "source_lesson": "g3-convert-between-analogue-and-digital-times"
       },
       {
@@ -934,6 +969,7 @@
        ],
        "read_aloud": "The rectangle is 12 centimeters long and 5 centimeters wide. What is the perimeter?",
        "picture": "A rectangle with sides labeled 12 cm and 5 cm",
+       "image": "lessons/tests/strand-measurement/img/MEA-G3-B3.png",
        "source_lesson": "g3-perimeter-of-a-rectangle"
       }
      ]
@@ -968,6 +1004,7 @@
        ],
        "read_aloud": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
        "picture": "A grid of 1 cm squares with a shaded rectangle 7 squares long and 3 squares wide",
+       "image": "lessons/tests/strand-measurement/img/MEA-G4-B1.png",
        "source_lesson": "g4-area-of-rectangles"
       },
       {
@@ -996,6 +1033,7 @@
        ],
        "read_aloud": "1 liter is 1,000 milliliters. Write 2 liters 650 milliliters in milliliters.",
        "picture": "A bar split into 3 parts: 1,000 mL, 1,000 mL and 650 mL, with the whole labeled 2 L 650 mL",
+       "image": "lessons/tests/strand-measurement/img/MEA-G4-B2.png",
        "source_lesson": "g4-millimetres-and-millilitres"
       },
       {
@@ -1023,6 +1061,7 @@
        ],
        "read_aloud": "The dashed line splits the shape into rectangle A and rectangle B. What is the area of the whole shape?",
        "picture": "An L-shape with all 6 sides labeled (going round: 4 cm, 2 cm, 5 cm, 4 cm, 9 cm, 6 cm); a dashed line splits it into rectangle A (4 cm by 6 cm) and rectangle B (5 cm by 4 cm)",
+       "image": "lessons/tests/strand-measurement/img/MEA-G4-B3.png",
        "source_lesson": "g4-area-of-compound-shapes"
       }
      ]
@@ -1054,6 +1093,7 @@
        ],
        "read_aloud": "Look at the prism and its layers. How many cubes make the prism?",
        "picture": "A rectangular prism built from unit cubes, 4 long, 2 wide and 3 high, shown next to its 3 layers set apart so every cube can be seen",
+       "image": "lessons/tests/strand-measurement/img/MEA-G5-B1.png",
        "source_lesson": "g5-volume-counting-cubes"
       },
       {
@@ -1082,6 +1122,7 @@
        ],
        "read_aloud": "The prism is 6 meters long, 2 meters wide and 4 meters high. What is the volume?",
        "picture": "A rectangular prism with edges labeled 6 m, 2 m and 4 m",
+       "image": "lessons/tests/strand-measurement/img/MEA-G5-B2.png",
        "source_lesson": "g5-volume-of-a-cuboid"
       },
       {
@@ -1106,6 +1147,7 @@
        ],
        "read_aloud": "1 kilometer is 1,000 meters. Write 5,200 meters in kilometers.",
        "picture": "A conversion ladder: km, m, cm, mm from top to bottom, with × 1,000, × 100, × 10 going down and ÷ going up",
+       "image": "lessons/tests/strand-measurement/img/MEA-G5-B3.png",
        "source_lesson": "g5-convert-metric-measures"
       }
      ]
