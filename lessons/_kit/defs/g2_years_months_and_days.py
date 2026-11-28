@@ -256,3 +256,84 @@ L["warm4_guides"] = [
        watch="Writing 16. Response: “Half: share into 2.”", tools=[{"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?", "answer": 4}],
        support=_S(["Share 8 counters into 2 cups.", "Count 1 cup."], ["Draw a bar of 8 split into 2 equal parts."], "“2 equal parts of 8 are 4 each.”", {"k": "counters", "n": 8, "rows": 4})),
 ]
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The calendar first, then the months as sequence cards, then the unit table.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "equalgroups", "groups": 4, "each": 10, "total": 40}, {"k": "bundles", "tens": 4, "ones": 0}, {"k": "array", "rows": 4, "cols": 10}],
+        [{"k": "clock", "time": "10:40"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [40], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}],
+        [{"k": "column", "op": "-", "a": 72, "b": 31}, {"k": "bundles", "tens": 7, "ones": 2}, {"k": "base10", "a": 72, "b": 31, "op": "-"}],
+        [{"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?", "answer": 4}, {"k": "counters", "n": 8, "rows": 4}, {"k": "tenframe", "count": 8}],
+    ],
+    "prereq": [
+        [{"k": "calendar", "month": "June", "start": "Tuesday", "days": 30}, {"k": "seqcards", "set": "days", "marker": "Monday", "ask": "after"}],
+        [{"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "marker": "January", "ask": "before", "count": True}],
+        [{"k": "convert", "pair": "wk-d", "rows": [1, 2]}, {"k": "numberline", "from": 0, "to": 21, "step": 7}, {"k": "array", "rows": 2, "cols": 7, "showTotal": True}],
+    ],
+    "ido": [
+        [{"k": "convert", "pair": "wk-d", "rows": [1, 2, 3]}, {"k": "numberline", "from": 0, "to": 14, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"]]}, {"k": "array", "rows": 2, "cols": 7, "showTotal": True}],
+        [{"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "marker": "April", "count": True}],
+        [{"k": "calendar", "month": "March", "start": 0, "days": 31}, {"k": "seqcards", "set": "months", "count": True}, {"k": "convert", "pair": "wk-d", "rows": [4]}],
+    ],
+    "wedo": [
+        [{"k": "convert", "pair": "wk-d", "rows": [1, 2, 3]}, {"k": "numberline", "from": 0, "to": 21, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"]]}, {"k": "array", "rows": 3, "cols": 7, "showTotal": True}],
+        [{"k": "calendar", "month": "June", "start": "Tuesday", "days": 30}, {"k": "seqcards", "set": "months", "marker": "June", "count": True}],
+        [{"k": "convert", "pair": "wk-d", "rows": [2]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "2 weeks", "value": 14}, {"label": "14 days", "value": 14}], "diff": "?", "answer": 0, "unit": "days"}],
+        [{"k": "calendar", "month": "February", "days": 29, "start": 0}, {"k": "seqcards", "set": "months", "count": True}],
+    ],
+    "youdo": [
+        [{"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "count": True}],
+        [{"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "marker": "June", "ask": "after", "count": True}],
+        [{"k": "convert", "pair": "wk-d", "rows": [4]}, {"k": "numberline", "from": 0, "to": 28, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"]]}, {"k": "array", "rows": 4, "cols": 7, "showTotal": True}],
+        [{"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "count": True}],
+        [{"k": "calendar", "month": "June", "start": "Tuesday", "days": 30, "highlight": [15]}, {"k": "seqcards", "set": "months", "marker": "June", "count": True}],
+        [{"k": "calendar", "month": "February", "days": 29, "start": 0}, {"k": "seqcards", "set": "months", "marker": "February", "count": True}],
+        [{"k": "convert", "pair": "wk-d", "rows": [5]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "5 weeks", "value": 35}, {"label": "30 days", "value": 30}], "diff": "?", "answer": 5, "unit": "days"}, {"k": "grid", "cols": 10, "rows": 6}],
+        [{"k": "convert", "pair": "wk-d", "rows": [4]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "4 weeks", "value": 28}, {"label": "January", "value": 31}], "diff": "?", "answer": 3, "unit": "days"}],
+    ],
+    "exit": [
+        [{"k": "calendar", "mode": "year"}, {"k": "seqcards", "set": "months", "count": True}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "5 weeks", "value": 35}, {"label": "1 month (31)", "value": 31}], "diff": "?", "answer": 4, "unit": "days"}, {"k": "barbuilder", "story": "Write &lt;, &gt; or =.", "target": {"mode": "compare", "bars": [{"label": "5 weeks", "value": 35}, {"label": "1 month (31)", "value": 31}], "diff": "?", "answer": 4, "unit": "days"}}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ([{"k": "base10", "a": 40, "op": "show"}, {"k": "pvchart", "digits": 40}], {"k": "bundles", "tens": 4, "ones": 0}),
+        ({"k": "clock", "time": "10:40"}, {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels": "all", "marks": [40], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"]]}),
+        ([{"k": "base10", "a": 72, "b": 31, "op": "-"}, {"k": "pvchart", "digits": 72}], {"k": "bundles", "tens": 7, "ones": 2}),
+        ([{"k": "sharemat", "total": 8, "groups": 2, "mode": "share", "pairs": True}, {"k": "counters", "n": 8, "rows": 4}], {"k": "barmodel", "mode": "share", "total": 8, "groups": 2, "each": "?", "answer": 4}),
+    ],
+    "prereq": [
+        ({"k": "calendar", "month": "June", "start": "Tuesday", "days": 30}, [{"k": "seqcards", "set": "days", "marker": "Monday", "ask": "after"}, {"k": "calendar", "month": "June", "start": "Tuesday", "days": 30}]),
+        ({"k": "calendar", "mode": "year"}, [{"k": "seqcards", "set": "months", "marker": "January", "ask": "before", "count": True}, {"k": "calendar", "mode": "year"}]),
+        ({"k": "array", "rows": 2, "cols": 7, "showTotal": True}, {"k": "convert", "pair": "wk-d", "rows": [1, 2]}),
+    ],
+    "ido": [
+        ({"k": "array", "rows": 2, "cols": 7, "showTotal": True}, {"k": "convert", "pair": "wk-d", "rows": [1, 2]}),
+        ({"k": "calendar", "mode": "year"}, [{"k": "seqcards", "set": "months", "marker": "April", "count": True}, {"k": "calendar", "mode": "year"}]),
+        ({"k": "calendar", "month": "March", "start": 0, "days": 31}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "4 weeks", "value": 28}, {"label": "March", "value": 31}], "diff": "?", "answer": 3, "unit": "days"}),
+    ],
+    "wedo": [
+        ({"k": "array", "rows": 3, "cols": 7, "showTotal": True}, {"k": "convert", "pair": "wk-d", "rows": [1, 2, 3]}),
+        ({"k": "calendar", "month": "June", "start": "Tuesday", "days": 30}, [{"k": "seqcards", "set": "months", "marker": "June", "count": True}, {"k": "calendar", "month": "June", "start": "Tuesday", "days": 30}]),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "2 weeks", "value": 14}, {"label": "14 days", "value": 14}], "diff": "?", "answer": 0, "unit": "days"}, {"k": "convert", "pair": "wk-d", "rows": [2]}),
+        ({"k": "calendar", "month": "February", "days": 29, "start": 0}, [{"k": "seqcards", "set": "months", "count": True}, {"k": "calendar", "month": "February", "days": 29, "start": 0}]),
+    ],
+    "youdo": [
+        ({"k": "calendar", "mode": "year"}, [{"k": "seqcards", "set": "months", "count": True}, {"k": "calendar", "mode": "year"}]),
+        ({"k": "calendar", "mode": "year"}, [{"k": "seqcards", "set": "months", "marker": "June", "ask": "after", "count": True}, {"k": "calendar", "mode": "year"}]),
+        ({"k": "array", "rows": 4, "cols": 7, "showTotal": True}, {"k": "convert", "pair": "wk-d", "rows": [1, 2, 3, 4]}),
+        ({"k": "calendar", "mode": "year"}, [{"k": "seqcards", "set": "months", "count": True}, {"k": "calendar", "mode": "year"}]),
+        ({"k": "calendar", "month": "June", "start": "Tuesday", "days": 30, "highlight": [15]}, [{"k": "seqcards", "set": "months", "marker": "June", "count": True}, {"k": "calendar", "month": "June", "start": "Tuesday", "days": 30, "highlight": [15]}]),
+        ({"k": "calendar", "month": "February", "days": 29, "start": 0}, [{"k": "seqcards", "set": "months", "marker": "February", "count": True}, {"k": "calendar", "month": "February", "days": 29, "start": 0}]),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "5 weeks", "value": 35}, {"label": "30 days", "value": 30}], "diff": "?", "answer": 5, "unit": "days"}, {"k": "convert", "pair": "wk-d", "rows": [5]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "4 weeks", "value": 28}, {"label": "January", "value": 31}], "diff": "?", "answer": 3, "unit": "days"}, {"k": "convert", "pair": "wk-d", "rows": [4]}),
+    ],
+    "exit": [
+        ({"k": "calendar", "mode": "year"}, [{"k": "seqcards", "set": "months", "count": True}, {"k": "calendar", "mode": "year"}]),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "5 weeks", "value": 35}, {"label": "1 month (31)", "value": 31}], "diff": "?", "answer": 4, "unit": "days"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "5 weeks", "value": 35}, {"label": "1 month (31)", "value": 31}], "diff": "?", "answer": 4, "unit": "days"}),
+    ],
+})

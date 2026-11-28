@@ -265,3 +265,84 @@ warm_guides(L, [
          support=S(["Lay a 45 cm strip and a 30 cm strip end to end.", "Measure the whole: 75 cm."], ["Draw 2 bars end to end.", "Write ? over the whole."],
                    "“Same unit. Add.”", [BAR_PW("?", [45, 30], "cm")])),
 ])
+
+# ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
+# The bar model of the lengths first, then the ruler, then the column method.
+from lessons import set_best, set_support_tools  # noqa: E402
+set_best(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 16, "frames": 2}, {"k": "partwhole", "whole": 16, "parts": [8, "?"], "answer": 8}, {"k": "rekenrek", "beads": 20, "show": 16}],
+        [{"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 300, "step": 100, "label": "cm"}, "pairs": [[1, 100], [2, 200], [3, 300]]}],
+        [{"k": "bundles", "tens": 8, "ones": 3}, {"k": "hundred", "shade": [83, 73, 63, 53]}, {"k": "base10", "a": 83, "b": 30, "op": "-"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [45, 30], "unit": "cm"}, {"k": "bundles", "tens": 7, "ones": 5}, {"k": "partwhole", "whole": "?", "parts": [45, 30]}],
+    ],
+    "prereq": [
+        [{"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 30, "step": 10, "label": "mm"}, "pairs": [[1, 10], [2, 20], [3, 30]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "6", "value": 6}, {"label": "2", "value": 2}], "diff": "?"}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "marks": [2, 6]}, {"k": "barbuilder", "story": "Find the difference between 2 and 6.", "target": {"mode": "compare", "bars": [{"label": "6", "value": 6}, {"label": "2", "value": 2}], "diff": "?"}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 72, "parts": [45, "?"], "answer": 27}, {"k": "column", "op": "-", "a": 72, "b": 45, "mode": "steps"}, {"k": "numberline", "from": 20, "to": 80, "step": 10, "labels": [20, 27, 32, 72, 80], "jumps": [[72, 32, "−40"], [32, 27, "−5"]]}],
+    ],
+    "ido": [
+        [{"k": "ruler", "unit": "cm", "start": 2, "end": 5, "object": "ribbon", "length": 10}, {"k": "numberline", "from": 2, "to": 5, "step": 1, "labels": "all", "jumps": [[2, 5, "3 cm"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "red car", "value": 450}, {"label": "blue car", "value": 145}], "diff": "?", "unit": "cm"}, {"k": "column", "op": "-", "a": 450, "b": 145, "mode": "steps"}, {"k": "numberline", "from": 300, "to": 450, "step": 10, "labels": [300, 305, 350, 450], "jumps": [[450, 350, "−100"], [350, 305, "−45"]]}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 3, "object": "ribbon", "length": 5, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3]}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "rope", "value": 74}, {"label": "string", "value": 38}], "diff": "?", "unit": "cm"}, {"k": "column", "op": "-", "a": 74, "b": 38, "mode": "steps"}, {"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": [30, 36, 44, 74, 80], "jumps": [[74, 44, "−30"], [44, 36, "−8"]]}],
+        [{"k": "numberline", "from": 10, "to": 60, "step": 1, "marks": [17, 54], "labels": [10, 17, 20, 30, 40, 50, 54, 60]}, {"k": "pvchart", "digits": 17}],
+        [{"k": "column", "op": "-", "a": 82, "b": 36, "mode": "steps"}, {"k": "barmodel", "mode": "partwhole", "whole": 82, "parts": [36, "?"], "answer": 46}, {"k": "numberline", "from": 40, "to": 90, "step": 10, "labels": [40, 46, 52, 82, 90], "jumps": [[82, 52, "−30"], [52, 46, "−6"]]}],
+        [{"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "doublenumberline", "top": {"from": 0, "to": 1, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 100, "step": 100, "label": "cm"}, "pairs": [[1, 100]]}],
+    ],
+    "youdo": [
+        [{"k": "ruler", "unit": "cm", "start": 3, "end": 7, "object": "pencil", "length": 10}, {"k": "numberline", "from": 3, "to": 7, "step": 1, "labels": "all", "jumps": [[3, 7, "4 cm"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 65, "parts": [23, "?"], "answer": 42}, {"k": "column", "op": "-", "a": 65, "b": 23, "mode": "steps"}, {"k": "numberline", "from": 42, "to": 65, "step": 1, "labels": [42, 45, 65], "jumps": [[65, 45, "−20"], [45, 42, "−3"]]}],
+        [{"k": "column", "op": "-", "a": 94, "b": 57, "mode": "steps"}, {"k": "barmodel", "mode": "partwhole", "whole": 94, "parts": [57, "?"], "answer": 37}, {"k": "numberline", "from": 30, "to": 100, "step": 10, "labels": [30, 37, 44, 94, 100], "jumps": [[94, 44, "−50"], [44, 37, "−7"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [65, 40, "?"], "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}, {"k": "barbuilder", "story": "A rope is 2&nbsp;m long. Sam cuts off 65&nbsp;cm. Then he cuts off 40&nbsp;cm. How much rope is left?", "target": {"mode": "partwhole", "whole": 200, "parts": [65, 40, "?"], "unit": "cm"}}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 8, "object": "ribbon", "length": 10, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [25, "?"], "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "barbuilder", "story": "A ribbon is 1&nbsp;m long. 25&nbsp;cm is cut off. How long is it now? Circle it.", "target": {"mode": "partwhole", "whole": 100, "parts": [25, "?"], "unit": "cm"}}],
+        [{"k": "ruler", "unit": "cm", "start": 2, "end": 7, "object": "crayon", "length": 10}, {"k": "numberline", "from": 2, "to": 7, "step": 1, "labels": "all", "jumps": [[2, 7, "5 cm"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "length", "value": 28}, {"label": "width", "value": 21}], "diff": "?", "unit": "cm"}, {"k": "ruler", "unit": "cm", "start": 0, "end": 28, "object": "stick", "length": 30}, {"k": "numberline", "from": 0, "to": 28, "step": 1, "labels": "all", "jumps": [[0, 28, "28 cm"]]}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "desk", "value": 360}, {"label": "table", "value": 125}], "diff": "?", "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1, 3]}, {"k": "barbuilder", "story": "A desk is 3&nbsp;m 60&nbsp;cm long. A table is 125&nbsp;cm long. Find the difference.", "target": {"mode": "compare", "bars": [{"label": "desk", "value": 360}, {"label": "table", "value": 125}], "diff": "?", "unit": "cm"}}],
+        [{"k": "ruler", "unit": "cm", "start": 0, "end": 5, "object": "ribbon", "length": 6, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2]}],
+    ],
+})
+# the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
+set_support_tools(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 16, "frames": 2}, {"k": "partwhole", "whole": 16, "parts": [8, "?"], "answer": 8}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 300, "step": 100, "label": "cm"}, "pairs": [[1, 100], [2, 200], [3, 300]]}, {"k": "convert", "pair": "m-cm", "rows": [1, 2, 3]}]),
+        ([{"k": "base10", "a": 83, "b": 30, "op": "-"}, {"k": "bundles", "tens": 8, "ones": 3}], {"k": "numberline", "from": 80, "to": 60, "step": 1, "labels": [83, 73, 63, 53], "jumps": [[83, 73, "+-10"], [73, 63, "+-10"], [63, 53, "+-10"]]}),
+        ({"k": "bundles", "tens": 7, "ones": 5}, {"k": "partwhole", "whole": "?", "parts": [45, 30]}),
+    ],
+    "prereq": [
+        ({"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3]}),
+        ({"k": "numberline", "from": 0, "to": 10, "step": 1, "marks": [2, 6]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "6", "value": 6}, {"label": "2", "value": 2}], "diff": "?"}),
+        ({"k": "bundles", "tens": 7, "ones": 2}, {"k": "column", "op": "-", "a": 72, "b": 45, "mode": "steps"}),
+    ],
+    "ido": [
+        ({"k": "ruler", "unit": "cm", "start": 2, "end": 5, "object": "ribbon", "length": 10}, {"k": "numberline", "from": 2, "to": 5, "step": 1, "labels": "all", "jumps": [[2, 5, "3 cm"]]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "red car", "value": 450}, {"label": "blue car", "value": 145}], "diff": "?", "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1, 4]}),
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 3, "object": "ribbon", "length": 5, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3]}),
+    ],
+    "wedo": [
+        ({"k": "bundles", "tens": 7, "ones": 4}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "rope", "value": 74}, {"label": "string", "value": 38}], "diff": "?", "unit": "cm"}),
+        ({"k": "numberline", "from": 10, "to": 60, "step": 1, "marks": [17, 54], "labels": [10, 17, 20, 30, 40, 50, 54, 60]}, {"k": "numberline", "from": 10, "to": 60, "step": 1, "marks": [17, 54], "labels": [10, 17, 20, 30, 40, 50, 54, 60]}),
+        ({"k": "bundles", "tens": 8, "ones": 2}, {"k": "column", "op": "-", "a": 82, "b": 36, "mode": "steps"}),
+        ({"k": "convert", "pair": "cm-mm", "rows": [1, 2]}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2]}),
+    ],
+    "youdo": [
+        ({"k": "ruler", "unit": "cm", "start": 3, "end": 7, "object": "pencil", "length": 10}, {"k": "numberline", "from": 3, "to": 7, "step": 1, "labels": "all", "jumps": [[3, 7, "4 cm"]]}),
+        ({"k": "bundles", "tens": 6, "ones": 5}, {"k": "column", "op": "-", "a": 65, "b": 23, "mode": "steps"}),
+        ({"k": "bundles", "tens": 9, "ones": 4}, {"k": "column", "op": "-", "a": 94, "b": 57, "mode": "steps"}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [65, 40, "?"], "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}),
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 8, "object": "ribbon", "length": 10, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2, 3]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [25, "?"], "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1]}),
+        ({"k": "ruler", "unit": "cm", "start": 2, "end": 7, "object": "crayon", "length": 10}, {"k": "numberline", "from": 2, "to": 7, "step": 1, "labels": "all", "jumps": [[2, 7, "5 cm"]]}),
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 28, "object": "stick", "length": 30}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "length", "value": 28}, {"label": "width", "value": 21}], "diff": "?", "unit": "cm"}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "desk", "value": 360}, {"label": "table", "value": 125}], "diff": "?", "unit": "cm"}, {"k": "convert", "pair": "m-cm", "rows": [1, 3]}),
+        ({"k": "ruler", "unit": "cm", "start": 0, "end": 5, "object": "ribbon", "length": 6, "mm": True}, {"k": "convert", "pair": "cm-mm", "rows": [1, 2]}),
+    ],
+})
