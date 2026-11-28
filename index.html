@@ -579,6 +579,39 @@ function MaStrand({ s, by, draft }) {
       })));
 }
 
+// ---------- "Intervention stream for this unit" (HANDOFF_STREAMS 4.2): lessons/intervention/intervention_units.json (build_intervention_units.py)
+let MA_IU = null;
+function maLoadIU() { if (!MA_IU) MA_IU = fetch("lessons/intervention/intervention_units.json").then(r => { if (!r.ok) throw new Error("intervention units " + r.status); return r.json(); }); return MA_IU; }
+function MaIvPanel({ grade, b }) {
+  const [d, setD] = React.useState(null), [err, setErr] = React.useState(null);
+  React.useEffect(() => { maLoadIU().then(setD).catch(e => setErr(e.message)); }, []);
+  const box = { border: "1px solid var(--line)", borderRadius: 14, background: "var(--paper)", padding: "12px 14px", marginTop: 10 };
+  const head = React.createElement("h3", { style: { fontSize: 19, margin: "0 0 4px", display: "flex", alignItems: "center", gap: 8 } }, React.createElement(MaIc, { n: "info", s: 20 }), "Intervention stream for this unit");
+  if (err) return React.createElement("section", { id: "maIvPanel", style: box }, head, React.createElement("p", { style: { fontSize: 15 } }, "Could not load the intervention units (", err, ")."));
+  if (!d) return React.createElement("section", { id: "maIvPanel", style: box }, head, React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)" } }, "Loading…"));
+  const ids = ((d.site_units || {})[grade] || {})[b] || [];
+  if (!ids.length) return React.createElement("section", { id: "maIvPanel", "data-units": "", style: box }, head, React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)", margin: 0 } }, "No intervention units for this unit."));
+  const lk = (t, label) => t.ready ? React.createElement("a", { href: t.href, target: "_blank", rel: "noreferrer", "data-test": label, style: Object.assign({}, MA_B, { minHeight: 44, fontSize: 15 }) }, label)
+    : React.createElement("span", { "data-test": label, "data-ready": "no", title: "Not published yet", style: { fontSize: 14, color: "var(--ink-2)", border: "1px dashed var(--line-2)", borderRadius: 10, padding: "8px 10px" } }, label, " (coming)");
+  const testRow = (tt, name) => React.createElement("div", { style: { display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap", margin: "4px 0" } },
+    React.createElement("b", { style: { fontSize: 15, minWidth: 78 } }, name), lk(tt.paper, "Paper"), lk(tt.key, "Key"),
+    React.createElement("span", { "data-test": "Form", style: { fontSize: 14, color: "var(--ink-2)" } }, "Form: from the school Drive"));
+  return React.createElement("section", { id: "maIvPanel", "data-units": ids.join(" "), style: box }, head,
+    React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)", margin: "0 0 6px" } }, "For students on the Intervention stream: give the strand pre-test, then teach at the rung it recommends. Each rung below fills the same number of days as the grade-level unit: core steps first, 2 days a step, then optional steps."),
+    ids.map(id => { const u = d.units[id], t = (d.strand_tests || {})[u.strand_slug] || {};
+      return React.createElement("div", { key: id, "data-iv-unit": id, style: { borderTop: "1px solid var(--line)", paddingTop: 8, marginTop: 8 } },
+        React.createElement("p", { style: { margin: "0 0 4px", fontSize: 16 } }, React.createElement("b", null, id, " · ", u.name), React.createElement("span", { style: { color: "var(--ink-2)" } }, " · strand: "),
+          React.createElement("a", { href: "lessons/intervention/" + u.strand_slug + "/", "data-strand-link": u.strand_slug }, u.strand), React.createElement("span", { style: { color: "var(--ink-2)" } }, " · ", u.days, " days")),
+        t.pre && testRow(t.pre, "Pre-test"), t.post && testRow(t.post, "Post-test"),
+        u.rungs.length ? u.rungs.map(r => React.createElement("details", { key: r.grade, "data-iv-rung": r.grade, style: { margin: "6px 0" } },
+          React.createElement("summary", { style: { cursor: "pointer", fontSize: 15.5, minHeight: 44, display: "flex", alignItems: "center", gap: 8 } }, React.createElement("b", null, r.grade === "PK" ? "PK4" : r.grade === "K" ? "Kindergarten" : "Grade " + r.grade.slice(1)), " · ", r.steps.length, r.steps.length === 1 ? " step · " : " steps · ", r.days, " days", r.next_unit.length ? " · " + r.next_unit.length + " for the next unit" : ""),
+          React.createElement("ol", { style: { margin: "4px 0 4px 22px", padding: 0, fontSize: 15, lineHeight: 1.5 } }, r.steps.map(st => React.createElement("li", { key: st.step, "data-kind": st.kind },
+            st.path ? React.createElement("a", { href: st.path + "#slides", target: "_blank", rel: "noreferrer" }, st.title) : st.title, st.kind === "optional" ? " (optional)" : "", " · 2 days"))),
+          r.next_unit.length ? React.createElement("p", { "data-next": r.next_unit.length, style: { fontSize: 14, color: "var(--ink-2)", margin: "2px 0 0" } }, React.createElement("b", null, "Next unit: "), r.next_unit.slice(0, 6).map(x => x.title).join("; "), r.next_unit.length > 6 ? "; and " + (r.next_unit.length - 6) + " more on the strand page" : "") : null))
+          : React.createElement("p", { style: { fontSize: 14, color: "var(--ink-2)", margin: "4px 0 0" } }, "No lower grade in this strand."));
+    }));
+}
+
 // ---------- a grade: units and their lessons side by side
 function maStepsOf(pg, b) {
   const wn = x => parseInt(String(x).slice(1), 10), u = pg.units[b], out = [];
@@ -618,7 +651,8 @@ function MaGradeLessons({ grade }) {
           cl ? React.createElement(React.Fragment, null,
             cl.sheet && React.createElement("a", { href: cl.sheet, target: "_blank", rel: "noreferrer", title: "The student sheet (PDF)", style: MA_B }, React.createElement(MaIc, { n: "sheet", s: 18 }), "Sheet"),
             React.createElement("a", { href: cl.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": cl.path, title: "Open the lesson", style: MA_PRI }, React.createElement(MaIc, { n: "play", s: 18 }), "Open"))
-            : React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, "Not built yet")); })));
+            : React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, "Not built yet")); }),
+      React.createElement(MaIvPanel, { key: grade.id + sel, grade: grade.id, b: sel })));
 }
 
 // ---------- My Teaching: "My settings" (the rare actions in one place)
