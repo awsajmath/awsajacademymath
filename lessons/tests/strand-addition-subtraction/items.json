@@ -1,0 +1,1007 @@
+{
+ "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer.",
+ "strand": "Addition and Subtraction",
+ "slug": "addition-subtraction",
+ "pass_mark": 2,
+ "grades": [
+  "PK",
+  "K",
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "paper": {
+  "A": "strand-addition-subtraction/A.pdf",
+  "B": "strand-addition-subtraction/B.pdf"
+ },
+ "forms": {
+  "A": {
+   "name": "Form A (pre)",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "ADD-PK-A1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle how many counters there are.",
+       "kind": "choice",
+       "choices": [
+        "4",
+        "5",
+        "6"
+       ],
+       "answer": "5",
+       "accept": [
+        "5",
+        "five"
+       ],
+       "read_aloud": "Look at the ten frame. Count the counters. Circle how many.",
+       "picture": "A ten frame filled five-wise with 5 red counters; yellow number cards 4, 5, 6 in a row below",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-PK-A1.png",
+       "source_lesson": "pk-add-more"
+      },
+      {
+       "id": "ADD-PK-A2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "Circle how many balls there are now.",
+       "kind": "choice",
+       "choices": [
+        "2",
+        "8",
+        "6"
+       ],
+       "answer": "8",
+       "accept": [
+        "8",
+        "eight"
+       ],
+       "read_aloud": "There are 6 balls. Then 2 more come. Circle how many balls there are now.",
+       "picture": "6 balls in rows of 4, then a second group of 2 green balls in rows of 3; number cards 2, 8, 6 below",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-PK-A2.png",
+       "source_lesson": "pk-add-more"
+      },
+      {
+       "id": "ADD-PK-A3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "Circle how many buns are left.",
+       "kind": "choice",
+       "choices": [
+        "2",
+        "5",
+        "7"
+       ],
+       "answer": "5",
+       "accept": [
+        "5",
+        "five"
+       ],
+       "read_aloud": "There were 7 buns. 2 buns were taken away. Circle how many buns are left.",
+       "picture": "A big plate of 7 buns in rows of 4, the last 2 crossed out; number cards 2, 5, 7 beside it",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-PK-A3.png",
+       "source_lesson": "pk-take-away"
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "ADD-K-A1",
+       "n": 1,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Count how many bears there are altogether.",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5",
+        "five"
+       ],
+       "read_aloud": "Here are 3 white bears and 2 brown bears. How many bears are there altogether?",
+       "picture": "A picture ten frame: 3 white bears, then 2 brown bears",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-K-A1.png",
+       "source_lesson": "k-addition-add-together"
+      },
+      {
+       "id": "ADD-K-A2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.4"
+       ],
+       "prompt": "Find the missing number in 3 + □ = 10.",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven"
+       ],
+       "read_aloud": "3 plus what makes 10? Look at the ten frame.",
+       "picture": "A ten frame with 3 red counters and 7 empty squares",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-K-A2.png",
+       "source_lesson": "k-number-bonds-to-10"
+      },
+      {
+       "id": "ADD-K-A3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "Draw the jumps back to find 8 − 6.",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "two"
+       ],
+       "read_aloud": "Find 8 on the number line. Draw 6 jumps back. Where do you land?",
+       "picture": "A number line from 1 to 9 marked in 1s, no jumps drawn; 8 − 6 = □ below it",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-K-A3.png",
+       "source_lesson": "k-subtraction-counting-back"
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "ADD-G1-A1",
+       "n": 1,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Find 9 − 4.",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5",
+        "five"
+       ],
+       "read_aloud": "Take away. 9 take away 4. What is left?",
+       "picture": "No picture in the lesson: 9 − 4 = □ in big type with an answer box",
+       "image": null,
+       "source_lesson": "g1-fact-families-addition-and-subtraction-bonds-within-20"
+      },
+      {
+       "id": "ADD-G1-A2",
+       "n": 2,
+       "ccss": [
+        "1.NBT.C.4"
+       ],
+       "prompt": "Use base 10 to find 39 + 25.",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64",
+        "sixty-four",
+        "sixty four"
+       ],
+       "read_aloud": "Use the base 10. Add 39 and 25. What is the total?",
+       "picture": "A tens and ones chart: 3 tens and 9 ones on the top row, 2 tens and 5 ones below",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G1-A2.png",
+       "source_lesson": "g1-add-two-2-digit-numbers-across-a-10"
+      },
+      {
+       "id": "ADD-G1-A3",
+       "n": 3,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "Find the missing number in 9 + □ = 16.",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven"
+       ],
+       "read_aloud": "9 plus what makes 16? Look at the bar model.",
+       "picture": "A bar model: whole bar 16 on top, parts 9 and ? below",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G1-A3.png",
+       "source_lesson": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "ADD-G2-A1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.B.6"
+       ],
+       "prompt": "Add the tens: 20 + 50 + 10.",
+       "kind": "number",
+       "choices": [],
+       "answer": "80",
+       "accept": [
+        "80",
+        "eighty"
+       ],
+       "read_aloud": "Add the tens. 20 plus 50 plus 10. What is the total?",
+       "picture": "Base 10 rods: 2 tens + 5 tens + 1 ten, with plus signs between the groups",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G2-A1.png",
+       "source_lesson": "g2-add-up-to-four-two-digit-numbers"
+      },
+      {
+       "id": "ADD-G2-A2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Add 256 and 137.",
+       "kind": "number",
+       "choices": [],
+       "answer": "393",
+       "accept": [
+        "393",
+        "three hundred ninety-three",
+        "three hundred ninety three",
+        "three hundred and ninety-three"
+       ],
+       "read_aloud": "Add 256 and 137. Use the column method. What is the total?",
+       "picture": "A column addition grid (H T O): 256 over 137, answer row empty",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G2-A2.png",
+       "source_lesson": "g2-add-two-numbers-across-a-10"
+      },
+      {
+       "id": "ADD-G2-A3",
+       "n": 3,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Subtract 46 from 374.",
+       "kind": "number",
+       "choices": [],
+       "answer": "328",
+       "accept": [
+        "328",
+        "three hundred twenty-eight",
+        "three hundred twenty eight",
+        "three hundred and twenty-eight"
+       ],
+       "read_aloud": "Start with 374. Subtract 46. Use the column method. What is the answer?",
+       "picture": "A column subtraction grid (H T O): 374 over 46 lined up under the tens and ones",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G2-A3.png",
+       "source_lesson": "g2-subtract-a-2-digit-number-from-a-3-digit-number"
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "ADD-G3-A1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Find the whole of the bar model.",
+       "kind": "number",
+       "choices": [],
+       "answer": "80",
+       "accept": [
+        "80",
+        "eighty"
+       ],
+       "read_aloud": "The parts are 50 and 30. Find the whole.",
+       "picture": "A bar split into parts 50 and 30, with ? over the whole bar",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G3-A1.png",
+       "source_lesson": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+      },
+      {
+       "id": "ADD-G3-A2",
+       "n": 2,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 358 from 704.",
+       "kind": "number",
+       "choices": [],
+       "answer": "346",
+       "accept": [
+        "346",
+        "three hundred forty-six",
+        "three hundred forty six",
+        "three hundred and forty-six"
+       ],
+       "read_aloud": "Start with 704. Subtract 358. Use the column method. What is the answer?",
+       "picture": "A column subtraction grid (H T O): 704 over 358, answer row empty",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G3-A2.png",
+       "source_lesson": "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+      },
+      {
+       "id": "ADD-G3-A3",
+       "n": 3,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "prompt": "Check Omar's answer 487 + 312 = 699 by rounding to the nearest 100.",
+       "kind": "choice",
+       "choices": [
+        "makes sense",
+        "does not make sense"
+       ],
+       "answer": "does not make sense",
+       "accept": [
+        "does not make sense",
+        "does not",
+        "no",
+        "No"
+       ],
+       "read_aloud": "Omar says 487 plus 312 is 699. Round each number to the nearest 100. Write about how much. Circle makes sense or does not make sense.",
+       "picture": "A bar model: parts 487 and 312, ? over the whole; under it About □ and the choices makes sense / does not make sense",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G3-A3.png",
+       "source_lesson": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "ADD-G4-A1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Add 476 and 358.",
+       "kind": "number",
+       "choices": [],
+       "answer": "834",
+       "accept": [
+        "834",
+        "eight hundred thirty-four",
+        "eight hundred thirty four",
+        "eight hundred and thirty-four"
+       ],
+       "read_aloud": "Add 476 and 358. Use the column method. What is the total?",
+       "picture": "No picture in the lesson: 476 + 358 = □ in big type worked on the squared grid",
+       "image": null,
+       "source_lesson": "g4-add-whole-numbers-with-more-than-four-digits"
+      },
+      {
+       "id": "ADD-G4-A2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Subtract 2,748 from 6,203.",
+       "kind": "number",
+       "choices": [],
+       "answer": "3455",
+       "accept": [
+        "3455",
+        "3,455",
+        "3 455",
+        "three thousand four hundred fifty-five",
+        "three thousand four hundred fifty five",
+        "three thousand four hundred and fifty-five"
+       ],
+       "read_aloud": "Start with 6,203. Subtract 2,748. Use the column method. What is the answer?",
+       "picture": "A column method grid with place value headings Th H T O, answer boxes in each column",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G4-A2.png",
+       "source_lesson": "g4-subtract-whole-numbers-with-more-than-four-digits"
+      },
+      {
+       "id": "ADD-G4-A3",
+       "n": 3,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "prompt": "Find the books left: 1,250 books, 380 lent, then 415 lent.",
+       "kind": "number",
+       "choices": [],
+       "answer": "455",
+       "accept": [
+        "455",
+        "four hundred fifty-five",
+        "four hundred fifty five",
+        "four hundred and fifty-five"
+       ],
+       "read_aloud": "A school has 1,250 books. It lends 380 books on Monday. It lends 415 books on Tuesday. How many books are left?",
+       "picture": "One bar for 1,250 split into 380, 415 and ?, with 1,250 bracketed over the whole",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G4-A3.png",
+       "source_lesson": "g4-multi-step-addition-and-subtraction-problems"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "ADD-G5-A1",
+       "n": 1,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Add 3,648 and 2,795.",
+       "kind": "number",
+       "choices": [],
+       "answer": "6443",
+       "accept": [
+        "6443",
+        "6,443",
+        "6 443",
+        "six thousand four hundred forty-three",
+        "six thousand four hundred forty three",
+        "six thousand four hundred and forty-three"
+       ],
+       "read_aloud": "Add 3,648 and 2,795. Use the column method. What is the total?",
+       "picture": "No picture in the lesson: 3,648 + 2,795 = □ written across in big type, worked in columns on the squared grid",
+       "image": null,
+       "source_lesson": "g5-add-and-subtract-integers"
+      },
+      {
+       "id": "ADD-G5-A2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Find the money left: get QR 14,375 and QR 8,650, spend QR 16,000.",
+       "kind": "money",
+       "choices": [],
+       "answer": "7025",
+       "accept": [
+        "7,025",
+        "7025",
+        "7 025",
+        "QR 7,025",
+        "QR 7025",
+        "7,025 QR",
+        "7025 QR",
+        "seven thousand twenty-five",
+        "seven thousand and twenty-five"
+       ],
+       "read_aloud": "A club gets QR 14,375 in May. It gets QR 8,650 in June. Then it spends QR 16,000. How much money is left?",
+       "picture": "No picture in the lesson: the story with an answer frame QR □",
+       "image": null,
+       "source_lesson": "g5-add-and-subtract-integers"
+      },
+      {
+       "id": "ADD-G5-A3",
+       "n": 3,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Subtract 1.275 from 4.5.",
+       "kind": "number",
+       "choices": [],
+       "answer": "3.225",
+       "accept": [
+        "3.225",
+        "3.2250"
+       ],
+       "read_aloud": "Start with 4 point 5. Subtract 1 point 2 7 5. Line up the decimal points. What is the answer?",
+       "picture": "A place value chart (O, tenths, hundredths, thousandths): 4.5 on the top row, 1.275 below, decimal points lined up, empty answer row",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G5-A3.png",
+       "source_lesson": "g5-add-and-subtract-decimals"
+      }
+     ]
+    }
+   ]
+  },
+  "B": {
+   "name": "Form B (post)",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "ADD-PK-B1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle how many counters there are.",
+       "kind": "choice",
+       "choices": [
+        "7",
+        "8",
+        "9"
+       ],
+       "answer": "8",
+       "accept": [
+        "8",
+        "eight"
+       ],
+       "read_aloud": "Look at the ten frame. Count the counters. Circle how many.",
+       "picture": "A ten frame filled five-wise with 8 red counters; yellow number cards 7, 8, 9 in a row below",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-PK-B1.png",
+       "source_lesson": "pk-add-more"
+      },
+      {
+       "id": "ADD-PK-B2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "Circle how many balls there are now.",
+       "kind": "choice",
+       "choices": [
+        "4",
+        "7",
+        "3"
+       ],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven"
+       ],
+       "read_aloud": "There are 3 balls. Then 4 more come. Circle how many balls there are now.",
+       "picture": "3 balls in rows of 4, then a second group of 4 green balls in rows of 3; number cards 4, 7, 3 below",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-PK-B2.png",
+       "source_lesson": "pk-add-more"
+      },
+      {
+       "id": "ADD-PK-B3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "Circle how many buns are left.",
+       "kind": "choice",
+       "choices": [
+        "3",
+        "6",
+        "9"
+       ],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six"
+       ],
+       "read_aloud": "There were 9 buns. 3 buns were taken away. Circle how many buns are left.",
+       "picture": "A big plate of 9 buns in rows of 4, the last 3 crossed out; number cards 3, 6, 9 beside it",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-PK-B3.png",
+       "source_lesson": "pk-take-away"
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "ADD-K-B1",
+       "n": 1,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Count how many bears there are altogether.",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven"
+       ],
+       "read_aloud": "Here are 5 white bears and 2 brown bears. How many bears are there altogether?",
+       "picture": "A picture ten frame: 5 white bears, then 2 brown bears",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-K-B1.png",
+       "source_lesson": "k-addition-add-together"
+      },
+      {
+       "id": "ADD-K-B2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.4"
+       ],
+       "prompt": "Find the missing number in 6 + □ = 10.",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four"
+       ],
+       "read_aloud": "6 plus what makes 10? Look at the ten frame.",
+       "picture": "A ten frame with 6 red counters and 4 empty squares",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-K-B2.png",
+       "source_lesson": "k-number-bonds-to-10"
+      },
+      {
+       "id": "ADD-K-B3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "Draw the jumps back to find 9 − 6.",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3",
+        "three"
+       ],
+       "read_aloud": "Find 9 on the number line. Draw 6 jumps back. Where do you land?",
+       "picture": "A number line from 2 to 10 marked in 1s, no jumps drawn; 9 − 6 = □ below it",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-K-B3.png",
+       "source_lesson": "k-subtraction-counting-back"
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "ADD-G1-B1",
+       "n": 1,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Find 10 − 6.",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four"
+       ],
+       "read_aloud": "Take away. 10 take away 6. What is left?",
+       "picture": "No picture in the lesson: 10 − 6 = □ in big type with an answer box",
+       "image": null,
+       "source_lesson": "g1-fact-families-addition-and-subtraction-bonds-within-20"
+      },
+      {
+       "id": "ADD-G1-B2",
+       "n": 2,
+       "ccss": [
+        "1.NBT.C.4"
+       ],
+       "prompt": "Use base 10 to find 47 + 36.",
+       "kind": "number",
+       "choices": [],
+       "answer": "83",
+       "accept": [
+        "83",
+        "eighty-three",
+        "eighty three"
+       ],
+       "read_aloud": "Use the base 10. Add 47 and 36. What is the total?",
+       "picture": "A tens and ones chart: 4 tens and 7 ones on the top row, 3 tens and 6 ones below",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G1-B2.png",
+       "source_lesson": "g1-add-two-2-digit-numbers-across-a-10"
+      },
+      {
+       "id": "ADD-G1-B3",
+       "n": 3,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "Find the missing number in 6 + □ = 14.",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8",
+        "eight"
+       ],
+       "read_aloud": "6 plus what makes 14? Look at the bar model.",
+       "picture": "A bar model: whole bar 14 on top, parts 6 and ? below",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G1-B3.png",
+       "source_lesson": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "ADD-G2-B1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.B.6"
+       ],
+       "prompt": "Add the tens: 60 + 10 + 20.",
+       "kind": "number",
+       "choices": [],
+       "answer": "90",
+       "accept": [
+        "90",
+        "ninety"
+       ],
+       "read_aloud": "Add the tens. 60 plus 10 plus 20. What is the total?",
+       "picture": "Base 10 rods: 6 tens + 1 ten + 2 tens, with plus signs between the groups",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G2-B1.png",
+       "source_lesson": "g2-add-up-to-four-two-digit-numbers"
+      },
+      {
+       "id": "ADD-G2-B2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Add 418 and 265.",
+       "kind": "number",
+       "choices": [],
+       "answer": "683",
+       "accept": [
+        "683",
+        "six hundred eighty-three",
+        "six hundred eighty three",
+        "six hundred and eighty-three"
+       ],
+       "read_aloud": "Add 418 and 265. Use the column method. What is the total?",
+       "picture": "A column addition grid (H T O): 418 over 265, answer row empty",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G2-B2.png",
+       "source_lesson": "g2-add-two-numbers-across-a-10"
+      },
+      {
+       "id": "ADD-G2-B3",
+       "n": 3,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "prompt": "Subtract 38 from 471.",
+       "kind": "number",
+       "choices": [],
+       "answer": "433",
+       "accept": [
+        "433",
+        "four hundred thirty-three",
+        "four hundred thirty three",
+        "four hundred and thirty-three"
+       ],
+       "read_aloud": "Start with 471. Subtract 38. Use the column method. What is the answer?",
+       "picture": "A column subtraction grid (H T O): 471 over 38 lined up under the tens and ones",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G2-B3.png",
+       "source_lesson": "g2-subtract-a-2-digit-number-from-a-3-digit-number"
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "ADD-G3-B1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Find the whole of the bar model.",
+       "kind": "number",
+       "choices": [],
+       "answer": "90",
+       "accept": [
+        "90",
+        "ninety"
+       ],
+       "read_aloud": "The parts are 40 and 50. Find the whole.",
+       "picture": "A bar split into parts 40 and 50, with ? over the whole bar",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G3-B1.png",
+       "source_lesson": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+      },
+      {
+       "id": "ADD-G3-B2",
+       "n": 2,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 476 from 803.",
+       "kind": "number",
+       "choices": [],
+       "answer": "327",
+       "accept": [
+        "327",
+        "three hundred twenty-seven",
+        "three hundred twenty seven",
+        "three hundred and twenty-seven"
+       ],
+       "read_aloud": "Start with 803. Subtract 476. Use the column method. What is the answer?",
+       "picture": "A column subtraction grid (H T O): 803 over 476, answer row empty",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G3-B2.png",
+       "source_lesson": "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+      },
+      {
+       "id": "ADD-G3-B3",
+       "n": 3,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "prompt": "Check Omar's answer 296 + 405 = 601 by rounding to the nearest 100.",
+       "kind": "choice",
+       "choices": [
+        "makes sense",
+        "does not make sense"
+       ],
+       "answer": "does not make sense",
+       "accept": [
+        "does not make sense",
+        "does not",
+        "no",
+        "No"
+       ],
+       "read_aloud": "Omar says 296 plus 405 is 601. Round each number to the nearest 100. Write about how much. Circle makes sense or does not make sense.",
+       "picture": "A bar model: parts 296 and 405, ? over the whole; under it About □ and the choices makes sense / does not make sense",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G3-B3.png",
+       "source_lesson": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "ADD-G4-B1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Add 587 and 265.",
+       "kind": "number",
+       "choices": [],
+       "answer": "852",
+       "accept": [
+        "852",
+        "eight hundred fifty-two",
+        "eight hundred fifty two",
+        "eight hundred and fifty-two"
+       ],
+       "read_aloud": "Add 587 and 265. Use the column method. What is the total?",
+       "picture": "No picture in the lesson: 587 + 265 = □ in big type worked on the squared grid",
+       "image": null,
+       "source_lesson": "g4-add-whole-numbers-with-more-than-four-digits"
+      },
+      {
+       "id": "ADD-G4-B2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Subtract 3,586 from 7,042.",
+       "kind": "number",
+       "choices": [],
+       "answer": "3456",
+       "accept": [
+        "3456",
+        "3,456",
+        "3 456",
+        "three thousand four hundred fifty-six",
+        "three thousand four hundred fifty six",
+        "three thousand four hundred and fifty-six"
+       ],
+       "read_aloud": "Start with 7,042. Subtract 3,586. Use the column method. What is the answer?",
+       "picture": "A column method grid with place value headings Th H T O, answer boxes in each column",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G4-B2.png",
+       "source_lesson": "g4-subtract-whole-numbers-with-more-than-four-digits"
+      },
+      {
+       "id": "ADD-G4-B3",
+       "n": 3,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "prompt": "Find the eggs left: 2,340 eggs, 1,125 sold, then 460 sold.",
+       "kind": "number",
+       "choices": [],
+       "answer": "755",
+       "accept": [
+        "755",
+        "seven hundred fifty-five",
+        "seven hundred fifty five",
+        "seven hundred and fifty-five"
+       ],
+       "read_aloud": "A farm has 2,340 eggs. It sells 1,125 eggs on Monday. It sells 460 eggs on Tuesday. How many eggs are left?",
+       "picture": "One bar for 2,340 split into 1,125, 460 and ?, with 2,340 bracketed over the whole",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G4-B3.png",
+       "source_lesson": "g4-multi-step-addition-and-subtraction-problems"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "ADD-G5-B1",
+       "n": 1,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Add 5,476 and 1,858.",
+       "kind": "number",
+       "choices": [],
+       "answer": "7334",
+       "accept": [
+        "7334",
+        "7,334",
+        "7 334",
+        "seven thousand three hundred thirty-four",
+        "seven thousand three hundred thirty four",
+        "seven thousand three hundred and thirty-four"
+       ],
+       "read_aloud": "Add 5,476 and 1,858. Use the column method. What is the total?",
+       "picture": "No picture in the lesson: 5,476 + 1,858 = □ written across in big type, worked in columns on the squared grid",
+       "image": null,
+       "source_lesson": "g5-add-and-subtract-integers"
+      },
+      {
+       "id": "ADD-G5-B2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Find the money left: get QR 11,860 and QR 9,540, spend QR 13,500.",
+       "kind": "money",
+       "choices": [],
+       "answer": "7900",
+       "accept": [
+        "7,900",
+        "7900",
+        "7 900",
+        "QR 7,900",
+        "QR 7900",
+        "7,900 QR",
+        "7900 QR",
+        "seven thousand nine hundred"
+       ],
+       "read_aloud": "A shop gets QR 11,860 in May. It gets QR 9,540 in June. Then it spends QR 13,500. How much money is left?",
+       "picture": "No picture in the lesson: the story with an answer frame QR □",
+       "image": null,
+       "source_lesson": "g5-add-and-subtract-integers"
+      },
+      {
+       "id": "ADD-G5-B3",
+       "n": 3,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Subtract 2.648 from 7.3.",
+       "kind": "number",
+       "choices": [],
+       "answer": "4.652",
+       "accept": [
+        "4.652",
+        "4.6520"
+       ],
+       "read_aloud": "Start with 7 point 3. Subtract 2 point 6 4 8. Line up the decimal points. What is the answer?",
+       "picture": "A place value chart (O, tenths, hundredths, thousandths): 7.3 on the top row, 2.648 below, decimal points lined up, empty answer row",
+       "image": "lessons/tests/strand-addition-subtraction/img/ADD-G5-B3.png",
+       "source_lesson": "g5-add-and-subtract-decimals"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

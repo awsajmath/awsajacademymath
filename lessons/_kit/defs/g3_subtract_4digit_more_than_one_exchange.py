@@ -56,7 +56,7 @@ L = dict(
              work=mc(["435 − 124", "435 − 136", "435 − 416"]), a="b) 435 − 136 (ones and tens)"),
         dict(prompt="Tiny says: 413 − 234 = 221. Is Tiny right?", svg=colm("413", "234", "−", ans="221"),
              work=yes_no() + fr("413 − 234 = {B}"), a="No. Tiny took the smaller digit from the bigger one. 413 − 234 = 179."),
-        dict(prompt="Find the missing digit.", svg=colm("5?32", "417", "−", ans="415"), a="8 (832 − 417 = 415)"),
+        dict(prompt="Find the missing digit.", svg=colm("?32", "417", "−", ans="415"), a="8 (832 − 417 = 415)"),
     ],
     youdo=[
         dict(stars=1, prompt="Subtract 725 − 436.", svg=colm("725", "436", "−"), a="289"),

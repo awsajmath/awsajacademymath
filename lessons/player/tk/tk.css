@@ -322,3 +322,5 @@ html.aplus .wyt.narrow .wy-top { padding: 4px 8px 4px 10px; }
 .wyt .wy-head.tight .wy-colh { flex-wrap: wrap; align-content: center; gap: 2px 4px; height: calc(100% - 4px); top: 2px; padding: 0 2px; }
 .wyt .wy-head.tight .wy-colh span { display: block; order: -1; flex: 0 0 100%; text-align: center; font-size: calc(15px * var(--z, 1)); line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 html.aplus .wyt .wy-head.tight .wy-step { width: 44px; height: 44px; }
+/* a first-time tip never blocks the tool: taps go through it to the parts below, except on its own buttons */
+.wy-coach { pointer-events: none; } .wy-coach button, .wy-coach a { pointer-events: auto; }

@@ -58,6 +58,7 @@ def build():
     sl = {l['slug']: l for l in S.site_lessons()}
     ix = {l['path'].strip('/').split('/')[-1] for l in json.load(open(os.path.join(ROOT, 'lessons', 'index.json')))['lessons']}
     ct = S.calendar_tracks()
+    pw = S.power_steps()      # critical path (Tim, 28 Nov): the power standards highlighted on the pacing guide
     pos = {x['step']: i for i, x in enumerate(pre)}          # prereq.json order = unit (calendar) then WRM order
     by = {}
     for x in pre:
@@ -67,20 +68,57 @@ def build():
         tracks = sorted(ct.get(x['grade'], {}).get(S.norm(l['title'] if l else x['title']), set()))
         u = U.get(x['unit']) if x['unit'] else None
         by.setdefault((slug_of[x['strand']], x['grade']), []).append(dict(
-            step=x['step'], kind='core' if 'essential' in tracks else 'optional', title=x['title'],
+            step=x['step'], kind='core' if 'essential' in tracks else 'optional', title=us(TT.get(l['id'], l['title']) if l else x['title']),   # the site's published title (QR money), in US spelling
+            critical=S.norm(l['title'] if l else x['title']) in pw.get(x['grade'], set()),
             ccss=', '.join(x['ccss']), unit=x['unit'], unit_name=u['name'] if u else None, pacings=tracks,
             requires=x['requires'], chain=x['chain'], built=x['step'] in ix, lessons=[l['id']] if l else []))
     rungs = {}
     for k, st in by.items():   # prereq.json order is unit (calendar) then WRM step, so each step follows the steps it requires
-        st.sort(key=lambda s: (s['kind'] != 'core', pos[s['step']]))
+        st.sort(key=lambda s: pos[s['step']])     # prerequisite order: the critical path and the full chain read the same way
+        if not any(x['critical'] for x in st):   # no power standards marked for this grade (PK4): its Essential pacing steps
+            for x in st: x['critical'] = x['kind'] == 'core'; x['critical_from'] = 'essential'
         for i, s in enumerate(st):
             s['level'] = i + 1
         rungs[k] = st
     return rungs
 
 
+def us(t):
+    """US spelling for titles (Tim): meters, liters, recognize, color, gray."""
+    import re
+    t = re.sub(r'(centi|milli|kilo|)metre', r'\1meter', t); t = re.sub(r'(milli|)litre', r'\1liter', t)
+    t = re.sub(r'(centi|milli|kilo|)Metre', r'\1Meter', t); t = re.sub(r'(Milli|)Litre', r'\1Liter', t)
+    for a, b in (('Recognise', 'Recognize'), ('recognise', 'recognize'), ('Colour', 'Color'), ('colour', 'color'), ('grey', 'gray')): t = t.replace(a, b)
+    return t
+
+
+try:      # the titles the site shows (lessons/index.json): money in riyals and dirhams
+    _ix = json.load(open(os.path.join(HERE, '..', 'index.json'), encoding='utf-8'))
+    TT = {x['id']: x['title'] for x in (_ix['lessons'] if isinstance(_ix, dict) else _ix)}
+except Exception:
+    TT = {}
+
+
+def connect(rungs):
+    """Critical connections (Tim, 28 Nov): a step that a critical (power standard) step directly requires joins the critical
+    path as a connection, with the critical steps it is needed for; every critical step lists the steps it builds on
+    (any strand). Only direct prerequisites: following them all the way down would take in almost every step."""
+    step = {s['step']: (s, sid) for (sid, gr), st in rungs.items() for s in st}
+    crit = {k for k, (s, _) in step.items() if s['critical']}
+    for k in crit:
+        s, sid = step[k]
+        s['builds_on'] = [dict(step=r, title=step[r][0]['title'], strand=step[r][1], grade=step[r][0]['grade_of']) for r in s['requires'] if r in step]
+        for r in s['requires']:
+            if r in step and r not in crit:
+                c = step[r][0]; c['connection'] = True
+                c.setdefault('needed_for', []).append(dict(step=k, title=s['title'], strand=sid))
+
+
 def main():
     rungs = build()
+    for (sid, gr), st in rungs.items():
+        for x in st: x['grade_of'] = gr
+    connect(rungs)
     out = []
     for sid, name, icon, about in STRANDS:
         rr = [{'grade': gr, 'name': GNAME[gr], 'steps': rungs[(sid, gr)]} for gr in GRADES if rungs.get((sid, gr))]
@@ -92,7 +130,7 @@ def main():
                  'placed by their unit). Core steps first (on the grade\'s Essential pacing), then optional steps (Standard or Priority '
                  'pacing only, or on no pacing); within each, prerequisite order from strands/prereq.json. Lesson ids are from '
                  'lessons/index.json. Built by lessons/intervention/build_pathways.py: do not hand-edit.',
-        'schema': '{draft, about, grades, strands: [{id, name, icon, about, rungs: [{grade, name, steps: [{level, step, kind: core|optional, '
+        'schema': '{draft, about, grades, strands: [{id, name, icon, about, rungs: [{grade, name, steps: [{level, step, kind: core|optional, critical (power standard), connection (a direct prerequisite of a critical step: needed_for), builds_on, '
                   'title, ccss, unit, unit_name, pacings, requires, chain, built, lessons: [lesson id]}]}]}]}',
         'grades': GNAME,
         'strands': out,

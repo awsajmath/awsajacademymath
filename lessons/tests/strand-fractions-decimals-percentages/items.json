@@ -1,0 +1,1054 @@
+{
+ "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer.",
+ "strand": "Fractions, Decimals and Percentages",
+ "slug": "fractions-decimals-percentages",
+ "pass_mark": 2,
+ "grades": [
+  "PK",
+  "K",
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "paper": {
+  "A": "strand-fractions-decimals-percentages/A.pdf",
+  "B": "strand-fractions-decimals-percentages/B.pdf"
+ },
+ "forms": {
+  "A": {
+   "name": "Form A (pre)",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "FDP-PK-A1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the strawberries.",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six"
+       ],
+       "read_aloud": "Count the strawberries. How many strawberries are there?",
+       "picture": "6 strawberries in one row, well spaced, same size; an answer box below",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-PK-A1.png",
+       "source_lesson": "pk-explore-sharing"
+      },
+      {
+       "id": "FDP-PK-A2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "How many buttons does each teddy get?",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six",
+        "6 buttons",
+        "6buttons"
+       ],
+       "read_aloud": "Share 12 buttons between 2 teddies. How many buttons does each teddy get?",
+       "picture": "A pile of 12 buttons (rows of 5) above 2 teddies, each teddy with an empty plate; answer box: each teddy gets",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-PK-A2.png",
+       "source_lesson": "pk-sharing"
+      },
+      {
+       "id": "FDP-PK-A3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle yes if the plates are fair.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no",
+        "n",
+        "not fair"
+       ],
+       "read_aloud": "Look at the 2 plates. Is it fair? Circle yes or no.",
+       "picture": "2 plates side by side in one frame: 4 apples on one plate, 1 apple on the other; a thumbs up (yes) and a thumbs down (no) to circle",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-PK-A3.png",
+       "source_lesson": "pk-explore-sharing"
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "FDP-K-A1",
+       "n": 1,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Circle the circle that shows a half.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "read_aloud": "Look at the 2 circles. Which circle shows a half? Circle A or B.",
+       "picture": "2 circles labeled A and B, each cut by an up-and-down line with one part shaded: A is cut through the middle, B is cut off the middle",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-K-A1.png",
+       "source_lesson": "k-recognise-a-half-of-an-object-or-a-shape"
+      },
+      {
+       "id": "FDP-K-A2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Share 10 cookies into 2 groups.",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5",
+        "five",
+        "5 cookies",
+        "5cookies"
+       ],
+       "read_aloud": "Here are 10 cookies. Share them into 2 equal groups. Half of 10 is how many?",
+       "picture": "10 cookies in 2 rows on the left, an arrow, 2 empty plates on the right; frame: Half of 10 is ___.",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-K-A2.png",
+       "source_lesson": "k-find-a-half-of-a-quantity"
+      },
+      {
+       "id": "FDP-K-A3",
+       "n": 3,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Circle yes or no: is the square split in half?",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes",
+        "y",
+        "yes, equal"
+       ],
+       "read_aloud": "Look at the square. Is it split in half? Circle yes or no. Then circle equal or not equal.",
+       "picture": "One green square cut by a line straight across the middle (2 equal parts); Yes and No to circle, then equal and not equal to circle",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-K-A3.png",
+       "source_lesson": "k-find-a-half-of-an-object-or-a-shape"
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "FDP-G1-A1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "prompt": "Circle yes or no: are the 4 parts equal?",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no",
+        "n"
+       ],
+       "read_aloud": "Look at the rectangle. It has 4 parts. Are the parts equal? Circle yes or no.",
+       "picture": "A rectangle split into 4 strips of different widths (sizes 3, 1, 2, 1), no parts shaded; Yes and No to circle below",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G1-A1.png",
+       "source_lesson": "g1-recognise-a-quarter"
+      },
+      {
+       "id": "FDP-G1-A2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "prompt": "Write the fraction that is shaded.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "1/4",
+       "accept": [
+        "1/4",
+        "1 / 4",
+        "one quarter",
+        "a quarter",
+        "one fourth",
+        "a fourth",
+        "2/8",
+        "2 / 8"
+       ],
+       "read_aloud": "Look at the rectangle. It has 4 equal parts. 1 part is shaded. Write the fraction that is shaded.",
+       "picture": "A long rectangle split into 4 equal strips, the first strip shaded; a fraction box below",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G1-A2.png",
+       "source_lesson": "g1-unit-fractions"
+      },
+      {
+       "id": "FDP-G1-A3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "prompt": "Find the whole when 1/4 is 4.",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16",
+        "sixteen"
+       ],
+       "read_aloud": "Look at the bar. It has 4 equal parts. One quarter is 4. Find the whole.",
+       "picture": "A bar model of 4 equal boxes: the first box shows the number 4, the other 3 boxes are empty, a brace above with a ? box for the whole; frame 1/4 of ___ = 4",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G1-A3.png",
+       "source_lesson": "g1-find-the-whole"
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "FDP-G2-A1",
+       "n": 1,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "Circle the word for the shaded part.",
+       "kind": "choice",
+       "choices": [
+        "a half",
+        "a third"
+       ],
+       "answer": "a third",
+       "accept": [
+        "a third",
+        "third",
+        "one third",
+        "1/3"
+       ],
+       "read_aloud": "Look at the bar. 1 of 3 equal parts is shaded. Circle the word: a half or a third?",
+       "picture": "One bar split into 3 equal parts with 1 part shaded; the words a half and a third to circle",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G2-A1.png",
+       "source_lesson": "g2-understand-the-whole"
+      },
+      {
+       "id": "FDP-G2-A2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "Shade more parts to make 1 whole.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1",
+        "one",
+        "1 third",
+        "1 more third",
+        "one third"
+       ],
+       "read_aloud": "Look at the bar. 2 thirds are shaded. Shade more parts to make 1 whole. How many more thirds do you shade?",
+       "picture": "One bar split into 3 equal parts with 2 parts shaded, the last part blank to shade; frame: I shade ___ more thirds.",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G2-A2.png",
+       "source_lesson": "g2-understand-the-whole"
+      },
+      {
+       "id": "FDP-G2-A3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count all the squares in the rectangle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20",
+        "twenty",
+        "20 squares",
+        "4 rows of 5"
+       ],
+       "read_aloud": "Look at the rectangle. Count the rows. Count the squares in one row. How many squares are there in all?",
+       "picture": "A rectangle of same-size squares: 4 rows of 5, all lines drawn; frames: ___ rows, ___ in each row, ___ squares",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G2-A3.png",
+       "source_lesson": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "FDP-G3-A1",
+       "n": 1,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "prompt": "How many fifths make 1 whole?",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5",
+        "five",
+        "5 fifths",
+        "5fifths"
+       ],
+       "read_aloud": "Look at the bar. It is 1 whole. How many fifths make 1 whole?",
+       "picture": "One plain bar (1 whole) split into 5 equal parts, none shaded; frames: ___ parts, each part is ___",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G3-A1.png",
+       "source_lesson": "g3-understand-the-whole"
+      },
+      {
+       "id": "FDP-G3-A2",
+       "n": 2,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "prompt": "Find the missing number in 1/2 = ___/10.",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5",
+        "five",
+        "5/10"
+       ],
+       "read_aloud": "One half equals how many tenths? Find the missing number.",
+       "picture": "Two bars the same length: the top bar in halves with 1 half shaded; the bottom bar the same with each half split by dashed lines into 5 small parts, left blank to shade",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G3-A2.png",
+       "source_lesson": "g3-equivalent-fraction-families"
+      },
+      {
+       "id": "FDP-G3-A3",
+       "n": 3,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.C"
+       ],
+       "prompt": "Write the missing fraction in the box.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "5/3",
+       "accept": [
+        "5/3",
+        "5 / 3",
+        "10/6",
+        "10 / 6",
+        "1 2/3",
+        "1 and 2/3",
+        "1 4/6",
+        "1 and 4/6",
+        "one and two thirds",
+        "five thirds"
+       ],
+       "read_aloud": "The number line goes from 0 to 2. Each whole is split into thirds. Write the missing fraction in the box.",
+       "picture": "A number line from 0 to 2 with each whole split into thirds; 1 and 2 written above the line; 1/3, 2/3 and 4/3 written under their marks; an empty box under the mark for 5/3",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G3-A3.png",
+       "source_lesson": "g3-understand-improper-fractions"
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "FDP-G4-A1",
+       "n": 1,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "prompt": "Find the missing number in 4/5 = ___/15.",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12",
+        "twelve",
+        "12/15"
+       ],
+       "read_aloud": "Four fifths equals how many fifteenths? Find the missing number.",
+       "picture": "Two bars the same length: the top bar in fifths with 4 fifths shaded; the bottom bar the same with each fifth split by dashed lines into 3 small parts, shaded the same",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G4-A1.png",
+       "source_lesson": "g4-find-fractions-equivalent-to-a-non-unit-fraction"
+      },
+      {
+       "id": "FDP-G4-A2",
+       "n": 2,
+       "ccss": [
+        "4.NF.B.3"
+       ],
+       "prompt": "Add 5/8 and 6/8.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "11/8",
+       "accept": [
+        "11/8",
+        "11 / 8",
+        "1 3/8",
+        "1 and 3/8",
+        "22/16",
+        "1 6/16",
+        "eleven eighths",
+        "one and three eighths"
+       ],
+       "read_aloud": "Add five eighths and six eighths. What is the total?",
+       "picture": "Two bars in eighths: 5 eighths shaded in one color then 6 more eighths in a second color, running on into the second bar; below: 5/8 + 6/8 = ___/8 = ___",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G4-A2.png",
+       "source_lesson": "g4-add-and-subtract-fractions-with-the-same-denominator"
+      },
+      {
+       "id": "FDP-G4-A3",
+       "n": 3,
+       "ccss": [
+        "4.NF.C.7"
+       ],
+       "prompt": "Circle the greater number.",
+       "kind": "choice",
+       "choices": [
+        "0.6",
+        "0.58"
+       ],
+       "answer": "0.6",
+       "accept": [
+        "0.6",
+        ".6",
+        "0.60"
+       ],
+       "read_aloud": "Look at the place value chart. Which number is greater, 0.6 or 0.58? Circle it.",
+       "picture": "A place value chart with columns Ones, tenths, hundredths: 0.6 in the top row with a red placeholder 0 in the hundredths, 0.58 in the row below, decimal points lined up",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G4-A3.png",
+       "source_lesson": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "FDP-G5-A1",
+       "n": 1,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "prompt": "Simplify 6/8.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3/4",
+       "accept": [
+        "3/4",
+        "3 / 4",
+        "three quarters",
+        "three fourths"
+       ],
+       "read_aloud": "Simplify six eighths. Write it in its simplest form.",
+       "picture": "Two fraction bars the same length: a bar of eighths with 6 shaded, labeled 6/8, above a bar of quarters with 3 shaded, labeled ?; below: 6/8 = ___/___",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G5-A1.png",
+       "source_lesson": "g5-equivalent-fractions-and-simplifying"
+      },
+      {
+       "id": "FDP-G5-A2",
+       "n": 2,
+       "ccss": [
+        "5.NF.A.1"
+       ],
+       "prompt": "Add 1/3 and 1/5.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "8/15",
+       "accept": [
+        "8/15",
+        "8 / 15",
+        "16/30",
+        "16 / 30",
+        "eight fifteenths"
+       ],
+       "read_aloud": "Add one third and one fifth. What is the total?",
+       "picture": "The multiples of 3 and of 5 in 2 rows with 15 ringed; then a working grid: 1/3 = ___/15, 1/5 = ___/15, ___/15 + ___/15 = ___/15",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G5-A2.png",
+       "source_lesson": "g5-add-and-subtract-any-two-fractions"
+      },
+      {
+       "id": "FDP-G5-A3",
+       "n": 3,
+       "ccss": [
+        "5.NBT.A.2"
+       ],
+       "prompt": "Work out 36.5 ÷ 10².",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.365",
+       "accept": [
+        "0.365",
+        ".365"
+       ],
+       "read_aloud": "Work out 36.5 divided by 10 squared. 10 squared is 100.",
+       "picture": "A place value chart (Tens, Ones, tenths, hundredths, thousandths) with 36.5 in the top row, an arrow from each digit 2 places to the right, the bottom row empty to write in; the label ÷ 10²",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G5-A3.png",
+       "source_lesson": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
+      }
+     ]
+    }
+   ]
+  },
+  "B": {
+   "name": "Form B (post)",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "FDP-PK-B1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the strawberries.",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven"
+       ],
+       "read_aloud": "Count the strawberries. How many strawberries are there?",
+       "picture": "7 strawberries in one row, well spaced, same size; an answer box below",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-PK-B1.png",
+       "source_lesson": "pk-explore-sharing"
+      },
+      {
+       "id": "FDP-PK-B2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "How many cookies does each teddy get?",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four",
+        "4 cookies",
+        "4cookies"
+       ],
+       "read_aloud": "Share 12 cookies between 3 teddies. How many cookies does each teddy get?",
+       "picture": "A pile of 12 cookies (rows of 5) above 3 teddies, each teddy with an empty plate; answer box: each teddy gets",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-PK-B2.png",
+       "source_lesson": "pk-sharing"
+      },
+      {
+       "id": "FDP-PK-B3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle yes if the plates are fair.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes",
+        "y",
+        "fair"
+       ],
+       "read_aloud": "Look at the 2 plates. Is it fair? Circle yes or no.",
+       "picture": "2 plates side by side in one frame: 4 apples on each plate; a thumbs up (yes) and a thumbs down (no) to circle",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-PK-B3.png",
+       "source_lesson": "pk-explore-sharing"
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "FDP-K-B1",
+       "n": 1,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Circle the circle that shows a half.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "read_aloud": "Look at the 2 circles. Which circle shows a half? Circle A or B.",
+       "picture": "2 circles labeled A and B, each cut by an up-and-down line with one part shaded: A is cut off the middle (to the right), B is cut through the middle",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-K-B1.png",
+       "source_lesson": "k-recognise-a-half-of-an-object-or-a-shape"
+      },
+      {
+       "id": "FDP-K-B2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Share 8 cookies into 2 groups.",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four",
+        "4 cookies",
+        "4cookies"
+       ],
+       "read_aloud": "Here are 8 cookies. Share them into 2 equal groups. Half of 8 is how many?",
+       "picture": "8 cookies in 2 rows on the left, an arrow, 2 empty plates on the right; frame: Half of 8 is ___.",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-K-B2.png",
+       "source_lesson": "k-find-a-half-of-a-quantity"
+      },
+      {
+       "id": "FDP-K-B3",
+       "n": 3,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Circle yes or no: is the square split in half?",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no",
+        "n",
+        "no, not equal"
+       ],
+       "read_aloud": "Look at the square. Is it split in half? Circle yes or no. Then circle equal or not equal.",
+       "picture": "One green square cut by a line straight across, well below the middle (2 unequal parts); Yes and No to circle, then equal and not equal to circle",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-K-B3.png",
+       "source_lesson": "k-find-a-half-of-an-object-or-a-shape"
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "FDP-G1-B1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "prompt": "Circle yes or no: are the 4 parts equal?",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes",
+        "y"
+       ],
+       "read_aloud": "Look at the rectangle. It has 4 parts. Are the parts equal? Circle yes or no.",
+       "picture": "A rectangle split into 4 strips of the same width, no parts shaded; Yes and No to circle below",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G1-B1.png",
+       "source_lesson": "g1-recognise-a-quarter"
+      },
+      {
+       "id": "FDP-G1-B2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "prompt": "Write the fraction that is shaded.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "1/3",
+       "accept": [
+        "1/3",
+        "1 / 3",
+        "one third",
+        "a third",
+        "2/6",
+        "2 / 6"
+       ],
+       "read_aloud": "Look at the rectangle. It has 3 equal parts. 1 part is shaded. Write the fraction that is shaded.",
+       "picture": "A long rectangle split into 3 equal strips, the first strip shaded; a fraction box below",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G1-B2.png",
+       "source_lesson": "g1-unit-fractions"
+      },
+      {
+       "id": "FDP-G1-B3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "prompt": "Find the whole when 1/4 is 6.",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24",
+        "twenty-four",
+        "twenty four"
+       ],
+       "read_aloud": "Look at the bar. It has 4 equal parts. One quarter is 6. Find the whole.",
+       "picture": "A bar model of 4 equal boxes: the first box shows the number 6, the other 3 boxes are empty, a brace above with a ? box for the whole; frame 1/4 of ___ = 6",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G1-B3.png",
+       "source_lesson": "g1-find-the-whole"
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "FDP-G2-B1",
+       "n": 1,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "Circle the word for the shaded part.",
+       "kind": "choice",
+       "choices": [
+        "a third",
+        "a quarter"
+       ],
+       "answer": "a quarter",
+       "accept": [
+        "a quarter",
+        "quarter",
+        "one quarter",
+        "a fourth",
+        "one fourth",
+        "1/4"
+       ],
+       "read_aloud": "Look at the bar. 1 of 4 equal parts is shaded. Circle the word: a third or a quarter?",
+       "picture": "One bar split into 4 equal parts with 1 part shaded; the words a third and a quarter to circle",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G2-B1.png",
+       "source_lesson": "g2-understand-the-whole"
+      },
+      {
+       "id": "FDP-G2-B2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "Shade more parts to make 1 whole.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1",
+        "one",
+        "1 quarter",
+        "1 more quarter",
+        "one quarter",
+        "one fourth"
+       ],
+       "read_aloud": "Look at the bar. 3 quarters are shaded. Shade more parts to make 1 whole. How many more quarters do you shade?",
+       "picture": "One bar split into 4 equal parts with 3 parts shaded, the last part blank to shade; frame: I shade ___ more quarters.",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G2-B2.png",
+       "source_lesson": "g2-understand-the-whole"
+      },
+      {
+       "id": "FDP-G2-B3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count all the squares in the rectangle.",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18",
+        "eighteen",
+        "18 squares",
+        "3 rows of 6"
+       ],
+       "read_aloud": "Look at the rectangle. Count the rows. Count the squares in one row. How many squares are there in all?",
+       "picture": "A rectangle of same-size squares: 3 rows of 6, all lines drawn; frames: ___ rows, ___ in each row, ___ squares",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G2-B3.png",
+       "source_lesson": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "FDP-G3-B1",
+       "n": 1,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "prompt": "How many eighths make 1 whole?",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8",
+        "eight",
+        "8 eighths",
+        "8eighths"
+       ],
+       "read_aloud": "Look at the bar. It is 1 whole. How many eighths make 1 whole?",
+       "picture": "One plain bar (1 whole) split into 8 equal parts, none shaded; frames: ___ parts, each part is ___",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G3-B1.png",
+       "source_lesson": "g3-understand-the-whole"
+      },
+      {
+       "id": "FDP-G3-B2",
+       "n": 2,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "prompt": "Find the missing number in 2/3 = ___/15.",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10",
+        "ten",
+        "10/15"
+       ],
+       "read_aloud": "Two thirds equals how many fifteenths? Find the missing number.",
+       "picture": "Two bars the same length: the top bar in thirds with 2 thirds shaded; the bottom bar the same with each third split by dashed lines into 5 small parts, shaded the same",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G3-B2.png",
+       "source_lesson": "g3-equivalent-fraction-families"
+      },
+      {
+       "id": "FDP-G3-B3",
+       "n": 3,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.C"
+       ],
+       "prompt": "Write the missing fraction in the box.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "7/4",
+       "accept": [
+        "7/4",
+        "7 / 4",
+        "14/8",
+        "14 / 8",
+        "1 3/4",
+        "1 and 3/4",
+        "1 6/8",
+        "1 and 6/8",
+        "one and three quarters",
+        "one and three fourths",
+        "seven quarters",
+        "seven fourths"
+       ],
+       "read_aloud": "The number line goes from 0 to 2. Each whole is split into quarters. Write the missing fraction in the box.",
+       "picture": "A number line from 0 to 2 with each whole split into quarters; 1 and 2 written above the line; 1/4, 2/4, 3/4 and 5/4 written under their marks; an empty box under the mark for 7/4",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G3-B3.png",
+       "source_lesson": "g3-understand-improper-fractions"
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "FDP-G4-B1",
+       "n": 1,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "prompt": "Find the missing number in 3/7 = ___/21.",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9",
+        "nine",
+        "9/21"
+       ],
+       "read_aloud": "Three sevenths equals how many twenty-firsts? Find the missing number.",
+       "picture": "Two bars the same length: the top bar in sevenths with 3 sevenths shaded; the bottom bar the same with each seventh split by dashed lines into 3 small parts, shaded the same",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G4-B1.png",
+       "source_lesson": "g4-find-fractions-equivalent-to-a-non-unit-fraction"
+      },
+      {
+       "id": "FDP-G4-B2",
+       "n": 2,
+       "ccss": [
+        "4.NF.B.3"
+       ],
+       "prompt": "Add 5/7 and 6/7.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "11/7",
+       "accept": [
+        "11/7",
+        "11 / 7",
+        "1 4/7",
+        "1 and 4/7",
+        "22/14",
+        "1 8/14",
+        "eleven sevenths",
+        "one and four sevenths"
+       ],
+       "read_aloud": "Add five sevenths and six sevenths. What is the total?",
+       "picture": "Two bars in sevenths: 5 sevenths shaded in one color then 6 more sevenths in a second color, running on into the second bar; below: 5/7 + 6/7 = ___/7 = ___",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G4-B2.png",
+       "source_lesson": "g4-add-and-subtract-fractions-with-the-same-denominator"
+      },
+      {
+       "id": "FDP-G4-B3",
+       "n": 3,
+       "ccss": [
+        "4.NF.C.7"
+       ],
+       "prompt": "Circle the greater number.",
+       "kind": "choice",
+       "choices": [
+        "0.73",
+        "0.7"
+       ],
+       "answer": "0.73",
+       "accept": [
+        "0.73",
+        ".73"
+       ],
+       "read_aloud": "Look at the place value chart. Which number is greater, 0.73 or 0.7? Circle it.",
+       "picture": "A place value chart with columns Ones, tenths, hundredths: 0.73 in the top row, 0.7 in the row below with a red placeholder 0 in the hundredths, decimal points lined up",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G4-B3.png",
+       "source_lesson": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "FDP-G5-B1",
+       "n": 1,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "prompt": "Simplify 4/6.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "2/3",
+       "accept": [
+        "2/3",
+        "2 / 3",
+        "two thirds"
+       ],
+       "read_aloud": "Simplify four sixths. Write it in its simplest form.",
+       "picture": "Two fraction bars the same length: a bar of sixths with 4 shaded, labeled 4/6, above a bar of thirds with 2 shaded, labeled ?; below: 4/6 = ___/___",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G5-B1.png",
+       "source_lesson": "g5-equivalent-fractions-and-simplifying"
+      },
+      {
+       "id": "FDP-G5-B2",
+       "n": 2,
+       "ccss": [
+        "5.NF.A.1"
+       ],
+       "prompt": "Add 2/3 and 1/4.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "11/12",
+       "accept": [
+        "11/12",
+        "11 / 12",
+        "22/24",
+        "22 / 24",
+        "eleven twelfths"
+       ],
+       "read_aloud": "Add two thirds and one quarter. What is the total?",
+       "picture": "The multiples of 3 and of 4 in 2 rows with 12 ringed; then a working grid: 2/3 = ___/12, 1/4 = ___/12, ___/12 + ___/12 = ___/12",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G5-B2.png",
+       "source_lesson": "g5-add-and-subtract-any-two-fractions"
+      },
+      {
+       "id": "FDP-G5-B3",
+       "n": 3,
+       "ccss": [
+        "5.NBT.A.2"
+       ],
+       "prompt": "Work out 82.4 ÷ 10².",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.824",
+       "accept": [
+        "0.824",
+        ".824"
+       ],
+       "read_aloud": "Work out 82.4 divided by 10 squared. 10 squared is 100.",
+       "picture": "A place value chart (Tens, Ones, tenths, hundredths, thousandths) with 82.4 in the top row, an arrow from each digit 2 places to the right, the bottom row empty to write in; the label ÷ 10²",
+       "image": "lessons/tests/strand-fractions-decimals-percentages/img/FDP-G5-B3.png",
+       "source_lesson": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

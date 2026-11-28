@@ -410,6 +410,8 @@
       const kids = [...sheetEl.children].filter(c => c !== sheetCam && (c.classList.contains('spage') || c.classList.contains('sheetmsg')));
       if (kids.some(c => c.classList.contains('spage'))) $$('.sheetmsg', sheetCam).forEach(x => x.remove());   // "Loading…" is done
       kids.forEach(c => sheetCam.appendChild(c));
+      // a page drawn before it moved into the camera keeps the zoom it had in the old sheet box: fit each page's frame to the page again
+      if (kids.length) requestAnimationFrame(() => $$('.hpage', sheetCam).forEach(el => { const f = el.querySelector('.hframe'); if (f && f.offsetWidth) f.style.transform = `scale(${el.clientWidth / f.offsetWidth})`; }));
     }
     new MutationObserver(recs => {
       let pages = false, focus = false;
@@ -1188,7 +1190,8 @@
     /* ================================================================ opening tools */
     function openTool(cfg, o = {}) {
       const k = typeof cfg === 'string' ? cfg : cfg && cfg.k; const t = TOOLS[k]; if (!t) return;
-      const c = cfg && typeof cfg === 'object' ? cfg : null;
+      const TKx = window.AwsajTK, blank = TKx && TKx.loadProblem && !TKx.loadProblem();
+      const c = cfg && typeof cfg === 'object' && !blank ? cfg : null;
       // already open with no set-up: show it (the player would close it)
       const open = Object.values(W).find(w => w.k === k && w.el.isConnected);
       if (open && !c) {
@@ -1231,7 +1234,7 @@
         const sup = host ? [...host.querySelectorAll('details.gsupport .gstool')].map(el => { try { return P.bestParse(el).list[0]; } catch (e) { return null; } }).filter(Boolean) : [];
         const mine = (L.tools || []).filter(k => TOOLS[k]);
         // a tool this problem has a set-up for opens with it (tk.js setupFor: best tools, support card, the old .gtools row)
-        const TK = window.AwsajTK, su = k => { try { return (TK && TK.setupFor && TK.wants(k) && TK.setupFor(k)) || { k }; } catch (e) { return { k }; } };
+        const TK = window.AwsajTK, su = k => { try { return (TK && TK.setupFor && TK.wants(k) && (!TK.loadProblem || TK.loadProblem()) && TK.setupFor(k)) || { k }; } catch (e) { return { k }; } };
         const btn = c => toolBtn(Object.keys(c).length > 1 ? c : su(c.k), 0, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`);
         const used = new Set(best.concat(sup).map(c => c.k));
         toolsPop.innerHTML = `<h6>★ Best for ${esc(curLabel())}</h6>${best.length ? best.slice(0, 3).map((c, i) => toolBtn(c, i + 1, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`)).join('') : '<p class="ap-none">No best tools for this problem yet.</p>'}` +
@@ -1338,6 +1341,7 @@
             <div class="sec"><h4>Pen on the board</h4><div class="ap-seg full" role="group" aria-label="Pen size">${['Thin', 'Medium', 'Thick'].map((n, i) => `<button data-psz="${i}" class="${P.size() === i ? 'on' : ''}"><i class="dot" style="width:${[6, 11, 17][i]}px;height:${[6, 11, 17][i]}px"></i><span>${n}</span></button>`).join('')}</div>
               <p class="hint">Palm and sleeve touches are ignored; a stylus beats a finger; two fingers move the page. <kbd>[</kbd> <kbd>]</kbd> change the size.</p></div>
             <div class="sec"><h4>Tools</h4>${tk ? sw('tk', tk.beta(), 'New tools', 'The redesigned Touch + Context tools. Open a tool again to see it.', ' <em class="ap-badge">beta</em>') : ''}
+              ${tk && tk.loadProblem ? sw('loadp', tk.loadProblem(), 'Open tools with this problem\'s numbers', 'Off: a tool opens blank, ready for the class to build.') : ''}
               <button type="button" class="ap-btn wide" data-act="resetplaces">${ic('reset')}<span>Put every tool back in its usual place</span></button></div>
           </div></div>
           <div class="sh-f">${ic('layout')}<span class="hint">Layout: <b>A+ (calm stage with tabs)</b></span><button type="button" class="ap-btn quiet" data-act="classic">Use the classic player</button><button type="button" class="ap-btn primary" data-x>Done</button></div></div>`;
@@ -1355,6 +1359,7 @@
         s.setAttribute('aria-checked', on ? 'true' : 'false'); s.classList.toggle('on', on);
         if (k === 'dim') { dimSlides = on; LS.set('dim', dimSlides); applyTheme(true); }
         if (k === 'tk' && window.AwsajTK) { window.AwsajTK.setBeta(on); toast(on ? 'New tools on: open a tool again to see it' : 'Old tools on: open a tool again to see it'); }
+        if (k === 'loadp' && window.AwsajTK) { window.AwsajTK.setLoadProblem(on); toast(on ? 'Tools open with this problem\'s numbers' : 'Tools open blank'); }
         if (k === 'whole') { LS.set('wholePage', on); if (view !== 'slides') camFor(view).focus(); }
       }
       const a = e.target.closest('[data-act]'), act = a && a.dataset.act;

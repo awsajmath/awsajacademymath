@@ -4352,5 +4352,153 @@
     "why": "no lessons of its own on the calendar"
    }
   ]
+ },
+ "strand_tests": {
+  "layout_by_strand": {
+   "measurement": "1 PASS, 1 WARN only, 0 FAIL of 2 printed tests and rungs",
+   "counting-place-value": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
+   "addition-subtraction": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
+   "multiplication-division-operations": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
+   "fractions-decimals-percentages": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
+   "geometry": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
+   "statistics-data": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
+  },
+  "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.",
+  "generated": "2026-11-28",
+  "strands": [
+   {
+    "slug": "counting-place-value",
+    "strand": "Counting and Place Value",
+    "files": {
+     "A": "strand-counting-place-value/A.pdf",
+     "A_key": "strand-counting-place-value/A-key.pdf",
+     "A_html": "strand-counting-place-value/A.html",
+     "A_key_html": "strand-counting-place-value/A-key.html",
+     "A_pages": 6,
+     "B": "strand-counting-place-value/B.pdf",
+     "B_key": "strand-counting-place-value/B-key.pdf",
+     "B_html": "strand-counting-place-value/B.html",
+     "B_key_html": "strand-counting-place-value/B-key.html",
+     "B_pages": 6,
+     "images": "strand-counting-place-value/img/",
+     "image_count": 40,
+     "items": "strand-counting-place-value/items.json"
+    }
+   },
+   {
+    "slug": "addition-subtraction",
+    "strand": "Addition and Subtraction",
+    "files": {
+     "A": "strand-addition-subtraction/A.pdf",
+     "A_key": "strand-addition-subtraction/A-key.pdf",
+     "A_html": "strand-addition-subtraction/A.html",
+     "A_key_html": "strand-addition-subtraction/A-key.html",
+     "A_pages": 6,
+     "B": "strand-addition-subtraction/B.pdf",
+     "B_key": "strand-addition-subtraction/B-key.pdf",
+     "B_html": "strand-addition-subtraction/B.html",
+     "B_key_html": "strand-addition-subtraction/B-key.html",
+     "B_pages": 6,
+     "images": "strand-addition-subtraction/img/",
+     "image_count": 34,
+     "items": "strand-addition-subtraction/items.json"
+    }
+   },
+   {
+    "slug": "multiplication-division-operations",
+    "strand": "Multiplication, Division, Operations",
+    "files": {
+     "A": "strand-multiplication-division-operations/A.pdf",
+     "A_key": "strand-multiplication-division-operations/A-key.pdf",
+     "A_html": "strand-multiplication-division-operations/A.html",
+     "A_key_html": "strand-multiplication-division-operations/A-key.html",
+     "A_pages": 7,
+     "B": "strand-multiplication-division-operations/B.pdf",
+     "B_key": "strand-multiplication-division-operations/B-key.pdf",
+     "B_html": "strand-multiplication-division-operations/B.html",
+     "B_key_html": "strand-multiplication-division-operations/B-key.html",
+     "B_pages": 7,
+     "images": "strand-multiplication-division-operations/img/",
+     "image_count": 36,
+     "items": "strand-multiplication-division-operations/items.json"
+    }
+   },
+   {
+    "slug": "fractions-decimals-percentages",
+    "strand": "Fractions, Decimals and Percentages",
+    "files": {
+     "A": "strand-fractions-decimals-percentages/A.pdf",
+     "A_key": "strand-fractions-decimals-percentages/A-key.pdf",
+     "A_html": "strand-fractions-decimals-percentages/A.html",
+     "A_key_html": "strand-fractions-decimals-percentages/A-key.html",
+     "A_pages": 8,
+     "B": "strand-fractions-decimals-percentages/B.pdf",
+     "B_key": "strand-fractions-decimals-percentages/B-key.pdf",
+     "B_html": "strand-fractions-decimals-percentages/B.html",
+     "B_key_html": "strand-fractions-decimals-percentages/B-key.html",
+     "B_pages": 8,
+     "images": "strand-fractions-decimals-percentages/img/",
+     "image_count": 42,
+     "items": "strand-fractions-decimals-percentages/items.json"
+    }
+   },
+   {
+    "slug": "measurement",
+    "strand": "Measurement",
+    "files": {
+     "A": "strand-measurement/A.pdf",
+     "A_key": "strand-measurement/A-key.pdf",
+     "A_html": "strand-measurement/A.html",
+     "A_key_html": "strand-measurement/A-key.html",
+     "A_pages": 7,
+     "B": "strand-measurement/B.pdf",
+     "B_key": "strand-measurement/B-key.pdf",
+     "B_html": "strand-measurement/B.html",
+     "B_key_html": "strand-measurement/B-key.html",
+     "B_pages": 7,
+     "images": "strand-measurement/img/",
+     "image_count": 42,
+     "items": "strand-measurement/items.json"
+    }
+   },
+   {
+    "slug": "geometry",
+    "strand": "Geometry",
+    "files": {
+     "A": "strand-geometry/A.pdf",
+     "A_key": "strand-geometry/A-key.pdf",
+     "A_html": "strand-geometry/A.html",
+     "A_key_html": "strand-geometry/A-key.html",
+     "A_pages": 7,
+     "B": "strand-geometry/B.pdf",
+     "B_key": "strand-geometry/B-key.pdf",
+     "B_html": "strand-geometry/B.html",
+     "B_key_html": "strand-geometry/B-key.html",
+     "B_pages": 7,
+     "images": "strand-geometry/img/",
+     "image_count": 42,
+     "items": "strand-geometry/items.json"
+    }
+   },
+   {
+    "slug": "statistics-data",
+    "strand": "Statistics and Data",
+    "files": {
+     "A": "strand-statistics-data/A.pdf",
+     "A_key": "strand-statistics-data/A-key.pdf",
+     "A_html": "strand-statistics-data/A.html",
+     "A_key_html": "strand-statistics-data/A-key.html",
+     "A_pages": 8,
+     "B": "strand-statistics-data/B.pdf",
+     "B_key": "strand-statistics-data/B-key.pdf",
+     "B_html": "strand-statistics-data/B.html",
+     "B_key_html": "strand-statistics-data/B-key.html",
+     "B_pages": 8,
+     "images": "strand-statistics-data/img/",
+     "image_count": 42,
+     "items": "strand-statistics-data/items.json"
+    }
+   }
+  ]
  }
 }

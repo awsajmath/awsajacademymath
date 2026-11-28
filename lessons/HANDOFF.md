@@ -42,7 +42,7 @@ Also 24 Nov: the pencil size control (thin / medium / thick, [ and ] keys) is li
 4. Keep building new weeks and the CCSS build lessons to the final spec.
 
 ## Where things are
-- Repo: timjmills/awsajacademymath. Live site: GitHub Pages from `main` at https://timjmills.github.io/awsajacademymath/ (live commit ce52fb6, 171 lessons in lessons/index.json).
+- Repo: timjmills/awsajacademymath. Live site: the Cloudflare Worker awsaj-math at https://awsaj-math.tjm-my-worker.workers.dev (GitHub is no longer used).
 - Work branch: `drafts-w09` (draft PR #1). Everything below that is "not live" sits here. Push to main ONLY when Tim approves the samples.
 - Lesson kit: lessons/_kit. Lesson data: lessons/_kit/defs/*.py (203 defs, 171 live). Rules and spec: lessons/README.md (read "Design rules (make and check)", "Teacher notes and tools", "Fixed math words", "Student sheet layout").
 - Handoff material: lessons/_kit/handoff/ (briefs for the next builds, review reports with teacher-decide items, tools catalogue sources, samp.sh, pacing.json, old working notes).

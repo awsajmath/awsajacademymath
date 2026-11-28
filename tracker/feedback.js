@@ -6,12 +6,20 @@
    POST /api/feedback/status   { status, reply } (signed-in teachers; the row is chosen by the "row" field or ?row=) */
 import { refuseStudentFields } from './student_guard.js';
 
+/* The same allow-list as the Worker's cors() helper (in the dashboard source): the site, the old address, and env.ALLOW_ORIGIN. */
+const ALLOWED = ['https://awsaj-math.tjm-my-worker.workers.dev', 'https://timjmills.github.io'];
+function allowOriginFor(o, env) {
+  const list = env && env.ALLOW_ORIGIN && !ALLOWED.includes(env.ALLOW_ORIGIN) ? [...ALLOWED, env.ALLOW_ORIGIN] : ALLOWED;
+  return list.includes(o) ? o : list[0];
+}
+
 async function handleFeedback(request, env) {
   const url = new URL(request.url);
   if (!url.pathname.startsWith('/api/feedback')) return null;
   const WHO = null;                    // ← the Worker's own "who is signed in" function, e.g. getTeacher (Step 3.5)
   const db = env.DB;                   // ← the D1 binding name from Step 1
-  const cors = { 'access-control-allow-origin': 'https://timjmills.github.io',
+  // CORS allow-list (deployed by Tim, 28 Nov): the request's own origin if listed, else the site's address
+  const cors = { 'access-control-allow-origin': allowOriginFor(request.headers.get('Origin'), env), 'vary': 'Origin',
     'access-control-allow-headers': 'content-type,authorization', 'access-control-allow-methods': 'GET,POST,OPTIONS' };
   const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { ...cors, 'content-type': 'application/json' } });
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { ...cors, 'access-control-max-age': '86400' } });
