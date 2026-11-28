@@ -4791,7 +4791,9 @@
     "QR 7,025",
     "QR 7025",
     "7,025 QR",
-    "7025 QR"
+    "7025 QR",
+    "seven thousand twenty-five",
+    "seven thousand and twenty-five"
    ],
    "kind": "money",
    "choices": [],
@@ -4815,7 +4817,7 @@
    "ccss_note": "G5 has no whole-number add and subtract standard (Strand Map note)",
    "review": [
     {
-     "change": "prompt was 19 words; kind money (a QR answer); accept adds \"7,025 QR\"",
+     "change": "prompt was 19 words; kind money (a QR answer); accept adds \"7,025 QR\" and \"7025 QR\" (the word forms are kept)",
      "flag": false
     },
     {
@@ -4924,7 +4926,8 @@
     "QR 7,900",
     "QR 7900",
     "7,900 QR",
-    "7900 QR"
+    "7900 QR",
+    "seven thousand nine hundred"
    ],
    "kind": "money",
    "choices": [],
@@ -4948,7 +4951,7 @@
    "ccss_note": "G5 has no whole-number add and subtract standard (Strand Map note)",
    "review": [
     {
-     "change": "prompt was 19 words; kind money (a QR answer); accept adds \"7,900 QR\"",
+     "change": "prompt was 19 words; kind money (a QR answer); accept adds \"7,900 QR\" and \"7900 QR\" (the word form is kept)",
      "flag": false
     }
    ]
