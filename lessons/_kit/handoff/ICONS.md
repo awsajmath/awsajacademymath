@@ -24,7 +24,8 @@ rail), 22 px in the classic bar and the classic panel title bars, 30 px on the t
 Kept as they are (content, not button icons): lesson pictures; the tool identity emoji in tool names and window titles
 (📏 Number line, 🍎 Counting mat, ...); ✋ No-pencil (a named feature; its strip buttons got Lucide icons beside it); the
 No-pencil mode words (👉 Point, 🧱 Build, ...) and the big ✓ when a child is right; the teacher-wording line markers in the
-guide (💬 say, 🙋 students say, ⚠ watch for) and the guide's section headings; the "A-" / "A+" text size buttons on the site;
+guide (💬 say, 🙋 students say, ⚠ watch for) and the guide's section headings; the "A−" / "A+" text size buttons everywhere (tool windows, panels, the site: the curriculum
+lead chose text over the Lucide a-arrow icons);
 typographic arrows inside link text ("OPEN ↗", "↓ HANDBOOK"); the old (beta-off) tools' own buttons in player.js.
 
 ## Table: old icon -> Lucide
@@ -89,7 +90,7 @@ typographic arrows inside link text ("OPEN ↗", "↓ HANDBOOK"); the old (beta-
 | Header: How to use (?) | "?" in a ring | `circle-help` (accent on a soft accent fill) |
 | Header: Draw on this tool | drawn pencil | `pen-line` |
 | Header: Tell us about this tool | 💬 | `message-square` |
-| Header: Smaller / Bigger writing | "A−" / "A+" text | `a-arrow-down` / `a-arrow-up` |
+| Header: Smaller / Bigger writing | "A−" / "A+" text | kept as the text "A−" / "A+" (curriculum lead's decision), same 56 px button, muted ink like the icons |
 | Header: Close | drawn x | `x` |
 | Header (classic): fold | ▾ | `chevron-down` |
 | Resize handle | ⇲ | `move-diagonal-2` |
@@ -113,6 +114,11 @@ typographic arrows inside link text ("OPEN ↗", "↓ HANDBOOK"); the old (beta-
 | Rule table: Next | "Next ▶" | "Next" + `arrow-right` |
 | Turns: Show the turn | "▶ Show the turn" | `play` + words |
 | Bar builder: Check | "✓ Check" | `check` + word |
+| Compare: Towers | "▮▮ Towers" | `chart-column` + word |
+| Grid map: Route | "▶ Route" | `route` + word |
+| Picture counters: Hoops | "◯ ◯ Hoops" | `circle-dashed` + word |
+| Equal parts: Free cut | "✂ Free cut" | `scissors` + word |
+| Tool identity icons in titles and menus (📏 🍎 🧱 ...) | emoji | kept (content: they name the tool) |
 
 ### Classic player (lessons/player/player.js, player.css, magic.js, dock.js, nav.js, nopencil.js)
 
@@ -139,7 +145,7 @@ typographic arrows inside link text ("OPEN ↗", "↓ HANDBOOK"); the old (beta-
 | Guide: Whole guide / Back to this slide | 📖 / ◀ | `book-open` / `chevron-left` |
 | You Do pop-up: Back / Next / Close | ◀ / ▶ / ✕ | `chevron-left` / `chevron-right` / `x` |
 | Tool: Use this problem | ↻ | `rotate-ccw` |
-| Panel title bar: feedback / A− / A+ / fold / close / resize | 💬 / A− / A+ / ▾ / ✕ / ⇲ | `message-square` / `a-arrow-down` / `a-arrow-up` / `chevron-down` / `x` / `move-diagonal-2` |
+| Panel title bar: feedback / fold / close / resize | 💬 / ▾ / ✕ / ⇲ | `message-square` / `chevron-down` / `x` / `move-diagonal-2` (A− / A+ stay text) |
 | Dock: zoom to the problem | 🔍 | `zoom-in` / `zoom-out` |
 | Dock: side by side / popup | ◫ / ⧉ | `columns-2` / `picture-in-picture-2` |
 | Dock: move the column | ⇆ | `arrow-left-right` |

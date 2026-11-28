@@ -20,7 +20,7 @@
     read(ctx) { const s = ctx.s; return [{ k: 'a', label: 'Left', val: String(s.a) }, { k: 's', label: 'Sign', val: right(s) || '?' }, { k: 'b', label: 'Right', val: String(s.b) }]; },
     edit: { a: ctx => def.numEd(ctx, 'a'), b: ctx => def.numEd(ctx, 'b') },
     numEd: (ctx, k) => ({ title: k === 'a' ? 'The left number' : 'The right number', value: '', dot: true, text: true, ok: x => { if (!Number.isFinite(val(x))) return false; ctx.s[k] = /^\d+$/.test(x) ? +x : x; ctx.s.sign = ''; } }),
-    extras(ctx) { return towers({ tw: true, a: ctx.s.a, b: ctx.s.b }) ? `<div class="wy-seg" role="group" aria-label="Towers"><button type="button" data-tw="1" aria-pressed="${!!ctx.s.tw}" title="Cube towers" aria-label="Cube towers">▮▮ Towers</button></div>` : ''; },
+    extras(ctx) { return towers({ tw: true, a: ctx.s.a, b: ctx.s.b }) ? `<div class="wy-seg" role="group" aria-label="Towers"><button type="button" data-tw="1" aria-pressed="${!!ctx.s.tw}" title="Cube towers" aria-label="Cube towers">${TK.util.icon('chart-column')}Towers</button></div>` : ''; },
     headClick(ctx, b) { if (b.dataset.tw) ctx.act(() => { ctx.s.tw = !ctx.s.tw; }); },
     note(ctx) { const s = ctx.s, r = right(s); return s.sign && s.sign === r ? `<span class="w2-big">${esc(String(s.a))} ${WORD[r]} ${esc(String(s.b))}</span>` : ''; },
     summary: ctx => { const s = ctx.s; return { a: s.a, b: s.b, sign: s.sign, right: right(s), towers: towers(s), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

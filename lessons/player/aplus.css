@@ -385,7 +385,7 @@ html.aplus .panel.wyp .wyrz{right:2px;bottom:2px;width:44px;height:44px}   /* in
 html.aplus .panel.wyp .ph{min-height:52px;padding:2px 4px 2px 10px;border-radius:13px 13px 0 0;background:var(--win);color:var(--ink)}
 html.aplus body .panel.wyp .ph button{min-width:44px;height:44px;border-radius:12px;padding:0 6px;font-size:17px;color:var(--muted)}
 html.aplus body .panel.wyp .ph button.wyhelp{width:44px;font-size:22px;border-width:2px;color:var(--accent)}
-html.aplus body .panel.wyp .ph button.zm,html.aplus body .panel.wyp .ph button.zp{border:0}
+html.aplus body .panel.wyp .ph button.zm,html.aplus body .panel.wyp .ph button.zp{border:1px solid var(--line)}
 html.aplus body .panel.wyp .ph button:hover{background:var(--win2);color:var(--ink)}
 html.aplus body .panel.wyp .ph button.x:hover{background:var(--bad);color:#fff}
 html.aplus .panel.wyp .ph .pbtns,html.aplus .panel.wyp .ph .wybtns{gap:0}

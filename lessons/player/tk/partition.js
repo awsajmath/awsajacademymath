@@ -104,7 +104,7 @@
     },
     edit: { n: ctx => ({ title: `Cut into how many parts? (2 to ${MAXN})`, value: ctx.s.n, ok: v => Number.isInteger(v) && v >= 2 && v <= MAXN ? def.setN(ctx, v) : false }) },
     setN(ctx, v) { const s = ctx.s; s.n = v; s.P.forEach((p, i) => { const W = ways(s.sh, v, s.cut); p.w = p.w % W.length; if (p.uq && W[p.w].d) p.w = (p.w + 1) % W.length; p.c = cutsFor(geo(s.sh, this.cx(s, i)), W[p.w], v, p.uq); p.on = '0'.repeat(this.nParts(s, p)); Object.keys(s.col).forEach(id => { if (id.startsWith('p' + i + '_')) delete s.col[id]; }); }); },
-    extras(ctx) { return `<div class="wy-seg" role="group" aria-label="Free cut"><button type="button" data-free="1" aria-pressed="${!!ctx.s.free}" title="Free cut: the lines do not snap to equal parts" aria-label="Free cut">✂ Free cut</button></div>`; },
+    extras(ctx) { return `<div class="wy-seg" role="group" aria-label="Free cut"><button type="button" data-free="1" aria-pressed="${!!ctx.s.free}" title="Free cut: the lines do not snap to equal parts" aria-label="Free cut">${TK.util.icon('scissors')}Free cut</button></div>`; },
     headClick(ctx, b) { if (b.dataset.free) ctx.act(() => { ctx.s.free = !ctx.s.free; }); },
     note(ctx) {
       const s = ctx.s, I = this.info(s, clamp(s.cur, 0, s.P.length - 1));

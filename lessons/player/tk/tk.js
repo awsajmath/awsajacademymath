@@ -63,7 +63,7 @@
     make: 'group', brk: 'ungroup', split: 'grid-2x2', join: 'columns-3', jump: 'redo', next: 'arrow-right', tap: 'pointer',
     pencil: 'pen-line', mark: 'map-pin', hi: 'highlighter', eraser: 'eraser', wand: 'paintbrush', check: 'check', trash: 'trash-2',
     back: 'chevron-left', fwd: 'chevron-right', palette: 'palette', none: 'ban', fill: 'paint-bucket',
-    help: 'circle-help', smaller: 'a-arrow-down', bigger: 'a-arrow-up', resize: 'move-diagonal-2', del: 'delete', speak: 'volume-2', mute: 'volume-x',
+    help: 'circle-help', resize: 'move-diagonal-2', del: 'delete', speak: 'volume-2', mute: 'volume-x',
     turn: 'rotate-cw', play: 'play', down: 'chevron-down', up: 'chevron-up',
   };
   const icon = n => `<svg class="ic" data-lu="${P[n] || n}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${window.AwsajIcons ? window.AwsajIcons.inner(P[n] || n) : ''}</svg>`;
@@ -176,7 +176,7 @@
     root.innerHTML = (opts.chrome ? `<div class="wy-mbar"><button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">${icon('help')}</button>` +
       `<button type="button" class="wyink" title="Draw on this tool" aria-label="Draw on this tool" aria-pressed="false">${icon('pencil')}</button>` +
       `<button type="button" class="wyfb" title="Tell us about this tool" aria-label="Tell us about this tool">${icon('chat')}</button>` +
-      `<button type="button" class="wyzo" title="Smaller writing" aria-label="Smaller writing">${icon('smaller')}</button><button type="button" class="wyzi" title="Bigger writing" aria-label="Bigger writing">${icon('bigger')}</button></div>` : '') +
+      `<button type="button" class="wyzo" title="Smaller writing" aria-label="Smaller writing">A−</button><button type="button" class="wyzi" title="Bigger writing" aria-label="Bigger writing">A+</button></div>` : '') +
       `<div class="wy-top"><div class="wy-vals"></div><div class="wy-inkbar" hidden></div></div><div class="wy-note" aria-live="polite"></div>` +
       `<div class="wy-main"><div class="wy-host"><div class="wy-pic"><div class="wy-head" style="height:${def.headH || 0}px"></div>` +
       `<div class="wy-psvg"><div class="wy-svg"></div><div class="wy-pen" hidden></div></div></div></div></div>`;
@@ -659,7 +659,7 @@
       if (b.classList.contains('wyhelp')) help(ctx, 0, 'use', b); if (b.classList.contains('wyink')) setInk(ctx, !ctx.ink.on); });
     const lab = (sel, t) => { const b = p.querySelector(sel); if (b) { b.title = t; b.setAttribute('aria-label', t); } return b; };
     lab('.ph .pfb', 'Tell us about this tool').onclick = e => { e.stopPropagation(); feedback(ctx, e.currentTarget); };
-    [['.ph .pfb', 'chat'], ['.ph .zm', 'smaller'], ['.ph .zp', 'bigger'], ['.ph .sm', 'down']].forEach(([s, n]) => { const b = p.querySelector(s); if (b) b.innerHTML = icon(n); });
+    [['.ph .pfb', 'chat'], ['.ph .sm', 'down']].forEach(([s, n]) => { const b = p.querySelector(s); if (b) b.innerHTML = icon(n); });   // A− / A+ stay text (the curriculum lead)
     lab('.ph .zm', 'Smaller writing').onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z - 0.15); };
     lab('.ph .zp', 'Bigger writing').onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z + 0.15); };
     const x = lab('.ph .x', 'Close');

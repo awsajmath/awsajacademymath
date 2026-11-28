@@ -638,7 +638,7 @@
     if (p) { p.remove(); return; }
     p = document.createElement('div'); p.className = 'panel'; p.id = id;
     p.style.left = ((x || 80) + 30 * (pz % 5)) + 'px'; p.style.top = ((y || 70) + 30 * (pz % 5)) + 'px'; p.style.zIndex = 45 + (++pz);
-    p.innerHTML = `<div class="ph"><span class="pt">${title}</span><span class="pbtns"><button class="pfb" title="Feedback on this tool and problem">${LU('message-square')}</button><button class="zm" title="Smaller">${LU('a-arrow-down')}</button><button class="zp" title="Bigger">${LU('a-arrow-up')}</button><button class="sm" title="Fold">${LU('chevron-down')}</button><button class="x" title="Close">${LU('x')}</button></span></div><div class="pb2"></div><b class="rz" title="Drag to make the tool bigger or smaller">${LU('move-diagonal-2')}</b>`;
+    p.innerHTML = `<div class="ph"><span class="pt">${title}</span><span class="pbtns"><button class="pfb" title="Feedback on this tool and problem">${LU('message-square')}</button><button class="zm" title="Smaller">A−</button><button class="zp" title="Bigger">A+</button><button class="sm" title="Fold">${LU('chevron-down')}</button><button class="x" title="Close">${LU('x')}</button></span></div><div class="pb2"></div><b class="rz" title="Drag to make the tool bigger or smaller">${LU('move-diagonal-2')}</b>`;
     if (toolCtx) { p.dataset.tool = toolCtx.k; p._tool = toolCtx; }
     document.body.appendChild(p);
     const body = p.querySelector('.pb2');

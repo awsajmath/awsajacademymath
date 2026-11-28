@@ -40,7 +40,7 @@
     },
     edit: { n: ctx => ({ title: `How many? (0 to ${MAX})`, value: ctx.s.it.length, ok: v => Number.isInteger(v) && v >= 0 && v <= MAX ? def.setN(ctx, v) : false }) },
     setN(ctx, v) { const s = ctx.s, t = s.it.length ? s.it[s.it.length - 1] : { k: s.tray[0].k, c: s.tray[0].c, z: BIG }; while (s.it.length > v) delete s.col[s.it.pop().id]; while (s.it.length < v) this.add(ctx, t.k, t.c, t.z); },
-    extras(ctx) { return `<div class="wy-seg" role="group" aria-label="Sorting hoops"><button type="button" data-hoops="1" aria-pressed="${!!ctx.s.hoops}" title="Sorting hoops" aria-label="Sorting hoops">◯ ◯ Hoops</button></div>`; },
+    extras(ctx) { return `<div class="wy-seg" role="group" aria-label="Sorting hoops"><button type="button" data-hoops="1" aria-pressed="${!!ctx.s.hoops}" title="Sorting hoops" aria-label="Sorting hoops">${TK.util.icon('circle-dashed')}Hoops</button></div>`; },
     headClick(ctx, b) { if (b.dataset.hoops) ctx.act(() => { ctx.s.hoops = !ctx.s.hoops; }); },
     summary: ctx => { const s = ctx.s; return { n: s.it.length, kinds: s.it.map(x => x.k), hoops: s.hoops, inHoops: s.it.map(x => inHoop(s, x)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
