@@ -139,7 +139,7 @@
           if (on & 1 || (on && !s.sq)) g += `<rect class="pf-sh" x="${x + 2}" y="${y + 2}" width="${w - 4}" height="${h - 4}" style="fill:${s.sq ? (s.col['p' + i] || SW_A) : this.fillOf(ctx, i, 1)}"/>`;
           if (s.sq && on & 2) g += `<rect class="pf-sh b" x="${x + 2}" y="${y + 2}" width="${w - 4}" height="${h - 4}" style="fill:${SW_B}"/>`;
           if (sel) g += `<rect class="pf-selr" x="${x + 3}" y="${y + 3}" width="${w - 6}" height="${h - 6}"/>`;
-          if (!s.sq && s.lab && s.p > 1 && w >= 56) g += PC.fracSVG(x + w / 2, y + h / 2, 1, s.p, Math.min(34, w * 0.42));
+          if (!s.sq && s.lab && s.p > 1 && w >= 56) g += `<g class="pc-onsh">${PC.fracSVG(x + w / 2, y + h / 2, 1, s.p, Math.min(34, w * 0.42))}</g>`;
           g += '</g>';
         });
         if (s.sq) { for (let i = 1; i < s.c; i++) g += `<line class="pf-crease" x1="${QX + i * SQ / s.c}" x2="${QX + i * SQ / s.c}" y1="${QY}" y2="${QY + SQ}"/>`; for (let i = 1; i < s.r; i++) g += `<line class="pf-crease" y1="${QY + i * SQ / s.r}" y2="${QY + i * SQ / s.r}" x1="${QX}" x2="${QX + SQ}"/>`; }
