@@ -12,6 +12,7 @@
 .np-strip .np-sb{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .np-strip .np-sb button,.np-strip .np-sb a{min-height:44px;padding:6px 12px;border-radius:10px;border:1.5px solid #7a5cc4;background:#fff;color:#3d2a7a;font:600 14px Lexend,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
 .np-strip .np-sb .np-board{background:#7a5cc4;color:#fff}
+html.aplus .np-strip .np-sb button,html.aplus .np-strip .np-sb a{color:#3d2a7a}html.aplus .np-strip .np-sb .np-board{color:#fff}
 #npBtn{font-size:22px}
 #npCardsBtn button{font-size:14px}
 #apNp .np-hand,.np-mm .np-hand{font-size:22px;line-height:1;width:24px;text-align:center}
@@ -81,9 +82,3 @@
 .np-banner.np-done{border-color:#2e9a4a;background:#effaf1}
 .np-banner .np-x{border:0;background:#eee;color:#333}
 @media print{.np-ov,.np-banner,#npBtn,#npCardsBtn{display:none!important}}
-/* dark theme (A+ data-theme and the tool kit theme): the strip's buttons keep a light-on-dark pair, never white-on-white */
-html.aplus[data-theme=dark] .np-strip, :root[data-tk-theme="dark"] .np-strip{background:rgba(165,140,240,.10);border-color:#a58cf0}
-html.aplus[data-theme=dark] .np-strip .np-sh b{color:#c6b4ff}
-html.aplus[data-theme=dark] .np-strip .np-sb button, html.aplus[data-theme=dark] .np-strip .np-sb a,
-:root[data-tk-theme="dark"] .np-strip .np-sb button, :root[data-tk-theme="dark"] .np-strip .np-sb a{background:#2b2442;color:#ece6ff;border-color:#a58cf0}
-html.aplus[data-theme=dark] .np-strip .np-sb .np-board, :root[data-tk-theme="dark"] .np-strip .np-sb .np-board{background:#a58cf0;color:#1b1430}

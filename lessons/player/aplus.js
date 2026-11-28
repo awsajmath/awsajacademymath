@@ -4,10 +4,10 @@
    this device). It builds its own header, bottom bar, side deck and camera, and drives the player's own functions
    (window.AwsajPlayer, AwsajNav, AwsajMagic): every old button still exists (hidden) and is pressed by the new ones,
    so ink, pieces, magic pens, the You Do pop-up, feedback, print, Extra Practice and the keyboard keep working.
-   - Stage: the current problem (the slide, the focused box of a slide with several problems, or the sheet / PDF problem)
+   - Stage: the current problem (the slide, the focused box of a slide with several problems, or the sheet problem)
      is fitted into the free part of the screen: never under the deck, a stage tool, the pen palette or a floating
      tool window. Moves animate in 220 ms.
-   - Bottom bar: Navigate (◀ problem ▶, Slides · Sheet · PDF) · Teach (pointer, pen + colors, highlighter, eraser,
+   - Bottom bar: Navigate (◀ problem ▶, Slides · Sheet) · Teach (pointer, pen + colors, highlighter, eraser,
      🪄 magic colour, ✨ magic answer, undo, Tidy) · ★ Best tools (the problem's best tools) + 🧰 all tools · 💬.
    - Side deck: pinned 📘 Guide (the one Guide D), 🧩 Support (the visual / concrete card and its tools), ☰ Contents;
      then up to 5 tool tabs (the 6th closes the one used longest ago, with a toast). Fold to a rail (⟩), resize by
@@ -18,9 +18,12 @@
      tool. A tool that is out leaves a shadow tab: tap = bring it in, tap again = back out to the same place and size.
      ⇲ Tidy brings every tool in. ⇱ floats a tool (pop-out window).
    - Focus: a slide with several boxes focuses one box (tap it, or ◀ ▶): framed, the rest dimmed; a drag, a pinch or
-     ⤢ lets go smoothly. The sheet and the PDF move freely (drag, two fingers with the pen, wheel, + −): a tap on a
+     ⤢ lets go smoothly. The sheet moves freely (drag, two fingers with the pen, wheel, + −): a tap on a
      problem focuses it again; a drag past 8 px lets go exactly where the page is (no jump).
-   - Dark mode: Auto / Light / Dark and Dim slides in ⚙ Settings (the one place). Slides, sheet and PDF stay white.
+   - Dark mode: Auto / Light / Dark and Dim slides in ⚙ Settings (the one place). Slides and sheet stay white.
+   - Two views, Slides | Sheet (Tim, 28 Nov): the Sheet is the interactive student sheet (sheet.html); the PDF is not a
+     view any more: Print prints it and Lesson ▾ → Whole lesson → Open the PDF opens it. A lesson with only a sheet PDF
+     shows its pages in the Sheet view (the magic pens are off there, with a note).
    - Menus (option A "One tidy sheet", lessons/_kit/handoff/fable/mockups/menus/a.html): ONE line-icon set (ICP) and a word on
      every header and bar button; the header is title · Answer · Extra · Lesson ▾ · Settings. Lesson ▾ is the one grouped menu
      (This slide · Side deck · Tools · Whole lesson; Settings and Feedback at its foot): it replaces the old ≡ drawer, the
@@ -109,8 +112,10 @@
     const PLACES = window.AWSAJ_TOOL_PLACES || {};
     const body = document.body, stage = $('#stage'), wrap = $('#wrap'), sheetEl = $('#sheet');
     const toast = t => N.toast(t);
-    const hasPdf = !!(L.sheet && /\.pdf$/i.test(L.sheet) && (L.sheetHtml || /\.pdf$/i.test(L.sheet)));
+    // the sheet PDF (sheet.pdf): Lesson ▾ → Open the PDF; a lesson with no sheet.html shows it in the Sheet view
+    const pdfUrl = L.sheet && /\.pdf$/i.test(L.sheet) ? L.sheet : '';
     const hasHtmlSheet = !!(L.sheetHtml || (L.sheet && /\.html?$/i.test(L.sheet)));
+    const pdfOnly = !hasHtmlSheet && !!pdfUrl;      // no sheet.html: the Sheet view shows the PDF's pages
 
     /* ================================================================ chrome */
     const hdr = h('header', 'ap-ui'); hdr.id = 'aphdr';
@@ -128,7 +133,7 @@
         <button class="ap-ib" id="apPrev" aria-label="Previous problem" title="Previous problem (←)">${ic('prev')}</button>
         <div class="ap-pos" id="apPos"></div>
         <button class="ap-ib" id="apNext" aria-label="Next problem" title="Next problem (→)">${ic('next')}</button>
-        <div class="ap-seg" id="apViews" role="group" aria-label="View"><button data-v="slides" title="Slides">${ic('slides')}<span class="vl">Slides</span></button><button data-v="sheet" title="Student sheet (S)">${ic('sheet')}<span class="vl">Sheet</span></button><button data-v="pdf" title="The sheet PDF">${ic('pdf')}<span class="vl">PDF</span></button></div>
+        <div class="ap-seg" id="apViews" role="group" aria-label="View"><button data-v="slides" title="Slides">${ic('slides')}<span class="vl">Slides</span></button><button data-v="sheet" title="Sheet: the student sheet, to write on (S)">${ic('sheet')}<span class="vl">Sheet</span></button></div>
       </div>
       <div class="ap-cl" id="apTeach"><i>Teach</i>
         ${vb('data-ink="point"', 'point', 'Pointer', 'Pointer: tap, and move the page (Esc)')}
@@ -171,11 +176,9 @@
     const scrim = h('div', 'ap-ui'); scrim.id = 'apScrim'; body.appendChild(scrim);
     const setDlg = h('div', 'ap-ui'); setDlg.id = 'apSet'; body.appendChild(setDlg);
 
-    // the PDF view: the sheet PDF's pages (pdf.js), with their own ink
-    const pdfEl = h('div', ''); pdfEl.id = 'appdf'; body.insertBefore(pdfEl, sheetEl.nextSibling);
-    const pdfCam = h('div', 'apcam'); pdfEl.appendChild(pdfCam);
     // the student sheet: its pages go into one column that the camera moves
     const sheetCam = h('div', 'apcam'); sheetEl.appendChild(sheetCam);
+    const pdfNote = h('div', 'ap-ui', 'This lesson\'s sheet is a PDF only: you can write on it, but the magic pens are off.'); pdfNote.id = 'apPdfNote'; body.appendChild(pdfNote);
 
     /* ================================================================ state */
     const KEY = 'deck:' + LID;
@@ -307,7 +310,7 @@
     let schedT = 0;
     const schedule = (anim = true) => { if (schedT) return; schedT = requestAnimationFrame(() => { schedT = 0; layout(anim); }); };
 
-    /* ================================================================ sheet + PDF camera */
+    /* ================================================================ the sheet camera */
     function makeCam(box, content, kind) {
       const C = { T: { s: 1, x: 0, y: 0 }, free: false, box, content, kind };
       const liveT = () => { const m = getComputedStyle(content).transform, v = m && m !== 'none' ? m.match(/matrix\(([^)]+)\)/) : null; if (!v) return Object.assign({}, C.T); const a = v[1].split(',').map(Number); return { s: a[0], x: a[4], y: a[5] }; };
@@ -315,7 +318,7 @@
       const origin = () => { const r = box.getBoundingClientRect(); return { x: r.left, y: r.top }; };
       // the focused problem in content coordinates
       C.target = () => {
-        const f = kind === 'pdf' ? $('.apfocus', content) : $('.sfocus', content);
+        const f = $('.sfocus', content);
         const cr = content.getBoundingClientRect(), s = cr.width / 794 || C.T.s || 1;
         if (f && f.getBoundingClientRect().width) { const b = f.getBoundingClientRect(); return { x: (b.left - cr.left) / s - 8, y: (b.top - cr.top) / s - 8, w: b.width / s + 16, h: b.height / s + 16 }; }
         const pg = $('.spage', content); if (pg) { const b = pg.getBoundingClientRect(); return { x: 0, y: (b.top - cr.top) / s, w: 794, h: b.height / s }; }
@@ -395,8 +398,9 @@
     }
     function pageRect(C, r) { const ps = C.pages(); const p = ps.find(x => x.offsetTop <= r.y + r.h / 2 && x.offsetTop + x.offsetHeight >= r.y + r.h / 2) || ps[0]; return p ? { x: 0, y: p.offsetTop, w: 794, h: p.offsetHeight } : r; }
     function setFree(C, on) { if (C.free !== on) { C.free = on; body.classList.toggle('ap-free', on); camHTML(); } }
-    const sheetC = makeCam(sheetEl, sheetCam, 'sheet'), pdfC = makeCam(pdfEl, pdfCam, 'pdf');
-    const camFor = v => v === 'pdf' ? pdfC : sheetC;
+    // one camera: the Sheet view (Slides | Sheet; the old PDF view is part of it, Tim 28 Nov)
+    const sheetC = makeCam(sheetEl, sheetCam, 'sheet');
+    const camFor = () => sheetC;
     // the sheet's pages (made by player.js in #sheet) move into the camera column
     function adoptPages() {
       if (sheetCam.parentNode !== sheetEl) sheetEl.appendChild(sheetCam);
@@ -413,143 +417,30 @@
     adoptPages();
     function onSheetFocus() {
       if (view === 'slides') return;
-      mirrorPdfFocus();
       const C = camFor(view); setFree(C, false);
       requestAnimationFrame(() => C.fit(true));
       setTimeout(() => { camHTML(); renderBits(); }, 30);
     }
 
-    /* ---------------- the PDF: pages as pictures (pdf.js), each with its own ink */
-    let pdfLoaded = false, pdfPages = [], pdfInk = (() => { try { return JSON.parse(localStorage.getItem('lesson:' + LID + ':pdfink') || '{}'); } catch (e) { return {}; } })(), pdfLast = 0;
-    const pdfStore = () => { try { localStorage.setItem('lesson:' + LID + ':pdfink', JSON.stringify(pdfInk)); } catch (e) { } };
-    const pdfRedraw = i => { const pg = pdfPages[i]; if (!pg) return; P.inkApi.size(pg.cv); P.inkApi.paint(pg.cv, pdfInk[i]); };
-    async function loadPdf() {
-      if (pdfLoaded) return; pdfLoaded = true;
-      const src = /\.pdf$/i.test(L.sheet || '') ? L.sheet : null;
-      if (!src || !window.pdfjsLib) { pdfCam.innerHTML = `<div class="sheetmsg">This lesson has no sheet PDF.${L.sheet ? ` <a href="${esc(L.sheet)}" target="_blank">Open the sheet</a>` : ''}</div>`; return; }
-      pdfCam.innerHTML = '<div class="sheetmsg">Loading the PDF…</div>';
-      try {
-        pdfjsLib.GlobalWorkerOptions.workerSrc = DIR + 'vendor/pdf.worker.min.js';
-        const pdf = await pdfjsLib.getDocument(src).promise;
-        pdfCam.innerHTML = '';
-        const ro = window.ResizeObserver ? new ResizeObserver(es => es.forEach(en => { const i = pdfPages.findIndex(p => p && p.cv === en.target); if (i >= 0) pdfRedraw(i); })) : null;
-        // every page first (its real size, white), so the problem in focus has its place at once and nothing jumps;
-        // then the pictures are drawn into them one by one
-        const pages = [];
-        for (let n = 1; n <= pdf.numPages; n++) {
-          const page = await pdf.getPage(n);
-          const vp = page.getViewport({ scale: 1240 / page.getViewport({ scale: 1 }).width });
-          const el = h('div', 'spage appage', `<span class="plabel">Page ${n} of ${pdf.numPages}</span>`);
-          const base = document.createElement('canvas'); base.width = vp.width; base.height = vp.height;
-          const cv = document.createElement('canvas'); cv.className = 'sink' + (P.tool() !== 'point' ? ' active' : ''); cv.width = vp.width; cv.height = vp.height; cv.dataset.pdf = n - 1;
-          el.appendChild(base); el.appendChild(cv); pdfCam.appendChild(el);
-          const i = n - 1; pdfPages[i] = { el, cv }; cv._lw = vp.width; cv._lh = vp.height;
-          P.inkApi.bind(cv, () => pdfInk[i] || [], l => { pdfInk[i] = l; }, () => pdfRedraw(i), 1240 / 1600 * 1.1, pdfStore);
-          cv.addEventListener('pointerdown', () => { pdfLast = i; });
-          if (ro) ro.observe(cv);
-          pages.push([page, base, vp, i]);
-        }
-        mirrorPdfFocus(); if (view === 'pdf' && !pdfC.free) { pdfC.fit(false); camHTML(); }
-        const qp = (N.sheetQ() || {}).p;
-        pages.sort((a, b) => (b[3] === qp) - (a[3] === qp));          // the page in focus is drawn first
-        for (const [page, base, vp, i] of pages) { await page.render({ canvasContext: base.getContext('2d'), viewport: vp }).promise; pdfRedraw(i); }
-      } catch (e) { pdfCam.innerHTML = `<div class="sheetmsg">The PDF could not be shown here (${esc(e.message)}). <a href="${esc(src)}" target="_blank">Open it</a></div>`; }
-    }
-    /* the PDF's 🪄 magic colour and ✨ magic answer: magic.js acts on the sheet page under the PDF page (the same place,
-       kept hidden), and its marks are mirrored here onto the PDF page (one SVG over the picture, under the ink) */
-    const SVGNS = 'http://www.w3.org/2000/svg';
-    const sheetFrame = i => { const sp = P.sheetPages()[i]; const fr = sp && sp.el && sp.el.querySelector('iframe.hframe'); return fr && fr.contentDocument && fr.contentDocument.body ? { sp: sp.el, fr, d: fr.contentDocument } : null; };
-    let mgQ = 0;
-    const mgSoon = () => { cancelAnimationFrame(mgQ); mgQ = requestAnimationFrame(() => pdfPages.forEach((p, i) => mirrorMagic(i))); };
-    function mirrorMagic(i) {
-      const pg = pdfPages[i], S0 = sheetFrame(i); if (!pg) return;
-      let lay = pg.el.querySelector(':scope > .apmg');
-      if (!S0) { if (lay) lay.remove(); return; }
-      const { sp, fr, d } = S0;
-      if (!fr._apmg && window.MutationObserver) { fr._apmg = new MutationObserver(mgSoon); fr._apmg.observe(d.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['data-mg-c', 'data-mg-on', 'class'] }); }
-      const marks = [...d.querySelectorAll('[data-mg-c], [data-mg="cell"], [data-mg="txt"], .mg-a, .mg-circ')];
-      if (!marks.length) { if (lay) lay.remove(); return; }
-      const s = sp.getBoundingClientRect(), r = fr.getBoundingClientRect(); if (!s.width || !r.width) return;
-      const k = r.width / fr.offsetWidth, ox = r.left - s.left, oy = r.top - s.top;
-      if (!lay) { lay = h('div', 'apmg'); pg.el.insertBefore(lay, pg.cv); }
-      const svg = document.createElementNS(SVGNS, 'svg'); svg.setAttribute('viewBox', `0 0 ${s.width} ${s.height}`); svg.setAttribute('preserveAspectRatio', 'none');
-      const add = (tag, at) => { const e = document.createElementNS(SVGNS, tag); Object.keys(at).forEach(a => e.setAttribute(a, at[a])); svg.appendChild(e); return e; };
-      const box = el => { const b = el.getBoundingClientRect(); return { x: ox + b.left * k, y: oy + b.top * k, w: b.width * k, h: b.height * k }; };
-      marks.forEach(el => {
-        const cs = d.defaultView.getComputedStyle(el);
-        if (el.namespaceURI === SVGNS) {          // a coloured part, a coloured cell, an answer in a picture: the same shape, in the same place
-          const M = el.getScreenCTM(); if (!M) return;
-          const c = el.cloneNode(true); c.removeAttribute('transform'); c.removeAttribute('class'); c.removeAttribute('style');
-          c.setAttribute('transform', `translate(${ox} ${oy}) scale(${k}) matrix(${M.a} ${M.b} ${M.c} ${M.d} ${M.e} ${M.f})`);
-          if (el.dataset.mg === 'txt') { c.setAttribute('fill', cs.fill); }
-          else { c.setAttribute('fill', el.getAttribute('data-mg-c') || cs.fill); c.setAttribute('fill-opacity', '1'); c.setAttribute('stroke', cs.stroke || 'none'); c.setAttribute('stroke-width', cs.strokeWidth || '0'); }
-          svg.appendChild(c); return;
-        }
-        if (el.classList.contains('mg-a')) {      // an answer written in a box
-          const b = box(el); if (!b.w) return;
-          if (el.classList.contains('blank')) add('rect', { x: b.x, y: b.y, width: b.w, height: b.h, rx: 4 * k, fill: 'rgba(255,255,255,.85)' });
-          const t = add('text', { x: b.x + b.w / 2, y: b.y + b.h / 2, 'text-anchor': 'middle', 'dominant-baseline': 'central', 'font-family': 'Andika, sans-serif', 'font-weight': 700, 'font-size': parseFloat(cs.fontSize) * k, fill: cs.color });
-          t.textContent = el.textContent; return;
-        }
-        if (el.classList.contains('mg-circ')) {   // a ring round the right choice (its ::after: 12 / 10 px outside)
-          const b = box(el), x = b.x - 12 * k, y = b.y - 10 * k, w = b.w + 24 * k, hh = b.h + 20 * k;
-          add('rect', { x, y, width: w, height: hh, rx: w / 2, ry: hh / 2, fill: 'none', stroke: '#6A1B9A', 'stroke-width': 4 * k });
-        }
-      });
-      lay.replaceChildren(svg);
-    }
-    // 💬 by each problem on the PDF page (as on the sheet): the same note, about that problem
-    function pdfFbMarks() {
-      const seen = new Set();
-      (P.sheetMap || []).forEach(m => {
-        const pg = pdfPages[m.p], id = m.p + '|' + m.q; if (!pg || seen.has(id)) return; seen.add(id);
-        let b = [...pg.el.querySelectorAll(':scope > .sqfb')].find(x => x.dataset.id === id);
-        if (!b) {
-          b = h('button', 'sqfb', '💬'); b.type = 'button'; b.dataset.id = id; b.dataset.q = m.q;
-          const sb = $$('#sheet .sqfb').find(x => x.dataset.id === id); b.title = sb ? sb.title : 'Feedback on this problem';
-          ['pointerdown', 'pointerup'].forEach(t => b.addEventListener(t, e => e.stopPropagation()));
-          b.addEventListener('click', e => { e.stopPropagation(); const sb2 = $$('#sheet .sqfb').find(x => x.dataset.id === id); if (sb2) sb2.click(); else P.feedback({ type: 'problem' }); });
-          pg.el.appendChild(b);
-        }
-        b.style.top = (m.b * 100) + '%'; b.style.left = (m.r * 100) + '%';
-      });
-    }
-    // the sheet problem in focus, on the PDF page (the same map: L.sheetMap)
-    function mirrorPdfFocus() {
-      try { pdfFbMarks(); mgSoon(); } catch (e) { }
-      const q = N.sheetQ(); $$('.apfocus', pdfCam).forEach(x => x.remove());
-      if (!q || !pdfPages[q.p]) return;
-      const f = h('div', 'apfocus'), pad = 7;
-      Object.assign(f.style, { top: `calc(${(q.t * 100).toFixed(3)}% - ${pad}px)`, height: `calc(${((q.b - q.t) * 100).toFixed(3)}% + ${2 * pad}px)`, left: `calc(${(q.l * 100).toFixed(3)}% - ${pad}px)`, width: `calc(${((q.r - q.l) * 100).toFixed(3)}% + ${2 * pad}px)` });
-      pdfPages[q.p].el.appendChild(f);
-    }
-    // a tap on a PDF page (pointer on): focus the problem there
-    pdfEl.addEventListener('click', e => {
-      if (P.tool() !== 'point' || (MG && MG.mode())) return;
-      const pi = pdfPages.findIndex(p => { const r = p.el.getBoundingClientRect(); return e.clientY >= r.top && e.clientY <= r.bottom; }); if (pi < 0) return;
-      const r = pdfPages[pi].el.getBoundingClientRect(), y = (e.clientY - r.top) / r.height, x = (e.clientX - r.left) / r.width;
-      const on = (P.sheetMap || []).filter(m => m.p === pi); if (!on.length) return;
-      const m = on.find(m => y >= m.t && y <= m.b && x >= m.l && x <= m.r) || on.reduce((a, m) => Math.min(Math.abs(m.t - y), Math.abs(m.b - y)) < Math.min(Math.abs(a.t - y), Math.abs(a.b - y)) ? m : a);
-      sheetGo(m);
-    });
     function sheetGo(m) {
       if (!m) return;
       const q = N.sheetQ();
       if (q === m) { onSheetFocus(); return; }
       P.focusSheet(m);
-      if (view === 'pdf') onSheetFocus();
     }
 
-    /* ================================================================ views: Slides · Sheet · PDF */
+    /* ================================================================ views: Slides · Sheet */
+    // two views (Tim, 28 Nov: "we don't need sheet and pdf view"): an old "pdf" (saved, or asked for) is the Sheet
+    const viewOf = v => v === 'pdf' || v === 'sheet' ? 'sheet' : 'slides';
     function setView(v, o = {}) {
-      if (v === 'pdf' && !hasPdf) { toast('This lesson has no sheet PDF.'); return; }
+      v = viewOf(v);
       if (v === view && !o.force) return;
       const from = view;
       body.classList.add('ap-fade');
       setTimeout(() => {
         const cp = P.currentProblem();
         view = v;
-        body.classList.toggle('ap-v-pdf', v === 'pdf'); body.classList.toggle('ap-v-sheet', v === 'sheet'); body.classList.toggle('ap-v-slides', v === 'slides');
+        body.classList.toggle('ap-v-sheet', v === 'sheet'); body.classList.toggle('ap-v-slides', v === 'slides');
         released = false;
         if (v === 'slides') {
           if (N.mode() === 'sheet') {
@@ -558,11 +449,10 @@
           }
         } else {
           const m = (from === 'slides' ? sheetEntry(cp) : N.sheetQ()) || (P.sheetMap || [])[0] || null;
-          if (v === 'pdf') loadPdf();
           const C = camFor(v); setFree(C, false);
           // the same problem in focus on the sheet (nav.sheet waits for the pages and draws its frame)
           if (m) N.sheet(m); else if (N.mode() !== 'sheet') P.setMode('sheet');
-          waitSheet(() => { mirrorPdfFocus(); C.fit(false); camHTML(); });
+          waitSheet(() => { C.fit(false); camHTML(); });
         }
         renderBits(); layout(false);
         setTimeout(() => { if (v !== 'slides') camFor(v).fit(false); body.classList.remove('ap-fade'); }, 60);
@@ -580,8 +470,8 @@
     // the player switched views itself (the S key)
     new MutationObserver(() => {
       const sm = body.classList.contains('sheetmode');
-      if (sm && view === 'slides') { view = 'sheet'; body.classList.add('ap-v-sheet'); body.classList.remove('ap-v-slides', 'ap-v-pdf'); renderBits(); layout(false); waitSheet(() => { sheetC.fit(false); }); }
-      else if (!sm && view !== 'slides') { view = 'slides'; body.classList.add('ap-v-slides'); body.classList.remove('ap-v-sheet', 'ap-v-pdf'); renderBits(); layout(false); }
+      if (sm && view === 'slides') { view = 'sheet'; body.classList.add('ap-v-sheet'); body.classList.remove('ap-v-slides'); renderBits(); layout(false); waitSheet(() => { sheetC.fit(false); }); }
+      else if (!sm && view !== 'slides') { view = 'slides'; body.classList.add('ap-v-slides'); body.classList.remove('ap-v-sheet'); renderBits(); layout(false); }
       syncInk();
     }).observe(body, { attributes: true, attributeFilter: ['class'] });
 
@@ -785,7 +675,7 @@
     /* ---------------- Contents: every part and problem; a tap goes there in the current view */
     function renderContents() {
       const p = pane('contents', false), doc = p && $('.doc', p); if (!doc) return;
-      const v = { slides: 'the slides', sheet: 'the student sheet', pdf: 'the PDF' }[view];
+      const v = view === 'slides' ? 'the slides' : 'the sheet';
       const cp = P.currentProblem(), q = N.sheetQ(), cur = N.cur();
       let html = `<p class="ct-hint">Tap a problem to go to it on ${v}.</p>`;
       (NAV.toc || []).forEach((pt, pi) => {
@@ -881,9 +771,9 @@
         const ps = P.probs(), k = P.pick(), el = P.popOpen() ? $('#ydpop') : !released && ps.length > 1 && k >= 0 ? ps[k] : stage;
         const r = el.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height };
       }
-      const f = view === 'pdf' ? $('.apfocus', pdfCam) : $('.sfocus', sheetCam);
+      const f = $('.sfocus', sheetCam);
       if (f && f.getBoundingClientRect().width) { const r = f.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; }
-      const C = camFor(view), t = C.target(), o = (view === 'pdf' ? pdfEl : sheetEl).getBoundingClientRect(), cr = C.content.getBoundingClientRect(), z = cr.width / 794 || 1;
+      const C = camFor(view), t = C.target(), o = sheetEl.getBoundingClientRect(), cr = C.content.getBoundingClientRect(), z = cr.width / 794 || 1;
       return t ? { x: cr.left + t.x * z, y: cr.top + t.y * z, w: t.w * z, h: t.h * z } : { x: o.left, y: o.top, w: o.width, h: o.height };
     }
     A.problemRect = problemScreenRect;
@@ -1248,7 +1138,7 @@
           (isTool(S.active) && W[kOf(S.active)] && !isOut(W[kOf(S.active)]) ? row('pop', 'float', `Float “${esc(meta(S.active).name)}”`) : '') +
           (Object.keys(W).length ? row('closetools', 'x', 'Close all tools') : '') +
           `<h6>Whole lesson</h6>` + row('print', 'print', 'Print checklist', 'Shift P') + row('whole', 'book', 'Whole guide') +
-          (L.sheet ? row('pdf', 'pdf', 'The sheet PDF<small>opens a new tab</small>') : '') + row('fs', 'fs', 'Full screen', 'F') +
+          (pdfUrl ? row('pdf', 'pdf', 'Open the PDF<small>the student sheet PDF, in a new tab</small>') : '') + row('fs', 'fs', 'Full screen', 'F') +
           row('home', 'path', esc(back)) + `</div>` +
           `<div class="lm-f"><button class="ap-btn" data-cmd="settings">${ic('gear')}<span>Settings</span></button><button class="ap-btn" data-cmd="feedback">${ic('chat')}<span>Feedback</span></button></div>`;
       }
@@ -1273,7 +1163,7 @@
       if (c === 'answer') { if (view === 'slides') $('#ansBtn').click(); else toast('The answer button is for the slides.'); renderPos(); }
       if (c === 'extra') { P.extraPractice(); setTimeout(renderBits, 60); }
       if (c === 'big') { if (view !== 'slides') setView('slides'); setTimeout(() => $('#pkBig').click(), 150); }
-      if (c === 'pdf') { if (L.sheet) window.open(L.sheet, '_blank', 'noopener'); }
+      if (c === 'pdf') { if (pdfUrl) window.open(pdfUrl, '_blank', 'noopener'); }
       if (c === 'fs') $('#fs').click();
       if (c === 'home') location.href = new URL('../../index.html', location.href).href;
       if (c === 'settings') settings(true);
@@ -1347,10 +1237,15 @@
       const cp = P.currentProblem(), lab = curLabel();
       let sub = '';
       if (view === 'slides') sub = `Slide ${N.cur() + 1} of ${P.slides.length}`;
-      else { const q = N.sheetQ(); const n = view === 'pdf' ? pdfPages.length : P.sheetPages().length; sub = q ? `Page ${q.p + 1}${n ? ' of ' + n : ''}` : 'Student sheet'; }
+      else { const q = N.sheetQ(); const n = P.sheetPages().length; sub = q ? `Page ${q.p + 1}${n ? ' of ' + n : ''}` : 'Sheet'; }
       $('#apPos').innerHTML = `<span>${esc(lab)}</span><small>${esc(sub)}</small>`;
       $('#apPos').title = cp && cp.text ? cp.text : lab;
-      $$('#apViews button').forEach(b => { b.classList.toggle('on', b.dataset.v === view); if (b.dataset.v === 'pdf') b.disabled = !hasPdf; if (b.dataset.v === 'sheet') b.disabled = !hasHtmlSheet && !L.sheet; });
+      $$('#apViews button').forEach(b => { b.classList.toggle('on', b.dataset.v === view); if (b.dataset.v === 'sheet') b.disabled = !hasHtmlSheet && !L.sheet; });
+      // a lesson with only a sheet PDF: its pages are pictures, so the magic pens are off on the Sheet (a note says so)
+      const noMagic = pdfOnly && view === 'sheet';
+      $$('#apTeach .ap-mgc, #apTeach .ap-mga').forEach(b => { b.disabled = noMagic; b.dataset.t0 = b.dataset.t0 || b.title; b.title = noMagic ? 'Magic pens are off: this lesson\'s sheet is a PDF only' : b.dataset.t0; });
+      if (noMagic && MG && MG.mode()) { MG.off(); syncInk(); }
+      pdfNote.classList.toggle('on', noMagic);
       const ans = $('#stage section.on .answer');
       $('#apHdrAns').hidden = view !== 'slides' || !ans;
       if (ans) $('#apHdrAns').innerHTML = ic(ans.hidden ? 'eye' : 'hide') + `<span class="bl">${ans.hidden ? 'Answer' : 'Hide'}</span>`;
@@ -1368,18 +1263,14 @@
     });
     const curInk = () => (MG && MG.mode()) || P.tool();
     $('#apUndo').onclick = () => {
-      if (view === 'pdf' && !(MG && MG.mode())) { (pdfInk[pdfLast] || []).pop(); pdfRedraw(pdfLast); pdfStore(); return; }
       $('#undo').click();
     };
     function clearHere() {
-      if (view === 'pdf') { const i = pdfC.pageAt().pg; if (!confirm('Clear all marks on PDF page ' + (i + 1) + '?')) return; pdfInk[i] = []; pdfRedraw(i); pdfStore();
-        const S0 = sheetFrame(i); if (S0 && MG && MG.clearRoot) MG.clearRoot(S0.d.body); mirrorMagic(i); return; }
       $('#clear').click();
     }
     function syncInk() {
       const m = curInk();
       $$('#apTeach [data-ink]').forEach(b => b.classList.toggle('on', b.dataset.ink === m));
-      $$('#appdf canvas.sink').forEach(c => c.classList.toggle('active', P.tool() !== 'point'));
       penPopRender();
     }
     function penPopRender() {
@@ -1426,7 +1317,7 @@
           <div class="cols"><div>
             <div class="sec"><h4>Screen</h4><div class="ap-seg full" role="group" aria-label="Theme"><button data-th="auto">${ic('auto')}<span>Auto</span></button><button data-th="light">${ic('sun')}<span>Light</span></button><button data-th="dark">${ic('moon')}<span>Dark</span></button></div>
               ${sw('dim', dimSlides, 'Dim the slides in dark mode', 'Off: slides, sheet and PDF stay white, easiest to read from the back.')}</div>
-            <div class="sec"><h4>Student sheet and PDF</h4>${sw('whole', !!LS.get('wholePage', false), 'Show the whole page', 'Off: zoom in on the problem in focus (drag to see the rest).')}</div>
+            <div class="sec"><h4>Sheet</h4>${sw('whole', !!LS.get('wholePage', false), 'Show the whole page', 'Off: zoom in on the problem in focus (drag to see the rest).')}</div>
           </div><div>
             <div class="sec"><h4>Pen on the board</h4><div class="ap-seg full" role="group" aria-label="Pen size">${['Thin', 'Medium', 'Thick'].map((n, i) => `<button data-psz="${i}" class="${P.size() === i ? 'on' : ''}"><i class="dot" style="width:${[6, 11, 17][i]}px;height:${[6, 11, 17][i]}px"></i><span>${n}</span></button>`).join('')}</div>
               <p class="hint">Palm and sleeve touches are ignored; a stylus beats a finger; two fingers move the page. <kbd>[</kbd> <kbd>]</kbd> change the size.</p></div>
@@ -1545,7 +1436,7 @@
       tools: Object.values(W).map(w => ({ id: w.id, k: w.k, where: w.where, tucked: !!w.tucked, upd: !!w.upd })), released, pick: P.pick(), slide: N.cur(),
       free: view !== 'slides' ? camFor(view).free : false, sheetQ: N.sheetQ() ? N.sheetQ().q : null, penOff, slideT: Object.assign({}, slideT) });
     A.view = () => view; A.setView = setView; A.free = () => (view !== 'slides' ? camFor(view).free : false); A.cam = () => camFor(view); A.releaseSlide = releaseSlide;
-    A.freeRect = () => freeRect(16 / 9); A.W = W; A.S = S; A.settings = settings; A.showTools = showTools; A.pdfPages = () => pdfPages;
+    A.freeRect = () => freeRect(16 / 9); A.W = W; A.S = S; A.settings = settings; A.showTools = showTools;
     // panels already open (none, normally): adopt them
     $$('body > .panel').forEach(adopt);
     // restore this lesson's tools (with their numbers and places)
@@ -1563,8 +1454,8 @@
     }
     render();
     syncInk();
-    // start in the player's view (it remembers slides or sheet); the PDF view is remembered here
-    if (N.mode() === 'sheet') setView(saved && saved.view === 'pdf' && hasPdf ? 'pdf' : 'sheet', { force: true });
+    // start in the player's view (it remembers slides or sheet; an old saved "pdf" view is the Sheet)
+    if (N.mode() === 'sheet') setView('sheet', { force: true });
     else body.classList.add('ap-v-slides');
     layout(false);
     renderBits();

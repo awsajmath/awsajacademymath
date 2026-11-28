@@ -178,7 +178,7 @@
       `<button data-l="table" class="${twLayout === 'table' ? 'on' : ''}"><b>☰ Table</b><small>a row per problem · landscape</small></button></div>`;
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
     h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>Open in new tab ↗<small>${n ? n + ' part' + (n > 1 ? 's' : '') + ' in one document: print or save as PDF there' : 'Tick at least one part'}</small></button>`;
-    h += `<div class="pp-more">Just the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
+    h += `<div class="pp-more">Open the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
     if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">✏️</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
     printBox.innerHTML = h + '</div>';
   }

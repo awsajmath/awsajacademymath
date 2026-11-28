@@ -72,21 +72,17 @@ html.aplus #apHole{position:absolute;z-index:3;pointer-events:none;border-radius
 html.aplus #apHole.on{opacity:1}
 html.aplus body.popopen #apHole{display:none}
 /* the student sheet and the PDF: one page column moved by the camera (no scroll bars) */
-html.aplus #sheet,html.aplus #appdf{position:fixed!important;left:0!important;right:0!important;top:var(--ap-hdr)!important;bottom:var(--ap-bar)!important;overflow:hidden!important;padding:0!important;background:var(--c-stage)!important;touch-action:none}
-html.aplus #appdf{display:none;z-index:1}
-html.aplus body.ap-v-pdf #appdf{display:block}
-html.aplus body.ap-v-pdf #sheet{visibility:hidden!important;pointer-events:none}
+html.aplus #sheet{position:fixed!important;left:0!important;right:0!important;top:var(--ap-hdr)!important;bottom:var(--ap-bar)!important;overflow:hidden!important;padding:0!important;background:var(--c-stage)!important;touch-action:none}
 html.aplus .apcam{position:absolute;left:0;top:0;width:794px;transform-origin:0 0;will-change:transform}
 html.aplus .apcam.ap-anim{transition:transform .22s var(--ease)}
 html.aplus .apcam .spage{width:794px!important;margin:0 0 28px!important}
 html.aplus .apcam .spage .plabel{color:var(--c-mute);right:0}
-html.aplus #sheet .sheetmsg,html.aplus #appdf .sheetmsg{color:var(--c-ink);padding:40px;font:18px Lexend,sans-serif}
-html.aplus .apfocus{position:absolute;border:3px solid #FFC400;border-radius:10px;pointer-events:none;box-sizing:border-box;z-index:2}
-html.aplus body.ap-free .sfocus,html.aplus body.ap-free .apfocus{opacity:.55}
-html.aplus body.ap-panning #sheet,html.aplus body.ap-panning #appdf{cursor:grabbing}
-html.aplus body:not(.inking):not(.mg-on) #sheet,html.aplus body:not(.inking):not(.mg-on) #appdf{cursor:grab}
-html.aplus body.ap-fade #wrap,html.aplus body.ap-fade #sheet,html.aplus body.ap-fade #appdf{opacity:0}
-html.aplus #wrap,html.aplus #sheet,html.aplus #appdf{transition:opacity .2s var(--ease)}
+html.aplus #sheet .sheetmsg{color:var(--c-ink);padding:40px;font:18px Lexend,sans-serif}
+html.aplus body.ap-free .sfocus{opacity:.55}
+html.aplus body.ap-panning #sheet{cursor:grabbing}
+html.aplus body:not(.inking):not(.mg-on) #sheet{cursor:grab}
+html.aplus body.ap-fade #wrap,html.aplus body.ap-fade #sheet{opacity:0}
+html.aplus #wrap,html.aplus #sheet{transition:opacity .2s var(--ease)}
 
 /* ---------- camera column (sheet, PDF, and a slide with several boxes) */
 html.aplus #apCam{position:fixed;left:0;top:var(--ap-hdr);bottom:var(--ap-bar);width:80px;z-index:24;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
@@ -407,12 +403,10 @@ html.aplus #apBody.two.stack::after{top:calc(50% - 1px);bottom:auto;left:12px;ri
 html.aplus .ap-tab.second{background:var(--c-panel2);color:var(--c-ink);box-shadow:inset 0 -4px 0 var(--c-acc)}
 html.aplus #apTwo.on{background:var(--c-acc-soft);box-shadow:inset 0 0 0 2px var(--c-acc)}
 html.aplus #apdeck.collapsed #apTwo,html.aplus #apTwo[hidden]{display:none}
-/* the PDF view: the magic pens' marks (mirrored from the sheet page) and 💬 by each problem */
-html.aplus .appage .apmg{position:absolute;inset:0;pointer-events:none;z-index:3}
-html.aplus .appage .apmg svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible}
-html.aplus .appage .sqfb{position:absolute;z-index:6;transform:translate(-100%,-100%);margin:-4px 0 0 -4px;font-size:12px;line-height:1;padding:2px 3px;border:1px solid #9aaabd;border-radius:6px;background:rgba(255,255,255,.92);cursor:pointer;opacity:.55}
-html.aplus .appage .sqfb:hover{opacity:1;border-color:#1F5FA8}
-html.aplus body.inking .appage .sqfb{pointer-events:none;opacity:.2}
+/* a lesson with only a sheet PDF: a small note on the Sheet view (the magic pens are off there); classic's own note hides */
+html.aplus #apPdfNote{display:none;position:fixed;left:96px;top:calc(var(--ap-hdr) + 8px);z-index:30;max-width:min(560px,calc(100vw - 112px));padding:6px 12px;border-radius:8px;background:var(--c-panel);color:var(--c-ink);border:1px solid var(--c-line);font:13px Lexend,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+html.aplus body.ap-v-sheet #apPdfNote.on{display:block}
+html.aplus #sheet .sheetnote{display:none}
 
 /* laptop widths */
 @media (max-width:1500px){
@@ -510,7 +504,7 @@ html.aplus .ap-btn.quiet:hover{background:var(--c-hover)}
   html.aplus .ap-vb{min-width:54px;padding:4px 3px 3px}
   html.aplus .ap-cl .ap-seg button{min-width:54px;padding:0 6px}
 }
-@media print{html.aplus #aphdr,html.aplus #apbar,html.aplus #apdeck,html.aplus #apStage,html.aplus #apCam,html.aplus .ap-pop,html.aplus #appdf{display:none!important}
+@media print{html.aplus #aphdr,html.aplus #apbar,html.aplus #apdeck,html.aplus #apStage,html.aplus #apCam,html.aplus .ap-pop,html.aplus #apPdfNote{display:none!important}
   html.aplus #sheet{position:static!important;overflow:visible!important}html.aplus .apcam{transform:none!important;position:static!important}}
 
 /* Teach | Additional supports (Tim, 28 Nov): the guide card is Teach; the deck's "Additional supports" tab shows the

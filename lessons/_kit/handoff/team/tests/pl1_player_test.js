@@ -1,4 +1,4 @@
-/* pl1 player checks (PLAYER.md 2-5, 13-14): node pl1_player_test.js [port]  (serve the repo root: python3 -m http.server PORT)
+/* pl1 player checks (PLAYER.md 2-5, 13-14; the classic Slides | Sheet switch): node pl1_player_test.js [port]  (serve the repo root: python3 -m http.server PORT)
    Screenshots go to lessons/_kit/handoff/team/qa/pl1/. Exit code 1 on any failure. */
 const { chromium } = require('playwright');
 const path = require('path');
@@ -73,6 +73,61 @@ const PAN = process.env.APLUS === '1' ? '.panel' : 'body > .panel'; const ok = (
   const d = await p.evaluate(() => [...document.querySelectorAll((document.documentElement.classList.contains('aplus') ? '.panel' : 'body > .panel'))].map(P => { const x = P.querySelector('.ph .x').getBoundingClientRect(), t = document.elementFromPoint(x.left + x.width / 2, x.top + x.height / 2); return { id: P.id, hit: !!t && !!t.closest('.x'), top: x.top }; }));
   d.forEach(x => ok(x.hit, 'docked close button hidden: ' + JSON.stringify(x)));
   await p.screenshot({ path: OUT + 'docked_3tools_1920.png' });
+  // one sheet (Tim, 28 Nov), the classic layout: the switch is 🖥 Slides | 📄 Sheet (no PDF view); the Sheet is the
+  // interactive sheet (sheet.html); ↗ Open the PDF opens sheet.pdf in a new tab; 🖨 Print prints as before; the print
+  // checklist's "Open the PDF" link; an old saved "pdf" view and #view=pdf open the Sheet; a lesson with no sheet.html
+  // shows its PDF on the Sheet (pens write, magic pens off, a note). Screenshot -> qa/one_sheet/.
+  if (process.env.APLUS !== '1') {
+    const SH = path.join(__dirname, '..', 'qa', 'one_sheet') + '/'; require('fs').mkdirSync(SH, { recursive: true });
+    const U = `http://localhost:${PORT}/lessons/g2-hundreds/index.html`;
+    let ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }), q = await ctx.newPage(); const errs = []; q.on('pageerror', e => errs.push(e.message));
+    await q.route(/workers\.dev/, r => r.abort());
+    await q.goto(U + '#slide=1'); await q.waitForTimeout(900);
+    const sw = await q.evaluate(() => [...document.querySelectorAll('#bar .modeseg button')].map(x => x.textContent.trim()).concat(document.documentElement.classList.contains('aplus') ? ['A+'] : []));
+    ok(sw.join('|') === '🖥 Slides|📄 Sheet', `classic: the switch is Slides | Sheet ${JSON.stringify(sw)}`);
+    await q.screenshot({ path: SH + 'classic-1366-slides.png' });
+    await q.click('#modeSheet'); await q.waitForTimeout(2500);
+    const sh = await q.evaluate(() => ({ mode: AwsajPlayer.nav.mode(), html: document.querySelectorAll('#sheet iframe.hframe').length, link: (() => { const a = document.getElementById('pdfLink'); return { href: a.href, t: a.target, txt: a.textContent.trim(), dl: a.hasAttribute('download'), vis: getComputedStyle(document.getElementById('sheetBtns')).display !== 'none' }; })() }));
+    ok(sh.mode === 'sheet' && sh.html > 0, `classic: Sheet = the interactive sheet ${JSON.stringify(sh)}`);
+    ok(/\/sheet\.pdf$/.test(sh.link.href) && sh.link.t === '_blank' && !sh.link.dl && /Open the PDF/.test(sh.link.txt) && sh.link.vis, `classic: ↗ Open the PDF → sheet.pdf in a new tab ${JSON.stringify(sh.link)}`);
+    await q.screenshot({ path: SH + 'classic-1366-sheet.png' });
+    const tabP = ctx.waitForEvent('page', { timeout: 8000 }).catch(() => null);
+    await q.click('#pdfLink'); const tab = await tabP; ok(!!tab, 'classic: Open the PDF opens a new tab'); if (tab) await tab.close();
+    await q.evaluate(() => { window.__printed = 0; window.print = () => { window.__printed++; }; });
+    await q.keyboard.press('Shift+P'); await q.waitForTimeout(400);
+    const pp = await q.evaluate(() => { const m = document.querySelector('#navPrintBox .pp-more'); const a = m && [...m.querySelectorAll('a')].find(x => /sheet\.pdf$/.test(x.href)); return { txt: m && m.textContent, ok: !!a && a.target === '_blank' }; });
+    ok(/^Open the PDF/.test(pp.txt || '') && pp.ok, `classic: 🖨 print checklist → Open the PDF ${JSON.stringify(pp)}`);
+    await q.click('#navPrintBox [data-a=marked]'); await q.waitForTimeout(200);
+    ok(await q.evaluate(() => window.__printed === 1), 'classic: 🖨 the sheet with my writing prints as before');
+    // an old saved "pdf" view
+    const lid = await q.evaluate(() => LESSON.id || location.pathname);
+    await q.evaluate(lid => localStorage.setItem('lesson:' + lid + ':mode', JSON.stringify('pdf')), lid);
+    await q.goto(U); await q.reload(); await q.waitForTimeout(1500);
+    ok(await q.evaluate(() => AwsajPlayer.nav.mode() === 'sheet' && document.getElementById('modeSheet').classList.contains('on')), 'classic: a saved "pdf" view opens the Sheet');
+    await q.evaluate(lid => localStorage.setItem('lesson:' + lid + ':mode', JSON.stringify('slides')), lid);
+    await q.goto(U + '#view=pdf'); await q.reload(); await q.waitForTimeout(1500);
+    ok(await q.evaluate(() => AwsajPlayer.nav.mode() === 'sheet'), 'classic: #view=pdf opens the Sheet');
+    ok(!errs.length, `classic one sheet: page errors ${errs}`);
+    await ctx.close();
+    // a lesson with no sheet.html (served without LESSON.sheetHtml): its PDF on the Sheet
+    ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); q = await ctx.newPage(); const e2 = []; q.on('pageerror', e => e2.push(e.message));
+    await q.route(/workers\.dev/, r => r.abort());
+    await q.route(/g2-hundreds\/index\.html/, async r => { const res = await r.fetch(); r.fulfill({ response: res, body: (await res.text()).replace(/"sheetHtml":\s*"sheet\.html",?\s*/, '') }); });
+    await q.route(/g2-hundreds\/sheet\.html/, r => r.fulfill({ status: 404, body: 'gone' }));
+    await q.goto(U + '#slide=1'); await q.waitForTimeout(900);
+    await q.click('#modeSheet');
+    await q.waitForFunction(() => document.querySelectorAll('#sheet .spage canvas.sink').length > 1, null, { timeout: 15000 }).catch(() => { });
+    const fb = await q.evaluate(() => ({ noHtml: !LESSON.sheetHtml, pages: document.querySelectorAll('#sheet .spage:not(.hpage)').length, html: document.querySelectorAll('#sheet iframe.hframe').length, note: (document.querySelector('#sheet .sheetnote') || {}).textContent || '' }));
+    ok(fb.noHtml && fb.pages >= 2 && !fb.html && /PDF only/.test(fb.note), `classic: fallback: the PDF on the Sheet, with a note ${JSON.stringify(fb)}`);
+    await q.keyboard.press('m'); await q.waitForTimeout(200);
+    ok(await q.evaluate(() => !AwsajMagic.mode()), 'classic: fallback: magic pens off');
+    await q.keyboard.press('p'); const c = await q.evaluate(() => { const r = document.querySelector('#sheet .spage canvas.sink').getBoundingClientRect(); return [r.left + r.width * .4, r.top + Math.min(r.height, innerHeight - r.top - 120) * .5]; });
+    await q.mouse.move(c[0], c[1]); await q.mouse.down(); await q.mouse.move(c[0] + 80, c[1] + 20, { steps: 6 }); await q.mouse.up(); await q.waitForTimeout(200);
+    ok(await q.evaluate(() => Object.values(JSON.parse(localStorage.getItem('lesson:' + (LESSON.id || location.pathname) + ':sheet') || '{}')).reduce((a, l) => a + (l || []).length, 0) >= 1), 'classic: fallback: the pen writes on the PDF');
+    await q.screenshot({ path: SH + 'classic-1366-pdf-only-fallback.png' });
+    ok(!e2.length, `classic fallback: page errors ${e2}`);
+    await ctx.close();
+  }
   await b.close();
   console.log(fails ? fails + ' FAIL' : 'all pass'); process.exit(fails ? 1 : 0);
 })();

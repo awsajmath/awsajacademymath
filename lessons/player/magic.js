@@ -70,8 +70,11 @@
     const r = bc.getBoundingClientRect();
     palBox.style.left = Math.max(4, Math.min(window.innerWidth - palBox.offsetWidth - 4, r.left + r.width / 2 - palBox.offsetWidth / 2)) + 'px';
   }
+  // a lesson with only a sheet PDF (no sheet.html): its pages are pictures, so the magic pens are off on the sheet
+  const pdfOnlySheet = () => !!L.sheet && !L.sheetHtml && !/\.html?$/i.test(L.sheet) && pmode() === 'sheet';
   function setMagic(m) {
     if (m === mode) m = null;
+    if (m && pdfOnlySheet()) { toast('Magic pens are off: this lesson\'s sheet is a PDF only.'); m = null; }
     if (m) { try { if (P.tool && P.tool() !== 'point') P.setTool('point'); } catch (e) { } }
     mode = m; sync();
     if (m === 'color') toast('Magic colour: tap part of a picture. Tap it again to clear it.');
@@ -101,19 +104,6 @@
   function locate(x, y) {
     const el = document.elementFromPoint(x, y); if (!el) return null;
     if (el.closest('#bar, #penpal, #mgPal, .ap-ui, #guide, .panel, #ydhead, #fbm, #more, #notes, #toast, #manip')) return null;
-    // the A+ PDF view (a picture of the sheet): the tap goes to the same place on the sheet page under it (kept hidden);
-    // A+ mirrors the marks onto the PDF page
-    const pp = el.closest('#appdf .appage');
-    if (pp) {
-      const sp = document.querySelectorAll('#sheet .spage')[[...document.querySelectorAll('#appdf .appage')].indexOf(pp)];
-      const fr = sp && sp.querySelector('iframe.hframe'); if (!fr || !fr.contentDocument) return null;
-      const a = pp.getBoundingClientRect(), s = sp.getBoundingClientRect(), r = fr.getBoundingClientRect(); if (!a.width || !s.width || !r.width) return null;
-      const X = s.left + (x - a.left) / a.width * s.width, Y = s.top + (y - a.top) / a.height * s.height;
-      const lx = (X - r.left) * fr.offsetWidth / r.width, ly = (Y - r.top) * fr.offsetHeight / r.height;
-      const d = fr.contentDocument, t = d.elementFromPoint(lx, ly); if (!t) return null;
-      addCss(d);
-      return { doc: d, x: lx, y: ly, el: t, kind: 'sheet', page: [...document.querySelectorAll('#sheet .spage')].indexOf(sp), root: d.body };
-    }
     if (pmode() === 'sheet') {
       const pg = el.closest('#sheet .spage'); if (!pg) return null;
       const fr = pg.querySelector('iframe.hframe'); if (!fr || !fr.contentDocument) return null;

@@ -1,16 +1,17 @@
 // A+ "Calm stage with tabs" in the real player (lessons/_kit/handoff/team/APLUS.md). The checks of the approved mockup
 // (handoff/fable/mockups/test_mockups.js runA2 / featuresA2), ported to real lessons.
 //   python3 -m http.server PORT   (at the repo root; pick a free port)   then
-//   node lessons/_kit/handoff/team/tests/aplus_test.js PORT [--quick] [--shots] [--only slug,slug] [--sizes 1920x1080,1366x768] [--themes light,dark]
+//   node lessons/_kit/handoff/team/tests/aplus_test.js PORT [--quick] [--shots] [--one-sheet-only] [--only slug,slug] [--sizes 1920x1080,1366x768] [--themes light,dark]
 // Every lesson, at every size and theme (main flow): A+ is on (setting via localStorage, as ⚙ Settings would set it); the pinned
 // tabs Guide / Support / Contents, the Guide shows this problem's teacher wording; ◀ ▶ through the problems (the slide's boxes
 // focus one by one); ★ best tool opens at its place (tab / band / split / overlay); 🧰 a band tool and a split tool; Tidy;
 // Settings (one two-column sheet, switches, classic with a confirm), the Lesson ▾ menu, every bar button an icon + a word;
-// Sheet and PDF views keep the tabs, the stage tool and the problem in focus; dark mode toggle remembered.
+// Two views, Slides | Sheet (no PDF view; Lesson ▾ → Open the PDF opens sheet.pdf; an old saved "pdf" view lands on the
+// Sheet): the Sheet keeps the tabs, the stage tool and the problem in focus; dark mode toggle remembered.
 // Invariants after EVERY step: the whole problem is on screen and not covered (except an overlay tool, by design), no
 // horizontal page scroll, no console errors, touch targets >= 44 px (tabs >= 56 px), WCAG AA text contrast of the chrome.
 // Features (g2-hundreds and g4 tenths, at 1920x1080 light and 1366x768 dark): focus a box by tapping, pen writes while focused,
-// a drag lets go, ▶ through the Check boxes, Contents in the slides and the PDF, the PDF camera (no jump at the threshold, the
+// a drag lets go, ▶ through the Check boxes, Contents in the slides and the Sheet, the sheet camera (no jump at the threshold, the
 // page follows the finger, tap to focus, + − page ⇟), band across views with ink per view, dock edges by dragging the title bar,
 // the divider, remembered after a reload, split left / right, shadow tab (tap in, tap out to the same place and size), Tidy,
 // overlay tool, at most 5 tool tabs (toast), fold / resize the deck (remembered).
@@ -217,7 +218,8 @@ async function mainFlow(browser, slug, W, H, theme) {
     await V('split');
     if (SHOTS && slug === 'g4-equivalent-fractions-and-decimals-tenths' && theme === 'light') await shot(p, `${W}-${theme}-split`);
     // views: tabs and the stage tool stay; the problem stays whole and in focus
-    for (const v of ['sheet', 'pdf', 'slides']) {
+    ok(await p.evaluate(() => [...document.querySelectorAll('#apViews [data-v]')].map(b => b.dataset.v).join()) === 'slides,sheet', `${label}: two views, Slides | Sheet`);
+    for (const v of ['sheet', 'slides']) {
       const dis = await p.evaluate(v => document.querySelector(`#apViews [data-v=${v}]`).disabled, v);
       if (dis) continue;
       await p.click(`#apViews [data-v=${v}]`); await p.waitForTimeout(v === 'slides' ? 500 : 1400);
@@ -316,7 +318,7 @@ async function features(browser, slug, W, H, theme) {
       let k = 0;
       for (let i = 0; i < 6; i++) { await p.click('#apNext', { timeout: 6000 }); await settle(p); s = await st(p); if (s.slide === chk) { ok(s.pick === k, `${label}: ▶ focuses box ${k + 1} of slide ${chk + 1} (${s.pick})`); k++; await V('box step ' + k); } else if (k) break; }
     }
-    // Contents: a You Do problem on the slides, the same on the PDF
+    // Contents: a You Do problem on the slides, the same on the Sheet
     await p.click(tabSel('contents')); await settle(p);
     const yd = await p.evaluate(() => { const t = AwsajNav.toc.findIndex(x => x.sec === 'You Do'); return t >= 0 && AwsajNav.toc[t].items.length > 2 ? t : -1; });
     if (yd >= 0) {
@@ -326,13 +328,13 @@ async function features(browser, slug, W, H, theme) {
       ok(await p.evaluate(() => (AwsajPlayer.currentProblem() || {}).label) === lab, `${label}: Contents → ${lab}`);
       await V('contents you do');
       if (SHOTS && big) await shot(p, `${tag}-${theme}-contents`);
-      await p.click('#apViews [data-v=pdf]'); await p.waitForTimeout(1600);
+      await p.click('#apViews [data-v=sheet]'); await p.waitForTimeout(1600);
       s = await st(p);
-      ok(s.view === 'pdf' && await p.evaluate(() => (AwsajPlayer.currentProblem() || {}).label) === lab && !s.free, `${label}: PDF keeps ${lab} in focus (${s.sheetQ})`);
-      await V('pdf you do');
-    } else { await p.click('#apViews [data-v=pdf]'); await p.waitForTimeout(1600); }
-    // the PDF camera: under the threshold nothing moves; past it, the page lets go with no jump, then follows the finger
-    const vp = await box(p, '#appdf'), mid = [vp.x + (vp.w - (await st(p)).deckW) * .5, vp.y + vp.h * .5];
+      ok(s.view === 'sheet' && await p.evaluate(() => (AwsajPlayer.currentProblem() || {}).label) === lab && !s.free, `${label}: Sheet keeps ${lab} in focus (${s.sheetQ})`);
+      await V('sheet you do');
+    } else { await p.click('#apViews [data-v=sheet]'); await p.waitForTimeout(1600); }
+    // the sheet camera: under the threshold nothing moves; past it, the page lets go with no jump, then follows the finger
+    const vp = await box(p, '#sheet'), mid = [vp.x + (vp.w - (await st(p)).deckW) * .5, vp.y + vp.h * .5];
     const R = () => p.evaluate(() => { const r = AwsajAplus.problemRect(); return [r.x, r.y]; });
     const r0 = await R();
     await p.mouse.move(mid[0], mid[1]); await p.mouse.down();
@@ -348,15 +350,15 @@ async function features(browser, slug, W, H, theme) {
     for (let i = 1; i <= 6; i++) { await p.mouse.move(mid[0] + 30 - i * 25, mid[1] - i * 20); await p.waitForTimeout(16); }
     await p.mouse.up(); await settle(p);
     await p.click('#apCam [data-cam=out]', { timeout: 6000 }); await settle(p);
-    if (SHOTS && big) await shot(p, `${tag}-${theme}-pdf-free`);
+    if (SHOTS && big) await shot(p, `${tag}-${theme}-sheet-free`);
     // tap a problem on the free page: it is focused
-    const tgt = await p.evaluate(() => { const pg = AwsajAplus.pdfPages(); const m = (AwsajPlayer.sheetMap || []).find(x => x.p === AwsajAplus.cam().pageAt().pg && x !== AwsajPlayer.nav.sheetQ()) || (AwsajPlayer.sheetMap || [])[0]; if (!m || !pg[m.p]) return null;
+    const tgt = await p.evaluate(() => { const pg = AwsajPlayer.sheetPages(); const m = (AwsajPlayer.sheetMap || []).find(x => x.p === AwsajAplus.cam().pageAt().pg && x !== AwsajPlayer.nav.sheetQ()) || (AwsajPlayer.sheetMap || [])[0]; if (!m || !pg[m.p]) return null;
       const r = pg[m.p].el.getBoundingClientRect(); return { q: m.q, x: r.left + r.width * (m.l + m.r) / 2, y: r.top + r.height * (m.t + m.b) / 2 }; });
     if (tgt && tgt.x > vp.x + 90 && tgt.y > vp.y && tgt.y < vp.y + vp.h) {
       await p.mouse.click(tgt.x, tgt.y); await settle(p);
       s = await st(p);
       ok(s.sheetQ === tgt.q && !s.free, `${label}: tap a problem on the free page focuses it (${s.sheetQ} / ${tgt.q})`);
-      await V('pdf tap focus');
+      await V('sheet tap focus');
     }
     // camera buttons
     const sc0 = await p.evaluate(() => AwsajAplus.cam().pageAt().pg);
@@ -371,15 +373,15 @@ async function features(browser, slug, W, H, theme) {
     }
     await p.click('#apCam [data-cam=focus]', { timeout: 6000 }); await settle(p);
     ok(!(await st(p)).free, `${label}: ⊙ focus again`);
-    await V('pdf focus again');
-    if (SHOTS && big) await shot(p, `${tag}-${theme}-pdf-focus`);
-    // pen on the PDF (its own ink), then back to the slides: ink per view
+    await V('sheet focus again');
+    if (SHOTS && big) await shot(p, `${tag}-${theme}-sheet-focus`);
+    // pen on the sheet (its own ink), then back to the slides: ink per view
     await p.click('#apTeach [data-ink=pen]', { timeout: 6000 }); await settle(p);
     const ip = await p.evaluate(() => { const r = AwsajAplus.problemRect(); return [r.x + r.w * .3, r.y + r.h * .5]; });
     await drag(p, ip, [ip[0] + 80, ip[1] + 20]);
     await p.click('#apTeach [data-ink=point]', { timeout: 6000 }); await settle(p);
-    const pdfInk = await p.evaluate(() => Object.values(JSON.parse(localStorage.getItem('lesson:' + (LESSON.id || location.pathname) + ':pdfink') || '{}')).reduce((a, l) => a + l.length, 0));
-    ok(pdfInk >= 1, `${label}: the pen writes on the PDF`);
+    const shInk = await p.evaluate(() => Object.values(JSON.parse(localStorage.getItem('lesson:' + (LESSON.id || location.pathname) + ':sheet') || '{}')).reduce((a, l) => a + (l || []).length, 0));
+    ok(shInk >= 1, `${label}: the pen writes on the sheet`);
     await p.click('#apViews [data-v=slides]', { timeout: 6000 }); await settle(p);
     // a band tool across views
     const nl = await openFromBox(p, 'numberline');
@@ -552,7 +554,7 @@ async function features(browser, slug, W, H, theme) {
       pop out + resize (the number line widens), shadow tab in / out to the same size, any edge, dark mode, the old tools when off;
       opening a tool in a tab never shrinks the lesson
    2. an overlay tool turns (⟳ handle), remembered, double tap straight, gone in a tab
-   3. the PDF: 💬 by each problem (opens the note about it), ✨ magic answer and 🪄 magic colour (mirrored from the sheet), Undo
+   3. the Sheet: 💬 by each problem (opens the note about it), ✨ magic answer and 🪄 magic colour, Undo
    4. two tabs at once: side by side (wide screens) or one above the other (1160), swap, off */
 async function gaps(browser, slug, W, H, theme) {
   const label = `gaps ${slug} ${W}x${H} ${theme}`;
@@ -671,22 +673,22 @@ async function gaps(browser, slug, W, H, theme) {
     ok(await p.evaluate(() => document.querySelectorAll('#apBody .appane.on').length === 1 && !document.querySelector('#apBody.two')), `${label}: ⊟ again: one tab`);
     await p.evaluate(() => document.querySelectorAll('.panel').forEach(x => x.remove())); await settle(p);
 
-    // --- 3. the PDF: 💬 by each problem, magic answer, magic colour, undo
-    if (await p.evaluate(() => /\.pdf$/i.test((window.LESSON || {}).sheet || ''))) {
-      await p.click('#apViews [data-v="pdf"]'); await p.waitForTimeout(2600);
-      const fb = await p.evaluate(() => { const ids = new Set((AwsajPlayer.sheetMap || []).filter(m => AwsajAplus.pdfPages()[m.p]).map(m => m.p + '|' + m.q)); return { want: ids.size, got: document.querySelectorAll('#appdf .appage > .sqfb').length }; });
-      ok(fb.want > 0 && fb.got === fb.want, `${label}: PDF 💬 by every problem ${JSON.stringify(fb)}`);
-      const q0 = await p.evaluate(() => { const b = [...document.querySelectorAll('#appdf .appage > .sqfb')].find(x => { const r = x.getBoundingClientRect(); return r.top > 70 && r.bottom < innerHeight - 100 && r.left > 0 && r.right < innerWidth - 80; }); if (!b) return null; const r = b.getBoundingClientRect(); return { q: b.dataset.q, x: r.left + r.width / 2, y: r.top + r.height / 2 }; });
+    // --- 3. the Sheet (the one sheet view): 💬 by each problem, magic answer, magic colour, undo
+    if (await p.evaluate(() => !!((window.LESSON || {}).sheetHtml))) {
+      await p.click('#apViews [data-v="sheet"]'); await p.waitForTimeout(2600);
+      const fb = await p.evaluate(() => { const ids = new Set((AwsajPlayer.sheetMap || []).filter(m => AwsajPlayer.sheetPages()[m.p]).map(m => m.p + '|' + m.q)); return { want: ids.size, got: new Set([...document.querySelectorAll('#sheet .spage .sqfb')].map(x => x.dataset.id)).size }; });
+      ok(fb.want > 0 && fb.got >= fb.want, `${label}: Sheet 💬 by every problem ${JSON.stringify(fb)}`);
+      const q0 = await p.evaluate(() => { const b = [...document.querySelectorAll('#sheet .spage .sqfb')].find(x => { const r = x.getBoundingClientRect(); return r.width && r.top > 70 && r.bottom < innerHeight - 100 && r.left > 0 && r.right < innerWidth - 80; }); if (!b) return null; const r = b.getBoundingClientRect(); return { q: b.dataset.q, x: r.left + r.width / 2, y: r.top + r.height / 2 }; });
       if (q0) {
         await p.mouse.click(q0.x, q0.y); await settle(p);
-        ok(await p.evaluate(() => document.getElementById('fbm').classList.contains('open')), `${label}: PDF 💬 opens the note about its problem`);
+        ok(await p.evaluate(() => document.getElementById('fbm').classList.contains('open')), `${label}: Sheet 💬 opens the note about its problem`);
         await p.evaluate(() => document.getElementById('fbm').classList.remove('open'));
-      } else ok(false, `${label}: no PDF 💬 on screen`);
-      // a box with an answer and a picture part, on the problem in focus' page
+      } else ok(false, `${label}: no Sheet 💬 on screen`);
+      // a box with an answer and a picture part
       const tg = await p.evaluate(() => {
-        const P = AwsajPlayer, pages = AwsajAplus.pdfPages(), out = {};
+        const P = AwsajPlayer, pages = P.sheetPages(), out = {};
         for (let i = 0; i < pages.length && !(out.ans && out.col); i++) {
-          const sp = P.sheetPages()[i], fr = sp && sp.el.querySelector('iframe.hframe'), d = fr && fr.contentDocument; if (!d) continue;
+          const sp = pages[i], fr = sp && sp.el.querySelector('iframe.hframe'), d = fr && fr.contentDocument; if (!d) continue;
           for (const prob of d.querySelectorAll('[data-q]')) {
             const R = AwsajMagic.solve(prob, AwsajMagic.sheetAns(prob), true), bx = R.boxes.find(x => R.vals.get(x));
             const at = el => { const r = el.getBoundingClientRect(); return { i, q: prob.dataset.q, fx: (r.left + r.width / 2) / fr.offsetWidth, fy: (r.top + r.height / 2) / fr.offsetHeight }; };
@@ -698,18 +700,21 @@ async function gaps(browser, slug, W, H, theme) {
         return out;
       });
       const tapAt = async g => {
-        await p.evaluate(g => { const m = (AwsajPlayer.sheetMap || []).find(x => x.q === g.q && x.p === g.i); if (m) AwsajPlayer.focusSheet(m); }, g); await p.waitForTimeout(700);
-        const pt = await p.evaluate(g => { const r = AwsajAplus.pdfPages()[g.i].el.getBoundingClientRect(); return [r.left + g.fx * r.width, r.top + g.fy * r.height]; }, g);
+        await p.evaluate(g => { const m = (AwsajPlayer.sheetMap || []).find(x => x.q === g.q && x.p === g.i); if (m) AwsajPlayer.focusSheet(m); }, g); await p.waitForTimeout(900);
+        const pt = await p.evaluate(g => { const fr = AwsajPlayer.sheetPages()[g.i].el.querySelector('iframe.hframe'), r = fr.getBoundingClientRect(); return [r.left + g.fx * r.width, r.top + g.fy * r.height]; }, g);
         await p.mouse.click(pt[0], pt[1]); await p.waitForTimeout(400);
       };
-      const marks = () => p.evaluate(() => ({ n: document.querySelectorAll('#appdf .apmg svg > *').length, txt: [...document.querySelectorAll('#appdf .apmg text')].map(x => x.textContent), fills: [...document.querySelectorAll('#appdf .apmg svg > :not(text):not(rect[fill="none"])')].map(x => x.getAttribute('fill')) }));
+      const marks = () => p.evaluate(() => { const o = { n: 0, txt: [], fills: [] };
+        AwsajPlayer.sheetPages().forEach(sp => { const d = sp.el.querySelector('iframe.hframe') && sp.el.querySelector('iframe.hframe').contentDocument; if (!d) return;
+          o.txt.push(...[...d.querySelectorAll('.mg-a')].map(x => x.textContent)); o.fills.push(...[...d.querySelectorAll('[data-mg-c]')].map(x => x.getAttribute('data-mg-c'))); });
+        o.n = o.txt.length + o.fills.length; return o; });
       if (tg.ans) {
         await p.click('#apTeach [data-ink="answer"]'); await p.waitForTimeout(500);
         await tapAt(tg.ans);
         const m = await marks();
-        ok(m.txt.includes(String(tg.ans.v)), `${label}: PDF ✨ magic answer shows ${tg.ans.v} ${JSON.stringify(m)}`);
-        await V('pdf magic answer', { overlay: true });
-        if (W === 1920 || W === 1160) await shot(p, `${W}-${theme}-pdf-magic`);
+        ok(m.txt.includes(String(tg.ans.v)), `${label}: Sheet ✨ magic answer shows ${tg.ans.v} ${JSON.stringify(m)}`);
+        await V('sheet magic answer', { overlay: true });
+        if (W === 1920 || W === 1160) await shot(p, `${W}-${theme}-sheet-magic`);
         await p.click('#apUndo'); await p.waitForTimeout(300);
         ok((await marks()).txt.length === 0, `${label}: Undo takes the magic answer back`);
       } else ok(false, `${label}: no sheet box with an answer`);
@@ -718,18 +723,135 @@ async function gaps(browser, slug, W, H, theme) {
         const c = await p.evaluate(() => AwsajMagic.color());
         await tapAt(tg.col);
         const m = await marks();
-        ok(m.fills.map(x => (x || '').toLowerCase()).includes(c.toLowerCase()), `${label}: PDF 🪄 magic colour fills the part ${c} ${JSON.stringify(m)}`);
+        ok(m.fills.map(x => (x || '').toLowerCase()).includes(c.toLowerCase()), `${label}: Sheet 🪄 magic colour fills the part ${c} ${JSON.stringify(m)}`);
         await p.click('#apTeach [data-ink="color"]'); await p.waitForTimeout(200);
       }
       await p.click('#apTeach [data-ink="point"]'); await settle(p);
-      await V('pdf after magic');
+      await V('sheet after magic');
     }
+  } catch (e) { ok(false, `${label}: crashed after "${last}": ${e.message.split('\n').slice(0, 3).join(' ')}`); }
+  await ctx.close();
+}
+
+/* ------------------------------------------------------------------ one sheet (Tim, 28 Nov: "we don't need sheet and pdf view")
+   Two views, Slides | Sheet; Lesson ▾ → Whole lesson → Open the PDF opens sheet.pdf in a new tab; Print still opens the
+   checklist with its link to the PDF; an old saved "pdf" view (and #view=pdf) lands on the Sheet; a lesson with no
+   sheet.html (the page is served without LESSON.sheetHtml) shows its PDF in the Sheet view, pens on, magic pens off + a note.
+   Screenshots of the switch -> lessons/_kit/handoff/team/qa/one_sheet/ with --shots. */
+const ONE_SHOTS = SHOTS ? path.resolve(__dirname, '../qa/one_sheet') : null;
+async function oneSheet(browser, slug, W, H, theme) {
+  const label = `one-sheet ${slug} ${W}x${H} ${theme}`;
+  let { ctx, p } = await open(browser, slug, W, H, theme);
+  let last = 'open';
+  const V = async (step, o) => { last = step; await inv(p, `${label} ${step}`, o); };
+  try {
+    const views = await p.evaluate(() => [...document.querySelectorAll('#apViews button')].map(b => b.dataset.v + ':' + b.textContent.trim()));
+    ok(views.join() === 'slides:Slides,sheet:Sheet', `${label}: the switch is Slides | Sheet ${JSON.stringify(views)}`);
+    ok(await p.evaluate(() => !document.getElementById('appdf') && !document.querySelector('[data-v=pdf]')), `${label}: no PDF view`);
+    if (ONE_SHOTS && W === 1366) { fs.mkdirSync(ONE_SHOTS, { recursive: true }); await p.waitForTimeout(260); await p.screenshot({ path: path.join(ONE_SHOTS, `aplus-${theme}-${W}-slides.png`) }); }
+    await p.click('#apViews [data-v=sheet]'); await p.waitForTimeout(1800);
+    let s = await st(p);
+    ok(s.view === 'sheet' && !!s.sheetQ && await p.evaluate(() => document.querySelectorAll('#sheet .spage iframe.hframe').length > 0), `${label}: Sheet = the interactive sheet (sheet.html) ${s.sheetQ}`);
+    ok(await p.evaluate(() => !document.querySelector('#apTeach .ap-mgc').disabled && !document.getElementById('apPdfNote').classList.contains('on')), `${label}: magic pens on the Sheet`);
+    await V('sheet');
+    if (ONE_SHOTS && W === 1366) { await p.waitForTimeout(260); await p.screenshot({ path: path.join(ONE_SHOTS, `aplus-${theme}-${W}-sheet.png`) }); }
+    // the S key goes back and forth between the two views
+    await p.keyboard.press('s'); await p.waitForTimeout(900);
+    ok((await st(p)).view === 'slides', `${label}: S → Slides`);
+    await p.keyboard.press('s'); await p.waitForTimeout(1400);
+    ok((await st(p)).view === 'sheet', `${label}: S → Sheet`);
+    // Lesson ▾ → Whole lesson → Open the PDF: sheet.pdf in a new tab
+    await p.click('#apLesson'); await settle(p);
+    const row = await p.evaluate(() => { const b = document.querySelector('#apLessonMenu [data-cmd=pdf]'); if (!b) return null; let h = b.previousElementSibling; while (h && h.tagName !== 'H6') h = h.previousElementSibling; return { t: b.textContent, grp: h && h.textContent }; });
+    ok(row && /^Open the PDF/.test(row.t) && row.grp === 'Whole lesson', `${label}: Lesson ▾ → Whole lesson → Open the PDF ${JSON.stringify(row)}`);
+    if (ONE_SHOTS && W === 1366) { await p.waitForTimeout(200); await p.screenshot({ path: path.join(ONE_SHOTS, `aplus-${theme}-${W}-lesson-menu.png`) }); }
+    // (headless Chromium downloads a PDF instead of showing it: the tab opens; window.open is watched for its address)
+    await p.evaluate(() => { window.__opened = []; const o = window.open; window.open = function (u, ...r) { window.__opened.push(new URL(u, location.href).href); return o.call(window, u, ...r); }; });
+    const tabP = ctx.waitForEvent('page', { timeout: 8000 }).catch(() => null);
+    await p.click('#apLessonMenu [data-cmd=pdf]');
+    const tab = await tabP, opened = await p.evaluate(() => window.__opened);
+    ok(!!tab && opened.length === 1 && /\/sheet\.pdf$/.test(opened[0]), `${label}: Open the PDF opens sheet.pdf in a new tab ${JSON.stringify(opened)}`);
+    if (tab) await tab.close(); await settle(p);
+    // Print: the print checklist, with the real PDF one tap away
+    await p.click('#apLesson'); await settle(p);
+    await p.click('#apLessonMenu [data-cmd=print]'); await p.waitForTimeout(500);
+    const pr = await p.evaluate(() => { const b = document.getElementById('navPrintBox'), a = b && [...b.querySelectorAll('.pp-more a')].find(x => /sheet\.pdf$/.test(x.href)); return { open: !!b && b.classList.contains('open'), pdf: a ? a.href : null, txt: (b && b.querySelector('.pp-more') || {}).textContent }; });
+    ok(pr.open && pr.pdf && /^Open the PDF/.test(pr.txt), `${label}: Print opens the checklist with Open the PDF → sheet.pdf ${JSON.stringify(pr)}`);
+    await p.keyboard.press('Escape'); await settle(p);
+    const lid = await p.evaluate(() => LESSON.id || location.pathname);
+    await ctx.close();
+
+    // an old saved "pdf" view (from the three-view switch) lands on the Sheet
+    ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, colorScheme: theme });
+    await ctx.addInitScript(lid => { try {
+      if (sessionStorage.getItem('seeded')) return; sessionStorage.setItem('seeded', '1');
+      localStorage.setItem('awsajPlayer:layout', 'aplus');
+      localStorage.setItem('lesson:' + lid + ':mode', JSON.stringify('pdf'));
+      localStorage.setItem('awsajPlayer:aplus:deck:' + lid, JSON.stringify({ view: 'pdf', active: 'guide' }));
+    } catch (e) { } }, lid);
+    p = await ctx.newPage(); CUR = p; p.errs = [];
+    p.on('pageerror', e => p.errs.push(String(e)));
+    await p.route(/workers\.dev/, r => r.abort());
+    await p.goto(BASE + slug + '/index.html');
+    await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && !document.documentElement.classList.contains('aplus-boot'), null, { timeout: 15000 });
+    await p.waitForTimeout(1800);
+    s = await st(p);
+    ok(s.view === 'sheet' && await p.evaluate(() => document.body.classList.contains('ap-v-sheet') && document.body.classList.contains('sheetmode') && document.querySelector('#apViews [data-v=sheet]').classList.contains('on')), `${label}: a saved "pdf" view opens on the Sheet (${s.view})`);
+    ok(!p.errs.length, `${label}: no errors with a saved "pdf" view ${p.errs.slice(0, 2)}`);
+    await V('saved pdf → sheet');
+    // #view=pdf (an old deep link) lands on the Sheet too
+    await p.evaluate(() => { try { Object.keys(localStorage).filter(k => /:mode$|aplus:deck:/.test(k)).forEach(k => localStorage.removeItem(k)); } catch (e) { } });
+    await p.goto(BASE + slug + '/index.html#view=pdf'); await p.reload();
+    await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && !document.documentElement.classList.contains('aplus-boot'), null, { timeout: 15000 });
+    await p.waitForTimeout(1500);
+    ok((await st(p)).view === 'sheet', `${label}: #view=pdf opens the Sheet`);
+    await ctx.close();
+
+    // a lesson with no sheet.html, only its sheet PDF: the PDF in the Sheet view, pens on, magic pens off, a note
+    ({ ctx, p } = await (async () => {
+      const c = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, colorScheme: theme });
+      await c.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });
+      const pg = await c.newPage(); CUR = pg; pg.errs = [];
+      pg.on('pageerror', e => pg.errs.push(String(e)));
+      await pg.route(/workers\.dev/, r => r.abort());
+      await pg.route(new RegExp(slug + '/index\\.html'), async r => { const res = await r.fetch(); const b = (await res.text()).replace(/"sheetHtml":\s*"sheet\.html",?\s*/, ''); r.fulfill({ response: res, body: b }); });
+      await pg.route(new RegExp(slug + '/sheet\\.html'), r => r.fulfill({ status: 404, body: 'gone' }));
+      await pg.goto(BASE + slug + '/index.html#slide=1');
+      await pg.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && !document.documentElement.classList.contains('aplus-boot'), null, { timeout: 15000 });
+      await pg.waitForTimeout(700);
+      return { ctx: c, p: pg };
+    })());
+    ok(await p.evaluate(() => !LESSON.sheetHtml && /\.pdf$/.test(LESSON.sheet)), `${label}: fallback lesson has only sheet.pdf`);
+    await p.click('#apViews [data-v=sheet]');
+    await p.waitForFunction(() => document.querySelectorAll('#sheet .spage canvas.sink').length > 0, null, { timeout: 15000 }).catch(() => { });
+    await p.waitForTimeout(1500);
+    const fb = await p.evaluate(() => ({ view: AwsajAplus.view(), pdfPages: document.querySelectorAll('#sheet .spage:not(.hpage) canvas').length, html: document.querySelectorAll('#sheet iframe.hframe').length,
+      mg: [...document.querySelectorAll('#apTeach .ap-mgc, #apTeach .ap-mga')].map(b => b.disabled), note: (() => { const n = document.getElementById('apPdfNote'); return n.classList.contains('on') && getComputedStyle(n).display !== 'none' ? n.textContent : ''; })() }));
+    ok(fb.view === 'sheet' && fb.pdfPages >= 2 && !fb.html, `${label}: fallback: the PDF's pages in the Sheet view ${JSON.stringify(fb)}`);
+    ok(fb.mg.length === 2 && fb.mg.every(Boolean) && /PDF only/.test(fb.note), `${label}: fallback: magic pens off, with a note ${JSON.stringify(fb)}`);
+    await p.keyboard.press('m'); await p.waitForTimeout(200);
+    ok(await p.evaluate(() => !AwsajMagic.mode()), `${label}: fallback: M does not turn a magic pen on`);
+    // the pen still writes on the PDF page
+    await p.click('#apTeach [data-ink=pen]'); await settle(p);
+    const ip = await p.evaluate(() => { const r = AwsajAplus.problemRect(); return [r.x + r.w * .3, r.y + r.h * .5]; });
+    await drag(p, ip, [ip[0] + 80, ip[1] + 20]);
+    await p.click('#apTeach [data-ink=point]'); await settle(p);
+    const n = await p.evaluate(() => Object.values(JSON.parse(localStorage.getItem('lesson:' + (LESSON.id || location.pathname) + ':sheet') || '{}')).reduce((a, l) => a + (l || []).length, 0));
+    ok(n >= 1, `${label}: fallback: the pen writes on the PDF page`);
+    ok(!p.errs.length, `${label}: fallback: no errors ${p.errs.slice(0, 2)}`);
+    if (ONE_SHOTS && W === 1366) { await p.waitForTimeout(260); await p.screenshot({ path: path.join(ONE_SHOTS, `aplus-${theme}-${W}-pdf-only-fallback.png`) }); }
+    await p.click('#apViews [data-v=slides]'); await p.waitForTimeout(700);
+    ok(await p.evaluate(() => !document.querySelector('#apTeach .ap-mgc').disabled && !document.getElementById('apPdfNote').classList.contains('on')), `${label}: fallback: magic pens back on the slides`);
   } catch (e) { ok(false, `${label}: crashed after "${last}": ${e.message.split('\n').slice(0, 3).join(' ')}`); }
   await ctx.close();
 }
 
 (async () => {
   const browser = await chromium.launch();
+  if (flag('--one-sheet-only')) {
+    for (const [W, H] of SIZES) for (const t of THEMES) { console.log(`one sheet ${W}x${H} ${t}`); await oneSheet(browser, opt('--one-sheet') || 'g2-hundreds', W, H, t); }
+    await browser.close(); console.log(`${passes} passed, ${fails} failed`); if (fails) console.log(failList.slice(0, 40).join('\n')); process.exit(fails ? 1 : 0);
+  }
   if (flag('--gaps-only')) {
     for (const [W, H] of SIZES) for (const t of THEMES) { console.log(`gaps ${W}x${H} ${t}`); await gaps(browser, opt('--gaps') || 'g2-hundreds', W, H, t); }
     await browser.close(); console.log(`${passes} passed, ${fails} failed`); if (fails) console.log(failList.slice(0, 40).join('\n')); process.exit(fails ? 1 : 0);
@@ -743,6 +865,7 @@ async function gaps(browser, slug, W, H, theme) {
   const FS = [[1920, 1080, 'light'], [1366, 768, 'dark'], [1160, 825, 'light']].filter(f => SIZES.some(s => s[0] === f[0]));
   if (!flag('--no-features')) for (const slug of feat) for (const [W, H, t] of FS) await features(browser, slug, W, H, t);
   if (!flag('--no-gaps')) for (const [W, H] of SIZES) for (const t of THEMES) { console.log(`gaps ${W}x${H} ${t}`); await gaps(browser, opt('--gaps') || 'g2-hundreds', W, H, t); }
+  if (!flag('--no-one-sheet')) for (const [W, H] of SIZES) for (const t of THEMES) { console.log(`one sheet ${W}x${H} ${t}`); await oneSheet(browser, opt('--one-sheet') || 'g2-hundreds', W, H, t); }
   await browser.close();
   if (SHOTS) console.log('screenshots: ' + shots.length + ' in ' + SHOTS);
   console.log(`${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);

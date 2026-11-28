@@ -3,7 +3,8 @@
      { id, grade, gradeName, title, wrm, ccss, tools: [...], notes: [...per slide],
        guide: { "Title": html, "Warm-up": html, ..., "Sheet": html }, guideSrc, sheet: "sheet.pdf" }
    Slides: arrow keys, pen / highlighter / eraser, maths tools, Answer button, teacher notes (N), Guide D (G).
-   Student sheet (S): the lesson's sheet PDF, page by page, to write on with the same pens; Print saves a marked copy.
+   Two views, Slides | Sheet (Tim, 28 Nov). Sheet (S): the student sheet (sheet.html, or the sheet PDF page by page when
+   a lesson has no sheet.html), to write on with the same pens; Print saves a marked copy; ↗ PDF opens sheet.pdf.
    Feedback (K): a note on the exact slide or sheet page, sent to the site tracker (kept on this device until it can be sent).
    Ink, pieces and sheet marks are saved in this browser only (localStorage). */
 (function () {
@@ -58,7 +59,7 @@
   <button id="prev" title="Previous (←)">◀</button><span id="count"></span><button id="next" title="Next (→)">▶</button>
   <span class="pick" title="Pick a problem, even with the pen on (arrow keys)"><button id="pkUp" title="Previous problem (↑)">▲</button><button id="pkDn" title="Next problem (↓)">▼</button><button id="pkBig" title="Show the picked You Do problem big (Enter)">⤢</button></span>
   <span class="sep"></span>
-  <span class="modeseg" title="Switch between the slides and the student sheet (S)"><button id="modeSlides" class="on">🖥 Slides</button><button id="modeSheet">📄 Student sheet</button></span><button id="modeBtn" hidden></button>
+  <span class="modeseg" title="Switch between the slides and the student sheet (S)"><button id="modeSlides" class="on">🖥 Slides</button><button id="modeSheet" title="Sheet: the student sheet, to write on (S)">📄 Sheet</button></span><button id="modeBtn" hidden></button>
   <span class="sep"></span>
   <button data-tool="point" class="on" title="Pointer (Esc)">👆</button>
   <button data-tool="pen" title="Pen (P)">✏️</button>
@@ -76,7 +77,7 @@
   <button id="moreBtn" class="toolsbtn" title="Math tools for this lesson and the tool library">🧰 Tools ▾</button>
   <span class="sep"></span>
   <span class="grp" id="slideBtns"><button id="ansBtn">👁 Answer</button><button id="notesBtn" title="Teacher notes (N)">📝</button></span>
-  <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">🖨 Print</button><a id="pdfLink" download title="Download the blank sheet (PDF)"><button>⬇ PDF</button></a></span>
+  <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">🖨 Print</button><a id="pdfLink" target="_blank" rel="noopener" title="Open the PDF: the blank student sheet, in a new tab"><button>↗ Open the PDF</button></a></span>
   <button id="xpBtn" hidden title="Extra Practice: the problems that did not fit on the sheet (X)">➕<span class="xl"> Extra</span></button>
   <button id="guideBtn" title="Guide D teaching notes (G)">📘 Guide</button>
   <button id="fbBtn" class="fb" title="Feedback on this slide or page (K)">💬<span id="fbCt"></span></button>
@@ -1186,12 +1187,13 @@
       try { await loadHtmlSheet(box, hsrc); } catch (e) { box.innerHTML = `<div class="sheetmsg">The student sheet could not be shown here (${e.message}).<br><a href="${L.sheet}" target="_blank">Open the student sheet</a></div>`; }
       return;
     }
+    // no sheet.html: the sheet PDF's pages are shown here instead (the pens write on them; the magic pens are off)
     if (!window.pdfjsLib) { box.innerHTML = `<div class="sheetmsg">The sheet viewer could not load.<br><a href="${L.sheet}" target="_blank">Open the student sheet PDF</a></div>`; return; }
     box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
     try {
       pdfjsLib.GlobalWorkerOptions.workerSrc = PLAYER_DIR + 'vendor/pdf.worker.min.js';
       const pdf = await pdfjsLib.getDocument(L.sheet).promise;
-      box.innerHTML = '';
+      box.innerHTML = '<div class="sheetnote">This lesson\'s sheet is a PDF only: you can write on it, but the magic pens are off.</div>';
       for (let n = 1; n <= pdf.numPages; n++) {
         const page = await pdf.getPage(n);
         const vp = page.getViewport({ scale: 1240 / page.getViewport({ scale: 1 }).width });
@@ -1289,8 +1291,9 @@
   window.addEventListener('resize', fitHtmlPages);
   window.addEventListener('beforeprint', () => document.querySelectorAll('.hframe').forEach(f => f.style.transform = 'none'));
   window.addEventListener('afterprint', fitHtmlPages);
-  if (L.sheet && /\.html?$/i.test(L.sheet)) { loadSheet(); const a = $('pdfLink'); a.removeAttribute('download'); a.target = '_blank'; a.title = 'Open the student sheet in a new tab (print it from there)'; a.querySelector('button').textContent = '↗ Open sheet'; }
+  if (L.sheet && /\.html?$/i.test(L.sheet)) { loadSheet(); const a = $('pdfLink'); a.removeAttribute('download'); a.target = '_blank'; a.title = 'Open the student sheet in a new tab (print it from there)'; a.querySelector('button').textContent = '↗ Open the sheet'; }
   function setMode(m) {
+    if (m === 'pdf') m = 'sheet';          // the PDF is part of the Sheet view now
     closePop(true); mode = m; document.body.classList.toggle('sheetmode', m === 'sheet');
     $('modeSlides').classList.toggle('on', m !== 'sheet'); $('modeSheet').classList.toggle('on', m === 'sheet');
     $('slideBtns').style.display = m === 'sheet' ? 'none' : '';
@@ -1945,7 +1948,8 @@
   fitSvgs(document.querySelector('#stage'));
   show(/slide=/.test(location.hash) ? start - 1 : start);
   if (load('guideOpen', true) && $('guideBtn').style.display !== 'none') toggleGuide(true);   // open by default
-  if (/sheet/.test(location.hash) || (!/slides/.test(location.hash) && load('mode', 'slides') === 'sheet')) setMode('sheet');
+  // two views, Slides | Sheet: an old "pdf" (a saved view or #view=pdf, #pdf) opens the Sheet
+  if (/sheet|pdf/.test(location.hash) || (!/slides/.test(location.hash) && /^(sheet|pdf)$/.test(load('mode', 'slides')))) setMode('sheet');
   // two tools side by side and zoom to the problem (dock.js): loaded here when the page does not load it itself
   if (PLAYER_DIR && !window.AwsajDock && !document.querySelector('script[src*="dock.js"]')) {
     if (!document.querySelector('link[href*="dock.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'dock.css'; document.head.appendChild(l); }
