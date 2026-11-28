@@ -448,10 +448,10 @@ html.aplus .ap-vb[hidden]{display:none}
 html.aplus .ap-cl>.ap-vb{margin-top:12px}
 html.aplus .ap-cl .ap-seg button{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;padding:0 10px;min-width:60px;min-height:56px}
 html.aplus .ap-cl .ap-seg .vl{font-size:13px;line-height:1.1}
-html.aplus #apTeach .mg-c .ap-ic{color:#B4237A}
-html.aplus #apTeach .mg-a .ap-ic{color:#A86A00}
-html.aplus[data-theme=dark] #apTeach .mg-c .ap-ic{color:#FF8CC6}
-html.aplus[data-theme=dark] #apTeach .mg-a .ap-ic{color:#F0C060}
+html.aplus #apTeach .ap-mgc .ap-ic{color:#B4237A}
+html.aplus #apTeach .ap-mga .ap-ic{color:#A86A00}
+html.aplus[data-theme=dark] #apTeach .ap-mgc .ap-ic{color:#FF8CC6}
+html.aplus[data-theme=dark] #apTeach .ap-mga .ap-ic{color:#F0C060}
 html.aplus .ap-tab .ti .ap-ic{width:24px;height:24px;margin:0 auto}
 html.aplus .ap-tb .ti .ap-ic{width:26px;height:26px;margin:0 auto}
 html.aplus .ap-cl1{padding-right:6px}

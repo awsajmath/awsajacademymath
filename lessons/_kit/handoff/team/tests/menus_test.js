@@ -3,9 +3,11 @@
 // At 1366x768 and 1920x1080:
 //  - top bar: readable (no text under 14 px, no caps pills), My Teaching first after the logo, 7 grade chips >= 44 px, one
 //    "Whole school" menu with the 5 pages, A- / A+ >= 44 px
-//  - home, Grade Level Pathway: 7 big grade tiles; a lesson is 2 taps away (tile -> Open, the Open button on screen)
-//  - home, Intervention Pathway: the switch, "Strands to be confirmed", 7 strands, a strand's steps in order (PK -> G5,
-//    levels 1..n), each lesson link a real lesson folder; the pathway and the strand are remembered after a reload
+//  - home, Grade level pathway: 7 big grade tiles; a lesson is 2 taps away (tile -> Open, the Open button on screen)
+//  - home, Intervention pathway: the switch ("Grade level pathway" | "Intervention pathway"), the pre-test banner, the 7 final
+//    strands (names and slugs), a strand's ladder (rungs PK -> G5, core steps then optional, draft note), each lesson link a real
+//    lesson folder; the pathway and the strand are remembered after a reload
+//  - the static pages /lessons/intervention/ (7 strands) and /lessons/intervention/<slug>/ (one ladder)
 //  - My Teaching with a mocked signed-in account (Tim, lead, Grade 5, admin): Opens on my week, Sign out, Whole-school view
 //    and the Feedback inbox only inside "My settings"; ONE link to lessons/feedback.html on the site and only there;
 //    catch-up chips >= 44 px; "Open lesson" buttons
@@ -24,6 +26,8 @@ if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
 let passes = 0, fails = 0; const failList = [];
 const ok = (c, m) => { if (c) passes++; else { fails++; failList.push(m); console.log('  FAIL', m); } };
 const ME = { id: 't1', name: 'Tim', grade: 'G5', role: 'lead', isAdmin: true };
+const STRANDS = [['counting-place-value', 'Counting and Place Value'], ['addition-subtraction', 'Addition and Subtraction'], ['multiplication-division-operations', 'Multiplication, Division, Operations'],
+  ['fractions-decimals-percentages', 'Fractions, Decimals and Percentages'], ['measurement', 'Measurement'], ['geometry', 'Geometry'], ['statistics-data', 'Statistics and Data']];
 
 async function open(b, W, H, o = {}) {
   const ctx = await b.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, colorScheme: o.theme || 'light' });
@@ -71,7 +75,7 @@ const rect = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
 
 async function site(b, W, H) {
   const L = `${W}x${H}`;
-  // ---- home: top bar and the Grade Level Pathway
+  // ---- home: top bar and the Grade level pathway
   let { ctx, p } = await open(b, W, H);
   await home(p);
   const top = await p.evaluate(() => {
@@ -92,7 +96,7 @@ async function site(b, W, H) {
   ok(await p.evaluate(() => document.querySelectorAll('[role=menu] [data-page]').length === 5), `${L}: Whole school menu has the 5 pages`);
   await shot(p, `site-school-menu-${W}`);
   await p.keyboard.press('Escape');
-  ok(await p.evaluate(() => !document.querySelector('[data-pathway=grade][aria-pressed=true]') === false), `${L}: Grade Level Pathway is the default`);
+  ok(await p.evaluate(() => !document.querySelector('[data-pathway=grade][aria-pressed=true]') === false), `${L}: Grade level pathway is the default`);
   const tiles = await p.evaluate(() => [...document.querySelectorAll('#maTiles [data-tile]')].map(e => { const r = e.getBoundingClientRect(); return { h: r.height, w: r.width, b: r.bottom }; }));
   ok(tiles.length === 7 && tiles.every(t => t.h >= 120 && t.w >= 140), `${L}: 7 big grade tiles ${JSON.stringify(tiles.map(t => [Math.round(t.w), Math.round(t.h)]))}`);
   ok(tiles.every(t => t.b <= H), `${L}: the grade tiles are on the first screen`);
@@ -117,44 +121,64 @@ async function site(b, W, H) {
   await p.click('#maTop [data-grade=G2]'); await p.waitForSelector('#maUnits'); await p.waitForTimeout(250);
   ok(await p.evaluate(() => !!document.querySelector('#maLessonList a[data-open-lesson]')), `${L}: the G2 chip opens Grade 2 on its lessons`);
   await inv(p, `${L} grade 2`);
-  // ---- the Intervention Pathway
+  // ---- the Intervention pathway
   await p.click('[data-nav=home]'); await p.waitForTimeout(300);
+  const labels = await p.evaluate(() => [...document.querySelectorAll('[data-pathway]')].map(b => b.textContent));
+  ok(/^Grade level pathway/.test(labels[0]) && /^Intervention pathway/.test(labels[1]), `${L}: "Grade level pathway" | "Intervention pathway" ${JSON.stringify(labels)}`);
   await p.click('[data-pathway=intervention]'); await p.waitForSelector('#maStrands [data-strand]');
-  ok(await p.evaluate(() => /Strands to be confirmed/.test((document.querySelector('#maProvisional') || {}).textContent || '')), `${L}: "Strands to be confirmed" note`);
-  ok(await p.evaluate(() => document.querySelectorAll('#maStrands [data-strand]').length === 7), `${L}: 7 strands`);
+  ok(await p.evaluate(() => /Give the strand pre-test\. The result tells you where to start each student\./.test((document.querySelector('#maBanner') || {}).textContent || '') && !/to be confirmed/i.test(document.body.innerText)), `${L}: the pre-test banner, no "to be confirmed"`);
+  const names = await p.evaluate(() => [...document.querySelectorAll('#maStrands [data-strand]')].map(b => b.dataset.strand + '=' + b.querySelector('b').textContent));
+  ok(names.join('|') === STRANDS.map(([id, n]) => id + '=' + n).join('|'), `${L}: the 7 strands, names and slugs ${JSON.stringify(names)}`);
   await inv(p, `${L} intervention`);
   await shot(p, `site-intervention-${W}`);
-  await p.click('#maStrands [data-strand=fractions]'); await p.waitForSelector('#maStrand');
+  await p.click('#maStrands [data-strand=fractions-decimals-percentages]'); await p.waitForSelector('#maStrand');
   const sv = await p.evaluate(() => {
-    const G = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
-    const steps = [...document.querySelectorAll('#maStrand [data-step]')].map(li => +li.dataset.step);
+    const rungs = [...document.querySelectorAll('#maStrand [data-rung]')].map(r => ({ g: r.dataset.rung, steps: [...r.querySelectorAll('[data-step]')].map(li => [+li.dataset.step, li.dataset.kind]) }));
     const links = [...document.querySelectorAll('#maStrand a[data-lesson]')].map(a => a.getAttribute('href'));
-    return { steps, links: links.slice(0, 400), G };
+    return { rungs, links: links.slice(0, 400), draft: !!document.querySelector('#maDraft'), page: (document.querySelector('#maStrand [data-act=strandpage]') || {}).getAttribute ? document.querySelector('#maStrand [data-act=strandpage]').getAttribute('href') : null };
   });
-  ok(sv.steps.length >= 5 && sv.steps.every((v, i) => v === i + 1), `${L}: fraction steps in order 1..n (${sv.steps.length})`);
+  const GO = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
+  ok(sv.rungs.length >= 4 && sv.rungs.every((r, i) => !i || GO.indexOf(r.g) > GO.indexOf(sv.rungs[i - 1].g)), `${L}: rungs by grade, low to high (${sv.rungs.map(r => r.g).join(' ')})`);
+  ok(sv.rungs.every(r => r.steps.every(([n, k], i) => n === i + 1 && (!i || !(k === 'core' && r.steps[i - 1][1] === 'optional')))), `${L}: each rung: steps 1..n, core first then optional`);
+  ok(sv.draft && sv.page === 'lessons/intervention/fractions-decimals-percentages/', `${L}: draft note ("chains being built") and the ladder's own page (${sv.page})`);
   const missing = sv.links.filter(h => !fs.existsSync(path.join(ROOT, h.split('#')[0], 'index.html')));
   ok(sv.links.length > 10 && !missing.length, `${L}: every strand lesson link is a real lesson (${sv.links.length}, missing ${missing.slice(0, 3).join(', ')})`);
-  // the data: 7 strands, steps low -> high across grades, real on-grade lessons
+  // the data: 7 final strands, rungs PK..G5, real lessons of the rung's grade, core first
   const pw = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/intervention/pathways.json'), 'utf8'));
   const ix = {}; JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/index.json'), 'utf8')).lessons.forEach(l => { ix[l.id] = l; });
-  const GO = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
-  ok(pw.provisional === true && pw.strands.length === 7, `${L}: pathways.json: provisional, 7 strands`);
+  ok(pw.draft === true && /chains being built/i.test(pw.draft_note) && pw.strands.map(s => s.id + '=' + s.name).join('|') === STRANDS.map(([id, n]) => id + '=' + n).join('|'), `${L}: pathways.json: draft, the 7 final strands`);
   const bad = [];
-  pw.strands.forEach(s => s.steps.forEach((st, i) => {
-    if (st.level !== i + 1) bad.push(s.id + ' level ' + st.level);
-    if (i && GO.indexOf(st.grade) < GO.indexOf(s.steps[i - 1].grade)) bad.push(s.id + ' order ' + st.ccss);
-    st.lessons.forEach(id => { if (!ix[id]) bad.push('no lesson ' + id); else if (ix[id].grade !== st.grade) bad.push('off-grade ' + id); });
+  pw.strands.forEach(s => s.rungs.forEach((r, ri) => {
+    if (ri && GO.indexOf(r.grade) <= GO.indexOf(s.rungs[ri - 1].grade)) bad.push(s.id + ' rung order ' + r.grade);
+    r.steps.forEach((st, i) => {
+      if (st.level !== i + 1) bad.push(s.id + ' level ' + st.level);
+      if (i && st.kind === 'core' && r.steps[i - 1].kind === 'optional') bad.push(s.id + ' core after optional ' + st.ccss);
+      st.lessons.forEach(id => { if (!ix[id]) bad.push('no lesson ' + id); else if (ix[id].grade !== r.grade) bad.push('other grade ' + id); });
+    });
   }));
-  ok(!bad.length, `${L}: pathways.json steps in order with real on-grade lessons (${bad.slice(0, 4).join(', ')})`);
+  ok(!bad.length, `${L}: pathways.json rungs in order with real lessons of their grade (${bad.slice(0, 4).join(', ')})`);
+  ok(await p.evaluate(() => { const t = document.querySelector('#maLessons').innerText; return !/\u2014/.test(t) && !/\bTA\b|teaching assistant/i.test(t); }), `${L}: wording in the lesson navigation: no em dashes, no "TA"`);
   await inv(p, `${L} strand`);
   await shot(p, `site-strand-fractions-${W}`);
   // remembered on this device
   await p.reload(); await p.waitForSelector('#maTop'); await p.waitForTimeout(600);
-  ok(await p.evaluate(() => !!document.querySelector('[data-pathway=intervention][aria-pressed=true]') && !!document.querySelector('#maStrand[data-strand-view=fractions]')), `${L}: pathway and strand remembered after a reload`);
+  ok(await p.evaluate(() => !!document.querySelector('[data-pathway=intervention][aria-pressed=true]') && !!document.querySelector('#maStrand[data-strand-view=fractions-decimals-percentages]')), `${L}: pathway and strand remembered after a reload`);
   await p.click('[data-pathway=grade]'); await p.waitForTimeout(200);
   await p.reload(); await p.waitForSelector('#maTop'); await p.waitForTimeout(500);
-  ok(await p.evaluate(() => !!document.querySelector('[data-pathway=grade][aria-pressed=true]') && !!document.querySelector('#maTiles')), `${L}: back to the Grade Level Pathway, remembered`);
+  ok(await p.evaluate(() => !!document.querySelector('[data-pathway=grade][aria-pressed=true]') && !!document.querySelector('#maTiles')), `${L}: back to the Grade level pathway, remembered`);
   await inv(p, `${L} reload`);
+  // ---- the static pages
+  await p.goto(BASE + 'lessons/intervention/'); await p.waitForSelector('.pw-tile', { timeout: 10000 });
+  ok(await p.evaluate(n => document.querySelectorAll('.pw-tile').length === 7 && [...document.querySelectorAll('.pw-tile b')].map(b => b.textContent).join('|') === n && /Give the strand pre-test/.test(document.body.innerText), STRANDS.map(x => x[1]).join('|')), `${L}: /lessons/intervention/ lists the 7 strands with the banner`);
+  await inv(p, `${L} intervention page`);
+  await shot(p, `page-intervention-${W}`);
+  await p.click('.pw-tile[data-strand=measurement]'); await p.waitForSelector('.pw-rung', { timeout: 10000 });
+  const lad = await p.evaluate(() => ({ url: location.pathname, rungs: [...document.querySelectorAll('.pw-rung')].map(r => r.dataset.grade), links: [...document.querySelectorAll('.pw-ls a')].map(a => new URL(a.href).pathname) }));
+  ok(/\/lessons\/intervention\/measurement\/$/.test(lad.url) && lad.rungs[0] === 'PK' && lad.rungs[lad.rungs.length - 1] === 'G5' && lad.links.length > 10, `${L}: /lessons/intervention/measurement/ is the ladder ${JSON.stringify(lad.rungs)}`);
+  const miss2 = lad.links.filter(h => !fs.existsSync(path.join(ROOT, decodeURIComponent(h), 'index.html')));
+  ok(!miss2.length, `${L}: ladder page links are real lessons (${miss2.slice(0, 2).join(', ')})`);
+  await inv(p, `${L} ladder page`);
+  await shot(p, `page-ladder-measurement-${W}`);
   await ctx.close();
 
   // ---- My Teaching, signed in (mock: Tim, lead, Grade 5, admin)

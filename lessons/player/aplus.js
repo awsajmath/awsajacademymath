@@ -135,8 +135,8 @@
         ${vb('data-ink="pen"', 'pen', 'Pen', 'Pen (P). Two fingers move the page')}
         ${vb('data-ink="hl"', 'hl', 'Highlight', 'Highlighter (H)')}
         ${vb('data-ink="eraser"', 'eraser', 'Eraser', 'Eraser (E)')}
-        ${vb('data-ink="color"', 'wand', 'Colour', 'Magic colour: tap part of a picture to colour it in (M)', ' mg-c')}
-        ${vb('data-ink="answer"', 'spark', 'Reveal', 'Magic answer: tap an answer box to reveal its answer', ' mg-a')}
+        ${vb('data-ink="color"', 'wand', 'Colour', 'Magic colour: tap part of a picture to colour it in (M)', ' ap-mgc')}
+        ${vb('data-ink="answer"', 'spark', 'Reveal', 'Magic answer: tap an answer box to reveal its answer', ' ap-mga')}
         ${vb('id="apUndo"', 'undo', 'Undo', 'Undo (Ctrl+Z)')}
         ${vb('data-tidy hidden', 'tidy', 'Tidy', 'Tidy: bring every tool back into its tab')}
       </div>
@@ -1194,7 +1194,7 @@
           return `<button class="ap-mm${on ? ' sel' : ''}" role="menuitemradio" aria-checked="${on}" data-cmd="go:${esc(t.id)}">${ic(icon)}<span>${esc(PINNED.includes(t.id) ? mm.name : mm.full)}${st ? `<small>${esc(st)}</small>` : ''}</span>${on ? ic('check') : t.id === 'contents' ? '<kbd>C</kbd>' : t.id === 'guide' ? '<kbd>G</kbd>' : ''}</button>`; };
         const slides = view === 'slides', ans = $('#stage section.on .answer');
         let back = 'Lesson list (all grades)';
-        try { if (localStorage.getItem('awsaj_pathway') === 'intervention') back = 'Back to the Intervention Pathway'; } catch (e) { }
+        try { if (localStorage.getItem('awsaj_pathway') === 'intervention') back = 'Back to the Intervention pathway'; } catch (e) { }
         m.innerHTML = `<div class="lm-c"><h6>This slide</h6>` +
           row('answer', ans && !ans.hidden ? 'hide' : 'eye', ans && !ans.hidden ? 'Hide the answer' : 'Answer on this slide', 'A', slides && ans ? '' : ' disabled') +
           row('notes', 'notes', 'Teacher notes', 'N') +

@@ -1,7 +1,8 @@
 {
- "provisional": true,
- "about": "PROVISIONAL - strands to be confirmed by Tim. Intervention Pathway: 7 strands, each an ordered list of steps (low -> high, PK -> Grade 5); a step is one CCSS standard at one grade with the on-grade lessons that teach it (lesson ids from lessons/index.json). Seeded by lessons/intervention/build_pathways.py from the strand map (lessons/_kit/handoff/team/tests/unit_map.json) and the lessons' CCSS codes; safe to edit by hand.",
- "schema": "{provisional, about, strands: [{id, name, icon, about, steps: [{level, grade, title, ccss, lessons: [lesson id]}]}]}",
+ "draft": true,
+ "draft_note": "Chains being built: the step lists are a draft until the prerequisite chains are built in a later phase.",
+ "about": "Intervention pathway: 7 strands (final). Each strand is a ladder of rungs by grade, PK to Grade 5; each rung lists that grade's steps in the strand, core steps first (the grade's own standards in CCSS order), then optional steps (lessons taught in that grade whose standard belongs to another grade). Lesson ids are from lessons/index.json. Built by lessons/intervention/build_pathways.py; safe to edit by hand.",
+ "schema": "{draft, draft_note, about, grades, strands: [{id, name, icon, about, rungs: [{grade, name, steps: [{level, kind: core|optional, title, ccss, lessons: [lesson id]}]}]}]}",
  "grades": {
   "PK": "PK4",
   "K": "Kindergarten",
@@ -13,1584 +14,2399 @@
  },
  "strands": [
   {
-   "id": "counting",
-   "name": "Counting & cardinality",
+   "id": "counting-place-value",
+   "name": "Counting and Place Value",
    "icon": "dots",
-   "about": "Counting objects, number names and the count sequence; how many.",
-   "steps": [
+   "about": "Counting, number names and how many; tens and ones up to millions: read, write, compare, round.",
+   "rungs": [
     {
-     "level": 1,
      "grade": "PK",
-     "title": "Count to 100 by ones and by tens.",
-     "ccss": "K.CC.A.1",
-     "lessons": [
-      "PK_Verbal_counting_beyond_20",
-      "PK_Verbal_counting_patterns"
+     "name": "PK4",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Count to 100 by ones and by tens.",
+       "ccss": "K.CC.A.1",
+       "lessons": [
+        "PK_Verbal_counting_beyond_20",
+        "PK_Verbal_counting_patterns"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Count forward beginning from a given number within the known sequence (up to 100).",
+       "ccss": "K.CC.A.2",
+       "lessons": [
+        "PK_Continue_patterns_beyond_10_10_13",
+        "PK_Continue_patterns_beyond_10_14_20"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Write numbers 0-20 and represent a number of objects with a written numeral.",
+       "ccss": "K.CC.A.3",
+       "lessons": [
+        "PK_Represent_1_2_and_3",
+        "PK_Represent_4_and_5",
+        "PK_Introduce_zero",
+        "PK_Represent_0_to_5",
+        "PK_Represent_6_7_and_8",
+        "PK_Represent_9_and_10"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Understand the relationship between numbers and quantities; connect counting to cardinality.",
+       "ccss": "K.CC.B.4",
+       "lessons": [
+        "PK_Find_1_2_and_3",
+        "PK_Find_4_and_5",
+        "PK_1_more",
+        "PK_1_less",
+        "PK_Find_0_to_5",
+        "PK_Find_6_7_and_8",
+        "PK_Find_9_and_10"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "core",
+       "title": "Count to answer 'how many?' questions about as many as 20 things.",
+       "ccss": "K.CC.B.5",
+       "lessons": [
+        "PK_Subitise_1_2_and_3",
+        "PK_Subitise_4_and_5",
+        "PK_Subitise_0_to_5",
+        "PK_Conceptual_subitising_to_5",
+        "PK_Conceptual_subitising",
+        "PK_Conceptual_subitising_to_10",
+        "PK_Make_arrangements_of_10",
+        "PK_Build_numbers_beyond_10_10_13",
+        "PK_Build_numbers_beyond_10_14_20",
+        "PK_Explore_sharing",
+        "PK_Sharing",
+        "PK_Explore_grouping"
+       ]
+      },
+      {
+       "level": 6,
+       "kind": "core",
+       "title": "Identify whether the number of objects in one group is greater than, less than, or equal to another.",
+       "ccss": "K.CC.C.6",
+       "lessons": [
+        "PK_Compare_amounts",
+        "PK_Compare_numbers_to_10"
+       ]
+      }
      ]
     },
     {
-     "level": 2,
-     "grade": "PK",
-     "title": "Count forward beginning from a given number within the known sequence (up to 100).",
-     "ccss": "K.CC.A.2",
-     "lessons": [
-      "PK_Continue_patterns_beyond_10_10_13",
-      "PK_Continue_patterns_beyond_10_14_20"
-     ]
-    },
-    {
-     "level": 3,
-     "grade": "PK",
-     "title": "Write numbers 0-20 and represent a number of objects with a written numeral.",
-     "ccss": "K.CC.A.3",
-     "lessons": [
-      "PK_Represent_1_2_and_3",
-      "PK_Represent_4_and_5",
-      "PK_Introduce_zero",
-      "PK_Represent_0_to_5",
-      "PK_Represent_6_7_and_8",
-      "PK_Represent_9_and_10"
-     ]
-    },
-    {
-     "level": 4,
-     "grade": "PK",
-     "title": "Understand the relationship between numbers and quantities; connect counting to cardinality.",
-     "ccss": "K.CC.B.4",
-     "lessons": [
-      "PK_Find_1_2_and_3",
-      "PK_Find_4_and_5",
-      "PK_1_more",
-      "PK_1_less",
-      "PK_Find_0_to_5",
-      "PK_Find_6_7_and_8",
-      "PK_Find_9_and_10"
-     ]
-    },
-    {
-     "level": 5,
-     "grade": "PK",
-     "title": "Count to answer 'how many?' questions about as many as 20 things.",
-     "ccss": "K.CC.B.5",
-     "lessons": [
-      "PK_Subitise_1_2_and_3",
-      "PK_Subitise_4_and_5",
-      "PK_Subitise_0_to_5",
-      "PK_Conceptual_subitising_to_5",
-      "PK_Conceptual_subitising",
-      "PK_Conceptual_subitising_to_10",
-      "PK_Make_arrangements_of_10",
-      "PK_Build_numbers_beyond_10_10_13",
-      "PK_Build_numbers_beyond_10_14_20",
-      "PK_Explore_sharing",
-      "PK_Sharing",
-      "PK_Explore_grouping"
-     ]
-    },
-    {
-     "level": 6,
-     "grade": "PK",
-     "title": "Identify whether the number of objects in one group is greater than, less than, or equal to another.",
-     "ccss": "K.CC.C.6",
-     "lessons": [
-      "PK_Compare_amounts",
-      "PK_Compare_numbers_to_10"
-     ]
-    },
-    {
-     "level": 7,
      "grade": "K",
-     "title": "Count to 100 by ones and by tens.",
-     "ccss": "K.CC.A.1",
-     "lessons": [
-      "K_Count_from_20_to_50",
-      "K_20_30_40_and_50",
-      "K_Count_in_10s",
-      "K_Count_from_50_to_100",
-      "K_Tens_to_100",
-      "K_Unitising",
-      "K_Months_of_the_year"
+     "name": "Kindergarten",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Count to 100 by ones and by tens.",
+       "ccss": "K.CC.A.1",
+       "lessons": [
+        "K_Count_from_20_to_50",
+        "K_20_30_40_and_50",
+        "K_Count_in_10s",
+        "K_Count_from_50_to_100",
+        "K_Tens_to_100",
+        "K_Unitising",
+        "K_Months_of_the_year"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Count forward beginning from a given number within the known sequence (up to 100).",
+       "ccss": "K.CC.A.2",
+       "lessons": [
+        "K_The_number_line_to_50",
+        "K_Estimate_on_a_number_line_to_50",
+        "K_The_number_line_to_100"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Write numbers 0-20 and represent a number of objects with a written numeral.",
+       "ccss": "K.CC.A.3",
+       "lessons": [
+        "K_Understand_20"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Understand the relationship between numbers and quantities; connect counting to cardinality.",
+       "ccss": "K.CC.B.4",
+       "lessons": [
+        "K_Count_objects",
+        "K_1_more_1_less",
+        "K_Ordinal_numbers"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "core",
+       "title": "Identify whether the number of objects in one group is greater than, less than, or equal to another.",
+       "ccss": "K.CC.C.6",
+       "lessons": [
+        "K_Compare_groups_by_matching"
+       ]
+      },
+      {
+       "level": 6,
+       "kind": "core",
+       "title": "Compare two numbers between 1 and 10 presented as written numerals.",
+       "ccss": "K.CC.C.7",
+       "lessons": [
+        "K_Compare_numbers",
+        "K_Compare_numbers_to_20",
+        "K_Order_numbers_to_20"
+       ]
+      },
+      {
+       "level": 7,
+       "kind": "core",
+       "title": "Compose and decompose numbers 11-19 into ten ones and some further ones.",
+       "ccss": "K.NBT.A.1",
+       "lessons": [
+        "K_Understand_10",
+        "K_Understand_11_12_and_13",
+        "K_Understand_14_15_and_16",
+        "K_Understand_17_18_and_19",
+        "K_Count_by_making_groups_of_tens",
+        "K_Groups_of_tens_and_ones",
+        "K_Partition_into_tens_and_ones"
+       ]
+      }
      ]
     },
     {
-     "level": 8,
-     "grade": "K",
-     "title": "Count forward beginning from a given number within the known sequence (up to 100).",
-     "ccss": "K.CC.A.2",
-     "lessons": [
-      "K_The_number_line_to_50",
-      "K_Estimate_on_a_number_line_to_50",
-      "K_The_number_line_to_100"
-     ]
-    },
-    {
-     "level": 9,
-     "grade": "K",
-     "title": "Write numbers 0-20 and represent a number of objects with a written numeral.",
-     "ccss": "K.CC.A.3",
-     "lessons": [
-      "K_Understand_20"
-     ]
-    },
-    {
-     "level": 10,
-     "grade": "K",
-     "title": "Understand the relationship between numbers and quantities; connect counting to cardinality.",
-     "ccss": "K.CC.B.4",
-     "lessons": [
-      "K_Count_objects",
-      "K_1_more_1_less",
-      "K_Ordinal_numbers"
-     ]
-    },
-    {
-     "level": 11,
-     "grade": "K",
-     "title": "Identify whether the number of objects in one group is greater than, less than, or equal to another.",
-     "ccss": "K.CC.C.6",
-     "lessons": [
-      "K_Compare_groups_by_matching"
-     ]
-    },
-    {
-     "level": 12,
-     "grade": "K",
-     "title": "Compare two numbers between 1 and 10 presented as written numerals.",
-     "ccss": "K.CC.C.7",
-     "lessons": [
-      "K_Compare_numbers",
-      "K_Compare_numbers_to_20",
-      "K_Order_numbers_to_20"
-     ]
-    },
-    {
-     "level": 13,
      "grade": "G1",
-     "title": "Count to 120, starting at any number less than 120.",
-     "ccss": "1.NBT.A.1",
-     "lessons": [
-      "G1_10s_and_1s_on_the_number_line_to_100",
-      "G1_Estimate_numbers_on_a_number_line",
-      "G1_Count_in_2s_5s_and_10s",
-      "G1_Count_in_3s",
-      "G1_Count_on_to_120"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "place_value",
-   "name": "Place value",
-   "icon": "grid",
-   "about": "Tens and ones up to millions and decimals: read, write, compare, round.",
-   "steps": [
-    {
-     "level": 1,
-     "grade": "K",
-     "title": "Compose and decompose numbers 11-19 into ten ones and some further ones.",
-     "ccss": "K.NBT.A.1",
-     "lessons": [
-      "K_Understand_10",
-      "K_Understand_11_12_and_13",
-      "K_Understand_14_15_and_16",
-      "K_Understand_17_18_and_19",
-      "K_Count_by_making_groups_of_tens",
-      "K_Groups_of_tens_and_ones",
-      "K_Partition_into_tens_and_ones"
-     ]
-    },
-    {
-     "level": 2,
-     "grade": "G1",
-     "title": "Understand place value (tens and ones) for two-digit numbers.",
-     "ccss": "1.NBT.B.2",
-     "lessons": [
-      "G1_Recognise_tens_and_ones",
-      "G1_Partition_numbers_to_100",
-      "G1_Bonds_to_100_tens"
-     ]
-    },
-    {
-     "level": 3,
-     "grade": "G1",
-     "title": "Compare two two-digit numbers using >, =, <.",
-     "ccss": "1.NBT.B.3",
-     "lessons": [
-      "G1_Compare_objects",
-      "G1_Compare_numbers",
-      "G1_Order_objects_and_numbers"
+     "name": "Grade 1",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Count to 120, starting at any number less than 120.",
+       "ccss": "1.NBT.A.1",
+       "lessons": [
+        "G1_10s_and_1s_on_the_number_line_to_100",
+        "G1_Estimate_numbers_on_a_number_line",
+        "G1_Count_in_2s_5s_and_10s",
+        "G1_Count_in_3s",
+        "G1_Count_on_to_120"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Understand place value (tens and ones) for two-digit numbers.",
+       "ccss": "1.NBT.B.2",
+       "lessons": [
+        "G1_Recognise_tens_and_ones",
+        "G1_Partition_numbers_to_100",
+        "G1_Bonds_to_100_tens"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Compare two two-digit numbers using >, =, <.",
+       "ccss": "1.NBT.B.3",
+       "lessons": [
+        "G1_Compare_objects",
+        "G1_Compare_numbers",
+        "G1_Order_objects_and_numbers"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "optional",
+       "title": "Count within 1000; skip-count by 5s, 10s, and 100s.",
+       "ccss": "2.NBT.A.2",
+       "lessons": [
+        "G1_The_10_times_table"
+       ]
+      }
      ]
     },
     {
-     "level": 4,
      "grade": "G2",
-     "title": "Understand that the three digits of a three-digit number represent hundreds/tens/ones.",
-     "ccss": "2.NBT.A.1",
-     "lessons": [
-      "G2_Hundreds",
-      "G2_Represent_numbers_to_1000",
-      "G2_Hundreds_tens_and_ones"
+     "name": "Grade 2",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Understand that the three digits of a three-digit number represent hundreds/tens/ones.",
+       "ccss": "2.NBT.A.1",
+       "lessons": [
+        "G2_Hundreds",
+        "G2_Represent_numbers_to_1000",
+        "G2_Hundreds_tens_and_ones"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Count within 1000; skip-count by 5s, 10s, and 100s.",
+       "ccss": "2.NBT.A.2",
+       "lessons": [
+        "G2_Count_in_50s",
+        "G2_Multiples_of_5_and_10",
+        "G2_Multiples_of_10"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Read and write numbers to 1000 using numerals, names, and expanded form.",
+       "ccss": "2.NBT.A.3",
+       "lessons": [
+        "G2_Flexible_partitioning_of_numbers_to_1000",
+        "G2_Read_write_numbers_to_1000"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Compare two three-digit numbers using >, =, <.",
+       "ccss": "2.NBT.A.4",
+       "lessons": [
+        "G2_Compare_numbers_to_1000"
+       ]
+      }
      ]
     },
     {
-     "level": 5,
-     "grade": "G2",
-     "title": "Count within 1000; skip-count by 5s, 10s, and 100s.",
-     "ccss": "2.NBT.A.2",
-     "lessons": [
-      "G2_Count_in_50s",
-      "G2_Multiples_of_5_and_10",
-      "G2_Multiples_of_10"
-     ]
-    },
-    {
-     "level": 6,
-     "grade": "G2",
-     "title": "Read and write numbers to 1000 using numerals, names, and expanded form.",
-     "ccss": "2.NBT.A.3",
-     "lessons": [
-      "G2_Flexible_partitioning_of_numbers_to_1000",
-      "G2_Read_write_numbers_to_1000"
-     ]
-    },
-    {
-     "level": 7,
-     "grade": "G2",
-     "title": "Compare two three-digit numbers using >, =, <.",
-     "ccss": "2.NBT.A.4",
-     "lessons": [
-      "G2_Compare_numbers_to_1000"
-     ]
-    },
-    {
-     "level": 8,
      "grade": "G3",
-     "title": "Use place value understanding to round whole numbers to the nearest 10 or 100.",
-     "ccss": "3.NBT.A.1",
-     "lessons": [
-      "G3_Number_line_to_10000",
-      "G3_Estimate_on_a_number_line_to_10000",
-      "G3_Round_to_the_nearest_10",
-      "G3_Round_to_the_nearest_100",
-      "G3_Round_to_the_nearest_1000",
-      "G3_Round_to_nearest_10_100_or_1000"
+     "name": "Grade 3",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Use place value understanding to round whole numbers to the nearest 10 or 100.",
+       "ccss": "3.NBT.A.1",
+       "lessons": [
+        "G3_Number_line_to_10000",
+        "G3_Estimate_on_a_number_line_to_10000",
+        "G3_Round_to_the_nearest_10",
+        "G3_Round_to_the_nearest_100",
+        "G3_Round_to_the_nearest_1000",
+        "G3_Round_to_nearest_10_100_or_1000"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "optional",
+       "title": "Understand that the three digits of a three-digit number represent hundreds/tens/ones.",
+       "ccss": "2.NBT.A.1",
+       "lessons": [
+        "G3_Represent_numbers_to_1000",
+        "G3_Partition_numbers_to_1000"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "optional",
+       "title": "Recognize that in a multi-digit whole number, a digit in one place represents ten times what it would in the place…",
+       "ccss": "4.NBT.A.1",
+       "lessons": [
+        "G3_Thousands",
+        "G3_Divide_by_10"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "optional",
+       "title": "Read and write multi-digit whole numbers using base-ten numerals, names, and expanded form; compare.",
+       "ccss": "4.NBT.A.2",
+       "lessons": [
+        "G3_Represent_numbers_to_10000"
+       ]
+      }
      ]
     },
     {
-     "level": 9,
      "grade": "G4",
-     "title": "Recognize that in a multi-digit whole number, a digit in one place represents ten times what it would in the place…",
-     "ccss": "4.NBT.A.1",
-     "lessons": [
-      "G4_Thousandths_as_decimals",
-      "G4_Multiply_divide_multiples_of_10_basic_facts",
-      "G4_Place_value_10_times_and_one_tenth"
+     "name": "Grade 4",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Recognize that in a multi-digit whole number, a digit in one place represents ten times what it would in the place…",
+       "ccss": "4.NBT.A.1",
+       "lessons": [
+        "G4_Thousandths_as_decimals",
+        "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "G4_Place_value_10_times_and_one_tenth"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "optional",
+       "title": "6.NS.C.6",
+       "ccss": "6.NS.C.6",
+       "lessons": [
+        "G4_Understand_negative_numbers",
+        "G4_Count_through_zero_in_multiples"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "optional",
+       "title": "6.NS.C.7",
+       "ccss": "6.NS.C.7",
+       "lessons": [
+        "G4_Find_the_difference"
+       ]
+      }
      ]
     },
     {
-     "level": 10,
      "grade": "G5",
-     "title": "Recognize that in a multi-digit number, a digit in one place represents 10 times as much as the place to its right…",
-     "ccss": "5.NBT.A.1",
-     "lessons": [
-      "G5_Compare_digit_values"
-     ]
-    },
-    {
-     "level": 11,
-     "grade": "G5",
-     "title": "Explain patterns in the number of zeros of the product when multiplying a number by powers of 10.",
-     "ccss": "5.NBT.A.2",
-     "lessons": [
-      "G5_Multiply_by_10_100_and_1000",
-      "G5_Divide_by_10_100_and_1000",
-      "G5_Powers_of_10_with_exponents"
+     "name": "Grade 5",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Recognize that in a multi-digit number, a digit in one place represents 10 times as much as the place to its right…",
+       "ccss": "5.NBT.A.1",
+       "lessons": [
+        "G5_Compare_digit_values"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Explain patterns in the number of zeros of the product when multiplying a number by powers of 10.",
+       "ccss": "5.NBT.A.2",
+       "lessons": [
+        "G5_Multiply_by_10_100_and_1000",
+        "G5_Divide_by_10_100_and_1000",
+        "G5_Powers_of_10_with_exponents"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "optional",
+       "title": "6.NS.C.6",
+       "ccss": "6.NS.C.6",
+       "lessons": [
+        "G5_Negative_numbers"
+       ]
+      }
      ]
     }
    ]
   },
   {
-   "id": "add_sub",
-   "name": "Addition & subtraction",
+   "id": "addition-subtraction",
+   "name": "Addition and Subtraction",
    "icon": "plusminus",
    "about": "Joining and separating, number bonds, mental and written methods.",
-   "steps": [
+   "rungs": [
     {
-     "level": 1,
      "grade": "PK",
-     "title": "Represent addition and subtraction with objects, fingers, drawings, sounds, etc.",
-     "ccss": "K.OA.A.1",
-     "lessons": [
-      "PK_Double_to_8_find_a_double",
-      "PK_Double_to_8_make_a_double",
-      "PK_Combine_2_groups",
-      "PK_Bonds_to_10_3_parts",
-      "PK_Doubles_to_10_find_a_double",
-      "PK_Doubles_to_10_make_a_double",
-      "PK_Add_more",
-      "PK_How_many_did_I_add",
-      "PK_Take_away",
-      "PK_How_many_did_I_take_away",
-      "PK_Grouping",
-      "PK_Play_with_and_build_doubles"
+     "name": "PK4",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Represent addition and subtraction with objects, fingers, drawings, sounds, etc.",
+       "ccss": "K.OA.A.1",
+       "lessons": [
+        "PK_Double_to_8_find_a_double",
+        "PK_Double_to_8_make_a_double",
+        "PK_Combine_2_groups",
+        "PK_Bonds_to_10_3_parts",
+        "PK_Doubles_to_10_find_a_double",
+        "PK_Doubles_to_10_make_a_double",
+        "PK_Add_more",
+        "PK_How_many_did_I_add",
+        "PK_Take_away",
+        "PK_How_many_did_I_take_away",
+        "PK_Grouping",
+        "PK_Play_with_and_build_doubles"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Decompose numbers less than or equal to 10 into pairs in more than one way.",
+       "ccss": "K.OA.A.3",
+       "lessons": [
+        "PK_Composition_of_1_2_and_3",
+        "PK_Composition_of_4_and_5",
+        "PK_Composition_of_1_5",
+        "PK_Composition",
+        "PK_Composition_of_6_7_and_8",
+        "PK_Composition_to_10",
+        "PK_Bonds_to_10_2_parts",
+        "PK_Even_and_odd_sharing"
+       ]
+      }
      ]
     },
     {
-     "level": 2,
-     "grade": "PK",
-     "title": "Decompose numbers less than or equal to 10 into pairs in more than one way.",
-     "ccss": "K.OA.A.3",
-     "lessons": [
-      "PK_Composition_of_1_2_and_3",
-      "PK_Composition_of_4_and_5",
-      "PK_Composition_of_1_5",
-      "PK_Composition",
-      "PK_Composition_of_6_7_and_8",
-      "PK_Composition_to_10",
-      "PK_Bonds_to_10_2_parts",
-      "PK_Even_and_odd_sharing"
-     ]
-    },
-    {
-     "level": 3,
      "grade": "K",
-     "title": "Represent addition and subtraction with objects, fingers, drawings, sounds, etc.",
-     "ccss": "K.OA.A.1",
-     "lessons": [
-      "K_Introduce_parts_and_wholes",
-      "K_Write_number_sentences",
-      "K_Fact_families_addition_facts",
-      "K_Addition_add_together",
-      "K_Subtraction_find_a_part",
-      "K_Fact_families_the_eight_facts",
-      "K_Subtraction_take_away_cross_out",
-      "K_Subtraction_on_a_number_line",
-      "K_Doubles",
-      "K_Missing_number_problems",
-      "K_Add_equal_groups"
+     "name": "Kindergarten",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Represent addition and subtraction with objects, fingers, drawings, sounds, etc.",
+       "ccss": "K.OA.A.1",
+       "lessons": [
+        "K_Introduce_parts_and_wholes",
+        "K_Write_number_sentences",
+        "K_Fact_families_addition_facts",
+        "K_Addition_add_together",
+        "K_Subtraction_find_a_part",
+        "K_Fact_families_the_eight_facts",
+        "K_Subtraction_take_away_cross_out",
+        "K_Subtraction_on_a_number_line",
+        "K_Doubles",
+        "K_Missing_number_problems",
+        "K_Add_equal_groups"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Solve addition and subtraction word problems within 10.",
+       "ccss": "K.OA.A.2",
+       "lessons": [
+        "K_Addition_add_more",
+        "K_Addition_problems"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Decompose numbers less than or equal to 10 into pairs in more than one way.",
+       "ccss": "K.OA.A.3",
+       "lessons": [
+        "K_Part_whole_model",
+        "K_Number_bonds_within_10",
+        "K_Systematic_number_bonds_within_10",
+        "K_Find_a_part",
+        "K_Find_a_quarter_of_a_quantity"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "For any number from 1 to 9, find the number that makes 10 when added to the given number.",
+       "ccss": "K.OA.A.4",
+       "lessons": [
+        "K_Number_bonds_to_10"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "core",
+       "title": "Fluently add and subtract within 5.",
+       "ccss": "K.OA.A.5",
+       "lessons": [
+        "K_Add_subtract_within_5_column"
+       ]
+      }
      ]
     },
     {
-     "level": 4,
-     "grade": "K",
-     "title": "Solve addition and subtraction word problems within 10.",
-     "ccss": "K.OA.A.2",
-     "lessons": [
-      "K_Addition_add_more",
-      "K_Addition_problems"
-     ]
-    },
-    {
-     "level": 5,
-     "grade": "K",
-     "title": "Decompose numbers less than or equal to 10 into pairs in more than one way.",
-     "ccss": "K.OA.A.3",
-     "lessons": [
-      "K_Part_whole_model",
-      "K_Number_bonds_within_10",
-      "K_Systematic_number_bonds_within_10",
-      "K_Find_a_part",
-      "K_Find_a_quarter_of_a_quantity"
-     ]
-    },
-    {
-     "level": 6,
-     "grade": "K",
-     "title": "For any number from 1 to 9, find the number that makes 10 when added to the given number.",
-     "ccss": "K.OA.A.4",
-     "lessons": [
-      "K_Number_bonds_to_10"
-     ]
-    },
-    {
-     "level": 7,
-     "grade": "K",
-     "title": "Fluently add and subtract within 5.",
-     "ccss": "K.OA.A.5",
-     "lessons": [
-      "K_Add_subtract_within_5_column"
-     ]
-    },
-    {
-     "level": 8,
      "grade": "G1",
-     "title": "Add within 100, including adding a two-digit number and a one-digit number.",
-     "ccss": "1.NBT.C.4",
-     "lessons": [
-      "G1_Add_to_the_next_10",
-      "G1_Add_across_a_10",
-      "G1_Add_and_subtract_10s",
-      "G1_Add_two_2digit_not_across_10",
-      "G1_Add_two_2digit_across_10",
-      "G1_Mixed_addition_and_subtraction"
+     "name": "Grade 1",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Add within 100, including adding a two-digit number and a one-digit number.",
+       "ccss": "1.NBT.C.4",
+       "lessons": [
+        "G1_Add_to_the_next_10",
+        "G1_Add_across_a_10",
+        "G1_Add_and_subtract_10s",
+        "G1_Add_two_2digit_not_across_10",
+        "G1_Add_two_2digit_across_10",
+        "G1_Mixed_addition_and_subtraction"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Given a two-digit number, mentally find 10 more or 10 less.",
+       "ccss": "1.NBT.C.5",
+       "lessons": [
+        "G1_10_more_10_less"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Subtract multiples of 10 in the range 10-90 from multiples of 10.",
+       "ccss": "1.NBT.C.6",
+       "lessons": [
+        "G1_Subtract_two_2digit_not_across_10",
+        "G1_Subtract_two_2digit_across_10"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Use addition and subtraction within 20 to solve word problems.",
+       "ccss": "1.OA.A.1",
+       "lessons": [
+        "G1_Word_problems_within_20_bar_models"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "core",
+       "title": "Solve word problems that call for adding three whole numbers whose sum is less than or equal to 20.",
+       "ccss": "1.OA.A.2",
+       "lessons": [
+        "G1_Add_three_1digit_numbers"
+       ]
+      },
+      {
+       "level": 6,
+       "kind": "core",
+       "title": "Understand subtraction as an unknown-addend problem.",
+       "ccss": "1.OA.B.4",
+       "lessons": [
+        "G1_Related_facts"
+       ]
+      },
+      {
+       "level": 7,
+       "kind": "core",
+       "title": "Add and subtract within 20; fluently within 10.",
+       "ccss": "1.OA.C.6",
+       "lessons": [
+        "G1_Bonds_to_10",
+        "G1_Subtract_from_a_10",
+        "G1_Subtract_1digit_from_2digit_across_10"
+       ]
+      },
+      {
+       "level": 8,
+       "kind": "core",
+       "title": "Understand the meaning of the equal sign.",
+       "ccss": "1.OA.D.7",
+       "lessons": [
+        "G1_Compare_number_sentences"
+       ]
+      },
+      {
+       "level": 9,
+       "kind": "core",
+       "title": "Determine the unknown whole number in an addition or subtraction equation.",
+       "ccss": "1.OA.D.8",
+       "lessons": [
+        "G1_Missing_number_problems"
+       ]
+      }
      ]
     },
     {
-     "level": 9,
-     "grade": "G1",
-     "title": "Given a two-digit number, mentally find 10 more or 10 less.",
-     "ccss": "1.NBT.C.5",
-     "lessons": [
-      "G1_10_more_10_less"
-     ]
-    },
-    {
-     "level": 10,
-     "grade": "G1",
-     "title": "Subtract multiples of 10 in the range 10-90 from multiples of 10.",
-     "ccss": "1.NBT.C.6",
-     "lessons": [
-      "G1_Subtract_two_2digit_not_across_10",
-      "G1_Subtract_two_2digit_across_10"
-     ]
-    },
-    {
-     "level": 11,
-     "grade": "G1",
-     "title": "Use addition and subtraction within 20 to solve word problems.",
-     "ccss": "1.OA.A.1",
-     "lessons": [
-      "G1_Word_problems_within_20_bar_models"
-     ]
-    },
-    {
-     "level": 12,
-     "grade": "G1",
-     "title": "Solve word problems that call for adding three whole numbers whose sum is less than or equal to 20.",
-     "ccss": "1.OA.A.2",
-     "lessons": [
-      "G1_Add_three_1digit_numbers"
-     ]
-    },
-    {
-     "level": 13,
-     "grade": "G1",
-     "title": "Understand subtraction as an unknown-addend problem.",
-     "ccss": "1.OA.B.4",
-     "lessons": [
-      "G1_Related_facts"
-     ]
-    },
-    {
-     "level": 14,
-     "grade": "G1",
-     "title": "Add and subtract within 20; fluently within 10.",
-     "ccss": "1.OA.C.6",
-     "lessons": [
-      "G1_Bonds_to_10",
-      "G1_Subtract_from_a_10",
-      "G1_Subtract_1digit_from_2digit_across_10"
-     ]
-    },
-    {
-     "level": 15,
-     "grade": "G1",
-     "title": "Understand the meaning of the equal sign.",
-     "ccss": "1.OA.D.7",
-     "lessons": [
-      "G1_Compare_number_sentences"
-     ]
-    },
-    {
-     "level": 16,
-     "grade": "G1",
-     "title": "Determine the unknown whole number in an addition or subtraction equation.",
-     "ccss": "1.OA.D.8",
-     "lessons": [
-      "G1_Missing_number_problems"
-     ]
-    },
-    {
-     "level": 17,
      "grade": "G2",
-     "title": "Fluently add and subtract within 100.",
-     "ccss": "2.NBT.B.5",
-     "lessons": [
-      "G2_Add_and_subtract_10s",
-      "G2_Make_connections",
-      "G2_Complements_to_100",
-      "G2_Make_decisions"
+     "name": "Grade 2",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Fluently add and subtract within 100.",
+       "ccss": "2.NBT.B.5",
+       "lessons": [
+        "G2_Add_and_subtract_10s",
+        "G2_Make_connections",
+        "G2_Complements_to_100",
+        "G2_Make_decisions"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Add up to four two-digit numbers using strategies based on place value.",
+       "ccss": "2.NBT.B.6",
+       "lessons": [
+        "G2_Add_up_to_four_two_digit_numbers"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Add and subtract within 1000.",
+       "ccss": "2.NBT.B.7",
+       "lessons": [
+        "G2_Add_and_subtract_100s",
+        "G2_Add_10s_across_a_100",
+        "G2_Subtract_10s_across_a_100",
+        "G2_Add_two_numbers_no_exchange",
+        "G2_Add_two_numbers_across_a_10",
+        "G2_Add_two_numbers_across_a_100",
+        "G2_Subtract_two_numbers_across_a_10",
+        "G2_Subtract_two_numbers_across_a_100",
+        "G2_Add_2digit_and_3digit_numbers",
+        "G2_Subtract_2digit_from_3digit",
+        "G2_Estimate_answers",
+        "G2_Inverse_operations",
+        "G2_Equivalent_masses_kilograms_and_grams",
+        "G2_Equivalent_capacities_and_volumes_litres_and_millilitres"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Use addition and subtraction within 100 to solve one- and two-step word problems.",
+       "ccss": "2.OA.A.1",
+       "lessons": [
+        "G2_One_step_word_problems_bar_models",
+        "G2_Two_step_word_problems"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "core",
+       "title": "Fluently add and subtract within 20 using mental strategies.",
+       "ccss": "2.OA.B.2",
+       "lessons": [
+        "G2_Apply_number_bonds_within_10"
+       ]
+      },
+      {
+       "level": 6,
+       "kind": "optional",
+       "title": "Use addition and subtraction within 20 to solve word problems.",
+       "ccss": "1.OA.A.1",
+       "lessons": [
+        "G2_Find_change"
+       ]
+      }
      ]
     },
     {
-     "level": 18,
-     "grade": "G2",
-     "title": "Add up to four two-digit numbers using strategies based on place value.",
-     "ccss": "2.NBT.B.6",
-     "lessons": [
-      "G2_Add_up_to_four_two_digit_numbers"
-     ]
-    },
-    {
-     "level": 19,
-     "grade": "G2",
-     "title": "Add and subtract within 1000.",
-     "ccss": "2.NBT.B.7",
-     "lessons": [
-      "G2_Add_and_subtract_100s",
-      "G2_Add_10s_across_a_100",
-      "G2_Subtract_10s_across_a_100",
-      "G2_Add_two_numbers_no_exchange",
-      "G2_Add_two_numbers_across_a_10",
-      "G2_Add_two_numbers_across_a_100",
-      "G2_Subtract_two_numbers_across_a_10",
-      "G2_Subtract_two_numbers_across_a_100",
-      "G2_Add_2digit_and_3digit_numbers",
-      "G2_Subtract_2digit_from_3digit",
-      "G2_Estimate_answers",
-      "G2_Inverse_operations",
-      "G2_Equivalent_masses_kilograms_and_grams",
-      "G2_Equivalent_capacities_and_volumes_litres_and_millilitres"
-     ]
-    },
-    {
-     "level": 20,
-     "grade": "G2",
-     "title": "Use addition and subtraction within 100 to solve one- and two-step word problems.",
-     "ccss": "2.OA.A.1",
-     "lessons": [
-      "G2_One_step_word_problems_bar_models",
-      "G2_Two_step_word_problems"
-     ]
-    },
-    {
-     "level": 21,
-     "grade": "G2",
-     "title": "Fluently add and subtract within 20 using mental strategies.",
-     "ccss": "2.OA.B.2",
-     "lessons": [
-      "G2_Apply_number_bonds_within_10"
-     ]
-    },
-    {
-     "level": 22,
      "grade": "G3",
-     "title": "Fluently add and subtract within 1000.",
-     "ccss": "3.NBT.A.2",
-     "lessons": [
-      "G3_Add_two_4digit_numbers_one_exchange",
-      "G3_Add_two_4digit_numbers_more_than_one_exchange",
-      "G3_Subtract_two_4digit_numbers_one_exchange",
-      "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models"
+     "name": "Grade 3",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Fluently add and subtract within 1000.",
+       "ccss": "3.NBT.A.2",
+       "lessons": [
+        "G3_Add_two_4digit_numbers_one_exchange",
+        "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "G3_Subtract_two_4digit_numbers_one_exchange",
+        "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "optional",
+       "title": "Mentally add 10 or 100 to a given number 100-900, and similarly subtract.",
+       "ccss": "2.NBT.B.8",
+       "lessons": [
+        "G3_Find_1_10_100_1000_more_or_less"
+       ]
+      }
      ]
     },
     {
-     "level": 23,
      "grade": "G4",
-     "title": "Fluently add and subtract multi-digit whole numbers using the standard algorithm.",
-     "ccss": "4.NBT.B.4",
-     "lessons": [
-      "G4_Multi_step_addition_and_subtraction_problems",
-      "G4_Use_known_facts_to_add_and_subtract_decimals_within_1",
-      "G4_Add_and_subtract_decimals_across_1"
+     "name": "Grade 4",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Fluently add and subtract multi-digit whole numbers using the standard algorithm.",
+       "ccss": "4.NBT.B.4",
+       "lessons": [
+        "G4_Multi_step_addition_and_subtraction_problems",
+        "G4_Use_known_facts_to_add_and_subtract_decimals_within_1",
+        "G4_Add_and_subtract_decimals_across_1"
+       ]
+      }
      ]
     }
    ]
   },
   {
-   "id": "mult_div",
-   "name": "Multiplication & division",
+   "id": "multiplication-division-operations",
+   "name": "Multiplication, Division, Operations",
    "icon": "times",
-   "about": "Equal groups, arrays, times tables, factors, written methods, expressions.",
-   "steps": [
+   "about": "Equal groups, arrays, times tables, factors, written methods, expressions and patterns.",
+   "rungs": [
     {
-     "level": 1,
+     "grade": "G1",
+     "name": "Grade 1",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "optional",
+       "title": "Determine whether a group of objects has an odd or even number of members.",
+       "ccss": "2.OA.C.3",
+       "lessons": [
+        "G1_The_2_times_table",
+        "G1_Divide_by_2",
+        "G1_Doubling_and_halving",
+        "G1_Odd_and_even_numbers"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "optional",
+       "title": "Interpret products of whole numbers (e.g., 5 x 7 as 5 groups of 7).",
+       "ccss": "3.OA.A.1",
+       "lessons": [
+        "G1_Introduce_the_multiplication_symbol",
+        "G1_Multiplication_sentences"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "optional",
+       "title": "Interpret whole-number quotients.",
+       "ccss": "3.OA.A.2",
+       "lessons": [
+        "G1_Make_equal_groups_sharing",
+        "G1_Divide_by_10",
+        "G1_Divide_by_5"
+       ]
+      }
+     ]
+    },
+    {
      "grade": "G2",
-     "title": "Determine whether a group of objects has an odd or even number of members.",
-     "ccss": "2.OA.C.3",
-     "lessons": [
-      "G2_Multiples_of_2",
-      "G2_Doubling_and_halving",
-      "G2_Odd_and_even_numbers"
+     "name": "Grade 2",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Determine whether a group of objects has an odd or even number of members.",
+       "ccss": "2.OA.C.3",
+       "lessons": [
+        "G2_Multiples_of_2",
+        "G2_Doubling_and_halving",
+        "G2_Odd_and_even_numbers"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Use addition to find the total number of objects arranged in rectangular arrays.",
+       "ccss": "2.OA.C.4",
+       "lessons": [
+        "G2_Multiplication_equal_groups",
+        "G2_Use_arrays",
+        "G2_Multiply_by_3",
+        "G2_The_3_times_table",
+        "G2_Multiply_by_4",
+        "G2_The_4_times_table",
+        "G2_Reasoning_about_multiplication"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "optional",
+       "title": "Interpret whole-number quotients.",
+       "ccss": "3.OA.A.2",
+       "lessons": [
+        "G2_Sharing_and_grouping",
+        "G2_Divide_2digit_by_1digit_no_exchange",
+        "G2_Divide_2digit_by_1digit_flexible_partitioning",
+        "G2_Divide_2digit_by_1digit_with_remainders"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "optional",
+       "title": "Use multiplication and division within 100 to solve word problems.",
+       "ccss": "3.OA.A.3",
+       "lessons": [
+        "G2_How_many_ways"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "optional",
+       "title": "Apply properties of operations as strategies to multiply and divide.",
+       "ccss": "3.OA.B.5",
+       "lessons": [
+        "G2_Multiply_a_2digit_number_by_a_1digit_number_with_exchange"
+       ]
+      }
      ]
     },
     {
-     "level": 2,
-     "grade": "G2",
-     "title": "Use addition to find the total number of objects arranged in rectangular arrays.",
-     "ccss": "2.OA.C.4",
-     "lessons": [
-      "G2_Multiplication_equal_groups",
-      "G2_Use_arrays",
-      "G2_Multiply_by_3",
-      "G2_The_3_times_table",
-      "G2_Multiply_by_4",
-      "G2_The_4_times_table",
-      "G2_Reasoning_about_multiplication"
-     ]
-    },
-    {
-     "level": 3,
      "grade": "G3",
-     "title": "Multiply one-digit whole numbers by multiples of 10 (10-90).",
-     "ccss": "3.NBT.A.3",
-     "lessons": [
-      "G3_Multiply_by_100",
-      "G3_Multiply_2digit_by_1digit"
+     "name": "Grade 3",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Multiply one-digit whole numbers by multiples of 10 (10-90).",
+       "ccss": "3.NBT.A.3",
+       "lessons": [
+        "G3_Multiply_by_100",
+        "G3_Multiply_2digit_by_1digit"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Apply properties of operations as strategies to multiply and divide.",
+       "ccss": "3.OA.B.5",
+       "lessons": [
+        "G3_Multiply_three_numbers",
+        "G3_Informal_written_methods_for_multiplication",
+        "G3_Divide_2digit_by_1digit_2",
+        "G3_Efficient_multiplication",
+        "G3_Properties_of_multiplication"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Solve two-step word problems using the four operations.",
+       "ccss": "3.OA.D.8",
+       "lessons": [
+        "G3_Two_step_word_problems_with_the_four_operations"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Identify arithmetic patterns (including patterns in the addition or multiplication table).",
+       "ccss": "3.OA.D.9",
+       "lessons": [
+        "G3_Find_the_rule_in_an_input_output_table",
+        "G3_Patterns_on_the_multiplication_table"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "optional",
+       "title": "Multiply a whole number of up to four digits by a one-digit number; two two-digit numbers.",
+       "ccss": "4.NBT.B.5",
+       "lessons": [
+        "G3_Multiply_a_3_digit_number_by_a_1_digit_number"
+       ]
+      }
      ]
     },
     {
-     "level": 4,
-     "grade": "G3",
-     "title": "Apply properties of operations as strategies to multiply and divide.",
-     "ccss": "3.OA.B.5",
-     "lessons": [
-      "G3_Multiply_three_numbers",
-      "G3_Informal_written_methods_for_multiplication",
-      "G3_Divide_2digit_by_1digit_2",
-      "G3_Efficient_multiplication",
-      "G3_Properties_of_multiplication"
-     ]
-    },
-    {
-     "level": 5,
-     "grade": "G3",
-     "title": "Solve two-step word problems using the four operations.",
-     "ccss": "3.OA.D.8",
-     "lessons": [
-      "G3_Two_step_word_problems_with_the_four_operations"
-     ]
-    },
-    {
-     "level": 6,
-     "grade": "G3",
-     "title": "Identify arithmetic patterns (including patterns in the addition or multiplication table).",
-     "ccss": "3.OA.D.9",
-     "lessons": [
-      "G3_Find_the_rule_in_an_input_output_table",
-      "G3_Patterns_on_the_multiplication_table"
-     ]
-    },
-    {
-     "level": 7,
      "grade": "G4",
-     "title": "Multiply a whole number of up to four digits by a one-digit number; two two-digit numbers.",
-     "ccss": "4.NBT.B.5",
-     "lessons": [
-      "G4_Multiply_2digit_by_2digit"
+     "name": "Grade 4",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Multiply a whole number of up to four digits by a one-digit number; two two-digit numbers.",
+       "ccss": "4.NBT.B.5",
+       "lessons": [
+        "G4_Multiply_2digit_by_2digit"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Find whole-number quotients and remainders with up to four-digit dividends and one-digit divisors.",
+       "ccss": "4.NBT.B.6",
+       "lessons": [
+        "G4_Short_division",
+        "G4_Divide_4digit_by_1digit",
+        "G4_Divide_with_remainders",
+        "G4_Efficient_division"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Interpret a multiplication equation as a comparison (multiplicative comparison).",
+       "ccss": "4.OA.A.1",
+       "lessons": [
+        "G4_Multiplicative_comparison_times_as_many"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Multiply or divide to solve word problems involving multiplicative comparison.",
+       "ccss": "4.OA.A.2",
+       "lessons": [
+        "G4_Solve_problems_mult_and_div",
+        "G4_Multiplicative_comparison_word_problems"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "core",
+       "title": "Solve multistep word problems with whole numbers and interpret remainders.",
+       "ccss": "4.OA.A.3",
+       "lessons": [
+        "G4_Find_missing_numbers",
+        "G4_Solve_problems_with_multiplication",
+        "G4_Divide_and_interpret_the_remainder"
+       ]
+      },
+      {
+       "level": 6,
+       "kind": "core",
+       "title": "Find factor pairs for whole numbers 1-100; identify prime/composite.",
+       "ccss": "4.OA.B.4",
+       "lessons": [
+        "G4_Multiples",
+        "G4_Common_multiples",
+        "G4_Factors",
+        "G4_Common_factors",
+        "G4_Prime_numbers",
+        "G4_Multiples_of_10_100_and_1000"
+       ]
+      },
+      {
+       "level": 7,
+       "kind": "core",
+       "title": "Generate a number or shape pattern that follows a given rule.",
+       "ccss": "4.OA.C.5",
+       "lessons": [
+        "G4_Extend_growing_shape_patterns",
+        "G4_Find_emergent_features",
+        "G4_Follow_a_given_rule_to_extend_a_number_pattern"
+       ]
+      },
+      {
+       "level": 8,
+       "kind": "optional",
+       "title": "Fluently multiply multi-digit whole numbers using the standard algorithm.",
+       "ccss": "5.NBT.B.5",
+       "lessons": [
+        "G4_Multiply_4digit_by_2digit"
+       ]
+      },
+      {
+       "level": 9,
+       "kind": "optional",
+       "title": "6.EE.A.1",
+       "ccss": "6.EE.A.1",
+       "lessons": [
+        "G4_Cube_numbers"
+       ]
+      }
      ]
     },
     {
-     "level": 8,
-     "grade": "G4",
-     "title": "Find whole-number quotients and remainders with up to four-digit dividends and one-digit divisors.",
-     "ccss": "4.NBT.B.6",
-     "lessons": [
-      "G4_Short_division",
-      "G4_Divide_4digit_by_1digit",
-      "G4_Divide_with_remainders",
-      "G4_Efficient_division"
-     ]
-    },
-    {
-     "level": 9,
-     "grade": "G4",
-     "title": "Interpret a multiplication equation as a comparison (multiplicative comparison).",
-     "ccss": "4.OA.A.1",
-     "lessons": [
-      "G4_Multiplicative_comparison_times_as_many"
-     ]
-    },
-    {
-     "level": 10,
-     "grade": "G4",
-     "title": "Multiply or divide to solve word problems involving multiplicative comparison.",
-     "ccss": "4.OA.A.2",
-     "lessons": [
-      "G4_Solve_problems_mult_and_div",
-      "G4_Multiplicative_comparison_word_problems"
-     ]
-    },
-    {
-     "level": 11,
-     "grade": "G4",
-     "title": "Solve multistep word problems with whole numbers and interpret remainders.",
-     "ccss": "4.OA.A.3",
-     "lessons": [
-      "G4_Find_missing_numbers",
-      "G4_Solve_problems_with_multiplication",
-      "G4_Divide_and_interpret_the_remainder"
-     ]
-    },
-    {
-     "level": 12,
-     "grade": "G4",
-     "title": "Find factor pairs for whole numbers 1-100; identify prime/composite.",
-     "ccss": "4.OA.B.4",
-     "lessons": [
-      "G4_Multiples",
-      "G4_Common_multiples",
-      "G4_Factors",
-      "G4_Common_factors",
-      "G4_Prime_numbers",
-      "G4_Multiples_of_10_100_and_1000"
-     ]
-    },
-    {
-     "level": 13,
-     "grade": "G4",
-     "title": "Generate a number or shape pattern that follows a given rule.",
-     "ccss": "4.OA.C.5",
-     "lessons": [
-      "G4_Extend_growing_shape_patterns",
-      "G4_Find_emergent_features",
-      "G4_Follow_a_given_rule_to_extend_a_number_pattern"
-     ]
-    },
-    {
-     "level": 14,
      "grade": "G5",
-     "title": "Use parentheses, brackets, or braces in numerical expressions.",
-     "ccss": "5.OA.A.1",
-     "lessons": [
-      "G5_Order_of_operations",
-      "G5_Evaluate_expressions_with_brackets"
-     ]
-    },
-    {
-     "level": 15,
-     "grade": "G5",
-     "title": "Write simple expressions that record calculations with numbers.",
-     "ccss": "5.OA.A.2",
-     "lessons": [
-      "G5_Mental_calculations_and_estimation",
-      "G5_1_step_function_machines",
-      "G5_2_step_function_machines",
-      "G5_Substitution",
-      "G5_Formulae",
-      "G5_Write_and_interpret_numerical_expressions"
-     ]
-    },
-    {
-     "level": 16,
-     "grade": "G5",
-     "title": "Generate two numerical patterns using two given rules; identify relationships.",
-     "ccss": "5.OA.B.3",
-     "lessons": [
-      "G5_Form_ordered_pairs",
-      "G5_Generate_two_sequences"
+     "name": "Grade 5",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Use parentheses, brackets, or braces in numerical expressions.",
+       "ccss": "5.OA.A.1",
+       "lessons": [
+        "G5_Order_of_operations",
+        "G5_Evaluate_expressions_with_brackets"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Write simple expressions that record calculations with numbers.",
+       "ccss": "5.OA.A.2",
+       "lessons": [
+        "G5_Mental_calculations_and_estimation",
+        "G5_1_step_function_machines",
+        "G5_2_step_function_machines",
+        "G5_Substitution",
+        "G5_Formulae",
+        "G5_Write_and_interpret_numerical_expressions"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Generate two numerical patterns using two given rules; identify relationships.",
+       "ccss": "5.OA.B.3",
+       "lessons": [
+        "G5_Form_ordered_pairs",
+        "G5_Generate_two_sequences"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "optional",
+       "title": "Solve multistep word problems with whole numbers and interpret remainders.",
+       "ccss": "4.OA.A.3",
+       "lessons": [
+        "G5_Solve_multi_step_problems"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "optional",
+       "title": "Find factor pairs for whole numbers 1-100; identify prime/composite.",
+       "ccss": "4.OA.B.4",
+       "lessons": [
+        "G5_Common_factors",
+        "G5_Common_multiples",
+        "G5_Rules_of_divisibility",
+        "G5_Primes_to_100",
+        "G5_Factors"
+       ]
+      },
+      {
+       "level": 6,
+       "kind": "optional",
+       "title": "6.EE.A.1",
+       "ccss": "6.EE.A.1",
+       "lessons": [
+        "G5_Square_and_cube_numbers"
+       ]
+      },
+      {
+       "level": 7,
+       "kind": "optional",
+       "title": "6.EE.A.2",
+       "ccss": "6.EE.A.2",
+       "lessons": [
+        "G5_Form_expressions"
+       ]
+      },
+      {
+       "level": 8,
+       "kind": "optional",
+       "title": "6.EE.B.6",
+       "ccss": "6.EE.B.6",
+       "lessons": [
+        "G5_Form_equations"
+       ]
+      },
+      {
+       "level": 9,
+       "kind": "optional",
+       "title": "6.EE.B.7",
+       "ccss": "6.EE.B.7",
+       "lessons": [
+        "G5_Solve_1_step_equations"
+       ]
+      }
      ]
     }
    ]
   },
   {
-   "id": "fractions",
-   "name": "Fractions & decimals",
+   "id": "fractions-decimals-percentages",
+   "name": "Fractions, Decimals and Percentages",
    "icon": "bars",
-   "about": "Equal parts, unit and non-unit fractions, equivalence, operations, decimals.",
-   "steps": [
+   "about": "Equal parts, unit and non-unit fractions, equivalence, operations, decimals and percentages.",
+   "rungs": [
     {
-     "level": 1,
      "grade": "G1",
-     "title": "Partition circles and rectangles into two and four equal shares (halves/fourths).",
-     "ccss": "1.G.A.3",
-     "lessons": [
-      "G1_Equal_and_unequal_parts",
-      "G1_Recognise_a_half",
-      "G1_Find_a_half",
-      "G1_Find_the_whole",
-      "G1_Unit_fractions",
-      "G1_Non_unit_fractions",
-      "G1_Recognise_the_equivalence_of_a_half_and_two_quarters",
-      "G1_Recognise_three_quarters"
+     "name": "Grade 1",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Partition circles and rectangles into two and four equal shares (halves/fourths).",
+       "ccss": "1.G.A.3",
+       "lessons": [
+        "G1_Equal_and_unequal_parts",
+        "G1_Recognise_a_half",
+        "G1_Find_a_half",
+        "G1_Find_the_whole",
+        "G1_Unit_fractions",
+        "G1_Non_unit_fractions",
+        "G1_Recognise_the_equivalence_of_a_half_and_two_quarters",
+        "G1_Recognise_three_quarters"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "optional",
+       "title": "Understand a fraction 1/b as one part when a whole is partitioned into b equal parts.",
+       "ccss": "3.NF.A.1",
+       "lessons": [
+        "G1_Count_in_fractions_up_to_a_whole"
+       ]
+      }
      ]
     },
     {
-     "level": 2,
+     "grade": "G2",
+     "name": "Grade 2",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "optional",
+       "title": "Understand a fraction 1/b as one part when a whole is partitioned into b equal parts.",
+       "ccss": "3.NF.A.1",
+       "lessons": [
+        "G2_Compare_and_order_unit_fractions",
+        "G2_Compare_and_order_non_unit_fractions",
+        "G2_Non_unit_fractions_of_a_set_of_objects",
+        "G2_Reasoning_with_fractions_of_an_amount"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "optional",
+       "title": "Understand a fraction as a number on the number line.",
+       "ccss": "3.NF.A.2",
+       "lessons": [
+        "G2_Fractions_on_a_number_line",
+        "G2_Equivalent_fractions_on_a_number_line"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "optional",
+       "title": "Explain equivalence of fractions; compare fractions.",
+       "ccss": "3.NF.A.3",
+       "lessons": [
+        "G2_Equivalent_fractions_as_bar_models"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "optional",
+       "title": "Understand a fraction a/b as a sum of unit fractions 1/b; add/subtract fractions and mixed numbers with like…",
+       "ccss": "4.NF.B.3",
+       "lessons": [
+        "G2_Subtract_fractions",
+        "G2_Partition_the_whole"
+       ]
+      }
+     ]
+    },
+    {
      "grade": "G3",
-     "title": "Partition shapes into parts with equal areas; express each part as a unit fraction.",
-     "ccss": "3.G.A.2",
-     "lessons": [
-      "G3_Partition_shapes_into_equal_areas"
+     "name": "Grade 3",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Partition shapes into parts with equal areas; express each part as a unit fraction.",
+       "ccss": "3.G.A.2",
+       "lessons": [
+        "G3_Partition_shapes_into_equal_areas"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Understand a fraction 1/b as one part when a whole is partitioned into b equal parts.",
+       "ccss": "3.NF.A.1",
+       "lessons": [
+        "G3_Understand_the_whole",
+        "G3_Count_beyond_1",
+        "G3_Partition_a_mixed_number",
+        "G3_Compare_and_order_non_unit_fractions",
+        "G3_Understand_improper_fractions",
+        "G3_Convert_mixed_numbers_to_improper_fractions",
+        "G3_Add_two_or_more_fractions",
+        "G3_Add_fractions_and_mixed_numbers",
+        "G3_Subtract_two_fractions",
+        "G3_Subtract_from_whole_amounts",
+        "G3_Subtract_from_mixed_numbers",
+        "G3_Tenths_as_decimals",
+        "G3_Hundredths_as_fractions",
+        "G3_Halves_and_quarters_as_decimals"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Understand a fraction as a number on the number line.",
+       "ccss": "3.NF.A.2",
+       "lessons": [
+        "G3_Number_lines_with_mixed_numbers",
+        "G3_Fractions_on_a_number_line",
+        "G3_Equivalent_fractions_on_a_number_line",
+        "G3_Tenths_on_a_number_line"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Explain equivalence of fractions; compare fractions.",
+       "ccss": "3.NF.A.3",
+       "lessons": [
+        "G3_Compare_and_order_mixed_numbers",
+        "G3_Equivalent_fraction_families"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "optional",
+       "title": "Partition circles and rectangles into two, three, or four equal shares.",
+       "ccss": "2.G.A.3",
+       "lessons": [
+        "G3_Understand_the_numerators_of_non_unit_fractions"
+       ]
+      }
      ]
     },
     {
-     "level": 3,
-     "grade": "G3",
-     "title": "Understand a fraction 1/b as one part when a whole is partitioned into b equal parts.",
-     "ccss": "3.NF.A.1",
-     "lessons": [
-      "G3_Understand_the_whole",
-      "G3_Count_beyond_1",
-      "G3_Partition_a_mixed_number",
-      "G3_Compare_and_order_non_unit_fractions",
-      "G3_Understand_improper_fractions",
-      "G3_Convert_mixed_numbers_to_improper_fractions",
-      "G3_Add_two_or_more_fractions",
-      "G3_Add_fractions_and_mixed_numbers",
-      "G3_Subtract_two_fractions",
-      "G3_Subtract_from_whole_amounts",
-      "G3_Subtract_from_mixed_numbers",
-      "G3_Tenths_as_decimals",
-      "G3_Hundredths_as_fractions",
-      "G3_Halves_and_quarters_as_decimals"
-     ]
-    },
-    {
-     "level": 4,
-     "grade": "G3",
-     "title": "Understand a fraction as a number on the number line.",
-     "ccss": "3.NF.A.2",
-     "lessons": [
-      "G3_Number_lines_with_mixed_numbers",
-      "G3_Fractions_on_a_number_line",
-      "G3_Equivalent_fractions_on_a_number_line",
-      "G3_Tenths_on_a_number_line"
-     ]
-    },
-    {
-     "level": 5,
-     "grade": "G3",
-     "title": "Explain equivalence of fractions; compare fractions.",
-     "ccss": "3.NF.A.3",
-     "lessons": [
-      "G3_Compare_and_order_mixed_numbers",
-      "G3_Equivalent_fraction_families"
-     ]
-    },
-    {
-     "level": 6,
      "grade": "G4",
-     "title": "Explain why a fraction a/b is equivalent to (n x a)/(n x b).",
-     "ccss": "4.NF.A.1",
-     "lessons": [
-      "G4_Equivalent_to_a_unit_fraction",
-      "G4_Equivalent_to_a_non_unit_fraction",
-      "G4_Recognise_equivalent_fractions"
+     "name": "Grade 4",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Explain why a fraction a/b is equivalent to (n x a)/(n x b).",
+       "ccss": "4.NF.A.1",
+       "lessons": [
+        "G4_Equivalent_to_a_unit_fraction",
+        "G4_Equivalent_to_a_non_unit_fraction",
+        "G4_Recognise_equivalent_fractions"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Compare two fractions with different numerators and different denominators.",
+       "ccss": "4.NF.A.2",
+       "lessons": [
+        "G4_Compare_fractions_less_than_1",
+        "G4_Order_fractions_less_than_1",
+        "G4_Compare_and_order_fractions_greater_than_1"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Understand a fraction a/b as a sum of unit fractions 1/b; add/subtract fractions and mixed numbers with like…",
+       "ccss": "4.NF.B.3",
+       "lessons": [
+        "G4_Convert_improper_fractions_to_mixed_numbers",
+        "G4_Convert_mixed_numbers_to_improper_fractions",
+        "G4_Add_subtract_fractions_same_denominator",
+        "G4_Add_fractions_within_1",
+        "G4_Add_fractions_with_total_greater_than_1",
+        "G4_Add_to_a_mixed_number",
+        "G4_Add_two_mixed_numbers",
+        "G4_Decompose_a_fraction"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Express a fraction with denominator 10 as an equivalent fraction with denominator 100.",
+       "ccss": "4.NF.C.5",
+       "lessons": [
+        "G4_Equivalent_fractions_decimals_and_percentages",
+        "G4_Add_tenths_and_hundredths"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "core",
+       "title": "Use decimal notation for fractions with denominators 10 or 100.",
+       "ccss": "4.NF.C.6",
+       "lessons": [
+        "G4_Decimals_up_to_2_decimal_places",
+        "G4_Equivalent_fractions_and_decimals_tenths",
+        "G4_Equivalent_fractions_and_decimals_hundredths",
+        "G4_Equivalent_fractions_and_decimals",
+        "G4_Thousandths_as_fractions",
+        "G4_Understand_percentages",
+        "G4_Percentages_as_decimals"
+       ]
+      },
+      {
+       "level": 6,
+       "kind": "optional",
+       "title": "Use place value understanding to round decimals to any place.",
+       "ccss": "5.NBT.A.4",
+       "lessons": [
+        "G4_Round_to_the_nearest_whole_number",
+        "G4_Round_to_1_decimal_place"
+       ]
+      }
      ]
     },
     {
-     "level": 7,
-     "grade": "G4",
-     "title": "Compare two fractions with different numerators and different denominators.",
-     "ccss": "4.NF.A.2",
-     "lessons": [
-      "G4_Compare_fractions_less_than_1",
-      "G4_Order_fractions_less_than_1",
-      "G4_Compare_and_order_fractions_greater_than_1"
-     ]
-    },
-    {
-     "level": 8,
-     "grade": "G4",
-     "title": "Understand a fraction a/b as a sum of unit fractions 1/b; add/subtract fractions and mixed numbers with like…",
-     "ccss": "4.NF.B.3",
-     "lessons": [
-      "G4_Convert_improper_fractions_to_mixed_numbers",
-      "G4_Convert_mixed_numbers_to_improper_fractions",
-      "G4_Add_subtract_fractions_same_denominator",
-      "G4_Add_fractions_within_1",
-      "G4_Add_fractions_with_total_greater_than_1",
-      "G4_Add_to_a_mixed_number",
-      "G4_Add_two_mixed_numbers",
-      "G4_Decompose_a_fraction"
-     ]
-    },
-    {
-     "level": 9,
-     "grade": "G4",
-     "title": "Express a fraction with denominator 10 as an equivalent fraction with denominator 100.",
-     "ccss": "4.NF.C.5",
-     "lessons": [
-      "G4_Equivalent_fractions_decimals_and_percentages",
-      "G4_Add_tenths_and_hundredths"
-     ]
-    },
-    {
-     "level": 10,
-     "grade": "G4",
-     "title": "Use decimal notation for fractions with denominators 10 or 100.",
-     "ccss": "4.NF.C.6",
-     "lessons": [
-      "G4_Decimals_up_to_2_decimal_places",
-      "G4_Equivalent_fractions_and_decimals_tenths",
-      "G4_Equivalent_fractions_and_decimals_hundredths",
-      "G4_Equivalent_fractions_and_decimals",
-      "G4_Thousandths_as_fractions",
-      "G4_Understand_percentages",
-      "G4_Percentages_as_decimals"
-     ]
-    },
-    {
-     "level": 11,
      "grade": "G5",
-     "title": "Read, write, and compare decimals to thousandths.",
-     "ccss": "5.NBT.A.3",
-     "lessons": [
-      "G5_Read_write_decimals_thousandths"
-     ]
-    },
-    {
-     "level": 12,
-     "grade": "G5",
-     "title": "Add, subtract, multiply, and divide decimals to hundredths.",
-     "ccss": "5.NBT.B.7",
-     "lessons": [
-      "G5_Add_and_subtract_decimals",
-      "G5_Multiply_decimals_by_integers",
-      "G5_Divide_decimals_by_integers",
-      "G5_Multiply_and_divide_decimals_in_context",
-      "G5_Divide_by_a_decimal",
-      "G5_Multiply_decimals_by_decimals"
-     ]
-    },
-    {
-     "level": 13,
-     "grade": "G5",
-     "title": "Add and subtract fractions with unlike denominators (including mixed numbers).",
-     "ccss": "5.NF.A.1",
-     "lessons": [
-      "G5_Add_and_subtract_simple_fractions"
-     ]
-    },
-    {
-     "level": 14,
-     "grade": "G5",
-     "title": "Interpret a fraction as division of the numerator by the denominator.",
-     "ccss": "5.NF.B.3",
-     "lessons": [
-      "G5_Decimal_and_fraction_equivalents"
-     ]
-    },
-    {
-     "level": 15,
-     "grade": "G5",
-     "title": "Multiply a fraction or whole number by a fraction.",
-     "ccss": "5.NF.B.4",
-     "lessons": [
-      "G5_Fraction_of_an_amount",
-      "G5_Fraction_of_an_amount_find_the_whole",
-      "G5_Area_rectangle_fractional_sides"
-     ]
-    },
-    {
-     "level": 16,
-     "grade": "G5",
-     "title": "Interpret multiplication as scaling (resizing).",
-     "ccss": "5.NF.B.5",
-     "lessons": [
-      "G5_Add_or_multiply",
-      "G5_Multiplication_as_scaling"
-     ]
-    },
-    {
-     "level": 17,
-     "grade": "G5",
-     "title": "Apply and extend previous understandings of division to divide unit fractions by whole numbers and whole numbers by…",
-     "ccss": "5.NF.B.7",
-     "lessons": [
-      "G5_Divide_whole_by_unit_fraction"
+     "name": "Grade 5",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Read, write, and compare decimals to thousandths.",
+       "ccss": "5.NBT.A.3",
+       "lessons": [
+        "G5_Read_write_decimals_thousandths"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Add, subtract, multiply, and divide decimals to hundredths.",
+       "ccss": "5.NBT.B.7",
+       "lessons": [
+        "G5_Add_and_subtract_decimals",
+        "G5_Multiply_decimals_by_integers",
+        "G5_Divide_decimals_by_integers",
+        "G5_Multiply_and_divide_decimals_in_context",
+        "G5_Divide_by_a_decimal",
+        "G5_Multiply_decimals_by_decimals"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Add and subtract fractions with unlike denominators (including mixed numbers).",
+       "ccss": "5.NF.A.1",
+       "lessons": [
+        "G5_Add_and_subtract_simple_fractions"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Interpret a fraction as division of the numerator by the denominator.",
+       "ccss": "5.NF.B.3",
+       "lessons": [
+        "G5_Decimal_and_fraction_equivalents"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "core",
+       "title": "Multiply a fraction or whole number by a fraction.",
+       "ccss": "5.NF.B.4",
+       "lessons": [
+        "G5_Fraction_of_an_amount",
+        "G5_Fraction_of_an_amount_find_the_whole",
+        "G5_Area_rectangle_fractional_sides"
+       ]
+      },
+      {
+       "level": 6,
+       "kind": "core",
+       "title": "Interpret multiplication as scaling (resizing).",
+       "ccss": "5.NF.B.5",
+       "lessons": [
+        "G5_Add_or_multiply",
+        "G5_Multiplication_as_scaling"
+       ]
+      },
+      {
+       "level": 7,
+       "kind": "core",
+       "title": "Apply and extend previous understandings of division to divide unit fractions by whole numbers and whole numbers by…",
+       "ccss": "5.NF.B.7",
+       "lessons": [
+        "G5_Divide_whole_by_unit_fraction"
+       ]
+      },
+      {
+       "level": 8,
+       "kind": "optional",
+       "title": "Explain why a fraction a/b is equivalent to (n x a)/(n x b).",
+       "ccss": "4.NF.A.1",
+       "lessons": [
+        "G5_Equivalent_fractions_and_simplifying",
+        "G5_Equivalent_fractions_on_a_number_line"
+       ]
+      },
+      {
+       "level": 9,
+       "kind": "optional",
+       "title": "Compare two fractions with different numerators and different denominators.",
+       "ccss": "4.NF.A.2",
+       "lessons": [
+        "G5_Compare_and_order_denominator",
+        "G5_Compare_and_order_numerator"
+       ]
+      },
+      {
+       "level": 10,
+       "kind": "optional",
+       "title": "6.RP.A.1",
+       "ccss": "6.RP.A.1",
+       "lessons": [
+        "G5_Use_ratio_language",
+        "G5_Introduction_to_the_ratio_symbol",
+        "G5_Ratio_and_fractions"
+       ]
+      },
+      {
+       "level": 11,
+       "kind": "optional",
+       "title": "6.RP.A.3",
+       "ccss": "6.RP.A.3",
+       "lessons": [
+        "G5_Scale_drawing",
+        "G5_Similar_shapes",
+        "G5_Ratio_problems",
+        "G5_Proportion_problems",
+        "G5_Recipes"
+       ]
+      }
      ]
     }
    ]
   },
   {
    "id": "measurement",
-   "name": "Measurement, money & time",
+   "name": "Measurement",
    "icon": "ruler",
-   "about": "Length, mass, capacity, time, money, perimeter, area and volume.",
-   "steps": [
+   "about": "Length, mass, capacity, money, time, perimeter, area and volume.",
+   "rungs": [
     {
-     "level": 1,
      "grade": "PK",
-     "title": "Describe measurable attributes of objects (length, weight).",
-     "ccss": "K.MD.A.1",
-     "lessons": [
-      "PK_Explore_capacity",
-      "PK_Explore_length",
-      "PK_Explore_height"
+     "name": "PK4",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Describe measurable attributes of objects (length, weight).",
+       "ccss": "K.MD.A.1",
+       "lessons": [
+        "PK_Explore_capacity",
+        "PK_Explore_length",
+        "PK_Explore_height"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Directly compare two objects with a measurable attribute in common.",
+       "ccss": "K.MD.A.2",
+       "lessons": [
+        "PK_Compare_size",
+        "PK_Compare_mass",
+        "PK_Compare_capacity",
+        "PK_Compare_mass_spring",
+        "PK_Find_a_balance",
+        "PK_Compare_capacity_spring",
+        "PK_Compare_length",
+        "PK_Compare_height"
+       ]
+      }
      ]
     },
     {
-     "level": 2,
-     "grade": "PK",
-     "title": "Directly compare two objects with a measurable attribute in common.",
-     "ccss": "K.MD.A.2",
-     "lessons": [
-      "PK_Compare_size",
-      "PK_Compare_mass",
-      "PK_Compare_capacity",
-      "PK_Compare_mass_spring",
-      "PK_Find_a_balance",
-      "PK_Compare_capacity_spring",
-      "PK_Compare_length",
-      "PK_Compare_height"
-     ]
-    },
-    {
-     "level": 3,
      "grade": "K",
-     "title": "Describe measurable attributes of objects (length, weight).",
-     "ccss": "K.MD.A.1",
-     "lessons": [
-      "K_Heavier_and_lighter"
+     "name": "Kindergarten",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Describe measurable attributes of objects (length, weight).",
+       "ccss": "K.MD.A.1",
+       "lessons": [
+        "K_Heavier_and_lighter"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Directly compare two objects with a measurable attribute in common.",
+       "ccss": "K.MD.A.2",
+       "lessons": [
+        "K_Compare_mass",
+        "K_Compare_capacity"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "optional",
+       "title": "Solve word problems involving dollar bills, quarters, dimes, nickels, and pennies.",
+       "ccss": "2.MD.C.8",
+       "lessons": [
+        "K_Recognise_notes"
+       ]
+      }
      ]
     },
     {
-     "level": 4,
-     "grade": "K",
-     "title": "Directly compare two objects with a measurable attribute in common.",
-     "ccss": "K.MD.A.2",
-     "lessons": [
-      "K_Compare_mass",
-      "K_Compare_capacity"
-     ]
-    },
-    {
-     "level": 5,
      "grade": "G1",
-     "title": "Order three objects by length; compare the lengths of two objects indirectly.",
-     "ccss": "1.MD.A.1",
-     "lessons": [
-      "G1_Compare_lengths_and_heights",
-      "G1_Order_lengths_and_heights",
-      "G1_Four_operations_with_lengths_and_heights"
+     "name": "Grade 1",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Order three objects by length; compare the lengths of two objects indirectly.",
+       "ccss": "1.MD.A.1",
+       "lessons": [
+        "G1_Compare_lengths_and_heights",
+        "G1_Order_lengths_and_heights",
+        "G1_Four_operations_with_lengths_and_heights"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Express the length of an object as a whole number of length units.",
+       "ccss": "1.MD.A.2",
+       "lessons": [
+        "G1_Measure_in_metres"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Tell and write time in hours and half-hours using analog and digital clocks.",
+       "ccss": "1.MD.B.3",
+       "lessons": [
+        "G1_Minutes_in_an_hour",
+        "G1_Hours_in_a_day"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "optional",
+       "title": "Directly compare two objects with a measurable attribute in common.",
+       "ccss": "K.MD.A.2",
+       "lessons": [
+        "G1_Compare_mass",
+        "G1_Measure_in_grams",
+        "G1_Measure_in_kilograms",
+        "G1_Compare_volume_and_capacity",
+        "G1_Measure_in_millilitres"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "optional",
+       "title": "Tell and write time from analog/digital clocks to the nearest five minutes.",
+       "ccss": "2.MD.C.7",
+       "lessons": [
+        "G1_Tell_the_time_to_5_minutes"
+       ]
+      },
+      {
+       "level": 6,
+       "kind": "optional",
+       "title": "Solve word problems involving dollar bills, quarters, dimes, nickels, and pennies.",
+       "ccss": "2.MD.C.8",
+       "lessons": [
+        "G1_Count_money_pence",
+        "G1_Count_money_pounds",
+        "G1_Count_money_pounds_and_pence",
+        "G1_Choose_notes_and_coins",
+        "G1_Make_the_same_amount",
+        "G1_Calculate_with_money",
+        "G1_Make_a_pound",
+        "G1_Find_change"
+       ]
+      },
+      {
+       "level": 7,
+       "kind": "optional",
+       "title": "Measure and estimate liquid volumes and masses of objects (grams, kilograms, liters).",
+       "ccss": "3.MD.A.2",
+       "lessons": [
+        "G1_Four_operations_with_mass",
+        "G1_Measure_in_litres"
+       ]
+      }
      ]
     },
     {
-     "level": 6,
-     "grade": "G1",
-     "title": "Express the length of an object as a whole number of length units.",
-     "ccss": "1.MD.A.2",
-     "lessons": [
-      "G1_Measure_in_metres"
-     ]
-    },
-    {
-     "level": 7,
-     "grade": "G1",
-     "title": "Tell and write time in hours and half-hours using analog and digital clocks.",
-     "ccss": "1.MD.B.3",
-     "lessons": [
-      "G1_Minutes_in_an_hour",
-      "G1_Hours_in_a_day"
-     ]
-    },
-    {
-     "level": 8,
      "grade": "G2",
-     "title": "Measure the length of an object using appropriate tools.",
-     "ccss": "2.MD.A.1",
-     "lessons": [
-      "G2_Measure_in_millimetres",
-      "G2_Measure_in_centimetres_and_millimetres",
-      "G2_Metres_centimetres_and_millimetres",
-      "G2_Equivalent_lengths_m_and_cm",
-      "G2_Equivalent_lengths_cm_and_mm",
-      "G2_What_is_perimeter",
-      "G2_Measure_and_draw_accurately"
+     "name": "Grade 2",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Measure the length of an object using appropriate tools.",
+       "ccss": "2.MD.A.1",
+       "lessons": [
+        "G2_Measure_in_millimetres",
+        "G2_Measure_in_centimetres_and_millimetres",
+        "G2_Metres_centimetres_and_millimetres",
+        "G2_Equivalent_lengths_m_and_cm",
+        "G2_Equivalent_lengths_cm_and_mm",
+        "G2_What_is_perimeter",
+        "G2_Measure_and_draw_accurately"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Measure the length of an object twice, using different length units.",
+       "ccss": "2.MD.A.2",
+       "lessons": [
+        "G2_Compare_units_inches_feet_yards_cm"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Estimate lengths using units of inches, feet, centimeters, meters.",
+       "ccss": "2.MD.A.3",
+       "lessons": [
+        "G2_Measure_estimate_inches_feet"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Use addition and subtraction within 100 to solve word problems involving lengths.",
+       "ccss": "2.MD.B.5",
+       "lessons": [
+        "G2_Calculate_perimeter",
+        "G2_Solve_longer_by_problems_bar_models",
+        "G2_Solve_shorter_by_problems_bar_models"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "core",
+       "title": "Represent whole numbers as lengths on a number line diagram.",
+       "ccss": "2.MD.B.6",
+       "lessons": [
+        "G2_Number_line_to_100",
+        "G2_Estimate_on_a_number_line_to_1000",
+        "G2_Use_scales",
+        "G2_Measure_mass_in_kilograms_and_grams",
+        "G2_Measure_capacity_and_volume_in_millilitres",
+        "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
+        "G2_Add_and_subtract_on_a_number_line"
+       ]
+      },
+      {
+       "level": 6,
+       "kind": "core",
+       "title": "Tell and write time from analog/digital clocks to the nearest five minutes.",
+       "ccss": "2.MD.C.7",
+       "lessons": [
+        "G2_Use_am_and_pm",
+        "G2_Years_months_and_days",
+        "G2_Hours_and_minutes_use_start_and_end_times",
+        "G2_Hours_and_minutes_use_durations",
+        "G2_Minutes_and_seconds"
+       ]
+      },
+      {
+       "level": 7,
+       "kind": "core",
+       "title": "Solve word problems involving dollar bills, quarters, dimes, nickels, and pennies.",
+       "ccss": "2.MD.C.8",
+       "lessons": [
+        "G2_Pounds_and_pence",
+        "G2_Convert_pounds_and_pence",
+        "G2_Add_money",
+        "G2_Subtract_money"
+       ]
+      },
+      {
+       "level": 8,
+       "kind": "optional",
+       "title": "Directly compare two objects with a measurable attribute in common.",
+       "ccss": "K.MD.A.2",
+       "lessons": [
+        "G2_Compare_mass",
+        "G2_Compare_capacity_and_volume"
+       ]
+      },
+      {
+       "level": 9,
+       "kind": "optional",
+       "title": "Measure and estimate liquid volumes and masses of objects (grams, kilograms, liters).",
+       "ccss": "3.MD.A.2",
+       "lessons": [
+        "G2_Measure_mass_in_grams",
+        "G2_Add_and_subtract_capacity_and_volume"
+       ]
+      }
      ]
     },
     {
-     "level": 9,
-     "grade": "G2",
-     "title": "Measure the length of an object twice, using different length units.",
-     "ccss": "2.MD.A.2",
-     "lessons": [
-      "G2_Compare_units_inches_feet_yards_cm"
-     ]
-    },
-    {
-     "level": 10,
-     "grade": "G2",
-     "title": "Estimate lengths using units of inches, feet, centimeters, meters.",
-     "ccss": "2.MD.A.3",
-     "lessons": [
-      "G2_Measure_estimate_inches_feet"
-     ]
-    },
-    {
-     "level": 11,
-     "grade": "G2",
-     "title": "Use addition and subtraction within 100 to solve word problems involving lengths.",
-     "ccss": "2.MD.B.5",
-     "lessons": [
-      "G2_Calculate_perimeter",
-      "G2_Solve_longer_by_problems_bar_models",
-      "G2_Solve_shorter_by_problems_bar_models"
-     ]
-    },
-    {
-     "level": 12,
-     "grade": "G2",
-     "title": "Represent whole numbers as lengths on a number line diagram.",
-     "ccss": "2.MD.B.6",
-     "lessons": [
-      "G2_Number_line_to_100",
-      "G2_Estimate_on_a_number_line_to_1000",
-      "G2_Use_scales",
-      "G2_Measure_mass_in_kilograms_and_grams",
-      "G2_Measure_capacity_and_volume_in_millilitres",
-      "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
-      "G2_Add_and_subtract_on_a_number_line"
-     ]
-    },
-    {
-     "level": 13,
-     "grade": "G2",
-     "title": "Tell and write time from analog/digital clocks to the nearest five minutes.",
-     "ccss": "2.MD.C.7",
-     "lessons": [
-      "G2_Use_am_and_pm",
-      "G2_Years_months_and_days",
-      "G2_Hours_and_minutes_use_start_and_end_times",
-      "G2_Hours_and_minutes_use_durations",
-      "G2_Minutes_and_seconds"
-     ]
-    },
-    {
-     "level": 14,
-     "grade": "G2",
-     "title": "Solve word problems involving dollar bills, quarters, dimes, nickels, and pennies.",
-     "ccss": "2.MD.C.8",
-     "lessons": [
-      "G2_Pounds_and_pence",
-      "G2_Convert_pounds_and_pence",
-      "G2_Add_money",
-      "G2_Subtract_money"
-     ]
-    },
-    {
-     "level": 15,
      "grade": "G3",
-     "title": "Tell and write time to the nearest minute; solve problems involving intervals of time.",
-     "ccss": "3.MD.A.1",
-     "lessons": [
-      "G3_Years_months_weeks_and_days",
-      "G3_Hours_minutes_and_seconds",
-      "G3_Convert_between_analogue_and_digital_times",
-      "G3_Convert_to_the_24_hour_clock",
-      "G3_Convert_from_the_24_hour_clock"
+     "name": "Grade 3",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Tell and write time to the nearest minute; solve problems involving intervals of time.",
+       "ccss": "3.MD.A.1",
+       "lessons": [
+        "G3_Years_months_weeks_and_days",
+        "G3_Hours_minutes_and_seconds",
+        "G3_Convert_between_analogue_and_digital_times",
+        "G3_Convert_to_the_24_hour_clock",
+        "G3_Convert_from_the_24_hour_clock"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Measure and estimate liquid volumes and masses of objects (grams, kilograms, liters).",
+       "ccss": "3.MD.A.2",
+       "lessons": [
+        "G3_Measure_and_estimate_mass_and_liquid_volume"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Relate area to the operations of multiplication and addition.",
+       "ccss": "3.MD.C.7",
+       "lessons": [
+        "G3_Area_as_multiplication",
+        "G3_Distributive_and_additive_area"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Solve real world and mathematical problems involving perimeters of polygons.",
+       "ccss": "3.MD.D.8",
+       "lessons": [
+        "G3_Perimeter_on_a_grid",
+        "G3_Perimeter_of_a_rectangle",
+        "G3_Perimeter_of_rectilinear_shapes",
+        "G3_Find_missing_lengths_in_rectilinear_shapes",
+        "G3_Calculate_the_perimeter_of_rectilinear_shapes",
+        "G3_Perimeter_of_regular_polygons",
+        "G3_Perimeter_of_polygons"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "optional",
+       "title": "Represent whole numbers as lengths on a number line diagram.",
+       "ccss": "2.MD.B.6",
+       "lessons": [
+        "G3_Number_line_to_1000"
+       ]
+      },
+      {
+       "level": 6,
+       "kind": "optional",
+       "title": "Know relative sizes of measurement units within one system (km, m, cm; kg, g; lb, oz; etc.).",
+       "ccss": "4.MD.A.1",
+       "lessons": [
+        "G3_Measure_in_kilometres_and_metres",
+        "G3_Equivalent_lengths_kilometres_and_metres"
+       ]
+      }
      ]
     },
     {
-     "level": 16,
-     "grade": "G3",
-     "title": "Measure and estimate liquid volumes and masses of objects (grams, kilograms, liters).",
-     "ccss": "3.MD.A.2",
-     "lessons": [
-      "G3_Measure_and_estimate_mass_and_liquid_volume"
-     ]
-    },
-    {
-     "level": 17,
-     "grade": "G3",
-     "title": "Relate area to the operations of multiplication and addition.",
-     "ccss": "3.MD.C.7",
-     "lessons": [
-      "G3_Area_as_multiplication",
-      "G3_Distributive_and_additive_area"
-     ]
-    },
-    {
-     "level": 18,
-     "grade": "G3",
-     "title": "Solve real world and mathematical problems involving perimeters of polygons.",
-     "ccss": "3.MD.D.8",
-     "lessons": [
-      "G3_Perimeter_on_a_grid",
-      "G3_Perimeter_of_a_rectangle",
-      "G3_Perimeter_of_rectilinear_shapes",
-      "G3_Find_missing_lengths_in_rectilinear_shapes",
-      "G3_Calculate_the_perimeter_of_rectilinear_shapes",
-      "G3_Perimeter_of_regular_polygons",
-      "G3_Perimeter_of_polygons"
-     ]
-    },
-    {
-     "level": 19,
      "grade": "G4",
-     "title": "Know relative sizes of measurement units within one system (km, m, cm; kg, g; lb, oz; etc.).",
-     "ccss": "4.MD.A.1",
-     "lessons": [
-      "G4_Kilograms_and_kilometres",
-      "G4_Millimetres_and_millilitres",
-      "G4_Convert_units_of_length",
-      "G4_Convert_between_metric_and_imperial_units",
-      "G4_Customary_capacity",
-      "G4_Customary_length_and_weight"
+     "name": "Grade 4",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Know relative sizes of measurement units within one system (km, m, cm; kg, g; lb, oz; etc.).",
+       "ccss": "4.MD.A.1",
+       "lessons": [
+        "G4_Kilograms_and_kilometres",
+        "G4_Millimetres_and_millilitres",
+        "G4_Convert_units_of_length",
+        "G4_Convert_between_metric_and_imperial_units",
+        "G4_Customary_capacity",
+        "G4_Customary_length_and_weight"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Solve word problems involving distances, intervals of time, liquid volumes, masses, and money.",
+       "ccss": "4.MD.A.2",
+       "lessons": [
+        "G4_Measurement_word_problems"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Apply area and perimeter formulas for rectangles in real world problems.",
+       "ccss": "4.MD.A.3",
+       "lessons": [
+        "G4_Perimeter_of_rectangles"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "optional",
+       "title": "Solve real world and mathematical problems involving perimeters of polygons.",
+       "ccss": "3.MD.D.8",
+       "lessons": [
+        "G4_Perimeter_of_rectilinear_shapes",
+        "G4_Perimeter_of_polygons"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "optional",
+       "title": "Recognize volume as an attribute of solid figures and understand concepts of volume measurement.",
+       "ccss": "5.MD.C.3",
+       "lessons": [
+        "G4_Estimate_volume"
+       ]
+      }
      ]
     },
     {
-     "level": 20,
-     "grade": "G4",
-     "title": "Solve word problems involving distances, intervals of time, liquid volumes, masses, and money.",
-     "ccss": "4.MD.A.2",
-     "lessons": [
-      "G4_Measurement_word_problems"
-     ]
-    },
-    {
-     "level": 21,
-     "grade": "G4",
-     "title": "Apply area and perimeter formulas for rectangles in real world problems.",
-     "ccss": "4.MD.A.3",
-     "lessons": [
-      "G4_Perimeter_of_rectangles"
-     ]
-    },
-    {
-     "level": 22,
      "grade": "G5",
-     "title": "Convert among different-sized standard measurement units within a given measurement system.",
-     "ccss": "5.MD.A.1",
-     "lessons": [
-      "G5_Miles_and_kilometres",
-      "G5_Convert_customary_units_of_length"
-     ]
-    },
-    {
-     "level": 23,
-     "grade": "G5",
-     "title": "Relate volume to the operations of multiplication and addition.",
-     "ccss": "5.MD.C.5",
-     "lessons": [
-      "G5_Volume_of_composite_solids"
+     "name": "Grade 5",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Convert among different-sized standard measurement units within a given measurement system.",
+       "ccss": "5.MD.A.1",
+       "lessons": [
+        "G5_Miles_and_kilometres",
+        "G5_Convert_customary_units_of_length"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Relate volume to the operations of multiplication and addition.",
+       "ccss": "5.MD.C.5",
+       "lessons": [
+        "G5_Volume_of_composite_solids"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "optional",
+       "title": "Relate area to the operations of multiplication and addition.",
+       "ccss": "3.MD.C.7",
+       "lessons": [
+        "G5_Area_of_any_triangle"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "optional",
+       "title": "Solve real world and mathematical problems involving perimeters of polygons.",
+       "ccss": "3.MD.D.8",
+       "lessons": [
+        "G5_Shapes_same_area",
+        "G5_Area_and_perimeter"
+       ]
+      }
      ]
     }
    ]
   },
   {
-   "id": "geometry_data",
-   "name": "Geometry & data",
+   "id": "geometry",
+   "name": "Geometry",
    "icon": "shape",
-   "about": "Shapes, angles, position and the coordinate plane; sorting, tables and graphs.",
-   "steps": [
+   "about": "Shapes, angles, position and the coordinate plane.",
+   "rungs": [
     {
-     "level": 1,
      "grade": "PK",
-     "title": "Describe objects in the environment using names of shapes and relative positions.",
-     "ccss": "K.G.A.1",
-     "lessons": [
-      "PK_Shapes_in_the_environment",
-      "PK_Describe_position",
-      "PK_3_D_shapes_in_the_environment",
-      "PK_Visualise_from_different_positions",
-      "PK_Describe_positions",
-      "PK_Give_instructions_to_build",
-      "PK_Explore_mapping"
+     "name": "PK4",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Describe objects in the environment using names of shapes and relative positions.",
+       "ccss": "K.G.A.1",
+       "lessons": [
+        "PK_Shapes_in_the_environment",
+        "PK_Describe_position",
+        "PK_3_D_shapes_in_the_environment",
+        "PK_Visualise_from_different_positions",
+        "PK_Describe_positions",
+        "PK_Give_instructions_to_build",
+        "PK_Explore_mapping"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Correctly name shapes regardless of orientation or overall size.",
+       "ccss": "K.G.A.2",
+       "lessons": [
+        "PK_Identify_and_name_circles_and_triangles",
+        "PK_Identify_and_name_shapes_with_4_sides",
+        "PK_Recognise_and_name_3_D_shapes",
+        "PK_Rotate_shapes"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Identify shapes as two-dimensional or three-dimensional.",
+       "ccss": "K.G.A.3",
+       "lessons": [
+        "PK_Find_2_D_shapes_within_3_D_shapes",
+        "PK_Find_2_D_shapes_within_3_D_shapes_summer"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Analyze and compare 2D and 3D shapes, in different sizes and orientations.",
+       "ccss": "K.G.B.4",
+       "lessons": [
+        "PK_Compare_circles_and_triangles",
+        "PK_Use_3_D_shapes_for_tasks",
+        "PK_Select_shapes_for_a_purpose"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "core",
+       "title": "Model shapes in the world by building shapes from components and drawing shapes.",
+       "ccss": "K.G.B.5",
+       "lessons": [
+        "PK_Replicate_and_build_scenes_and_constructions"
+       ]
+      },
+      {
+       "level": 6,
+       "kind": "core",
+       "title": "Compose simple shapes to form larger shapes.",
+       "ccss": "K.G.B.6",
+       "lessons": [
+        "PK_Combine_shapes_with_4_sides",
+        "PK_Manipulate_shapes",
+        "PK_Explain_shape_arrangements",
+        "PK_Compose_shapes",
+        "PK_Decompose_shapes",
+        "PK_Copy_2_D_shape_pictures"
+       ]
+      }
      ]
     },
     {
-     "level": 2,
-     "grade": "PK",
-     "title": "Correctly name shapes regardless of orientation or overall size.",
-     "ccss": "K.G.A.2",
-     "lessons": [
-      "PK_Identify_and_name_circles_and_triangles",
-      "PK_Identify_and_name_shapes_with_4_sides",
-      "PK_Recognise_and_name_3_D_shapes",
-      "PK_Rotate_shapes"
-     ]
-    },
-    {
-     "level": 3,
-     "grade": "PK",
-     "title": "Identify shapes as two-dimensional or three-dimensional.",
-     "ccss": "K.G.A.3",
-     "lessons": [
-      "PK_Find_2_D_shapes_within_3_D_shapes",
-      "PK_Find_2_D_shapes_within_3_D_shapes_summer"
-     ]
-    },
-    {
-     "level": 4,
-     "grade": "PK",
-     "title": "Analyze and compare 2D and 3D shapes, in different sizes and orientations.",
-     "ccss": "K.G.B.4",
-     "lessons": [
-      "PK_Compare_circles_and_triangles",
-      "PK_Use_3_D_shapes_for_tasks",
-      "PK_Select_shapes_for_a_purpose"
-     ]
-    },
-    {
-     "level": 5,
-     "grade": "PK",
-     "title": "Model shapes in the world by building shapes from components and drawing shapes.",
-     "ccss": "K.G.B.5",
-     "lessons": [
-      "PK_Replicate_and_build_scenes_and_constructions"
-     ]
-    },
-    {
-     "level": 6,
-     "grade": "PK",
-     "title": "Compose simple shapes to form larger shapes.",
-     "ccss": "K.G.B.6",
-     "lessons": [
-      "PK_Combine_shapes_with_4_sides",
-      "PK_Manipulate_shapes",
-      "PK_Explain_shape_arrangements",
-      "PK_Compose_shapes",
-      "PK_Decompose_shapes",
-      "PK_Copy_2_D_shape_pictures"
-     ]
-    },
-    {
-     "level": 7,
-     "grade": "PK",
-     "title": "Classify objects into categories; count and sort the categories.",
-     "ccss": "K.MD.B.3",
-     "lessons": [
-      "PK_Match_objects",
-      "PK_Match_pictures_and_objects",
-      "PK_Identify_a_set",
-      "PK_Sort_objects_to_a_type",
-      "PK_Explore_sorting_techniques",
-      "PK_Create_sorting_rules"
-     ]
-    },
-    {
-     "level": 8,
      "grade": "K",
-     "title": "Describe objects in the environment using names of shapes and relative positions.",
-     "ccss": "K.G.A.1",
-     "lessons": [
-      "K_Describe_turns",
-      "K_Describe_position_left_and_right",
-      "K_Describe_position_forwards_and_backwards",
-      "K_Describe_position_above_and_below"
+     "name": "Kindergarten",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Describe objects in the environment using names of shapes and relative positions.",
+       "ccss": "K.G.A.1",
+       "lessons": [
+        "K_Describe_turns",
+        "K_Describe_position_left_and_right",
+        "K_Describe_position_forwards_and_backwards",
+        "K_Describe_position_above_and_below"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Correctly name shapes regardless of orientation or overall size.",
+       "ccss": "K.G.A.2",
+       "lessons": [
+        "K_Recognise_and_name_3D_shapes",
+        "K_Recognise_and_name_2D_shapes"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Model shapes in the world by building shapes from components and drawing shapes.",
+       "ccss": "K.G.B.5",
+       "lessons": [
+        "K_Build_and_draw_shapes"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Compose simple shapes to form larger shapes.",
+       "ccss": "K.G.B.6",
+       "lessons": [
+        "K_Compose_shapes"
+       ]
+      }
      ]
     },
     {
-     "level": 9,
-     "grade": "K",
-     "title": "Correctly name shapes regardless of orientation or overall size.",
-     "ccss": "K.G.A.2",
-     "lessons": [
-      "K_Recognise_and_name_3D_shapes",
-      "K_Recognise_and_name_2D_shapes"
-     ]
-    },
-    {
-     "level": 10,
-     "grade": "K",
-     "title": "Model shapes in the world by building shapes from components and drawing shapes.",
-     "ccss": "K.G.B.5",
-     "lessons": [
-      "K_Build_and_draw_shapes"
-     ]
-    },
-    {
-     "level": 11,
-     "grade": "K",
-     "title": "Compose simple shapes to form larger shapes.",
-     "ccss": "K.G.B.6",
-     "lessons": [
-      "K_Compose_shapes"
-     ]
-    },
-    {
-     "level": 12,
-     "grade": "K",
-     "title": "Classify objects into categories; count and sort the categories.",
-     "ccss": "K.MD.B.3",
-     "lessons": [
-      "K_Sort_count_find_total"
-     ]
-    },
-    {
-     "level": 13,
      "grade": "G1",
-     "title": "Distinguish between defining and non-defining attributes of shapes.",
-     "ccss": "1.G.A.1",
-     "lessons": [
-      "G1_Recognise_2D_and_3D_shapes",
-      "G1_Count_sides_on_2D_shapes",
-      "G1_Count_vertices_on_2D_shapes",
-      "G1_Draw_2D_shapes",
-      "G1_Lines_of_symmetry_on_shapes",
-      "G1_Sort_2D_shapes",
-      "G1_Count_faces_on_3D_shapes",
-      "G1_Count_edges_on_3D_shapes",
-      "G1_Count_vertices_on_3D_shapes",
-      "G1_Sort_3D_shapes",
-      "G1_Shape_patterns_with_turns"
+     "name": "Grade 1",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Distinguish between defining and non-defining attributes of shapes.",
+       "ccss": "1.G.A.1",
+       "lessons": [
+        "G1_Recognise_2D_and_3D_shapes",
+        "G1_Count_sides_on_2D_shapes",
+        "G1_Count_vertices_on_2D_shapes",
+        "G1_Draw_2D_shapes",
+        "G1_Lines_of_symmetry_on_shapes",
+        "G1_Sort_2D_shapes",
+        "G1_Count_faces_on_3D_shapes",
+        "G1_Count_edges_on_3D_shapes",
+        "G1_Count_vertices_on_3D_shapes",
+        "G1_Sort_3D_shapes",
+        "G1_Shape_patterns_with_turns"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Compose two-dimensional and three-dimensional shapes to create a composite shape.",
+       "ccss": "1.G.A.2",
+       "lessons": [
+        "G1_Compose_and_recompose_shapes"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "optional",
+       "title": "Describe objects in the environment using names of shapes and relative positions.",
+       "ccss": "K.G.A.1",
+       "lessons": [
+        "G1_Language_of_position",
+        "G1_Describe_movement",
+        "G1_Describe_turns",
+        "G1_Describe_movement_and_turns"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "optional",
+       "title": "Correctly name shapes regardless of orientation or overall size.",
+       "ccss": "K.G.A.2",
+       "lessons": [
+        "G1_Make_patterns_with_2D_and_3D_shapes"
+       ]
+      }
      ]
     },
     {
-     "level": 14,
+     "grade": "G2",
+     "name": "Grade 2",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Recognize and draw shapes having specified attributes (angles/faces).",
+       "ccss": "2.G.A.1",
+       "lessons": [
+        "G2_Compare_angles",
+        "G2_Draw_polygons",
+        "G2_Make_3D_shapes"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Partition a rectangle into rows and columns of same-size squares.",
+       "ccss": "2.G.A.2",
+       "lessons": [
+        "G2_Partition_rectangle_rows_columns_squares"
+       ]
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "name": "Grade 3",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Understand that shapes in different categories may share attributes.",
+       "ccss": "3.G.A.1",
+       "lessons": [
+        "G3_Identify_angles",
+        "G3_Quadrilaterals",
+        "G3_Polygons",
+        "G3_Complete_a_symmetric_figure"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "optional",
+       "title": "Recognize angles as geometric shapes formed where two rays share a common endpoint.",
+       "ccss": "4.MD.C.5",
+       "lessons": [
+        "G3_Understand_angles_as_turns",
+        "G3_Compare_and_order_angles"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "optional",
+       "title": "Use a pair of perpendicular number lines (axes) to define a coordinate system.",
+       "ccss": "5.G.A.1",
+       "lessons": [
+        "G3_Describe_position_using_coordinates",
+        "G3_Plot_coordinates"
+       ]
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "name": "Grade 4",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Draw points, lines, line segments, rays, angles, and perpendicular and parallel lines.",
+       "ccss": "4.G.A.1",
+       "lessons": [
+        "G4_Draw_lines_and_angles_accurately",
+        "G4_Read_and_plot_coordinates",
+        "G4_Problem_solving_with_coordinates",
+        "G4_Translation",
+        "G4_Translation_with_coordinates",
+        "G4_Reflection_in_horizontal_and_vertical_lines",
+        "G4_Points_lines_line_segments_and_rays"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Classify two-dimensional figures based on the presence or absence of parallel or perpendicular lines, or angles of a…",
+       "ccss": "4.G.A.2",
+       "lessons": [
+        "G4_Lengths_and_angles_in_shapes",
+        "G4_Regular_and_irregular_polygons"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "core",
+       "title": "Recognize a line of symmetry for a two-dimensional figure.",
+       "ccss": "4.G.A.3",
+       "lessons": [
+        "G4_Lines_of_symmetry"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "core",
+       "title": "Recognize angles as geometric shapes formed where two rays share a common endpoint.",
+       "ccss": "4.MD.C.5",
+       "lessons": [
+        "G4_Understand_and_use_degrees"
+       ]
+      },
+      {
+       "level": 5,
+       "kind": "core",
+       "title": "Recognize angle measure as additive.",
+       "ccss": "4.MD.C.7",
+       "lessons": [
+        "G4_Angles_are_additive"
+       ]
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "name": "Grade 5",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Use a pair of perpendicular number lines (axes) to define a coordinate system.",
+       "ccss": "5.G.A.1",
+       "lessons": [
+        "G5_The_first_quadrant"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Understand that attributes belonging to a category of two-dimensional figures also belong to all subcategories of…",
+       "ccss": "5.G.B.3",
+       "lessons": [
+        "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+       ]
+      },
+      {
+       "level": 3,
+       "kind": "optional",
+       "title": "Recognize angles as geometric shapes formed where two rays share a common endpoint.",
+       "ccss": "4.MD.C.5",
+       "lessons": [
+        "G5_Measure_and_classify_angles"
+       ]
+      },
+      {
+       "level": 4,
+       "kind": "optional",
+       "title": "Recognize angle measure as additive.",
+       "ccss": "4.MD.C.7",
+       "lessons": [
+        "G5_Calculate_angles",
+        "G5_Vertically_opposite_angles",
+        "G5_Angles_in_a_triangle",
+        "G5_Angles_in_a_triangle_missing_angles",
+        "G5_Angles_in_polygons"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "statistics-data",
+   "name": "Statistics and Data",
+   "icon": "chart",
+   "about": "Sorting and classifying, tally charts, tables, pictograms, bar charts and line plots.",
+   "rungs": [
+    {
+     "grade": "PK",
+     "name": "PK4",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Classify objects into categories; count and sort the categories.",
+       "ccss": "K.MD.B.3",
+       "lessons": [
+        "PK_Match_objects",
+        "PK_Match_pictures_and_objects",
+        "PK_Identify_a_set",
+        "PK_Sort_objects_to_a_type",
+        "PK_Explore_sorting_techniques",
+        "PK_Create_sorting_rules"
+       ]
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "name": "Kindergarten",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Classify objects into categories; count and sort the categories.",
+       "ccss": "K.MD.B.3",
+       "lessons": [
+        "K_Sort_count_find_total"
+       ]
+      }
+     ]
+    },
+    {
      "grade": "G1",
-     "title": "Compose two-dimensional and three-dimensional shapes to create a composite shape.",
-     "ccss": "1.G.A.2",
-     "lessons": [
-      "G1_Compose_and_recompose_shapes"
+     "name": "Grade 1",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Organize, represent, and interpret data with up to three categories.",
+       "ccss": "1.MD.C.4",
+       "lessons": [
+        "G1_Make_tally_charts",
+        "G1_Tables",
+        "G1_Block_diagrams"
+       ]
+      }
      ]
     },
     {
-     "level": 15,
-     "grade": "G1",
-     "title": "Organize, represent, and interpret data with up to three categories.",
-     "ccss": "1.MD.C.4",
-     "lessons": [
-      "G1_Make_tally_charts",
-      "G1_Tables",
-      "G1_Block_diagrams"
-     ]
-    },
-    {
-     "level": 16,
      "grade": "G2",
-     "title": "Recognize and draw shapes having specified attributes (angles/faces).",
-     "ccss": "2.G.A.1",
-     "lessons": [
-      "G2_Compare_angles",
-      "G2_Draw_polygons",
-      "G2_Make_3D_shapes"
+     "name": "Grade 2",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Generate measurement data by measuring lengths; show data on a line plot.",
+       "ccss": "2.MD.D.9",
+       "lessons": [
+        "G2_Measure_set_of_objects_nearest_unit",
+        "G2_Record_measurement_data_in_a_table",
+        "G2_Show_measurement_data_on_a_line_plot"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Draw a picture graph and a bar graph to represent a data set.",
+       "ccss": "2.MD.D.10",
+       "lessons": [
+        "G2_Interpret_bar_charts",
+        "G2_Draw_bar_charts",
+        "G2_Collect_and_represent_data",
+        "G2_Two_way_tables"
+       ]
+      }
      ]
     },
     {
-     "level": 17,
-     "grade": "G2",
-     "title": "Partition a rectangle into rows and columns of same-size squares.",
-     "ccss": "2.G.A.2",
-     "lessons": [
-      "G2_Partition_rectangle_rows_columns_squares"
-     ]
-    },
-    {
-     "level": 18,
-     "grade": "G2",
-     "title": "Generate measurement data by measuring lengths; show data on a line plot.",
-     "ccss": "2.MD.D.9",
-     "lessons": [
-      "G2_Measure_set_of_objects_nearest_unit",
-      "G2_Record_measurement_data_in_a_table",
-      "G2_Show_measurement_data_on_a_line_plot"
-     ]
-    },
-    {
-     "level": 19,
-     "grade": "G2",
-     "title": "Draw a picture graph and a bar graph to represent a data set.",
-     "ccss": "2.MD.D.10",
-     "lessons": [
-      "G2_Interpret_bar_charts",
-      "G2_Draw_bar_charts",
-      "G2_Collect_and_represent_data",
-      "G2_Two_way_tables"
-     ]
-    },
-    {
-     "level": 20,
      "grade": "G3",
-     "title": "Understand that shapes in different categories may share attributes.",
-     "ccss": "3.G.A.1",
-     "lessons": [
-      "G3_Identify_angles",
-      "G3_Quadrilaterals",
-      "G3_Polygons",
-      "G3_Complete_a_symmetric_figure"
+     "name": "Grade 3",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Draw a scaled picture graph and bar graph; solve one- and two-step problems.",
+       "ccss": "3.MD.B.3",
+       "lessons": [
+        "G3_Interpret_charts",
+        "G3_Comparison_sum_and_difference"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "core",
+       "title": "Generate measurement data by measuring lengths using rulers marked with halves/fourths.",
+       "ccss": "3.MD.B.4",
+       "lessons": [
+        "G3_Build_a_line_plot_from_inch_measurements",
+        "G3_Measure_to_the_half_and_quarter_inch"
+       ]
+      }
      ]
     },
     {
-     "level": 21,
-     "grade": "G3",
-     "title": "Draw a scaled picture graph and bar graph; solve one- and two-step problems.",
-     "ccss": "3.MD.B.3",
-     "lessons": [
-      "G3_Interpret_charts",
-      "G3_Comparison_sum_and_difference"
-     ]
-    },
-    {
-     "level": 22,
-     "grade": "G3",
-     "title": "Generate measurement data by measuring lengths using rulers marked with halves/fourths.",
-     "ccss": "3.MD.B.4",
-     "lessons": [
-      "G3_Build_a_line_plot_from_inch_measurements",
-      "G3_Measure_to_the_half_and_quarter_inch"
-     ]
-    },
-    {
-     "level": 23,
      "grade": "G4",
-     "title": "Draw points, lines, line segments, rays, angles, and perpendicular and parallel lines.",
-     "ccss": "4.G.A.1",
-     "lessons": [
-      "G4_Draw_lines_and_angles_accurately",
-      "G4_Read_and_plot_coordinates",
-      "G4_Problem_solving_with_coordinates",
-      "G4_Translation",
-      "G4_Translation_with_coordinates",
-      "G4_Reflection_in_horizontal_and_vertical_lines",
-      "G4_Points_lines_line_segments_and_rays"
+     "name": "Grade 4",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Make a line plot to display a data set of measurements in fractions of a unit (1/2, 1/4, 1/8).",
+       "ccss": "4.MD.B.4",
+       "lessons": [
+        "G4_Line_plots_with_fractions"
+       ]
+      }
      ]
     },
     {
-     "level": 24,
-     "grade": "G4",
-     "title": "Classify two-dimensional figures based on the presence or absence of parallel or perpendicular lines, or angles of a…",
-     "ccss": "4.G.A.2",
-     "lessons": [
-      "G4_Lengths_and_angles_in_shapes",
-      "G4_Regular_and_irregular_polygons"
-     ]
-    },
-    {
-     "level": 25,
-     "grade": "G4",
-     "title": "Recognize a line of symmetry for a two-dimensional figure.",
-     "ccss": "4.G.A.3",
-     "lessons": [
-      "G4_Lines_of_symmetry"
-     ]
-    },
-    {
-     "level": 26,
-     "grade": "G4",
-     "title": "Make a line plot to display a data set of measurements in fractions of a unit (1/2, 1/4, 1/8).",
-     "ccss": "4.MD.B.4",
-     "lessons": [
-      "G4_Line_plots_with_fractions"
-     ]
-    },
-    {
-     "level": 27,
-     "grade": "G4",
-     "title": "Recognize angles as geometric shapes formed where two rays share a common endpoint.",
-     "ccss": "4.MD.C.5",
-     "lessons": [
-      "G4_Understand_and_use_degrees"
-     ]
-    },
-    {
-     "level": 28,
-     "grade": "G4",
-     "title": "Recognize angle measure as additive.",
-     "ccss": "4.MD.C.7",
-     "lessons": [
-      "G4_Angles_are_additive"
-     ]
-    },
-    {
-     "level": 29,
      "grade": "G5",
-     "title": "Use a pair of perpendicular number lines (axes) to define a coordinate system.",
-     "ccss": "5.G.A.1",
-     "lessons": [
-      "G5_The_first_quadrant"
-     ]
-    },
-    {
-     "level": 30,
-     "grade": "G5",
-     "title": "Understand that attributes belonging to a category of two-dimensional figures also belong to all subcategories of…",
-     "ccss": "5.G.B.3",
-     "lessons": [
-      "G5_Classify_two_dimensional_figures_in_a_hierarchy"
-     ]
-    },
-    {
-     "level": 31,
-     "grade": "G5",
-     "title": "Make a line plot to display a data set of measurements in fractions of a unit.",
-     "ccss": "5.MD.B.2",
-     "lessons": [
-      "G5_The_mean",
-      "G5_Fraction_line_plots"
+     "name": "Grade 5",
+     "steps": [
+      {
+       "level": 1,
+       "kind": "core",
+       "title": "Make a line plot to display a data set of measurements in fractions of a unit.",
+       "ccss": "5.MD.B.2",
+       "lessons": [
+        "G5_The_mean",
+        "G5_Fraction_line_plots"
+       ]
+      },
+      {
+       "level": 2,
+       "kind": "optional",
+       "title": "Draw a scaled picture graph and bar graph; solve one- and two-step problems.",
+       "ccss": "3.MD.B.3",
+       "lessons": [
+        "G5_Dual_bar_charts"
+       ]
+      }
      ]
     }
    ]
