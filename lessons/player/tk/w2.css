@@ -1,0 +1,127 @@
+/* Tool kit wave 2 styles: the early-years, money and time tools (loaded by tk/w2.js). Every UI colour is a kit token
+   (light / dark from tk.css); the materials keep their own colours (red / yellow counters, cubes, coins, skin, picture fills). */
+.wy {
+  --w2-edge: #1f2a37; --w2-card: #ffffff; --w2-soft: #f4f6f9; --w2-mat: #f3f6ee; --w2-tray: #eef1f6; --w2-hl: #ffe08a;
+  --w2-coin: #e7e7e7; --w2-coin-edge: #6b6b6b; --w2-note: #f2f2f2; --w2-face: #ffffff; --w2-hour: #1f5fbf; --w2-min: #c62828;
+  --w2-skin: #f2c9a0; --w2-skin2: #e0a979; --w2-crease: #c98d5c; --w2-we: #f4efe6; --w2-cube: #3b7dd8; --w2-hoop1: #c62828; --w2-hoop2: #1f5fbf;
+}
+html[data-tk-theme="dark"] .wy {
+  --w2-edge: #c8d6e6; --w2-card: #10161e; --w2-soft: #1c232d; --w2-mat: #16201a; --w2-tray: #1a222d; --w2-hl: #6b5520;
+  --w2-coin: #d9d9d9; --w2-coin-edge: #9a9a9a; --w2-note: #dedede; --w2-face: #10161e; --w2-hour: #7fb0f0; --w2-min: #ff8a80;
+  --w2-we: #241f18; --w2-hoop1: #ff8a80; --w2-hoop2: #7fb0f0;
+}
+/* shared */
+.wyt .w2-arrow .w2-al { fill: none; stroke: var(--jump); stroke-linecap: round; pointer-events: none; }
+.wyt .w2-arrow .w2-ah { fill: var(--jump); stroke: none; pointer-events: none; }
+.wyt .w2-arrow.neg .w2-al { stroke: var(--jump-neg); } .wyt .w2-arrow.neg .w2-ah { fill: var(--jump-neg); }
+.wyt .w2-arrow.hi .w2-al { stroke-width: 7; }
+.wyt .w2-pic [stroke="#1d2a3a"] { stroke: var(--w2-edge); }
+.wyt .w2-pic [fill="#1d2a3a"] { fill: var(--w2-edge); }
+.wyt .w2-q rect { fill: var(--q-soft); stroke: var(--q); stroke-width: 3; stroke-dasharray: 9 6; cursor: pointer; }
+.wyt .w2-q text { fill: var(--q); pointer-events: none; }
+.wyt .w2-q.on rect { fill: var(--win2); stroke: var(--line); stroke-dasharray: none; }
+.wyt .w2-q.on text { fill: var(--ink); }
+.wyt .w2-hit { fill: transparent; }
+.wyt .sel > .w2-hit, .wyt .w2-hit.sel { fill: var(--accent); fill-opacity: .22; stroke: var(--accent); stroke-width: 3; }
+.wyt .w2-lab { fill: var(--muted); font-weight: 700; pointer-events: none; }
+.wyt .w2-ink { fill: var(--ink); pointer-events: none; }
+.wyt .w2-mat { fill: var(--w2-mat); stroke: var(--line); stroke-width: 2; }
+.wyt .w2-tray { fill: var(--w2-tray); stroke: var(--line); stroke-width: 2; }
+.wyt .w2-tray.hi, .wyt .w2-mat.hi { stroke: var(--accent); stroke-width: 5; }
+.wyt .w2-cover { fill: #3d5a80; } .wyt .w2-cover-t { fill: #fff; font-weight: 700; pointer-events: none; }
+/* counters */
+.wyt .ct-c1 { fill: var(--w1-red); stroke: var(--w1-red-edge); stroke-width: 3; }
+.wyt .ct-c2 { fill: var(--w1-yel); stroke: var(--w1-yel-edge); stroke-width: 3; }
+.wyt .ct-ctr { cursor: grab; }
+.wyt .ct-slot { fill: none; stroke: var(--grid-line); stroke-width: 1.5; stroke-dasharray: 4 6; pointer-events: none; }
+/* number track */
+.wyt .nt-sq { fill: var(--w2-card); stroke: var(--w2-edge); stroke-width: 3; cursor: pointer; }
+.wyt .nt-sq.ten { fill: var(--w2-soft); }
+.wyt .nt-sq.hid { fill: var(--q-soft); stroke: var(--q); stroke-dasharray: 9 6; }
+.wyt .nt-sq.mk { stroke: var(--accent); stroke-width: 5; }
+.wyt .nt-sq.hi { stroke: var(--accent); stroke-width: 6; }
+.wyt .nt-mk path, .wyt .nt-mk circle { fill: var(--accent); stroke: var(--w2-edge); stroke-width: 2.5; }
+.wyt .nt-mk { cursor: grab; }
+/* grid paper / area tiles */
+.wyt .gp-c { fill: var(--grid-empty); stroke: var(--grid-line); stroke-width: 1.5; cursor: pointer; }
+.wyt .gp-c.on { fill: #9ecbe8; }
+.wyt .gp-c.hi { stroke: var(--accent); stroke-width: 4; }
+.wyt .gp-c.dots { stroke: none; }
+.wyt .gp-dot { fill: var(--grid-line); pointer-events: none; }
+.wyt .gp-edge { fill: none; stroke: var(--grid-edge); stroke-width: 3; pointer-events: none; }
+.wyt .gp-grip { fill: var(--accent); stroke: var(--win); stroke-width: 3; cursor: nwse-resize; }
+/* money */
+.wyt .mo-coin circle.c { fill: var(--w2-coin); stroke: var(--w2-coin-edge); stroke-width: 3; }
+.wyt .mo-coin circle.r { fill: none; stroke: var(--w2-coin-edge); stroke-width: 1.5; stroke-dasharray: 2 4; }
+.wyt .mo-note rect.n { fill: var(--w2-note); stroke: var(--w2-coin-edge); stroke-width: 3; }
+.wyt .mo-note rect.r { fill: none; stroke: var(--w2-coin-edge); stroke-width: 1.5; }
+.wyt .mo-t { fill: #1f2a37; font-weight: 700; pointer-events: none; }
+.wyt .mo-it { cursor: grab; }
+/* clock */
+.wyt .ck-face { fill: var(--w2-face); stroke: var(--w2-edge); stroke-width: 6; }
+.wyt .ck-tick { stroke: var(--w2-edge); }
+.wyt .ck-num { fill: var(--ink); font-weight: 700; cursor: pointer; }
+.wyt .ck-numhit { fill: transparent; cursor: pointer; }
+.wyt .ck-h { stroke: var(--w2-hour); stroke-linecap: round; }
+.wyt .ck-m { stroke: var(--w2-min); stroke-linecap: round; }
+.wyt .ck-hand { cursor: grab; }
+.wyt .ck-hand .w2-hit { fill: transparent; stroke: transparent; }
+.wyt .ck-hand.sel .w2-hit { fill: var(--accent); fill-opacity: .18; }
+.wyt .ck-pin { fill: var(--w2-edge); }
+.wyt .ck-dig rect { fill: #1d2a3a; } .wyt .ck-dig text { fill: #7cfc9a; font-weight: 700; }
+.wyt .ck-line { stroke: var(--nl-line); stroke-width: 4; }
+/* cubes */
+.wyt .cu-c { stroke: var(--w2-edge); stroke-width: 2.5; cursor: grab; }
+.wyt .cu-top { fill: #fff; fill-opacity: .35; pointer-events: none; }
+.wyt .cu-side { fill: #000; fill-opacity: .18; pointer-events: none; }
+.wyt .cu-base { stroke: var(--w2-edge); stroke-width: 4; stroke-linecap: round; }
+.wyt .cu-slot { fill: transparent; stroke: var(--grid-line); stroke-width: 2; stroke-dasharray: 6 6; }
+.wyt .cu-slot.hi { stroke: var(--accent); stroke-width: 4; fill: var(--accent); fill-opacity: .1; }
+/* objects */
+.wyt .ob-it { cursor: grab; }
+.wyt .ob-hoop { fill: none; stroke-width: 6; }
+.wyt .ob-hoop.h1 { stroke: var(--w2-hoop1); } .wyt .ob-hoop.h2 { stroke: var(--w2-hoop2); }
+.wyt .ob-hoop.hi { stroke-width: 10; }
+/* dot cards */
+.wyt .dc-card { fill: var(--w2-card); stroke: var(--w2-edge); stroke-width: 4; cursor: pointer; }
+.wyt .dc-box { fill: none; stroke: var(--w2-edge); stroke-width: 3; pointer-events: none; }
+.wyt .dc-d { stroke: var(--w2-edge); stroke-width: 3; cursor: pointer; }
+.wyt .dc-d1 { fill: var(--w1-red); } .wyt .dc-d2 { fill: var(--w2-cube); }
+.wyt .dc-dot.sel .dc-d { stroke: var(--accent); stroke-width: 6; }
+/* hundred square */
+.wyt .hs-c { fill: var(--grid-empty); stroke: var(--grid-line); stroke-width: 1.5; cursor: pointer; }
+.wyt .hs-c.on { fill: var(--w2-hl); }
+.wyt .hs-c.mult { fill: #9cc3f0; }
+.wyt .hs-c.hid { fill: var(--q-soft); stroke: var(--q); stroke-dasharray: 6 4; }
+.wyt .hs-c.hi { stroke: var(--accent); stroke-width: 4; }
+.wyt .hs-n { fill: #1f2a37; font-weight: 700; pointer-events: none; }
+.wyt .hs-n.dk { fill: var(--ink); }
+.wyt .hs-q { fill: var(--q); font-weight: 700; pointer-events: none; }
+.wyt .hs-j { cursor: pointer; }
+.wyt .hs-j .w2-hit { fill: none; stroke: transparent; stroke-width: 26; pointer-events: stroke; }
+/* compare */
+.wyt .cp-box { fill: var(--win2); stroke: var(--q); stroke-width: 4; stroke-dasharray: 12 7; cursor: pointer; }
+.wyt .cp-box.on { stroke: var(--line); stroke-dasharray: none; }
+.wyt .cp-box.ok { stroke: var(--good); stroke-dasharray: none; stroke-width: 5; }
+.wyt .cp-box.no { stroke: var(--q); stroke-dasharray: none; }
+.wyt .cp-sign { fill: var(--ink); font-weight: 700; pointer-events: none; }
+.wyt .cp-num { fill: var(--ink); font-weight: 700; cursor: pointer; }
+/* fingers */
+.wyt .fg-f { stroke: var(--w2-edge); stroke-width: 3; }
+.wyt .fg-f.up { fill: var(--w2-skin); } .wyt .fg-f.dn { fill: var(--w2-skin2); }
+.wyt .fg-crease { fill: none; stroke: var(--w2-crease); stroke-width: 2.5; pointer-events: none; }
+.wyt .fg-palm { fill: var(--w2-skin); stroke: var(--w2-edge); stroke-width: 3; cursor: pointer; }
+.wyt .fg-finger { cursor: pointer; }
+.wyt .fg-finger.sel .w2-hit { fill: var(--accent); fill-opacity: .2; }
+/* calendar */
+.wyt .cl-d { fill: var(--w2-card); stroke: var(--line); stroke-width: 2; cursor: pointer; }
+.wyt .cl-d.we { fill: var(--w2-we); }
+.wyt .cl-d.hl { fill: var(--w2-hl); }
+.wyt .cl-d.rg { fill: var(--accent-soft); }
+.wyt .cl-d.pk { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 5; }
+.wyt .cl-d.hi { stroke: var(--accent); stroke-width: 5; }
+.wyt .cl-dn { fill: var(--muted); font-weight: 700; pointer-events: none; }
+.wyt .cl-t { fill: var(--ink); font-weight: 700; pointer-events: none; }
+.wyt .cl-m { fill: var(--w2-card); stroke: var(--line); stroke-width: 2; cursor: pointer; }
+.wyt .cl-m.on { stroke: var(--accent); stroke-width: 5; }
+.wy-note .w2-big { color: var(--ink); font-weight: 700; font-size: calc(20px * var(--z)); }

@@ -124,3 +124,14 @@ Run `python3 -m http.server PORT` at the repo root (avoid ports 8765 / 8770 / 87
 ## 8. Wave 0 test results (27 Nov 2026, `tools-w0`)
 
 `tools_w0_test.js` 1,292 passed / 0 failed (part A 418 on 15 lessons PK-G5 at 1920 light and 1366 dark; parts B and C at 1920 and 1366, light and dark). Existing suites: `besttools_test.js` 284 / 0, `fb2_feedback_test.js` 263 / 0, `pl1_player_test.js` all pass. Screenshots: `qa/tools-w0/` (jpg, deviceScaleFactor 1).
+
+## 9. Wave 2: early years, money and time (branch `tools-w2`)
+
+Tools (TOOL_AUDIT.md section 7, wave 2, plus `calendar` from the Time family): `counters`, `numbertrack`, `grid` (+ `areatiles`), `coins` (+ `money`), `clock`, `cube` (+ `cubes`), `objects`, `dotcards` (+ `dots` with a number), `hundred`, `compare`, `fingers`, `calendar`. One file each in `lessons/player/tk/`, shared helpers in `tk/w2.js` + `tk/w2.css` (arrows whose head tip is exactly the line's end point, the picture counters' pictures from tools2.js `ICON`, Qatari money words by grade, Colour ▸, the +/− heading). Loaded by the wave 2 line in tools.js; the player.js tools (`counters`, `cube`, `cubes`, `grid`, `areatiles`, `hundred`) call `AwsajTK.open` when ⚙ "New tools (beta)" is on, like `tenframe` / `multchart`.
+
+- Every set-up key the lessons use still works (checked by `tools_w2_test.js` part K against `lessons/_kit/defs`); `areatiles` now also reads `w` / `h` as cols / rows (old tool too).
+- `counters` and `cube` were pieces on the slide; they are now mats in a window (beta off keeps the pieces). `grid` and `dots` with no set-up stay the slide's background paper toggle.
+- Picture checks in the tests: arrow heads at the end of their lines (number track hops, 100 square jumps, the clock's time line), clock hands never over a number (the minute hand stops inside the ring of numbers, numbers drawn on top), coin / note amounts at least 13 px tall, pictures at least 40 px.
+- Not done: `rod`, `flat` (to become presets of the planned `base10` mat); `timer` (classroom timer, wave 4); `timeline`, `countmat`, `partmat`, `matchline` (planned, not built); `dice`, `rekenrek`, `numcards` (Number and counting family, waves 3-4).
+
+`tools_w2_test.js` (28 Nov 2026): 2,677 passed / 0 failed (A real lessons at 1920 light, 1366 dark, 1160 light; K 56 set-ups; B every tool at 1920 light and 1366 dark; C beta off, tips, mount, 1160 dark). Re-run: `tools_w0` 1,308 / 0, `tools_w1a` 2,428 / 0, `tools_w1b` 1,334 / 0, `pl1_player_test` all pass; `besttools_test` 80 / 22 failing exactly as on `drafts-w09` before this branch (its "other" lessons now have best tools, so the "falls back to Tools" checks are out of date). Screenshots: `qa/tools_w2/`.
