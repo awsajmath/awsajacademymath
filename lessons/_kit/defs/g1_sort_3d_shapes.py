@@ -72,7 +72,7 @@ W4, WARM = w4([
     dict(q=f'Is this shape a triangle?<div class="vis">{pic(ISO, 110, "yellow", write=False)}</div>{yes_no()}', a="Yes",
          slide="Is this shape a triangle? Yes or no?", strand="Shape", when="last week"),   # off-grade audit 27 Nov: was a line of symmetry (4.G.A.3)
     dict(q=f'Count in fives.<p class="big">30, 35, {SBOX}</p>', a="40", slide="Count in 5s: 30, 35, ___", strand="Counting", when="last term"),
-    dict(q='<p class="big">58 − 23 =</p>', a="35", slide="58 − 23 = ___", strand="Subtract 2-digit numbers", when="last month", calc=True),
+    dict(q='<p class="big">8 + 5 =</p>', a="13", slide="8 + 5 = ___", strand="Add within 20", when="last month", calc=True),   # 27 Nov: was 58 − 23 (2-digit, not a review item)
 ])
 
 L = dict(
@@ -371,8 +371,88 @@ warm_guides(L, [
     W("In this box we count in 5s.", ["Say 30, 35.", "Add 5 each time.", "Next is 40."], "Counting in 5s: 5 more each time.",
       "Frame: “After 35 comes ___.”", "Use a hundred square.", "Writing 36. Response: “We count in 5s.”", [NL(25, 45, [30, 35, "+5"], [35, 40, "+5"], step=5, labels="all"), HUND([30, 35, 40])],
       S(["Hold up hands: count in 5s from 30.", "35, 40."], ["Draw jumps of 5 on a number line."], "“5 more each time.”", [NL(25, 45, [30, 35, "+5"], [35, 40, "+5"], step=5, labels="all")])),
-    W("In this box we subtract 23 from 58.", ["Ones: 8 − 3 = 5.", "Tens: 5 − 2 = 3.", "Write 35."], "Subtract the ones, then the tens.",
-      "Frame: “58 − 23 = ___.”", "Build 58 with base ten.", "Writing 81 (added). Response: “Take away. The answer is less.”", [COL("-", 58, 23), BUN(58)],
-      S(["Build 58 with rods and cubes.", "Take away 3 cubes, then 2 rods.", "Count: 35."], ["Draw 5 sticks and 8 dots.", "Cross out 3 dots and 2 sticks."], "“Ones first, then tens.”",
-        [BUN(58), COL("-", 58, 23)])),
+    W("In this box we add 8 and 5.", ["Show 8 on a ten frame.", "Move 2 of the 5 to fill it: 10.", "10 and 3 is 13."], "Make 10 first: 5 is 2 and 3.",
+      "Frame: “8 + 5 = ___.”", "Use two ten frames and counters.", "Writing 12 or 14. Response: “Fill the frame. How many are left?”",
+      [{"k": "tenframe", "count": 8, "count2": 5, "frames": 2}, NL(0, 20, [8, 10, "+2"], [10, 13, "+3"])],
+      S(["Put 8 red and 5 yellow counters on two ten frames.", "Move 2 yellow to fill the first frame.", "10 and 3 is 13."], ["Draw a number line 0 to 20.", "Jump 2 to 10, then 3 more to 13."],
+        "“Make 10. 10 and 3 is 13.”", [{"k": "tenframe", "count": 8, "count2": 5, "frames": 2}, NL(0, 20, [8, 10, "+2"], [10, 13, "+3"])])),
 ])
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "frames": 2}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[10, 6, "−4"]]}, {"k": "partwhole", "whole": 10, "parts": [4, "?"], "answer": 6}],
+        [{"k": "shapes2d", "shapes": ["isosceles triangle"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["isosceles triangle"]}],
+        [{"k": "numberline", "from": 25, "to": 45, "step": 5, "labels": "all", "jumps": [[30, 35, "+5"], [35, 40, "+5"]]}, {"k": "hundred", "shade": [30, 35, 40]}, {"k": "numbertrack", "from": 25, "to": 45}],
+        [{"k": "tenframe", "count": 8, "count2": 5, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}, {"k": "partwhole", "whole": "?", "parts": [8, 5], "answer": 13}],
+    ],
+    "prereq": [
+        [{"k": "shapes3d", "shapes": ["cylinder", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone", "square pyramid"], "objects": ["box", "party hat", "tin"]}],
+        [{"k": "shapes3d", "shape": "cube", "show": ["faces"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "objects": ["dice"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shape": "square pyramid", "show": ["vertices"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid"], "objects": ["box"]}],
+    ],
+    "ido": [
+        [{"k": "shapes3d", "shapes": ["cube", "cylinder", "sphere", "cuboid", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cylinder", "sphere"], "objects": ["ball", "box", "dice", "party hat", "tin"]}, {"k": "venn", "rules": ["curved surface"], "items": ["cube", "cylinder", "sphere", "cuboid", "cone"], "type": "carroll"}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cuboid"], "objects": ["box", "tin"]}],
+    ],
+    "wedo": [
+        [{"k": "shapes3d", "shapes": ["cube", "sphere", "square pyramid", "cylinder", "cuboid", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere", "square pyramid"], "objects": ["ball", "box", "dice", "party hat", "tin"]}, {"k": "sorter", "items": ["cube", "sphere", "square pyramid", "cylinder", "cuboid", "cone"], "groups": ["rolls", "does not roll"]}],
+        [{"k": "shapes3d", "shapes": ["sphere", "cylinder", "cube", "square pyramid", "triangular prism"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder", "cube"], "objects": ["ball", "box", "dice", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["cube", "square pyramid", "cuboid", "triangular pyramid", "triangular prism"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "square pyramid", "cuboid"], "objects": ["box", "dice"]}, {"k": "sorter", "items": ["cube", "square pyramid", "cuboid", "triangular pyramid", "triangular prism"], "groups": ["fewer than 6 faces", "6 faces"]}],
+        [{"k": "shapes3d", "shapes": ["square pyramid", "cone", "triangular pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cone", "triangular pyramid"], "objects": ["box", "party hat"]}],
+    ],
+    "youdo": [
+        [{"k": "shapes3d", "shapes": ["square pyramid", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cone"], "objects": ["box", "party hat"]}],
+        [{"k": "shapes3d", "shapes": ["cube", "sphere"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere"], "objects": ["ball", "dice"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "cube", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cube", "cone"], "objects": ["box", "dice", "party hat", "tin"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cylinder", "sphere", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "sphere", "cone"], "objects": ["ball", "party hat", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["sphere", "cylinder", "cube", "square pyramid", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder", "cube"], "objects": ["ball", "box", "dice", "tin"]}],
+        [{"k": "shapes3d", "shapes": ["triangular prism"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["triangular prism"], "objects": ["box"]}],
+        [{"k": "shapes3d", "shapes": ["cube", "square pyramid", "sphere", "triangular prism", "triangular pyramid", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "square pyramid", "sphere"], "objects": ["ball", "box", "dice"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}],
+        [{"k": "shapes3d", "shapes": ["cube", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cuboid"], "objects": ["box", "dice"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}],
+    ],
+    "exit": [
+        [{"k": "shapes3d", "shapes": ["cube", "cuboid", "sphere"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cuboid", "sphere"], "objects": ["ball", "box", "dice"]}],
+        [{"k": "shapes3d", "shapes": ["cuboid", "cylinder", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid", "cylinder", "square pyramid"], "objects": ["box", "tin"]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "frames": 2}, {"k": "tenframe", "count": 10}),
+        ({"k": "shapes2d", "shapes": ["isosceles triangle"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]]], "show": ["sides"]}),
+        ({"k": "numberline", "from": 25, "to": 45, "step": 5, "labels": "all", "jumps": [[30, 35, "+5"], [35, 40, "+5"]]}, {"k": "hundred", "shade": [30, 35, 40]}),
+        ({"k": "tenframe", "count": 8, "count2": 5, "frames": 2}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}),
+    ],
+    "prereq": [
+        ({"k": "shapes3d", "shapes": ["cylinder", "cone", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cone", "square pyramid"], "objects": ["box", "party hat", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["cube"], "show": ["faces"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shapes": ["square pyramid"], "show": ["vertices"]}, {"k": "shapes3d", "shape": "square pyramid", "show": ["vertices"]}),
+    ],
+    "ido": [
+        ({"k": "shapes3d", "shapes": ["cube", "cylinder", "sphere", "cuboid", "cone"], "show": ["faces"]}, {"k": "shapes3d", "shapes": ["cube", "cylinder", "sphere", "cuboid", "cone"]}),
+        ({"k": "shapes3d", "shapes": ["cylinder", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "cuboid"], "objects": ["box", "tin"]}),
+    ],
+    "wedo": [
+        ({"k": "shapes3d", "shapes": ["cube", "sphere", "square pyramid", "cylinder", "cuboid", "cone"]}, {"k": "sorter", "items": ["cube", "sphere", "square pyramid", "cylinder", "cuboid", "cone"], "groups": ["rolls", "does not roll"]}),
+        ({"k": "shapes3d", "shapes": ["sphere", "cylinder", "cube", "square pyramid", "triangular prism"], "show": ["vertices"]}, {"k": "shapes3d", "shapes": ["sphere", "cylinder", "cube", "square pyramid", "triangular prism"]}),
+        ({"k": "shapes3d", "shapes": ["cube", "square pyramid", "cuboid", "triangular pyramid", "triangular prism"], "show": ["faces"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}),
+        ({"k": "shapes3d", "shapes": ["square pyramid", "cone", "triangular pyramid"], "show": ["vertices"]}, {"k": "shapes3d", "shapes": ["square pyramid", "cone", "triangular pyramid"]}),
+    ],
+    "youdo": [
+        ({"k": "shapes3d", "shapes": ["square pyramid", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid", "cone"], "objects": ["box", "party hat"]}),
+        ({"k": "shapes3d", "shapes": ["cube", "sphere"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "sphere"], "objects": ["ball", "dice"]}),
+        ({"k": "shapes3d", "shapes": ["cylinder", "cube", "cone", "square pyramid"], "show": ["faces"]}, {"k": "shapes3d", "shapes": ["cylinder", "cube", "cone", "square pyramid"]}),
+        ({"k": "shapes3d", "shapes": ["cylinder", "sphere", "cone"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cylinder", "sphere", "cone"], "objects": ["ball", "party hat", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["sphere", "cylinder", "cube", "square pyramid", "cuboid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere", "cylinder", "cube"], "objects": ["ball", "box", "dice", "tin"]}),
+        ({"k": "shapes3d", "shapes": ["triangular prism"], "show": ["vertices"]}, {"k": "shapes3d", "shapes": ["triangular prism"]}),
+        ({"k": "shapes3d", "shapes": ["cube", "square pyramid", "sphere", "triangular prism", "triangular pyramid", "cuboid"], "show": ["faces"]}, {"k": "shapes3d", "shapes": ["cube", "square pyramid", "sphere", "triangular prism", "triangular pyramid", "cuboid"]}),
+        ({"k": "shapes3d", "shapes": ["cube", "cuboid"], "show": ["faces", "vertices"]}, {"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["sides"]}),
+    ],
+    "exit": [
+        ({"k": "shapes3d", "shapes": ["cube", "cuboid", "sphere"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "cuboid", "sphere"], "objects": ["ball", "box", "dice"]}),
+        ({"k": "shapes3d", "shapes": ["cuboid", "cylinder", "square pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid", "cylinder", "square pyramid"], "objects": ["box", "tin"]}),
+    ],
+})

@@ -256,3 +256,84 @@ warm_guides(L, [
       "Frame: “The arrow is on ___.”", "Put a finger on the arrow. Go straight down.", "Writing 60 or 80. Response: “Go straight down from the arrow.”", [NL(0, 100, step=10, marks=[70])],
       S(["Make a floor number line: 0, 10, 20 ... 100.", "Walk in 10s. Stop at 70."], ["Draw 7 sticks of 10.", "Count in 10s: 10, 20 ... 70."], "“Count in 10s to the arrow: 70.”", [NL(0, 100, step=10, marks=[70])])),
 ])
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[14, 10, "−4"], [10, 8, "−2"]]}, {"k": "partwhole", "whole": 14, "parts": [6, "?"], "answer": 8}],
+        [{"k": "fractionbar", "den": 3, "shaded": 0}, {"k": "partition", "shape": "rectangle", "parts": 3}, {"k": "paperfold", "shape": "strip", "parts": 3}],
+        [{"k": "compare", "a": 43, "b": 34}, {"k": "bundles", "tens": 4, "ones": 3}, {"k": "hundred", "shade": [34, 43]}],
+        [{"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [70]}, {"k": "bundles", "tens": 7, "ones": 0}, {"k": "hundred", "end": 100, "shade": [70]}],
+    ],
+    "prereq": [
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2}, {"k": "fractionbar", "den": 2, "shaded": 0}, {"k": "paperfold", "shape": "strip", "parts": 2}],
+        [{"k": "counters", "n": 10, "rows": 5}, {"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 5, "total": 10}],
+    ],
+    "ido": [
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+    ],
+    "wedo": [
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "shapes2d", "shapes": ["square"], "show": ["symmetry"]}, {"k": "grid"}, {"k": "symmetry", "line": "vertical", "shape": "house", "complete": True}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+    ],
+    "youdo": [
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 3, "shade": 1}, {"k": "fractionbar", "den": 3, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "shapes2d", "shapes": ["triangle"], "show": ["symmetry"]}, {"k": "grid"}, {"k": "symmetry", "line": "vertical", "shape": "triangle", "complete": True}],
+        [{"k": "counters", "n": 8, "rows": 4}, {"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "equalgroups", "groups": 2, "each": 4, "total": 8}],
+    ],
+    "exit": [
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+        [{"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 4}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[14, 10, "−4"], [10, 8, "−2"]]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 3}, {"k": "fractionbar", "den": 3, "shaded": 0}),
+        ({"k": "base10", "a": 43, "b": 34, "op": "show", "cols": ["T", "O"]}, {"k": "hundred", "shade": [34, 43]}),
+        ({"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [70]}, {"k": "bundles", "tens": 7, "ones": 0}),
+    ],
+    "prereq": [
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "partition", "shape": "rectangle", "parts": 2}, {"k": "fractionbar", "den": 2, "shaded": 0}),
+        ({"k": "sharemat", "total": 10, "groups": 2, "mode": "share"}, {"k": "dotcards", "n": 10, "layout": "scatter"}),
+    ],
+    "ido": [
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+    ],
+    "wedo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["symmetry"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "shapes2d", "shapes": ["square"], "show": ["symmetry"]}),
+        ({"k": "grid", "cols": 10, "rows": 8}, {"k": "grid"}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+    ],
+    "youdo": [
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "shapes2d", "shapes": ["circle"], "show": ["symmetry"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}, {"k": "fractionbar", "den": 3, "shaded": 1}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+        ({"k": "grid", "cols": 10, "rows": 8}, {"k": "grid"}),
+        ({"k": "sharemat", "total": 8, "groups": 2, "mode": "share"}, {"k": "dotcards", "n": 8, "layout": "scatter"}),
+    ],
+    "exit": [
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "shapes2d", "shapes": ["square"], "show": ["symmetry"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+    ],
+})

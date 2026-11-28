@@ -295,3 +295,84 @@ L["warm4_guides"] = [
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}, {"k": "partwhole", "whole": 6, "parts": [3, 3]}],
+        [{"k": "hundred", "multiples": 2, "window": [1, 20]}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]]}, {"k": "counters", "n": 10, "rows": 2}],
+        [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "patternblocks", "pieces": ["hexagon"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["sides"]}],
+        [{"k": "fractionbar", "den": 2, "shaded": 1}, {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, {"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 8, "jumps": [[0, 6, "6 cm"]]}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 6}],
+        [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 5, "color": "red"}, {"name": "B", "len": 3, "color": "blue"}]}, {"k": "numrods", "rods": [5, 3]}, {"k": "cube", "count": 5}],
+        [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 8, "color": "red"}, {"name": "B", "len": 5, "color": "blue"}, {"name": "C", "len": 7, "color": "green"}]}, {"k": "numrods", "rods": [8, 5, 7]}, {"k": "cube", "towers": [8, 5, 7]}],
+    ],
+    "ido": [
+        [{"k": "unitmeasure", "mode": "length", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 8, "color": "red"}, {"name": "B", "len": 5, "color": "blue"}, {"name": "C", "len": 7, "color": "green"}]}, {"k": "numrods", "rods": [8, 5, 7]}, {"k": "cube", "towers": [8, 5, 7]}],
+        [{"k": "unitmeasure", "mode": "length", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 9, "color": "red"}, {"name": "B", "len": 4, "color": "blue"}, {"name": "C", "len": 6, "color": "green"}]}, {"k": "numrods", "rods": [9, 4, 6]}, {"k": "cube", "towers": [9, 4, 6]}],
+        [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 8, "color": "blue"}, {"name": "C", "len": 5, "color": "green"}]}, {"k": "numrods", "rods": [6, 8, 5]}, {"k": "cube", "count": 8}],
+    ],
+    "wedo": [
+        [{"k": "unitmeasure", "mode": "length", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 7, "color": "red"}, {"name": "B", "len": 10, "color": "blue"}, {"name": "C", "len": 3, "color": "green"}]}, {"k": "numrods", "rods": [7, 10, 3]}, {"k": "cube", "towers": [7, 10, 3]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 3, "end": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[3, 9, "6"], [0, 7, "7"]]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 9, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 9}, {"k": "numberline", "from": 0, "to": 20, "step": 1}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 12, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "length": 30}, {"k": "convert", "pair": "m-cm", "rows": [1, 2]}],
+    ],
+    "youdo": [
+        [{"k": "unitmeasure", "mode": "length", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 5, "color": "red"}, {"name": "B", "len": 9, "color": "blue"}, {"name": "C", "len": 7, "color": "green"}]}, {"k": "numrods", "rods": [5, 9, 7]}, {"k": "cube", "towers": [5, 9, 7]}],
+        [{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 4, "color": "red"}, {"name": "B", "len": 7, "color": "blue"}, {"name": "C", "len": 5, "color": "green"}]}, {"k": "numrods", "rods": [4, 7, 5]}, {"k": "cube", "count": 7}],
+        [{"k": "unitmeasure", "mode": "length", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 3, "color": "blue"}, {"name": "C", "len": 9, "color": "green"}]}, {"k": "numrods", "rods": [6, 3, 9]}, {"k": "cube", "towers": [6, 3, 9]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 15, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 15}, {"k": "numberline", "from": 0, "to": 40, "step": 5}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 15, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "length": 30}, {"k": "convert", "pair": "m-cm", "rows": [1]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 10, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 10}, {"k": "numberline", "from": 0, "to": 20, "marks": [8, 9, 10, 12]}],
+        [{"k": "numberline", "from": 0, "to": 25, "step": 1}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 22}, {"label": "B", "value": 11}, {"label": "C", "value": 14}]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 9, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "length": 30}, {"k": "convert", "pair": "m-cm", "rows": [1]}],
+    ],
+    "exit": [
+        [{"k": "unitmeasure", "mode": "length", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 9, "color": "blue"}, {"name": "C", "len": 4, "color": "green"}]}, {"k": "numrods", "rods": [6, 9, 4]}, {"k": "cube", "towers": [6, 9, 4]}],
+        [{"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 4, "color": "blue"}], "unit": "cubes", "units": True}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 4}, {"k": "numberline", "from": 0, "to": 10, "step": 1}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}),
+        ({"k": "counters", "n": 10, "rows": 2}, {"k": "numberline", "from": 0, "to": 12, "jumps": [[8, 10, "+2"]]}),
+        ({"k": "patternblocks", "pieces": ["hexagon"]}, {"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}),
+        ({"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}),
+    ],
+    "prereq": [
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 6}, {"k": "unitmeasure", "mode": "length", "items": [{"name": "pencil", "len": 6, "color": "blue"}], "unit": "cubes", "units": True}),
+        ({"k": "cube", "count": 5}, {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 5, "color": "red"}, {"name": "B", "len": 3, "color": "blue"}]}),
+        ({"k": "cube", "towers": [8, 5, 7]}, {"k": "numberline", "from": 0, "to": 10, "marks": [8, 5, 7]}),
+    ],
+    "ido": [
+        ({"k": "cube", "towers": [8, 5, 7]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 5}),
+        ({"k": "cube", "towers": [9, 4, 6]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 4}),
+        ({"k": "cube", "count": 8}, {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 6, "color": "red"}, {"name": "B", "len": 8, "color": "blue"}, {"name": "C", "len": 5, "color": "green"}]}),
+    ],
+    "wedo": [
+        ({"k": "cube", "towers": [7, 10, 3]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 3}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 3, "end": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[3, 9, "6"], [0, 7, "7"]]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 9}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "marks": [12, 9, 15]}),
+        ({"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 12}, {"k": "ruler", "unit": "cm", "length": 30}),
+    ],
+    "youdo": [
+        ({"k": "cube", "towers": [5, 9, 7]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 5}),
+        ({"k": "cube", "count": 7}, {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "A", "len": 4, "color": "red"}, {"name": "B", "len": 7, "color": "blue"}, {"name": "C", "len": 5, "color": "green"}]}),
+        ({"k": "cube", "towers": [6, 3, 9]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 9}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 15}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "marks": [25, 18, 31]}),
+        ({"k": "convert", "pair": "m-cm", "rows": [1]}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 15}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 10}, {"k": "numberline", "from": 0, "to": 20, "marks": [8, 9, 10, 12]}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 22}, {"label": "B", "value": 11}, {"label": "C", "value": 14}]}, {"k": "numberline", "from": 0, "to": 25, "marks": [22, 11, 14]}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 9}, {"k": "ruler", "unit": "cm", "length": 30}),
+    ],
+    "exit": [
+        ({"k": "cube", "towers": [6, 9, 4]}, {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 9}),
+        ({"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": 4}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "marks": [6, 9, 4]}),
+    ],
+})
