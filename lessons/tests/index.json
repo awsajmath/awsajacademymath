@@ -680,8 +680,209 @@
    "geometry": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
    "statistics-data": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
   },
-  "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.",
+  "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json. units: the Strand Map units of each strand by grade (units.json), for the unit test links on the Intervention strand pages.",
   "generated": "2026-11-28",
+  "units": {
+   "counting-place-value": {
+    "PK": [
+     "PK.CC.1",
+     "PK.CC.2",
+     "PK.CC.3",
+     "PK.CC.4",
+     "PK.CC.5",
+     "PK.CC.6",
+     "PK.CC.7"
+    ],
+    "K": [
+     "K.CC.1",
+     "K.CC.2",
+     "K.NBT.1",
+     "K.NBT.2"
+    ],
+    "G1": [
+     "G1.NBT.1"
+    ],
+    "G2": [
+     "G2.NBT.1"
+    ],
+    "G3": [
+     "G3.NBT.1"
+    ],
+    "G4": [
+     "G4.NBT.1",
+     "G4.NBT.5"
+    ],
+    "G5": [
+     "G5.NBT.1"
+    ]
+   },
+   "measurement": {
+    "PK": [
+     "PK.G.1",
+     "PK.MD.1",
+     "PK.MD.2"
+    ],
+    "K": [
+     "K.MD.1",
+     "K.MD.2",
+     "K.MD.3",
+     "K.MD.4"
+    ],
+    "G1": [
+     "G1.MD.2",
+     "G1.MD.3",
+     "G1.MD.4",
+     "G1.MD.1"
+    ],
+    "G2": [
+     "G2.MD.1",
+     "G2.MD.2",
+     "G2.MD.3",
+     "G2.MD.4"
+    ],
+    "G3": [
+     "G3.MD.1",
+     "G3.MD.2",
+     "G3.MD.3",
+     "G3.MD.4"
+    ],
+    "G4": [
+     "G4.MD.1",
+     "G4.MD.3",
+     "G4.MD.4"
+    ],
+    "G5": [
+     "G5.MD.1",
+     "G5.MD.2"
+    ]
+   },
+   "geometry": {
+    "PK": [
+     "PK.G.2",
+     "PK.G.3",
+     "PK.G.4",
+     "PK.G.5",
+     "PK.G.6"
+    ],
+    "K": [
+     "K.G.3",
+     "K.G.1"
+    ],
+    "G1": [
+     "G1.G.1",
+     "G1.G.3"
+    ],
+    "G2": [
+     "G2.G.2"
+    ],
+    "G3": [
+     "G3.G.1",
+     "G3.G.2"
+    ],
+    "G4": [
+     "G4.G.1",
+     "G4.G.2"
+    ],
+    "G5": [
+     "G5.G.1",
+     "G5.G.2"
+    ]
+   },
+   "addition-subtraction": {
+    "PK": [
+     "PK.OA.1"
+    ],
+    "K": [
+     "K.OA.1",
+     "K.OA.2"
+    ],
+    "G1": [
+     "G1.OA.1"
+    ],
+    "G2": [
+     "G2.NBT.2"
+    ],
+    "G3": [
+     "G3.NBT.2"
+    ],
+    "G4": [
+     "G4.NBT.2"
+    ]
+   },
+   "multiplication-division-operations": {
+    "PK": [
+     "PK.CC.8",
+     "PK.G.7"
+    ],
+    "K": [
+     "K.OA.3"
+    ],
+    "G1": [
+     "G1.OA.2"
+    ],
+    "G2": [
+     "G2.OA.2",
+     "G2.OA.1"
+    ],
+    "G3": [
+     "G3.OA.1",
+     "G3.OA.2"
+    ],
+    "G4": [
+     "G4.NBT.3",
+     "G4.OA.1"
+    ],
+    "G5": [
+     "G5.NBT.2",
+     "G5.OA.2",
+     "G5.OA.1",
+     "G5.OA.3"
+    ]
+   },
+   "fractions-decimals-percentages": {
+    "K": [
+     "K.G.2"
+    ],
+    "G1": [
+     "G1.G.2"
+    ],
+    "G2": [
+     "G2.G.1",
+     "G2.NF.1"
+    ],
+    "G3": [
+     "G3.NF.1"
+    ],
+    "G4": [
+     "G4.NF.1",
+     "G4.NF.2",
+     "G4.NF.3"
+    ],
+    "G5": [
+     "G5.NBT.3",
+     "G5.NF.1",
+     "G5.NF.2",
+     "G5.NF.3"
+    ]
+   },
+   "statistics-data": {
+    "G1": [
+     "G1.MD.5"
+    ],
+    "G2": [
+     "G2.MD.5"
+    ],
+    "G3": [
+     "G3.MD.5"
+    ],
+    "G4": [
+     "G4.MD.2"
+    ],
+    "G5": [
+     "G5.MD.3"
+    ]
+   }
+  },
   "strands": [
    {
     "slug": "counting-place-value",

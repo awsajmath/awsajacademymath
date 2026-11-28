@@ -279,11 +279,16 @@ def write_index(done, summary):
     lay = dict((data.get('strand_tests') or {}).get('layout_by_strand') or {})
     for s_ in done: lay[s_] = summary
     for s_, (n, f) in done.items(): old[s_] = dict(slug=s_, strand=n, files=f)
-    order = [s['slug'] for s in json.load(open(os.path.join(B, 'strands', 'units.json'), encoding='utf-8'))['strands']]
+    U = json.load(open(os.path.join(B, 'strands', 'units.json'), encoding='utf-8'))
+    order = [s['slug'] for s in U['strands']]
+    units = {}                                     # strand -> grade -> unit ids (the site links each rung's unit tests)
+    for u in U['units']: units.setdefault(u['strand_slug'], {}).setdefault(u['grade'], []).append(u['unit'])
     done = {s_: (old[s_]['strand'], old[s_]['files']) for s_ in order if s_ in old}
     data['strand_tests'] = dict(layout_by_strand=lay,about='Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items '
-                                      'per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.',
-                                generated=time.strftime('%Y-%m-%d'),
+                                      'per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json. units: '
+                                      'the Strand Map units of each strand by grade (units.json), for the unit test links on '
+                                      'the Intervention strand pages.',
+                                generated=time.strftime('%Y-%m-%d'), units=units,
                                 strands=[dict(slug=s, strand=n, files=f) for s, (n, f) in done.items()])
     json.dump(data, open(p, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 

@@ -29,15 +29,15 @@ import strandlib as S
 import build_pathways as BP
 
 DAYS_PER_STEP = 2
-TEST_DIR = 'lessons/tests/strand'   # Phase 3 output: <slug>/pre.html, pre-key.html, post.html, post-key.html
+TEST_DIR = 'lessons/tests'   # Phase 3 output (render_strand_test.py): strand-<slug>/A.pdf (pre), B.pdf (post) and their keys
 
 
 def tests(slug):
     out = {}
-    for t in ('pre', 'post'):
+    for t, form in (('pre', 'A'), ('post', 'B')):
         out[t] = {}
-        for k, f in (('paper', f'{t}.html'), ('key', f'{t}-key.html')):
-            p = f'{TEST_DIR}/{slug}/{f}'
+        for k, f in (('paper', f'{form}.pdf'), ('key', f'{form}-key.pdf')):
+            p = f'{TEST_DIR}/strand-{slug}/{f}'
             out[t][k] = {'href': p, 'ready': os.path.exists(os.path.join(ROOT, p))}
     return out
 

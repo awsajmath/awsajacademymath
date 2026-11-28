@@ -39,3 +39,11 @@ h1{display:flex;align-items:center;gap:12px;font-size:32px;margin:14px 0 6px}
 .pw-conn{display:inline-block;background:var(--note);color:var(--note-ink);border:1px dashed var(--note-ink);border-radius:999px;padding:1px 10px;font-size:.8em;font-weight:700;margin-right:6px}
 .pw-links{margin:4px 0;font-size:14px;color:var(--ink2)} .pw-links a{display:inline-block;margin:2px 6px 2px 0;padding:2px 8px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none}
 .pw-step:target{outline:3px solid #F6C96A;outline-offset:4px;border-radius:8px}
+.pw-banner a{color:inherit;font-weight:700;margin-left:6px}
+/* assessments (lessons/tests/assess.js): when to give them, and the links to the files that exist */
+.pw-when{border:1px solid var(--line);border-radius:16px;background:var(--paper);padding:12px 14px;margin:0 0 14px}
+.pw-when h2{display:flex;align-items:center;gap:8px;font-size:20px;margin:0 0 6px}.pw-when p{margin:4px 0;font-size:16px}
+.pw-tl{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0}.pw-tl>b{font-size:15px;margin-right:4px}
+.pw-tb{min-height:44px;font-size:15px}
+.pw-tests{background:var(--bg);border-radius:12px;padding:4px 10px;margin:0 0 8px}
+.pw-ut{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;margin-right:10px}.pw-ut>span{font-size:14px;color:var(--ink2)}
