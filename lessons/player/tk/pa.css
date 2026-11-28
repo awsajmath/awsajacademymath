@@ -81,3 +81,4 @@ html[data-tk-theme="dark"] .wy {
 .wyt .pa-modelbox { fill: var(--win2); stroke: var(--line); stroke-width: 2; }
 .wyt .pa-next { fill: var(--accent); cursor: pointer; } .wyt .pa-nextt { fill: var(--accent-ink); font-weight: 700; pointer-events: none; }
 .wyt .pa-empty { fill: var(--muted); font-style: italic; }
+.wy-note .pa-q { display: inline-block; min-width: 1.6em; text-align: center; color: var(--q); background: var(--q-soft); border: 2px dashed var(--q); border-radius: 8px; padding: 0 4px; }
