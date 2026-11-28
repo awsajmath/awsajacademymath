@@ -282,7 +282,8 @@
     let w = Math.max(10, Math.min(aw, Math.max(40, ah) * ctx.W / ctx.H));
     // readable: the picture is at least wide enough for its smallest text to show at txtPx (up to the room's width)
     const wMin = ctx.minFs > 0 ? Math.min(aw, ctx.W * txtPx(ctx) / ctx.minFs) : 0;
-    if (w < wMin) w = wMin;
+    // a little under (up to 15%) still fits the room: text a touch smaller beats a scrolling picture
+    if (w < wMin * 0.85) w = wMin;
     const want = Math.ceil((wMin ? Math.min(aw, wMin * 1.2) : Math.min(aw, w)) * ctx.H / ctx.W + headH);
     v.pic.style.width = Math.floor(w) + 'px'; v.pic.style.height = Math.floor(w * ctx.H / ctx.W + headH) + 'px';
     ctx.root.classList.toggle('wy-tall', w * ctx.H / ctx.W > ah + 2);

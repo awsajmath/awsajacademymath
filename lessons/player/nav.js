@@ -750,5 +750,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
 
   // lessons/<slug>/#print (the site's READY popup: 🖨 Print) opens the print checklist
   if (/(^#|&)print\b/.test(location.hash)) setTimeout(() => toggle('print'), 400);
+  // lessons/<slug>/#extra (the site's Extra Practice link) opens the lesson at its first Extra Practice slide, in the presentation
+  if (/(^#|&)extra\b/.test(location.hash)) setTimeout(() => { const n = nav(); if (XP0 >= 0 && n) n.go(XP0, -1); else if (extraUrl) location.replace(extraUrl); }, 300);
   Object.assign(window.AwsajNav, { toc: TOC, teacherDoc, teacherParts, openCombined, openContents: () => toggle('toc'), openPrint: () => toggle('print'), printPdf, printWords });
 })();

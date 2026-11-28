@@ -314,7 +314,8 @@
 
     /* ================================================================ the sheet camera */
     function makeCam(box, content, kind) {
-      const C = { T: { s: 1, x: 0, y: 0 }, free: false, box, content, kind };
+      // overview: the sheet opens showing its whole page; a tap on a problem (or moving to the next one) zooms in to it
+      const C = { T: { s: 1, x: 0, y: 0 }, free: false, box, content, kind, overview: true };
       const liveT = () => { const m = getComputedStyle(content).transform, v = m && m !== 'none' ? m.match(/matrix\(([^)]+)\)/) : null; if (!v) return Object.assign({}, C.T); const a = v[1].split(',').map(Number); return { s: a[0], x: a[4], y: a[5] }; };
       const place = (T, anim) => { content.classList.toggle('ap-anim', !!anim && !!DUR); content.style.transform = `translate(${T.x.toFixed(1)}px,${T.y.toFixed(1)}px) scale(${T.s.toFixed(4)})`; C.T = T; };
       const origin = () => { const r = box.getBoundingClientRect(); return { x: r.left, y: r.top }; };
@@ -329,7 +330,7 @@
       C.fit = anim => {
         if (C.free) return;
         const r = C.target(); if (!r) return;
-        const o = origin(), wholePg = !!LS.get('wholePage', false);
+        const o = origin(), wholePg = C.overview || !!LS.get('wholePage', false);
         const rr = wholePg ? pageRect(C, r) : r;
         place(fitT(rr, 2.4, o.x, o.y), anim);
       };
@@ -417,9 +418,13 @@
       if (focus) onSheetFocus();
     }).observe(sheetEl, { childList: true, subtree: true });
     adoptPages();
+    let sheetAct = 0;
+    sheetEl.addEventListener('pointerdown', () => { sheetAct = Date.now(); }, true);
+    document.addEventListener('keydown', () => { sheetAct = Date.now(); }, true);
     function onSheetFocus() {
       if (view === 'slides') return;
       const C = camFor(view); setFree(C, false);
+      if (Date.now() - sheetAct < 1500) C.overview = false;   // the teacher picked a problem: zoom in to it
       requestAnimationFrame(() => C.fit(true));
       setTimeout(() => { camHTML(); renderBits(); }, 30);
     }
@@ -451,7 +456,7 @@
           }
         } else {
           const m = (from === 'slides' ? sheetEntry(cp) : N.sheetQ()) || (P.sheetMap || [])[0] || null;
-          const C = camFor(v); setFree(C, false);
+          const C = camFor(v); setFree(C, false); C.overview = true;
           // the same problem in focus on the sheet (nav.sheet waits for the pages and draws its frame)
           if (m) N.sheet(m); else if (N.mode() !== 'sheet') P.setMode('sheet');
           waitSheet(() => { C.fit(false); camHTML(); });
@@ -1326,7 +1331,7 @@
           <div class="cols"><div>
             <div class="sec"><h4>Screen</h4><div class="ap-seg full" role="group" aria-label="Theme"><button data-th="auto">${ic('auto')}<span>Auto</span></button><button data-th="light">${ic('sun')}<span>Light</span></button><button data-th="dark">${ic('moon')}<span>Dark</span></button></div>
               ${sw('dim', dimSlides, 'Dim the slides in dark mode', 'Off: slides, sheet and PDF stay white, easiest to read from the back.')}</div>
-            <div class="sec"><h4>Sheet</h4>${sw('whole', !!LS.get('wholePage', false), 'Show the whole page', 'Off: zoom in on the problem in focus (drag to see the rest).')}</div>
+            <div class="sec"><h4>Sheet</h4>${sw('whole', !!LS.get('wholePage', false), 'Always show the whole page', 'Off: the sheet opens on the whole page; tap a problem to zoom in to it.')}</div>
           </div><div>
             <div class="sec"><h4>Pen on the board</h4><div class="ap-seg full" role="group" aria-label="Pen size">${['Thin', 'Medium', 'Thick'].map((n, i) => `<button data-psz="${i}" class="${P.size() === i ? 'on' : ''}"><i class="dot" style="width:${[6, 11, 17][i]}px;height:${[6, 11, 17][i]}px"></i><span>${n}</span></button>`).join('')}</div>
               <p class="hint">Palm and sleeve touches are ignored; a stylus beats a finger; two fingers move the page. <kbd>[</kbd> <kbd>]</kbd> change the size.</p></div>
@@ -1382,7 +1387,7 @@
       const c = e.target.closest('[data-cell]'); if (c) { released = false; P.setPick(+c.dataset.cell); return; }
       const b = e.target.closest('[data-cam]'); if (!b) return;
       const C = camFor(view);
-      ({ in: () => C.zoomBy(1.25), out: () => C.zoomBy(0.8), focus: () => C.focus(), page: () => C.wholePage(), up: () => C.page(C.pageAt().pg - 1), down: () => C.page(C.pageAt().pg + 1),
+      ({ in: () => C.zoomBy(1.25), out: () => C.zoomBy(0.8), focus: () => { C.overview = false; C.focus(); }, page: () => { C.overview = true; C.wholePage(); }, up: () => C.page(C.pageAt().pg - 1), down: () => C.page(C.pageAt().pg + 1),
         slide: () => releaseSlide() })[b.dataset.cam]();
       setTimeout(camHTML, DUR + 20);
     });
