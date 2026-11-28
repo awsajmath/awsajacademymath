@@ -1,0 +1,51 @@
+/* Tool kit, planned tools batch B styles (loaded by tk/pb.js): arrowcards, countingstick, sharemat, partmat.
+   UI colours are kit tokens (light / dark from tk.css); the materials keep their own colours (cards, counters, stick). */
+.wy { --pb-edge: #1f2a37; --pb-mat: #f3f6ee; --pb-zone: #eef1f6; --pb-stick1: #e9b96e; --pb-stick2: #c0392b; --pb-plate: #ffffff; --pb-cup: #3d5a80; }
+html[data-tk-theme="dark"] .wy { --pb-edge: #c8d6e6; --pb-mat: #16201a; --pb-zone: #1a222d; --pb-stick1: #e3b064; --pb-stick2: #e0533f; --pb-plate: #121a24; --pb-cup: #5a7fb0; }
+.wyt .pb-ctr { stroke: #1d2a3a; stroke-width: 2.5; }
+.wyt .pb-ctr-in { fill: none; stroke: rgba(0, 0, 0, .18); stroke-width: 2; pointer-events: none; }
+/* arrow cards */
+.wyt .pb-stackz { fill: var(--pb-zone); stroke: var(--line); stroke-width: 2; }
+.wyt .pb-stackz.hi { stroke: var(--accent); stroke-width: 5; }
+.wyt .pb-card { cursor: grab; }
+.wyt .pb-cardb { stroke: #1f2a37; stroke-width: 3; stroke-linejoin: round; }
+.wyt .pb-card.sel .pb-cardb { stroke: var(--accent); stroke-width: 7; }
+.wyt .pb-card text { pointer-events: none; }
+.wyt .pb-qt { fill: var(--q); }
+.wyt .pb-slot rect { fill: var(--q-soft); stroke: var(--q); stroke-width: 3; stroke-dasharray: 10 7; cursor: pointer; }
+.wyt .pb-slot text { fill: var(--q); pointer-events: none; }
+.wyt .pb-slot.sel rect { stroke: var(--accent); stroke-width: 5; }
+.wyt .pb-blk { fill: #9ecbe8; stroke: #1f5fa8; stroke-width: 2; }
+/* counting stick */
+.wyt .cs-sec { stroke: var(--pb-edge); stroke-width: 2; cursor: pointer; }
+.wyt .cs-sec.a { fill: var(--pb-stick1); } .wyt .cs-sec.b { fill: var(--pb-stick2); }
+.wyt .cs-sec.sel { stroke: var(--accent); stroke-width: 6; }
+.wyt .cs-tick { stroke: var(--pb-edge); stroke-width: 4; pointer-events: none; }
+.wyt .cs-mk .w2-hit { cursor: pointer; }
+.wyt .cs-mk.sel .w2-hit { fill: var(--accent); fill-opacity: .2; stroke: var(--accent); stroke-width: 3; }
+.wyt .cs-blank { fill: var(--win2); stroke: var(--line); stroke-width: 3; }
+.wyt .cs-ring { fill: none; stroke: var(--good); stroke-width: 5; pointer-events: none; }
+.wyt .cs-jl { fill: var(--jump); font-weight: 700; pointer-events: none; }
+.wyt .cs-hint { fill: var(--muted); pointer-events: none; }
+/* share mat + part-whole mat */
+.wyt .pb-pile { fill: var(--pb-zone); stroke: var(--line); stroke-width: 2; cursor: pointer; }
+.wyt .pb-pile.hi, .wyt .pb-plate.hi, .wyt .pm-c.hi { stroke: var(--accent); stroke-width: 6; }
+.wyt .pb-plate { fill: var(--pb-plate); stroke: var(--pb-edge); stroke-width: 3; cursor: pointer; }
+.wyt .pb-plate.hoop { fill: none; stroke: var(--w2-hoop1, #c62828); stroke-width: 7; }
+.wyt .pb-plate.hoopz { fill: none; stroke: var(--grid-line); stroke-width: 4; stroke-dasharray: 12 9; }
+.wyt .pb-plate.box { rx: 10; }
+.wyt .pb-head { fill: #f2c9a0; stroke: #1d2a3a; stroke-width: 2.5; pointer-events: none; }
+.wyt .pb-it { cursor: grab; }
+.wyt .pb-it.sel > .w2-hit { fill: var(--accent); fill-opacity: .25; stroke: var(--accent); stroke-width: 3; }
+.wyt .pb-cnt { fill: var(--ink); font-weight: 700; pointer-events: none; }
+.wyt .pb-left { fill: var(--bad); font-weight: 700; pointer-events: none; }
+.wyt .pm-c { fill: var(--pb-mat); stroke: var(--pb-edge); stroke-width: 4; cursor: pointer; }
+.wyt .pm-c.sel { stroke: var(--accent); stroke-width: 7; }
+.wyt .pm-ln { stroke: var(--pb-edge); stroke-width: 5; pointer-events: none; }
+.wyt .pm-cup { fill: var(--pb-cup); stroke: #1d2a3a; stroke-width: 3; cursor: pointer; }
+.wyt .pm-cup-t { fill: #fff; font-weight: 700; pointer-events: none; }
+.wyt .pm-rod { fill: #9ecbe8; stroke: #1f5fa8; stroke-width: 2; }
+.wyt .pm-fact { fill: var(--ink); font-weight: 700; cursor: pointer; }
+.wyt .pm-fact.sel { fill: var(--accent); }
+.wy .pb-words { font-size: calc(20px * var(--z, 1)); font-weight: 700; }
+.wy .pb-words b { color: var(--accent); }
