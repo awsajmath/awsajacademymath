@@ -1,0 +1,180 @@
+{
+ "unit": "G3.MD.3",
+ "name": "Money",
+ "grade": "G3",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W23",
+   "lessons": [
+    "G3_Compare_amounts_of_money"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_3_L01a",
+      "ccss": "2.MD.C.8",
+      "lesson": "G3_Compare_amounts_of_money",
+      "week": "W22",
+      "prompt": "Write <, > or =.",
+      "stem": "QR 6 and 25 dh ___ QR 6 and 52 dh",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"QR 6 and 25 dh blank QR 6 and 52 dh\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_3_L01c",
+      "ccss": "2.MD.C.8",
+      "lesson": "G3_Compare_amounts_of_money",
+      "week": "W22",
+      "prompt": "Write <, > or =.",
+      "stem": "QR 15 and 5 dh ___ QR 5 and 15 dh",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"QR 15 and 5 dh blank QR 5 and 15 dh\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_3_L01e",
+      "ccss": "2.MD.C.8",
+      "lesson": "G3_Compare_amounts_of_money",
+      "week": "W22",
+      "prompt": "Circle the greater amount.",
+      "stem": "",
+      "choices": [
+       "QR 4 and 50 dh",
+       "QR 5"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle QR 5",
+      "accept": [
+       "QR 5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the greater amount.\" Read the choices: \"QR 4 and 50 dh\"; \"QR 5\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_3_L01b",
+      "ccss": "2.MD.C.8",
+      "lesson": "G3_Compare_amounts_of_money",
+      "week": "W22",
+      "prompt": "Write <, > or =.",
+      "stem": "QR 9 and 80 dh ___ QR 9 and 8 dh",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"QR 9 and 80 dh blank QR 9 and 8 dh\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_3_L01d",
+      "ccss": "2.MD.C.8",
+      "lesson": "G3_Compare_amounts_of_money",
+      "week": "W22",
+      "prompt": "Write <, > or =.",
+      "stem": "QR 3 and 90 dh ___ QR 30 and 9 dh",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"QR 3 and 90 dh blank QR 30 and 9 dh\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_3_L01f",
+      "ccss": "2.MD.C.8",
+      "lesson": "G3_Compare_amounts_of_money",
+      "week": "W22",
+      "prompt": "Circle the greater amount.",
+      "stem": "",
+      "choices": [
+       "QR 7",
+       "QR 6 and 95 dh"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle QR 7",
+      "accept": [
+       "QR 7"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the greater amount.\" Read the choices: \"QR 7\"; \"QR 6 and 95 dh\"."
+     }
+    ]
+   }
+  }
+ }
+}

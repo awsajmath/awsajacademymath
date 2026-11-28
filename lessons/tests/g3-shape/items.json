@@ -1,0 +1,1136 @@
+{
+ "unit": "G3.G.1",
+ "name": "Shape",
+ "grade": "G3",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W29",
+   "lessons": [
+    "G3_Triangles"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_G_1_L02a",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the name of the triangle.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle equilateral",
+      "accept": [
+       "equilateral"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name of the triangle.\" Point to the picture. Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 2,
+      "id": "G3_G_1_L02c",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the type: sides of 3 cm, 5 cm and 6 cm.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle scalene",
+      "accept": [
+       "scalene"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type: sides of 3 cm, 5 cm and 6 cm.\" Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 3,
+      "id": "G3_G_1_L02e",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the type: sides of 8 cm, 8 cm and 5 cm.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle isosceles",
+      "accept": [
+       "isosceles"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type: sides of 8 cm, 8 cm and 5 cm.\" Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_G_1_L02b",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the name of the triangle.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle isosceles",
+      "accept": [
+       "isosceles"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name of the triangle.\" Point to the picture. Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 2,
+      "id": "G3_G_1_L02d",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the type: sides of 7 cm, 7 cm and 7 cm.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle equilateral",
+      "accept": [
+       "equilateral"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type: sides of 7 cm, 7 cm and 7 cm.\" Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 3,
+      "id": "G3_G_1_L02f",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the type: sides of 4 cm, 9 cm and 7 cm.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle scalene",
+      "accept": [
+       "scalene"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type: sides of 4 cm, 9 cm and 7 cm.\" Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W30",
+   "lessons": [
+    "G3_Polygons",
+    "G3_Triangles",
+    "G3_Quadrilaterals"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_G_1_L01a",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Polygons",
+      "week": "W28",
+      "prompt": "Write the name of the shape.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "hexagon",
+      "accept": [
+       "hexagon"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G3_G_1_L01c",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Polygons",
+      "week": "W28",
+      "prompt": "How many sides does an octagon have?",
+      "stem": "___ sides",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "8",
+      "accept": [
+       "8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many sides does an octagon have?\" Read: \"blank sides\""
+     },
+     {
+      "n": 3,
+      "id": "G3_G_1_L01e",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Polygons",
+      "week": "W28",
+      "prompt": "Is this shape a polygon? Circle.",
+      "stem": "",
+      "choices": [
+       "Yes",
+       "No"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle No",
+      "accept": [
+       "No"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Read the choices: \"Yes\"; \"No\"."
+     },
+     {
+      "n": 4,
+      "id": "G3_G_1_L02a",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the name of the triangle.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle equilateral",
+      "accept": [
+       "equilateral"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name of the triangle.\" Point to the picture. Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 5,
+      "id": "G3_G_1_L02c",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the type: sides of 3 cm, 5 cm and 6 cm.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle scalene",
+      "accept": [
+       "scalene"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type: sides of 3 cm, 5 cm and 6 cm.\" Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 6,
+      "id": "G3_G_1_L02e",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the type: sides of 8 cm, 8 cm and 5 cm.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle isosceles",
+      "accept": [
+       "isosceles"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type: sides of 8 cm, 8 cm and 5 cm.\" Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 7,
+      "id": "G3_G_1_L03a",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Quadrilaterals",
+      "week": "W30",
+      "prompt": "Circle the name of the shape.",
+      "stem": "",
+      "choices": [
+       "square",
+       "rhombus",
+       "trapezoid"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle rhombus",
+      "accept": [
+       "rhombus"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Read the choices: \"square\"; \"rhombus\"; \"trapezoid\"."
+     },
+     {
+      "n": 8,
+      "id": "G3_G_1_L03c",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Quadrilaterals",
+      "week": "W30",
+      "prompt": "Circle the name: 4 right angles, 2 long and 2 short sides.",
+      "stem": "",
+      "choices": [
+       "square",
+       "rectangle",
+       "rhombus"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle rectangle",
+      "accept": [
+       "rectangle"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name: 4 right angles, 2 long and 2 short sides.\" Read the choices: \"square\"; \"rectangle\"; \"rhombus\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_G_1_L01b",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Polygons",
+      "week": "W28",
+      "prompt": "Write the name of the shape.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "pentagon",
+      "accept": [
+       "pentagon"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G3_G_1_L01d",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Polygons",
+      "week": "W28",
+      "prompt": "How many sides does a pentagon have?",
+      "stem": "___ sides",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many sides does a pentagon have?\" Read: \"blank sides\""
+     },
+     {
+      "n": 3,
+      "id": "G3_G_1_L01f",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Polygons",
+      "week": "W28",
+      "prompt": "Is this shape a polygon? Circle.",
+      "stem": "",
+      "choices": [
+       "Yes",
+       "No"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle Yes",
+      "accept": [
+       "Yes"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Read the choices: \"Yes\"; \"No\"."
+     },
+     {
+      "n": 4,
+      "id": "G3_G_1_L02b",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the name of the triangle.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle isosceles",
+      "accept": [
+       "isosceles"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name of the triangle.\" Point to the picture. Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 5,
+      "id": "G3_G_1_L02d",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the type: sides of 7 cm, 7 cm and 7 cm.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle equilateral",
+      "accept": [
+       "equilateral"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type: sides of 7 cm, 7 cm and 7 cm.\" Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 6,
+      "id": "G3_G_1_L02f",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the type: sides of 4 cm, 9 cm and 7 cm.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle scalene",
+      "accept": [
+       "scalene"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type: sides of 4 cm, 9 cm and 7 cm.\" Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 7,
+      "id": "G3_G_1_L03b",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Quadrilaterals",
+      "week": "W30",
+      "prompt": "Circle the name of the shape.",
+      "stem": "",
+      "choices": [
+       "rectangle",
+       "parallelogram",
+       "trapezoid"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle trapezoid",
+      "accept": [
+       "trapezoid"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Read the choices: \"rectangle\"; \"parallelogram\"; \"trapezoid\"."
+     },
+     {
+      "n": 8,
+      "id": "G3_G_1_L03d",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Quadrilaterals",
+      "week": "W30",
+      "prompt": "Circle the name: 4 equal sides and 4 right angles.",
+      "stem": "",
+      "choices": [
+       "square",
+       "rectangle",
+       "rhombus"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle square",
+      "accept": [
+       "square"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name: 4 equal sides and 4 right angles.\" Read the choices: \"square\"; \"rectangle\"; \"rhombus\"."
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W29",
+   "lessons": [
+    "G3_Polygons",
+    "G3_Triangles",
+    "G3_Quadrilaterals"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_G_1_L01a",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Polygons",
+      "week": "W28",
+      "prompt": "Write the name of the shape.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "hexagon",
+      "accept": [
+       "hexagon"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G3_G_1_L01c",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Polygons",
+      "week": "W28",
+      "prompt": "How many sides does an octagon have?",
+      "stem": "___ sides",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "8",
+      "accept": [
+       "8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many sides does an octagon have?\" Read: \"blank sides\""
+     },
+     {
+      "n": 3,
+      "id": "G3_G_1_L01e",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Polygons",
+      "week": "W28",
+      "prompt": "Is this shape a polygon? Circle.",
+      "stem": "",
+      "choices": [
+       "Yes",
+       "No"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle No",
+      "accept": [
+       "No"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Read the choices: \"Yes\"; \"No\"."
+     },
+     {
+      "n": 4,
+      "id": "G3_G_1_L02a",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the name of the triangle.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle equilateral",
+      "accept": [
+       "equilateral"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name of the triangle.\" Point to the picture. Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 5,
+      "id": "G3_G_1_L02c",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the type: sides of 3 cm, 5 cm and 6 cm.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle scalene",
+      "accept": [
+       "scalene"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type: sides of 3 cm, 5 cm and 6 cm.\" Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 6,
+      "id": "G3_G_1_L02e",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the type: sides of 8 cm, 8 cm and 5 cm.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle isosceles",
+      "accept": [
+       "isosceles"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type: sides of 8 cm, 8 cm and 5 cm.\" Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 7,
+      "id": "G3_G_1_L03a",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Quadrilaterals",
+      "week": "W29",
+      "prompt": "Circle the name of the shape.",
+      "stem": "",
+      "choices": [
+       "square",
+       "rhombus",
+       "trapezoid"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle rhombus",
+      "accept": [
+       "rhombus"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Read the choices: \"square\"; \"rhombus\"; \"trapezoid\"."
+     },
+     {
+      "n": 8,
+      "id": "G3_G_1_L03c",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Quadrilaterals",
+      "week": "W29",
+      "prompt": "Circle the name: 4 right angles, 2 long and 2 short sides.",
+      "stem": "",
+      "choices": [
+       "square",
+       "rectangle",
+       "rhombus"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle rectangle",
+      "accept": [
+       "rectangle"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name: 4 right angles, 2 long and 2 short sides.\" Read the choices: \"square\"; \"rectangle\"; \"rhombus\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_G_1_L01b",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Polygons",
+      "week": "W28",
+      "prompt": "Write the name of the shape.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "pentagon",
+      "accept": [
+       "pentagon"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G3_G_1_L01d",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Polygons",
+      "week": "W28",
+      "prompt": "How many sides does a pentagon have?",
+      "stem": "___ sides",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many sides does a pentagon have?\" Read: \"blank sides\""
+     },
+     {
+      "n": 3,
+      "id": "G3_G_1_L01f",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Polygons",
+      "week": "W28",
+      "prompt": "Is this shape a polygon? Circle.",
+      "stem": "",
+      "choices": [
+       "Yes",
+       "No"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle Yes",
+      "accept": [
+       "Yes"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Read the choices: \"Yes\"; \"No\"."
+     },
+     {
+      "n": 4,
+      "id": "G3_G_1_L02b",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the name of the triangle.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle isosceles",
+      "accept": [
+       "isosceles"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name of the triangle.\" Point to the picture. Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 5,
+      "id": "G3_G_1_L02d",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the type: sides of 7 cm, 7 cm and 7 cm.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle equilateral",
+      "accept": [
+       "equilateral"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type: sides of 7 cm, 7 cm and 7 cm.\" Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 6,
+      "id": "G3_G_1_L02f",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Triangles",
+      "week": "W29",
+      "prompt": "Circle the type: sides of 4 cm, 9 cm and 7 cm.",
+      "stem": "",
+      "choices": [
+       "equilateral",
+       "isosceles",
+       "scalene"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle scalene",
+      "accept": [
+       "scalene"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type: sides of 4 cm, 9 cm and 7 cm.\" Read the choices: \"equilateral\"; \"isosceles\"; \"scalene\"."
+     },
+     {
+      "n": 7,
+      "id": "G3_G_1_L03b",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Quadrilaterals",
+      "week": "W29",
+      "prompt": "Circle the name of the shape.",
+      "stem": "",
+      "choices": [
+       "rectangle",
+       "parallelogram",
+       "trapezoid"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle trapezoid",
+      "accept": [
+       "trapezoid"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Read the choices: \"rectangle\"; \"parallelogram\"; \"trapezoid\"."
+     },
+     {
+      "n": 8,
+      "id": "G3_G_1_L03d",
+      "ccss": "3.G.A.1",
+      "lesson": "G3_Quadrilaterals",
+      "week": "W29",
+      "prompt": "Circle the name: 4 equal sides and 4 right angles.",
+      "stem": "",
+      "choices": [
+       "square",
+       "rectangle",
+       "rhombus"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle square",
+      "accept": [
+       "square"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name: 4 equal sides and 4 right angles.\" Read the choices: \"square\"; \"rectangle\"; \"rhombus\"."
+     }
+    ]
+   }
+  }
+ }
+}

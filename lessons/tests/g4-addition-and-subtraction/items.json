@@ -1,0 +1,1779 @@
+{
+ "unit": "G4.NBT.2",
+ "name": "Addition and Subtraction",
+ "grade": "G4",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W10",
+   "lessons": [
+    "G4_Mental_strategies",
+    "G4_Add_whole_numbers_more_than_four_digits",
+    "G4_Subtract_whole_numbers_more_than_four_digits",
+    "G4_Round_to_check_answers",
+    "G4_Multi_step_addition_and_subtraction_problems"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_2_L01a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Mental_strategies",
+      "week": "W04",
+      "prompt": "Find the sum.",
+      "stem": "80,000 + 20,000 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "100,000",
+      "accept": [
+       "100,000",
+       "100000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the sum.\" Read: \"80,000 plus 20,000 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_2_L01c",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Mental_strategies",
+      "week": "W04",
+      "prompt": "Find 5,316 − 999. Round and adjust.",
+      "stem": "5,316 − 1,000 + 1 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,317",
+      "accept": [
+       "4,317",
+       "4317"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 5,316 minus 999. Round and adjust.\" Read: \"5,316 minus 1,000 plus 1 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_2_L02a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Add_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Add.",
+      "stem": "45,316 + 23,472 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "68,788",
+      "accept": [
+       "68,788",
+       "68788"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"45,316 plus 23,472 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_2_L02c",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Add_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Add.",
+      "stem": "37,658 + 24,579 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "62,237",
+      "accept": [
+       "62,237",
+       "62237"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"37,658 plus 24,579 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_2_L03a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Subtract_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Subtract.",
+      "stem": "78,964 − 35,431 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "43,533",
+      "accept": [
+       "43,533",
+       "43533"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"78,964 minus 35,431 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_2_L03c",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Subtract_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Subtract.",
+      "stem": "52,304 − 17,568 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "34,736",
+      "accept": [
+       "34,736",
+       "34736"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"52,304 minus 17,568 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_2_L04a",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_to_check_answers",
+      "week": "W05",
+      "prompt": "Estimate 4,872 + 3,109. Round to the nearest 1,000.",
+      "stem": "___ + ___ = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,000, 3,000, 8,000",
+      "accept": [
+       "5,000, 3,000, 8,000",
+       "5,000 3,000 8,000",
+       "5000, 3000, 8000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "5,000",
+        "kind": "number",
+        "accept": [
+         "5,000",
+         "5000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "3,000",
+        "kind": "number",
+        "accept": [
+         "3,000",
+         "3000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "8,000",
+        "kind": "number",
+        "accept": [
+         "8,000",
+         "8000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Estimate 4,872 plus 3,109. Round to the nearest 1,000.\" Read: \"blank plus blank equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NBT_2_L04c",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_to_check_answers",
+      "week": "W05",
+      "prompt": "Estimate 7,684 − 3,215. Round to the nearest 1,000.",
+      "stem": "___ − ___ = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "8,000, 3,000, 5,000",
+      "accept": [
+       "8,000, 3,000, 5,000",
+       "8,000 3,000 5,000",
+       "8000, 3000, 5000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "8,000",
+        "kind": "number",
+        "accept": [
+         "8,000",
+         "8000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "3,000",
+        "kind": "number",
+        "accept": [
+         "3,000",
+         "3000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5,000",
+        "kind": "number",
+        "accept": [
+         "5,000",
+         "5000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Estimate 7,684 minus 3,215. Round to the nearest 1,000.\" Read: \"blank minus blank equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NBT_2_L06a",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Multi_step_addition_and_subtraction_problems",
+      "week": "W05",
+      "prompt": "Find the pages left.",
+      "stem": "A book has 240 pages. Omar reads 65, then 87. ___ pages",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "88",
+      "accept": [
+       "88"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the pages left.\" Read: \"A book has 240 pages. Omar reads 65, then 87. blank pages\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NBT_2_L06c",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Multi_step_addition_and_subtraction_problems",
+      "week": "W05",
+      "prompt": "Find how many stamps they have altogether.",
+      "stem": "Amal has 320 stamps. Noor has 85 more than Amal. ___ stamps",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "725",
+      "accept": [
+       "725"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many stamps they have altogether.\" Read: \"Amal has 320 stamps. Noor has 85 more than Amal. blank stamps\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_2_L01b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Mental_strategies",
+      "week": "W04",
+      "prompt": "Find the sum.",
+      "stem": "40,000 + 60,000 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "100,000",
+      "accept": [
+       "100,000",
+       "100000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the sum.\" Read: \"40,000 plus 60,000 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_2_L01d",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Mental_strategies",
+      "week": "W04",
+      "prompt": "Find 6,482 − 999. Round and adjust.",
+      "stem": "6,482 − 1,000 + 1 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,483",
+      "accept": [
+       "5,483",
+       "5483"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find 6,482 minus 999. Round and adjust.\" Read: \"6,482 minus 1,000 plus 1 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_2_L02b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Add_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Add.",
+      "stem": "32,145 + 41,623 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "73,768",
+      "accept": [
+       "73,768",
+       "73768"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"32,145 plus 41,623 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_2_L02d",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Add_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Add.",
+      "stem": "46,385 + 28,947 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "75,332",
+      "accept": [
+       "75,332",
+       "75332"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"46,385 plus 28,947 equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_2_L03b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Subtract_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Subtract.",
+      "stem": "69,857 − 24,315 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "45,542",
+      "accept": [
+       "45,542",
+       "45542"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"69,857 minus 24,315 equals blank\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_2_L03d",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Subtract_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Subtract.",
+      "stem": "60,000 − 4,725 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "55,275",
+      "accept": [
+       "55,275",
+       "55275"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"60,000 minus 4,725 equals blank\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_2_L04b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_to_check_answers",
+      "week": "W05",
+      "prompt": "Estimate 6,215 + 2,784. Round to the nearest 1,000.",
+      "stem": "___ + ___ = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,000, 3,000, 9,000",
+      "accept": [
+       "6,000, 3,000, 9,000",
+       "6,000 3,000 9,000",
+       "6000, 3000, 9000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6,000",
+        "kind": "number",
+        "accept": [
+         "6,000",
+         "6000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "3,000",
+        "kind": "number",
+        "accept": [
+         "3,000",
+         "3000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9,000",
+        "kind": "number",
+        "accept": [
+         "9,000",
+         "9000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Estimate 6,215 plus 2,784. Round to the nearest 1,000.\" Read: \"blank plus blank equals blank\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NBT_2_L04d",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_to_check_answers",
+      "week": "W05",
+      "prompt": "Estimate 9,132 − 4,860. Round to the nearest 1,000.",
+      "stem": "___ − ___ = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "9,000, 5,000, 4,000",
+      "accept": [
+       "9,000, 5,000, 4,000",
+       "9,000 5,000 4,000",
+       "9000, 5000, 4000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "9,000",
+        "kind": "number",
+        "accept": [
+         "9,000",
+         "9000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "5,000",
+        "kind": "number",
+        "accept": [
+         "5,000",
+         "5000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "4,000",
+        "kind": "number",
+        "accept": [
+         "4,000",
+         "4000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Estimate 9,132 minus 4,860. Round to the nearest 1,000.\" Read: \"blank minus blank equals blank\""
+     },
+     {
+      "n": 9,
+      "id": "G4_NBT_2_L06b",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Multi_step_addition_and_subtraction_problems",
+      "week": "W05",
+      "prompt": "Find the laps left.",
+      "stem": "Lina must swim 150 laps. She swims 48, then 56. ___ laps",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "46",
+      "accept": [
+       "46"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the laps left.\" Read: \"Lina must swim 150 laps. She swims 48, then 56. blank laps\""
+     },
+     {
+      "n": 10,
+      "id": "G4_NBT_2_L06d",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Multi_step_addition_and_subtraction_problems",
+      "week": "W05",
+      "prompt": "Find how many cards they have altogether.",
+      "stem": "Ali has 460 cards. Sam has 70 more than Ali. ___ cards",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "990",
+      "accept": [
+       "990"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many cards they have altogether.\" Read: \"Ali has 460 cards. Sam has 70 more than Ali. blank cards\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W10",
+   "lessons": [
+    "G4_Mental_strategies",
+    "G4_Add_whole_numbers_more_than_four_digits",
+    "G4_Subtract_whole_numbers_more_than_four_digits",
+    "G4_Round_to_check_answers",
+    "G4_Inverse_operations_add_sub",
+    "G4_Multi_step_addition_and_subtraction_problems",
+    "G4_Compare_calculations"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_2_L01a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Mental_strategies",
+      "week": "W04",
+      "prompt": "Find the sum.",
+      "stem": "80,000 + 20,000 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "100,000",
+      "accept": [
+       "100,000",
+       "100000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the sum.\" Read: \"80,000 plus 20,000 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_2_L02a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Add_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Add.",
+      "stem": "45,316 + 23,472 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "68,788",
+      "accept": [
+       "68,788",
+       "68788"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"45,316 plus 23,472 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_2_L03a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Subtract_whole_numbers_more_than_four_digits",
+      "week": "W05",
+      "prompt": "Subtract.",
+      "stem": "78,964 − 35,431 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "43,533",
+      "accept": [
+       "43,533",
+       "43533"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"78,964 minus 35,431 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_2_L04a",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_to_check_answers",
+      "week": "W05",
+      "prompt": "Estimate 4,872 + 3,109. Round to the nearest 1,000.",
+      "stem": "___ + ___ = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,000, 3,000, 8,000",
+      "accept": [
+       "5,000, 3,000, 8,000",
+       "5,000 3,000 8,000",
+       "5000, 3000, 8000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "5,000",
+        "kind": "number",
+        "accept": [
+         "5,000",
+         "5000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "3,000",
+        "kind": "number",
+        "accept": [
+         "3,000",
+         "3000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "8,000",
+        "kind": "number",
+        "accept": [
+         "8,000",
+         "8000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Estimate 4,872 plus 3,109. Round to the nearest 1,000.\" Read: \"blank plus blank equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_2_L05a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Inverse_operations_add_sub",
+      "week": "W05",
+      "prompt": "Find the missing number.",
+      "stem": "___ + 2,415 = 6,830",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,415",
+      "accept": [
+       "4,415",
+       "4415"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing number.\" Read: \"blank plus 2,415 equals 6,830\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_2_L06a",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Multi_step_addition_and_subtraction_problems",
+      "week": "W06",
+      "prompt": "Find the pages left.",
+      "stem": "A book has 240 pages. Omar reads 65, then 87. ___ pages",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "88",
+      "accept": [
+       "88"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the pages left.\" Read: \"A book has 240 pages. Omar reads 65, then 87. blank pages\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_2_L07a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Compare_calculations",
+      "week": "W06",
+      "prompt": "Write <, > or =.",
+      "stem": "538 + 240 ___ 538 + 290",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"538 plus 240 blank 538 plus 290\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_2_L01b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Mental_strategies",
+      "week": "W04",
+      "prompt": "Find the sum.",
+      "stem": "40,000 + 60,000 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "100,000",
+      "accept": [
+       "100,000",
+       "100000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the sum.\" Read: \"40,000 plus 60,000 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_2_L02b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Add_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Add.",
+      "stem": "32,145 + 41,623 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "73,768",
+      "accept": [
+       "73,768",
+       "73768"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"32,145 plus 41,623 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_2_L03b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Subtract_whole_numbers_more_than_four_digits",
+      "week": "W05",
+      "prompt": "Subtract.",
+      "stem": "69,857 − 24,315 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "45,542",
+      "accept": [
+       "45,542",
+       "45542"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"69,857 minus 24,315 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_2_L04b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_to_check_answers",
+      "week": "W05",
+      "prompt": "Estimate 6,215 + 2,784. Round to the nearest 1,000.",
+      "stem": "___ + ___ = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,000, 3,000, 9,000",
+      "accept": [
+       "6,000, 3,000, 9,000",
+       "6,000 3,000 9,000",
+       "6000, 3000, 9000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6,000",
+        "kind": "number",
+        "accept": [
+         "6,000",
+         "6000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "3,000",
+        "kind": "number",
+        "accept": [
+         "3,000",
+         "3000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9,000",
+        "kind": "number",
+        "accept": [
+         "9,000",
+         "9000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Estimate 6,215 plus 2,784. Round to the nearest 1,000.\" Read: \"blank plus blank equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_2_L05b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Inverse_operations_add_sub",
+      "week": "W05",
+      "prompt": "Find the missing number.",
+      "stem": "___ + 3,276 = 8,051",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,775",
+      "accept": [
+       "4,775",
+       "4775"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing number.\" Read: \"blank plus 3,276 equals 8,051\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_2_L06b",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Multi_step_addition_and_subtraction_problems",
+      "week": "W06",
+      "prompt": "Find the laps left.",
+      "stem": "Lina must swim 150 laps. She swims 48, then 56. ___ laps",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "46",
+      "accept": [
+       "46"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the laps left.\" Read: \"Lina must swim 150 laps. She swims 48, then 56. blank laps\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_2_L07b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Compare_calculations",
+      "week": "W06",
+      "prompt": "Write <, > or =.",
+      "stem": "6,250 − 815 ___ 6,250 − 1,140",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"6,250 minus 815 blank 6,250 minus 1,140\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W10",
+   "lessons": [
+    "G4_Mental_strategies",
+    "G4_Add_whole_numbers_more_than_four_digits",
+    "G4_Subtract_whole_numbers_more_than_four_digits",
+    "G4_Round_to_check_answers",
+    "G4_Inverse_operations_add_sub",
+    "G4_Multi_step_addition_and_subtraction_problems",
+    "G4_Compare_calculations",
+    "G4_Find_missing_numbers"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_2_L01a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Mental_strategies",
+      "week": "W03",
+      "prompt": "Find the sum.",
+      "stem": "80,000 + 20,000 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "100,000",
+      "accept": [
+       "100,000",
+       "100000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the sum.\" Read: \"80,000 plus 20,000 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_2_L02a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Add_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Add.",
+      "stem": "45,316 + 23,472 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "68,788",
+      "accept": [
+       "68,788",
+       "68788"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"45,316 plus 23,472 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_2_L03a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Subtract_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Subtract.",
+      "stem": "78,964 − 35,431 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "43,533",
+      "accept": [
+       "43,533",
+       "43533"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"78,964 minus 35,431 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_2_L04a",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_to_check_answers",
+      "week": "W04",
+      "prompt": "Estimate 4,872 + 3,109. Round to the nearest 1,000.",
+      "stem": "___ + ___ = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5,000, 3,000, 8,000",
+      "accept": [
+       "5,000, 3,000, 8,000",
+       "5,000 3,000 8,000",
+       "5000, 3000, 8000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "5,000",
+        "kind": "number",
+        "accept": [
+         "5,000",
+         "5000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "3,000",
+        "kind": "number",
+        "accept": [
+         "3,000",
+         "3000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "8,000",
+        "kind": "number",
+        "accept": [
+         "8,000",
+         "8000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Estimate 4,872 plus 3,109. Round to the nearest 1,000.\" Read: \"blank plus blank equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_2_L05a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Inverse_operations_add_sub",
+      "week": "W04",
+      "prompt": "Find the missing number.",
+      "stem": "___ + 2,415 = 6,830",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,415",
+      "accept": [
+       "4,415",
+       "4415"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing number.\" Read: \"blank plus 2,415 equals 6,830\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_2_L06a",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Multi_step_addition_and_subtraction_problems",
+      "week": "W05",
+      "prompt": "Find the pages left.",
+      "stem": "A book has 240 pages. Omar reads 65, then 87. ___ pages",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "88",
+      "accept": [
+       "88"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the pages left.\" Read: \"A book has 240 pages. Omar reads 65, then 87. blank pages\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_2_L07a",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Compare_calculations",
+      "week": "W05",
+      "prompt": "Write <, > or =.",
+      "stem": "538 + 240 ___ 538 + 290",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"538 plus 240 blank 538 plus 290\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NBT_2_L08a",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Find_missing_numbers",
+      "week": "W10",
+      "prompt": "Find the missing number.",
+      "stem": "47 + 38 = 50 + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "35",
+      "accept": [
+       "35"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing number.\" Read: \"47 plus 38 equals 50 plus blank\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_NBT_2_L01b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Mental_strategies",
+      "week": "W03",
+      "prompt": "Find the sum.",
+      "stem": "40,000 + 60,000 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "100,000",
+      "accept": [
+       "100,000",
+       "100000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the sum.\" Read: \"40,000 plus 60,000 equals blank\""
+     },
+     {
+      "n": 2,
+      "id": "G4_NBT_2_L02b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Add_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Add.",
+      "stem": "32,145 + 41,623 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "73,768",
+      "accept": [
+       "73,768",
+       "73768"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Add.\" Read: \"32,145 plus 41,623 equals blank\""
+     },
+     {
+      "n": 3,
+      "id": "G4_NBT_2_L03b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Subtract_whole_numbers_more_than_four_digits",
+      "week": "W04",
+      "prompt": "Subtract.",
+      "stem": "69,857 − 24,315 = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "45,542",
+      "accept": [
+       "45,542",
+       "45542"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Subtract.\" Read: \"69,857 minus 24,315 equals blank\""
+     },
+     {
+      "n": 4,
+      "id": "G4_NBT_2_L04b",
+      "ccss": "4.NBT.A.3",
+      "lesson": "G4_Round_to_check_answers",
+      "week": "W04",
+      "prompt": "Estimate 6,215 + 2,784. Round to the nearest 1,000.",
+      "stem": "___ + ___ = ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6,000, 3,000, 9,000",
+      "accept": [
+       "6,000, 3,000, 9,000",
+       "6,000 3,000 9,000",
+       "6000, 3000, 9000"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces",
+       "remove_commas"
+      ],
+      "parts": [
+       {
+        "answer": "6,000",
+        "kind": "number",
+        "accept": [
+         "6,000",
+         "6000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "3,000",
+        "kind": "number",
+        "accept": [
+         "3,000",
+         "3000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       },
+       {
+        "answer": "9,000",
+        "kind": "number",
+        "accept": [
+         "9,000",
+         "9000"
+        ],
+        "normalize": [
+         "strip",
+         "lowercase",
+         "remove_commas",
+         "number",
+         "collapse_spaces"
+        ]
+       }
+      ],
+      "points": 1,
+      "read_aloud": "Say: \"Estimate 6,215 plus 2,784. Round to the nearest 1,000.\" Read: \"blank plus blank equals blank\""
+     },
+     {
+      "n": 5,
+      "id": "G4_NBT_2_L05b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Inverse_operations_add_sub",
+      "week": "W04",
+      "prompt": "Find the missing number.",
+      "stem": "___ + 3,276 = 8,051",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4,775",
+      "accept": [
+       "4,775",
+       "4775"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing number.\" Read: \"blank plus 3,276 equals 8,051\""
+     },
+     {
+      "n": 6,
+      "id": "G4_NBT_2_L06b",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Multi_step_addition_and_subtraction_problems",
+      "week": "W05",
+      "prompt": "Find the laps left.",
+      "stem": "Lina must swim 150 laps. She swims 48, then 56. ___ laps",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "46",
+      "accept": [
+       "46"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the laps left.\" Read: \"Lina must swim 150 laps. She swims 48, then 56. blank laps\""
+     },
+     {
+      "n": 7,
+      "id": "G4_NBT_2_L07b",
+      "ccss": "4.NBT.B.4",
+      "lesson": "G4_Compare_calculations",
+      "week": "W05",
+      "prompt": "Write <, > or =.",
+      "stem": "6,250 − 815 ___ 6,250 − 1,140",
+      "choices": [],
+      "picture": false,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Read: \"6,250 minus 815 blank 6,250 minus 1,140\""
+     },
+     {
+      "n": 8,
+      "id": "G4_NBT_2_L08b",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Find_missing_numbers",
+      "week": "W10",
+      "prompt": "Find the missing number.",
+      "stem": "264 + 129 = 260 + ___",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "133",
+      "accept": [
+       "133"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing number.\" Read: \"264 plus 129 equals 260 plus blank\""
+     }
+    ]
+   }
+  }
+ }
+}

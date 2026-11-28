@@ -1,0 +1,1166 @@
+{
+ "unit": "G4.G.1",
+ "name": "Shape",
+ "grade": "G4",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W23",
+   "lessons": [
+    "G4_Points_lines_line_segments_and_rays",
+    "G4_Understand_and_use_degrees",
+    "G4_Measure_angles_up_to_180",
+    "G4_Classify_angles",
+    "G4_Draw_lines_and_angles_accurately",
+    "G4_Regular_and_irregular_polygons"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_G_1_L01a",
+      "ccss": "4.G.A.1",
+      "lesson": "G4_Points_lines_line_segments_and_rays",
+      "week": "W21",
+      "prompt": "Circle the name.",
+      "stem": "",
+      "choices": [
+       "line",
+       "line segment",
+       "ray"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle ray",
+      "accept": [
+       "ray"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"line\"; \"line segment\"; \"ray\"."
+     },
+     {
+      "n": 2,
+      "id": "G4_G_1_L02a",
+      "ccss": "4.MD.C.5",
+      "lesson": "G4_Understand_and_use_degrees",
+      "week": "W22",
+      "prompt": "Fill in.",
+      "stem": "A half turn = ___ °",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "180",
+      "accept": [
+       "180",
+       "180°",
+       "180 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"A half turn equals blank°\""
+     },
+     {
+      "n": 3,
+      "id": "G4_G_1_L03a",
+      "ccss": "4.MD.C.6",
+      "lesson": "G4_Measure_angles_up_to_180",
+      "week": "W22",
+      "prompt": "Circle the best estimate for the angle.",
+      "stem": "",
+      "choices": [
+       "45°",
+       "90°",
+       "150°"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 45°",
+      "accept": [
+       "45°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best estimate for the angle.\" Point to the picture. Read the choices: \"45°\"; \"90°\"; \"150°\"."
+     },
+     {
+      "n": 4,
+      "id": "G4_G_1_L04a",
+      "ccss": "4.G.A.1",
+      "lesson": "G4_Classify_angles",
+      "week": "W22",
+      "prompt": "Circle the type of angle.",
+      "stem": "",
+      "choices": [
+       "acute",
+       "right",
+       "obtuse"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle obtuse",
+      "accept": [
+       "obtuse"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type of angle.\" Point to the picture. Read the choices: \"acute\"; \"right\"; \"obtuse\"."
+     },
+     {
+      "n": 5,
+      "id": "G4_G_1_L05a",
+      "ccss": "4.MD.C.6",
+      "lesson": "G4_Draw_lines_and_angles_accurately",
+      "week": "W22",
+      "prompt": "Circle the 90° angle.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B",
+       "C"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle A",
+      "accept": [
+       "A"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the 90° angle.\" Point to the picture. Read the choices: \"A\"; \"B\"; \"C\"."
+     },
+     {
+      "n": 6,
+      "id": "G4_G_1_L07a",
+      "ccss": "4.G.A.2",
+      "lesson": "G4_Regular_and_irregular_polygons",
+      "week": "W23",
+      "prompt": "Circle regular or irregular.",
+      "stem": "",
+      "choices": [
+       "regular",
+       "irregular"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle regular",
+      "accept": [
+       "regular"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle regular or irregular.\" Point to the picture. Read the choices: \"regular\"; \"irregular\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_G_1_L01b",
+      "ccss": "4.G.A.1",
+      "lesson": "G4_Points_lines_line_segments_and_rays",
+      "week": "W21",
+      "prompt": "Circle the name.",
+      "stem": "",
+      "choices": [
+       "line",
+       "line segment",
+       "ray"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle line segment",
+      "accept": [
+       "line segment"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"line\"; \"line segment\"; \"ray\"."
+     },
+     {
+      "n": 2,
+      "id": "G4_G_1_L02b",
+      "ccss": "4.MD.C.5",
+      "lesson": "G4_Understand_and_use_degrees",
+      "week": "W22",
+      "prompt": "Fill in.",
+      "stem": "A full turn = ___ °",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "360",
+      "accept": [
+       "360",
+       "360°",
+       "360 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"A full turn equals blank°\""
+     },
+     {
+      "n": 3,
+      "id": "G4_G_1_L03b",
+      "ccss": "4.MD.C.6",
+      "lesson": "G4_Measure_angles_up_to_180",
+      "week": "W22",
+      "prompt": "Circle the best estimate for the angle.",
+      "stem": "",
+      "choices": [
+       "30°",
+       "60°",
+       "120°"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 120°",
+      "accept": [
+       "120°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best estimate for the angle.\" Point to the picture. Read the choices: \"30°\"; \"60°\"; \"120°\"."
+     },
+     {
+      "n": 4,
+      "id": "G4_G_1_L04b",
+      "ccss": "4.G.A.1",
+      "lesson": "G4_Classify_angles",
+      "week": "W22",
+      "prompt": "Circle the type of angle.",
+      "stem": "",
+      "choices": [
+       "acute",
+       "right",
+       "obtuse"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle acute",
+      "accept": [
+       "acute"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type of angle.\" Point to the picture. Read the choices: \"acute\"; \"right\"; \"obtuse\"."
+     },
+     {
+      "n": 5,
+      "id": "G4_G_1_L05b",
+      "ccss": "4.MD.C.6",
+      "lesson": "G4_Draw_lines_and_angles_accurately",
+      "week": "W22",
+      "prompt": "Circle the 30° angle.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B",
+       "C"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the 30° angle.\" Point to the picture. Read the choices: \"A\"; \"B\"; \"C\"."
+     },
+     {
+      "n": 6,
+      "id": "G4_G_1_L07b",
+      "ccss": "4.G.A.2",
+      "lesson": "G4_Regular_and_irregular_polygons",
+      "week": "W23",
+      "prompt": "Circle regular or irregular.",
+      "stem": "",
+      "choices": [
+       "regular",
+       "irregular"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle irregular",
+      "accept": [
+       "irregular"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle regular or irregular.\" Point to the picture. Read the choices: \"regular\"; \"irregular\"."
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W23",
+   "lessons": [
+    "G4_Points_lines_line_segments_and_rays",
+    "G4_Understand_and_use_degrees",
+    "G4_Measure_angles_up_to_180",
+    "G4_Classify_angles",
+    "G4_Draw_lines_and_angles_accurately",
+    "G4_Regular_and_irregular_polygons"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_G_1_L01a",
+      "ccss": "4.G.A.1",
+      "lesson": "G4_Points_lines_line_segments_and_rays",
+      "week": "W21",
+      "prompt": "Circle the name.",
+      "stem": "",
+      "choices": [
+       "line",
+       "line segment",
+       "ray"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle ray",
+      "accept": [
+       "ray"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"line\"; \"line segment\"; \"ray\"."
+     },
+     {
+      "n": 2,
+      "id": "G4_G_1_L02a",
+      "ccss": "4.MD.C.5",
+      "lesson": "G4_Understand_and_use_degrees",
+      "week": "W22",
+      "prompt": "Fill in.",
+      "stem": "A half turn = ___ °",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "180",
+      "accept": [
+       "180",
+       "180°",
+       "180 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"A half turn equals blank°\""
+     },
+     {
+      "n": 3,
+      "id": "G4_G_1_L03a",
+      "ccss": "4.MD.C.6",
+      "lesson": "G4_Measure_angles_up_to_180",
+      "week": "W22",
+      "prompt": "Circle the best estimate for the angle.",
+      "stem": "",
+      "choices": [
+       "45°",
+       "90°",
+       "150°"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 45°",
+      "accept": [
+       "45°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best estimate for the angle.\" Point to the picture. Read the choices: \"45°\"; \"90°\"; \"150°\"."
+     },
+     {
+      "n": 4,
+      "id": "G4_G_1_L04a",
+      "ccss": "4.G.A.1",
+      "lesson": "G4_Classify_angles",
+      "week": "W22",
+      "prompt": "Circle the type of angle.",
+      "stem": "",
+      "choices": [
+       "acute",
+       "right",
+       "obtuse"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle obtuse",
+      "accept": [
+       "obtuse"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type of angle.\" Point to the picture. Read the choices: \"acute\"; \"right\"; \"obtuse\"."
+     },
+     {
+      "n": 5,
+      "id": "G4_G_1_L05a",
+      "ccss": "4.MD.C.6",
+      "lesson": "G4_Draw_lines_and_angles_accurately",
+      "week": "W22",
+      "prompt": "Circle the 90° angle.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B",
+       "C"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle A",
+      "accept": [
+       "A"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the 90° angle.\" Point to the picture. Read the choices: \"A\"; \"B\"; \"C\"."
+     },
+     {
+      "n": 6,
+      "id": "G4_G_1_L07a",
+      "ccss": "4.G.A.2",
+      "lesson": "G4_Regular_and_irregular_polygons",
+      "week": "W23",
+      "prompt": "Circle regular or irregular.",
+      "stem": "",
+      "choices": [
+       "regular",
+       "irregular"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle regular",
+      "accept": [
+       "regular"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle regular or irregular.\" Point to the picture. Read the choices: \"regular\"; \"irregular\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_G_1_L01b",
+      "ccss": "4.G.A.1",
+      "lesson": "G4_Points_lines_line_segments_and_rays",
+      "week": "W21",
+      "prompt": "Circle the name.",
+      "stem": "",
+      "choices": [
+       "line",
+       "line segment",
+       "ray"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle line segment",
+      "accept": [
+       "line segment"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"line\"; \"line segment\"; \"ray\"."
+     },
+     {
+      "n": 2,
+      "id": "G4_G_1_L02b",
+      "ccss": "4.MD.C.5",
+      "lesson": "G4_Understand_and_use_degrees",
+      "week": "W22",
+      "prompt": "Fill in.",
+      "stem": "A full turn = ___ °",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "360",
+      "accept": [
+       "360",
+       "360°",
+       "360 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"A full turn equals blank°\""
+     },
+     {
+      "n": 3,
+      "id": "G4_G_1_L03b",
+      "ccss": "4.MD.C.6",
+      "lesson": "G4_Measure_angles_up_to_180",
+      "week": "W22",
+      "prompt": "Circle the best estimate for the angle.",
+      "stem": "",
+      "choices": [
+       "30°",
+       "60°",
+       "120°"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 120°",
+      "accept": [
+       "120°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best estimate for the angle.\" Point to the picture. Read the choices: \"30°\"; \"60°\"; \"120°\"."
+     },
+     {
+      "n": 4,
+      "id": "G4_G_1_L04b",
+      "ccss": "4.G.A.1",
+      "lesson": "G4_Classify_angles",
+      "week": "W22",
+      "prompt": "Circle the type of angle.",
+      "stem": "",
+      "choices": [
+       "acute",
+       "right",
+       "obtuse"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle acute",
+      "accept": [
+       "acute"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type of angle.\" Point to the picture. Read the choices: \"acute\"; \"right\"; \"obtuse\"."
+     },
+     {
+      "n": 5,
+      "id": "G4_G_1_L05b",
+      "ccss": "4.MD.C.6",
+      "lesson": "G4_Draw_lines_and_angles_accurately",
+      "week": "W22",
+      "prompt": "Circle the 30° angle.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B",
+       "C"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the 30° angle.\" Point to the picture. Read the choices: \"A\"; \"B\"; \"C\"."
+     },
+     {
+      "n": 6,
+      "id": "G4_G_1_L07b",
+      "ccss": "4.G.A.2",
+      "lesson": "G4_Regular_and_irregular_polygons",
+      "week": "W23",
+      "prompt": "Circle regular or irregular.",
+      "stem": "",
+      "choices": [
+       "regular",
+       "irregular"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle irregular",
+      "accept": [
+       "irregular"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle regular or irregular.\" Point to the picture. Read the choices: \"regular\"; \"irregular\"."
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W23",
+   "lessons": [
+    "G4_Points_lines_line_segments_and_rays",
+    "G4_Understand_and_use_degrees",
+    "G4_Measure_angles_up_to_180",
+    "G4_Classify_angles",
+    "G4_Draw_lines_and_angles_accurately",
+    "G4_3D_shapes",
+    "G4_Regular_and_irregular_polygons"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_G_1_L01a",
+      "ccss": "4.G.A.1",
+      "lesson": "G4_Points_lines_line_segments_and_rays",
+      "week": "W21",
+      "prompt": "Circle the name.",
+      "stem": "",
+      "choices": [
+       "line",
+       "line segment",
+       "ray"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle ray",
+      "accept": [
+       "ray"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"line\"; \"line segment\"; \"ray\"."
+     },
+     {
+      "n": 2,
+      "id": "G4_G_1_L02a",
+      "ccss": "4.MD.C.5",
+      "lesson": "G4_Understand_and_use_degrees",
+      "week": "W21",
+      "prompt": "Fill in.",
+      "stem": "A half turn = ___ °",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "180",
+      "accept": [
+       "180",
+       "180°",
+       "180 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"A half turn equals blank°\""
+     },
+     {
+      "n": 3,
+      "id": "G4_G_1_L03a",
+      "ccss": "4.MD.C.6",
+      "lesson": "G4_Measure_angles_up_to_180",
+      "week": "W22",
+      "prompt": "Circle the best estimate for the angle.",
+      "stem": "",
+      "choices": [
+       "45°",
+       "90°",
+       "150°"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 45°",
+      "accept": [
+       "45°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best estimate for the angle.\" Point to the picture. Read the choices: \"45°\"; \"90°\"; \"150°\"."
+     },
+     {
+      "n": 4,
+      "id": "G4_G_1_L04a",
+      "ccss": "4.G.A.1",
+      "lesson": "G4_Classify_angles",
+      "week": "W22",
+      "prompt": "Circle the type of angle.",
+      "stem": "",
+      "choices": [
+       "acute",
+       "right",
+       "obtuse"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle obtuse",
+      "accept": [
+       "obtuse"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type of angle.\" Point to the picture. Read the choices: \"acute\"; \"right\"; \"obtuse\"."
+     },
+     {
+      "n": 5,
+      "id": "G4_G_1_L05a",
+      "ccss": "4.MD.C.6",
+      "lesson": "G4_Draw_lines_and_angles_accurately",
+      "week": "W22",
+      "prompt": "Circle the 90° angle.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B",
+       "C"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle A",
+      "accept": [
+       "A"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the 90° angle.\" Point to the picture. Read the choices: \"A\"; \"B\"; \"C\"."
+     },
+     {
+      "n": 6,
+      "id": "G4_G_1_L06a",
+      "ccss": "1.G.A.1",
+      "lesson": "G4_3D_shapes",
+      "week": "W23",
+      "prompt": "How many faces does a cube have?",
+      "stem": "___ faces",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many faces does a cube have?\" Read: \"blank faces\""
+     },
+     {
+      "n": 7,
+      "id": "G4_G_1_L07a",
+      "ccss": "4.G.A.2",
+      "lesson": "G4_Regular_and_irregular_polygons",
+      "week": "W23",
+      "prompt": "Circle regular or irregular.",
+      "stem": "",
+      "choices": [
+       "regular",
+       "irregular"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle regular",
+      "accept": [
+       "regular"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle regular or irregular.\" Point to the picture. Read the choices: \"regular\"; \"irregular\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_G_1_L01b",
+      "ccss": "4.G.A.1",
+      "lesson": "G4_Points_lines_line_segments_and_rays",
+      "week": "W21",
+      "prompt": "Circle the name.",
+      "stem": "",
+      "choices": [
+       "line",
+       "line segment",
+       "ray"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle line segment",
+      "accept": [
+       "line segment"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"line\"; \"line segment\"; \"ray\"."
+     },
+     {
+      "n": 2,
+      "id": "G4_G_1_L02b",
+      "ccss": "4.MD.C.5",
+      "lesson": "G4_Understand_and_use_degrees",
+      "week": "W21",
+      "prompt": "Fill in.",
+      "stem": "A full turn = ___ °",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "360",
+      "accept": [
+       "360",
+       "360°",
+       "360 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"A full turn equals blank°\""
+     },
+     {
+      "n": 3,
+      "id": "G4_G_1_L03b",
+      "ccss": "4.MD.C.6",
+      "lesson": "G4_Measure_angles_up_to_180",
+      "week": "W22",
+      "prompt": "Circle the best estimate for the angle.",
+      "stem": "",
+      "choices": [
+       "30°",
+       "60°",
+       "120°"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle 120°",
+      "accept": [
+       "120°"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the best estimate for the angle.\" Point to the picture. Read the choices: \"30°\"; \"60°\"; \"120°\"."
+     },
+     {
+      "n": 4,
+      "id": "G4_G_1_L04b",
+      "ccss": "4.G.A.1",
+      "lesson": "G4_Classify_angles",
+      "week": "W22",
+      "prompt": "Circle the type of angle.",
+      "stem": "",
+      "choices": [
+       "acute",
+       "right",
+       "obtuse"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle acute",
+      "accept": [
+       "acute"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the type of angle.\" Point to the picture. Read the choices: \"acute\"; \"right\"; \"obtuse\"."
+     },
+     {
+      "n": 5,
+      "id": "G4_G_1_L05b",
+      "ccss": "4.MD.C.6",
+      "lesson": "G4_Draw_lines_and_angles_accurately",
+      "week": "W22",
+      "prompt": "Circle the 30° angle.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B",
+       "C"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the 30° angle.\" Point to the picture. Read the choices: \"A\"; \"B\"; \"C\"."
+     },
+     {
+      "n": 6,
+      "id": "G4_G_1_L06b",
+      "ccss": "1.G.A.1",
+      "lesson": "G4_3D_shapes",
+      "week": "W23",
+      "prompt": "How many faces does a triangular prism have?",
+      "stem": "___ faces",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many faces does a triangular prism have?\" Read: \"blank faces\""
+     },
+     {
+      "n": 7,
+      "id": "G4_G_1_L07b",
+      "ccss": "4.G.A.2",
+      "lesson": "G4_Regular_and_irregular_polygons",
+      "week": "W23",
+      "prompt": "Circle regular or irregular.",
+      "stem": "",
+      "choices": [
+       "regular",
+       "irregular"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle irregular",
+      "accept": [
+       "irregular"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle regular or irregular.\" Point to the picture. Read the choices: \"regular\"; \"irregular\"."
+     }
+    ]
+   }
+  }
+ }
+}

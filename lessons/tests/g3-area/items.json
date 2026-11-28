@@ -1,0 +1,1262 @@
+{
+ "unit": "G3.MD.1",
+ "name": "Area",
+ "grade": "G3",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W20",
+   "lessons": [
+    "G3_What_is_area",
+    "G3_Count_squares",
+    "G3_Compare_areas"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_1_L01a",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_What_is_area",
+      "week": "W19",
+      "prompt": "Find the area. Each square is 1 square unit.",
+      "stem": "Area = ___ square units",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10",
+       "10 square units",
+       "10 sq units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_1_L01c",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_What_is_area",
+      "week": "W19",
+      "prompt": "Find the area. Each square is 1 square unit.",
+      "stem": "Area = ___ square units",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6",
+       "6 square units",
+       "6 sq units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_1_L02a",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Count_squares",
+      "week": "W19",
+      "prompt": "Count the squares. Find the area.",
+      "stem": "Area = ___ squares",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9",
+       "9 squares"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"Area equals blank squares\""
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_1_L02c",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Count_squares",
+      "week": "W19",
+      "prompt": "Find the area.",
+      "stem": "4 rows of 5 squares. Area = ___ squares",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "20",
+      "accept": [
+       "20",
+       "20 squares"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Read: \"4 rows of 5 squares. Area equals blank squares\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_1_L04a",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Compare_areas",
+      "week": "W20",
+      "prompt": "Circle the shape with the greater area.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_1_L04c",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Compare_areas",
+      "week": "W20",
+      "prompt": "Write <, > or =.",
+      "stem": "A ___ B",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Point to the picture. Read: \"A blank B\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_1_L01b",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_What_is_area",
+      "week": "W19",
+      "prompt": "Find the area. Each square is 1 square unit.",
+      "stem": "Area = ___ square units",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "14",
+      "accept": [
+       "14",
+       "14 square units",
+       "14 sq units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_1_L01d",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_What_is_area",
+      "week": "W19",
+      "prompt": "Find the area. Each square is 1 square unit.",
+      "stem": "Area = ___ square units",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7",
+       "7 square units",
+       "7 sq units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_1_L02b",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Count_squares",
+      "week": "W19",
+      "prompt": "Count the squares. Find the area.",
+      "stem": "Area = ___ squares",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13",
+       "13 squares"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"Area equals blank squares\""
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_1_L02d",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Count_squares",
+      "week": "W19",
+      "prompt": "Find the area.",
+      "stem": "2 rows of 8 squares. Area = ___ squares",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "16",
+      "accept": [
+       "16",
+       "16 squares"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Read: \"2 rows of 8 squares. Area equals blank squares\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_1_L04b",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Compare_areas",
+      "week": "W20",
+      "prompt": "Circle the shape with the greater area.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle A",
+      "accept": [
+       "A"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_1_L04d",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Compare_areas",
+      "week": "W20",
+      "prompt": "Write <, > or =.",
+      "stem": "A ___ B",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Point to the picture. Read: \"A blank B\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W20",
+   "lessons": [
+    "G3_What_is_area",
+    "G3_Count_squares",
+    "G3_Make_shapes",
+    "G3_Compare_areas"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_1_L01a",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_What_is_area",
+      "week": "W19",
+      "prompt": "Find the area. Each square is 1 square unit.",
+      "stem": "Area = ___ square units",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10",
+       "10 square units",
+       "10 sq units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_1_L01c",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_What_is_area",
+      "week": "W19",
+      "prompt": "Find the area. Each square is 1 square unit.",
+      "stem": "Area = ___ square units",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6",
+       "6 square units",
+       "6 sq units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_1_L02a",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Count_squares",
+      "week": "W19",
+      "prompt": "Count the squares. Find the area.",
+      "stem": "Area = ___ squares",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9",
+       "9 squares"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"Area equals blank squares\""
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_1_L02c",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Count_squares",
+      "week": "W19",
+      "prompt": "Find the area.",
+      "stem": "4 rows of 5 squares. Area = ___ squares",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "20",
+      "accept": [
+       "20",
+       "20 squares"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Read: \"4 rows of 5 squares. Area equals blank squares\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_1_L03a",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_Make_shapes",
+      "week": "W19",
+      "prompt": "How many more squares make an area of 10 square units?",
+      "stem": "___ more squares",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many more squares make an area of 10 square units?\" Point to the picture. Read: \"blank more squares\""
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_1_L03c",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_Make_shapes",
+      "week": "W19",
+      "prompt": "Circle the shape with an area of 6 square units.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle A",
+      "accept": [
+       "A"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the shape with an area of 6 square units.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 7,
+      "id": "G3_MD_1_L04a",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Compare_areas",
+      "week": "W20",
+      "prompt": "Circle the shape with the greater area.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 8,
+      "id": "G3_MD_1_L04c",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Compare_areas",
+      "week": "W20",
+      "prompt": "Write <, > or =.",
+      "stem": "A ___ B",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Point to the picture. Read: \"A blank B\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_1_L01b",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_What_is_area",
+      "week": "W19",
+      "prompt": "Find the area. Each square is 1 square unit.",
+      "stem": "Area = ___ square units",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "14",
+      "accept": [
+       "14",
+       "14 square units",
+       "14 sq units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_1_L01d",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_What_is_area",
+      "week": "W19",
+      "prompt": "Find the area. Each square is 1 square unit.",
+      "stem": "Area = ___ square units",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7",
+       "7 square units",
+       "7 sq units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_1_L02b",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Count_squares",
+      "week": "W19",
+      "prompt": "Count the squares. Find the area.",
+      "stem": "Area = ___ squares",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13",
+       "13 squares"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"Area equals blank squares\""
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_1_L02d",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Count_squares",
+      "week": "W19",
+      "prompt": "Find the area.",
+      "stem": "2 rows of 8 squares. Area = ___ squares",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "16",
+      "accept": [
+       "16",
+       "16 squares"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Read: \"2 rows of 8 squares. Area equals blank squares\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_1_L03b",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_Make_shapes",
+      "week": "W19",
+      "prompt": "How many more squares make an area of 12 square units?",
+      "stem": "___ more squares",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many more squares make an area of 12 square units?\" Point to the picture. Read: \"blank more squares\""
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_1_L03d",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_Make_shapes",
+      "week": "W19",
+      "prompt": "Circle the shape with an area of 8 square units.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the shape with an area of 8 square units.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 7,
+      "id": "G3_MD_1_L04b",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Compare_areas",
+      "week": "W20",
+      "prompt": "Circle the shape with the greater area.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle A",
+      "accept": [
+       "A"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 8,
+      "id": "G3_MD_1_L04d",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Compare_areas",
+      "week": "W20",
+      "prompt": "Write <, > or =.",
+      "stem": "A ___ B",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Point to the picture. Read: \"A blank B\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W19",
+   "lessons": [
+    "G3_What_is_area",
+    "G3_Count_squares",
+    "G3_Make_shapes",
+    "G3_Compare_areas"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_1_L01a",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_What_is_area",
+      "week": "W19",
+      "prompt": "Find the area. Each square is 1 square unit.",
+      "stem": "Area = ___ square units",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10",
+       "10 square units",
+       "10 sq units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_1_L01c",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_What_is_area",
+      "week": "W19",
+      "prompt": "Find the area. Each square is 1 square unit.",
+      "stem": "Area = ___ square units",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6",
+       "6 square units",
+       "6 sq units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_1_L02a",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Count_squares",
+      "week": "W19",
+      "prompt": "Count the squares. Find the area.",
+      "stem": "Area = ___ squares",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "9",
+      "accept": [
+       "9",
+       "9 squares"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"Area equals blank squares\""
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_1_L02c",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Count_squares",
+      "week": "W19",
+      "prompt": "Find the area.",
+      "stem": "4 rows of 5 squares. Area = ___ squares",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "20",
+      "accept": [
+       "20",
+       "20 squares"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Read: \"4 rows of 5 squares. Area equals blank squares\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_1_L03a",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_Make_shapes",
+      "week": "W19",
+      "prompt": "How many more squares make an area of 10 square units?",
+      "stem": "___ more squares",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many more squares make an area of 10 square units?\" Point to the picture. Read: \"blank more squares\""
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_1_L03c",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_Make_shapes",
+      "week": "W19",
+      "prompt": "Circle the shape with an area of 6 square units.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle A",
+      "accept": [
+       "A"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the shape with an area of 6 square units.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 7,
+      "id": "G3_MD_1_L04a",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Compare_areas",
+      "week": "W19",
+      "prompt": "Circle the shape with the greater area.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 8,
+      "id": "G3_MD_1_L04c",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Compare_areas",
+      "week": "W19",
+      "prompt": "Write <, > or =.",
+      "stem": "A ___ B",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "<",
+      "accept": [
+       "<"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Point to the picture. Read: \"A blank B\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_1_L01b",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_What_is_area",
+      "week": "W19",
+      "prompt": "Find the area. Each square is 1 square unit.",
+      "stem": "Area = ___ square units",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "14",
+      "accept": [
+       "14",
+       "14 square units",
+       "14 sq units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_1_L01d",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_What_is_area",
+      "week": "W19",
+      "prompt": "Find the area. Each square is 1 square unit.",
+      "stem": "Area = ___ square units",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "7",
+      "accept": [
+       "7",
+       "7 square units",
+       "7 sq units"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area. Each square is 1 square unit.\" Point to the picture. Read: \"Area equals blank square units\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_1_L02b",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Count_squares",
+      "week": "W19",
+      "prompt": "Count the squares. Find the area.",
+      "stem": "Area = ___ squares",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13",
+       "13 squares"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read: \"Area equals blank squares\""
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_1_L02d",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Count_squares",
+      "week": "W19",
+      "prompt": "Find the area.",
+      "stem": "2 rows of 8 squares. Area = ___ squares",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "16",
+      "accept": [
+       "16",
+       "16 squares"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the area.\" Read: \"2 rows of 8 squares. Area equals blank squares\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_1_L03b",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_Make_shapes",
+      "week": "W19",
+      "prompt": "How many more squares make an area of 12 square units?",
+      "stem": "___ more squares",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "5",
+      "accept": [
+       "5"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many more squares make an area of 12 square units?\" Point to the picture. Read: \"blank more squares\""
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_1_L03d",
+      "ccss": "3.MD.C.5",
+      "lesson": "G3_Make_shapes",
+      "week": "W19",
+      "prompt": "Circle the shape with an area of 8 square units.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle B",
+      "accept": [
+       "B"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the shape with an area of 8 square units.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 7,
+      "id": "G3_MD_1_L04b",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Compare_areas",
+      "week": "W19",
+      "prompt": "Circle the shape with the greater area.",
+      "stem": "",
+      "choices": [
+       "A",
+       "B"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle A",
+      "accept": [
+       "A"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture. Read the choices: \"A\"; \"B\"."
+     },
+     {
+      "n": 8,
+      "id": "G3_MD_1_L04d",
+      "ccss": "3.MD.C.6",
+      "lesson": "G3_Compare_areas",
+      "week": "W19",
+      "prompt": "Write <, > or =.",
+      "stem": "A ___ B",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": ">",
+      "accept": [
+       ">"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write is less than , is greater than or equals .\" Point to the picture. Read: \"A blank B\""
+     }
+    ]
+   }
+  }
+ }
+}

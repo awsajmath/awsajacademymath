@@ -1,0 +1,1331 @@
+{
+ "unit": "G3.MD.4",
+ "name": "Time",
+ "grade": "G3",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W26",
+   "lessons": [
+    "G3_Years_months_weeks_and_days",
+    "G3_Hours_minutes_and_seconds",
+    "G3_Convert_between_analogue_and_digital_times"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_4_L01a",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Years_months_weeks_and_days",
+      "week": "W26",
+      "prompt": "Fill in.",
+      "stem": "3 weeks = ___ days",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"3 weeks equals blank days\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_4_L01c",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Years_months_weeks_and_days",
+      "week": "W26",
+      "prompt": "Fill in.",
+      "stem": "2 years = ___ months",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"2 years equals blank months\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_4_L02a",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "week": "W26",
+      "prompt": "Fill in.",
+      "stem": "8 minutes = ___ seconds",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "480",
+      "accept": [
+       "480"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"8 minutes equals blank seconds\""
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_4_L02c",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "week": "W26",
+      "prompt": "Fill in.",
+      "stem": "2 days = ___ hours",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"2 days equals blank hours\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_4_L03a",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_between_analogue_and_digital_times",
+      "week": "W26",
+      "prompt": "Write the digital time.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "time",
+      "answer": "4:25",
+      "accept": [
+       "4:25"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the digital time.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_4_L03c",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_between_analogue_and_digital_times",
+      "week": "W26",
+      "prompt": "Circle the digital time for quarter past 6.",
+      "stem": "",
+      "choices": [
+       "6:15",
+       "6:45",
+       "3:30"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 6:15",
+      "accept": [
+       "6:15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the digital time for quarter past 6.\" Read the choices: \"6:15\"; \"6:45\"; \"3:30\"."
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_4_L01b",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Years_months_weeks_and_days",
+      "week": "W26",
+      "prompt": "Fill in.",
+      "stem": "7 weeks = ___ days",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "49",
+      "accept": [
+       "49"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"7 weeks equals blank days\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_4_L01d",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Years_months_weeks_and_days",
+      "week": "W26",
+      "prompt": "Fill in.",
+      "stem": "3 years = ___ months",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"3 years equals blank months\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_4_L02b",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "week": "W26",
+      "prompt": "Fill in.",
+      "stem": "5 minutes = ___ seconds",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "300",
+      "accept": [
+       "300"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"5 minutes equals blank seconds\""
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_4_L02d",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "week": "W26",
+      "prompt": "Fill in.",
+      "stem": "4 days = ___ hours",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "96",
+      "accept": [
+       "96"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"4 days equals blank hours\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_4_L03b",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_between_analogue_and_digital_times",
+      "week": "W26",
+      "prompt": "Write the digital time.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "time",
+      "answer": "9:40",
+      "accept": [
+       "9:40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the digital time.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_4_L03d",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_between_analogue_and_digital_times",
+      "week": "W26",
+      "prompt": "Circle the digital time for 10 minutes to 3.",
+      "stem": "",
+      "choices": [
+       "3:10",
+       "2:50",
+       "10:03"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 2:50",
+      "accept": [
+       "2:50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the digital time for 10 minutes to 3.\" Read the choices: \"3:10\"; \"2:50\"; \"10:03\"."
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W26",
+   "lessons": [
+    "G3_Years_months_weeks_and_days",
+    "G3_Hours_minutes_and_seconds",
+    "G3_Convert_between_analogue_and_digital_times",
+    "G3_Convert_to_the_24_hour_clock"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_4_L01a",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Years_months_weeks_and_days",
+      "week": "W25",
+      "prompt": "Fill in.",
+      "stem": "3 weeks = ___ days",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"3 weeks equals blank days\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_4_L01c",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Years_months_weeks_and_days",
+      "week": "W25",
+      "prompt": "Fill in.",
+      "stem": "2 years = ___ months",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"2 years equals blank months\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_4_L02a",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "week": "W25",
+      "prompt": "Fill in.",
+      "stem": "8 minutes = ___ seconds",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "480",
+      "accept": [
+       "480"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"8 minutes equals blank seconds\""
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_4_L02c",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "week": "W25",
+      "prompt": "Fill in.",
+      "stem": "2 days = ___ hours",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"2 days equals blank hours\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_4_L03a",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_between_analogue_and_digital_times",
+      "week": "W26",
+      "prompt": "Write the digital time.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "time",
+      "answer": "4:25",
+      "accept": [
+       "4:25"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the digital time.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_4_L03c",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_between_analogue_and_digital_times",
+      "week": "W26",
+      "prompt": "Circle the digital time for quarter past 6.",
+      "stem": "",
+      "choices": [
+       "6:15",
+       "6:45",
+       "3:30"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 6:15",
+      "accept": [
+       "6:15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the digital time for quarter past 6.\" Read the choices: \"6:15\"; \"6:45\"; \"3:30\"."
+     },
+     {
+      "n": 7,
+      "id": "G3_MD_4_L04a",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_to_the_24_hour_clock",
+      "week": "W26",
+      "prompt": "Write 5:00 p.m. on the 24-hour clock.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "time",
+      "answer": "17:00",
+      "accept": [
+       "17:00"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write 5:00 p.m. on the 24-hour clock.\""
+     },
+     {
+      "n": 8,
+      "id": "G3_MD_4_L04c",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_to_the_24_hour_clock",
+      "week": "W26",
+      "prompt": "Write 8:15 a.m. on the 24-hour clock.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "time",
+      "answer": "08:15",
+      "accept": [
+       "08:15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write 8:15 a.m. on the 24-hour clock.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_4_L01b",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Years_months_weeks_and_days",
+      "week": "W25",
+      "prompt": "Fill in.",
+      "stem": "7 weeks = ___ days",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "49",
+      "accept": [
+       "49"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"7 weeks equals blank days\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_4_L01d",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Years_months_weeks_and_days",
+      "week": "W25",
+      "prompt": "Fill in.",
+      "stem": "3 years = ___ months",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"3 years equals blank months\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_4_L02b",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "week": "W25",
+      "prompt": "Fill in.",
+      "stem": "5 minutes = ___ seconds",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "300",
+      "accept": [
+       "300"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"5 minutes equals blank seconds\""
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_4_L02d",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "week": "W25",
+      "prompt": "Fill in.",
+      "stem": "4 days = ___ hours",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "96",
+      "accept": [
+       "96"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"4 days equals blank hours\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_4_L03b",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_between_analogue_and_digital_times",
+      "week": "W26",
+      "prompt": "Write the digital time.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "time",
+      "answer": "9:40",
+      "accept": [
+       "9:40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the digital time.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_4_L03d",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_between_analogue_and_digital_times",
+      "week": "W26",
+      "prompt": "Circle the digital time for 10 minutes to 3.",
+      "stem": "",
+      "choices": [
+       "3:10",
+       "2:50",
+       "10:03"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 2:50",
+      "accept": [
+       "2:50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the digital time for 10 minutes to 3.\" Read the choices: \"3:10\"; \"2:50\"; \"10:03\"."
+     },
+     {
+      "n": 7,
+      "id": "G3_MD_4_L04b",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_to_the_24_hour_clock",
+      "week": "W26",
+      "prompt": "Write 7:30 p.m. on the 24-hour clock.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "time",
+      "answer": "19:30",
+      "accept": [
+       "19:30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write 7:30 p.m. on the 24-hour clock.\""
+     },
+     {
+      "n": 8,
+      "id": "G3_MD_4_L04d",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_to_the_24_hour_clock",
+      "week": "W26",
+      "prompt": "Write 11:40 p.m. on the 24-hour clock.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "time",
+      "answer": "23:40",
+      "accept": [
+       "23:40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write 11:40 p.m. on the 24-hour clock.\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W26",
+   "lessons": [
+    "G3_Years_months_weeks_and_days",
+    "G3_Hours_minutes_and_seconds",
+    "G3_Convert_between_analogue_and_digital_times",
+    "G3_Convert_to_the_24_hour_clock",
+    "G3_Convert_from_the_24_hour_clock"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_4_L01a",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Years_months_weeks_and_days",
+      "week": "W24",
+      "prompt": "Fill in.",
+      "stem": "3 weeks = ___ days",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "21",
+      "accept": [
+       "21"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"3 weeks equals blank days\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_4_L01c",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Years_months_weeks_and_days",
+      "week": "W24",
+      "prompt": "Fill in.",
+      "stem": "2 years = ___ months",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "24",
+      "accept": [
+       "24"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"2 years equals blank months\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_4_L02a",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "week": "W25",
+      "prompt": "Fill in.",
+      "stem": "8 minutes = ___ seconds",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "480",
+      "accept": [
+       "480"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"8 minutes equals blank seconds\""
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_4_L02c",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "week": "W25",
+      "prompt": "Fill in.",
+      "stem": "2 days = ___ hours",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "48",
+      "accept": [
+       "48"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"2 days equals blank hours\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_4_L03a",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_between_analogue_and_digital_times",
+      "week": "W25",
+      "prompt": "Write the digital time.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "time",
+      "answer": "4:25",
+      "accept": [
+       "4:25"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the digital time.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_4_L03c",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_between_analogue_and_digital_times",
+      "week": "W25",
+      "prompt": "Circle the digital time for quarter past 6.",
+      "stem": "",
+      "choices": [
+       "6:15",
+       "6:45",
+       "3:30"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 6:15",
+      "accept": [
+       "6:15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the digital time for quarter past 6.\" Read the choices: \"6:15\"; \"6:45\"; \"3:30\"."
+     },
+     {
+      "n": 7,
+      "id": "G3_MD_4_L04a",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_to_the_24_hour_clock",
+      "week": "W25",
+      "prompt": "Write 5:00 p.m. on the 24-hour clock.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "time",
+      "answer": "17:00",
+      "accept": [
+       "17:00"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write 5:00 p.m. on the 24-hour clock.\""
+     },
+     {
+      "n": 8,
+      "id": "G3_MD_4_L04c",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_to_the_24_hour_clock",
+      "week": "W25",
+      "prompt": "Write 8:15 a.m. on the 24-hour clock.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "time",
+      "answer": "08:15",
+      "accept": [
+       "08:15"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write 8:15 a.m. on the 24-hour clock.\""
+     },
+     {
+      "n": 9,
+      "id": "G3_MD_4_L05a",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_from_the_24_hour_clock",
+      "week": "W25",
+      "prompt": "Write 16:45 as a 12-hour time.",
+      "stem": "___ p.m.",
+      "choices": [],
+      "picture": false,
+      "kind": "time",
+      "answer": "4:45",
+      "accept": [
+       "4:45",
+       "4:45 pm",
+       "4:45 p.m."
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write 16:45 as a 12-hour time.\" Read: \"blank p.m.\""
+     },
+     {
+      "n": 10,
+      "id": "G3_MD_4_L05c",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_from_the_24_hour_clock",
+      "week": "W25",
+      "prompt": "Write 06:35 as a 12-hour time.",
+      "stem": "___ a.m.",
+      "choices": [],
+      "picture": false,
+      "kind": "time",
+      "answer": "6:35",
+      "accept": [
+       "6:35",
+       "6:35 am",
+       "6:35 a.m."
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write 06:35 as a 12-hour time.\" Read: \"blank a.m.\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_4_L01b",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Years_months_weeks_and_days",
+      "week": "W24",
+      "prompt": "Fill in.",
+      "stem": "7 weeks = ___ days",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "49",
+      "accept": [
+       "49"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"7 weeks equals blank days\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_4_L01d",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Years_months_weeks_and_days",
+      "week": "W24",
+      "prompt": "Fill in.",
+      "stem": "3 years = ___ months",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "36",
+      "accept": [
+       "36"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"3 years equals blank months\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_4_L02b",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "week": "W25",
+      "prompt": "Fill in.",
+      "stem": "5 minutes = ___ seconds",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "300",
+      "accept": [
+       "300"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"5 minutes equals blank seconds\""
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_4_L02d",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "week": "W25",
+      "prompt": "Fill in.",
+      "stem": "4 days = ___ hours",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "96",
+      "accept": [
+       "96"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Fill in.\" Read: \"4 days equals blank hours\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_4_L03b",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_between_analogue_and_digital_times",
+      "week": "W25",
+      "prompt": "Write the digital time.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "time",
+      "answer": "9:40",
+      "accept": [
+       "9:40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the digital time.\" Point to the picture."
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_4_L03d",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_between_analogue_and_digital_times",
+      "week": "W25",
+      "prompt": "Circle the digital time for 10 minutes to 3.",
+      "stem": "",
+      "choices": [
+       "3:10",
+       "2:50",
+       "10:03"
+      ],
+      "picture": false,
+      "kind": "choice",
+      "answer": "circle 2:50",
+      "accept": [
+       "2:50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Circle the digital time for 10 minutes to 3.\" Read the choices: \"3:10\"; \"2:50\"; \"10:03\"."
+     },
+     {
+      "n": 7,
+      "id": "G3_MD_4_L04b",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_to_the_24_hour_clock",
+      "week": "W25",
+      "prompt": "Write 7:30 p.m. on the 24-hour clock.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "time",
+      "answer": "19:30",
+      "accept": [
+       "19:30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write 7:30 p.m. on the 24-hour clock.\""
+     },
+     {
+      "n": 8,
+      "id": "G3_MD_4_L04d",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_to_the_24_hour_clock",
+      "week": "W25",
+      "prompt": "Write 11:40 p.m. on the 24-hour clock.",
+      "stem": "___",
+      "choices": [],
+      "picture": false,
+      "kind": "time",
+      "answer": "23:40",
+      "accept": [
+       "23:40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write 11:40 p.m. on the 24-hour clock.\""
+     },
+     {
+      "n": 9,
+      "id": "G3_MD_4_L05b",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_from_the_24_hour_clock",
+      "week": "W25",
+      "prompt": "Write 21:10 as a 12-hour time.",
+      "stem": "___ p.m.",
+      "choices": [],
+      "picture": false,
+      "kind": "time",
+      "answer": "9:10",
+      "accept": [
+       "9:10",
+       "9:10 pm",
+       "9:10 p.m."
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write 21:10 as a 12-hour time.\" Read: \"blank p.m.\""
+     },
+     {
+      "n": 10,
+      "id": "G3_MD_4_L05d",
+      "ccss": "3.MD.A.1",
+      "lesson": "G3_Convert_from_the_24_hour_clock",
+      "week": "W25",
+      "prompt": "Write 13:05 as a 12-hour time.",
+      "stem": "___ p.m.",
+      "choices": [],
+      "picture": false,
+      "kind": "time",
+      "answer": "1:05",
+      "accept": [
+       "1:05",
+       "1:05 pm",
+       "1:05 p.m."
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write 13:05 as a 12-hour time.\" Read: \"blank p.m.\""
+     }
+    ]
+   }
+  }
+ }
+}

@@ -146,6 +146,7 @@ def kind_of(a):
 def _variants(a, kind):
     v = [a]
     if kind == 'number' and ',' in a: v.append(a.replace(',', ''))
+    if kind == 'number' and a.startswith('0.'): v.append(a[1:])                  # .5 for 0.5
     if kind == 'money':
         m = re.fullmatch(r'(?:qr\s*)?([\d,.]+)\s*(qr|dh)?', a, re.I)
         if m:

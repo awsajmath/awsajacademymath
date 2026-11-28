@@ -1,0 +1,546 @@
+{
+ "unit": "G4.G.2",
+ "name": "Position and Direction",
+ "grade": "G4",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W25",
+   "lessons": [
+    "G4_Lines_of_symmetry"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_G_2_L01a",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "Is the dashed line a line of symmetry? Circle.",
+      "stem": "",
+      "choices": [
+       "Yes",
+       "No"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle Yes",
+      "accept": [
+       "Yes"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle.\" Point to the picture. Read the choices: \"Yes\"; \"No\"."
+     },
+     {
+      "n": 2,
+      "id": "G4_G_2_L01c",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "How many lines of symmetry does a square have?",
+      "stem": "___ lines",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many lines of symmetry does a square have?\" Read: \"blank lines\""
+     },
+     {
+      "n": 3,
+      "id": "G4_G_2_L01e",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "How many lines of symmetry does this shape have?",
+      "stem": "___ lines",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many lines of symmetry does this shape have?\" Point to the picture. Read: \"blank lines\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_G_2_L01b",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "Is the dashed line a line of symmetry? Circle.",
+      "stem": "",
+      "choices": [
+       "Yes",
+       "No"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle No",
+      "accept": [
+       "No"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle.\" Point to the picture. Read the choices: \"Yes\"; \"No\"."
+     },
+     {
+      "n": 2,
+      "id": "G4_G_2_L01d",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "How many lines of symmetry does a rectangle have?",
+      "stem": "___ lines",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2",
+      "accept": [
+       "2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many lines of symmetry does a rectangle have?\" Read: \"blank lines\""
+     },
+     {
+      "n": 3,
+      "id": "G4_G_2_L01f",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "How many lines of symmetry does this shape have?",
+      "stem": "___ lines",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3",
+      "accept": [
+       "3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many lines of symmetry does this shape have?\" Point to the picture. Read: \"blank lines\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W25",
+   "lessons": [
+    "G4_Lines_of_symmetry"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_G_2_L01a",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "Is the dashed line a line of symmetry? Circle.",
+      "stem": "",
+      "choices": [
+       "Yes",
+       "No"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle Yes",
+      "accept": [
+       "Yes"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle.\" Point to the picture. Read the choices: \"Yes\"; \"No\"."
+     },
+     {
+      "n": 2,
+      "id": "G4_G_2_L01c",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "How many lines of symmetry does a square have?",
+      "stem": "___ lines",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many lines of symmetry does a square have?\" Read: \"blank lines\""
+     },
+     {
+      "n": 3,
+      "id": "G4_G_2_L01e",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "How many lines of symmetry does this shape have?",
+      "stem": "___ lines",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many lines of symmetry does this shape have?\" Point to the picture. Read: \"blank lines\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_G_2_L01b",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "Is the dashed line a line of symmetry? Circle.",
+      "stem": "",
+      "choices": [
+       "Yes",
+       "No"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle No",
+      "accept": [
+       "No"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle.\" Point to the picture. Read the choices: \"Yes\"; \"No\"."
+     },
+     {
+      "n": 2,
+      "id": "G4_G_2_L01d",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "How many lines of symmetry does a rectangle have?",
+      "stem": "___ lines",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2",
+      "accept": [
+       "2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many lines of symmetry does a rectangle have?\" Read: \"blank lines\""
+     },
+     {
+      "n": 3,
+      "id": "G4_G_2_L01f",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "How many lines of symmetry does this shape have?",
+      "stem": "___ lines",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3",
+      "accept": [
+       "3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many lines of symmetry does this shape have?\" Point to the picture. Read: \"blank lines\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W25",
+   "lessons": [
+    "G4_Lines_of_symmetry"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_G_2_L01a",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "Is the dashed line a line of symmetry? Circle.",
+      "stem": "",
+      "choices": [
+       "Yes",
+       "No"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle Yes",
+      "accept": [
+       "Yes"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle.\" Point to the picture. Read the choices: \"Yes\"; \"No\"."
+     },
+     {
+      "n": 2,
+      "id": "G4_G_2_L01c",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "How many lines of symmetry does a square have?",
+      "stem": "___ lines",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many lines of symmetry does a square have?\" Read: \"blank lines\""
+     },
+     {
+      "n": 3,
+      "id": "G4_G_2_L01e",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "How many lines of symmetry does this shape have?",
+      "stem": "___ lines",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many lines of symmetry does this shape have?\" Point to the picture. Read: \"blank lines\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_G_2_L01b",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "Is the dashed line a line of symmetry? Circle.",
+      "stem": "",
+      "choices": [
+       "Yes",
+       "No"
+      ],
+      "picture": true,
+      "kind": "choice",
+      "answer": "circle No",
+      "accept": [
+       "No"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle.\" Point to the picture. Read the choices: \"Yes\"; \"No\"."
+     },
+     {
+      "n": 2,
+      "id": "G4_G_2_L01d",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "How many lines of symmetry does a rectangle have?",
+      "stem": "___ lines",
+      "choices": [],
+      "picture": false,
+      "kind": "number",
+      "answer": "2",
+      "accept": [
+       "2"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many lines of symmetry does a rectangle have?\" Read: \"blank lines\""
+     },
+     {
+      "n": 3,
+      "id": "G4_G_2_L01f",
+      "ccss": "4.G.A.3",
+      "lesson": "G4_Lines_of_symmetry",
+      "week": "W25",
+      "prompt": "How many lines of symmetry does this shape have?",
+      "stem": "___ lines",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "3",
+      "accept": [
+       "3"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many lines of symmetry does this shape have?\" Point to the picture. Read: \"blank lines\""
+     }
+    ]
+   }
+  }
+ }
+}

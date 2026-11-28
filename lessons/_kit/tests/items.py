@@ -374,17 +374,23 @@ def rect_lab(w, h, top, side, scale=None, fs=26, fill="#e8f1e4"):
 
 def poly_lab(pts, labels, fs=24, fill="#e8f1e4"):
     """a polygon (points in px) with a label at the middle of each side, pushed outwards."""
-    cx = sum(p[0] for p in pts) / len(pts); cy = sum(p[1] for p in pts) / len(pts)
+    n = len(pts)
+    ox, oy = 80 - min(p[0] for p in pts), 40 - min(p[1] for p in pts)      # room for the labels on every side
+    pts = [(x + ox, y + oy) for x, y in pts]
+    area = sum(pts[i][0] * pts[(i + 1) % n][1] - pts[(i + 1) % n][0] * pts[i][1] for i in range(n))
+    sg = 1 if area > 0 else -1
     body = [f'<polygon points="{" ".join(f"{x},{y}" for x, y in pts)}" fill="{fill}" stroke="{INK}" stroke-width="3"/>']
     for i, lab in enumerate(labels):
         if not lab: continue
-        (x1, y1), (x2, y2) = pts[i], pts[(i + 1) % len(pts)]
-        mx, my = (x1 + x2) / 2, (y1 + y2) / 2
-        dx, dy = mx - cx, my - cy; L = max(1, (dx * dx + dy * dy) ** .5)
-        tx, ty = mx + dx / L * 30, my + dy / L * 30 + fs / 3
-        body.append(f'<text x="{tx:.0f}" y="{ty:.0f}" font-size="{fs}" text-anchor="middle" {F}>{lab}</text>')
+        (x1, y1), (x2, y2) = pts[i], pts[(i + 1) % n]
+        dx, dy = x2 - x1, y2 - y1; L = max(1, (dx * dx + dy * dy) ** .5)
+        nx, ny = sg * dy / L, -sg * dx / L                                   # outward normal
+        mx, my = (x1 + x2) / 2 + nx * 12, (y1 + y2) / 2 + ny * 12
+        anchor = 'start' if nx > .5 else 'end' if nx < -.5 else 'middle'
+        ty = my + (fs * .35 if abs(ny) < .5 else (fs * .9 if ny > 0 else -4))
+        body.append(f'<text x="{mx:.0f}" y="{ty:.0f}" font-size="{fs}" text-anchor="{anchor}" {F}>{lab}</text>')
     xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
-    return _svg(max(xs) + 70, max(ys) + 50, ''.join(body))
+    return _svg(max(xs) + 80, max(ys) + 40, ''.join(body))
 
 
 def bar_chart(labels, values, step=2, top=None, W=440, H=220, fs=20, color="#7fb3e6"):
@@ -418,4 +424,92 @@ def table_svg(rows, cw=110, rh=44, fs=24, head=True):
 
 
 def clock(h, m, r=62):
-    return SV.clock(h, m, r=r)
+    """an analog clock; its dial numerals are marked data-fixed (not problem numbers for the exam-repeat check)."""
+    return SV.clock(h, m, r=r).replace('<text ', '<text data-fixed="1" ')
+
+
+def lineplot(labels, counts, cw=86, fs=24, mark="X"):
+    """a line plot: labels under the line (strings, fractions as 'a b/c' are drawn small), a column of X marks above each."""
+    n = len(labels); top = max(counts) * 30 + 20; y = top + 10
+    body = [f'<line x1="10" y1="{y}" x2="{n * cw + 10}" y2="{y}" stroke="{INK}" stroke-width="3"/>']
+    for i, (lab, c) in enumerate(zip(labels, counts)):
+        x = 10 + cw / 2 + i * cw
+        body.append(f'<line x1="{x}" y1="{y - 8}" x2="{x}" y2="{y + 8}" stroke="{INK}" stroke-width="2.5"/>'
+                    f'<text x="{x}" y="{y + 12 + fs}" font-size="{fs}" text-anchor="middle" {F}>{lab}</text>')
+        for k in range(c):
+            body.append(f'<text x="{x}" y="{y - 16 - k * 30}" font-size="{fs + 2}" font-weight="700" text-anchor="middle" fill="#1f5fa8" {F}>{mark}</text>')
+    return _svg(n * cw + 20, y + fs + 26, ''.join(body))
+
+
+def rows_shape(*rows, cell=34):
+    """a shape of unit squares from row lengths (left aligned): rows_shape(4, 4, 2)."""
+    return shape_cells([(c, r) for r, n in enumerate(rows) for c in range(n)], cell=cell)
+
+
+def cells_perimeter(*rows):
+    cells = {(c, r) for r, n in enumerate(rows) for c in range(n)}
+    return sum((c + dc, r + dr) not in cells for c, r in cells for dc, dr in ((1, 0), (-1, 0), (0, 1), (0, -1)))
+
+
+def mixed(w, n, d):
+    """a mixed number, stacked: mixed(2, 3, 4) = 2 and 3 fourths."""
+    return RH.frac_html(n, d, whole=w)
+
+
+def hgrid(n, cell=16):
+    """a hundred grid (10 x 10) with the first n squares shaded, column by column (tenths are columns)."""
+    body = ''.join(f'<rect x="{4 + c * cell}" y="{4 + r * cell}" width="{cell}" height="{cell}" fill="{"#7fb3e6" if c * 10 + r < n else "#fff"}" '
+                   f'stroke="{INK}" stroke-width="1.5"/>' for c in range(10) for r in range(10))
+    return _svg(10 * cell + 8, 10 * cell + 8, body + f'<rect x="4" y="4" width="{10 * cell}" height="{10 * cell}" fill="none" stroke="{INK}" stroke-width="3"/>')
+
+
+def lineray(kind, W=300):
+    """'line' (arrows at both ends), 'segment' (a dot at each end) or 'ray' (a dot, then an arrow)."""
+    y = 30; x1, x2 = 20, W - 20
+    body = [f'<line x1="{x1}" y1="{y}" x2="{x2}" y2="{y}" stroke="{INK}" stroke-width="3"/>']
+    arrow = lambda x, d: f'<path d="M{x},{y} l{-14 * d},-9 v18 z" fill="{INK}"/>'
+    dot = lambda x: f'<circle cx="{x}" cy="{y}" r="6" fill="{INK}"/>'
+    if kind == 'line': body += [arrow(x2, 1), arrow(x1, -1)]
+    elif kind == 'segment': body += [dot(x1), dot(x2)]
+    else: body += [dot(x1), arrow(x2, 1)]
+    return _svg(W, 60, ''.join(body))
+
+
+def angle_pic(deg, r=120, parts=None, labels=None, fs=22):
+    """an angle with a horizontal arm and an arc; parts = [a, b] splits it with a middle arm; labels on each part."""
+    cx, cy = 30, 20 + r
+    pt = lambda a, L: (cx + L * math.cos(math.radians(a)), cy - L * math.sin(math.radians(a)))
+    xs = [cx, cx + r, pt(deg, r)[0]]; 
+    body = [f'<line x1="{cx}" y1="{cy}" x2="{cx + r}" y2="{cy}" stroke="{INK}" stroke-width="3"/>']
+    x2, y2 = pt(deg, r)
+    body.append(f'<line x1="{cx}" y1="{cy}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{INK}" stroke-width="3"/>')
+    def arc(a0, a1, rr, col):
+        p0, p1 = pt(a0, rr), pt(a1, rr)
+        return f'<path d="M{p0[0]:.1f},{p0[1]:.1f} A{rr},{rr} 0 {1 if a1 - a0 > 180 else 0} 0 {p1[0]:.1f},{p1[1]:.1f}" fill="none" stroke="{col}" stroke-width="2.5"/>'
+    if deg == 90 and not parts:
+        body.append(f'<path d="M{cx + 18},{cy} v-18 h-18" fill="none" stroke="{ORANGE}" stroke-width="2.5"/>')
+    elif not parts:
+        body.append(arc(0, deg, 34, ORANGE))
+    if parts:
+        a = parts[0]; xm, ym = pt(a, r)
+        body.append(f'<line x1="{cx}" y1="{cy}" x2="{xm:.1f}" y2="{ym:.1f}" stroke="{INK}" stroke-width="3"/>')
+        body += [arc(0, a, 40, ORANGE), arc(a, deg, 52, "#1f5fa8")]
+        for (a0, a1), lab, rr in zip(((0, a), (a, deg)), labels or [], (64, 78)):
+            if lab: 
+                tx, ty = pt((a0 + a1) / 2, rr)
+                body.append(f'<text x="{tx:.0f}" y="{ty + fs / 3:.0f}" font-size="{fs}" text-anchor="middle" {F}>{lab}</text>')
+    minx = min(cx - 10, x2 - 10); maxx = max(cx + r, x2) + 14
+    return f'<svg viewBox="{minx:.0f} 0 {maxx - minx:.0f} {cy + 14}" width="{maxx - minx:.0f}" height="{cy + 14}" xmlns="http://www.w3.org/2000/svg">{"".join(body)}</svg>'
+
+
+def sym_pic(pts, line, fill="#e8f1e4"):
+    """a polygon with a dashed line (two points): is it a line of symmetry?"""
+    (a, b), (c, d) = line
+    body = (f'<polygon points="{" ".join(f"{x},{y}" for x, y in pts)}" fill="{fill}" stroke="{INK}" stroke-width="3"/>'
+            f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}" stroke="{ORANGE}" stroke-width="3" stroke-dasharray="10,7"/>')
+    xs = [p[0] for p in pts] + [a, c]; ys = [p[1] for p in pts] + [b, d]
+    return _svg(max(xs) + 10, max(ys) + 10, body)
+
+
+def reg_pts(n, r=80, cx=100, cy=95):
+    return [(round(cx + r * math.sin(2 * math.pi * i / n)), round(cy - r * math.cos(2 * math.pi * i / n))) for i in range(n)]

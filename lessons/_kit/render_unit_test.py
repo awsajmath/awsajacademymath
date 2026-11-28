@@ -54,8 +54,9 @@ FORM_NAME = {'pre': 'Pre-test', 'post': 'Post-test'}
 OLD_FILES = ('normal', 'priority', 'intervention')                 # the 28 Nov three-version pilot (one form each)
 
 CSS3 = """
-.qh > .ccss { float: right; font: 700 8.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7; border: 0.8px solid #9aa6b2;
-  border-radius: 1.5mm; padding: 0.2mm 1.4mm; margin: 0.3mm 0 0.5mm 3mm; line-height: 1.3; white-space: nowrap; }
+.qh { position: relative; padding-right: 19mm; }
+.qh > .ccss { position: absolute; right: 0; top: 0.3mm; font: 700 8.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7;
+  border: 0.8px solid #9aa6b2; border-radius: 1.5mm; padding: 0.2mm 1.2mm; line-height: 1.3; white-space: nowrap; }
 .title .trk { display: inline-block; font: 700 9pt Lexend, sans-serif; color: #fff; border-radius: 3mm; padding: 0.3mm 2.5mm;
   margin-left: 2.5mm; vertical-align: middle; }
 """
@@ -222,6 +223,7 @@ def gate(uid, tr, form, its, forms, by, tw, bank, units):
         if not l.published: add('FAIL', w, 'alignment', f'{L["id"]} is not published')
         if l.week > tw[tr]: add('FAIL', w, 'alignment', f'{L["id"]} is taught in W{l.week:02d}, after the test (W{tw[tr]:02d})')
         lb = {RT.base_code(c) for c in l.codes}
+        lb |= {RT.base_code(m.group(1)) for c in l.codes for m in [re.match(r'^([KG1-5]\.[A-Z]+\.[A-Z]\.\d+) \(readiness', c)] if m}   # 'K.CC.B.4 (readiness)': the lesson's own code (unit3-k2)
         for c in RT.codes_of(U, it, units):
             if RT.base_code(c) not in lb and c not in l.codes:
                 add('FAIL', w, 'alignment', f'{c} is not one of the lesson\'s codes ({", ".join(l.codes) or "none"})')

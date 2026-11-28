@@ -1,0 +1,933 @@
+{
+ "unit": "G4.MD.2",
+ "name": "Statistics",
+ "grade": "G4",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W28",
+   "lessons": [
+    "G4_Read_and_interpret_timetables",
+    "G4_Angles_are_additive"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_2_L02a",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Read_and_interpret_timetables",
+      "week": "W27",
+      "prompt": "Write the time Bus A reaches School.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "time",
+      "answer": "08:50",
+      "accept": [
+       "08:50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the time Bus A reaches School.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_2_L02c",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Read_and_interpret_timetables",
+      "week": "W27",
+      "prompt": "How many minutes from Park to School on Bus A?",
+      "stem": "___ minutes",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "40",
+      "accept": [
+       "40",
+       "40 minutes",
+       "40 min"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many minutes from Park to School on Bus A?\" Point to the picture. Read: \"blank minutes\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_2_L04a",
+      "ccss": "4.MD.C.7",
+      "lesson": "G4_Angles_are_additive",
+      "week": "W28",
+      "prompt": "Find the whole angle.",
+      "stem": "35° + 50° = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "85",
+      "accept": [
+       "85",
+       "85°",
+       "85 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read: \"35° plus 50° equals blank°\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_2_L04c",
+      "ccss": "4.MD.C.7",
+      "lesson": "G4_Angles_are_additive",
+      "week": "W28",
+      "prompt": "Find the missing angle. The whole angle is 90°.",
+      "stem": "90° − 35° = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "55",
+      "accept": [
+       "55",
+       "55°",
+       "55 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing angle. The whole angle is 90°.\" Point to the picture. Read: \"90° minus 35° equals blank°\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_2_L02b",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Read_and_interpret_timetables",
+      "week": "W27",
+      "prompt": "Write the time Bus B reaches the Mall.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "time",
+      "answer": "10:40",
+      "accept": [
+       "10:40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the time Bus B reaches the Mall.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_2_L02d",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Read_and_interpret_timetables",
+      "week": "W27",
+      "prompt": "How many minutes from Park to School on Bus A?",
+      "stem": "___ minutes",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "35",
+      "accept": [
+       "35",
+       "35 minutes",
+       "35 min"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many minutes from Park to School on Bus A?\" Point to the picture. Read: \"blank minutes\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_2_L04b",
+      "ccss": "4.MD.C.7",
+      "lesson": "G4_Angles_are_additive",
+      "week": "W28",
+      "prompt": "Find the whole angle.",
+      "stem": "25° + 45° = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "70",
+      "accept": [
+       "70",
+       "70°",
+       "70 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read: \"25° plus 45° equals blank°\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_2_L04d",
+      "ccss": "4.MD.C.7",
+      "lesson": "G4_Angles_are_additive",
+      "week": "W28",
+      "prompt": "Find the missing angle. The whole angle is 180°.",
+      "stem": "180° − 110° = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "70",
+      "accept": [
+       "70",
+       "70°",
+       "70 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing angle. The whole angle is 180°.\" Point to the picture. Read: \"180° minus 110° equals blank°\""
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W28",
+   "lessons": [
+    "G4_Read_and_interpret_timetables",
+    "G4_Angles_are_additive"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_2_L02a",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Read_and_interpret_timetables",
+      "week": "W27",
+      "prompt": "Write the time Bus A reaches School.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "time",
+      "answer": "08:50",
+      "accept": [
+       "08:50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the time Bus A reaches School.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_2_L02c",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Read_and_interpret_timetables",
+      "week": "W27",
+      "prompt": "How many minutes from Park to School on Bus A?",
+      "stem": "___ minutes",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "40",
+      "accept": [
+       "40",
+       "40 minutes",
+       "40 min"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many minutes from Park to School on Bus A?\" Point to the picture. Read: \"blank minutes\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_2_L04a",
+      "ccss": "4.MD.C.7",
+      "lesson": "G4_Angles_are_additive",
+      "week": "W28",
+      "prompt": "Find the whole angle.",
+      "stem": "35° + 50° = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "85",
+      "accept": [
+       "85",
+       "85°",
+       "85 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read: \"35° plus 50° equals blank°\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_2_L04c",
+      "ccss": "4.MD.C.7",
+      "lesson": "G4_Angles_are_additive",
+      "week": "W28",
+      "prompt": "Find the missing angle. The whole angle is 90°.",
+      "stem": "90° − 35° = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "55",
+      "accept": [
+       "55",
+       "55°",
+       "55 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing angle. The whole angle is 90°.\" Point to the picture. Read: \"90° minus 35° equals blank°\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_2_L02b",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Read_and_interpret_timetables",
+      "week": "W27",
+      "prompt": "Write the time Bus B reaches the Mall.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "time",
+      "answer": "10:40",
+      "accept": [
+       "10:40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the time Bus B reaches the Mall.\" Point to the picture."
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_2_L02d",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Read_and_interpret_timetables",
+      "week": "W27",
+      "prompt": "How many minutes from Park to School on Bus A?",
+      "stem": "___ minutes",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "35",
+      "accept": [
+       "35",
+       "35 minutes",
+       "35 min"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many minutes from Park to School on Bus A?\" Point to the picture. Read: \"blank minutes\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_2_L04b",
+      "ccss": "4.MD.C.7",
+      "lesson": "G4_Angles_are_additive",
+      "week": "W28",
+      "prompt": "Find the whole angle.",
+      "stem": "25° + 45° = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "70",
+      "accept": [
+       "70",
+       "70°",
+       "70 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read: \"25° plus 45° equals blank°\""
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_2_L04d",
+      "ccss": "4.MD.C.7",
+      "lesson": "G4_Angles_are_additive",
+      "week": "W28",
+      "prompt": "Find the missing angle. The whole angle is 180°.",
+      "stem": "180° − 110° = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "70",
+      "accept": [
+       "70",
+       "70°",
+       "70 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing angle. The whole angle is 180°.\" Point to the picture. Read: \"180° minus 110° equals blank°\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W28",
+   "lessons": [
+    "G4_Read_and_interpret_tables",
+    "G4_Read_and_interpret_timetables",
+    "G4_Two_way_tables",
+    "G4_Angles_are_additive"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_2_L01a",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Read_and_interpret_tables",
+      "week": "W27",
+      "prompt": "How many books on Tuesday?",
+      "stem": "___ books",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "31",
+      "accept": [
+       "31"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many books on Tuesday?\" Point to the picture. Read: \"blank books\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_2_L01c",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Read_and_interpret_tables",
+      "week": "W27",
+      "prompt": "How many books in all?",
+      "stem": "___ books",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "72",
+      "accept": [
+       "72"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many books in all?\" Point to the picture. Read: \"blank books\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_2_L02a",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Read_and_interpret_timetables",
+      "week": "W28",
+      "prompt": "Write the time Bus A reaches School.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "time",
+      "answer": "08:50",
+      "accept": [
+       "08:50"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the time Bus A reaches School.\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_2_L02c",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Read_and_interpret_timetables",
+      "week": "W28",
+      "prompt": "How many minutes from Park to School on Bus A?",
+      "stem": "___ minutes",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "40",
+      "accept": [
+       "40",
+       "40 minutes",
+       "40 min"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many minutes from Park to School on Bus A?\" Point to the picture. Read: \"blank minutes\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_2_L03a",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Two_way_tables",
+      "week": "W28",
+      "prompt": "How many Grade 5 children like apples?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "19",
+      "accept": [
+       "19"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many Grade 5 children like apples?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 6,
+      "id": "G4_MD_2_L03c",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Two_way_tables",
+      "week": "W28",
+      "prompt": "How many children like bananas in all?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "38",
+      "accept": [
+       "38"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many children like bananas in all?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 7,
+      "id": "G4_MD_2_L04a",
+      "ccss": "4.MD.C.7",
+      "lesson": "G4_Angles_are_additive",
+      "week": "W28",
+      "prompt": "Find the whole angle.",
+      "stem": "35° + 50° = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "85",
+      "accept": [
+       "85",
+       "85°",
+       "85 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read: \"35° plus 50° equals blank°\""
+     },
+     {
+      "n": 8,
+      "id": "G4_MD_2_L04c",
+      "ccss": "4.MD.C.7",
+      "lesson": "G4_Angles_are_additive",
+      "week": "W28",
+      "prompt": "Find the missing angle. The whole angle is 90°.",
+      "stem": "90° − 35° = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "55",
+      "accept": [
+       "55",
+       "55°",
+       "55 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing angle. The whole angle is 90°.\" Point to the picture. Read: \"90° minus 35° equals blank°\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G4_MD_2_L01b",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Read_and_interpret_tables",
+      "week": "W27",
+      "prompt": "How many cups on Monday?",
+      "stem": "___ cups",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "35",
+      "accept": [
+       "35"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many cups on Monday?\" Point to the picture. Read: \"blank cups\""
+     },
+     {
+      "n": 2,
+      "id": "G4_MD_2_L01d",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Read_and_interpret_tables",
+      "week": "W27",
+      "prompt": "How many cups in all?",
+      "stem": "___ cups",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "103",
+      "accept": [
+       "103"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many cups in all?\" Point to the picture. Read: \"blank cups\""
+     },
+     {
+      "n": 3,
+      "id": "G4_MD_2_L02b",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Read_and_interpret_timetables",
+      "week": "W28",
+      "prompt": "Write the time Bus B reaches the Mall.",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "time",
+      "answer": "10:40",
+      "accept": [
+       "10:40"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "time",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Write the time Bus B reaches the Mall.\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G4_MD_2_L02d",
+      "ccss": "4.MD.A.2",
+      "lesson": "G4_Read_and_interpret_timetables",
+      "week": "W28",
+      "prompt": "How many minutes from Park to School on Bus A?",
+      "stem": "___ minutes",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "35",
+      "accept": [
+       "35",
+       "35 minutes",
+       "35 min"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many minutes from Park to School on Bus A?\" Point to the picture. Read: \"blank minutes\""
+     },
+     {
+      "n": 5,
+      "id": "G4_MD_2_L03b",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Two_way_tables",
+      "week": "W28",
+      "prompt": "How many Grade 4 children like milk?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "13",
+      "accept": [
+       "13"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many Grade 4 children like milk?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 6,
+      "id": "G4_MD_2_L03d",
+      "ccss": "4.OA.A.3",
+      "lesson": "G4_Two_way_tables",
+      "week": "W28",
+      "prompt": "How many children like juice in all?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "45",
+      "accept": [
+       "45"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many children like juice in all?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 7,
+      "id": "G4_MD_2_L04b",
+      "ccss": "4.MD.C.7",
+      "lesson": "G4_Angles_are_additive",
+      "week": "W28",
+      "prompt": "Find the whole angle.",
+      "stem": "25° + 45° = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "70",
+      "accept": [
+       "70",
+       "70°",
+       "70 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read: \"25° plus 45° equals blank°\""
+     },
+     {
+      "n": 8,
+      "id": "G4_MD_2_L04d",
+      "ccss": "4.MD.C.7",
+      "lesson": "G4_Angles_are_additive",
+      "week": "W28",
+      "prompt": "Find the missing angle. The whole angle is 180°.",
+      "stem": "180° − 110° = ___ °",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "70",
+      "accept": [
+       "70",
+       "70°",
+       "70 degrees"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find the missing angle. The whole angle is 180°.\" Point to the picture. Read: \"180° minus 110° equals blank°\""
+     }
+    ]
+   }
+  }
+ }
+}

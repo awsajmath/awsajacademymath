@@ -1,0 +1,836 @@
+{
+ "unit": "G3.MD.5",
+ "name": "Statistics",
+ "grade": "G3",
+ "built": "2026-11-28",
+ "about": "Lesson test items (pre and post, one version per pacing). Blank items and answer keys only. Built by lessons/_kit/render_unit_test.py; answers are checked with lessons/_kit/tests/normalize.py rules.",
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "test_week": "W27",
+   "lessons": [
+    "G3_Interpret_charts"
+   ],
+   "pre": {
+    "paper": "essential-pre.pdf",
+    "key": "essential-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_5_L01a",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "How many children chose blue?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many children chose blue?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_5_L01c",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "Find how many take the bus. Each ● is 2 children.",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many take the bus. Each ● is 2 children.\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_5_L01e",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "Which color did the most children choose?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "blue",
+      "accept": [
+       "blue"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Which color did the most children choose?\" Point to the picture."
+     }
+    ]
+   },
+   "post": {
+    "paper": "essential-post.pdf",
+    "key": "essential-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_5_L01b",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "How many children chose green?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many children chose green?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_5_L01d",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "Find how many go by car. Each ● is 2 children.",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many go by car. Each ● is 2 children.\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_5_L01f",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "Which color did the fewest children choose?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "blue",
+      "accept": [
+       "blue"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Which color did the fewest children choose?\" Point to the picture."
+     }
+    ]
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "test_week": "W27",
+   "lessons": [
+    "G3_Interpret_charts",
+    "G3_Comparison_sum_and_difference"
+   ],
+   "pre": {
+    "paper": "priority-pre.pdf",
+    "key": "priority-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_5_L01a",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "How many children chose blue?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many children chose blue?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_5_L01c",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "Find how many take the bus. Each ● is 2 children.",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many take the bus. Each ● is 2 children.\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_5_L01e",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "Which color did the most children choose?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "blue",
+      "accept": [
+       "blue"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Which color did the most children choose?\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_5_L02a",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "week": "W27",
+      "prompt": "How many more chose blue than red?",
+      "stem": "___ more children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many more chose blue than red?\" Point to the picture. Read: \"blank more children\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_5_L02c",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "week": "W27",
+      "prompt": "How many chose red and green in all?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "8",
+      "accept": [
+       "8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many chose red and green in all?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_5_L02e",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "week": "W27",
+      "prompt": "How many children are there in all?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "26",
+      "accept": [
+       "26"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many children are there in all?\" Point to the picture. Read: \"blank children\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "priority-post.pdf",
+    "key": "priority-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_5_L01b",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "How many children chose green?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many children chose green?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_5_L01d",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "Find how many go by car. Each ● is 2 children.",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many go by car. Each ● is 2 children.\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_5_L01f",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "Which color did the fewest children choose?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "blue",
+      "accept": [
+       "blue"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Which color did the fewest children choose?\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_5_L02b",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "week": "W27",
+      "prompt": "How many more chose green than pink?",
+      "stem": "___ more children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many more chose green than pink?\" Point to the picture. Read: \"blank more children\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_5_L02d",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "week": "W27",
+      "prompt": "How many chose red and blue in all?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many chose red and blue in all?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_5_L02f",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "week": "W27",
+      "prompt": "How many children are there in all?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many children are there in all?\" Point to the picture. Read: \"blank children\""
+     }
+    ]
+   }
+  },
+  "standard": {
+   "name": "Standard pacing",
+   "test_week": "W27",
+   "lessons": [
+    "G3_Interpret_charts",
+    "G3_Comparison_sum_and_difference"
+   ],
+   "pre": {
+    "paper": "standard-pre.pdf",
+    "key": "standard-pre-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_5_L01a",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "How many children chose blue?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many children chose blue?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_5_L01c",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "Find how many take the bus. Each ● is 2 children.",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "10",
+      "accept": [
+       "10"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many take the bus. Each ● is 2 children.\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_5_L01e",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "Which color did the most children choose?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "blue",
+      "accept": [
+       "blue"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Which color did the most children choose?\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_5_L02a",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "week": "W27",
+      "prompt": "How many more chose blue than red?",
+      "stem": "___ more children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "4",
+      "accept": [
+       "4"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many more chose blue than red?\" Point to the picture. Read: \"blank more children\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_5_L02c",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "week": "W27",
+      "prompt": "How many chose red and green in all?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "8",
+      "accept": [
+       "8"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many chose red and green in all?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_5_L02e",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "week": "W27",
+      "prompt": "How many children are there in all?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "26",
+      "accept": [
+       "26"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many children are there in all?\" Point to the picture. Read: \"blank children\""
+     }
+    ]
+   },
+   "post": {
+    "paper": "standard-post.pdf",
+    "key": "standard-post-key.pdf",
+    "items": [
+     {
+      "n": 1,
+      "id": "G3_MD_5_L01b",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "How many children chose green?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many children chose green?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 2,
+      "id": "G3_MD_5_L01d",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "Find how many go by car. Each ● is 2 children.",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Find how many go by car. Each ● is 2 children.\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 3,
+      "id": "G3_MD_5_L01f",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Interpret_charts",
+      "week": "W27",
+      "prompt": "Which color did the fewest children choose?",
+      "stem": "___",
+      "choices": [],
+      "picture": true,
+      "kind": "text",
+      "answer": "blue",
+      "accept": [
+       "blue"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"Which color did the fewest children choose?\" Point to the picture."
+     },
+     {
+      "n": 4,
+      "id": "G3_MD_5_L02b",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "week": "W27",
+      "prompt": "How many more chose green than pink?",
+      "stem": "___ more children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "6",
+      "accept": [
+       "6"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many more chose green than pink?\" Point to the picture. Read: \"blank more children\""
+     },
+     {
+      "n": 5,
+      "id": "G3_MD_5_L02d",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "week": "W27",
+      "prompt": "How many chose red and blue in all?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "12",
+      "accept": [
+       "12"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many chose red and blue in all?\" Point to the picture. Read: \"blank children\""
+     },
+     {
+      "n": 6,
+      "id": "G3_MD_5_L02f",
+      "ccss": "3.MD.B.3",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "week": "W27",
+      "prompt": "How many children are there in all?",
+      "stem": "___ children",
+      "choices": [],
+      "picture": true,
+      "kind": "number",
+      "answer": "30",
+      "accept": [
+       "30"
+      ],
+      "normalize": [
+       "strip",
+       "lowercase",
+       "remove_commas",
+       "number",
+       "collapse_spaces"
+      ],
+      "parts": [],
+      "points": 1,
+      "read_aloud": "Say: \"How many children are there in all?\" Point to the picture. Read: \"blank children\""
+     }
+    ]
+   }
+  }
+ }
+}
