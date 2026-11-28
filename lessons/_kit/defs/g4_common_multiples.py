@@ -431,3 +431,6 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+# Off-grade audit (Tim, 28 Nov: GCF/LCM and percent are Grade 6; "all off grade level material must be moved into enrichment and cannot be tested")
+L["enrichment"] = "Beyond the Grade 4 CCSS: Common multiples and the least common multiple are Grade 6 (6.NS.B.4); multiples (4.OA.B.4) are taught in Multiples."
