@@ -16,15 +16,18 @@
   const NOTES = L.notes || [];
   const LESSON_TOOLS = L.tools || ['hundred'];
   const $ = id => document.getElementById(id);
-  /* ---------- New layout A+ ("Calm stage with tabs", lessons/_kit/handoff/team/APLUS.md): off unless chosen in ⚙ Settings
+  /* ---------- New layout A+ ("Calm stage with tabs", lessons/_kit/handoff/team/APLUS.md): ON by default; off when chosen in ⚙ Settings
      (remembered on this device) or asked for with ?layout=aplus (?layout=classic turns it off again). aplus.js + aplus.css
      are loaded at the end; until they are ready the old bars stay hidden, so the page does not flash. */
   const APLUS = (() => {
     try {
       const q = (location.search.match(/[?&]layout=(\w+)/) || [])[1];
       if (q) localStorage.setItem('awsajPlayer:layout', q === 'aplus' ? 'aplus' : 'classic');
-      return localStorage.getItem('awsajPlayer:layout') === 'aplus';
-    } catch (e) { return /[?&]layout=aplus\b/.test(location.search); }
+      const v = localStorage.getItem('awsajPlayer:layout');
+      // A+ is the default (Tim, 28 Nov); ⚙ Settings or ?layout=classic keeps the old layout. Automated test browsers
+      // (navigator.webdriver) stay classic unless a test asks for A+, so the classic suites keep testing what they test.
+      return v ? v === 'aplus' : !navigator.webdriver;
+    } catch (e) { return !/[?&]layout=classic\b/.test(location.search) && !navigator.webdriver; }
   })();
   if (APLUS && PLAYER_DIR) {
     document.documentElement.classList.add('aplus', 'aplus-boot');
