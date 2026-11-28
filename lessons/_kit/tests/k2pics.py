@@ -221,7 +221,7 @@ def pictogram(rows, sym=RED, r=13, gap=32, lw=110, fs=22):
 def bar_chart(rows, top=10, step=2, ch=26, bw=46, gap=26, fs=20):
     """a block chart / bar chart: rows = [(label, value)], y-axis 0..top."""
     lw = 34
-    H = top * ch / step * 1.0 if False else top * 18
+    H = 190
     u = H / top
     b = ''
     x0, y0 = lw + 6, H + 8
@@ -462,3 +462,51 @@ def clock4(h, m, r=80):
     b += f'<line x1="{c}" y1="{c}" x2="{c + math.sin(ma) * r * .8:.1f}" y2="{c - math.cos(ma) * r * .8:.1f}" stroke="{RED}" stroke-width="4.5" stroke-linecap="round"/>'
     b += f'<circle cx="{c}" cy="{c}" r="5" fill="{INK}"/>'
     return _svg(2 * c, 2 * c, b)
+
+
+def ruler(n, minor=False, unit=44, label_to=None, col=RED, word=None):
+    """a strip n units long (n may be a decimal: 4.6 = 4 cm 6 mm) lying on a ruler numbered 0..label_to;
+    minor=True adds 10 small ticks per unit (millimeters)."""
+    m = label_to if label_to is not None else min(10, int(n) + 2)
+    h = 20
+    b = f'<rect x="20" y="4" width="{n * unit:.1f}" height="{h}" rx="5" fill="{col}" stroke="{INK}" stroke-width="2"/>'
+    y = h + 10
+    b += f'<rect x="10" y="{y}" width="{m * unit + 20}" height="50" fill="#fdf6d8" stroke="{INK}" stroke-width="2"/>'
+    for i in range(m + 1):
+        x = 20 + i * unit
+        b += f'<line x1="{x}" y1="{y}" x2="{x}" y2="{y + 18}" stroke="{INK}" stroke-width="2.2"/>' + _txt(x, y + 40, i, fs=19, bold=False)
+        if minor and i < m:
+            for k in range(1, 10):
+                xx = x + k * unit / 10
+                b += f'<line x1="{xx:.1f}" y1="{y}" x2="{xx:.1f}" y2="{y + (12 if k == 5 else 8)}" stroke="{INK}" stroke-width="1"/>'
+    if word: b += _txt(m * unit + 8, y + 40, word, fs=15, bold=False, anchor="end")
+    return _svg(m * unit + 36, y + 54, b)
+
+
+def line_plot(values, lo, hi, unit=56, fs=20):
+    """a line plot: an X above the number line for each value."""
+    from collections import Counter
+    cnt = Counter(values)
+    top = max(cnt.values())
+    y0 = 10 + top * 26
+    b = f'<line x1="10" y1="{y0}" x2="{(hi - lo) * unit + 50}" y2="{y0}" stroke="{INK}" stroke-width="2.5"/>'
+    for v in range(lo, hi + 1):
+        x = 30 + (v - lo) * unit
+        b += f'<line x1="{x}" y1="{y0 - 6}" x2="{x}" y2="{y0 + 6}" stroke="{INK}" stroke-width="2"/>' + _txt(x, y0 + 28, v, fs=fs, bold=False)
+        for k in range(cnt.get(v, 0)):
+            b += _txt(x, y0 - 8 - k * 26, "X", fs=24)
+    return _svg((hi - lo) * unit + 60, y0 + 36, b)
+
+
+def money(items, fs=20):
+    """notes and coins: items = [('QR', 5), ('dh', 50), ...]; notes are green rectangles, coins grey circles."""
+    b, x = '', 4
+    for kind, v in items:
+        if kind == 'QR':
+            b += (f'<rect x="{x}" y="4" width="96" height="50" rx="5" fill="#cfe8c8" stroke="{INK}" stroke-width="2"/>'
+                  f'<rect x="{x + 6}" y="10" width="84" height="38" rx="3" fill="none" stroke="#5c8a52" stroke-width="1.2"/>' + _txt(x + 48, 37, f"QR {v}", fs=fs))
+            x += 106
+        else:
+            b += f'<circle cx="{x + 27}" cy="29" r="26" fill="#e6e2d6" stroke="{INK}" stroke-width="2"/>' + _txt(x + 27, 30, v, fs=fs) + _txt(x + 27, 46, "dh", fs=13, bold=False)
+            x += 62
+    return _svg(x, 58, b)
