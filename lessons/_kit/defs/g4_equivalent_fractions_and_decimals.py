@@ -300,3 +300,84 @@ done(L, ["multiply facts", "division facts", "perimeter", "equivalent fractions"
           tier2="Build each fact on a hundred square before writing it. Give a multiplication chart.",
           watch="Students who read the numerator or denominator as the decimal. Response: “Make it over 100 first.”"))
 WARM(L)
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "array", "rows": 8, "cols": 4, "showTotal": True}, {"k": "areamodel", "a": 8, "b": 4, "split": "place"}, {"k": "multchart", "col": 4}],
+        [{"k": "multchart", "col": 7}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}, {"k": "equalgroups", "groups": 7, "each": 8, "total": 56}],
+        [{"k": "grid", "cols": 9, "rows": 4}, {"k": "array", "rows": 4, "cols": 9, "showTotal": True}, {"k": "areatiles", "cols": 9, "rows": 4}],
+        [{"k": "fractionbar", "den": 8, "shaded": 4}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "4/8"}]}, {"k": "fractionstrips", "dens": [1, 2, 8], "shade": {"8": 4}}],
+    ],
+    "prereq": [
+        [{"k": "decimalgrid", "shaded": 25}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.25"]}, {"k": "zoomline", "n": "0.25", "from": 0, "to": 1, "levels": 2}],
+        [{"k": "decimalgrid", "shaded": 50}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.5"]}, {"k": "fractionbar", "den": 2, "shaded": 1}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.25, "den": 4}, {"k": "fractionstrips", "dens": [1, 4]}],
+    ],
+    "ido": [
+        [{"k": "decimalgrid", "shaded": 50}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.5"]}, {"k": "fractionbar", "den": 2, "shaded": 1}],
+        [{"k": "decimalgrid", "shaded": 25}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.25"]}, {"k": "fractionbar", "den": 4, "shaded": 1}],
+        [{"k": "decimalgrid", "shaded": 60}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.6"]}, {"k": "fractionbar", "den": 5, "shaded": 3}],
+    ],
+    "wedo": [
+        [{"k": "decimalgrid", "shaded": 75}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.75"]}, {"k": "fractionbar", "den": 4, "shaded": 3}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.2, "decimals": 1}, {"k": "fractionbar", "den": 5, "shaded": 1}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 1}}],
+        [{"k": "decimalgrid", "shaded": 15}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "all", "jumps": [[0, "0.15", "+0.15"], ["0.15", "0.3", "+0.15"]]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.3"}],
+        [{"k": "decimalgrid", "shaded": 50}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.5"]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.5"}],
+    ],
+    "youdo": [
+        [{"k": "fractionbar", "den": 5, "shaded": 2}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "2/5"}]}, {"k": "fractionstrips", "dens": [1, 5, 10], "shade": {"5": 2}}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.25, "decimals": 2}, {"k": "fractionstrips", "dens": [1, 4]}],
+        [{"k": "decimalgrid", "shaded": 80}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.8"]}, {"k": "fractionbar", "den": 5, "shaded": 4}],
+        [{"k": "decimalgrid", "shaded": 45}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.45"]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.45"}],
+        [{"k": "decimalgrid", "shaded": 75}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.75"]}, {"k": "fractionbar", "den": 4, "shaded": 3}],
+        [{"k": "fractionbar", "den": 10, "shaded": 5}, {"k": "numberline", "from": 0, "to": 1, "den": 10, "labels": "ends", "marks": [{"at": "5/10"}]}, {"k": "fractionstrips", "dens": [1, 2, 10], "shade": {"10": 5}}],
+        [{"k": "decimalgrid", "shaded": 20}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.2"]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.2"}],
+        [{"k": "decimalgrid", "shaded": 25}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.25"]}, {"k": "fractionbar", "den": 4, "shaded": 1}],
+    ],
+    "exit": [
+        [{"k": "decimalgrid", "shaded": 25}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.25"]}, {"k": "pvchart", "cols": ["O", "t", "h"], "digits": "0.25"}],
+        [{"k": "numberline", "from": 0, "to": 1, "step": 0.2, "decimals": 1}, {"k": "fractionbar", "den": 5, "shaded": 1}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 1}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "equalgroups", "groups": 8, "each": 4, "total": 32}, {"k": "array", "rows": 8, "cols": 4}),
+        ([{"k": "sharemat", "total": 56, "groups": 7, "mode": "share", "answer": 8}, {"k": "equalgroups", "groups": 7, "each": 8, "total": 56}], {"k": "barmodel", "mode": "share", "total": 56, "groups": 7, "each": "?", "answer": 8}),
+        ({"k": "grid", "cols": 9, "rows": 4}, {"k": "grid", "cols": 9, "rows": 4}),
+        ({"k": "fractionbar", "den": 8, "shaded": 4}, {"k": "fractionbar", "den": 8, "shaded": 4}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": "0.25", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "shaded": 25}),
+        ({"k": "decimalgrid", "shaded": 50}, {"k": "decimalgrid", "shaded": 50}),
+        ([{"k": "fractionstrips", "dens": [1, 4]}, {"k": "numberline", "from": 0, "to": 1, "step": 0.25, "den": 4}], {"k": "numberline", "from": 0, "to": 1, "step": 0.25, "den": 4}),
+    ],
+    "ido": [
+        ([{"k": "paperfold", "shape": "strip", "parts": 2, "shade": 1}, {"k": "fractionbar", "den": 2, "shaded": 1}], {"k": "decimalgrid", "shaded": 50}),
+        ({"k": "decimalgrid", "shaded": 25}, {"k": "decimalgrid", "shaded": 25}),
+        ({"k": "decimalgrid", "shaded": 60}, {"k": "decimalgrid", "shaded": 60}),
+    ],
+    "wedo": [
+        ({"k": "decimalgrid", "shaded": 75}, {"k": "decimalgrid", "shaded": 75}),
+        ([{"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 1}}, {"k": "fractionbar", "den": 5, "shaded": 1}], {"k": "numberline", "from": 0, "to": 1, "step": 0.2, "decimals": 1}),
+        ({"k": "decimalgrid", "shaded": 15, "shaded2": 15}, {"k": "decimalgrid", "shaded": 15, "shaded2": 15}),
+        ({"k": "decimalgrid", "shaded": 50}, {"k": "decimalgrid", "shaded": 50}),
+    ],
+    "youdo": [
+        ([{"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 2}}, {"k": "fractionbar", "den": 5, "shaded": 2}], {"k": "fractionbar", "den": 5, "shaded": 2}),
+        ([{"k": "fractionstrips", "dens": [1, 4]}, {"k": "numberline", "from": 0, "to": 1, "step": 0.25, "den": 4}], {"k": "numberline", "from": 0, "to": 1, "step": 0.25, "den": 4}),
+        ({"k": "decimalgrid", "shaded": 80}, {"k": "decimalgrid", "shaded": 80}),
+        ({"k": "decimalgrid", "shaded": 45}, {"k": "decimalgrid", "shaded": 45}),
+        ({"k": "decimalgrid", "shaded": 75}, {"k": "decimalgrid", "shaded": 75}),
+        ({"k": "fractionbar", "den": 10, "shaded": 5}, {"k": "fractionbar", "den": 10, "shaded": 5}),
+        ({"k": "decimalgrid", "shaded": 20}, {"k": "decimalgrid", "shaded": 20}),
+        ({"k": "decimalgrid", "shaded": 25}, {"k": "decimalgrid", "shaded": 25}),
+    ],
+    "exit": [
+        ({"k": "decimalgrid", "shaded": 25}, {"k": "decimalgrid", "shaded": 25}),
+        ([{"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 1}}, {"k": "fractionbar", "den": 5, "shaded": 1}], {"k": "numberline", "from": 0, "to": 1, "step": 0.2, "decimals": 1}),
+    ],
+})
+# ---- end best tools ----

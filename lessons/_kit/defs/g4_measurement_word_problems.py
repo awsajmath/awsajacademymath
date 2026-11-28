@@ -324,3 +324,84 @@ L["warm4_guides"] = [
          support=_sup(["Cover a 7 by 4 rectangle with square tiles.", "Count the rows of 7: 7, 14, 21, 28."], ["Draw a 7 by 4 rectangle on grid paper. Count in 7s."],
                       "“Area is the squares inside.”", [{"k": "array", "rows": 4, "cols": 7, "showTotal": True}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [6, 7]}, {"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "column", "op": "x", "a": "6", "b": "7"}],
+        [{"k": "numberline", "from": 460, "to": 470, "step": 1, "labels": "all", "marks": [467]}, {"k": "pvchart", "digits": 467}],
+        [{"k": "column", "op": "-", "a": 500, "b": 365}, {"k": "base10", "a": 500, "b": 365, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "500"}],
+        [{"k": "array", "rows": 4, "cols": 7, "showTotal": True}, {"k": "multchart", "col": 7, "hit": [4, 7]}, {"k": "grid", "cols": 9, "rows": 6}],
+    ],
+    "prereq": [
+        [{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [1000]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "g"}}],
+        [{"k": "clock", "time": "3:00", "to": "4:00"}, {"k": "timeline", "start": "3:00", "end": "4:00", "ticks": 5}],
+        [{"k": "column", "op": "+", "a": 350, "b": 475}, {"k": "partwhole", "whole": "?", "parts": [350, 475], "answer": 825}, {"k": "numberline", "from": 470, "to": 830, "open": True, "jumps": [[475, 775, "+300"], [775, 825, "+50"]]}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [650, 650], "unit": "m", "answer": 1300}, {"k": "barbuilder", "story": "Omar walks 650 m to school. Then Omar walks 650 m home. Find the total distance.", "target": {"mode": "partwhole", "whole": "?", "parts": [650, 650], "unit": "m", "answer": 1300}}, {"k": "numberline", "from": 0, "to": 1300, "open": True, "jumps": [[0, 650, "650 m"], [650, 1300, "650 m"]]}],
+        [{"k": "clock", "time": "4:15", "to": "5:45"}, {"k": "numberline", "from": 0, "to": 90, "open": True, "jumps": [[0, 60, "1 hour"], [60, 90, "30 min"]]}, {"k": "timeline", "start": "4:15", "end": "5:45", "ticks": 5}],
+        [{"k": "coins", "bills": [1, 5, 10], "coins": [50, 25], "price": "QR 6.75"}, {"k": "barbuilder", "story": "A notebook costs QR 4.50. A pen costs QR 2.25. Find the total cost.", "target": {"mode": "partwhole", "whole": "?", "parts": [4.5, 2.25], "unit": "QR", "answer": 6.75}}, {"k": "column", "op": "+", "a": "4.50", "b": "2.25"}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 2000, "parts": [750, "?"], "unit": "g", "answer": 1250}, {"k": "barbuilder", "story": "A bag of flour has a mass of 2 kg. Sara uses 750 g. Find the mass left.", "target": {"mode": "partwhole", "whole": 2000, "parts": [750, "?"], "unit": "g", "answer": 1250}}, {"k": "numberline", "from": 750, "to": 2000, "open": True, "jumps": [[750, 1000, "250"], [1000, 2000, "1,000"]]}],
+        [{"k": "barmodel", "mode": "group", "total": 2000, "each": 250, "groups": "?", "unit": "mL", "answer": 8}, {"k": "barbuilder", "story": "A jug holds 2 L of water. Each cup holds 250 mL. Find the number of cups you can fill.", "target": {"mode": "group", "total": 2000, "each": 250, "groups": "?", "unit": "mL", "answer": 8}}, {"k": "numberline", "from": 0, "to": 2000, "step": 250, "labels": "all", "marks": [2000]}],
+        [{"k": "coins", "bills": [1, 5, 10], "coins": [50, 25], "price": "QR 3.75"}, {"k": "barbuilder", "story": "Ali has QR 10. Ali buys juice for QR 3.75. Find the change.", "target": {"mode": "partwhole", "whole": 10, "parts": [3.75, "?"], "unit": "QR", "answer": 6.25}}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3.75, "?"], "unit": "QR", "answer": 6.25}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 45, "total": "?", "unit": "minutes", "answer": 180}, {"k": "barbuilder", "story": "Football practice is 45 minutes each day. Find the total minutes in 4 days.", "target": {"mode": "equal", "groups": 4, "each": 45, "total": "?", "unit": "minutes", "answer": 180}}, {"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [25, 25], "unit": "km", "answer": 50}, {"k": "barbuilder", "story": "A bus goes 25 km to the museum. Then it goes 25 km back. Find the total distance.", "target": {"mode": "partwhole", "whole": "?", "parts": [25, 25], "unit": "km", "answer": 50}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 150, "total": "?", "unit": "g", "answer": 600}, {"k": "barbuilder", "story": "1 apple has a mass of 150 g. Find the mass of 4 apples.", "target": {"mode": "equal", "groups": 4, "each": 150, "total": "?", "unit": "g", "answer": 600}}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [600]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [400, "?"], "unit": "mL", "answer": 600}, {"k": "barbuilder", "story": "A bottle holds 1 L of water. Hana drinks 400 mL. Find the water left.", "target": {"mode": "partwhole", "whole": 1000, "parts": [400, "?"], "unit": "mL", "answer": 600}}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [1000]}],
+        [{"k": "clock", "time": "11:40", "to": "12:15"}, {"k": "numberline", "from": 0, "to": 35, "open": True, "jumps": [[0, 20, "20 min"], [20, 35, "15 min"]]}, {"k": "timeline", "start": "11:40", "end": "12:15", "ticks": 5}],
+        [{"k": "coins", "bills": [1, 5, 10], "coins": [50, 25], "price": "QR 7.50"}, {"k": "barbuilder", "story": "1 notebook costs QR 2.50. Find the cost of 3 notebooks.", "target": {"mode": "equal", "groups": 3, "each": 2.5, "total": "?", "unit": "QR", "answer": 7.5}}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 2.5, "total": "?", "unit": "QR", "answer": 7.5}],
+        [{"k": "fractionbar", "den": 4, "shaded": 6, "bars": 2}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 4, "labels": "all", "jumps": [[0, "3/4", "3/4"], ["3/4", "6/4", "3/4"]]}, {"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 4}}],
+        [{"k": "barmodel", "mode": "equal", "groups": 6, "each": "?", "total": 12, "unit": "pounds", "answer": 2}, {"k": "barbuilder", "story": "6 books weigh 12 pounds in all. Each book weighs the same. 1. Find the pounds for 1 book. 2. Find the ounces for 1 book.", "target": {"mode": "equal", "groups": 6, "each": "?", "total": 12, "unit": "pounds", "answer": 2}}, {"k": "convert", "pair": "lb-oz", "rows": [1, 2, 3]}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 6.5, "total": "?", "unit": "QR", "answer": 13.0}, {"k": "barbuilder", "story": "Omar has QR 20. Omar buys 2 books. Each book costs QR 6.50. 1. Find the total cost. 2. Find the change.", "target": {"mode": "equal", "groups": 2, "each": 6.5, "total": "?", "unit": "QR", "answer": 13.0}}],
+    ],
+    "exit": [
+        [{"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "ml"}, {"k": "barbuilder", "story": "A jug has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left.", "target": {"mode": "partwhole", "whole": 1000, "parts": [200, 200, 200, "?"], "unit": "ml", "answer": 400}}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all", "marks": [1000]}],
+        [{"k": "clock", "time": "6:55", "to": "7:15"}, {"k": "timeline", "start": "6:55", "end": "7:15", "ticks": 5}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}, {"k": "array", "rows": 6, "cols": 7, "split": 5, "showTotal": True}),
+        ({"k": "numberline", "from": 460, "to": 470, "step": 1, "labels": "all", "marks": [465, 467]}, {"k": "numberline", "from": 460, "to": 470, "step": 1, "labels": "all", "marks": [465, 467]}),
+        ([{"k": "base10", "a": 500, "b": 365, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "500"}], {"k": "numberline", "from": 360, "to": 500, "open": True, "jumps": [[365, 400, "35"], [400, 500, "100"]]}),
+        ({"k": "areatiles", "cols": 9, "rows": 6}, {"k": "grid", "cols": 9, "rows": 6}),
+    ],
+    "prereq": [
+        ({"k": "scale", "mode": "dial", "value": 1000, "max": 1000, "step": 100, "unit": "g"}, {"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}),
+        ({"k": "clock", "time": "3:00", "to": "4:00"}, {"k": "clock", "time": "3:00", "to": "4:00"}),
+        ([{"k": "base10", "a": 350, "b": 475, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "350"}], {"k": "numberline", "from": 470, "to": 830, "open": True, "jumps": [[475, 775, "+300"], [775, 825, "+50"]]}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [650, 650], "unit": "m", "answer": 1300}, {"k": "numberline", "from": 0, "to": 1300, "open": True, "jumps": [[0, 650, "650 m"], [650, 1300, "650 m"]]}),
+        ({"k": "clock", "time": "4:15", "to": "5:45"}, [{"k": "timeline", "start": "4:15", "end": "5:45", "ticks": 5}, {"k": "clock", "time": "4:15", "to": "5:45"}]),
+        ({"k": "coins", "bills": [1, 1, 1, 1, 1, 1], "coins": [50, 25], "price": "QR 6.75"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4.5, 2.25], "unit": "QR", "answer": 6.75}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 2000, "parts": [750, "?"], "unit": "g", "answer": 1250}, {"k": "barmodel", "mode": "partwhole", "whole": 2000, "parts": [750, "?"], "unit": "g", "answer": 1250}),
+        ({"k": "jug", "value": 2000, "max": 2000, "step": 250, "unit": "ml"}, {"k": "barmodel", "mode": "group", "total": 2000, "each": 250, "groups": "?", "unit": "ml", "answer": 8}),
+        ({"k": "coins", "bills": [1, 5, 10], "coins": [50, 25], "price": "QR 3.75"}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3.75, "?"], "unit": "QR", "answer": 6.25}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 45, "total": "?", "unit": "minutes", "answer": 180}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 45, "total": "?", "unit": "minutes", "answer": 180}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [25, 25], "unit": "km", "answer": 50}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [25, 25], "unit": "km", "answer": 50}),
+        ({"k": "barmodel", "mode": "equal", "groups": 4, "each": 150, "total": "?", "unit": "g", "answer": 600}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 150, "total": "?", "unit": "g", "answer": 600}),
+        ({"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "ml"}, {"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [400, "?"], "unit": "ml", "answer": 600}),
+        ({"k": "clock", "time": "11:40", "to": "12:15"}, [{"k": "timeline", "start": "11:40", "end": "12:15", "ticks": 5}, {"k": "clock", "time": "11:40", "to": "12:15"}]),
+        ({"k": "coins", "bills": [1, 5, 10], "coins": [50, 25], "price": "QR 7.50"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 2.5, "total": "?", "unit": "QR", "answer": 7.5}),
+        ([{"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 4}}, {"k": "fractionbar", "den": 4, "shaded": 6, "bars": 2}], {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 4, "labels": "all", "jumps": [[0, "3/4", "3/4"], ["3/4", "6/4", "3/4"]]}),
+        ({"k": "barmodel", "mode": "group", "total": 12, "each": 2, "groups": "?", "unit": "pounds", "answer": 6}, {"k": "barmodel", "mode": "group", "total": 12, "each": 2, "groups": "?", "unit": "pounds", "answer": 6}),
+        ({"k": "barmodel", "mode": "equal", "groups": 2, "each": 6.5, "total": "?", "unit": "QR", "answer": 13.0}, {"k": "barmodel", "mode": "equal", "groups": 2, "each": 6.5, "total": "?", "unit": "QR", "answer": 13.0}),
+    ],
+    "exit": [
+        ({"k": "jug", "value": 1000, "max": 1000, "step": 100, "unit": "ml"}, {"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [200, 200, 200, "?"], "unit": "ml", "answer": 400}),
+        ({"k": "clock", "time": "6:55", "to": "7:15"}, [{"k": "timeline", "start": "6:55", "end": "7:15", "ticks": 5}, {"k": "clock", "time": "6:55", "to": "7:15"}]),
+    ],
+})
+# ---- end best tools ----

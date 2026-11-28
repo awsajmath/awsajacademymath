@@ -406,3 +406,84 @@ L["warm4_guides"] = [
          support=_sup(["Set a clock to 9:00.", "Move the minute hand back 3 jumps of 5 minutes.", "Read 8:45."], ["Time line: 8:45 to 9:00 is 15 minutes."],
                       "“Before means we go back.”", [{"k": "clock", "time": "8:45", "to": "9:00"}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "hit": [8, 7]}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 7}],
+        [{"k": "numberline", "from": 360, "to": 370, "step": 1, "labels": "all", "marks": [362]}, {"k": "pvchart", "digits": 362}],
+        [{"k": "column", "op": "-", "a": "603", "b": "257", "mode": "steps"}, {"k": "base10", "a": 603, "b": 257, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "603"}],
+        [{"k": "clock", "time": "8:45", "to": "9:00"}, {"k": "timeline", "start": "8:45", "end": "9:00", "ticks": 5}],
+    ],
+    "prereq": [
+        [{"k": "multchart", "col": 6}, {"k": "barbuilder", "story": "24 ÷ 6 =", "target": {"mode": "group", "total": 24, "each": 6, "groups": "?", "unit": "", "answer": 4}}, {"k": "column", "op": "÷", "a": "24", "b": "6", "layout": "short"}],
+        [{"k": "multchart", "col": 5}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}, {"k": "countingstick", "step": 5}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "small", "value": 5}, {"label": "big", "value": 15}]}, {"k": "barbuilder", "story": "15 is times as many as 5.", "target": {"mode": "compare", "bars": [{"label": "small", "value": 5}, {"label": "big", "value": 15}]}}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Red", "value": 6}, {"label": "Blue", "value": 18}]}, {"k": "barbuilder", "story": "Red ribbon: 6 inches. Blue ribbon: 18 inches. How many times as long is the blue ribbon?", "target": {"mode": "compare", "bars": [{"label": "Red", "value": 6}, {"label": "Blue", "value": 18}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Leo", "value": 4}, {"label": "Ana", "value": 12}]}, {"k": "barbuilder", "story": "Ana has 12 stickers. Leo has 4. How many more? How many times as many?", "target": {"mode": "compare", "bars": [{"label": "Leo", "value": 4}, {"label": "Ana", "value": 12}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ball", "value": 9}, {"label": "Bike", "value": 72}]}, {"k": "barbuilder", "story": "A bike costs QR 72. It costs 8 times as much as a ball. How much does the ball cost?", "target": {"mode": "compare", "bars": [{"label": "Ball", "value": 9}, {"label": "Bike", "value": 72}]}}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Bush", "value": 5}, {"label": "Tree", "value": 35}]}, {"k": "barbuilder", "story": "A tree is 35 feet tall. A bush is 5 feet tall. How many times as tall is the tree?", "target": {"mode": "compare", "bars": [{"label": "Bush", "value": 5}, {"label": "Tree", "value": 35}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Max", "value": 6}, {"label": "Jo", "value": 24}]}, {"k": "barbuilder", "story": "Jo ran 24 laps. Max ran 6 laps. How many more? How many times as many?", "target": {"mode": "compare", "bars": [{"label": "Max", "value": 6}, {"label": "Jo", "value": 24}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Cat", "value": 12}, {"label": "Dog", "value": 48}]}, {"k": "barbuilder", "story": "A cat weighs 12 pounds. A dog weighs 4 times as much. What does the dog weigh?", "target": {"mode": "compare", "bars": [{"label": "Cat", "value": 12}, {"label": "Dog", "value": 48}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Book", "value": 8}, {"label": "Game", "value": 40}]}, {"k": "barbuilder", "story": "A game costs QR 40. That is 5 times as much as a book. How much is the book?", "target": {"mode": "compare", "bars": [{"label": "Book", "value": 8}, {"label": "Game", "value": 40}]}}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 4}, {"label": "B", "value": 20}]}, {"k": "barbuilder", "story": "How many times as many?", "target": {"mode": "compare", "bars": [{"label": "A", "value": 4}, {"label": "B", "value": 20}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ella", "value": 9}, {"label": "Sam", "value": 27}]}, {"k": "barbuilder", "story": "Ella has 9 apples. Sam has 27. How many times as many does Sam have?", "target": {"mode": "compare", "bars": [{"label": "Ella", "value": 9}, {"label": "Sam", "value": 27}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Al", "value": 5}, {"label": "Ty", "value": 15}]}, {"k": "barbuilder", "story": "Ty has 15 cards. Al has 5. How many more cards does Ty have?", "target": {"mode": "compare", "bars": [{"label": "Al", "value": 5}, {"label": "Ty", "value": 15}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Shirt", "value": 8}, {"label": "Jacket", "value": 56}]}, {"k": "barbuilder", "story": "A shirt costs QR 8. A jacket costs QR 56. How many times as much is the jacket? Circle.", "target": {"mode": "compare", "bars": [{"label": "Shirt", "value": 8}, {"label": "Jacket", "value": 56}]}}, {"k": "multchart", "col": 8}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Helmet", "value": 10}, {"label": "Bike", "value": 90}]}, {"k": "barbuilder", "story": "A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet?", "target": {"mode": "compare", "bars": [{"label": "Helmet", "value": 10}, {"label": "Bike", "value": 90}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Mia", "value": 6}, {"label": "Tom", "value": 42}]}, {"k": "barbuilder", "story": "Mia read 6 books. Tom read 42. How many times as many did Tom read? Use n.", "target": {"mode": "compare", "bars": [{"label": "Mia", "value": 6}, {"label": "Tom", "value": 42}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 8}, {"label": "Ben", "value": 32}]}, {"k": "barbuilder", "story": "Ben has 32 marbles. Ali has 8. Tiny says: “Ben has 24 times as many.” Is it true or false?", "target": {"mode": "compare", "bars": [{"label": "Ali", "value": 8}, {"label": "Ben", "value": 32}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Cat", "value": 6}, {"label": "Dog", "value": 48}]}, {"k": "barbuilder", "story": "A dog weighs 48 pounds. A cat weighs 6 pounds. How many more? How many times as heavy?", "target": {"mode": "compare", "bars": [{"label": "Cat", "value": 6}, {"label": "Dog", "value": 48}]}}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "group", "total": 45, "each": 9, "groups": "?", "unit": "", "answer": 5}, {"k": "barbuilder", "story": "A rope is 45 feet long. A string is 9 feet long. How many times as long is the rope?", "target": {"mode": "group", "total": 45, "each": 9, "groups": "?", "unit": "", "answer": 5}}],
+        [{"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "unit": "QR", "answer": 7}, {"k": "barbuilder", "story": "Lily has QR 28. That is 4 times as much as Sam has. How much does Sam have?", "target": {"mode": "share", "total": 28, "groups": 4, "each": "?", "unit": "QR", "answer": 7}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ([{"k": "sharemat", "total": 56, "groups": 7, "mode": "share", "answer": 8}, {"k": "barmodel", "mode": "share", "total": 56, "groups": 7, "each": "?", "unit": "", "answer": 8}], {"k": "pvchart", "digits": "56"}),
+        ({"k": "pvchart", "digits": 362}, {"k": "numberline", "from": 360, "to": 370, "step": 1, "labels": "all", "marks": [362, 365]}),
+        ([{"k": "base10", "a": 603, "b": 257, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "603"}], {"k": "numberline", "from": 250, "to": 610, "open": True, "jumps": [[257, 300, "43"], [300, 603, "303"]]}),
+        ({"k": "clock", "time": "8:45", "to": "9:00"}, [{"k": "timeline", "start": "8:45", "end": "9:00", "ticks": 5}, {"k": "clock", "time": "8:45", "to": "9:00"}]),
+    ],
+    "prereq": [
+        ([{"k": "sharemat", "total": 24, "groups": 6, "mode": "share", "answer": 4}, {"k": "barmodel", "mode": "group", "total": 24, "each": 6, "groups": "?", "unit": "", "answer": 4}], {"k": "numberline", "from": 0, "to": 24, "step": 6, "labels": "all", "jumps": [[0, 6, "6"], [6, 12, "6"], [12, 18, "6"], [18, 24, "6"]]}),
+        ({"k": "array", "rows": 6, "cols": 5, "showTotal": True}, {"k": "array", "rows": 6, "cols": 5, "showTotal": True}),
+        ({"k": "barmodel", "mode": "group", "total": 15, "each": 5, "groups": "?", "unit": "", "answer": 3}, {"k": "barmodel", "mode": "group", "total": 15, "each": 5, "groups": "?", "unit": "", "answer": 3}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "group", "total": 18, "each": 6, "groups": "?", "unit": "", "answer": 3}, {"k": "barmodel", "mode": "group", "total": 18, "each": 6, "groups": "?", "unit": "", "answer": 3}),
+        ({"k": "barmodel", "mode": "group", "total": 12, "each": 4, "groups": "?", "unit": "", "answer": 3}, {"k": "barmodel", "mode": "group", "total": 12, "each": 4, "groups": "?", "unit": "", "answer": 3}),
+        ({"k": "barmodel", "mode": "share", "total": 72, "groups": 8, "each": "?", "unit": "QR", "answer": 9}, {"k": "barmodel", "mode": "share", "total": 72, "groups": 8, "each": "?", "unit": "QR", "answer": 9}),
+    ],
+    "wedo": [
+        ({"k": "barmodel", "mode": "group", "total": 35, "each": 5, "groups": "?", "unit": "", "answer": 7}, {"k": "barmodel", "mode": "group", "total": 35, "each": 5, "groups": "?", "unit": "", "answer": 7}),
+        ({"k": "barmodel", "mode": "group", "total": 24, "each": 6, "groups": "?", "unit": "", "answer": 4}, {"k": "barmodel", "mode": "group", "total": 24, "each": 6, "groups": "?", "unit": "", "answer": 4}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Cat", "value": 12}, {"label": "Dog", "value": 48}]}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 12, "total": "?", "answer": 48}),
+        ({"k": "barmodel", "mode": "share", "total": 40, "groups": 5, "each": "?", "unit": "QR", "answer": 8}, {"k": "barmodel", "mode": "share", "total": 40, "groups": 5, "each": "?", "unit": "QR", "answer": 8}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "group", "total": 20, "each": 4, "groups": "?", "unit": "", "answer": 5}, {"k": "barmodel", "mode": "group", "total": 20, "each": 4, "groups": "?", "unit": "", "answer": 5}),
+        ({"k": "barmodel", "mode": "group", "total": 27, "each": 9, "groups": "?", "unit": "", "answer": 3}, {"k": "barmodel", "mode": "group", "total": 27, "each": 9, "groups": "?", "unit": "", "answer": 3}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Al", "value": 5}, {"label": "Ty", "value": 15}]}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Al", "value": 5}, {"label": "Ty", "value": 15}]}),
+        ({"k": "barmodel", "mode": "group", "total": 56, "each": 8, "groups": "?", "unit": "", "answer": 7}, {"k": "barmodel", "mode": "group", "total": 56, "each": 8, "groups": "?", "unit": "", "answer": 7}),
+        ({"k": "barmodel", "mode": "share", "total": 90, "groups": 9, "each": "?", "unit": "QR", "answer": 10}, {"k": "barmodel", "mode": "share", "total": 90, "groups": 9, "each": "?", "unit": "QR", "answer": 10}),
+        ({"k": "barmodel", "mode": "group", "total": 42, "each": 6, "groups": "?", "unit": "", "answer": 7}, {"k": "barmodel", "mode": "group", "total": 42, "each": 6, "groups": "?", "unit": "", "answer": 7}),
+        ({"k": "barmodel", "mode": "group", "total": 32, "each": 8, "groups": "?", "unit": "", "answer": 4}, {"k": "barmodel", "mode": "group", "total": 32, "each": 8, "groups": "?", "unit": "", "answer": 4}),
+        ({"k": "barmodel", "mode": "group", "total": 48, "each": 6, "groups": "?", "unit": "", "answer": 8}, {"k": "barmodel", "mode": "group", "total": 48, "each": 6, "groups": "?", "unit": "", "answer": 8}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "group", "total": 45, "each": 9, "groups": "?", "unit": "", "answer": 5}, {"k": "barmodel", "mode": "group", "total": 45, "each": 9, "groups": "?", "unit": "", "answer": 5}),
+        ({"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "unit": "QR", "answer": 7}, {"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "unit": "QR", "answer": 7}),
+    ],
+})
+# ---- end best tools ----

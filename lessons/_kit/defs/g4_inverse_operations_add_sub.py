@@ -353,3 +353,84 @@ L["warm4_guides"] = [
         support=_sup(["Take 18 counters.", "Try rows of 4, 5, 6 and 9.", "Rows of 6 and of 9 come out equal."], ["Draw a 3 by 6 array and a 2 by 9 array."],
                      "“A factor makes equal rows with none left.”", [{"k": "array", "rows": 3, "cols": 6, "showTotal": True}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [7, 6]}, {"k": "array", "rows": 7, "cols": 6, "showTotal": True}, {"k": "column", "op": "x", "a": "7", "b": "6"}],
+        [{"k": "grid", "cols": 8, "rows": 6}, {"k": "array", "rows": 6, "cols": 8, "showTotal": True}, {"k": "areatiles", "cols": 8, "rows": 6}],
+        [{"k": "clock", "time": "2:40", "to": "3:05"}, {"k": "timeline", "start": "2:40", "end": "3:05", "ticks": 5}],
+        [{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 6, "hit": [3, 6]}, {"k": "grid", "cols": 6, "rows": 3}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 6200, "to": 6300, "step": 10, "marks": [6212]}, {"k": "pvchart", "digits": 6212}],
+        [{"k": "column", "op": "+", "a": "5,993", "b": "4,011"}, {"k": "partwhole", "whole": "?", "parts": [5993, 4011], "answer": 10004}, {"k": "numberline", "from": 5000, "to": 7000, "step": 100, "marks": [5993]}],
+        [{"k": "partwhole", "whole": 800, "parts": [500, "?"]}, {"k": "barbuilder", "story": "Complete the part-whole model.", "target": {"mode": "partwhole", "whole": 800, "parts": [500, "?"]}}, {"k": "barmodel", "mode": "partwhole", "whole": 800, "parts": [500, "?"]}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "partwhole", "whole": 9251, "parts": [2417, 6834]}, {"k": "barbuilder", "story": "2,417 + 6,834 = 9,251. Write the other facts in the fact family.", "target": {"mode": "partwhole", "whole": 9251, "parts": [2417, 6834]}}, {"k": "column", "op": "+", "a": "2,417", "b": "6,834"}],
+        [{"k": "partwhole", "whole": 7125, "parts": [1641, 5484]}, {"k": "barbuilder", "story": "7,125 − 1,641 = 5,484. Circle the addition that is the inverse.", "target": {"mode": "partwhole", "whole": 7125, "parts": [1641, 5484]}}, {"k": "column", "op": "-", "a": "7,125", "b": "1,641"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 8050, "parts": [2777, 3188, "?"]}, {"k": "barbuilder", "story": "Find the missing part.", "target": {"mode": "partwhole", "whole": 8050, "parts": [2777, 3188, "?"]}}, {"k": "column", "op": "-", "a": "8,050", "b": "2,777"}],
+    ],
+    "wedo": [
+        [{"k": "column", "op": "-", "a": "9,895", "b": "4,410"}, {"k": "barbuilder", "story": "Check 5,485 + 4,410 = 9,895. Subtract.", "target": {"mode": "partwhole", "whole": 9895, "parts": [5485, 4410]}}, {"k": "partwhole", "whole": "?", "parts": [5485, 4410], "answer": 9895}],
+        [{"k": "partwhole", "whole": 1039, "parts": [320, 719]}, {"k": "barbuilder", "story": "Ron works out 320 + 719 = 1,039. Circle 2 subtractions that check it.", "target": {"mode": "partwhole", "whole": 1039, "parts": [320, 719]}}, {"k": "column", "op": "+", "a": "320", "b": "719"}],
+        [{"k": "column", "op": "+", "a": "2,350", "b": "1,903"}, {"k": "barbuilder", "story": "Tommy works out 2,350 + 1,903 = 3,253. Show Tommy is wrong.", "target": {"mode": "partwhole", "whole": 4253, "parts": [2350, 1903]}}, {"k": "partwhole", "whole": "?", "parts": [2350, 1903], "answer": 4253}],
+        [{"k": "partwhole", "whole": "?", "parts": [1210, 1210]}, {"k": "barbuilder", "story": "Dora says, “I subtract 1,210 from my number. I get 1,210.” What is Dora's number?", "target": {"mode": "partwhole", "whole": "?", "parts": [1210, 1210]}}, {"k": "numberline", "from": 2000, "to": 3000, "step": 100, "labels": "ends", "marks": [2420]}],
+    ],
+    "youdo": [
+        [{"k": "partwhole", "whole": 4096, "parts": [2356, 1740]}, {"k": "barbuilder", "story": "4,096 − 2,356 = 1,740. Circle the addition that checks it.", "target": {"mode": "partwhole", "whole": 4096, "parts": [2356, 1740]}}, {"k": "column", "op": "-", "a": "4,096", "b": "2,356"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 3000, "parts": [1200, 1800]}, {"k": "barbuilder", "story": "Complete the fact family.", "target": {"mode": "partwhole", "whole": 3000, "parts": [1200, 1800]}}, {"k": "partwhole", "whole": 3000, "parts": [1200, 1800]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 6000, "parts": [2500, "?"]}, {"k": "barbuilder", "story": "Find the missing part.", "target": {"mode": "partwhole", "whole": 6000, "parts": [2500, "?"]}}, {"k": "column", "op": "-", "a": "6,000", "b": "2,500"}],
+        [{"k": "column", "op": "+", "a": "763", "b": "4,072"}, {"k": "barbuilder", "story": "Work out.", "target": {"mode": "partwhole", "whole": "?", "parts": [4072, 763]}}, {"k": "base10", "a": 763, "b": 4072, "op": "+"}],
+        [{"k": "partwhole", "whole": 8711, "parts": [7658, 1053]}, {"k": "barbuilder", "story": "8,711 − 1,053 = 7,658. Write the addition that checks it.", "target": {"mode": "partwhole", "whole": 8711, "parts": [7658, 1053]}}, {"k": "column", "op": "+", "a": "7,658", "b": "1,053"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [2450, 3600]}, {"k": "barbuilder", "story": "Find the missing number.", "target": {"mode": "partwhole", "whole": "?", "parts": [2450, 3600]}}, {"k": "column", "op": "+", "a": "3,600", "b": "2,450"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 7460, "parts": ["?", 4550]}, {"k": "barbuilder", "story": "Alex says, “I add 4,550 to my number. I get 7,460.” What is Alex's number?", "target": {"mode": "partwhole", "whole": 7460, "parts": ["?", 4550]}}, {"k": "column", "op": "-", "a": "7,460", "b": "4,550"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 9000, "parts": [1250, "?", 4600]}, {"k": "barbuilder", "story": "Find the missing part.", "target": {"mode": "partwhole", "whole": 9000, "parts": [1250, "?", 4600]}}, {"k": "column", "op": "-", "a": "9,000", "b": "5,850"}],
+    ],
+    "exit": [
+        [{"k": "partwhole", "whole": 3864, "parts": [1346, 2518]}, {"k": "barbuilder", "story": "1,346 + 2,518 = 3,864. Write a subtraction that checks it.", "target": {"mode": "partwhole", "whole": 3864, "parts": [1346, 2518]}}, {"k": "column", "op": "-", "a": "3,864", "b": "2,518"}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 15000, "parts": [4265, "?"]}, {"k": "barbuilder", "story": "Find the missing part.", "target": {"mode": "partwhole", "whole": 15000, "parts": [4265, "?"]}}, {"k": "column", "op": "-", "a": "15,000", "b": "4,265"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}, {"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}),
+        ({"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 20}, {"k": "grid", "cols": 8, "rows": 6}),
+        ({"k": "clock", "time": "2:40", "to": "3:05"}, [{"k": "timeline", "start": "2:40", "end": "3:05", "ticks": 5}, {"k": "clock", "time": "2:40", "to": "3:05"}]),
+        ({"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": 6212}, {"k": "numberline", "from": 6200, "to": 6300, "step": 10, "marks": [6212, 6250]}),
+        ({"k": "numberline", "from": 5000, "to": 7000, "step": 1000, "marks": [5993]}, {"k": "numberline", "from": 5000, "to": 7000, "step": 1000, "marks": [5993]}),
+        ({"k": "partwhole", "whole": 800, "parts": [500, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 800, "parts": [500, "?"]}),
+    ],
+    "ido": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 9251, "parts": [2417, 6834]}, {"k": "barmodel", "mode": "partwhole", "whole": 9251, "parts": [2417, 6834]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 7125, "parts": [1641, 5484]}, {"k": "barmodel", "mode": "partwhole", "whole": 7125, "parts": [1641, 5484]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 8050, "parts": [2777, 3188, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 8050, "parts": [2777, 3188, "?"]}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "9,895"}, {"k": "barmodel", "mode": "partwhole", "whole": 9895, "parts": [5485, 4410]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 1039, "parts": [320, 719]}, {"k": "barmodel", "mode": "partwhole", "whole": 1039, "parts": [320, 719]}),
+        ({"k": "pvchart", "digits": "2,350"}, {"k": "barmodel", "mode": "partwhole", "whole": 4253, "parts": [2350, 1903]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "2,420"}, {"k": "barmodel", "mode": "partwhole", "whole": 2420, "parts": [1210, 1210]}),
+    ],
+    "youdo": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 4096, "parts": [2356, 1740]}, {"k": "barmodel", "mode": "partwhole", "whole": 4096, "parts": [2356, 1740]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 3000, "parts": [1200, 1800]}, {"k": "barmodel", "mode": "partwhole", "whole": 3000, "parts": [1200, 1800]}),
+        ({"k": "pvchart", "digits": "6,000"}, {"k": "numberline", "from": 2500, "to": 6000, "step": 500, "jumps": [[2500, 3000, "500"], [3000, 6000, "3,000"]]}),
+        ({"k": "pvchart", "digits": "763"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4072, 763]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 8711, "parts": [7658, 1053]}, {"k": "barmodel", "mode": "partwhole", "whole": 8711, "parts": [7658, 1053]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "6,050"}, {"k": "barmodel", "mode": "partwhole", "whole": 6050, "parts": [2450, 3600]}),
+        ({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "7,460"}, {"k": "barmodel", "mode": "partwhole", "whole": 7460, "parts": [2910, 4550]}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 9000, "parts": [1250, "?", 4600]}, {"k": "barmodel", "mode": "partwhole", "whole": 9000, "parts": [1250, "?", 4600]}),
+    ],
+    "exit": [
+        ({"k": "barmodel", "mode": "partwhole", "whole": 3864, "parts": [1346, 2518]}, {"k": "barmodel", "mode": "partwhole", "whole": 3864, "parts": [1346, 2518]}),
+        ({"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": "15,000"}, {"k": "barmodel", "mode": "partwhole", "whole": 15000, "parts": [4265, 10735]}),
+    ],
+})
+# ---- end best tools ----

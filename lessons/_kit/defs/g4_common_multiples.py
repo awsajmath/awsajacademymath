@@ -350,3 +350,84 @@ L["warm4_guides"] = [
                      "“Every corner of a rectangle is a right angle.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "row": 7}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}],
+        [{"k": "numberline", "from": 630, "to": 640, "step": 1, "labels": "all", "marks": [638]}, {"k": "pvchart", "digits": 638}],
+        [{"k": "column", "op": "+", "a": 347, "b": 586}, {"k": "base10", "a": 347, "b": 586, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 347}],
+        [{"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}, {"k": "geoboard", "size": 5}],
+    ],
+    "prereq": [
+        [{"k": "numberline", "from": 0, "to": 45, "step": 9, "labels": "all", "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"]]}, {"k": "multchart", "col": 9}, {"k": "hundred", "end": 100, "shade": [0, 9, 18, 27, 36, 45], "window": [1, 50]}],
+        [{"k": "hundred", "multiples": 6, "window": [1, 40]}, {"k": "multchart", "col": 6}, {"k": "countingstick", "step": 6}],
+        [{"k": "numberline", "from": 0, "to": 20, "step": 4, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]]}, {"k": "multchart", "col": 4}, {"k": "hundred", "end": 100, "shade": [0, 4, 8, 12, 16, 20], "window": [1, 20]}],
+    ],
+    "ido": [
+        [{"k": "hundred", "multiples": 4, "window": [1, 100]}, {"k": "multchart", "col": 4}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}],
+        [{"k": "hundred", "multiples": 3, "window": [1, 30]}, {"k": "multchart", "col": 3}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]]}],
+        [{"k": "hundred", "multiples": 12, "window": [1, 48]}, {"k": "multchart", "col": 12}, {"k": "numberline", "from": 0, "to": 48, "step": 8, "labels": "all", "jumps": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"], [24, 32, "+8"], [32, 40, "+8"], [40, 48, "+8"]]}],
+    ],
+    "wedo": [
+        [{"k": "hundred", "multiples": 3, "window": [1, 42]}, {"k": "multchart", "col": 3}, {"k": "numberline", "from": 0, "to": 42, "step": 7, "labels": "all", "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"], [35, 42, "+7"]]}],
+        [{"k": "hundred", "multiples": 9, "window": [1, 50]}, {"k": "multchart", "col": 2}, {"k": "countingstick", "step": 9}],
+        [{"k": "hundred", "multiples": 10, "window": [1, 60]}, {"k": "multchart", "col": 10}, {"k": "array", "rows": 10, "cols": 6, "showTotal": True}],
+        [{"k": "clock", "time": "8:00", "to": "8:30"}, {"k": "hundred", "end": 100, "shade": [0, 15, 30, 45, 60], "window": [1, 60]}, {"k": "numberline", "from": 0, "to": 60, "step": 15, "labels": "all", "jumps": [[0, 15, "+15"], [15, 30, "+15"], [30, 45, "+15"], [45, 60, "+15"]]}],
+    ],
+    "youdo": [
+        [{"k": "hundred", "multiples": 5, "window": [1, 30]}, {"k": "multchart", "col": 5}, {"k": "numberline", "from": 0, "to": 30, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}],
+        [{"k": "hundred", "multiples": 3, "window": [1, 30]}, {"k": "multchart", "col": 3}, {"k": "numberline", "from": 0, "to": 30, "step": 9, "labels": "all", "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"]]}],
+        [{"k": "multchart", "col": 4, "row": 9}, {"k": "hundred", "multiples": 4, "window": [1, 40]}, {"k": "countingstick", "step": 4}],
+        [{"k": "hundred", "multiples": 7, "window": [1, 42]}, {"k": "multchart", "col": 7}, {"k": "numberline", "from": 0, "to": 42, "step": 2, "labels": "all", "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"], [20, 22, "+2"], [22, 24, "+2"], [24, 26, "+2"], [26, 28, "+2"], [28, 30, "+2"], [30, 32, "+2"], [32, 34, "+2"], [34, 36, "+2"], [36, 38, "+2"], [38, 40, "+2"], [40, 42, "+2"]]}],
+        [{"k": "hundred", "multiples": 6, "window": [1, 60]}, {"k": "multchart", "col": 6}, {"k": "numberline", "from": 0, "to": 60, "step": 9, "labels": "all", "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"], [45, 54, "+9"], [54, 63, "+9"]]}],
+        [{"k": "hundred", "multiples": 12, "window": [1, 36]}, {"k": "multchart", "col": 12}, {"k": "numberline", "from": 0, "to": 36, "step": 9, "labels": "all", "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"]]}],
+        [{"k": "calendar", "month": "March", "highlight": [1, 31]}, {"k": "hundred", "end": 100, "shade": [0, 10, 20, 30], "window": [1, 30]}, {"k": "numberline", "from": 0, "to": 30, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}],
+        [{"k": "hundred", "multiples": 9, "window": [1, 100]}, {"k": "multchart", "col": 9}, {"k": "countingstick", "step": 9}],
+    ],
+    "exit": [
+        [{"k": "hundred", "multiples": 6, "window": [1, 18]}, {"k": "multchart", "col": 6}, {"k": "numberline", "from": 0, "to": 18, "step": 3, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"]]}],
+        [{"k": "hundred", "multiples": 10, "window": [1, 80]}, {"k": "multchart", "col": 10}, {"k": "numberline", "from": 0, "to": 80, "step": 8, "labels": "all", "jumps": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"], [24, 32, "+8"], [32, 40, "+8"], [40, 48, "+8"], [48, 56, "+8"], [56, 64, "+8"], [64, 72, "+8"], [72, 80, "+8"]]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 9, "showTotal": True}, {"k": "array", "rows": 7, "cols": 9, "showTotal": True}),
+        ({"k": "pvchart", "digits": 638}, {"k": "numberline", "from": 630, "to": 640, "step": 1, "labels": "all", "marks": [635, 638]}),
+        ([{"k": "base10", "a": 347, "b": 586, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 347}], {"k": "numberline", "from": 300, "to": 950, "step": 50, "open": True, "jumps": [[347, 847, "+500"], [847, 927, "+80"], [927, 933, "+6"]]}),
+        ({"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}, [{"k": "symmetry", "shape": "rectangle", "line": "vertical"}, {"k": "shapes2d", "shape": "rectangle", "show": ["angles"]}]),
+    ],
+    "prereq": [
+        ({"k": "numberline", "from": 0, "to": 45, "step": 9, "labels": "all", "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"]]}, {"k": "numberline", "from": 0, "to": 45, "step": 9, "labels": "all", "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"], [36, 45, "+9"]]}),
+        ({"k": "hundred", "multiples": 6, "window": [1, 40]}, {"k": "hundred", "multiples": 6, "window": [1, 40]}),
+        ({"k": "numberline", "from": 0, "to": 20, "step": 4, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]]}, {"k": "numberline", "from": 0, "to": 20, "step": 4, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]]}),
+    ],
+    "ido": [
+        ({"k": "hundred", "multiples": 4, "window": [1, 100]}, {"k": "hundred", "multiples": 4, "window": [1, 100]}),
+        ({"k": "hundred", "multiples": 3, "window": [1, 30]}, {"k": "hundred", "multiples": 3, "window": [1, 30]}),
+        ({"k": "hundred", "multiples": 12, "window": [1, 48]}, {"k": "hundred", "multiples": 12, "window": [1, 48]}),
+    ],
+    "wedo": [
+        ({"k": "hundred", "multiples": 3, "window": [1, 42]}, {"k": "hundred", "multiples": 3, "window": [1, 42]}),
+        ({"k": "hundred", "multiples": 9, "window": [1, 50]}, {"k": "hundred", "multiples": 9, "window": [1, 50]}),
+        ({"k": "array", "rows": 10, "cols": 6, "showTotal": True}, {"k": "hundred", "multiples": 10, "window": [1, 60]}),
+        ({"k": "clock", "time": "8:00", "to": "8:30"}, [{"k": "timeline", "start": "8:00", "end": "8:30", "ticks": 5}, {"k": "clock", "time": "8:00", "to": "8:30"}]),
+    ],
+    "youdo": [
+        ({"k": "hundred", "multiples": 5, "window": [1, 30]}, {"k": "hundred", "multiples": 5, "window": [1, 30]}),
+        ({"k": "hundred", "multiples": 3, "window": [1, 30]}, {"k": "hundred", "multiples": 3, "window": [1, 30]}),
+        ({"k": "multchart", "col": 4, "row": 9}, {"k": "hundred", "multiples": 4, "window": [1, 40]}),
+        ({"k": "hundred", "multiples": 7, "window": [1, 42]}, {"k": "hundred", "multiples": 7, "window": [1, 42]}),
+        ({"k": "hundred", "multiples": 6, "window": [1, 60]}, {"k": "hundred", "multiples": 6, "window": [1, 60]}),
+        ({"k": "hundred", "multiples": 12, "window": [1, 36]}, {"k": "hundred", "multiples": 12, "window": [1, 36]}),
+        ({"k": "calendar", "month": "March", "highlight": [1, 31]}, {"k": "numberline", "from": 0, "to": 30, "step": 10, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}),
+        ({"k": "hundred", "multiples": 9, "window": [1, 100]}, {"k": "hundred", "multiples": 9, "window": [1, 100]}),
+    ],
+    "exit": [
+        ({"k": "hundred", "multiples": 6, "window": [1, 18]}, {"k": "hundred", "multiples": 6, "window": [1, 18]}),
+        ({"k": "hundred", "multiples": 10, "window": [1, 80]}, {"k": "hundred", "multiples": 10, "window": [1, 80]}),
+    ],
+})
+# ---- end best tools ----

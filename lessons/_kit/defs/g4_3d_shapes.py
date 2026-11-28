@@ -302,3 +302,84 @@ L["warm4_guides"] = [
                                               {"k": "numberline", "from": 450, "to": 700, "step": 50, "open": True, "jumps": [[456, 656, "+200"], [656, 686, "+30"], [686, 694, "+8"]]}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [7, 8], "col": 8}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 8}],
+        [{"k": "angle", "deg": 130, "hideDeg": False}, {"k": "protractor", "deg": 130}],
+        [{"k": "fractionlines", "dens": [3, 5], "marks": ["1/3", "1/5"]}, {"k": "fractionstrips", "dens": [1, 3, 5], "line": "1/3"}, {"k": "fractionbar", "den": 3, "shaded": 1}],
+        [{"k": "column", "op": "+", "a": 456, "b": 238}, {"k": "base10", "a": 456, "b": 238, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "456"}],
+    ],
+    "prereq": [
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "overlay": True}],
+        [{"k": "shapes2d", "shapes": ["pentagon"]}, {"k": "geoboard", "size": 5}],
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "overlay": True}],
+    ],
+    "ido": [
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["triangular prism"]}, {"k": "nets", "shape": "triangular prism"}, {"k": "shapehunt", "mode": "3d", "shapes": ["triangular prism"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["cone", "cylinder", "square pyramid", "sphere"]}, {"k": "nets", "shape": "square pyramid"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cone", "cylinder", "square pyramid"], "overlay": True}],
+    ],
+    "wedo": [
+        [{"k": "shapes3d", "shapes": ["square pyramid"]}, {"k": "nets", "shape": "square pyramid"}, {"k": "shapehunt", "mode": "3d", "shapes": ["square pyramid"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["cuboid"]}, {"k": "nets", "shape": "cuboid"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["sphere"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["cone", "cylinder", "sphere"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["cone", "cylinder", "sphere"], "overlay": True}],
+    ],
+    "youdo": [
+        [{"k": "shapes3d", "shapes": ["cuboid"]}, {"k": "nets", "shape": "cuboid"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["triangular pyramid"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["triangular pyramid"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["cube"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["cube", "triangular prism"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "triangular prism"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["sphere"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["cube", "square pyramid", "triangular prism", "triangular pyramid"]}, {"k": "nets", "shape": "cube"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cube", "square pyramid", "triangular prism"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["triangular prism"]}, {"k": "nets", "shape": "triangular prism"}, {"k": "shapehunt", "mode": "3d", "shapes": ["triangular prism"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["triangular prism"]}, {"k": "nets", "shape": "triangular prism"}, {"k": "shapehunt", "mode": "3d", "shapes": ["triangular prism"], "overlay": True}],
+    ],
+    "exit": [
+        [{"k": "shapes3d", "shapes": ["cuboid"], "show": ["faces", "edges", "vertices"]}, {"k": "nets", "shape": "cuboid"}, {"k": "shapehunt", "mode": "3d", "shapes": ["cuboid"], "overlay": True}],
+        [{"k": "shapes3d", "shapes": ["sphere"], "show": ["faces", "edges", "vertices"]}, {"k": "shapehunt", "mode": "3d", "shapes": ["sphere"], "overlay": True}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}, {"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}),
+        ({"k": "angle", "deg": 130}, {"k": "angle", "deg": 130}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 3, "shade": 1}, {"k": "fractionbar", "den": 3, "shaded": 1}], {"k": "fractionbar", "den": 3, "shaded": 1}),
+        ([{"k": "base10", "a": 456, "b": 238, "op": "+"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "456"}], {"k": "numberline", "from": 450, "to": 700, "step": 50, "open": True, "jumps": [[456, 656, "+200"], [656, 686, "+30"], [686, 694, "+8"]]}),
+    ],
+    "prereq": [
+        ([{"k": "nets", "shape": "cube"}, {"k": "shapes3d", "shapes": ["cube"]}], {"k": "shapes3d", "shapes": ["cube"]}),
+        ({"k": "shapes2d", "shapes": ["pentagon"], "show": ["sides"]}, {"k": "shapes2d", "shapes": ["pentagon"]}),
+        ({"k": "shapes3d", "shape": "cube", "show": ["faces2d"]}, {"k": "shapes3d", "shapes": ["cube"]}),
+    ],
+    "ido": [
+        ({"k": "shapes3d", "shapes": ["cube"], "show": ["faces", "edges", "vertices"]}, {"k": "shapes3d", "shapes": ["cube"]}),
+        ([{"k": "nets", "shape": "triangular prism"}, {"k": "shapes3d", "shapes": ["triangular prism"]}], {"k": "shapes3d", "shapes": ["triangular prism"], "show": ["faces", "edges", "vertices"]}),
+        ({"k": "shapes3d", "shapes": ["cone", "cylinder", "square pyramid", "sphere"], "show": ["faces2d"], "hideNames": True}, {"k": "shapes3d", "shapes": ["cone", "cylinder", "square pyramid", "sphere"]}),
+    ],
+    "wedo": [
+        ({"k": "shapes3d", "shapes": ["square pyramid"], "show": ["faces", "edges", "vertices"]}, {"k": "shapes3d", "shapes": ["square pyramid"]}),
+        ([{"k": "nets", "shape": "cuboid"}, {"k": "shapes3d", "shapes": ["cuboid"]}], {"k": "shapes3d", "shapes": ["cuboid"], "show": ["faces", "edges", "vertices"]}),
+        ({"k": "shapes3d", "shapes": ["sphere"], "show": ["faces", "edges", "vertices"]}, {"k": "shapes3d", "shapes": ["sphere"]}),
+        ({"k": "shapes3d", "shapes": ["cone", "cylinder", "sphere"], "show": ["faces2d"]}, {"k": "shapes3d", "shapes": ["cone", "cylinder", "sphere"]}),
+    ],
+    "youdo": [
+        ([{"k": "nets", "shape": "cuboid"}, {"k": "shapes3d", "shapes": ["cuboid"]}], {"k": "shapes3d", "shape": "cuboid", "show": ["faces2d"]}),
+        ({"k": "shapes3d", "shapes": ["triangular pyramid"], "show": ["faces", "edges", "vertices"]}, {"k": "shapes3d", "shapes": ["triangular pyramid"]}),
+        ({"k": "shapes3d", "shape": "cube", "show": ["faces", "net"]}, {"k": "shapes3d", "shapes": ["cube"]}),
+        ({"k": "shapes3d", "shapes": ["cube", "triangular prism"], "show": ["faces", "edges", "vertices"]}, {"k": "shapes3d", "shapes": ["cube", "triangular prism"]}),
+        ({"k": "shapes3d", "shapes": ["sphere"], "show": ["faces", "edges", "vertices"]}, {"k": "shapes3d", "shapes": ["sphere"]}),
+        ({"k": "shapes3d", "shapes": ["cube", "square pyramid", "triangular prism", "triangular pyramid"], "show": ["faces", "edges", "vertices"]}, {"k": "shapes3d", "shapes": ["cube", "square pyramid", "triangular prism", "triangular pyramid"]}),
+        ({"k": "shapes3d", "shape": "triangular prism", "show": ["net"], "hideNames": True}, {"k": "shapes3d", "shapes": ["triangular prism"]}),
+        ({"k": "shapes3d", "shapes": ["triangular prism"], "show": ["faces", "edges", "vertices"]}, {"k": "shapes3d", "shapes": ["triangular prism"]}),
+    ],
+    "exit": [
+        ([{"k": "nets", "shape": "cuboid"}, {"k": "shapes3d", "shapes": ["cuboid"], "show": ["faces", "edges", "vertices"]}], {"k": "shapes3d", "shapes": ["cuboid"], "show": ["faces", "edges", "vertices"]}),
+        ({"k": "shapes3d", "shapes": ["sphere"], "show": ["faces", "edges", "vertices"]}, [{"k": "shapehunt", "mode": "3d", "shapes": ["sphere"], "overlay": True}, {"k": "shapes3d", "shapes": ["sphere"], "show": ["faces", "edges", "vertices"]}]),
+    ],
+})
+# ---- end best tools ----

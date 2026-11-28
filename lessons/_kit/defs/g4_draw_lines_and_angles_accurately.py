@@ -247,3 +247,84 @@ L["warm4_guides"] = [
 ]
 
 finish(L)
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [8, 7]}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "column", "op": "x", "a": "8", "b": "7"}],
+        [{"k": "angle", "deg": 120}, {"k": "protractor", "deg": 120}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "grid", "cols": 7, "rows": 7}, {"k": "array", "rows": 7, "cols": 7, "showTotal": True}, {"k": "areatiles", "cols": 7, "rows": 7}],
+        [{"k": "column", "op": "+", "a": 456, "b": 287}, {"k": "base10", "a": 456, "b": 287, "op": "+"}, {"k": "pvchart", "digits": 743}],
+    ],
+    "prereq": [
+        [{"k": "angle", "deg": 100}, {"k": "protractor", "deg": 100}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "protractor", "deg": 50, "protractor": True}, {"k": "angle", "deg": 50}],
+        [{"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [6]}],
+    ],
+    "ido": [
+        [{"k": "protractor", "deg": 50, "protractor": True}, {"k": "angle", "deg": 50}],
+        [{"k": "protractor", "deg": 100, "protractor": True}, {"k": "angle", "deg": 100}],
+        [{"k": "ruler", "unit": "cm", "length": 15}, {"k": "protractor", "deg": 70, "protractor": True}, {"k": "angle", "deg": 70}],
+    ],
+    "wedo": [
+        [{"k": "protractor", "deg": 40, "protractor": True}, {"k": "angle", "deg": 40}],
+        [{"k": "protractor", "deg": 150, "protractor": True}, {"k": "angle", "deg": 30}],
+        [{"k": "protractor", "deg": 120, "protractor": True}, {"k": "angle", "deg": 120}],
+        [{"k": "angle", "deg": 130}, {"k": "protractor", "deg": 130}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+    ],
+    "youdo": [
+        [{"k": "protractor", "deg": 60, "protractor": True}, {"k": "angle", "deg": 60}],
+        [{"k": "protractor", "deg": 90, "protractor": True}, {"k": "angle", "deg": 90}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "angle", "deg": 35}, {"k": "protractor", "deg": 35}],
+        [{"k": "protractor", "deg": 65, "protractor": True}, {"k": "angle", "deg": 65}],
+        [{"k": "protractor", "deg": 145, "protractor": True}, {"k": "angle", "deg": 145}],
+        [{"k": "protractor", "deg": 20, "protractor": True}, {"k": "angle", "deg": 20}],
+        [{"k": "ruler", "unit": "cm", "length": 15}, {"k": "protractor", "deg": 50, "protractor": True}, {"k": "angle", "deg": 50}],
+        [{"k": "protractor", "deg": 55, "protractor": True}, {"k": "angle", "deg": 55}],
+    ],
+    "exit": [
+        [{"k": "protractor", "deg": 75, "protractor": True}, {"k": "angle", "deg": 75}],
+        [{"k": "angle", "deg": 110}, {"k": "protractor", "deg": 110}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 8, "cols": 7, "showTotal": True}, {"k": "array", "rows": 8, "cols": 7, "showTotal": True}),
+        ({"k": "angle", "deg": 120}, {"k": "angle", "deg": 120}),
+        ({"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 20}, {"k": "grid", "cols": 7, "rows": 7}),
+        ([{"k": "base10", "a": 456, "b": 287, "op": "+"}, {"k": "pvchart", "digits": 743}], {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [456, 287], "answer": 743}),
+    ],
+    "prereq": [
+        ({"k": "angle", "deg": 100}, {"k": "angle", "deg": 100}),
+        ({"k": "protractor", "deg": 50, "protractor": True}, {"k": "angle", "deg": 50}),
+        ({"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 6}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [6]}),
+    ],
+    "ido": [
+        ({"k": "protractor", "deg": 50, "protractor": True}, {"k": "angle", "deg": 50}),
+        ({"k": "protractor", "deg": 100, "protractor": True}, {"k": "angle", "deg": 100}),
+        ({"k": "protractor", "deg": 70, "protractor": True}, {"k": "angle", "deg": 70}),
+    ],
+    "wedo": [
+        ({"k": "protractor", "deg": 40, "protractor": True}, {"k": "angle", "deg": 40}),
+        ({"k": "protractor", "deg": 150, "protractor": True}, {"k": "angle", "deg": 30}),
+        ({"k": "protractor", "deg": 120, "protractor": True}, {"k": "angle", "deg": 120}),
+        ({"k": "angle", "deg": 65}, {"k": "angle", "deg": 130}),
+    ],
+    "youdo": [
+        ({"k": "protractor", "deg": 60, "protractor": True}, {"k": "angle", "deg": 60}),
+        ({"k": "protractor", "deg": 90, "protractor": True}, {"k": "angle", "deg": 90}),
+        ({"k": "angle", "deg": 35}, {"k": "angle", "deg": 35}),
+        ({"k": "protractor", "deg": 65, "protractor": True}, {"k": "angle", "deg": 65}),
+        ({"k": "protractor", "deg": 145, "protractor": True}, {"k": "angle", "deg": 145}),
+        ({"k": "protractor", "deg": 160, "protractor": True}, {"k": "angle", "deg": 20}),
+        ({"k": "protractor", "deg": 50, "protractor": True}, {"k": "angle", "deg": 50}),
+        ({"k": "angle", "deg": 55}, {"k": "protractor", "deg": 55, "protractor": True}),
+    ],
+    "exit": [
+        ({"k": "protractor", "deg": 75, "protractor": True}, {"k": "angle", "deg": 75}),
+        ({"k": "angle", "deg": 110}, {"k": "protractor", "deg": 110}),
+    ],
+})
+# ---- end best tools ----

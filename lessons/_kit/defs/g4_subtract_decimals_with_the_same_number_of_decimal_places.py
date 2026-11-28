@@ -306,3 +306,82 @@ L["warm4_guides"] = [
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]):   # render_site.py reads each warm-up box's note from warm4[i]["guide"]
     _w["guide"] = _g
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 7, "row": 9}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}, {"k": "countingstick", "step": 7}],
+        [{"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}, {"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "g"}}, {"k": "ratiotable", "rows": ["kg", "g"], "pairs": [[1, 1000], [2, 2000], [3, 3000]]}],
+        [{"k": "numberline", "from": 3, "to": 4, "step": 0.1, "decimals": 1, "labels": "all", "marks": [3.47]}, {"k": "zoomline", "n": "3.47", "from": 3, "to": 4, "levels": 2, "round": "1"}, {"k": "pvchart", "digits": "3.47"}],
+        [{"k": "column", "op": "-", "a": "425", "b": "168"}, {"k": "base10", "a": 425, "b": 168, "op": "-"}, {"k": "pvchart", "digits": 425, "cols": ["H", "T", "O"]}],
+    ],
+    "prereq": [
+        [{"k": "pvchart", "digits": "1", "cols": ["O", "t"]}, {"k": "decimalgrid", "grid": 10, "shaded": 10}, {"k": "fractionbar", "den": 10, "shaded": 10}],
+        [{"k": "pvchart", "digits": "0.1", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "grid": 100, "shaded": 10}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.1"]}],
+        [{"k": "column", "op": "-", "a": "6.4", "b": "3.1"}, {"k": "pvchart", "digits": "6.4", "cols": ["O", "t", "h"]}, {"k": "base10", "a": "6.4", "b": "3.1", "op": "-", "whole": "flat", "cols": ["O", "t", "h"]}],
+    ],
+    "ido": [
+        [{"k": "column", "op": "-", "a": "4.68", "b": "2.45"}, {"k": "pvchart", "digits": "4.68", "cols": ["O", "t", "h"]}, {"k": "base10", "a": "4.68", "b": "2.45", "op": "-", "whole": "flat", "cols": ["O", "t", "h"]}],
+        [{"k": "column", "op": "-", "a": "3.42", "b": "1.27"}, {"k": "pvchart", "digits": "3.42", "cols": ["O", "t", "h"]}, {"k": "base10", "a": "3.42", "b": "1.27", "op": "-", "whole": "flat", "cols": ["O", "t", "h"]}],
+    ],
+    "wedo": [
+        [{"k": "column", "op": "-", "a": "7.5", "b": "2.8"}, {"k": "pvchart", "digits": "7.5", "cols": ["O", "t", "h"]}, {"k": "base10", "a": "7.5", "b": "2.8", "op": "-", "whole": "flat", "cols": ["T", "O", "t", "h"]}],
+        [{"k": "column", "op": "-", "a": "15.76", "b": "6.49"}, {"k": "pvchart", "digits": "15.76", "cols": ["T", "O", "t", "h"]}, {"k": "barmodel", "mode": "partwhole", "whole": "15.76", "parts": ["6.49", "?"], "answer": "9.27"}],
+        [{"k": "coins", "bills": [5], "price": "QR 2.36", "grade": "Grade 4"}, {"k": "pvchart", "digits": "5.00"}, {"k": "base10", "a": 5, "b": "2.36", "op": "-", "whole": "flat", "cols": ["O", "t", "h"]}],
+        [{"k": "column", "op": "-", "a": "6.3", "b": "2.5"}, {"k": "pvchart", "digits": "6.3", "cols": ["O", "t", "h"]}, {"k": "base10", "a": "6.3", "b": "2.5", "op": "-", "whole": "flat", "cols": ["O", "t", "h"]}],
+    ],
+    "youdo": [
+        [{"k": "column", "op": "-", "a": "5.86", "b": "3.42"}, {"k": "pvchart", "digits": "5.86", "cols": ["O", "t", "h"]}, {"k": "base10", "a": "5.86", "b": "3.42", "op": "-", "whole": "flat", "cols": ["O", "t", "h"]}],
+        [{"k": "column", "op": "-", "a": "9.7", "b": "4.3"}, {"k": "pvchart", "digits": "9.7", "cols": ["O", "t", "h"]}, {"k": "base10", "a": "9.7", "b": "4.3", "op": "-", "whole": "flat", "cols": ["T", "O", "t", "h"]}],
+        [{"k": "decimalgrid", "grid": 10, "shaded": 8}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 1, "labels": "all", "jumps": [[0.8, 0.3, "− 0.5"]]}, {"k": "fractionbar", "den": 10, "shaded": 8}],
+        [{"k": "column", "op": "-", "a": "6.32", "b": "2.75"}, {"k": "pvchart", "digits": "6.32", "cols": ["O", "t", "h"]}, {"k": "base10", "a": "6.32", "b": "2.75", "op": "-", "whole": "flat", "cols": ["O", "t", "h"]}],
+        [{"k": "column", "op": "-", "a": "12.04", "b": "3.65"}, {"k": "pvchart", "digits": "12.04", "cols": ["T", "O", "t", "h"]}, {"k": "barmodel", "mode": "partwhole", "whole": "12.04", "parts": ["3.65", "?"], "answer": "8.39"}],
+        [{"k": "column", "op": "-", "a": "4.6", "b": "1.9"}, {"k": "pvchart", "digits": "4.6"}, {"k": "base10", "a": "4.6", "b": "1.9", "op": "-", "whole": "flat", "cols": ["O", "t", "h"]}],
+        [{"k": "column", "op": "-", "a": "5.62", "b": "3.25"}, {"k": "pvchart", "digits": "5.62"}, {"k": "base10", "a": "5.62", "b": "3.25", "op": "-", "whole": "flat", "cols": ["O", "t", "h"]}],
+        [{"k": "column", "op": "-", "a": "6.4", "b": "2.7"}, {"k": "pvchart", "digits": "6.4", "cols": ["O", "t", "h"]}, {"k": "base10", "a": "6.4", "b": "2.7", "op": "-", "whole": "flat", "cols": ["O", "t", "h"]}],
+    ],
+    "exit": [
+        [{"k": "column", "op": "-", "a": "7.43", "b": "2.18"}, {"k": "pvchart", "digits": "7.43", "cols": ["O", "t", "h"]}, {"k": "base10", "a": "7.43", "b": "2.18", "op": "-", "whole": "flat", "cols": ["O", "t", "h"]}],
+        [{"k": "coins", "coins": [1, 1, 1, 1, 0.5], "price": "QR 1.75", "grade": "Grade 4"}, {"k": "pvchart", "digits": "4.50"}, {"k": "base10", "a": "4.5", "b": "1.75", "op": "-", "whole": "flat", "cols": ["O", "t", "h"]}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 7, "showTotal": True}, {"k": "array", "rows": 9, "cols": 7, "showTotal": True}),
+        ({"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}, [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "g"}}, {"k": "convert", "pair": "kg-g", "rows": [1, 2, 3]}]),
+        ({"k": "pvchart", "digits": "3.47"}, {"k": "numberline", "from": 3, "to": 4, "step": 0.1, "decimals": 1, "labels": "all", "marks": [3.47]}),
+        ([{"k": "base10", "a": 425, "b": 168, "op": "-"}, {"k": "pvchart", "digits": 425, "cols": ["H", "T", "O"]}], {"k": "numberline", "from": 257, "to": 425, "open": True, "jumps": [[425, 257, "−168"]]}),
+    ],
+    "prereq": [
+        ({"k": "pvchart", "digits": "1", "cols": ["O", "t"]}, {"k": "fractionbar", "den": 10, "shaded": 10}),
+        ({"k": "pvchart", "digits": "0.1", "cols": ["O", "t", "h"]}, {"k": "decimalgrid", "grid": 100, "shaded": 10}),
+        ({"k": "pvchart", "digits": "6.4", "cols": ["O", "t", "h"]}, {"k": "pvchart", "digits": "6.4", "cols": ["O", "t", "h"]}),
+    ],
+    "ido": [
+        ({"k": "pvchart", "digits": "4.68", "cols": ["O", "t", "h"]}, {"k": "pvchart", "digits": "4.68", "cols": ["O", "t", "h"]}),
+        ({"k": "pvchart", "digits": "3.42", "cols": ["O", "t", "h"]}, {"k": "pvchart", "digits": "3.42", "cols": ["O", "t", "h"]}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "digits": "7.5", "cols": ["O", "t", "h"]}, {"k": "pvchart", "digits": "7.5", "cols": ["O", "t", "h"]}),
+        ({"k": "pvchart", "digits": "15.76", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "-", "a": "15.76", "b": "6.49"}),
+        ({"k": "coins", "bills": [5], "price": "QR 2.36", "grade": "Grade 4"}, {"k": "column", "op": "-", "a": "5.00", "b": "2.36"}),
+        ({"k": "pvchart", "digits": "6.3", "cols": ["O", "t", "h"]}, {"k": "pvchart", "digits": "6.3", "cols": ["O", "t", "h"]}),
+    ],
+    "youdo": [
+        ({"k": "pvchart", "digits": "5.86", "cols": ["O", "t", "h"]}, {"k": "pvchart", "digits": "5.86", "cols": ["O", "t", "h"]}),
+        ({"k": "pvchart", "digits": "9.7", "cols": ["O", "t", "h"]}, {"k": "pvchart", "digits": "9.7", "cols": ["O", "t", "h"]}),
+        ({"k": "decimalgrid", "grid": 10, "shaded": 8}, {"k": "fractionbar", "den": 10, "shaded": 8}),
+        ({"k": "pvchart", "digits": "6.32", "cols": ["O", "t", "h"]}, {"k": "pvchart", "digits": "6.32", "cols": ["O", "t", "h"]}),
+        ({"k": "pvchart", "digits": "12.04", "cols": ["T", "O", "t", "h"]}, {"k": "pvchart", "digits": "12.04", "cols": ["T", "O", "t", "h"]}),
+        ({"k": "pvchart", "digits": "4.6"}, {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "decimals": 2, "labels": "ends", "marks": ["0.1"]}),
+        ({"k": "column", "op": "-", "a": "5.62", "b": "3.25"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Dora", "value": 5.62}, {"label": "Ron", "value": 3.25}], "diff": "?", "unit": "km"}),
+        ({"k": "pvchart", "digits": "6.4", "cols": ["O", "t", "h"]}, {"k": "pvchart", "digits": "6.4", "cols": ["O", "t", "h"]}),
+    ],
+    "exit": [
+        ({"k": "pvchart", "digits": "7.43", "cols": ["O", "t", "h"]}, {"k": "pvchart", "digits": "7.43", "cols": ["O", "t", "h"]}),
+        ({"k": "coins", "coins": [1, 1, 1, 1, 0.5], "price": "QR 1.75", "grade": "Grade 4"}, {"k": "numberline", "from": 0, "to": 2, "step": 0.1, "decimals": 2}),
+    ],
+})
+# ---- end best tools ----

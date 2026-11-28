@@ -260,3 +260,84 @@ L["warm4_guides"] = [
 ]
 
 L["student_intro"] = "In this lesson we will multiply a mixed number by a whole number. We multiply the whole number part and the fraction part, then add."
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "hit": [9, 6]}, {"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}, {"k": "column", "op": "x", "a": "9", "b": "6"}],
+        [{"k": "column", "op": "-", "a": 702, "b": 348}, {"k": "base10", "a": 702, "b": 348, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "702"}],
+        [{"k": "clock", "time": "9:35", "to": "10:10"}, {"k": "timeline", "start": "9:35", "end": "10:10", "ticks": 5}],
+        [{"k": "numberline", "from": 34000, "to": 35000, "step": 100, "marks": [34567]}, {"k": "pvchart", "digits": 34567}],
+    ],
+    "prereq": [
+        [{"k": "fractionbar", "den": 5, "shaded": 6, "bars": 2}, {"k": "numberline", "from": 0, "to": 2, "step": 1, "den": 5, "labels": "all", "jumps": [[0, "2/5", "2/5"], ["2/5", "4/5", "2/5"], ["4/5", "6/5", "2/5"]]}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 5}}],
+        [{"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "areamodel", "a": 4, "b": 3, "split": "place"}, {"k": "multchart", "col": 3, "hit": [4, 3]}],
+        [{"k": "mixedfrac", "num": 6, "den": 5}, {"k": "numberline", "from": 0, "to": 2, "den": 5, "labels": "ends", "marks": [{"at": "6/5"}]}, {"k": "fractionbar", "den": 5, "shaded": 6}],
+    ],
+    "ido": [
+        [{"k": "partwhole", "whole": "2 1/5", "parts": [2, "1/5"]}, {"k": "numberline", "from": 0, "to": 7, "den": 5, "labels": "ends", "jumps": [[0, "2 1/5", "2 1/5"], ["2 1/5", "4 2/5", "2 1/5"], ["4 2/5", "6 3/5", "2 1/5"]]}, {"k": "fractionbar", "den": 5, "shaded": 33}],
+        [{"k": "mixedfrac", "num": 16, "den": 5}, {"k": "numberline", "from": 0, "to": 8, "den": 5, "labels": "ends", "jumps": [[0, "1 4/5", "1 4/5"], ["1 4/5", "3 3/5", "1 4/5"], ["3 3/5", "5 2/5", "1 4/5"], ["5 2/5", "7 1/5", "1 4/5"]]}, {"k": "fractionbar", "den": 5, "shaded": 36}],
+        [{"k": "fractionbar", "den": 4, "shaded": 15, "bars": 4}, {"k": "numberline", "from": 0, "to": 4, "den": 4, "labels": "ends", "jumps": [[0, "1 1/4", "1 1/4"], ["1 1/4", "2 2/4", "1 1/4"], ["2 2/4", "3 3/4", "1 1/4"]]}, {"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 4}}],
+    ],
+    "wedo": [
+        [{"k": "partwhole", "whole": "1 2/7", "parts": [1, "2/7"]}, {"k": "numberline", "from": 0, "to": 4, "den": 7, "labels": "ends", "jumps": [[0, "1 2/7", "1 2/7"], ["1 2/7", "2 4/7", "1 2/7"], ["2 4/7", "3 6/7", "1 2/7"]]}, {"k": "fractionbar", "den": 7, "shaded": 27}],
+        [{"k": "mixedfrac", "num": 6, "den": 4}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": "ends", "jumps": [[0, "2 3/4", "2 3/4"], ["2 3/4", "5 2/4", "2 3/4"]]}, {"k": "fractionbar", "den": 4, "shaded": 22}],
+        [{"k": "partwhole", "whole": "2 1/4", "parts": [2, "1/4"]}, {"k": "numberline", "from": 0, "to": 7, "den": 4, "labels": "ends", "marks": [{"at": "27/4"}]}, {"k": "fractionbar", "den": 4, "shaded": 27, "bars": 7}],
+        [{"k": "mixedfrac", "num": 9, "den": 8}, {"k": "numberline", "from": 0, "to": 5, "den": 8, "labels": "ends", "jumps": [[0, "1 3/8", "1 3/8"], ["1 3/8", "2 6/8", "1 3/8"], ["2 6/8", "4 1/8", "1 3/8"]]}, {"k": "fractionbar", "den": 8, "shaded": 33}],
+    ],
+    "youdo": [
+        [{"k": "partwhole", "whole": "1 1/6", "parts": [1, "1/6"]}, {"k": "numberline", "from": 0, "to": 5, "den": 6, "labels": "ends", "jumps": [[0, "1 1/6", "1 1/6"], ["1 1/6", "2 2/6", "1 1/6"], ["2 2/6", "3 3/6", "1 1/6"], ["3 3/6", "4 4/6", "1 1/6"]]}, {"k": "fractionbar", "den": 6, "shaded": 28}],
+        [{"k": "partwhole", "whole": "2 1/9", "parts": [2, "1/9"]}, {"k": "numberline", "from": 0, "to": 1, "den": 9, "labels": "ends", "marks": [{"at": "3/9"}]}, {"k": "fractionbar", "den": 9, "shaded": 57}],
+        [{"k": "fractionbar", "den": 2, "shaded": 9, "bars": 5}, {"k": "numberline", "from": 0, "to": 5, "den": 2, "labels": "ends", "jumps": [[0, "1 1/2", "1 1/2"], ["1 1/2", 3, "1 1/2"], [3, "4 1/2", "1 1/2"]]}, {"k": "fractionstrips", "dens": [1, 2], "shade": {"2": 2}}],
+        [{"k": "partwhole", "whole": "2 2/5", "parts": [2, "2/5"]}, {"k": "numberline", "from": 0, "to": 2, "den": 5, "labels": "ends", "marks": [{"at": "8/5"}]}, {"k": "fractionbar", "den": 5, "shaded": 48}],
+        [{"k": "mixedfrac", "num": 9, "den": 4}, {"k": "numberline", "from": 0, "to": 6, "den": 4, "labels": "ends", "jumps": [[0, "1 3/4", "1 3/4"], ["1 3/4", "3 2/4", "1 3/4"], ["3 2/4", "5 1/4", "1 3/4"]]}, {"k": "fractionbar", "den": 4, "shaded": 21}],
+        [{"k": "mixedfrac", "num": 8, "den": 3}, {"k": "numberline", "from": 0, "to": 7, "den": 3, "labels": "ends", "jumps": [[0, "1 2/3", "1 2/3"], ["1 2/3", "3 1/3", "1 2/3"], ["3 1/3", 5, "1 2/3"], [5, "6 2/3", "1 2/3"]]}, {"k": "fractionbar", "den": 3, "shaded": 20}],
+        [{"k": "mixedfrac", "num": 9, "den": 5}, {"k": "numberline", "from": 0, "to": 8, "den": 5, "labels": "ends", "jumps": [[0, "2 3/5", "2 3/5"], ["2 3/5", "5 1/5", "2 3/5"], ["5 1/5", "7 4/5", "2 3/5"]]}, {"k": "fractionbar", "den": 5, "shaded": 9, "bars": 2}],
+        [{"k": "numberline", "from": 0, "to": 4, "den": 4, "labels": "ends", "marks": [{"at": "15/4"}]}, {"k": "fractionbar", "den": 4, "shaded": 15, "bars": 4}, {"k": "multchart", "hit": [3, 3]}],
+    ],
+    "exit": [
+        [{"k": "partwhole", "whole": "1 1/7", "parts": [1, "1/7"]}, {"k": "numberline", "from": 0, "to": 4, "den": 7, "labels": "ends", "jumps": [[0, "1 1/7", "1 1/7"], ["1 1/7", "2 2/7", "1 1/7"], ["2 2/7", "3 3/7", "1 1/7"]]}, {"k": "fractionbar", "den": 7, "shaded": 24}],
+        [{"k": "partwhole", "whole": "2 2/5", "parts": [2, "2/5"]}, {"k": "numberline", "from": 0, "to": 8, "den": 5, "labels": "ends", "jumps": [[0, "2 2/5", "2 2/5"], ["2 2/5", "4 4/5", "2 2/5"], ["4 4/5", "7 1/5", "2 2/5"]]}, {"k": "fractionbar", "den": 5, "shaded": 36}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}, {"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}),
+        ([{"k": "base10", "a": 702, "b": 348, "op": "-"}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": "702"}], {"k": "numberline", "from": 340, "to": 710, "open": True, "jumps": [[348, 400, "52"], [400, 702, "302"]]}),
+        ({"k": "clock", "time": "9:35", "to": "10:10"}, [{"k": "timeline", "start": "9:35", "end": "10:10", "ticks": 5}, {"k": "clock", "time": "9:35", "to": "10:10"}]),
+        ({"k": "pvchart", "digits": 34567}, {"k": "numberline", "from": 34000, "to": 35000, "step": 100, "marks": [34500, 34567]}),
+    ],
+    "prereq": [
+        ({"k": "fractionbar", "den": 5, "shaded": 6, "bars": 2}, {"k": "fractionbar", "den": 5, "shaded": 6, "bars": 2}),
+        ({"k": "array", "rows": 4, "cols": 3, "showTotal": True}, {"k": "array", "rows": 4, "cols": 3, "showTotal": True}),
+        ({"k": "mixedfrac", "num": 6, "den": 5}, {"k": "fractionbar", "den": 5, "shaded": 6}),
+    ],
+    "ido": [
+        ([{"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 3}}, {"k": "fractionbar", "den": 5, "shaded": 33}], {"k": "partwhole", "whole": "2 1/5", "parts": [2, "1/5"]}),
+        ([{"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 5}}, {"k": "fractionbar", "den": 5, "shaded": 36}], {"k": "partwhole", "whole": "1 4/5", "parts": [1, "4/5"]}),
+        ([{"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 4}}, {"k": "fractionbar", "den": 4, "shaded": 15, "bars": 4}], {"k": "partwhole", "whole": "1 1/4", "parts": [1, "1/4"]}),
+    ],
+    "wedo": [
+        ([{"k": "fractionstrips", "dens": [1, 7], "shade": {"7": 6}}, {"k": "fractionbar", "den": 7, "shaded": 27}], {"k": "partwhole", "whole": "1 2/7", "parts": [1, "2/7"]}),
+        ([{"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 4}}, {"k": "fractionbar", "den": 4, "shaded": 22}], {"k": "partwhole", "whole": "2 3/4", "parts": [2, "3/4"]}),
+        ({"k": "partwhole", "whole": "1 1/3", "parts": [1, "1/3"]}, {"k": "partwhole", "whole": "1 1/3", "parts": [1, "1/3"]}),
+        ([{"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 8}}, {"k": "fractionbar", "den": 8, "shaded": 33}], {"k": "partwhole", "whole": "1 3/8", "parts": [1, "3/8"]}),
+    ],
+    "youdo": [
+        ([{"k": "fractionstrips", "dens": [1, 6], "shade": {"6": 4}}, {"k": "fractionbar", "den": 6, "shaded": 28}], {"k": "partwhole", "whole": "1 1/6", "parts": [1, "1/6"]}),
+        ([{"k": "fractionstrips", "dens": [1, 9], "shade": {"9": 3}}, {"k": "fractionbar", "den": 9, "shaded": 57}], {"k": "partwhole", "whole": "2 1/9", "parts": [2, "1/9"]}),
+        ([{"k": "fractionstrips", "dens": [1, 2], "shade": {"2": 2}}, {"k": "fractionbar", "den": 2, "shaded": 9, "bars": 5}], {"k": "partwhole", "whole": "1 1/2", "parts": [1, "1/2"]}),
+        ([{"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 5}}, {"k": "fractionbar", "den": 5, "shaded": 48}], {"k": "partwhole", "whole": "2 2/5", "parts": [2, "2/5"]}),
+        ([{"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 4}}, {"k": "fractionbar", "den": 4, "shaded": 21}], {"k": "partwhole", "whole": "1 3/4", "parts": [1, "3/4"]}),
+        ([{"k": "fractionstrips", "dens": [1, 3], "shade": {"3": 3}}, {"k": "fractionbar", "den": 3, "shaded": 20}], {"k": "partwhole", "whole": "1 2/3", "parts": [1, "2/3"]}),
+        ({"k": "mixedfrac", "num": 9, "den": 5}, {"k": "partwhole", "whole": "2 3/5", "parts": [2, "3/5"]}),
+        ({"k": "multchart", "hit": [3, 3]}, {"k": "mixedfrac", "num": 3, "den": 4, "whole": 3}),
+    ],
+    "exit": [
+        ([{"k": "fractionstrips", "dens": [1, 7], "shade": {"7": 3}}, {"k": "fractionbar", "den": 7, "shaded": 24}], {"k": "partwhole", "whole": "1 1/7", "parts": [1, "1/7"]}),
+        ([{"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 5}}, {"k": "fractionbar", "den": 5, "shaded": 36}], {"k": "partwhole", "whole": "2 2/5", "parts": [2, "2/5"]}),
+    ],
+})
+# ---- end best tools ----

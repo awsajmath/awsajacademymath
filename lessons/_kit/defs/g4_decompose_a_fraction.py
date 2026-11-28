@@ -294,3 +294,84 @@ L["warm4_guides"] = [
         ell="Frame: “The change is QR 13.”", tier2="Count on with notes.", watch="Writing QR 87 (adding). Response: “We pay more than it costs. Find the difference.”", tools=[{"k": "coins", "bills": [50], "price": "QR 37"}],
         support=sup(["Play money: price QR 37; count on with QR 1 notes to 40, then a QR 10 note to 50."], ["Number line from 37 to 50: jumps of 3 and 10."], "“Count on from the price to what we paid.”", [{"k": "numberline", "from": 35, "to": 50, "jumps": [[37, 40, "+3"], [40, 50, "+10"]]}, {"k": "coins", "bills": [10, 1, 1, 1]}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 4, "hit": [9, 4]}, {"k": "array", "rows": 9, "cols": 4, "showTotal": True}, {"k": "countingstick", "step": 4}],
+        [{"k": "fractionlines", "dens": [4, 8], "marks": ["3/4"]}, {"k": "fractionstrips", "dens": [1, 4, 8], "line": "3/4"}, {"k": "fractionbar", "den": 4, "shaded": 3}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [18, 12, 18, 12], "answer": 60}, {"k": "barbuilder", "story": "Find the perimeter. A rectangle is 18 cm by 12 cm. cm", "target": {"mode": "partwhole", "whole": "?", "parts": [18, 12, 18, 12], "answer": 60}}],
+        [{"k": "coins", "bills": [50], "price": "QR 37"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [10, 1, 1, 1], "answer": 13}, {"k": "numberline", "from": 35, "to": 50, "jumps": [[37, 40, "+3"], [40, 50, "+10"]]}],
+    ],
+    "prereq": [
+        [{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "3/8"}]}, {"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 3}}],
+        [{"k": "fractionbar", "den": 5, "shaded": 5}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "5/5"}]}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 5}}],
+        [{"k": "counters", "n": 5, "color": "red"}, {"k": "partwhole", "whole": 5, "parts": [2, "?"]}, {"k": "barmodel", "mode": "partwhole", "whole": 5, "parts": [2, "?"]}],
+    ],
+    "ido": [
+        [{"k": "fractionbar", "den": 8, "shaded": 3}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "marks": ["1/8", "2/8", "3/8"]}, {"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 3}}],
+        [{"k": "numberline", "from": 0, "to": 1, "den": 6, "marks": ["5/6"], "jumps": [[0, 0.3333333333333333, "2/6"], [0.3333333333333333, 0.8333333333333334, "3/6"]]}, {"k": "fractionstrips", "dens": [1, 6], "line": "5/6"}],
+        [{"k": "fractionbar", "den": 8, "shaded": 17, "bars": 3}, {"k": "numberline", "from": 0, "to": 3, "den": 8, "labels": "ends", "marks": [{"at": "17/8"}]}, {"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 8}}],
+    ],
+    "wedo": [
+        [{"k": "fractionbar", "den": 6, "shaded": 5}, {"k": "numberline", "from": 0, "to": 1, "den": 6, "labels": "ends", "marks": [{"at": "5/6"}]}, {"k": "fractionstrips", "dens": [1, 6], "shade": {"6": 5}}],
+        [{"k": "fractionbar", "den": 5, "shaded": 4}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "4/5"}]}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 4}}],
+        [{"k": "numberline", "from": 0, "to": 1, "den": 10, "marks": ["7/10"], "jumps": [[0, 0.3, "3/10"], [0.3, 0.5, "?"], [0.5, 0.7, "2/10"]]}, {"k": "fractionstrips", "dens": [1, 10], "line": "7/10"}],
+        [{"k": "fractionbar", "den": 4, "shaded": 5, "bars": 2}, {"k": "numberline", "from": 0, "to": 2, "den": 4, "labels": "ends", "marks": [{"at": "5/4"}]}, {"k": "fractionstrips", "dens": [1, 4], "shade": {"4": 4}}],
+    ],
+    "youdo": [
+        [{"k": "fractionbar", "den": 8, "shaded": 5}, {"k": "numberline", "from": 0, "to": 1, "den": 8, "labels": "ends", "marks": [{"at": "5/8"}]}, {"k": "fractionstrips", "dens": [1, 8], "shade": {"8": 5}}],
+        [{"k": "fractionbar", "den": 7, "shaded": 6}, {"k": "numberline", "from": 0, "to": 1, "den": 7, "labels": "ends", "marks": [{"at": "6/7"}]}, {"k": "fractionstrips", "dens": [1, 7], "shade": {"7": 6}}],
+        [{"k": "numberline", "from": 0, "to": 1, "den": 10, "marks": ["6/10"], "jumps": [[0, 0.4, "4/10"], [0.4, 0.6, "2/10"]]}, {"k": "fractionstrips", "dens": [1, 10], "line": "6/10"}],
+        [{"k": "fractionbar", "den": 5, "shaded": 4}, {"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "ends", "marks": [{"at": "4/5"}]}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 4}}],
+        [{"k": "fractionbar", "den": 7, "shaded": 5}, {"k": "numberline", "from": 0, "to": 1, "den": 7, "labels": "ends", "marks": [{"at": "5/7"}]}, {"k": "fractionstrips", "dens": [1, 7], "shade": {"7": 5}}],
+        [{"k": "fractionbar", "den": 9, "shaded": 7}, {"k": "numberline", "from": 0, "to": 1, "den": 9, "labels": "ends", "marks": [{"at": "7/9"}]}, {"k": "fractionstrips", "dens": [1, 9, 12], "shade": {"9": 7}}],
+        [{"k": "fractionbar", "den": 5, "shaded": 13, "bars": 3}, {"k": "numberline", "from": 0, "to": 3, "den": 5, "labels": "ends", "marks": [{"at": "13/5"}]}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 5}}],
+        [{"k": "fractionbar", "den": 10, "shaded": 4}, {"k": "numberline", "from": 0, "to": 1, "den": 10, "labels": "ends", "marks": [{"at": "4/10"}]}, {"k": "fractionstrips", "dens": [1, 5, 10], "shade": {"10": 4}}],
+    ],
+    "exit": [
+        [{"k": "fractionbar", "den": 6, "shaded": 4}, {"k": "numberline", "from": 0, "to": 1, "den": 6, "labels": "ends", "marks": [{"at": "4/6"}]}, {"k": "fractionstrips", "dens": [1, 6], "shade": {"6": 4}}],
+        [{"k": "fractionbar", "den": 5, "shaded": 7, "bars": 2}, {"k": "numberline", "from": 0, "to": 2, "den": 5, "labels": "ends", "marks": [{"at": "7/5"}]}, {"k": "fractionstrips", "dens": [1, 5], "shade": {"5": 5}}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ([{"k": "sharemat", "total": 36, "groups": 4, "mode": "share", "answer": 9}, {"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}], {"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}),
+        ([{"k": "fractionstrips", "dens": [1, 4, 8], "line": "3/4"}, {"k": "fractionbar", "den": 4, "shaded": 3}], {"k": "fractionbar", "den": 4, "shaded": 3}),
+        ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [18, 12, 18, 12], "answer": 60}, [{"k": "perimeter", "sides": [18, 12, 18, 12], "show": "perimeter"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [18, 12, 18, 12], "answer": 60}]),
+        ({"k": "coins", "bills": [10, 1, 1, 1]}, {"k": "numberline", "from": 35, "to": 50, "jumps": [[37, 40, "+3"], [40, 50, "+10"]]}),
+    ],
+    "prereq": [
+        ([{"k": "paperfold", "shape": "strip", "parts": 8, "shade": 3}, {"k": "fractionbar", "den": 8, "shaded": 3}], {"k": "fractionbar", "den": 8, "shaded": 3}),
+        ({"k": "fractionbar", "den": 5, "shaded": 5}, {"k": "fractionbar", "den": 5, "shaded": 5}),
+        ({"k": "counters", "n": 5, "color": "red"}, {"k": "partwhole", "whole": 5, "parts": [2, "?"]}),
+    ],
+    "ido": [
+        ([{"k": "paperfold", "shape": "strip", "parts": 8, "shade": 3}, {"k": "fractionbar", "den": 8, "shaded": 3}], {"k": "fractionbar", "den": 8, "shaded": 3}),
+        ({"k": "numberline", "from": 0, "to": 1, "den": 6, "marks": ["5/6"], "jumps": [[0, 0.3333333333333333, "2/6"], [0.3333333333333333, 0.8333333333333334, "3/6"]]}, {"k": "numberline", "from": 0, "to": 1, "den": 6, "marks": ["5/6"], "jumps": [[0, 0.3333333333333333, "2/6"], [0.3333333333333333, 0.8333333333333334, "3/6"]]}),
+        ({"k": "fractionbar", "den": 8, "shaded": 17, "bars": 3}, {"k": "fractionbar", "den": 8, "shaded": 17, "bars": 3}),
+    ],
+    "wedo": [
+        ([{"k": "paperfold", "shape": "strip", "parts": 6, "shade": 5}, {"k": "fractionbar", "den": 6, "shaded": 5}], {"k": "fractionbar", "den": 6, "shaded": 5}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 5, "shade": 4}, {"k": "fractionbar", "den": 5, "shaded": 4}], {"k": "fractionbar", "den": 5, "shaded": 4}),
+        ({"k": "numberline", "from": 0, "to": 1, "den": 10, "marks": ["7/10"], "jumps": [[0, 0.3, "3/10"], [0.3, 0.5, "?"], [0.5, 0.7, "2/10"]]}, {"k": "numberline", "from": 0, "to": 1, "den": 10, "marks": ["7/10"], "jumps": [[0, 0.3, "3/10"], [0.3, 0.5, "?"], [0.5, 0.7, "2/10"]]}),
+        ({"k": "fractionbar", "den": 4, "shaded": 5, "bars": 2}, {"k": "fractionbar", "den": 4, "shaded": 5, "bars": 2}),
+    ],
+    "youdo": [
+        ([{"k": "paperfold", "shape": "strip", "parts": 8, "shade": 5}, {"k": "fractionbar", "den": 8, "shaded": 5}], {"k": "fractionbar", "den": 8, "shaded": 5}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 7, "shade": 6}, {"k": "fractionbar", "den": 7, "shaded": 6}], {"k": "fractionbar", "den": 7, "shaded": 6}),
+        ({"k": "numberline", "from": 0, "to": 1, "den": 10, "marks": ["6/10"], "jumps": [[0, 0.4, "4/10"], [0.4, 0.6, "2/10"]]}, {"k": "numberline", "from": 0, "to": 1, "den": 10, "marks": ["6/10"], "jumps": [[0, 0.4, "4/10"], [0.4, 0.6, "2/10"]]}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 5, "shade": 4}, {"k": "fractionbar", "den": 5, "shaded": 4}], {"k": "fractionbar", "den": 5, "shaded": 4}),
+        ([{"k": "paperfold", "shape": "strip", "parts": 7, "shade": 5}, {"k": "fractionbar", "den": 7, "shaded": 5}], {"k": "fractionbar", "den": 7, "shaded": 5}),
+        ({"k": "partwhole", "whole": 7, "parts": [2, "?", 3]}, {"k": "partwhole", "whole": 7, "parts": [2, "?", 3]}),
+        ({"k": "fractionbar", "den": 5, "shaded": 13, "bars": 3}, {"k": "fractionbar", "den": 5, "shaded": 13, "bars": 3}),
+        ([{"k": "fractionstrips", "dens": [1, 10], "shade": {"10": 4}}, {"k": "fractionbar", "den": 10, "shaded": 4}], {"k": "fractionbar", "den": 10, "shaded": 4}),
+    ],
+    "exit": [
+        ([{"k": "paperfold", "shape": "strip", "parts": 6, "shade": 4}, {"k": "fractionbar", "den": 6, "shaded": 4}], {"k": "fractionbar", "den": 6, "shaded": 4}),
+        ({"k": "fractionbar", "den": 5, "shaded": 7, "bars": 2}, {"k": "fractionbar", "den": 5, "shaded": 7, "bars": 2}),
+    ],
+})
+# ---- end best tools ----

@@ -421,3 +421,84 @@ L["warm4_guides"] = [
                      ["Area model: 3 by 40 and 3 by 6.", "120 + 18 = 138."],
                      "“Multiply the tens, then the ones, then add.”", [{"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}])),
 ]
+
+
+# ---- best tools (BESTTOOLS.md, Tim 27 Nov): 2-3 ranked tools per problem, pre-loaded; support card concrete/visual tools ----
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "multchart", "col": 9, "hit": [6, 9]}, {"k": "array", "rows": 6, "cols": 9, "showTotal": True}, {"k": "countingstick", "step": 9}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 85, "parts": [50, "?"], "answer": 35}, {"k": "barbuilder", "story": "47 + 38 = 50 + □", "target": {"mode": "partwhole", "whole": 85, "parts": [50, "?"], "answer": 35}}, {"k": "column", "op": "+", "a": "47", "b": "38"}],
+        [{"k": "numberline", "from": 3400, "to": 3500, "step": 10, "marks": [3450, 3482]}, {"k": "pvchart", "digits": 3450}],
+        [{"k": "column", "op": "x", "a": 46, "b": 3}, {"k": "areamodel", "a": 46, "b": 3, "split": "place"}, {"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}],
+    ],
+    "prereq": [
+        [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "sweets", "answer": 24}, {"k": "barbuilder", "story": "4 bags. 6 sweets in each bag. How many sweets? Circle × or ÷. × ÷", "target": {"mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "sweets", "answer": 24}}, {"k": "equalgroups", "groups": 4, "each": 6, "total": 24, "item": "sweets"}],
+        [{"k": "column", "op": "÷", "a": 84, "b": 4}, {"k": "barbuilder", "story": "84 ÷ 4 =", "target": {"mode": "share", "total": 84, "groups": 4, "each": "?", "unit": "", "answer": 21}}, {"k": "numberline", "from": 80, "to": 90, "step": 1, "labels": "ends", "marks": [84]}],
+        [{"k": "column", "op": "÷", "a": 26, "b": 4}, {"k": "equalgroups", "groups": 6, "each": 4, "total": 26, "remainder": 2}, {"k": "areamodel", "mode": "divide", "area": 26, "b": 4, "a": "?", "answer": 6}],
+    ],
+    "ido": [
+        [{"k": "barmodel", "mode": "equal", "groups": 32, "each": 15, "total": "?", "unit": "players", "answer": 480}, {"k": "barbuilder", "story": "A sports team has 15 players. There are 32 teams. How many players are there altogether?", "target": {"mode": "equal", "groups": 32, "each": 15, "total": "?", "unit": "players", "answer": 480}}, {"k": "column", "op": "x", "a": 15, "b": 32}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 480, "parts": [378, "?"], "unit": "players", "answer": 102}, {"k": "barbuilder", "story": "480 players. 378 players scored a point. How many players scored 0 points?", "target": {"mode": "partwhole", "whole": 480, "parts": [378, "?"], "unit": "players", "answer": 102}}, {"k": "column", "op": "-", "a": 480, "b": 378}],
+        [{"k": "barmodel", "mode": "group", "total": 615, "each": 4, "groups": "?", "unit": "sweets", "answer": "153 r 3"}, {"k": "barbuilder", "story": "Ron puts 4 sweets in each party bag. Ron has 615 sweets. How many bags can Ron fill?", "target": {"mode": "group", "total": 615, "each": 4, "groups": "?", "unit": "sweets", "answer": "153 r 3"}}, {"k": "column", "op": "÷", "a": 615, "b": 4}],
+    ],
+    "wedo": [
+        [{"k": "barmodel", "mode": "group", "total": 735, "each": 6, "groups": "?", "unit": "pencils", "answer": "122 r 3"}, {"k": "barbuilder", "story": "Pencils are packed in boxes of 6. There are 735 pencils. How many full boxes? How many pencils are left over?", "target": {"mode": "group", "total": 735, "each": 6, "groups": "?", "unit": "pencils", "answer": "122 r 3"}}, {"k": "column", "op": "÷", "a": 735, "b": 6}],
+        [{"k": "barmodel", "mode": "group", "total": 150, "each": 8, "groups": "?", "unit": "people", "answer": 19}, {"k": "barbuilder", "story": "150 people come to a party. Each table seats 8 people. How many tables are needed?", "target": {"mode": "group", "total": 150, "each": 8, "groups": "?", "unit": "people", "answer": 19}}, {"k": "column", "op": "÷", "a": 150, "b": 8}],
+        [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 6, "total": "?", "unit": "bottles", "answer": 18}, {"k": "barbuilder", "story": "A pack has 6 bottles. A box holds 3 packs. A shop orders 24 boxes. How many bottles?", "target": {"mode": "equal", "groups": 3, "each": 6, "total": "?", "unit": "bottles", "answer": 18}}, {"k": "column", "op": "x", "a": 18, "b": 24}],
+        [{"k": "barmodel", "mode": "equal", "groups": 13, "each": 5, "total": "?", "unit": "crayons", "answer": 65}, {"k": "barbuilder", "story": "Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?", "target": {"mode": "equal", "groups": 13, "each": 5, "total": "?", "unit": "crayons", "answer": 65}}, {"k": "column", "op": "÷", "a": 65, "b": 8}],
+    ],
+    "youdo": [
+        [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 24, "total": "?", "unit": "eggs", "answer": 168}, {"k": "barbuilder", "story": "7 boxes of 24 eggs. How many eggs?", "target": {"mode": "equal", "groups": 7, "each": 24, "total": "?", "unit": "eggs", "answer": 168}}, {"k": "column", "op": "x", "a": 24, "b": 7}],
+        [{"k": "barmodel", "mode": "share", "total": 96, "groups": 4, "each": "?", "unit": "stickers", "answer": 24}, {"k": "barbuilder", "story": "4 children share 96 stickers. How many each?", "target": {"mode": "share", "total": 96, "groups": 4, "each": "?", "unit": "stickers", "answer": 24}}, {"k": "column", "op": "÷", "a": 96, "b": 4}],
+        [{"k": "barmodel", "mode": "group", "total": 47, "each": 5, "groups": "?", "unit": "apples", "answer": "9 r 2"}, {"k": "barbuilder", "story": "47 apples. A bag holds 5. How many full bags?", "target": {"mode": "group", "total": 47, "each": 5, "groups": "?", "unit": "apples", "answer": "9 r 2"}}, {"k": "equalgroups", "groups": 9, "each": 5, "total": 47, "remainder": 2, "item": "apples"}],
+        [{"k": "barmodel", "mode": "group", "total": 30, "each": 4, "groups": "?", "unit": "children", "answer": 8}, {"k": "barbuilder", "story": "30 children. A car takes 4. How many cars are needed?", "target": {"mode": "group", "total": 30, "each": 4, "groups": "?", "unit": "children", "answer": 8}}, {"k": "equalgroups", "groups": 7, "each": 4, "total": 30, "remainder": 2, "item": "children"}],
+        [{"k": "barmodel", "mode": "equal", "groups": 8, "each": 25, "total": "?", "unit": "pens", "answer": 200}, {"k": "barbuilder", "story": "8 boxes of 25 pens. 64 are sold. How many are left?", "target": {"mode": "equal", "groups": 8, "each": 25, "total": "?", "unit": "pens", "answer": 200}}, {"k": "column", "op": "-", "a": 200, "b": 64}],
+        [{"k": "barmodel", "mode": "group", "total": 243, "each": 5, "groups": "?", "unit": "notebooks", "answer": 49}, {"k": "barbuilder", "story": "The school needs 243 notebooks. A pack has 5 notebooks. How many packs are needed?", "target": {"mode": "group", "total": 243, "each": 5, "groups": "?", "unit": "notebooks", "answer": 49}}, {"k": "column", "op": "÷", "a": 243, "b": 5}],
+        [{"k": "barmodel", "mode": "share", "total": 60, "groups": 4, "each": "?", "unit": "cards", "answer": 15}, {"k": "barbuilder", "story": "Amir and 3 friends share 60 cards. Amir is wrong. Why?", "target": {"mode": "share", "total": 60, "groups": 4, "each": "?", "unit": "cards", "answer": 15}}, {"k": "column", "op": "÷", "a": 60, "b": 4}],
+        [{"k": "barmodel", "mode": "group", "total": 40, "each": 6, "groups": "?", "unit": "cakes", "answer": 7}, {"k": "barbuilder", "story": "A box of 6 cakes costs QR 4. Sara needs 40 cakes. How much does Sara pay?", "target": {"mode": "group", "total": 40, "each": 6, "groups": "?", "unit": "cakes", "answer": 7}}, {"k": "equalgroups", "groups": 6, "each": 6, "total": 40, "remainder": 4, "item": "cakes"}],
+    ],
+    "exit": [
+        [{"k": "barmodel", "mode": "group", "total": 259, "each": 8, "groups": "?", "unit": "people", "answer": 33}, {"k": "barbuilder", "story": "259 people. Each table seats 8 people. How many tables are needed? How many empty seats are on the last table?", "target": {"mode": "group", "total": 259, "each": 8, "groups": "?", "unit": "people", "answer": 33}}, {"k": "column", "op": "÷", "a": 259, "b": 8}],
+        [{"k": "barmodel", "mode": "equal", "groups": 6, "each": 24, "total": "?", "unit": "stickers", "answer": 144}, {"k": "barbuilder", "story": "6 packs of 24 stickers are shared between 3 people. How many stickers does each person get?", "target": {"mode": "equal", "groups": 6, "each": 24, "total": "?", "unit": "stickers", "answer": 144}}, {"k": "column", "op": "÷", "a": 144, "b": 3}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "array", "rows": 6, "cols": 9, "split": 5, "showTotal": True}, {"k": "array", "rows": 6, "cols": 9, "split": 5, "showTotal": True}),
+        ([{"k": "base10", "a": 47, "b": 38, "op": "+"}, {"k": "pvchart", "digits": "47"}], {"k": "barmodel", "mode": "partwhole", "whole": 85, "parts": [50, "?"], "answer": 35}),
+        ({"k": "numberline", "from": 3400, "to": 3500, "step": 10, "marks": [3450, 3482]}, {"k": "numberline", "from": 3400, "to": 3500, "step": 10, "marks": [3450, 3482]}),
+        ({"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}, [{"k": "areamodel", "a": 46, "b": 3, "split": "place"}, {"k": "array", "rows": 3, "cols": 46, "split": 40, "showTotal": True}]),
+    ],
+    "prereq": [
+        ({"k": "equalgroups", "groups": 4, "each": 6, "total": 24, "item": "sweets"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "sweets", "answer": 24}),
+        ({"k": "barmodel", "mode": "share", "total": 84, "groups": 4, "each": "?", "unit": "", "answer": 21}, {"k": "barmodel", "mode": "share", "total": 84, "groups": 4, "each": "?", "unit": "", "answer": 21}),
+        ([{"k": "sharemat", "total": 26, "groups": 4, "mode": "share", "answer": 6}, {"k": "equalgroups", "groups": 6, "each": 4, "total": 26, "remainder": 2}], {"k": "array", "rows": 6, "cols": 4, "showTotal": True}),
+    ],
+    "ido": [
+        ({"k": "array", "rows": 15, "cols": 32, "split": 30, "showTotal": True}, [{"k": "areamodel", "a": 15, "b": 32, "split": "place"}, {"k": "array", "rows": 15, "cols": 32, "split": 30, "showTotal": True}]),
+        ([{"k": "base10", "a": 480, "b": 378, "op": "-"}, {"k": "pvchart", "digits": "480"}], {"k": "numberline", "from": 370, "to": 490, "step": 10, "open": True, "jumps": [[378, 380, "+2"], [380, 480, "+100"]]}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 615}, {"k": "column", "op": "÷", "a": 615, "b": 4}),
+    ],
+    "wedo": [
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 735}, {"k": "column", "op": "÷", "a": 735, "b": 6}),
+        ({"k": "multchart", "col": 8, "hit": [18, 8]}, {"k": "barmodel", "mode": "group", "total": 150, "each": 8, "groups": "?", "unit": "people", "answer": 19}),
+        ({"k": "equalgroups", "groups": 3, "each": 6, "total": 18, "item": "bottles"}, [{"k": "areamodel", "a": 18, "b": 24, "split": "place"}, {"k": "array", "rows": 18, "cols": 24, "split": 20, "showTotal": True}]),
+        ({"k": "pvchart", "digits": "65"}, {"k": "barmodel", "mode": "equal", "groups": 13, "each": 5, "total": "?", "unit": "crayons", "answer": 65}),
+    ],
+    "youdo": [
+        ({"k": "array", "rows": 7, "cols": 24, "split": 20, "showTotal": True}, [{"k": "areamodel", "a": 24, "b": 7, "split": "place"}, {"k": "array", "rows": 7, "cols": 24, "split": 20, "showTotal": True}]),
+        ({"k": "barmodel", "mode": "share", "total": 96, "groups": 4, "each": "?", "unit": "stickers", "answer": 24}, {"k": "barmodel", "mode": "share", "total": 96, "groups": 4, "each": "?", "unit": "stickers", "answer": 24}),
+        ({"k": "equalgroups", "groups": 9, "each": 5, "total": 47, "remainder": 2, "item": "apples"}, {"k": "barmodel", "mode": "group", "total": 47, "each": 5, "groups": "?", "unit": "apples", "answer": "9 r 2"}),
+        ({"k": "equalgroups", "groups": 7, "each": 4, "total": 30, "remainder": 2, "item": "children"}, {"k": "barmodel", "mode": "group", "total": 30, "each": 4, "groups": "?", "unit": "children", "answer": 8}),
+        ([{"k": "base10", "a": 200, "b": 64, "op": "-"}, {"k": "pvchart", "digits": "200"}], {"k": "barmodel", "mode": "equal", "groups": 8, "each": 25, "total": "?", "unit": "pens", "answer": 200}),
+        ({"k": "pvchart", "cols": ["H", "T", "O"], "digits": 243}, {"k": "column", "op": "÷", "a": 243, "b": 5}),
+        ({"k": "pvchart", "digits": "60"}, {"k": "barmodel", "mode": "share", "total": 60, "groups": 4, "each": "?", "unit": "cards", "answer": 15}),
+        ({"k": "coins", "bills": [5, 5, 5, 5, 5, 1, 1, 1], "price": "QR 28"}, {"k": "equalgroups", "groups": 6, "each": 6, "total": 40, "remainder": 4, "item": "cakes"}),
+    ],
+    "exit": [
+        ({"k": "multchart", "col": 8}, {"k": "column", "op": "÷", "a": 259, "b": 8}),
+        ({"k": "pvchart", "digits": "144"}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 24, "total": "?", "unit": "stickers", "answer": 144}),
+    ],
+})
+# ---- end best tools ----
