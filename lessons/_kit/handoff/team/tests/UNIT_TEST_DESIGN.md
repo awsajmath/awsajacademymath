@@ -512,3 +512,17 @@ A coverage report per unit lists: standard → lessons that teach it → test it
 - **Report**: `lessons/tests/ALIGNMENT.md`, written by every full gate run: per unit, standard → teaching lessons (id, week) → items, then taught-but-not-tested and tested-but-not-taught.
 - **Pilot fixes** (gaps the gate found): G2.NBT.1 number line (2.MD.B.6, MD Q7) is taught in W13, so its 2 number line items became a hundreds item (S1, pre) and a partition item (S4, post); G5.NBT.1 decimal digit values (W06) and powers of 10 with exponents and decimals (W07, NBT Q2) are taught after the unit, so its items are whole numbers (x and ÷ 10, 100, 1,000; digit value, 10 times / one tenth) and its Explain item is about 45 x 100. G3.NBT.90 (3-digit word problems, W17) is no longer tested with G3.NBT.1: the G3 Addition and Subtraction unit was 4-digit (4.NBT.B.4) and is now Enrichment (build_unit_map TEST_WITH_OVERRIDE); a G3 add/sub unit test (3.NBT.A.2, on the review lessons W14-W17) is still to be designed.
 - **Off-grade audit** (qa/OFFGRADE_27nov.md): the lessons above their grade's CCSS are Enrichment; unit_map.json is rebuilt without them, so no unit test, pre-test, ladder or domain item can draw on them.
+
+## Tim's decisions, 28 Nov: two kinds of assessment
+**1. Curriculum unit tests (Grade Level Pathway): straight through the curriculum.**
+- One test per unit, in THREE versions, one per path: **intervention**, **priority**, **normal**.
+- Each covers only the lessons that unit actually taught (published, on-calendar, not enrichment). The alignment gate (render_test.py, ALIGNMENT.md) stays.
+- The CCSS code is printed next to every problem.
+- They use the large SPED format of the student lesson sheets (render_sheet2.py look: big type, one problem per cell, answer boxes), not a separate test style.
+- This replaces the single pre/post of the place value pilot. The pilot's items and ladders are reused.
+
+**2. Strand Intervention Pathway (separate pathway; Tim's handoff document is coming).**
+- Each student takes a **strand pathway assessment** for each strand. It places them at a grade level for that strand.
+- Instruction then runs at that strand level, about one unit's worth: 10–15 lessons at 2 per week.
+- Then a **post-test for that strand at the priority level**.
+- Seven strands, to be confirmed in Tim's handoff. The site's pathway switch reads them from lessons/intervention/pathways.json (provisional for now).
