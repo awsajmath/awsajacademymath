@@ -171,10 +171,10 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
-    tools=[{"k": "numbertrack", "from": 114, "to": 120, "hide": [118, 119], "marker": 116}, {"k": "bundles", "tens": 4, "ones": 7}],
+    tools=[{"k": "numbertrack", "from": 74, "to": 80, "hide": [78, 79], "marker": 76}, {"k": "bundles", "tens": 4, "ones": 7}],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    ell="Read each box aloud. Frames: “After 117 comes ___.” “47 = 40 + 7.”",
-    tier2="Read every box aloud. Allow cubes, a 120 chart and base 10. Help: make 10 for 7 + 8 (7 + 3 + 5); count on along the track; count the rods in tens for 47.",
+    ell="Read each box aloud. Frames: “After 77 comes ___.” “47 = 40 + 7.”",
+    tier2="Read every box aloud. Allow cubes, a hundred square and base 10. Help: make 10 for 7 + 8 (7 + 3 + 5); count on along the track; count the rods in tens for 47.",
     watch="Box 3: writing 4 for 47 = ___ + 7. Response: “4 rods are 4 tens. 4 tens is 40.”")
 _SV = lambda *names, show=("vertices",): {"k": "shapes2d", "shapes": list(names), "show": list(show)}
 for p, g in zip(L["prereq"], [
@@ -310,8 +310,8 @@ for p, g in zip(L["exit"], [
 from defs._k_w09 import trk as _trk
 L["warm4"] = [
     dict(q='<p class="big">7 + 8 =</p>', a="15", slide="7 + 8 = ___", strand="Add", when="fluency", calc=True),
-    dict(q=f'Count on.<div class="vis">{_trk([116, 117, None, None], cell=66, h=58, fs=26)}</div>', a="118, 119",
-         slide="Count on: 116, 117, ___, ___", strand="Count", when="last month", calc=False),
+    dict(q=f'Count on.<div class="vis">{_trk([76, 77, None, None], cell=66, h=58, fs=26)}</div>', a="78, 79",
+         slide="Count on: 76, 77, ___, ___", strand="Count", when="last month", calc=False),   # 27 Nov: was 116, 117 (count to 120 is this grade)
     dict(q=f'Complete.<div class="vis">{svg.base10(4, 7, s=17)}</div><p class="frame">47 = {BOX} + 7</p>', a="40",
          slide="47 = ___ + 7", strand="Place value", when="last term", calc=False),
     dict(q='<p class="big">70 − 30 =</p>', a="40", slide="70 − 30 = ___", strand="Subtract tens", when="last week", calc=True),
@@ -393,11 +393,11 @@ L["warm4_guides"] = [
         watch="Writing 14. Response: “Make 10 first.”", tools=[{"k": "tenframe", "count": 8, "count2": 7}],
         support=S(["Put 8 counters in a ten frame.", "Add 7: 2 fill it, 5 go in the next."], ["Draw 2 ten frames: 8 and 7 dots."], "“8 and 2 make 10. 10 and 5 make 15.”",
                   [{"k": "tenframe", "count": 8, "count2": 7}])),
-    _gd(intro="In this box we count on from 117.", steps=["Read 116, 117.", "1 more: 118.", "1 more: 119."],
-        point="Counting on adds 1 each time; past 100 the ones still go 6, 7, 8, 9.", ell="Choral: “118, 119”.", tier2="Use a 120 chart.",
-        watch="Writing 1118. Response: “Say it: one hundred eighteen. Write 118.”", tools=[{"k": "numbertrack", "from": 114, "to": 120, "hide": [118, 119], "marker": 116}],
-        support=S(["Put a counter on 116 on a 120 chart.", "Move 1 square: 117, 118, 119."], ["Draw a number track 116 to 119."], "“1 more than 117 is 118.”",
-                  [{"k": "hundred", "end": 120, "window": [111, 120], "hide": [118, 119]}])),
+    _gd(intro="In this box we count on from 77.", steps=["Read 76, 77.", "1 more: 78.", "1 more: 79."],
+        point="Counting on adds 1 each time; the tens stay 7 and the ones go 6, 7, 8, 9.", ell="Choral: “78, 79”.", tier2="Use a hundred square.",
+        watch="Writing 87 for 78. Response: “Say it: seventy-eight. 7 tens, 8 ones. Write 78.”", tools=[{"k": "numbertrack", "from": 74, "to": 80, "hide": [78, 79], "marker": 76}],
+        support=S(["Put a counter on 76 on a hundred square.", "Move 1 square: 77, 78, 79."], ["Draw a number track 76 to 79."], "“1 more than 77 is 78.”",
+                  [{"k": "hundred", "end": 100, "window": [71, 80], "hide": [78, 79]}])),
     _gd(intro="In this box we split 47.", steps=["Count the rods: 4 tens.", "4 tens is 40.", "Write 40."],
         point="47 is 4 tens and 7 ones, so 47 = 40 + 7.", ell="Frame: “47 = 40 + 7.”", tier2="Give rods and cubes.",
         watch="Writing 4. Response: “4 tens is 40.”", tools=[{"k": "bundles", "tens": 4, "ones": 7}],
@@ -412,3 +412,82 @@ L["warm4_guides"] = [
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 8, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 10, "+3"], [10, 15, "+5"]]}, {"k": "partwhole", "whole": "?", "parts": [7, 8], "answer": 15}],
+        [{"k": "numbertrack", "from": 74, "to": 80, "hide": [78, 79], "marker": 76}, {"k": "hundred", "end": 100, "window": [71, 80], "hide": [78, 79]}, {"k": "numberline", "from": 74, "to": 80, "marks": [76, 78, 79]}],
+        [{"k": "bundles", "tens": 4, "ones": 7}, {"k": "partwhole", "whole": 47, "parts": [40, 7]}, {"k": "pvchart", "cols": ["T", "O"], "digits": 47}],
+        [{"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 80, "step": 10, "jumps": [[70, 40, "−30"]]}, {"k": "base10", "a": 70, "b": 30, "op": "-", "cols": ["T", "O"], "answer": 40}],
+    ],
+    "prereq": [
+        [{"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["sides"]}, {"k": "shapehunt", "mode": "2d", "shapes": ["rectangle"]}],
+        [{"k": "shapes2d", "shapes": ["hexagon", "pentagon"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["hexagon"]}],
+        [{"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides"]}, {"k": "patternblocks", "pieces": ["square"]}],
+    ],
+    "ido": [
+        [{"k": "shapes2d", "shapes": ["square", "pentagon", "triangle", "octagon"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]], [[0, 4], [4, 4], [2, 0]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+        [{"k": "shapes2d", "shapes": [{"name": "pentagon", "regular": False}], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["vertices"]}, {"k": "counters", "n": 5, "rows": 5}],
+    ],
+    "wedo": [
+        [{"k": "shapes2d", "shapes": [{"name": "hexagon", "regular": False}], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["hexagon"]}],
+        [{"k": "shapes2d", "shapes": ["triangle", "square"], "show": ["sides", "vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "patternblocks", "pieces": ["triangle", "square"]}],
+        [{"k": "partwhole", "whole": 10, "parts": [5, 5]}, {"k": "counters", "n": 10, "rows": 5}, {"k": "numbertrack", "from": 1, "to": 10, "hide": [10]}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle", "rectangle", "pentagon", "circle", "kite"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 4], [4, 4], [2, 0]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+    ],
+    "youdo": [
+        [{"k": "shapes2d", "shapes": [{"name": "pentagon", "rotate": 36}, {"name": "triangle", "rotate": 90}], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]], [[0, 4], [4, 4], [2, 0]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["triangle"]}],
+        [{"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square"]}],
+        [{"k": "shapes2d", "shapes": ["hexagon"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["hexagon"]}],
+        [{"k": "geoboard", "size": 7, "shapes": [[[3, 0], [4, 2], [6, 3], [4, 4], [3, 6], [2, 4], [0, 3], [2, 2]]], "show": ["vertices"]}, {"k": "counters", "n": 8, "rows": 4}, {"k": "numbertrack", "from": 1, "to": 10, "hide": [8]}],
+        [{"k": "shapes2d", "shapes": [{"name": "triangle", "regular": False}, {"name": "square", "rotate": 20}, "kite", "hexagon", "rectangle", "pentagon"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]], [[2, 0], [3, 1], [2, 4], [1, 1]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["triangle", "square", "hexagon"]}],
+        [{"k": "shapes2d", "shapes": ["hexagon", "triangle", {"name": "hexagon", "regular": False}, "pentagon", "octagon"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[0, 4], [4, 4], [2, 0]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["hexagon", "triangle", "hexagon"]}],
+        [{"k": "shapes2d", "shapes": ["triangle", "square", "pentagon", "hexagon"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]], [[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["triangle", "square", "hexagon"]}],
+        [{"k": "shapes2d", "shapes": ["square", "triangle"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 4], [4, 4], [2, 0]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["square", "triangle"]}],
+    ],
+    "exit": [
+        [{"k": "shapes2d", "shapes": [{"name": "pentagon", "regular": False}, {"name": "hexagon", "regular": False}], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["vertices"]}, {"k": "patternblocks", "pieces": ["hexagon"]}],
+        [{"k": "counters", "n": 7, "rows": 7}, {"k": "tenframe", "count": 7}, {"k": "dotcards", "n": 7, "layout": "scatter"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 8, "count2": 7}, {"k": "tenframe", "count": 7, "count2": 8, "frames": 2}),
+        ({"k": "hundred", "end": 100, "window": [71, 80], "hide": [78, 79]}, {"k": "numbertrack", "from": 74, "to": 80, "hide": [78, 79], "marker": 76}),
+        ({"k": "base10", "a": 47, "op": "show", "cols": ["T", "O"]}, {"k": "partwhole", "whole": 47, "parts": [40, 7]}),
+        ({"k": "bundles", "tens": 7, "ones": 0}, {"k": "numberline", "from": 0, "to": 80, "step": 10, "jumps": [[70, 40, "−30"]]}),
+    ],
+    "prereq": [
+        ({"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}, {"k": "shapes2d", "shapes": ["rectangle"], "show": ["sides"]}),
+        ({"k": "shapes2d", "shapes": ["hexagon", "pentagon"], "show": ["sides"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["sides"]}),
+        ({"k": "shapes2d", "shape": "square", "show": ["sides"]}, {"k": "shapes2d", "shapes": ["square"], "show": ["sides"]}),
+    ],
+    "ido": [
+        ({"k": "counters", "n": 8, "rows": 8}, {"k": "shapes2d", "shapes": ["square", "pentagon", "triangle", "octagon"], "show": ["vertices"]}),
+        ({"k": "shapes2d", "shapes": [{"name": "pentagon", "regular": False}], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]]], "show": ["vertices"]}),
+    ],
+    "wedo": [
+        ({"k": "shapes2d", "shapes": [{"name": "hexagon", "regular": False}], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["vertices"]}),
+        ({"k": "shapes2d", "shapes": ["triangle", "square"], "show": ["sides", "vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 4], [4, 4], [2, 0]], [[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}),
+        ({"k": "counters", "n": 10, "rows": 5}, {"k": "partwhole", "whole": 10, "parts": [5, 5]}),
+        ({"k": "shapes2d", "shapes": ["square", "triangle", "rectangle", "pentagon", "circle", "kite"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 4], [4, 4], [2, 0]], [[0, 0], [4, 0], [4, 2], [0, 2]]], "show": ["vertices"]}),
+    ],
+    "youdo": [
+        ({"k": "shapes2d", "shapes": [{"name": "pentagon", "rotate": 36}, {"name": "triangle", "rotate": 90}], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[2, 0], [4, 1], [3, 4], [1, 4], [0, 1]], [[0, 4], [4, 4], [2, 0]]], "show": ["vertices"]}),
+        ({"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["vertices"]}),
+        ({"k": "shapes2d", "shapes": ["hexagon"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["vertices"]}),
+        ({"k": "counters", "n": 8, "rows": 4}, {"k": "geoboard", "size": 7, "shapes": [[[3, 0], [4, 2], [6, 3], [4, 4], [3, 6], [2, 4], [0, 3], [2, 2]]], "show": ["vertices"]}),
+        ({"k": "shapes2d", "shapes": ["triangle", "square", "kite", "rectangle", "pentagon"], "show": ["vertices"]}, {"k": "shapes2d", "shapes": [{"name": "triangle", "regular": False}, {"name": "square", "rotate": 20}, "kite", "hexagon", "rectangle", "pentagon"], "show": ["vertices"]}),
+        ({"k": "shapes2d", "shapes": ["hexagon", "triangle", {"name": "hexagon", "regular": False}, "pentagon", "octagon"], "show": ["vertices"]}, {"k": "geoboard", "size": 5, "shapes": [[[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]], [[0, 4], [4, 4], [2, 0]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], "show": ["vertices"]}),
+        ({"k": "shapes2d", "shapes": ["triangle", "square", "pentagon", "hexagon"], "show": ["vertices"]}, {"k": "numberline", "from": 0, "to": 8, "marks": [3, 6]}),
+        ({"k": "shapes2d", "shapes": ["square", "triangle"], "show": ["vertices"]}, {"k": "numberline", "from": 0, "to": 16, "jumps": [[0, 4, "+4"], [4, 7, "+3"], [7, 11, "+4"], [11, 14, "+3"]]}),
+    ],
+    "exit": [
+        ({"k": "shapes2d", "shapes": [{"name": "pentagon", "regular": False}], "show": ["vertices"]}, {"k": "shapes2d", "shapes": [{"name": "hexagon", "regular": False}], "show": ["vertices"]}),
+        ({"k": "counters", "n": 7, "rows": 7}, {"k": "dotcards", "n": 7, "layout": "scatter"}),
+    ],
+})

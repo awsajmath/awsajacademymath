@@ -301,3 +301,82 @@ L["warm4_guides"] = [
 
 # warm-up notes: render_site reads each warm4 box guide
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
+
+
+# ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its
+# values, and each Visual / concrete support card's concrete + visual tool (handoff/team/BESTTOOLS.md). Keep this LAST.
+from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
+_sb(L, {
+    "warm": [
+        [{"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[12, 10, "−2"], [10, 7, "−3"]]}, {"k": "partwhole", "whole": 12, "parts": [5, "?"], "answer": 7}],
+        [{"k": "position", "obj": "ball"}, {"k": "placescene", "scene": "classroom", "ask": "Is the star left of or right of the tree?", "hide": True}],
+        [{"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}, {"k": "bundles", "tens": 5, "ones": 0}, {"k": "base10", "a": 30, "b": 20, "op": "+", "cols": ["T", "O"]}],
+        [{"k": "turns", "start": "up", "turn": "half", "end": True}, {"k": "clock", "time": "12:00", "to": "6:00"}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+    ],
+    "prereq": [
+        [{"k": "gridmap", "cols": 5, "rows": 1, "start": [0, 0], "face": "right", "mode": "turns", "char": "arrow", "goal": [3, 0], "route": "3 forwards"}, {"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "gridmap", "size": 5, "start": [2, 2], "face": "left", "mode": "turns"}, {"k": "turns", "start": "left"}, {"k": "placescene", "scene": "classroom", "ask": "Which arrow points left: A or B?", "hide": True}],
+    ],
+    "ido": [
+        [{"k": "gridmap", "cols": 4, "rows": 4, "start": [0, 0], "face": "right", "mode": "turns", "char": "arrow", "goal": [2, 3], "items": [[2, 3, "house"]], "route": "2 forwards, turn left, 3 forwards"}, {"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "gridmap", "cols": 4, "rows": 3, "start": [0, 0], "face": "right", "mode": "turns", "char": "arrow", "route": "1 forwards, turn left, 2 forwards"}, {"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}],
+    ],
+    "wedo": [
+        [{"k": "gridmap", "cols": 1, "rows": 3, "start": [0, 1], "face": "up", "mode": "turns", "char": "arrow", "goal": [0, 0], "route": "1 backwards"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "gridmap", "cols": 4, "rows": 3, "start": [0, 0], "face": "up", "mode": "turns", "char": "arrow", "goal": [3, 2], "items": [[3, 2, "school"]], "route": "2 forwards, turn right, 3 forwards"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}, {"k": "turns", "start": "up", "turn": "half", "dir": "counterclockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 2}],
+    ],
+    "youdo": [
+        [{"k": "gridmap", "cols": 5, "rows": 1, "start": [0, 0], "face": "right", "mode": "turns", "char": "arrow", "goal": [3, 0], "route": "3 forwards"}, {"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "gridmap", "cols": 4, "rows": 1, "start": [2, 0], "face": "left", "mode": "turns", "char": "arrow", "goal": [3, 0], "route": "1 backwards"}, {"k": "turns", "start": "left", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "gridmap", "cols": 3, "rows": 2, "start": [0, 0], "face": "up", "mode": "turns", "char": "arrow", "goal": [2, 1], "items": [[2, 1, "tree"]], "route": "1 forwards, turn right, 2 forwards"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "gridmap", "cols": 4, "rows": 4, "start": [0, 0], "face": "up", "mode": "turns", "char": "arrow", "goal": [3, 2], "route": "2 forwards, turn right, 3 forwards"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "gridmap", "cols": 4, "rows": 3, "start": [0, 0], "face": "right", "mode": "turns", "char": "arrow", "goal": [2, 2], "items": [[2, 2, "house"]], "route": "2 forwards, turn left, 2 forwards"}, {"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}],
+        [{"k": "gridmap", "cols": 4, "rows": 3, "start": [0, 0], "face": "right", "mode": "turns", "char": "arrow", "goal": [2, 2], "items": [[2, 2, "house"]], "route": "turn left, 2 forwards, turn right, 2 forwards"}, {"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}],
+    ],
+    "exit": [
+        [{"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 1}],
+        [{"k": "gridmap", "cols": 4, "rows": 3, "start": [0, 0], "face": "up", "mode": "turns", "char": "arrow", "goal": [3, 1], "route": "1 forwards, turn right, 3 forwards"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}],
+    ],
+})
+_sst(L, {
+    "warm": [
+        ({"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[12, 10, "−2"], [10, 7, "−3"]]}),
+        ({"k": "position", "obj": "ball"}, {"k": "placescene", "scene": "classroom", "ask": "Is the star left of or right of the tree?", "hide": True}),
+        ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[30, 40, "+10"], [40, 50, "+10"]]}),
+        ({"k": "turns", "start": "up", "turn": "half", "end": True}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}),
+    ],
+    "prereq": [
+        ({"k": "gridmap", "cols": 5, "rows": 1, "start": [0, 0], "face": "right", "mode": "turns", "char": "arrow", "goal": [3, 0], "route": "3 forwards"}, {"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}),
+        ({"k": "clock", "time": "12:00", "to": "3:00"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}),
+        ({"k": "turns", "start": "left"}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "left", "mode": "turns"}),
+    ],
+    "ido": [
+        ({"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}, {"k": "gridmap", "cols": 4, "rows": 4, "start": [0, 0], "face": "right", "mode": "turns", "char": "arrow", "goal": [2, 3], "items": [[2, 3, "house"]], "route": "2 forwards, turn left, 3 forwards"}),
+        ({"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}, {"k": "gridmap", "cols": 4, "rows": 3, "start": [0, 0], "face": "right", "mode": "turns", "char": "arrow", "route": "1 forwards, turn left, 2 forwards"}),
+    ],
+    "wedo": [
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "gridmap", "cols": 1, "rows": 3, "start": [0, 1], "face": "up", "mode": "turns", "char": "arrow", "goal": [0, 0], "route": "1 backwards"}),
+        ({"k": "clock", "time": "12:00", "to": "3:00"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "gridmap", "cols": 4, "rows": 3, "start": [0, 0], "face": "up", "mode": "turns", "char": "arrow", "goal": [3, 2], "items": [[3, 2, "school"]], "route": "2 forwards, turn right, 3 forwards"}),
+        ({"k": "turns", "start": "up", "turn": "half", "dir": "counterclockwise", "end": True}, {"k": "fractioncircles", "den": 4, "shaded": 2}),
+    ],
+    "youdo": [
+        ({"k": "gridmap", "cols": 5, "rows": 1, "start": [0, 0], "face": "right", "mode": "turns", "char": "arrow", "goal": [3, 0], "route": "3 forwards"}, {"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}),
+        ({"k": "clock", "time": "12:00", "to": "3:00"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}),
+        ({"k": "turns", "start": "left", "turn": "quarter", "dir": "clockwise"}, {"k": "gridmap", "cols": 4, "rows": 1, "start": [2, 0], "face": "left", "mode": "turns", "char": "arrow", "goal": [3, 0], "route": "1 backwards"}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "gridmap", "cols": 3, "rows": 2, "start": [0, 0], "face": "up", "mode": "turns", "char": "arrow", "goal": [2, 1], "items": [[2, 1, "tree"]], "route": "1 forwards, turn right, 2 forwards"}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "gridmap", "cols": 4, "rows": 4, "start": [0, 0], "face": "up", "mode": "turns", "char": "arrow", "goal": [3, 2], "route": "2 forwards, turn right, 3 forwards"}),
+        ({"k": "clock", "time": "12:00", "to": "3:00"}, {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}),
+        ({"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}, {"k": "gridmap", "cols": 4, "rows": 3, "start": [0, 0], "face": "right", "mode": "turns", "char": "arrow", "goal": [2, 2], "items": [[2, 2, "house"]], "route": "2 forwards, turn left, 2 forwards"}),
+        ({"k": "turns", "start": "right", "turn": "quarter", "dir": "clockwise"}, {"k": "gridmap", "cols": 4, "rows": 3, "start": [0, 0], "face": "right", "mode": "turns", "char": "arrow", "goal": [2, 2], "items": [[2, 2, "house"]], "route": "turn left, 2 forwards, turn right, 2 forwards"}),
+    ],
+    "exit": [
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}, {"k": "gridmap", "size": 5, "start": [2, 2], "face": "up", "mode": "turns"}),
+        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "gridmap", "cols": 4, "rows": 3, "start": [0, 0], "face": "up", "mode": "turns", "char": "arrow", "goal": [3, 1], "route": "1 forwards, turn right, 3 forwards"}),
+    ],
+})
