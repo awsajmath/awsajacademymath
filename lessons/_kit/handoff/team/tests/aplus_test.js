@@ -5,6 +5,7 @@
 // Every lesson, at every size and theme (main flow): A+ is on (setting via localStorage, as ⚙ Settings would set it); the pinned
 // tabs Guide / Support / Contents, the Guide shows this problem's teacher wording; ◀ ▶ through the problems (the slide's boxes
 // focus one by one); ★ best tool opens at its place (tab / band / split / overlay); 🧰 a band tool and a split tool; Tidy;
+// Settings (one two-column sheet, switches, classic with a confirm), the Lesson ▾ menu, every bar button an icon + a word;
 // Sheet and PDF views keep the tabs, the stage tool and the problem in focus; dark mode toggle remembered.
 // Invariants after EVERY step: the whole problem is on screen and not covered (except an overlay tool, by design), no
 // horizontal page scroll, no console errors, touch targets >= 44 px (tabs >= 56 px), WCAG AA text contrast of the chrome.
@@ -242,9 +243,12 @@ async function mainFlow(browser, slug, W, H, theme) {
     if (!QUICK && W === 1366) {
       // dark / light toggle, remembered over a reload with the tabs
       const before = await st(p);
-      await p.click('#apTheme', { timeout: 6000 }); await settle(p);
+      // the theme lives in ⚙ Settings only (menus option A)
       const other = theme === 'dark' ? 'light' : 'dark';
-      ok(await p.evaluate(() => document.documentElement.dataset.theme) === other, `${label}: ☾/☀ switches the theme`);
+      await p.click('#apSetB', { timeout: 6000 }); await settle(p);
+      await p.click(`#apSet [data-th=${other}]`, { timeout: 6000 }); await settle(p);
+      await p.click('#apSet .sh-f [data-x]', { timeout: 6000 }); await settle(p);
+      ok(await p.evaluate(() => document.documentElement.dataset.theme) === other, `${label}: Settings switches the theme`);
       await contrast(p, label + ' toggled');
       await p.reload(); await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready); await p.waitForTimeout(900);
       const after = await st(p);
@@ -474,17 +478,68 @@ async function features(browser, slug, W, H, theme) {
     s = await st(p);
     ok(Math.abs(s.deckW - w0 - 80) < 8 || s.deckW > w0 + 20, `${label}: deck resized ${w0} -> ${s.deckW}`);
     await V('deck resized');
-    // ⚙ Settings: the layout switch, theme, dim slides
+    // ⚙ Settings: ONE two-column sheet (menus option A): theme and pen size here only, 56 px switches, actions are buttons,
+    // fits the screen without scrolling; the layout switch is a quiet button in the foot, with a confirm
     await p.click('#apSetB', { timeout: 6000 }); await settle(p);
-    ok(await p.evaluate(() => document.querySelectorAll('#apSet [data-th]').length === 3 && !!document.querySelector('#apSet [data-set=dim]') && document.querySelector('#apSet [data-set=aplus]').checked), `${label}: Settings: A+ switch, Theme, Dim slides`);
+    const sh = await p.evaluate(() => {
+      const box = document.querySelector('#apSet .box'), r = box.getBoundingClientRect(), cols = [...box.querySelectorAll('.cols > div')].map(c => c.getBoundingClientRect());
+      const sw = [...box.querySelectorAll('[role=switch]')].map(e => { const q = e.getBoundingClientRect(); return [q.width, q.height]; });
+      return { th: box.querySelectorAll('[data-th]').length, psz: box.querySelectorAll('[data-psz]').length, dim: !!box.querySelector('[role=switch][data-set=dim]'), whole: !!box.querySelector('[role=switch][data-set=whole]'),
+        boxes: box.querySelectorAll('input[type=checkbox]').length, reset: !!box.querySelector('button[data-act=resetplaces]'), classic: !!box.querySelector('.sh-f [data-act=classic]'),
+        fits: r.top >= 0 && r.bottom <= innerHeight && box.scrollHeight <= box.clientHeight + 1, twoCols: cols.length === 2 && cols[0].right <= cols[1].left && Math.abs(cols[0].top - cols[1].top) < 2,
+        sw, hdrTheme: document.querySelectorAll('#aphdr [data-th], #apTheme').length, penPop: document.querySelectorAll('#apPen [data-sz]').length };
+    });
+    ok(sh.th === 3 && sh.psz === 3 && sh.dim && sh.whole && !sh.boxes && sh.reset && sh.classic, `${label}: Settings: theme, pen size, switches, reset is a button, classic in the foot ${JSON.stringify(sh)}`);
+    ok(sh.fits && sh.twoCols, `${label}: Settings: two columns, fits the screen without scrolling ${JSON.stringify({ fits: sh.fits, two: sh.twoCols })}`);
+    ok(sh.sw.length >= 2 && sh.sw.every(([w, h]) => w >= 56 && h >= 56), `${label}: Settings switches >= 56 px ${JSON.stringify(sh.sw)}`);
+    ok(!sh.hdrTheme && !sh.penPop, `${label}: theme and pen size in one place each`);
     await contrast(p, label + ' settings');
-    await p.click('#apSet [data-x]', { timeout: 6000 }); await settle(p);
+    // a switch flips and is remembered; the classic player asks first (Cancel keeps A+)
+    await p.click('#apSet [data-set=whole]'); await settle(p);
+    ok(await p.evaluate(() => document.querySelector('#apSet [data-set=whole]').getAttribute('aria-checked') === 'true' && localStorage.getItem('awsajPlayer:aplus:wholePage') === 'true'), `${label}: Show the whole page switch remembered`);
+    await p.click('#apSet [data-set=whole]'); await settle(p);
+    await p.click('#apSet [data-act=classic]'); await settle(p);
+    ok(await p.evaluate(() => !!document.querySelector('#apSet [data-act=toclassic]') && /classic/i.test(document.querySelector('#apSet .sh-f').textContent)), `${label}: Use the classic player asks first`);
+    await p.click('#apSet [data-act=keep]'); await settle(p);
+    ok(await p.evaluate(() => document.documentElement.classList.contains('aplus') && !!document.querySelector('#apSet.on [data-act=classic]')), `${label}: Cancel keeps A+`);
+    await p.click('#apSet .sh-h [data-x]', { timeout: 6000 }); await settle(p);
+    // Lesson ▾: ONE grouped menu (no ≡, no deck ▾, no ⊟ in the deck), Contents once, every row an icon and a word
+    await p.click('#apLesson', { timeout: 6000 }); await settle(p);
+    const lm = await p.evaluate(() => {
+      const m = document.querySelector('#apLessonMenu.on'); if (!m) return null;
+      const rows = [...m.querySelectorAll('[data-cmd]')];
+      return { groups: [...m.querySelectorAll('h6')].map(h => h.textContent), contents: rows.filter(b => /Contents/.test(b.textContent)).length,
+        noIcon: rows.filter(b => !b.querySelector('svg.ap-ic') || !/[A-Za-z]/.test(b.textContent)).length, small: rows.filter(b => { const r = b.getBoundingClientRect(); return r.height < 56 - 0.5; }).length,
+        old: document.querySelectorAll('#apMenu, #apDrawer, #apMore, #apMoreMenu, #apTwo').length, onScreen: (r => r.bottom <= innerHeight && r.right <= innerWidth && r.left >= 0)(m.getBoundingClientRect()),
+        hdr: [...document.querySelectorAll('#aphdr button')].filter(b => !b.hidden).map(b => b.textContent.trim()) };
+    });
+    ok(!!lm && ['This slide', 'Side deck', 'Tools', 'Whole lesson'].every(g => lm.groups.includes(g)), `${label}: Lesson ▾ groups ${JSON.stringify(lm && lm.groups)}`);
+    ok(!!lm && lm.contents === 1 && !lm.old && !lm.noIcon && !lm.small && lm.onScreen, `${label}: Lesson ▾: Contents once, no old menus, icon + word rows >= 56 px, on screen ${JSON.stringify(lm)}`);
+    await contrast(p, label + ' lesson menu');
+    await p.click('#apLessonMenu [data-cmd="go:contents"]'); await settle(p);
+    ok((await st(p)).active === 'contents', `${label}: Lesson ▾ → Contents opens the tab`);
+    await p.click('#apLesson'); await settle(p);
+    await p.click('#apLessonMenu [data-cmd=settings]'); await settle(p);
+    ok(await p.evaluate(() => document.querySelector('#apSet').classList.contains('on')), `${label}: Lesson ▾ → Settings`);
+    await p.click('#apSet .sh-h [data-x]'); await settle(p);
+    // every bar button: a line icon and a word; 🪄 Colour and ✨ Reveal look different; captions >= 13 px
+    const bb = await p.evaluate(() => {
+      const btns = [...document.querySelectorAll('#apbar button')].filter(b => !b.hidden && b.getBoundingClientRect().width);
+      const cap = [...document.querySelectorAll('#apbar .ap-cl > i')].map(i => parseFloat(getComputedStyle(i).fontSize));
+      const c = document.querySelector('#apTeach [data-ink=color]'), a = document.querySelector('#apTeach [data-ink=answer]');
+      return { bad: btns.filter(b => !b.querySelector('svg.ap-ic') || !/[A-Za-z]{2}/.test(b.textContent) || /[\u{1F300}-\u{1FAFF}\u2600-\u27BF]/u.test(b.textContent)).map(b => b.id || b.dataset.ink || b.textContent.trim().slice(0, 12)),
+        cap, magic: [c.textContent.trim(), a.textContent.trim(), c.querySelector('path').getAttribute('d') !== a.querySelector('path').getAttribute('d'), getComputedStyle(c.querySelector('svg')).color !== getComputedStyle(a.querySelector('svg')).color] };
+    });
+    ok(!bb.bad.length, `${label}: every bar button has an icon and a word (${bb.bad.join(', ')})`);
+    ok(bb.cap.length >= 3 && bb.cap.every(f => f >= 13), `${label}: bar captions >= 13 px ${JSON.stringify(bb.cap)}`);
+    ok(bb.magic[0] === 'Colour' && bb.magic[1] === 'Reveal' && bb.magic[2] && bb.magic[3], `${label}: Magic colour and Magic answer labelled and different ${JSON.stringify(bb.magic)}`);
     // feedback 💬 from the bar, a tool and a problem
     await p.click('#apFbB', { timeout: 6000 }); await settle(p);
     ok(await p.evaluate(() => document.querySelector('#fbm').classList.contains('open')), `${label}: 💬 opens the feedback dialog`);
     await p.click('#fbCancel', { timeout: 6000 }); await settle(p);
     // print checklist
-    await p.click('#apPrint', { timeout: 6000 }); await settle(p);
+    await p.click('#apLesson', { timeout: 6000 }); await settle(p);
+    await p.click('#apLessonMenu [data-cmd=print]', { timeout: 6000 }); await settle(p);
     ok(await p.evaluate(() => document.querySelector('#navPrintBox').classList.contains('open') && !!document.querySelector('#navPrintBox [data-pre]')), `${label}: 🖨 Print opens the checklist`);
     await p.keyboard.press('Escape'); await settle(p);
   } catch (e) { ok(false, `${label}: crashed after "${last}": ${e.message.split("\n").slice(0, 3).join(" ")}`); }
@@ -592,11 +647,11 @@ async function gaps(browser, slug, W, H, theme) {
     // --- 4. two tabs at once
     await p.evaluate(() => { AwsajAplus.openTool({ k: 'tenframe' }); }); await settle(p);
     await p.evaluate(() => { AwsajAplus.openTool({ k: 'clock' }); }); await settle(p);
-    const twoBtn = async () => { if (await p.isVisible('#apTwo')) await p.click('#apTwo'); else { await p.click('#apMore'); await p.click('#apMoreMenu [data-mm="two"]'); } await settle(p); };
+    const twoBtn = async () => { await p.click('#apLesson'); await p.click('#apLessonMenu [data-cmd="two"]'); await settle(p); };
     await twoBtn(); await p.waitForTimeout(250);
     let two = await p.evaluate(() => { const on = [...document.querySelectorAll('#apBody .appane.on')].sort((a, b) => a.classList.contains('p2') - b.classList.contains('p2')), r = on.map(x => x.getBoundingClientRect());
       return { n: on.length, ids: on.map(x => x.dataset.id), side: r.length === 2 && r[0].right <= r[1].left + 1 && Math.abs(r[0].top - r[1].top) < 2, stack: r.length === 2 && r[0].bottom <= r[1].top + 1,
-        w: r.map(x => Math.round(x.width)), second: !!document.querySelector('#apTabs .ap-tab.second'), pressed: document.querySelector('#apTwo').getAttribute('aria-pressed') }; });
+        w: r.map(x => Math.round(x.width)), second: !!document.querySelector('#apTabs .ap-tab.second'), pressed: AwsajAplus.S.two ? 'true' : 'false' }; });
     const wide = W - 560 >= 720;
     ok(two.n === 2 && two.second && two.pressed === 'true' && (wide ? two.side : two.stack), `${label}: two tabs ${wide ? 'side by side' : 'one above the other'} ${JSON.stringify(two)}`);
     ok(!wide || two.w.every(x => x >= 340), `${label}: each of the two tabs is wide enough ${JSON.stringify(two.w)}`);
