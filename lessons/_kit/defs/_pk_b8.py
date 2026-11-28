@@ -106,7 +106,7 @@ def arrow(w=70, h=40):
 
 def turn_arrow(s=60):
     """a curved arrow: turn it."""
-    r = s * 0.36
+    r = s * 0.28                     # 0.36 put the arrowhead above the picture (cut)
     return svg._svg(s, s, f'<path d="M{s/2+r},{s/2} A{r},{r} 0 1 1 {s/2},{s/2-r}" fill="none" stroke="{INK}" stroke-width="5"/>'
                           f'<polygon points="{s/2-2},{s/2-r-12} {s/2+14},{s/2-r} {s/2-2},{s/2-r+12}" fill="{INK}"/>')
 

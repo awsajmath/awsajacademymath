@@ -53,6 +53,9 @@ def pkpic(kind, cx, cy, s=50, col=None):
                 f'<polygon points="{cx-w*0.17},{cy-h*0.82} {cx},{cy-h} {cx+w*0.17},{cy-h*0.82}" fill="{INK}"/>')
     if kind == "duck":
         c = col or YEL
+        # the beak reached 1.2 h right of centre (cut at the picture edge): a little smaller and set left, so the duck
+        # spans about the same h either side of its place
+        h *= 0.92; cx -= h * 0.125
         return (f'<ellipse cx="{cx-h*0.1}" cy="{cy+h*0.3}" rx="{h*0.85}" ry="{h*0.5}" fill="{c}" {K}/>'
                 f'<circle cx="{cx+h*0.45}" cy="{cy-h*0.35}" r="{h*0.38}" fill="{c}" {K}/>'
                 f'<ellipse cx="{cx+h*0.95}" cy="{cy-h*0.28}" rx="{h*0.25}" ry="{h*0.12}" fill="{ORG}" stroke="{INK}" stroke-width="1.2"/>'
@@ -363,11 +366,9 @@ def _camel(cx, cy, h, col):
 
 
 def _bun(cx, cy, h, col):
-    c = col or "#e3a957"
-    dots = "".join(f'<circle cx="{cx+dx*h}" cy="{cy+dy*h}" r="{h*0.06}" fill="#5a2d14"/>' for dx, dy in ((-0.4, 0.2), (0.35, 0.25), (0, 0.4), (-0.15, 0.05), (0.45, -0.05)))
-    return (f'<ellipse cx="{cx}" cy="{cy+h*0.15}" rx="{h*0.85}" ry="{h*0.55}" fill="{c}" {K}/>' + dots +
-            f'<path d="M{cx-h*0.6},{cy-h*0.12} Q{cx},{cy-h*0.62} {cx+h*0.6},{cy-h*0.12} Q{cx},{cy-h*0.28} {cx-h*0.6},{cy-h*0.12} Z" fill="white" stroke="{INK}" stroke-width="1.2"/>'
-            f'<circle cx="{cx}" cy="{cy-h*0.42}" r="{h*0.13}" fill="{RED}" {K}/>')
+    """a currant bun with a cherry on the top ("Five Currant Buns"), redrawn in pictures2"""
+    import drawn
+    return drawn.bun(cx, cy, h, col or "#e3a957")
 
 
 def _feather(cx, cy, h, col):
