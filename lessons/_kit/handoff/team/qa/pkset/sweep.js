@@ -26,7 +26,14 @@ function geo(root, where) {
   const LEAF = 'rect,circle,ellipse,polygon,polyline,path,line,text,image';
   // (b1) clipped by a viewport: each leaf vs its nearest svg ancestor
   root.querySelectorAll('svg').forEach(sv => {
-    const R = sv.getBoundingClientRect(); if (R.width < 8 || R.height < 8) return;
+    // a nested <svg>: Chrome's getBoundingClientRect gives the box of its CONTENT, not its viewport, so a stroke on the
+    // content's edge read as "cut" (pictures2, 28 Nov: the 6.8 px weight handles). Use the viewport (x, y, width, height).
+    const vp = el => { const m = el.parentNode.getScreenCTM(); if (!m) return el.getBoundingClientRect();
+      const x = el.x.baseVal.value, y = el.y.baseVal.value, w = el.width.baseVal.value, h = el.height.baseVal.value;
+      const P = [[x, y], [x + w, y], [x, y + h], [x + w, y + h]].map(([a, c]) => [m.a * a + m.c * c + m.e, m.b * a + m.d * c + m.f]);
+      const X = P.map(q => q[0]), Y = P.map(q => q[1]); const l = Math.min(...X), t = Math.min(...Y), r = Math.max(...X), b = Math.max(...Y);
+      return { left: l, top: t, right: r, bottom: b, width: r - l, height: b - t }; };
+    const R = sv.parentElement.closest('svg') ? vp(sv) : sv.getBoundingClientRect(); if (R.width < 8 || R.height < 8) return;
     if (getComputedStyle(sv).overflow === 'visible' && sv.parentElement.closest('svg')) return;
     let worst = 0, what = '';
     [...sv.children].forEach(function walk(el) {
@@ -41,7 +48,16 @@ function geo(root, where) {
       const r = el.getBoundingClientRect(); if (!r.width && !r.height) return;
       const s = (stroke && stroke !== 'none' ? sw(el) / 2 : 0) * scaleOf(el);
       // text: only the ink width matters (its box carries the font's ascent / descent, which is not drawn)
-      const over = el.tagName === 'text' ? Math.max(R.left - r.left, r.right - R.right)
+      // A TURNED text (an axis title) shows its ascent / descent sideways, so the same rule must drop them there too:
+      // its ink box is the glyph run along the baseline, 0.8 em up and 0.25 em down, mapped to the screen (pictures2).
+      const tm = el.tagName === 'text' && el.getScreenCTM(), turned = tm && Math.abs(tm.b) > 0.5 * Math.hypot(tm.a, tm.b);
+      const inkTurned = () => { const bb = el.getBBox(), fs = parseFloat(getComputedStyle(el).fontSize) || 16;
+        const y = el.y && el.y.baseVal.numberOfItems ? el.y.baseVal.getItem(0).value : 0;
+        const P = [[bb.x, y - 0.8 * fs], [bb.x + bb.width, y - 0.8 * fs], [bb.x, y + 0.25 * fs], [bb.x + bb.width, y + 0.25 * fs]]
+          .map(([a, c]) => [tm.a * a + tm.c * c + tm.e, tm.b * a + tm.d * c + tm.f]);
+        const X = P.map(q => q[0]), Y = P.map(q => q[1]);
+        return Math.max(R.left - Math.min(...X), Math.max(...X) - R.right, R.top - Math.min(...Y), Math.max(...Y) - R.bottom); };
+      const over = el.tagName === 'text' ? (turned ? inkTurned() : Math.max(R.left - r.left, r.right - R.right))
         : Math.max(R.left - (r.left - s), (r.right + s) - R.right, R.top - (r.top - s), (r.bottom + s) - R.bottom);
       const size = Math.max(r.width, r.height, 1);
       // big background rects that fill the whole viewport are intended (bleed); count only real cuts

@@ -17,6 +17,7 @@ Not a lesson (the leading underscore keeps it from auto-loading).
   seqrow   a number sequence in boxes, empty boxes to write in
   done     attach the notes (p["g"] -> p["guide"]), teacher wording with fractions in words, old warm rows
 Every picture uses svg._svg (width, height, viewBox). Fractions in pictures are stacked (never a/b)."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import re
 import svg
 from lessons import BOX, SBOX, choices, coins_svg, notes_svg, _gd  # noqa: F401
@@ -169,8 +170,8 @@ def grids(*ns, cell=20, gap=26, k=False):
 
 
 # ---------------------------------------------------------------- decimal place value chart
-DHEAD = {"O": ("Ones", "#f8cfca", "#e04a3a", "1"), "t": ("Tenths", "#d3e3f8", "#2f6fd1", "0.1"),
-         "h": ("Hundredths", "#e6dcf3", "#7b4fb3", "0.01"), "th": ("Thousandths", "#d8f0e6", "#2f8f6a", "0.001")}
+DHEAD = {"O": ("Ones", _PVT["O"], _PV["O"], "1"), "t": ("Tenths", _DECT["t"], _DEC["t"], "0.1"),
+         "h": ("Hundredths", _DECT["h"], _DEC["h"], "0.01"), "th": ("Thousandths", _DECT["th"], _DEC["th"], "0.001")}
 FLAB = {"O": "1", "t": (1, 10), "h": (1, 100), "th": (1, 1000)}
 
 
@@ -259,7 +260,7 @@ def fline(steps, top=None, bot=None, w=620, fs=26, arrows=(), big_at=None, write
 
 
 # ---------------------------------------------------------------- written column method
-CHEAD = {"Th": "#e3d7f3", "H": "#d6ecd0", "T": "#fdeebd", "O": "#f8cfca"}
+CHEAD = {k: _PVT[k] for k in ("Th", "H", "T", "O")}
 
 
 def cgrid(rows, n=3, lines=(1,), op=None, carry=None, side=None, cw=56, rh=58, fs=38, heads=True, write=None):

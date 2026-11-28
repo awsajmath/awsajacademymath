@@ -1,0 +1,12 @@
+# Pictures cut at their edge after pictures2 (sweep.js (b), 935 lessons, 28 Nov 2026)
+
+corrected sweep (this branch's sweep.js):   0 clips in 0 lessons      (before pictures2: 66 in 20, see clip_before.txt)
+old sweep (drafts-w09 sweep.js, for scale): 153 in 47 lessons, worst 6.9 px   (before: 162 in 52, worst 11 px)
+
+The sweep itself was corrected in pictures2, and the old count is mostly the tool's own error:
+- a nested <svg> was measured by Chrome's getBoundingClientRect, which for a nested svg is the box of its CONTENT, not
+  its viewport, so every outline on the content's edge counted as "cut" (all the 6.8 px weight handles, the PK line
+  and ellipse hits). It is now measured by its viewport (x, y, width, height through the parent's CTM).
+- a turned text (y-axis titles) was measured by its line box sideways (1.22 em of font ascent), while level text was
+  already measured by ink only; turned text is now measured by its ink too (0.8 em up, 0.25 em down along the baseline).
+The real clips the corrected sweep found (66) were fixed at their helpers (see the pictures2 commits).

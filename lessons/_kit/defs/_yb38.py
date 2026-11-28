@@ -162,7 +162,7 @@ def rod_cubes(n, s=34, gap=40):
     for j in range(ones):
         x = 6 + s + gap + (j % 2) * (s + 10)
         y = 6 + 10 * s - (j // 2 + 1) * (s + 10) + 10
-        b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="#7cc16b" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+        b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="#d62828" stroke="{INK}" stroke-width="2" data-cell="0"/>'   # a one: red, as the player's cubes
     wide = 12 + s + (gap + 2 * s + 10 if ones > 1 else gap + s if ones else 0)
     return nc(svg._svg(wide, 12 + 10 * s, b))
 
@@ -443,6 +443,7 @@ def dial2(value, maxv=1000, major=100, minor=50, unit="g", r=120, label_every=No
          f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="white" stroke="{INK}" stroke-width="2" data-cell="0"/>')
     le = label_every or major
     n = int(round(maxv / minor))
+    nums = ""                    # the numbers go over the pointer with a white edge, so the pointer never hides one
     for i in range(n):
         v = i * minor
         a = math.radians(360 * v / maxv - 90)
@@ -451,13 +452,14 @@ def dial2(value, maxv=1000, major=100, minor=50, unit="g", r=120, label_every=No
         b += (f'<line x1="{cx+r*math.cos(a):.1f}" y1="{cy+r*math.sin(a):.1f}" x2="{cx+r1*math.cos(a):.1f}" '
               f'y2="{cy+r1*math.sin(a):.1f}" stroke="{INK}" stroke-width="{3 if bigm else 1.6}"/>')
         if abs(v / le - round(v / le)) < 1e-9:
-            b += T(cx + (r - 38) * math.cos(a), cy + (r - 38) * math.sin(a) + fs * 0.36, f"{v:,g}".replace(",", ","), fs)
+            nums += T(cx + (r - 38) * math.cos(a), cy + (r - 38) * math.sin(a) + fs * 0.36, f"{v:,g}".replace(",", ","), fs)
     b += T(cx, cy + r * 0.45, unit, 26, fill="#555")
     if value is not None:
         a = math.radians(360 * value / maxv - 90)
         b += (f'<line x1="{cx}" y1="{cy}" x2="{cx+(r-14)*math.cos(a):.1f}" y2="{cy+(r-14)*math.sin(a):.1f}" '
               f'stroke="{RED}" stroke-width="5" stroke-linecap="round"/>')
     b += f'<circle cx="{cx}" cy="{cy}" r="8" fill="{INK}" data-cell="0"/>'
+    b += nums.replace('<text ', f'<text stroke="white" stroke-width="{fs * .22:.1f}" stroke-linejoin="round" paint-order="stroke" ')
     return nc(svg._svg(2 * cx, cy + r + 22, b))
 
 

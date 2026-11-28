@@ -15,6 +15,7 @@ Re-exports the yb48 note and sheet helpers and adds big, plain pictures:
   pwb      a big part-whole model
   shapes_eq  a shape equation: (circle) + (square) = 5, drawn shapes
 Every picture uses svg._svg."""
+from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
 import svg
 from lessons import BOX, SBOX, money_svg, coins_svg, notes_svg  # noqa: F401
 from defs._yb48 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, choices,  # noqa: F401
@@ -25,7 +26,7 @@ from defs._yb24 import pvc  # noqa: F401
 from defs._yb36 import array as _array  # noqa: F401
 from defs._yb47 import jug  # noqa: F401
 
-CHEAD = {"TTh": "#f3d7e6", "Th": "#e3d7f3", "H": "#d6ecd0", "T": "#fdeebd", "O": "#f8cfca"}
+CHEAD = {k: _PVT[k] for k in ("TTh", "Th", "H", "T", "O")}
 KEYS = ["TTh", "Th", "H", "T", "O"]
 ARR_T = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
 JUG_T = lambda v, mx=1000, step=100: {"k": "jug", "value": v, "max": mx, "step": step, "unit": "ml"}

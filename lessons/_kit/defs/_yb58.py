@@ -264,7 +264,7 @@ def thing3d(kind, size=120):
         w, h = s * 0.8, s
         b = (f'<polygon points="{6 + w / 2},6 {6 + w},{6 + h * 0.9} 6,{6 + h * 0.9}" fill="#9473d0" {st}/>'
              f'<ellipse cx="{6 + w / 2}" cy="{6 + h * 0.9}" rx="{w / 2}" ry="{h * 0.08}" fill="#7a5bb8" {st}/>'
-             f'<circle cx="{6 + w / 2}" cy="8" r="8" fill="#f2c418" {st}/>')
+             f'<circle cx="{6 + w / 2}" cy="10" r="7" fill="#f2c418" {st}/>')   # the bobble inside the top edge
         return nc(svg._svg(w + 12, h + 12, b))
     kinds = {"box": ("cuboid", "orange"), "dice": ("cube", "#f4f4f4"), "tent": ("pyramid", "green")}
     k, c = kinds[kind]
