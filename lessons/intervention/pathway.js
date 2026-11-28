@@ -16,7 +16,7 @@
   Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] }))]).then(([pw, ix]) => {
     const by = {}; (ix.lessons || []).forEach(l => { by[l.id] = l; });
     const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the strand pre-test.</b> The result tells you where to start each student.</span></p>`;
-    const draft = pw.draft ? `<p class="pw-draft"><b>Draft:</b> chains being built. The steps below will be ordered into prerequisite chains in a later phase.</p>` : '';
+    const draft = '';
     const s = slug && pw.strands.find(x => x.id === slug);
     if (!s) {
       document.title = 'Intervention pathway';
@@ -26,7 +26,7 @@
     document.title = s.name + ' · Intervention pathway';
     main.innerHTML = top + `<h1>${ic(s.icon, 32)} ${esc(s.name)}</h1><p class="pw-about">${esc(s.about)}</p>` + banner + draft +
       `<ol class="pw-ladder">` + s.rungs.map(r => { const c = GC[r.grade] || ['#ddd', '#111'];
-        const step = st => `<li class="pw-step ${st.kind}" data-kind="${st.kind}"><div class="pw-sh"><span class="pw-code">${esc(st.ccss)}</span>${st.kind === 'optional' ? '<span class="pw-opt">Optional</span>' : ''}<span>${esc(st.title)}</span></div>
+        const step = st => `<li class="pw-step ${st.kind}" data-kind="${st.kind}"><div class="pw-sh"><span class="pw-code">${esc(st.ccss)}</span>${st.kind === 'optional' ? '<span class="pw-opt">Optional</span>' : ''}<span>${esc(st.title)}</span>${st.unit ? `<span class="pw-unit">${esc(st.unit)}${st.unit_name ? ' · ' + esc(st.unit_name) : ''}</span>` : ''}</div>
           <div class="pw-ls">${st.lessons.map(id => { const l = by[id]; return l ? `<a class="pw-btn" href="${ROOT}${l.path}#slides" target="_blank" rel="noreferrer" data-lesson="${esc(id)}">${ic('play', 16)}${esc(l.title)}</a>` : `<span class="pw-nb">${esc(id.replace(/_/g, ' '))} (not built yet)</span>`; }).join('')}</div></li>`;
         return `<li class="pw-rung" data-grade="${r.grade}"><div class="pw-rh"><span class="pw-g" style="background:${c[0]};color:${c[1]}">${esc(r.grade === 'PK' ? 'PK4' : r.grade.replace('G', ''))}</span><b>${esc(r.name)}</b><span>${r.steps.filter(x => x.kind === 'core').length} core · ${r.steps.filter(x => x.kind === 'optional').length} optional</span></div><ol>${r.steps.map(step).join('')}</ol></li>`; }).join('') + `</ol>`;
   }).catch(e => { main.innerHTML = top + `<p>Could not load the pathway (${esc(e.message)}).</p>`; });

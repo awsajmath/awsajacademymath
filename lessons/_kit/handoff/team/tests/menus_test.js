@@ -5,7 +5,7 @@
 //    "Whole school" menu with the 5 pages, A- / A+ >= 44 px
 //  - home, Grade level pathway: 7 big grade tiles; a lesson is 2 taps away (tile -> Open, the Open button on screen)
 //  - home, Intervention pathway: the switch ("Grade level pathway" | "Intervention pathway"), the pre-test banner, the 7 final
-//    strands (names and slugs), a strand's ladder (rungs PK -> G5, core steps then optional, draft note), each lesson link a real
+//    strands (names and slugs), a strand's ladder (rungs PK -> G5, core steps then optional, built from the prerequisite chains), each lesson link a real
 //    lesson folder; the pathway and the strand are remembered after a reload
 //  - the static pages /lessons/intervention/ (7 strands) and /lessons/intervention/<slug>/ (one ladder)
 //  - My Teaching with a mocked signed-in account (Tim, lead, Grade 5, admin): Opens on my week, Sign out, Whole-school view
@@ -140,20 +140,20 @@ async function site(b, W, H) {
   const GO = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
   ok(sv.rungs.length >= 4 && sv.rungs.every((r, i) => !i || GO.indexOf(r.g) > GO.indexOf(sv.rungs[i - 1].g)), `${L}: rungs by grade, low to high (${sv.rungs.map(r => r.g).join(' ')})`);
   ok(sv.rungs.every(r => r.steps.every(([n, k], i) => n === i + 1 && (!i || !(k === 'core' && r.steps[i - 1][1] === 'optional')))), `${L}: each rung: steps 1..n, core first then optional`);
-  ok(sv.draft && sv.page === 'lessons/intervention/fractions-decimals-percentages/', `${L}: draft note ("chains being built") and the ladder's own page (${sv.page})`);
+  ok(!sv.draft && sv.page === 'lessons/intervention/fractions-decimals-percentages/', `${L}: built from the chains (no draft note) and the ladder's own page (${sv.page})`);
   const missing = sv.links.filter(h => !fs.existsSync(path.join(ROOT, h.split('#')[0], 'index.html')));
   ok(sv.links.length > 10 && !missing.length, `${L}: every strand lesson link is a real lesson (${sv.links.length}, missing ${missing.slice(0, 3).join(', ')})`);
   // the data: 7 final strands, rungs PK..G5, real lessons of the rung's grade, core first
   const pw = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/intervention/pathways.json'), 'utf8'));
   const ix = {}; JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/index.json'), 'utf8')).lessons.forEach(l => { ix[l.id] = l; });
-  ok(pw.draft === true && /chains being built/i.test(pw.draft_note) && pw.strands.map(s => s.id + '=' + s.name).join('|') === STRANDS.map(([id, n]) => id + '=' + n).join('|'), `${L}: pathways.json: draft, the 7 final strands`);
+  ok(pw.draft === false && !pw.draft_note && pw.strands.map(s => s.id + '=' + s.name).join('|') === STRANDS.map(([id, n]) => id + '=' + n).join('|'), `${L}: pathways.json: built from the chains, the 7 final strands`);
   const bad = [];
   pw.strands.forEach(s => s.rungs.forEach((r, ri) => {
     if (ri && GO.indexOf(r.grade) <= GO.indexOf(s.rungs[ri - 1].grade)) bad.push(s.id + ' rung order ' + r.grade);
     r.steps.forEach((st, i) => {
       if (st.level !== i + 1) bad.push(s.id + ' level ' + st.level);
       if (i && st.kind === 'core' && r.steps[i - 1].kind === 'optional') bad.push(s.id + ' core after optional ' + st.ccss);
-      st.lessons.forEach(id => { if (!ix[id]) bad.push('no lesson ' + id); else if (ix[id].grade !== r.grade) bad.push('other grade ' + id); });
+      st.lessons.forEach(id => { if (!ix[id]) { if (st.built !== false) bad.push('no lesson ' + id); } else if (ix[id].grade !== r.grade) bad.push('other grade ' + id); });
     });
   }));
   ok(!bad.length, `${L}: pathways.json rungs in order with real lessons of their grade (${bad.slice(0, 4).join(', ')})`);
