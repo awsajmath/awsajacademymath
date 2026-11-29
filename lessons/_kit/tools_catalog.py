@@ -632,9 +632,14 @@ P('estimateline', 'Estimate on a number line (place it, then check)', 34, 150, '
 # only. Pieces tools (counters, ten frame, rods, cubes ...) drop pieces on the slide and keep doing so.
 PLACE = {
     'band': ['fractionstrips', 'numberline', 'barmodel', 'bar', 'fractionbar', 'fractionlines', 'numbertrack', 'rekenrek', 'numcards',
-             'lineplot', 'mixedfrac'],
+             'lineplot', 'mixedfrac',
+             # wide drawings whose text was under 14 px in a tab (tool audit D15, 29 Nov): the band gives them the width
+             'coins', 'money', 'pb_arrowcards' if 'pb_arrowcards' in EXISTING else 'arrowcards', 'barbuilder', 'objects', 'barchart', 'bargraph',
+             'unitmeasure', 'convert', 'tally', 'datatable', 'doublenumberline', 'sorter', 'functionmachine', 'paperfold',
+             'countmat', 'zoomline', 'shapes2d'],
     'split': ['base10', 'bundles', 'pvchart', 'areatiles', 'areamodel', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
-              'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat', 'geoboard', 'partition'],
+              'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat', 'geoboard', 'partition',
+              'calendar', 'jug', 'scale'],     # squarer drawings with small text in a tab (tool audit D15)
     'overlay': ['ruler', 'protractor', 'angle'],
 }
 for _pl, _keys in PLACE.items():
