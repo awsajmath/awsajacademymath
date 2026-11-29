@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (770)
+## Rephrased (798)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -776,8 +776,36 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-sharing-grouping-doubles | priority-pre 5 | Draw 2 sheep in each field. Count the fields you use. | Draw 2 sheep in each field. Count the fields you use. How many do you draw? Type the number. | 3 |
 | pk-sharing-grouping-doubles | priority-post 2 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 | pk-sharing-grouping-doubles | essential-post 3 | 1. Circle groups of 3. 2. Color the one left over. | 1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right. | left |
+| rung-counting-place-value-g1 | rung-pre 4 | Draw an arrow to estimate 65. | Draw an arrow to estimate 65. 65 is between (a) ___ and (b) ___ . Type the answers in order, with a ; between them. | 60; 70 |
+| rung-counting-place-value-g1 | rung-pre 7 | Write from greatest to smallest: 83, 27, 80 | Write from greatest to smallest: 83, 27, 80 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 83; 80; 27 |
+| rung-counting-place-value-g1 | rung-post 7 | Write from greatest to smallest: 93, 57, 90 | Write from greatest to smallest: 93, 57, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 93; 90; 57 |
+| rung-counting-place-value-g1 | rung-post 8 | Count in 5s. Fill in the missing numbers. | Count in 5s. Fill in the missing numbers. 60, 65, 70, (a) ___ , (b) ___ , 85 Type the answers in order, with a ; between them. | 75; 80 |
+| rung-counting-place-value-g2 | rung-pre 1 | Draw 52 with lines and dots. | Draw 52 with lines and dots. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them. | 5 lines, 2 dots. 5; 2 |
+| rung-counting-place-value-g2 | rung-pre 4 | Partition 518. | Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them. | 500; 10; 8 |
+| rung-counting-place-value-g2 | rung-pre 5 | Complete. | Complete. (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them. | 5; 2; 8; 528 |
+| rung-counting-place-value-g2 | rung-pre 7 | This line goes from 0 to 50 with 5 intervals. What is each interval worth? | This line goes from 0 to 50 with 5 intervals. What is each interval worth? Each interval is worth (a) ___ It counts up in (b) ___ s. Type the answers in order, with a ; between them. | 10 |
+| rung-counting-place-value-g2 | rung-post 7 | Draw an arrow to estimate where 75 belongs. | Draw an arrow to estimate where 75 belongs. 75 is between (a) ___ and (b) ___ Type the answers in order, with a ; between them. | 70; 80 |
+| rung-counting-place-value-g3 | rung-pre 3 | Round each number to the nearest 10. | Round each number to the nearest 10. 812 rounds to (a) ___ 135 rounds to (b) ___ 797 rounds to (c) ___ Type the answers in order, with a ; between them. | 810; 140; 800 |
+| rung-counting-place-value-g3 | rung-pre 4 | Round 513 to the nearest 100. | Round 513 to the nearest 100. 513 is between (a) ___ and (b) ___ . 513 rounds to (c) ___ Type the answers in order, with a ; between them. | 500; 600; 500 |
+| rung-counting-place-value-g3 | rung-post 2 | Complete the number line. | Complete the number line. How many do you complete? Type the number. | 200 |
+| rung-counting-place-value-g3 | rung-post 3 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 145 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 150; 600 |
+| rung-counting-place-value-g3 | rung-post 4 | Round 743 to the nearest 100. | Round 743 to the nearest 100. 743 is between (a) ___ and (b) ___ . 743 rounds to (c) ___ Type the answers in order, with a ; between them. | 700; 800; 700 |
+| rung-counting-place-value-g4 | rung-pre 4 | Order from smallest to greatest: 80,500 · 5,540 · 85,000 | Order from smallest to greatest: 80,500 · 5,540 · 85,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 5; 540; 80 |
+| rung-counting-place-value-g4 | rung-pre 6 | Round 36,472. | Round 36,472. nearest 100: (a) ___ nearest 1,000: (b) ___ Type the answers in order, with a ; between them. | 36,500; 36,000 |
+| rung-counting-place-value-g4 | rung-pre 8 | Find 3 × 20. | Find 3 × 20. 3 × 2 tens = (a) ___ tens 3 × 20 = (b) ___ Type the answers in order, with a ; between them. | 6; 60 |
+| rung-counting-place-value-g4 | rung-post 4 | Order from smallest to greatest: 60,500 · 5,540 · 65,000 | Order from smallest to greatest: 60,500 · 5,540 · 65,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 5; 540; 60 |
+| rung-counting-place-value-g4 | rung-post 6 | Round 37,472. | Round 37,472. nearest 100: (a) ___ nearest 1,000: (b) ___ Type the answers in order, with a ; between them. | 37,500; 37,000 |
+| rung-counting-place-value-g4 | rung-post 8 | Find 70 × 60. | Find 70 × 60. 7 × 6 = (a) ___ 7 tens × 6 tens = (b) ___ hundreds 70 × 60 = (c) ___ Type the answers in order, with a ; between them. | 42; 42; 4,200 |
+| rung-counting-place-value-k | rung-pre 4 | Order from smallest to greatest. | Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 1; 2; 7 |
+| rung-counting-place-value-k | rung-pre 7 | Complete the sentence. | Complete the sentence. 20 is (a) ___ tens and (b) ___ ones. Type the answers in order, with a ; between them. | 2; 0 |
+| rung-counting-place-value-k | rung-post 4 | Order from smallest to greatest. | Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 1; 6; 7 |
+| rung-counting-place-value-pk | rung-pre 3 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number. | 6 |
+| rung-counting-place-value-pk | rung-pre 6 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number. | 10 |
+| rung-counting-place-value-pk | rung-post 2 | Circle how many altogether. | Circle how many altogether. How many do you circle? Type the number. | 3 |
+| rung-counting-place-value-pk | rung-post 6 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
+| rung-counting-place-value-pk | rung-post 8 | Circle the number that comes after 39. | Circle the number that comes after 39. How many do you circle? Type the number. | 40 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (431)
+## Paper only: the teacher marks the paper copy and enters right / wrong (445)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -1212,3 +1240,17 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-sharing-grouping-doubles | essential-pre 3 | Draw 2 raisins on each biscuit. | 2 raisins on each of the 3 biscuits |
 | pk-sharing-grouping-doubles | essential-pre 4 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |
 | pk-sharing-grouping-doubles | essential-post 4 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |
+| rung-counting-place-value-g2 | rung-post 4 | Complete the part-whole model. | 50 and 7 |
+| rung-counting-place-value-g3 | rung-post 1 | Complete the part-whole model. | 491 = 400 + 90 + 1 |
+| rung-counting-place-value-k | rung-pre 2 | Circle the box with fewer balls. | A |
+| rung-counting-place-value-k | rung-pre 5 | Fill in the track. | 18 and 19 |
+| rung-counting-place-value-k | rung-pre 8 | Circle the rule. | shape |
+| rung-counting-place-value-k | rung-post 2 | Circle the box with fewer balls. | A |
+| rung-counting-place-value-k | rung-post 8 | Circle another way to sort. | size |
+| rung-counting-place-value-pk | rung-pre 1 | Circle the picture that shows zero. | the empty plate; the child says “There are zero dates.” |
+| rung-counting-place-value-pk | rung-pre 2 | Show what you see. | “I see 1 and 4 |
+| rung-counting-place-value-pk | rung-pre 5 | Circle the group with more. | the balls |
+| rung-counting-place-value-pk | rung-pre 7 | Build 13. Say: “13 has 10 and ___.” | 10 and 3: “13 has 10 and 3.” |
+| rung-counting-place-value-pk | rung-post 1 | Circle the bowl with zero fish. | the empty bowl |
+| rung-counting-place-value-pk | rung-post 3 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
+| rung-counting-place-value-pk | rung-post 5 | Circle the group with more. | the balls |

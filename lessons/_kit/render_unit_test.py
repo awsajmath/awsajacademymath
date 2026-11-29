@@ -162,9 +162,15 @@ def lesson_candidates(l, uid):
         if re.search(r'\b(problem|question|number) \d\b|\babove\b|\bprevious\b|\blast (problem|question)\b', plain(o.get('prompt')), re.I): continue
         pr = re.sub(r'<[^>]+>', ' ', str(o.get('prompt', '')))
         sA = zlib.crc32(f'{SALT}{l.L["id"]}|{P.kind}|{P.idx}|A'.encode()); sB = zlib.crc32(f'{SALT}{l.L["id"]}|{P.kind}|{P.idx}|B'.encode())
-        dA, iA = LI.variant(P, g, u['strand'], l.L['title'], sA)
+        unit_maps = []
+        if SALT:                                   # a rung test never reuses a unit test's numbers for the same problem
+            for tag in ('A', 'B'):
+                d0, i0 = LI.variant(P, g, u['strand'], l.L['title'], zlib.crc32(f'{l.L["id"]}|{P.kind}|{P.idx}|{tag}'.encode()),
+                                    avoid=unit_maps)
+                if d0 is not None and i0.get('mapping'): unit_maps.append(i0['mapping'])
+        dA, iA = LI.variant(P, g, u['strand'], l.L['title'], sA, avoid=unit_maps)
         if dA is None: continue
-        avoid = [iA['mapping']] if iA.get('mapping') else []
+        avoid = unit_maps + ([iA['mapping']] if iA.get('mapping') else [])
         dB, iB = LI.variant(P, g, u['strand'], l.L['title'], sB, avoid=avoid)
         if dB is None: continue
         if any(not isinstance(d.get(k) or '', str) for d in (dA, dB) for k in ('prompt', 'work', 'svg', 'a')): continue

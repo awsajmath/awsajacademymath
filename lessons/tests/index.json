@@ -7269,5 +7269,465 @@
     "why": "no lessons of its own on the calendar"
    }
   ]
+ },
+ "rung_tests": {
+  "about": "Intervention pathway rung tests: per strand and grade rung, pre and post, only from the rung's critical path. Built by lessons/_kit/render_rung_test.py.",
+  "generated": "2026-11-29",
+  "rungs": [
+   {
+    "kind": "rung",
+    "strand": "counting-place-value",
+    "strand_name": "Counting and Place Value",
+    "grade": "PK",
+    "items": "rung-counting-place-value-pk/items.json",
+    "critical_steps": [
+     "pk-match-objects",
+     "pk-identify-a-set",
+     "pk-sort-objects-to-a-type",
+     "pk-create-sorting-rules",
+     "pk-compare-amounts",
+     "pk-find-1-2-and-3",
+     "pk-subitise-1-2-and-3",
+     "pk-represent-1-2-and-3",
+     "pk-1-more",
+     "pk-1-less",
+     "pk-composition-of-1-2-and-3",
+     "pk-find-4-and-5",
+     "pk-subitise-4-and-5",
+     "pk-represent-4-and-5",
+     "pk-composition-of-4-and-5",
+     "pk-composition-of-1-5",
+     "pk-introduce-zero",
+     "pk-find-0-to-5",
+     "pk-subitise-0-to-5",
+     "pk-represent-0-to-5",
+     "pk-composition",
+     "pk-conceptual-subitising-to-5",
+     "pk-find-6-7-and-8",
+     "pk-represent-6-7-and-8",
+     "pk-composition-of-6-7-and-8",
+     "pk-make-pairs-odd-and-even",
+     "pk-double-to-8-find-a-double",
+     "pk-double-to-8-make-a-double",
+     "pk-combine-2-groups",
+     "pk-find-9-and-10",
+     "pk-compare-numbers-to-10",
+     "pk-represent-9-and-10",
+     "pk-conceptual-subitising-to-10",
+     "pk-composition-to-10",
+     "pk-bonds-to-10-2-parts",
+     "pk-make-arrangements-of-10",
+     "pk-bonds-to-10-3-parts",
+     "pk-build-numbers-beyond-10-10-13",
+     "pk-continue-patterns-beyond-10-10-13",
+     "pk-build-numbers-beyond-10-14-20",
+     "pk-continue-patterns-beyond-10-14-20",
+     "pk-verbal-counting-beyond-20",
+     "pk-verbal-counting-patterns"
+    ],
+    "lessons": [
+     "PK_Match_objects",
+     "PK_Identify_a_set",
+     "PK_Sort_objects_to_a_type",
+     "PK_Create_sorting_rules",
+     "PK_Compare_amounts",
+     "PK_Find_1_2_and_3",
+     "PK_Subitise_1_2_and_3",
+     "PK_Represent_1_2_and_3",
+     "PK_1_more",
+     "PK_1_less",
+     "PK_Composition_of_1_2_and_3",
+     "PK_Find_4_and_5",
+     "PK_Subitise_4_and_5",
+     "PK_Represent_4_and_5",
+     "PK_Composition_of_4_and_5",
+     "PK_Composition_of_1_5",
+     "PK_Introduce_zero",
+     "PK_Find_0_to_5",
+     "PK_Subitise_0_to_5",
+     "PK_Represent_0_to_5",
+     "PK_Composition",
+     "PK_Conceptual_subitising_to_5",
+     "PK_Find_6_7_and_8",
+     "PK_Represent_6_7_and_8",
+     "PK_Composition_of_6_7_and_8",
+     "PK_Make_pairs_odd_and_even",
+     "PK_Double_to_8_find_a_double",
+     "PK_Double_to_8_make_a_double",
+     "PK_Combine_2_groups",
+     "PK_Find_9_and_10",
+     "PK_Compare_numbers_to_10",
+     "PK_Represent_9_and_10",
+     "PK_Conceptual_subitising_to_10",
+     "PK_Composition_to_10",
+     "PK_Bonds_to_10_2_parts",
+     "PK_Make_arrangements_of_10",
+     "PK_Bonds_to_10_3_parts",
+     "PK_Build_numbers_beyond_10_10_13",
+     "PK_Continue_patterns_beyond_10_10_13",
+     "PK_Build_numbers_beyond_10_14_20",
+     "PK_Continue_patterns_beyond_10_14_20",
+     "PK_Verbal_counting_beyond_20",
+     "PK_Verbal_counting_patterns"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-counting-place-value-pk/rung-pre.pdf",
+      "key": "rung-counting-place-value-pk/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-counting-place-value-pk/rung-post.pdf",
+      "key": "rung-counting-place-value-pk/rung-post-key.pdf",
+      "items": 8,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "counting-place-value",
+    "strand_name": "Counting and Place Value",
+    "grade": "K",
+    "items": "rung-counting-place-value-k/items.json",
+    "critical_steps": [
+     "k-count-objects",
+     "k-count-objects-from-a-larger-group",
+     "k-represent-objects",
+     "k-count-on-from-any-number",
+     "k-1-more",
+     "k-count-backwards-within-10",
+     "k-1-less",
+     "k-fewer-more-same",
+     "k-less-than-greater-than-equal-to",
+     "k-compare-numbers",
+     "k-order-objects-and-numbers",
+     "k-count-within-20",
+     "k-1-more-and-1-less",
+     "k-estimate-on-a-number-line-to-20",
+     "k-compare-numbers-to-20",
+     "k-order-numbers-to-20",
+     "k-count-from-20-to-50",
+     "k-20-30-40-and-50",
+     "k-estimate-on-a-number-line-to-50",
+     "k-1-more-1-less",
+     "k-count-from-50-to-100",
+     "k-tens-to-100",
+     "k-understand-10",
+     "k-understand-11-12-and-13",
+     "k-understand-14-15-and-16",
+     "k-understand-17-18-and-19",
+     "k-understand-20",
+     "k-count-by-making-groups-of-tens",
+     "k-groups-of-tens-and-ones",
+     "k-partition-into-tens-and-ones",
+     "k-sort-objects"
+    ],
+    "lessons": [
+     "K_Count_objects",
+     "K_Count_objects_from_a_larger_group",
+     "K_Represent_objects",
+     "K_Count_on_from_any_number",
+     "K_1_more",
+     "K_Count_backwards_within_10",
+     "K_1_less",
+     "K_Fewer_more_same",
+     "K_Less_than_greater_than_equal_to",
+     "K_Compare_numbers",
+     "K_Order_objects_and_numbers",
+     "K_Count_within_20",
+     "K_1_more_and_1_less",
+     "K_Estimate_on_a_number_line_to_20",
+     "K_Compare_numbers_to_20",
+     "K_Order_numbers_to_20",
+     "K_Count_from_20_to_50",
+     "K_20_30_40_and_50",
+     "K_Estimate_on_a_number_line_to_50",
+     "K_1_more_1_less",
+     "K_Count_from_50_to_100",
+     "K_Tens_to_100",
+     "K_Understand_10",
+     "K_Understand_11_12_and_13",
+     "K_Understand_14_15_and_16",
+     "K_Understand_17_18_and_19",
+     "K_Understand_20",
+     "K_Count_by_making_groups_of_tens",
+     "K_Groups_of_tens_and_ones",
+     "K_Partition_into_tens_and_ones",
+     "K_Sort_objects"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-counting-place-value-k/rung-pre.pdf",
+      "key": "rung-counting-place-value-k/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-counting-place-value-k/rung-post.pdf",
+      "key": "rung-counting-place-value-k/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "counting-place-value",
+    "strand_name": "Counting and Place Value",
+    "grade": "G1",
+    "items": "rung-counting-place-value-g1/items.json",
+    "critical_steps": [
+     "g1-flexibly-partition-numbers-to-100",
+     "g1-write-numbers-to-100-in-expanded-form",
+     "g1-10s-on-the-number-line-to-100",
+     "g1-estimate-numbers-on-a-number-line",
+     "g1-compare-objects",
+     "g1-compare-numbers",
+     "g1-count-on-to-120",
+     "g1-order-objects-and-numbers",
+     "g1-count-in-2s-5s-and-10s"
+    ],
+    "lessons": [
+     "G1_Flexibly_partition_numbers_to_100",
+     "G1_Write_numbers_to_100_in_expanded_form",
+     "G1_10s_on_the_number_line_to_100",
+     "G1_Estimate_numbers_on_a_number_line",
+     "G1_Compare_objects",
+     "G1_Compare_numbers",
+     "G1_Count_on_to_120",
+     "G1_Order_objects_and_numbers",
+     "G1_Count_in_2s_5s_and_10s"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-counting-place-value-g1/rung-pre.pdf",
+      "key": "rung-counting-place-value-g1/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-counting-place-value-g1/rung-post.pdf",
+      "key": "rung-counting-place-value-g1/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "counting-place-value",
+    "strand_name": "Counting and Place Value",
+    "grade": "G2",
+    "items": "rung-counting-place-value-g2/items.json",
+    "critical_steps": [
+     "g2-represent-numbers-to-100",
+     "g2-partition-numbers-to-100",
+     "g2-hundreds",
+     "g2-represent-numbers-to-1000",
+     "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+     "g2-partition-numbers-to-1000",
+     "g2-flexible-partitioning-of-numbers-to-1000",
+     "g2-hundreds-tens-and-ones",
+     "g2-count-in-50s",
+     "g2-number-line-to-100",
+     "g2-number-line-to-1000",
+     "g2-estimate-on-a-number-line-to-1000"
+    ],
+    "lessons": [
+     "G2_Represent_numbers_to_100",
+     "G2_Partition_numbers_to_100",
+     "G2_Hundreds",
+     "G2_Represent_numbers_to_1000",
+     "G2_Read_write_numbers_to_1000",
+     "G2_Partition_numbers_to_1000",
+     "G2_Flexible_partitioning_of_numbers_to_1000",
+     "G2_Hundreds_tens_and_ones",
+     "G2_Count_in_50s",
+     "G2_Number_line_to_100",
+     "G2_Number_line_to_1000",
+     "G2_Estimate_on_a_number_line_to_1000"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-counting-place-value-g2/rung-pre.pdf",
+      "key": "rung-counting-place-value-g2/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-counting-place-value-g2/rung-post.pdf",
+      "key": "rung-counting-place-value-g2/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "counting-place-value",
+    "strand_name": "Counting and Place Value",
+    "grade": "G3",
+    "items": "rung-counting-place-value-g3/items.json",
+    "critical_steps": [
+     "g3-partition-numbers-to-1000",
+     "g3-number-line-to-1000",
+     "g3-round-to-the-nearest-10",
+     "g3-round-to-the-nearest-100",
+     "g3-round-to-the-nearest-10-100-or-1000"
+    ],
+    "lessons": [
+     "G3_Partition_numbers_to_1000",
+     "G3_Number_line_to_1000",
+     "G3_Round_to_the_nearest_10",
+     "G3_Round_to_the_nearest_100",
+     "G3_Round_to_nearest_10_100_or_1000"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-counting-place-value-g3/rung-pre.pdf",
+      "key": "rung-counting-place-value-g3/rung-pre-key.pdf",
+      "items": 5,
+      "pages": 2
+     },
+     "post": {
+      "paper": "rung-counting-place-value-g3/rung-post.pdf",
+      "key": "rung-counting-place-value-g3/rung-post-key.pdf",
+      "items": 5,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "counting-place-value",
+    "strand_name": "Counting and Place Value",
+    "grade": "G4",
+    "items": "rung-counting-place-value-g4/items.json",
+    "critical_steps": [
+     "g4-numbers-to-10000",
+     "g4-numbers-to-100000",
+     "g4-numbers-to-1000000",
+     "g4-read-and-write-numbers-to-1000000",
+     "g4-powers-of-10",
+     "g4-10-100-1000-10000-100000-more-or-less",
+     "g4-partition-numbers-to-1000000",
+     "g4-number-line-to-1000000",
+     "g4-compare-and-order-numbers-to-100000",
+     "g4-compare-and-order-numbers-to-1000000",
+     "g4-round-to-the-nearest-10-100-or-1000",
+     "g4-round-within-100000",
+     "g4-round-within-1000000",
+     "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+     "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+    ],
+    "lessons": [
+     "G4_Numbers_to_10000",
+     "G4_Numbers_to_100000",
+     "G4_Numbers_to_1000000",
+     "G4_Read_and_write_numbers_to_1000000",
+     "G4_Powers_of_10",
+     "G4_10_100_1000_10000_100000_more_or_less",
+     "G4_Partition_numbers_to_1000000",
+     "G4_Number_line_to_1000000",
+     "G4_Compare_and_order_numbers_to_100000",
+     "G4_Compare_and_order_numbers_to_1000000",
+     "G4_Round_to_nearest_10_100_or_1000",
+     "G4_Round_within_100000",
+     "G4_Round_within_1000000",
+     "G4_Place_value_10_times_and_one_tenth",
+     "G4_Multiply_divide_multiples_of_10_basic_facts"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-counting-place-value-g4/rung-pre.pdf",
+      "key": "rung-counting-place-value-g4/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-counting-place-value-g4/rung-post.pdf",
+      "key": "rung-counting-place-value-g4/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "counting-place-value",
+    "strand_name": "Counting and Place Value",
+    "grade": "G5",
+    "items": "rung-counting-place-value-g5/items.json",
+    "critical_steps": [
+     "g5-numbers-to-1000000",
+     "g5-numbers-to-10000000",
+     "g5-read-and-write-numbers-to-10000000",
+     "g5-powers-of-10",
+     "g5-number-line-to-10000000"
+    ],
+    "lessons": [
+     "G5_Numbers_to_1000000",
+     "G5_Numbers_to_10000000",
+     "G5_Read_and_write_numbers_to_10000000",
+     "G5_Powers_of_10",
+     "G5_Number_line_to_10000000"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-counting-place-value-g5/rung-pre.pdf",
+      "key": "rung-counting-place-value-g5/rung-pre-key.pdf",
+      "items": 5,
+      "pages": 2
+     },
+     "post": {
+      "paper": "rung-counting-place-value-g5/rung-post.pdf",
+      "key": "rung-counting-place-value-g5/rung-post-key.pdf",
+      "items": 5,
+      "pages": 2
+     }
+    }
+   }
+  ],
+  "no_test": [
+   "Addition and Subtraction PK",
+   "Addition and Subtraction K",
+   "Addition and Subtraction G1",
+   "Addition and Subtraction G2",
+   "Addition and Subtraction G3",
+   "Addition and Subtraction G4",
+   "Multiplication, Division, Operations PK",
+   "Multiplication, Division, Operations K",
+   "Multiplication, Division, Operations G1",
+   "Multiplication, Division, Operations G2",
+   "Multiplication, Division, Operations G3",
+   "Multiplication, Division, Operations G4",
+   "Multiplication, Division, Operations G5",
+   "Fractions, Decimals and Percentages G1",
+   "Fractions, Decimals and Percentages G2",
+   "Fractions, Decimals and Percentages G3",
+   "Fractions, Decimals and Percentages G4",
+   "Fractions, Decimals and Percentages G5",
+   "Measurement PK",
+   "Measurement K",
+   "Measurement G1",
+   "Measurement G2",
+   "Measurement G3",
+   "Measurement G4",
+   "Measurement G5",
+   "Geometry PK",
+   "Geometry K",
+   "Geometry G1",
+   "Geometry G2",
+   "Geometry G3",
+   "Geometry G4",
+   "Geometry G5",
+   "Statistics and Data G1",
+   "Statistics and Data G2",
+   "Statistics and Data G3",
+   "Statistics and Data G4",
+   "Statistics and Data G5"
+  ]
  }
 }
