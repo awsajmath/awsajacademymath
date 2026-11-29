@@ -443,7 +443,7 @@ ${main}${tw}</body></html>`;
   let moreSteps = lsGet('twMore', '0') === '1';
   let supOpen = lsGet('gSupOpen', '0') === '1';
   const SUPT = 'Additional supports';
-  const isStuck = o => /^if stuck/i.test(o.label), isNP = o => /no.?pencil/i.test(o.label);
+  const isStuck = o => /^if stuck/i.test(o.label), isNP = o => /no.?pencil|no writing/i.test(o.label);
   const STEPS_SHOWN = 3;
   function scriptHtml(P) {
     let h = '';
@@ -471,7 +471,7 @@ ${main}${tw}</body></html>`;
       d.innerHTML = `<div class="gsih">${label}</div>` + (html || ''); return d; };
     const np = [...host.querySelectorAll('.gnopencil')].concat(teach ? [...teach.querySelectorAll('.gnopencil')] : []);
     const npo = P.other.filter(isNP);
-    if (np.length || npo.length) { const d = item('np', '✋ No-pencil way'); np.forEach(n => d.appendChild(n)); npo.forEach(o => d.insertAdjacentHTML('beforeend', `<div class="gsit">${o.html}</div>`)); out.push(d); }
+    if (np.length || npo.length) { const d = item('np', '✋ No writing access'); np.forEach(n => d.appendChild(n)); npo.forEach(o => d.insertAdjacentHTML('beforeend', `<div class="gsit">${o.html}</div>`)); out.push(d); }
     if (P.ell.length) out.push(item('ell', 'ELL', P.ell.map(x => `<div class="gsit">${x}</div>`).join('')));
     if (P.tier2.length) out.push(item('tier2', 'SPED / Tier 2', P.tier2.map(x => `<div class="gsit">${/^<b>SPED:/.test(x) ? x : '<b>Tier 2:</b> ' + x}</div>`).join('')));
     if (P.support) { const d = item('cv', '🧩 Visual / concrete'); P.support.open = true; d.appendChild(P.support); out.push(d); }
@@ -484,7 +484,7 @@ ${main}${tw}</body></html>`;
     const c = [];
     items.forEach(d => {
       const k = d.dataset.si;
-      if (k === 'np') c.push(['np', '✋ No-pencil']); else if (k === 'ell') c.push(['ell', 'ELL']); else if (k === 'tier2') c.push(['tier2', 'SPED / Tier 2']);
+      if (k === 'np') c.push(['np', '✋ No writing access']); else if (k === 'ell') c.push(['ell', 'ELL']); else if (k === 'tier2') c.push(['tier2', 'SPED / Tier 2']);
       else if (k === 'stuck') c.push(['stuck', 'If stuck']);
       else if (k === 'cv') { const h5 = [...d.querySelectorAll('h5')].map(x => x.textContent);
         if (h5.some(t => /concrete|hands/i.test(t))) c.push(['concrete', 'Concrete']);

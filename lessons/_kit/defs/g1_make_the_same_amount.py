@@ -294,7 +294,7 @@ set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 8 + 8 with your number cards.', choices=[15, 16, 17], answer=16, correct_when='Shows 16 (the number cards): 16', tool={'k': 'tenframe', 'count': 8, 'count2': 8}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 14', 'QR 15', 'QR 16'], answer='QR 15', correct_when='Points to or taps QR 15: QR 15', tool={'k': 'coins', 'bills': [10, 5], 'coins': []}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show missing number 1.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}], correct_when='Says 18 and 20 (or holds up the cards): 18, 20', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 2, 'labels': 'all', 'jumps': [[16, 18, '+2'], [18, 20, '+2']]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}], correct_when='Says 18 and 20 (or holds up the cards): 18, 20', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 2, 'labels': 'all', 'jumps': [[16, 18, '+2'], [18, 20, '+2']]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[45, 54], answer=54, correct_when='Points to or taps 54: 54', tool={'k': 'compare', 'a': 45, 'b': 54}),
     ],
     "prereq": [

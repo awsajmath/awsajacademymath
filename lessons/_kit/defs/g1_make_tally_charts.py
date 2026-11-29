@@ -401,13 +401,13 @@ _sst(L, {
 from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
-        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show missing number 1.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': 'Show missing number 2.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}], correct_when='Says 8 and 10 (or holds up the cards): 8, 10', tool={'k': 'numberline', 'from': 0, 'to': 12, 'step': 2, 'labels': 'all', 'jumps': [[6, 8, '+2'], [8, 10, '+2']]}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': 'Show the 2nd missing number.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}], correct_when='Says 8 and 10 (or holds up the cards): 8, 10', tool={'k': 'numberline', 'from': 0, 'to': 12, 'step': 2, 'labels': 'all', 'jumps': [[6, 8, '+2'], [8, 10, '+2']]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is a half shaded?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: yes', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[46, 47, 48], answer=47, correct_when='Shows 47 (the number cards): 47', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 47}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 30 + 20 with your number cards.', choices=[49, 50, 51], answer=50, correct_when='Shows 50 (the number cards): 50', tool={'k': 'bundles', 'tens': 5, 'ones': 0}),
     ],
     "prereq": [
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show missing number 1.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}], correct_when='Says 15 and 25 (or holds up the cards): 15, 25', tool={'k': 'numbertrack', 'from': 0, 'to': 30}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}], correct_when='Says 15 and 25 (or holds up the cards): 15, 25', tool={'k': 'numbertrack', 'from': 0, 'to': 30}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): 12', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 2}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 circles', tool={'k': 'objects', 'items': [{'kind': 'ball', 'n': 4}]}),
     ],

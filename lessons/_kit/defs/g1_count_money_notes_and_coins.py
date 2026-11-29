@@ -298,7 +298,7 @@ set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 9 + 6 with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 (the number cards): 15', tool={'k': 'tenframe', 'count': 9, 'count2': 6}),
         dict(mode='tap', card='picture', prompt='Point to the fraction that is shaded.', choices=['1 half', '1 third', '1 quarter'], answer='1 half', correct_when='Points to or taps 1 half: 1 half', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show missing number 1.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}], correct_when='Says 20 and 25 (or holds up the cards): 20, 25', tool={'k': 'numberline', 'from': 0, 'to': 25, 'step': 5, 'jumps': [[15, 20, '+5'], [20, 25, '+5']]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}], correct_when='Says 20 and 25 (or holds up the cards): 20, 25', tool={'k': 'numberline', 'from': 0, 'to': 25, 'step': 5, 'jumps': [[15, 20, '+5'], [20, 25, '+5']]}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 60 − 10 with your number cards.', choices=[49, 50, 51], answer=50, correct_when='Shows 50 (the number cards): 50', tool={'k': 'bundles', 'tens': 6, 'ones': 0}),
     ],
     "prereq": [

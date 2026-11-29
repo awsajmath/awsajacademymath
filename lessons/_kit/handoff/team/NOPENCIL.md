@@ -1,4 +1,11 @@
-# ✋ No-pencil way (PK pilot, 28 Nov)
+# ✋ No writing access (code name: nopencil; PK pilot, 28 Nov)
+
+**Name (Tim, 29 Nov):** teachers see **"No writing access"** everywhere: the Supports tab and strip ("✋ No writing
+access"), the classic guide, the board's heading, the A+ header button, the Lesson menu ("No writing access cards"), the
+cards sheets, the master sets and the teacher guide. The old name was "No-pencil way". Behind the scenes the code keeps
+nopencil / np (file names, CSS classes, data keys, the W key) on purpose, so saved settings and tests keep working;
+teachers never see those names. This document still uses "No-pencil way" in its older sections.
+
 
 Tim (curriculum lead): "the lessons for grades PK-2 need to be designed whereby they can be taught to students who cannot
 write. So we will keep the writing/papers/sheets/assessments BUT ... the lesson/problems can be done without writing if
@@ -285,6 +292,17 @@ match ways for "Match the shape to its name" pair the name with the shape's lett
   G2_Partition_the_whole fail, and they fail the same way at rel2 (slash fractions in their slides). Full check
   (with layout) is empty on 6 sample lessons (PK, K, G1, G2).
 - Still adult-checked: single-answer points whose answer gives no position on the picture (PK 362, K 213, G1 67, G2 174).
+
+## 29 Nov, later
+- **Master set: core + extras.** `lessons/cards/master.pdf` is the core set for every child (6 pages: numbers 0-20,
+  yes / no, same / different, more / less / fewer, true / false, <, =, >). `master_time_fractions.pdf` (5 pages: fraction
+  cards and o'clock / half past clocks) and `master_digits.pdf` (2 pages: digit and arrow cards) are for Grade 1 and 2.
+  The card rows are 80 mm now (84 mm pushed each page's footer onto a page of its own); all 506 cards sheets were rebuilt.
+- **Teacher guide:** `lessons/cards/nopencil_guide.pdf` (one A4 page, made by `_kit/nopencil_guide.py`): before the
+  lesson, in the lesson, several answers and steps, the 7 ways, the adult or instructional assistant, tips, where to find it.
+- **Step wording:** a blank with no words around it now says "Show the 2nd missing number." (94 lessons re-rendered).
+- Coverage check (29 Nov): every problem in all 506 PK-G2 lessons (PK 110, K 119, G1 128, G2 149) has a No writing
+  access way; 0 problems without one.
 
 ## For Tim to decide before K-G2
 - **Adult-checked points** (362 PK problems: "Find the cone", "Circle the heavier one" where the answer gives no position):

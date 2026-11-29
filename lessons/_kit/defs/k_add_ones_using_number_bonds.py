@@ -364,7 +364,7 @@ from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='fingers', prompt='Show how many dots with your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9', tool={'k': 'dotcards', 'n': 9, 'layout': 'scatter'}),
-        dict(mode='hold_up', card='number', prompt='Count out loud.', steps=[{'prompt': 'Show missing number 1.', 'choices': [13, 14, 15], 'answer': 14, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 14, 15', tool={'k': 'numbertrack', 'from': 10, 'to': 16, 'hide': [14, 15], 'marker': 12}),
+        dict(mode='hold_up', card='number', prompt='Count out loud.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [13, 14, 15], 'answer': 14, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 14, 15', tool={'k': 'numbertrack', 'from': 10, 'to': 16, 'hide': [14, 15], 'marker': 12}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'partwhole', 'whole': 7, 'parts': [5, '?']}),
         dict(mode='point', prompt='Point to the triangle.', at='middle', correct_when='Points to the triangle (in the middle)', tool={'k': 'shapes2d', 'shapes': ['square', 'triangle', 'circle'], 'hideNames': True}),
     ],

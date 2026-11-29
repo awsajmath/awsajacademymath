@@ -270,7 +270,7 @@ set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 16 − 8 on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'tenframe', 'count': 10, 'count2': 6}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['24 dh', '25 dh', '26 dh'], answer='25 dh', correct_when='Points to or taps 25 dh: 25 dh', tool={'k': 'coins', 'bills': [], 'coins': [10, 10, 5]}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show missing number 1.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [54, 55, 56], 'answer': 55, 'card': 'number'}], correct_when='Says 50 and 55 (or holds up the cards): 50, 55', tool={'k': 'numberline', 'from': 30, 'to': 60, 'step': 5, 'jumps': [[45, 50, '+5'], [50, 55, '+5']]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [54, 55, 56], 'answer': 55, 'card': 'number'}], correct_when='Says 50 and 55 (or holds up the cards): 50, 55', tool={'k': 'numberline', 'from': 30, 'to': 60, 'step': 5, 'jumps': [[45, 50, '+5'], [50, 55, '+5']]}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 3 + 7 on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'tenframe', 'count': 3}),
     ],
     "prereq": [

@@ -341,7 +341,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'tenframe', 'count': 4, 'count2': 3}),
     ],
     "prereq": [
-        dict(mode='hold_up', card='number', prompt='Say the numbers.', steps=[{'prompt': 'Show missing number 1.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [13, 14, 15], 'answer': 14, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 12, 14', tool={'k': 'numbertrack', 'from': 10, 'to': 14, 'hide': [12, 14]}),
+        dict(mode='hold_up', card='number', prompt='Say the numbers.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [13, 14, 15], 'answer': 14, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 12, 14', tool={'k': 'numbertrack', 'from': 10, 'to': 14, 'hide': [12, 14]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[15, 16, 17], answer=16, correct_when='Shows the 16 card: 16', tool={'k': 'numbertrack', 'from': 12, 'to': 18, 'marker': 15, 'hide': [16]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[13, 14, 15], answer=14, correct_when='Shows the 14 card: 14', tool={'k': 'numbertrack', 'from': 12, 'to': 18, 'marker': 15, 'hide': [14]}),
     ],

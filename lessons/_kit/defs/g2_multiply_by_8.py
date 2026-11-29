@@ -266,7 +266,7 @@ from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 5 × 4 with your number cards.', choices=[10, 20, 30], answer=20, correct_when='Shows 20 (the number cards): 20', tool={'k': 'array', 'rows': 4, 'cols': 5}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 60, 70', tool={'k': 'numberline', 'from': 30, 'to': 70, 'step': 10, 'labels': 'all'}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 60, 70', tool={'k': 'numberline', 'from': 30, 'to': 70, 'step': 10, 'labels': 'all'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): 12', tool={'k': 'tenframe', 'count': 6, 'count2': 6}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 47 + 35 with your number cards.', choices=[81, 82, 83], answer=82, correct_when='Shows 82 (the number cards): 82'),
     ],

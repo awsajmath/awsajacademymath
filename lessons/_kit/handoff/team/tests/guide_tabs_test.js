@@ -17,7 +17,7 @@ const SLUGS = argv.length ? argv : ['pk-1-more', 'k-part-whole-model', 'g1-add-a
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.pdf': 'application/pdf', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2' };
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
-const SUPPORT_H = /^(ell|tier 2|sped|if stuck|no.?pencil)/i;
+const SUPPORT_H = /^(ell|tier 2|sped|if stuck|no.?pencil|no writing)/i;
 
 // in the page: the original note of the slide (or of box `pick`), as sections { h, where, snip }
 const SECTIONS = `(i, pick) => {

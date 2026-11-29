@@ -382,7 +382,7 @@ set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 9 + 6 with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 (the number cards): 15', tool={'k': 'tenframe', 'count': 9, 'count2': 6}),
         dict(mode='hold_up', card='number', prompt='Show how many with your number cards.', choices=[24, 25, 26], answer=25, correct_when='Shows 25 (the number cards): 25', tool={'k': 'bundles', 'tens': 2, 'ones': 5}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show missing number 1.', 'choices': [44, 45, 46], 'answer': 45, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}], correct_when='Says 45 and 50 (or holds up the cards): 45, 50', tool={'k': 'hundred', 'window': [21, 50], 'multiples': 5, 'hide': [45, 50]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [44, 45, 46], 'answer': 45, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}], correct_when='Says 45 and 50 (or holds up the cards): 45, 50', tool={'k': 'hundred', 'window': [21, 50], 'multiples': 5, 'hide': [45, 50]}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows <: <', tool={'k': 'compare', 'a': 45, 'b': 54}),
     ],
     "prereq": [

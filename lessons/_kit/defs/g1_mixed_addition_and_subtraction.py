@@ -554,7 +554,7 @@ set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 8 + 8 with your number cards.', choices=[15, 16, 17], answer=16, correct_when='Shows 16 (the number cards): 16', tool={'k': 'tenframe', 'count': 8, 'frames': 2, 'count2': 8}),
         dict(mode='tap', card='word', prompt='Point to the right time.', choices=["2 o'clock", "3 o'clock", "4 o'clock"], answer="3 o'clock", correct_when="Points to or taps 3 o'clock: 3 o’clock", tool={'k': 'clock', 'time': '3:00', 'digital': False, 'hands': True}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show missing number 1.', 'choices': [98, 99, 100], 'answer': 99, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [99, 100, 101], 'answer': 100, 'card': 'number'}], correct_when='Says 99 and 100 (or holds up the cards): 99, 100', tool={'k': 'hundred', 'shade': [97, 98, 99, 100], 'end': 100, 'window': [81, 100]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [98, 99, 100], 'answer': 99, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [99, 100, 101], 'answer': 100, 'card': 'number'}], correct_when='Says 99 and 100 (or holds up the cards): 99, 100', tool={'k': 'hundred', 'shade': [97, 98, 99, 100], 'end': 100, 'window': [81, 100]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[55, 56, 57], answer=56, correct_when='Shows 56 (the number cards): 56', tool={'k': 'bundles', 'tens': 4, 'ones': 6}),
     ],
     "prereq": [

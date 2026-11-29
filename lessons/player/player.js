@@ -1550,10 +1550,10 @@
   // the problem has a ✋ No-pencil way: a small chip on its best-tools top row opens it in Additional supports (Tim, 28 Nov)
   function npChip(el, host) {
     const old = el.querySelector('.gbnp'); if (old) old.remove();
-    const np = host && (host.querySelector('.gnopencil, .gsi-np') || [...host.querySelectorAll('.gbh, .gsub, h4')].some(x => /no.?pencil/i.test(x.textContent)));
+    const np = host && (host.querySelector('.gnopencil, .gsi-np') || [...host.querySelectorAll('.gbh, .gsub, h4')].some(x => /no.?pencil|no writing/i.test(x.textContent)));
     if (!np) return;
     const b = document.createElement('button'); b.type = 'button'; b.className = 'gbnp'; b.dataset.si = 'np';
-    b.textContent = '✋ No-pencil'; b.title = 'Open the No-pencil way in Additional supports';
+    b.textContent = '✋ No writing access'; b.title = 'Open No writing access in Additional supports';
     b.onclick = e => { e.stopPropagation(); const N = window.AwsajNav; if (N && N.openSupport) N.openSupport(host, 'np'); };
     (el.querySelector('.gbrow') || el).appendChild(b);
   }

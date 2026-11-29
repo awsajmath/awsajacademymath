@@ -266,7 +266,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='tap', card='word', prompt='Point to the right time.', choices=['quarter past 6', 'half past 6', 'quarter to 6'], answer='quarter past 6', correct_when='Points to or taps quarter past 6: 6 (quarter past 6)', tool={'k': 'clock', 'time': '6:15'}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show missing number 1.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}], correct_when='Says 20 and 25 (or holds up the cards): 20, 25', tool={'k': 'numberline', 'from': 0, 'to': 60, 'step': 5}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}], correct_when='Says 20 and 25 (or holds up the cards): 20, 25', tool={'k': 'numberline', 'from': 0, 'to': 60, 'step': 5}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['long', 'short'], answer='long', correct_when='Shows long: long', tool={'k': 'clock', 'time': '3:00'}),
     ],
     "ido": [

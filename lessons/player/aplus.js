@@ -487,7 +487,7 @@
     /* ================================================================ the deck: tabs and panes */
     function meta(id) {
       if (id === 'guide') return { icon: '📘', name: 'Guide', full: 'Guide (teacher wording)' };
-      if (id === 'support') return { icon: '🧩', name: 'Additional supports', full: 'Additional supports (No-pencil, ELL, SPED / Tier 2, visual / concrete, if stuck)' };
+      if (id === 'support') return { icon: '🧩', name: 'Additional supports', full: 'Additional supports (No writing access, ELL, SPED / Tier 2, visual / concrete, if stuck)' };
       if (id === 'contents') return { icon: '☰', name: 'Contents', full: 'Contents (parts and problems)' };
       const w = W[kOf(id)], t = w && TOOLS[w.k];
       const full = w ? ((w.el.querySelector('.ph .pt') || {}).textContent || (t ? t[0] : w.k)).trim() : id;
@@ -629,7 +629,7 @@
       const body = $('.gsplit .gsup-body', host);
       const items = body ? [...body.children].filter(x => x.matches('.gsi')) : [];
       const late = [...host.querySelectorAll('.gnopencil')].filter(x => !x.closest('.gsplit'));   // a No-pencil way added after the guide was drawn
-      if (late.length && !items.some(x => x.dataset.si === 'np')) { const d = h('div', 'gsi gsi-np', '<div class="gsih">✋ No-pencil way</div>'); d.dataset.si = 'np';
+      if (late.length && !items.some(x => x.dataset.si === 'np')) { const d = h('div', 'gsi gsi-np', '<div class="gsih">✋ No writing access</div>'); d.dataset.si = 'np';
         late.forEach(n => d.appendChild(n.cloneNode(true))); items.unshift(d); }
       if (!body) { const sup = [...host.querySelectorAll('details.gsupport')][0];
         if (sup) { const d = h('div', 'gsi gsi-cv', '<div class="gsih">🧩 Visual / concrete</div>'); d.dataset.si = 'cv'; d.appendChild(sup.cloneNode(true)); items.push(d); } }

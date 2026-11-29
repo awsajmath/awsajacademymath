@@ -51,7 +51,7 @@
     const ch = e.steps ? `<span class="np-ch">${e.steps.map((t, i) => `<i>${i + 1}. ${esc(t.answer)}</i>`).join('')}</span>`
       : e.choices && e.mode !== 'point' ? `<span class="np-ch">${e.choices.map(c => `<i${e.answers && e.answers.some(a => same(a, c)) ? ' class="np-a"' : ''}>${esc(c)}</i>`).join('')}</span>` : '';
     const word2 = e.steps ? `${word} · ${e.steps.length} steps` : e.answers ? `${word} · ${e.answers.length} answers` : word;
-    d.innerHTML = `<div class="np-sh"><b>✋ No-pencil way</b><span class="np-m">${ic} ${esc(word2)}</span></div>
+    d.innerHTML = `<div class="np-sh"><b>✋ No writing access</b><span class="np-m">${ic} ${esc(word2)}</span></div>
       <p class="np-sp">“${esc(e.prompt)}”${ch}</p>${e.frame ? `<p class="np-fr">Frame: “${esc(e.frame)}”</p>` : ''}
       <p class="np-cw"><b>Correct when:</b> ${esc(e.correct_when)}</p>
       <div class="np-sb">${e.tool ? `<button class="np-open" type="button">Open ${esc(toolName(e.tool.k))}</button>` : ''}<button class="np-board" type="button">✋ On the board</button>${CARDS ? `<a class="np-cards" href="${esc(CARDS)}" target="_blank" rel="noopener">🖨 Answer cards</a>` : ''}</div>`;
@@ -108,17 +108,17 @@
   function buttons() {
     const bar = $('#bar');
     if (bar && !$('#npBtn')) {
-      const b = document.createElement('button'); b.id = 'npBtn'; b.type = 'button'; b.title = 'No-pencil way: answer this problem on the board (W)'; b.textContent = '✋';
+      const b = document.createElement('button'); b.id = 'npBtn'; b.type = 'button'; b.title = 'No writing access: answer this problem on the board (W)'; b.textContent = '✋';
       b.onclick = () => openBoard(); const g = $('#slideBtns'); bar.insertBefore(b, g || null);
       if (CARDS && !$('#npCardsBtn')) {
-        const a = document.createElement('a'); a.id = 'npCardsBtn'; a.href = CARDS; a.target = '_blank'; a.rel = 'noopener'; a.title = 'No-pencil answer cards to print';
+        const a = document.createElement('a'); a.id = 'npCardsBtn'; a.href = CARDS; a.target = '_blank'; a.rel = 'noopener'; a.title = 'No writing access cards to print';
         a.innerHTML = '<button type="button">✋🖨 Cards</button>'; const xp = $('#xpBtn'); bar.insertBefore(a, xp ? xp.nextSibling : null);
       }
     }
     const hdr = $('#aphdr');
     if (hdr && !$('#apNp')) {
-      const b = document.createElement('button'); b.className = 'ap-btn'; b.id = 'apNp'; b.type = 'button'; b.title = 'No-pencil way: answer this problem on the board (W)';
-      b.innerHTML = '<span class="np-hand" aria-hidden="true">✋</span><span class="bl">No-pencil</span>'; b.onclick = () => openBoard();
+      const b = document.createElement('button'); b.className = 'ap-btn'; b.id = 'apNp'; b.type = 'button'; b.title = 'No writing access: answer this problem on the board (W)';
+      b.innerHTML = '<span class="np-hand" aria-hidden="true">✋</span><span class="bl">No writing access</span>'; b.onclick = () => openBoard();
       hdr.insertBefore(b, $('#apLesson') || null);
     }
     const on = slideItems().length > 0;
@@ -127,7 +127,7 @@
     const pr = $('.ap-mm[data-cmd="print"]');
     if (CARDS && pr && !pr.parentNode.querySelector('.np-mm')) {
       const a = document.createElement('a'); a.className = 'ap-mm np-mm'; a.href = CARDS; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('role', 'menuitem');
-      a.innerHTML = '<span class="np-hand" aria-hidden="true">✋</span><span>No-pencil answer cards<small>print, cut, hold up</small></span>';
+      a.innerHTML = '<span class="np-hand" aria-hidden="true">✋</span><span>No writing access cards<small>print, cut, hold up</small></span>';
       pr.parentNode.insertBefore(a, pr.nextSibling);
     }
   }
@@ -150,10 +150,10 @@
     const e = NP[key]; if (!e) return;
     closeBoard();
     if (e.mode === 'build') return build(e);
-    ov = document.createElement('div'); ov.id = 'npOv'; ov.className = 'np-ov'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'No-pencil way');
+    ov = document.createElement('div'); ov.id = 'npOv'; ov.className = 'np-ov'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'No writing access');
     const tabs = items.length > 1 ? items.map((it, i) => `<button type="button" class="np-tab${it.key === key ? ' on' : ''}" data-k="${esc(it.key)}" title="${esc(NP[it.key].label)}">${i + 1}</button>`).join('') : '';
     const [ic] = MODES[e.mode] || ['✋'];
-    ov.innerHTML = `<div class="np-box"><div class="np-top"><b>✋ No-pencil way</b><span class="np-lbl">${esc(e.label || '')}</span><span class="np-tabs">${tabs}</span><button type="button" class="np-x" aria-label="Close" title="Close (Esc)">✕</button></div>
+    ov.innerHTML = `<div class="np-box"><div class="np-top"><b>✋ No writing access</b><span class="np-lbl">${esc(e.label || '')}</span><span class="np-tabs">${tabs}</span><button type="button" class="np-x" aria-label="Close" title="Close (Esc)">✕</button></div>
       <div class="np-q"><span class="np-ic">${ic}</span>${esc(e.prompt)}</div><div class="np-body"></div>
       <div class="np-ok" aria-live="polite"></div>
       <details class="np-adult"><summary>For the adult</summary><p><b>Correct when:</b> ${esc(e.correct_when)}</p></details></div>`;
