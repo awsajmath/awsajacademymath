@@ -774,14 +774,15 @@ function MaGradeLessons({ grade }) {
     React.createElement("div", { id: "maLessonList", style: { display: "grid", gap: 8, minWidth: 0 } },
       React.createElement("p", { style: { fontSize: 15, fontWeight: 700, color: "var(--ink-2)", margin: "0 0 2px" } }, code(sel, u), " · ", u.n, " · ", u.a, "–", u.z),
       steps.map((st, i) => { const cl = typeof customLesson === "function" ? customLesson(st.g || grade.id, st.n, u.kind ? (st.b == null ? undefined : st.b) : sel, st.s, st.wk) : null;
-        return React.createElement("div", { key: i, "data-lesson-row": i, style: { display: "flex", alignItems: "center", gap: 12, minHeight: 60, padding: "8px 12px", border: "1px solid var(--line)", borderRadius: 14, background: "var(--paper)" } },
+        return React.createElement("div", { key: i, "data-lesson-row": i, style: { display: "flex", flexWrap: "wrap", alignItems: "center", gap: 12, minHeight: 60, padding: "8px 12px", border: "1px solid var(--line)", borderRadius: 14, background: "var(--paper)" } },
           React.createElement("span", { className: "mono", style: { minWidth: 28, fontSize: 15, fontWeight: 700, color: "var(--ink-2)", textAlign: "right" } }, i + 1),
-          React.createElement("span", { style: { flex: 1, minWidth: 0 } }, React.createElement("b", { style: { display: "block", fontSize: 16.5, fontWeight: 600 } }, st.n),
+          React.createElement("span", { style: { flex: "1 1 200px", minWidth: 0 } }, React.createElement("b", { style: { display: "block", fontSize: 16.5, fontWeight: 600 } }, st.n),
             React.createElement("span", { style: { fontSize: 13.5, color: "var(--ink-2)" } }, st.wk, (st.c || []).length ? " · " + st.c.join(" · ") : "", st.f === "committee" ? " · Common Core lesson to build" : "")),
           cl ? React.createElement(React.Fragment, null,
             cl.sheet && React.createElement("a", { href: cl.path + "#sheet", target: "_blank", rel: "noreferrer", title: "The student sheet, in the lesson (Sheet view)", style: MA_B }, React.createElement(MaIc, { n: "sheet", s: 18 }), "Sheet"),
-            React.createElement("a", { href: cl.path + "group.html", target: "_blank", rel: "noreferrer", "data-group-view": cl.path, title: "Group view: one page for the adult leading one group", style: MA_B }, React.createElement(MaIc, { n: "group", s: 18 }), "Group"),
-            React.createElement("a", { href: cl.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": cl.path, title: "Open the lesson", style: MA_PRI }, React.createElement(MaIc, { n: "play", s: 18 }), "Open"))
+            React.createElement("a", { href: cl.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": cl.path, title: "The lesson slides, with pens, tools and teacher notes", style: MA_PRI }, React.createElement(MaIc, { n: "play", s: 18 }), "Slides"),
+            React.createElement("a", { href: cl.path + "#print", target: "_blank", rel: "noreferrer", "data-print-lesson": cl.path, title: "Print: tick the parts you want, then print or save as PDF", style: MA_B }, React.createElement(MaIc, { n: "print", s: 18 }), "Print"),
+            React.createElement("a", { href: cl.path + "group.html", target: "_blank", rel: "noreferrer", "data-group-view": cl.path, title: "Group view: one page for the adult leading one group", style: MA_B }, React.createElement(MaIc, { n: "group", s: 18 }), "Group"))
             : React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, "Not built yet")); }),
       React.createElement(MaAssessWhen, { key: "aw" + grade.id + sel, grade: grade.id, b: sel }),
       React.createElement(MaIvPanel, { key: grade.id + sel, grade: grade.id, b: sel }),
