@@ -162,7 +162,7 @@
   const PPARTS = [['warm', 'flame', 'Warm-up / prerequisites', 'The warm-up and the "what do I already know?" check'],
     ['lesson', 'file-text', 'Lesson (student sheet)', 'I Do, We Do, You Do and the exit ticket'],
     ['extra', 'plus', 'Extra Practice', 'More problems for early finishers or another day'],
-    ['twl', 'speech', 'Teacher wording: Lesson', 'Every problem, with the Visual / concrete support cards'],
+    ['twl', 'speech', 'Teacher wording: Lesson', 'Every problem, with the Concrete/visual access cards'],
     ['twx', 'speech', 'Teacher wording: Extra Practice', 'The Extra Practice problems']];
   const hasStudent = !!(L.sheet || L.sheetHtml);
   const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : true;
@@ -195,8 +195,8 @@
   const TW_SEC = { 'Warm-up': 'warm', Check: 'warm', Learn: 'ido', 'I Do': 'ido', 'We Do': 'wedo', 'You Do': 'youdo', Exit: 'exit', XP: 'xp' };
   const TW_PARTS = [['warm', 'Warm-up'], ['ido', 'I Do'], ['wedo', 'We Do'], ['youdo', 'You Do'], ['exit', 'Exit ticket'], ['xp', 'Extra Practice']];
   const TW_TOOLS = [['toolnotes', 'Tool notes', 'The "Best tools" and "Tools" lines'], ['toolpics', 'Tool pictures', 'Pictures of the tools, where the wording has them']];
-  const TW_SUPS = [['sup', 'Additional supports', 'The visual / concrete support card'], ['ell', 'ELL access', 'Language help for English learners'],
-    ['tier2', 'Tier 2-3 access', 'Tier 2 / SPED steps'], ['visual', 'Concrete/visual access', 'The Concrete and Visual parts of the support card'],
+  const TW_SUPS = [['sup', 'Additional supports', 'The concrete/visual support card'], ['ell', 'ELL access', 'Language help for English learners'],
+    ['tier2', 'Tier 2-3 access', 'Small-step help for Tier 2-3 and SPED'], ['visual', 'Concrete/visual access', 'The Concrete and Visual parts of the support card'],
     ['nowrite', 'No writing access', 'The no-pencil way to answer, where the wording has it']];
   const TW_KEYS = TW_PARTS.concat(TW_TOOLS, TW_SUPS).map(x => x[0]);
   let twOpt = (() => { const o = {}; TW_KEYS.forEach(k => { o[k] = true; });
@@ -400,9 +400,9 @@ ${main}${tw}</body></html>`;
     ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
     ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
     ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],
-    ['acc', /^(ell|tier 2|sped)/i, 'ELL / Tier 2']];
+    ['acc', /^(ell|tier 2|sped)/i, 'ELL access / Tier 2-3 access']];
   const GMAIN = /^(introduce|teaching point|how to do it|teacher words|watch for)$/i;
-  const GSUB = { 'ell access': 'ELL', 'tier 2 access': 'Tier 2', 'sped access': 'SPED' };
+  const GSUB = { 'ell access': 'ELL access', 'tier 2 access': 'Tier 2-3 access', 'tier 2-3 access': 'Tier 2-3 access', 'sped access': 'SPED' };
   const STU_RE = /^\s*(“|")?\s*in this (lesson|problem|part)\b/i;
   const ORDER_K = ['stu', 'pt', 'do', 'say', 'watch', 'acc', 'oth'];
   const noteKind = t => { const k = GKIND.find(g => g[1].test(t.trim())); return k ? k : ['oth', null, t.trim()]; };
@@ -535,10 +535,10 @@ ${main}${tw}</body></html>`;
       d.innerHTML = `<div class="gsih">${label}</div>` + (html || ''); return d; };
     const np = [...host.querySelectorAll('.gnopencil')].concat(teach ? [...teach.querySelectorAll('.gnopencil')] : []);
     const npo = P.other.filter(isNP);
-    if (np.length || npo.length) { const d = item('np', '✋ No-pencil way'); np.forEach(n => d.appendChild(n)); npo.forEach(o => d.insertAdjacentHTML('beforeend', `<div class="gsit">${o.html}</div>`)); out.push(d); }
-    if (P.ell.length) out.push(item('ell', 'ELL', P.ell.map(x => `<div class="gsit">${x}</div>`).join('')));
-    if (P.tier2.length) out.push(item('tier2', 'SPED / Tier 2', P.tier2.map(x => `<div class="gsit">${/^<b>SPED:/.test(x) ? x : '<b>Tier 2:</b> ' + x}</div>`).join('')));
-    if (P.support) { const d = item('cv', '🧩 Visual / concrete'); P.support.open = true; d.appendChild(P.support); out.push(d); }
+    if (np.length || npo.length) { const d = item('np', '✋ No writing access'); np.forEach(n => d.appendChild(n)); npo.forEach(o => d.insertAdjacentHTML('beforeend', `<div class="gsit">${o.html}</div>`)); out.push(d); }
+    if (P.ell.length) out.push(item('ell', 'ELL access', P.ell.map(x => `<div class="gsit">${x}</div>`).join('')));
+    if (P.tier2.length) out.push(item('tier2', 'Tier 2-3 access', P.tier2.map(x => `<div class="gsit">${/^<b>SPED:/.test(x) ? x : '<b>Tier 2-3 access:</b> ' + x}</div>`).join('')));
+    if (P.support) { const d = item('cv', '🧩 Concrete/visual access'); P.support.open = true; d.appendChild(P.support); out.push(d); }
     const st = P.other.filter(isStuck);
     if (st.length) out.push(item('stuck', 'If stuck', st.map(o => `<div class="gsit">${o.html}</div>`).join('')));
     return out;
@@ -548,12 +548,12 @@ ${main}${tw}</body></html>`;
     const c = [];
     items.forEach(d => {
       const k = d.dataset.si;
-      if (k === 'np') c.push(['np', '✋ No-pencil']); else if (k === 'ell') c.push(['ell', 'ELL']); else if (k === 'tier2') c.push(['tier2', 'SPED / Tier 2']);
+      if (k === 'np') c.push(['np', '✋ No writing access']); else if (k === 'ell') c.push(['ell', 'ELL access']); else if (k === 'tier2') c.push(['tier2', 'Tier 2-3 access']);
       else if (k === 'stuck') c.push(['stuck', 'If stuck']);
       else if (k === 'cv') { const h5 = [...d.querySelectorAll('h5')].map(x => x.textContent);
         if (h5.some(t => /concrete|hands/i.test(t))) c.push(['concrete', 'Concrete']);
         if (h5.some(t => /visual|picture|draw/i.test(t))) c.push(['visual', 'Visual']);
-        if (!h5.some(t => /concrete|hands|visual|picture|draw/i.test(t))) c.push(['cv', 'Visual / concrete']); }
+        if (!h5.some(t => /concrete|hands|visual|picture|draw/i.test(t))) c.push(['cv', 'Concrete/visual access']); }
     });
     return c;
   }
@@ -675,8 +675,8 @@ ${main}${tw}</body></html>`;
     c.querySelectorAll('img, svg, canvas').forEach(x => { if (!twOn('toolpics')) x.remove(); else x.classList.add('tw-toolpics'); });
   }
   const twOther = P => P.other.filter(o => !TW_NW.test(o.label) || twOn('nowrite')).map(o => Object.assign({}, o, { nw: TW_NW.test(o.label) }));
-  const twAcc = P => (twOn('ell') ? P.ell.map(x => `<span class="tw-ell"><b>ELL:</b> ${x}</span>`) : [])
-    .concat(twOn('tier2') ? P.tier2.map(x => `<span class="tw-tier2"><b>Tier 2:</b> ${x}</span>`) : []);
+  const twAcc = P => (twOn('ell') ? P.ell.map(x => `<span class="tw-ell"><b>ELL access:</b> ${x}</span>`) : [])
+    .concat(twOn('tier2') ? P.tier2.map(x => `<span class="tw-tier2"><b>Tier 2-3 access:</b> ${x}</span>`) : []);
   // one entry per problem: { label, q, P, same } (P = the note in parts; same = the label of the problem with the same note)
   function entries(p) {
     const out = [], seen = new Set(); let prev = null;
@@ -712,10 +712,10 @@ ${main}${tw}</body></html>`;
     twOther(P).forEach(o => { h += (o.nw ? '<div class="tw-nowrite">' : '') + `<h5 class="do">${esc(o.label)}</h5><p>${o.html}</p>` + (o.nw ? '</div>' : ''); });
     if (P.say.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
     if (P.watch.length) h += `<h5 class="watch">Watch for</h5><p>${P.watch.map(watchHtml).join('<br>')}</p>`;
-    const acc = twAcc(P); if (acc.length) h += `<h5 class="ell">Additional supports: ELL / Tier 2</h5><p>${acc.join('<br>')}</p>`;
+    const acc = twAcc(P); if (acc.length) h += `<h5 class="ell">Additional supports: ELL access / Tier 2-3 access</h5><p>${acc.join('<br>')}</p>`;
     const bt = twOn('toolnotes') && bestText(P); if (bt) h += `<div class="tl bt tw-toolnotes"><b>Best tools:</b> ${bt}</div>`;
     const t = twOn('toolnotes') && toolsText(P); if (t) h += `<div class="tl tw-toolnotes"><b>Tools:</b> ${t}</div>`;
-    const s = supportHtml(P); if (s) h += `<div class="sup tw-sup"><h5>🧩 Additional supports: visual / concrete</h5>${s}</div>`;
+    const s = supportHtml(P); if (s) h += `<div class="sup tw-sup"><h5>🧩 Concrete/visual access</h5>${s}</div>`;
     return h + '</div>';
   }
   function row(e) {
@@ -730,7 +730,7 @@ ${main}${tw}</body></html>`;
     const c4 = P.watch.map(watchHtml).join('<br>');
     const c5 = twAcc(P).join('<br>');
     const s = supportHtml(P);
-    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>` + (s ? `<tr class="suprow tw-sup"><td class="suph">🧩 Additional supports: visual / concrete</td><td colspan="4" class="sup">${s}</td></tr>` : '');
+    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>` + (s ? `<tr class="suprow tw-sup"><td class="suph">🧩 Concrete/visual access</td><td colspan="4" class="sup">${s}</td></tr>` : '');
   }
   function teacherDoc(which, layout, opt) { const T = teacherParts(which, layout, opt); return T.doc; }
   // the teacher wording as parts: { css, body, doc (a whole A4 document), portrait }; opt.warm === false leaves out the
@@ -741,7 +741,7 @@ ${main}${tw}</body></html>`;
     const parts_ = TOC.filter(p => (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')) && twOn(TW_SEC[p.sec] || ''));
     const what = which === 'xp' ? 'Extra Practice' : which === 'both' ? 'Lesson and Extra Practice' : 'Lesson';
     let body = '';
-    const THEAD = '<thead><tr><th>Problem</th><th class="do">Do</th><th class="say">Say</th><th class="watch">Watch for</th><th class="ell">ELL / Tier 2</th></tr></thead>';
+    const THEAD = '<thead><tr><th>Problem</th><th class="do">Do</th><th class="say">Say</th><th class="watch">Watch for</th><th class="ell">ELL access / Tier 2-3 access</th></tr></thead>';
     [parts_.filter(p => !p.xp), parts_.filter(p => p.xp)].forEach((grp, gi) => {
       let rows = '';
       grp.forEach(p => {

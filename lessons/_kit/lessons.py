@@ -381,7 +381,7 @@ def _gd(**k):
     set_support_tools(L, ...)."""
     import json as _j, html as _h
     order = [('intro', 'Introduce'), ('point', 'Teaching point'), ('steps', 'How to do it'), ('say', 'Teacher words'), ('student', 'Students say'),
-             ('tell', 'Tell students'), ('ell', 'ELL access'), ('tier2', 'Tier 2 access'), ('watch', 'Watch for'),
+             ('tell', 'Tell students'), ('ell', 'ELL access'), ('tier2', 'Tier 2-3 access'), ('watch', 'Watch for'),
              ('stuck', 'If stuck'), ('reveals', 'This shows')]
     def body(x):
         v = k[x]
@@ -414,7 +414,7 @@ def _gd(**k):
         # the materials, pre-loaded; planned keys show as "coming soon"), right under that part of the card
         inner = ''.join(f'<h5>{t}</h5>{body2(sup[x])}' + (support_tool_div(x, sup[x + "_tool"]) if sup.get(x + '_tool') else '')
                         for x, t in parts if sup.get(x))
-        card = f'<details class="gsupport"><summary>Visual / concrete support</summary>{st}{inner}</details>'
+        card = f'<details class="gsupport"><summary>Concrete/visual access</summary>{st}{inner}</details>'
     return top + ''.join(f'<h4>{t}</h4>{body(x)}' for x, t in order if k.get(x)) + card + tail
 
 
