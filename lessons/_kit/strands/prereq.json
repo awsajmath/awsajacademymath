@@ -909,6 +909,50 @@
    "chain": []
   },
   {
+   "step": "pk-explore-simple-patterns",
+   "title": "Explore simple patterns",
+   "unit": "PK.G.1",
+   "strand": "Geometry",
+   "grade": "PK",
+   "ccss": [
+    "PRE-KREADINESS(PATTERNS",
+    "LEADSTOK.OA)"
+   ],
+   "requires": [],
+   "requires_kind": {},
+   "chain": []
+  },
+  {
+   "step": "pk-copy-and-continue-simple-patterns",
+   "title": "Copy and continue simple patterns",
+   "unit": "PK.G.1",
+   "strand": "Geometry",
+   "grade": "PK",
+   "ccss": [],
+   "requires": [
+    "pk-explore-simple-patterns"
+   ],
+   "requires_kind": {
+    "pk-explore-simple-patterns": "wrm-order"
+   },
+   "chain": []
+  },
+  {
+   "step": "pk-create-simple-patterns",
+   "title": "Create simple patterns",
+   "unit": "PK.G.1",
+   "strand": "Geometry",
+   "grade": "PK",
+   "ccss": [],
+   "requires": [
+    "pk-copy-and-continue-simple-patterns"
+   ],
+   "requires_kind": {
+    "pk-copy-and-continue-simple-patterns": "wrm-order"
+   },
+   "chain": []
+  },
+  {
    "step": "pk-identify-and-name-circles-and-triangles",
    "title": "Identify and name circles and triangles",
    "unit": "PK.G.2",
@@ -996,17 +1040,6 @@
    "requires_kind": {
     "pk-identify-and-name-shapes-with-4-sides": "wrm-order"
    },
-   "chain": []
-  },
-  {
-   "step": "pk-my-day-and-night",
-   "title": "My day and night",
-   "unit": "PK.G.3",
-   "strand": "Measurement",
-   "grade": "PK",
-   "ccss": [],
-   "requires": [],
-   "requires_kind": {},
    "chain": []
   },
   {
@@ -1468,20 +1501,6 @@
    "chain": []
   },
   {
-   "step": "pk-explore-simple-patterns",
-   "title": "Explore simple patterns",
-   "unit": "PK.G.1",
-   "strand": "Geometry",
-   "grade": "PK",
-   "ccss": [
-    "PRE-KREADINESS(PATTERNS",
-    "LEADSTOK.OA)"
-   ],
-   "requires": [],
-   "requires_kind": {},
-   "chain": []
-  },
-  {
    "step": "pk-compare-mass-spring",
    "title": "Compare mass",
    "unit": "PK.MD.1",
@@ -1516,33 +1535,14 @@
    "chain": []
   },
   {
-   "step": "pk-copy-and-continue-simple-patterns",
-   "title": "Copy and continue simple patterns",
-   "unit": "PK.G.1",
-   "strand": "Geometry",
+   "step": "pk-my-day-and-night",
+   "title": "My day and night",
+   "unit": "PK.G.3",
+   "strand": "Measurement",
    "grade": "PK",
    "ccss": [],
-   "requires": [
-    "pk-explore-simple-patterns"
-   ],
-   "requires_kind": {
-    "pk-explore-simple-patterns": "wrm-order"
-   },
-   "chain": []
-  },
-  {
-   "step": "pk-create-simple-patterns",
-   "title": "Create simple patterns",
-   "unit": "PK.G.1",
-   "strand": "Geometry",
-   "grade": "PK",
-   "ccss": [],
-   "requires": [
-    "pk-copy-and-continue-simple-patterns"
-   ],
-   "requires_kind": {
-    "pk-copy-and-continue-simple-patterns": "wrm-order"
-   },
+   "requires": [],
+   "requires_kind": {},
    "chain": []
   },
   {
@@ -2431,7 +2431,7 @@
   },
   {
    "step": "k-recognise-numbers-as-words",
-   "title": "Recognise numbers as words",
+   "title": "Recognize numbers as words",
    "unit": "K.CC.1",
    "strand": "Counting and Place Value",
    "grade": "K",
@@ -3391,7 +3391,7 @@
   },
   {
    "step": "k-recognise-and-name-3d-shapes",
-   "title": "Recognise and name 3D shapes",
+   "title": "Recognize and name 3D shapes",
    "unit": "K.G.1",
    "strand": "Geometry",
    "grade": "K",
@@ -4967,7 +4967,7 @@
   },
   {
    "step": "g1-recognise-a-half",
-   "title": "Recognise a half",
+   "title": "Recognize a half",
    "unit": "G1.G.2",
    "strand": "Fractions, Decimals and Percentages",
    "grade": "G1",
@@ -5023,7 +5023,7 @@
   },
   {
    "step": "g1-recognise-a-quarter",
-   "title": "Recognise a quarter",
+   "title": "Recognize a quarter",
    "unit": "G1.G.2",
    "strand": "Fractions, Decimals and Percentages",
    "grade": "G1",
@@ -5133,7 +5133,7 @@
   },
   {
    "step": "g1-recognise-three-quarters",
-   "title": "Recognise three quarters",
+   "title": "Recognize three quarters",
    "unit": "G1.G.2",
    "strand": "Fractions, Decimals and Percentages",
    "grade": "G1",
@@ -5302,7 +5302,7 @@
   },
   {
    "step": "g1-recognise-2d-and-3d-shapes",
-   "title": "Recognise 2D and 3D shapes",
+   "title": "Recognize 2D and 3D shapes",
    "unit": "G1.G.1",
    "strand": "Geometry",
    "grade": "G1",
@@ -7375,7 +7375,7 @@
   },
   {
    "step": "g2-recognise-and-describe-2d-shapes",
-   "title": "Recognise and describe 2D shapes",
+   "title": "Recognize and describe 2D shapes",
    "unit": "G2.G.2",
    "strand": "Geometry",
    "grade": "G2",
@@ -7405,7 +7405,7 @@
   },
   {
    "step": "g2-recognise-and-describe-3d-shapes",
-   "title": "Recognise and describe 3D shapes",
+   "title": "Recognize and describe 3D shapes",
    "unit": "G2.G.2",
    "strand": "Geometry",
    "grade": "G2",
@@ -15805,6 +15805,44 @@
    ]
   },
   {
+   "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+   "title": "Angles are additive: find an unknown angle in a decomposed angle",
+   "unit": "G4.MD.2",
+   "strand": "Geometry",
+   "grade": "G4",
+   "ccss": [
+    "4.MD.C.7"
+   ],
+   "requires": [
+    "g4-measure-angles-up-to-180"
+   ],
+   "requires_kind": {
+    "g4-measure-angles-up-to-180": "review-d15"
+   },
+   "chain": [
+    {
+     "grade": "G3",
+     "step": "g3-quadrilaterals"
+    },
+    {
+     "grade": "G2",
+     "step": "g2-right-angles"
+    },
+    {
+     "grade": "G1",
+     "step": "g1-draw-2d-shapes"
+    },
+    {
+     "grade": "K",
+     "step": "k-describe-turns"
+    },
+    {
+     "grade": "PK",
+     "step": "pk-replicate-and-build-scenes-and-constructions"
+    }
+   ]
+  },
+  {
    "step": "g4-estimate-angles",
    "title": "Estimate angles",
    "unit": "G4.G.1",
@@ -16251,7 +16289,7 @@
   },
   {
    "step": "g4-kilograms-and-kilometres",
-   "title": "Kilograms and kilometres",
+   "title": "Kilograms and kilometers",
    "unit": "G4.MD.3",
    "strand": "Measurement",
    "grade": "G4",
@@ -16291,7 +16329,7 @@
   },
   {
    "step": "g4-millimetres-and-millilitres",
-   "title": "Millimetres and millilitres",
+   "title": "Millimeters and milliliters",
    "unit": "G4.MD.3",
    "strand": "Measurement",
    "grade": "G4",
@@ -17096,11 +17134,11 @@
     "4.OA.B.4"
    ],
    "requires": [
-    "g4-common-multiples",
+    "g4-multiples",
     "g3-factor-pairs"
    ],
    "requires_kind": {
-    "g4-common-multiples": "wrm-order",
+    "g4-multiples": "wrm-order",
     "g3-factor-pairs": "cross-grade"
    },
    "chain": [
@@ -17177,11 +17215,11 @@
     "4.OA.B.4"
    ],
    "requires": [
-    "g4-common-factors",
+    "g4-factors",
     "g3-use-factor-pairs"
    ],
    "requires_kind": {
-    "g4-common-factors": "wrm-order",
+    "g4-factors": "wrm-order",
     "g3-use-factor-pairs": "cross-grade"
    },
    "chain": [
@@ -17643,44 +17681,6 @@
     {
      "grade": "PK",
      "step": "pk-sort-objects-to-a-type"
-    }
-   ]
-  },
-  {
-   "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
-   "title": "Angles are additive: find an unknown angle in a decomposed angle",
-   "unit": "G4.MD.2",
-   "strand": "Geometry",
-   "grade": "G4",
-   "ccss": [
-    "4.MD.C.7"
-   ],
-   "requires": [
-    "g4-measure-angles-up-to-180"
-   ],
-   "requires_kind": {
-    "g4-measure-angles-up-to-180": "review-d15"
-   },
-   "chain": [
-    {
-     "grade": "G3",
-     "step": "g3-quadrilaterals"
-    },
-    {
-     "grade": "G2",
-     "step": "g2-right-angles"
-    },
-    {
-     "grade": "G1",
-     "step": "g1-draw-2d-shapes"
-    },
-    {
-     "grade": "K",
-     "step": "k-describe-turns"
-    },
-    {
-     "grade": "PK",
-     "step": "pk-replicate-and-build-scenes-and-constructions"
     }
    ]
   },
@@ -18947,10 +18947,10 @@
     "5.NF.B.5.B"
    ],
    "requires": [
-    "g4-percentages-as-decimals"
+    "g4-thousandths-as-fractions"
    ],
    "requires_kind": {
-    "g4-percentages-as-decimals": "cross-grade"
+    "g4-thousandths-as-fractions": "cross-grade"
    },
    "chain": [
     {
@@ -20233,7 +20233,7 @@
   },
   {
    "step": "g5-miles-and-kilometres",
-   "title": "Miles and kilometres",
+   "title": "Miles and kilometers",
    "unit": "G5.MD.1",
    "strand": "Measurement",
    "grade": "G5",
@@ -21222,9 +21222,11 @@
     "4.NBT.A.3"
    ],
    "requires": [
+    "g5-divide-by-10-100-and-1000",
     "g4-round-to-check-answers"
    ],
    "requires_kind": {
+    "g5-divide-by-10-100-and-1000": "wrm-order",
     "g4-round-to-check-answers": "cross-grade"
    },
    "chain": [

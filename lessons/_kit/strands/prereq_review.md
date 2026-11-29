@@ -225,7 +225,7 @@ Hand check (pilot strand, every cross-grade edge read and set in `HAND`):
 - G5 Add and subtract integers sits in Four Operations (G5.NBT.2) but is addition and subtraction; its edges go to the G4 addition and subtraction steps, and its chain follows the Addition and Subtraction strand.
 - G5.NBT.2 pilot chains (Four Operations) were read in full; each reaches PK through division (sharing, grouping) or multiplication (doubles).
 
-Steps 98; chain length (grades below) average 4.2; chains with a to-build rung 0.
+Steps 102; chain length (grades below) average 4.3; chains with a to-build rung 0.
 
 | Grade | Step | Requires (grade below) | Score | Flag |
 |---|---|---|---|---|
@@ -325,7 +325,7 @@ Steps 98; chain length (grades below) average 4.2; chains with a to-build rung 0
 
 Spot check (10 chains): fraction chains are good from G5 to G1. K has no published fraction step (K.G.2 Fractions: to build), so G1 fraction steps go straight to PK sharing (PK.CC.8, borrowed cell). The G3 and G4 decimals lessons that are on no pacing (coverage.md Leftovers) have weak edges: G3 has no decimals unit.
 
-Steps 116; chain length (grades below) average 4.8; chains with a to-build rung 116.
+Steps 127; chain length (grades below) average 4.9; chains with a to-build rung 127.
 
 | Grade | Step | Requires (grade below) | Score | Flag |
 |---|---|---|---|---|

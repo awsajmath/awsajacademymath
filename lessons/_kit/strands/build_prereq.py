@@ -287,6 +287,32 @@ STRAND_D15 = {
 }
 # D15: steps to build that no Strand Map cell shows (the cell has published steps, but not this one).
 EXTRA_TO_BUILD = [{'units': 'G4.G.1', 'strand': 'Geometry', 'grade': 'G4', 'step': 'Position and direction: describe position on a grid with coordinates (no G4 step does this; G5 The first quadrant needs it)'}]
+# D15 (Tim, 29 Nov): steps the builder no longer finds as published (off-grade codes: percent 6.RP, common multiples 6.NS)
+# stay in the FULL CHAIN only, never on the critical path. Kept from the previous prereq.json, at their old place.
+FULL_CHAIN_KEEP = [
+    'g4-common-factors', 'g4-common-multiples', 'g5-common-factors', 'g5-common-multiples',
+    'g4-understand-percentages', 'g4-percentages-as-fractions', 'g4-percentages-as-decimals',
+    'g4-equivalent-fractions-decimals-and-percentages', 'g5-understand-percentages', 'g5-fractions-to-percentages',
+    'g5-equivalent-fractions-decimals-and-percentages', 'g5-order-fractions-decimals-and-percentages',
+    'g5-percentage-of-an-amount-one-step', 'g5-percentage-of-an-amount-multi-step', 'g5-percentages-missing-values',
+]
+
+
+def keep_full_chain(out):
+    """Put FULL_CHAIN_KEEP steps that the builder did not produce back in, from the previous prereq.json, after the
+    step that came before them there."""
+    p = os.path.join(S.HERE, 'prereq.json')
+    if not os.path.exists(p): return out, []
+    prev = S.jload(p)['steps']
+    have = {e['step'] for e in out}
+    kept = []
+    for i, e in enumerate(prev):
+        if e['step'] in FULL_CHAIN_KEEP and e['step'] not in have:
+            after = next((prev[j]['step'] for j in range(i - 1, -1, -1) if prev[j]['step'] in have), None)
+            k = next((n for n, x in enumerate(out) if x['step'] == after), -1)
+            out.insert(k + 1, e); have.add(e['step']); kept.append(e['step'])
+    return out, kept
+
 
 def words(t):
     out = set()
@@ -424,6 +450,7 @@ def main():
         out.append({'step': r['slug'], 'title': r['title'], 'unit': r['unit'], 'strand': r['strand'], 'grade': r['grade'],
                     'ccss': r['ccss'], 'requires': [p for p, _, _ in req.get(r['slug'], [])],
                     'requires_kind': {p: k for p, k, _ in req.get(r['slug'], [])}, 'chain': chain})
+    out, kept = keep_full_chain(out)
     json.dump({'about': 'Prerequisite chains, one entry per published small step (HANDOFF_STREAMS section 3). Built by build_prereq.py: '
                         'do not hand-edit chain. requires = direct prerequisites; requires_kind says where each edge came from. '
                         'A step with unit null is on no pacing (see coverage.md Leftovers); its strand is the proposed one.',
@@ -434,6 +461,7 @@ def main():
           f'({sum(1 for e in out for k in e["requires_kind"].values() if k == "cross-grade")} cross-grade); '
           f'cycles {len(cyc)}; missing targets {len(bad)}; bad HAND entries {len(badhand)}; chains failing {len(fail)}; '
           f'bridges {len(bridges)}; to build {len(to_build)}')
+    if kept: print(f'  kept in the full chain only (FULL_CHAIN_KEEP): {len(kept)} steps')
     for m in d15_miss: print('  D15 review entry not applied (step not published or link not there):', m)
     for b in badhand: print('  HAND entry not a published step:', b)
     for f in fail[:20]: print('  chain fails:', f)

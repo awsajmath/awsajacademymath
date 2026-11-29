@@ -3253,11 +3253,6 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g2-hundreds-tens-and-ones",
-         "title": "Hundreds, tens and ones",
-         "strand": "counting-place-value"
-        },
-        {
          "step": "g2-partition-numbers-to-100",
          "title": "Partition numbers to 100",
          "strand": "counting-place-value"
@@ -3268,13 +3263,18 @@
          "strand": "counting-place-value"
         },
         {
-         "step": "g2-hundreds",
-         "title": "Hundreds",
+         "step": "g2-hundreds-tens-and-ones",
+         "title": "Hundreds, tens and ones",
          "strand": "counting-place-value"
         },
         {
          "step": "g2-partition-numbers-to-1000",
          "title": "Partition numbers to 1,000",
+         "strand": "counting-place-value"
+        },
+        {
+         "step": "g2-hundreds",
+         "title": "Hundreds",
          "strand": "counting-place-value"
         }
        ]
@@ -3314,11 +3314,6 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
-         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
-         "strand": "counting-place-value"
-        },
-        {
          "step": "g2-flexible-partitioning-of-numbers-to-1000",
          "title": "Flexible partitioning of numbers to 1,000",
          "strand": "counting-place-value"
@@ -3326,6 +3321,11 @@
         {
          "step": "g2-represent-numbers-to-1000",
          "title": "Represent numbers to 1,000",
+         "strand": "counting-place-value"
+        },
+        {
+         "step": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
          "strand": "counting-place-value"
         }
        ]
@@ -3681,14 +3681,9 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g2-odd-and-even-numbers",
-         "title": "Odd and even numbers",
+         "step": "g2-multiples-of-2",
+         "title": "Multiples of 2",
          "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g1-minutes-in-an-hour",
-         "title": "Minutes in an hour",
-         "strand": "measurement"
         },
         {
          "step": "g2-pounds-and-pence-us-dollars-cents",
@@ -3696,8 +3691,13 @@
          "strand": "measurement"
         },
         {
-         "step": "g2-multiples-of-2",
-         "title": "Multiples of 2",
+         "step": "g1-minutes-in-an-hour",
+         "title": "Minutes in an hour",
+         "strand": "measurement"
+        },
+        {
+         "step": "g2-odd-and-even-numbers",
+         "title": "Odd and even numbers",
          "strand": "multiplication-division-operations"
         }
        ]
@@ -4496,6 +4496,11 @@
        "connection": true,
        "needed_for": [
         {
+         "step": "g4-numbers-to-100000",
+         "title": "Numbers to 100,000",
+         "strand": "counting-place-value"
+        },
+        {
          "step": "g4-numbers-to-10000",
          "title": "Numbers to 10,000",
          "strand": "counting-place-value"
@@ -4508,11 +4513,6 @@
         {
          "step": "g4-numbers-to-1000000",
          "title": "Numbers to 1,000,000",
-         "strand": "counting-place-value"
-        },
-        {
-         "step": "g4-numbers-to-100000",
-         "title": "Numbers to 100,000",
          "strand": "counting-place-value"
         }
        ]
@@ -4561,13 +4561,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g4-10-100-1000-10000-100000-more-or-less",
-         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+         "step": "g4-partition-numbers-to-1000000",
+         "title": "Partition numbers to 1,000,000",
          "strand": "counting-place-value"
         },
         {
-         "step": "g4-partition-numbers-to-1000000",
-         "title": "Partition numbers to 1,000,000",
+         "step": "g4-10-100-1000-10000-100000-more-or-less",
+         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
          "strand": "counting-place-value"
         }
        ]
@@ -6472,18 +6472,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g1-add-across-a-10",
-         "title": "Add across a 10",
-         "strand": "addition-subtraction"
-        },
-        {
          "step": "g1-bonds-to-100-tens",
          "title": "Bonds to 100 (tens)",
          "strand": "addition-subtraction"
         },
         {
-         "step": "g1-subtract-across-10",
-         "title": "Subtract across 10",
+         "step": "g1-add-by-making-10",
+         "title": "Add by making 10",
          "strand": "addition-subtraction"
         },
         {
@@ -6492,13 +6487,18 @@
          "strand": "addition-subtraction"
         },
         {
+         "step": "g1-add-across-a-10",
+         "title": "Add across a 10",
+         "strand": "addition-subtraction"
+        },
+        {
          "step": "g1-bonds-to-10",
          "title": "Bonds to 10",
          "strand": "addition-subtraction"
         },
         {
-         "step": "g1-add-by-making-10",
-         "title": "Add by making 10",
+         "step": "g1-subtract-across-10",
+         "title": "Subtract across 10",
          "strand": "addition-subtraction"
         }
        ]
@@ -10288,13 +10288,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g3-12-times-table-and-division-facts",
-         "title": "12 times-table and division facts",
+         "step": "g3-11-times-table-and-division-facts",
+         "title": "11 times-table and division facts",
          "strand": "multiplication-division-operations"
         },
         {
-         "step": "g3-11-times-table-and-division-facts",
-         "title": "11 times-table and division facts",
+         "step": "g3-12-times-table-and-division-facts",
+         "title": "12 times-table and division facts",
          "strand": "multiplication-division-operations"
         }
        ]
@@ -10556,6 +10556,11 @@
        "connection": true,
        "needed_for": [
         {
+         "step": "g3-6-times-table-and-division-facts",
+         "title": "6 times-table and division facts",
+         "strand": "multiplication-division-operations"
+        },
+        {
          "step": "g3-9-times-table-and-division-facts",
          "title": "9 times-table and division facts",
          "strand": "multiplication-division-operations"
@@ -10566,13 +10571,8 @@
          "strand": "multiplication-division-operations"
         },
         {
-         "step": "g3-6-times-table-and-division-facts",
-         "title": "6 times-table and division facts",
-         "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g3-multiply-and-divide-by-9",
-         "title": "Multiply and divide by 9",
+         "step": "g3-the-3-6-and-9-times-tables",
+         "title": "The 3, 6 and 9 times-tables",
          "strand": "multiplication-division-operations"
         },
         {
@@ -10581,8 +10581,8 @@
          "strand": "multiplication-division-operations"
         },
         {
-         "step": "g3-the-3-6-and-9-times-tables",
-         "title": "The 3, 6 and 9 times-tables",
+         "step": "g3-multiply-and-divide-by-9",
+         "title": "Multiply and divide by 9",
          "strand": "multiplication-division-operations"
         }
        ]
@@ -10747,13 +10747,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g3-7-times-table-and-division-facts",
-         "title": "7 times-table and division facts",
+         "step": "g3-multiply-and-divide-by-7",
+         "title": "Multiply and divide by 7",
          "strand": "multiplication-division-operations"
         },
         {
-         "step": "g3-multiply-and-divide-by-7",
-         "title": "Multiply and divide by 7",
+         "step": "g3-7-times-table-and-division-facts",
+         "title": "7 times-table and division facts",
          "strand": "multiplication-division-operations"
         }
        ]
@@ -11678,13 +11678,13 @@
          "strand": "multiplication-division-operations"
         },
         {
-         "step": "g4-solve-problems-with-multiplication",
-         "title": "Solve problems with multiplication",
+         "step": "g4-solve-problems-with-multiplication-and-division",
+         "title": "Solve problems with multiplication and division",
          "strand": "multiplication-division-operations"
         },
         {
-         "step": "g4-solve-problems-with-multiplication-and-division",
-         "title": "Solve problems with multiplication and division",
+         "step": "g4-solve-problems-with-multiplication",
+         "title": "Solve problems with multiplication",
          "strand": "multiplication-division-operations"
         }
        ]
@@ -11904,9 +11904,9 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g4-multiply-by-10-100-and-1000",
-         "title": "Multiply by 10, 100 and 1,000",
-         "strand": "multiplication-division-operations"
+         "step": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+         "strand": "counting-place-value"
         },
         {
          "step": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
@@ -11919,11 +11919,6 @@
          "strand": "multiplication-division-operations"
         },
         {
-         "step": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
-         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
-         "strand": "counting-place-value"
-        },
-        {
          "step": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
          "title": "Place value: 10 times and one tenth of a digit's value",
          "strand": "counting-place-value"
@@ -11932,6 +11927,11 @@
          "step": "g4-powers-of-10",
          "title": "Powers of 10",
          "strand": "counting-place-value"
+        },
+        {
+         "step": "g4-multiply-by-10-100-and-1000",
+         "title": "Multiply by 10, 100 and 1,000",
+         "strand": "multiplication-division-operations"
         }
        ]
       },
@@ -12621,7 +12621,7 @@
         "standard"
        ],
        "requires": [
-        "g4-common-multiples",
+        "g4-multiples",
         "g3-factor-pairs"
        ],
        "chain": [
@@ -12715,7 +12715,7 @@
         "standard"
        ],
        "requires": [
-        "g4-common-factors",
+        "g4-factors",
         "g3-use-factor-pairs"
        ],
        "chain": [
@@ -12892,6 +12892,11 @@
          "strand": "multiplication-division-operations"
         },
         {
+         "step": "g5-1-step-function-machines",
+         "title": "1-step function machines",
+         "strand": "multiplication-division-operations"
+        },
+        {
          "step": "g5-generate-two-sequences-using-two-different-rules",
          "title": "Generate two sequences using two different rules",
          "strand": "multiplication-division-operations"
@@ -12899,11 +12904,6 @@
         {
          "step": "g5-2-step-function-machines",
          "title": "2-step function machines",
-         "strand": "multiplication-division-operations"
-        },
-        {
-         "step": "g5-1-step-function-machines",
-         "title": "1-step function machines",
          "strand": "multiplication-division-operations"
         }
        ]
@@ -14020,6 +14020,7 @@
         "standard"
        ],
        "requires": [
+        "g5-divide-by-10-100-and-1000",
         "g4-round-to-check-answers"
        ],
        "chain": [
@@ -14055,6 +14056,12 @@
        "level": 14,
        "grade_of": "G5",
        "builds_on": [
+        {
+         "step": "g5-divide-by-10-100-and-1000",
+         "title": "Divide by 10, 100 and 1,000",
+         "strand": "multiplication-division-operations",
+         "grade": "G5"
+        },
         {
          "step": "g4-round-to-check-answers",
          "title": "Round to check answers",
@@ -15731,18 +15738,8 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g4-add-fractions-within-1",
-         "title": "Add fractions within 1",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
          "step": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
          "title": "Find fractions equivalent to a non-unit fraction",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g4-find-fractions-equivalent-to-a-unit-fraction",
-         "title": "Find fractions equivalent to a unit fraction",
          "strand": "fractions-decimals-percentages"
         },
         {
@@ -15753,6 +15750,16 @@
         {
          "step": "g4-recognise-equivalent-fractions",
          "title": "Recognize equivalent fractions",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g4-add-fractions-within-1",
+         "title": "Add fractions within 1",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g4-find-fractions-equivalent-to-a-unit-fraction",
+         "title": "Find fractions equivalent to a unit fraction",
          "strand": "fractions-decimals-percentages"
         }
        ]
@@ -15876,8 +15883,23 @@
        "connection": true,
        "needed_for": [
         {
+         "step": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+         "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
          "step": "g4-order-fractions-less-than-1",
          "title": "Order fractions less than 1",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g4-add-and-subtract-fractions-with-the-same-denominator",
+         "title": "Add and subtract fractions with the same denominator",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g4-compare-and-order-fractions-greater-than-1",
+         "title": "Compare and order fractions greater than 1",
          "strand": "fractions-decimals-percentages"
         },
         {
@@ -15889,21 +15911,6 @@
          "step": "g3-measure-to-the-half-and-quarter-inch",
          "title": "Measure to the half and quarter inch",
          "strand": "measurement"
-        },
-        {
-         "step": "g4-add-and-subtract-fractions-with-the-same-denominator",
-         "title": "Add and subtract fractions with the same denominator",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
-         "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
-         "step": "g4-compare-and-order-fractions-greater-than-1",
-         "title": "Compare and order fractions greater than 1",
-         "strand": "fractions-decimals-percentages"
         }
        ]
       },
@@ -18349,8 +18356,8 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g5-divide-by-a-decimal",
-         "title": "Divide by a decimal",
+         "step": "g5-multiply-decimals-by-integers",
+         "title": "Multiply decimals by integers",
          "strand": "fractions-decimals-percentages"
         },
         {
@@ -18359,23 +18366,23 @@
          "strand": "fractions-decimals-percentages"
         },
         {
-         "step": "g5-divide-decimals-by-integers",
-         "title": "Divide decimals by integers",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
          "step": "g5-multiply-and-divide-decimals-in-context",
          "title": "Multiply and divide decimals in context",
          "strand": "fractions-decimals-percentages"
         },
         {
-         "step": "g5-multiply-decimals-by-integers",
-         "title": "Multiply decimals by integers",
+         "step": "g5-divide-by-a-decimal",
+         "title": "Divide by a decimal",
          "strand": "fractions-decimals-percentages"
         },
         {
          "step": "g5-multiply-decimals-by-decimals",
          "title": "Multiply decimals by decimals",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g5-divide-decimals-by-integers",
+         "title": "Divide decimals by integers",
          "strand": "fractions-decimals-percentages"
         }
        ]
@@ -18425,11 +18432,6 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g5-place-value-integers-and-decimals",
-         "title": "Place value - integers and decimals",
-         "strand": "fractions-decimals-percentages"
-        },
-        {
          "step": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
          "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
          "strand": "fractions-decimals-percentages"
@@ -18442,6 +18444,11 @@
         {
          "step": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
          "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+         "strand": "fractions-decimals-percentages"
+        },
+        {
+         "step": "g5-place-value-integers-and-decimals",
+         "title": "Place value - integers and decimals",
          "strand": "fractions-decimals-percentages"
         }
        ]
@@ -20387,7 +20394,7 @@
         "standard"
        ],
        "requires": [
-        "g4-percentages-as-decimals"
+        "g4-thousandths-as-fractions"
        ],
        "chain": [
         {
@@ -21404,30 +21411,6 @@
      "name": "PK4",
      "steps": [
       {
-       "step": "pk-my-day-and-night",
-       "kind": "core",
-       "title": "My day and night",
-       "critical": true,
-       "ccss": "",
-       "unit": "PK.G.3",
-       "unit_name": "Shapes with 4 Sides; Day & Night",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [],
-       "chain": [],
-       "built": true,
-       "lessons": [
-        "PK_My_day_and_night"
-       ],
-       "critical_from": "essential",
-       "level": 1,
-       "grade_of": "PK",
-       "builds_on": []
-      },
-      {
        "step": "pk-compare-size",
        "kind": "core",
        "title": "Compare size",
@@ -21447,7 +21430,7 @@
         "PK_Compare_size"
        ],
        "critical_from": "essential",
-       "level": 2,
+       "level": 1,
        "grade_of": "PK",
        "builds_on": []
       },
@@ -21471,7 +21454,7 @@
         "PK_Compare_mass"
        ],
        "critical_from": "essential",
-       "level": 3,
+       "level": 2,
        "grade_of": "PK",
        "builds_on": []
       },
@@ -21495,7 +21478,7 @@
         "PK_Compare_capacity"
        ],
        "critical_from": "essential",
-       "level": 4,
+       "level": 3,
        "grade_of": "PK",
        "connection": true,
        "needed_for": [
@@ -21528,7 +21511,7 @@
         "PK_Compare_mass_spring"
        ],
        "critical_from": "essential",
-       "level": 5,
+       "level": 4,
        "grade_of": "PK",
        "builds_on": [
         {
@@ -21559,8 +21542,32 @@
         "PK_Compare_capacity_spring"
        ],
        "critical_from": "essential",
-       "level": 6,
+       "level": 5,
        "grade_of": "PK"
+      },
+      {
+       "step": "pk-my-day-and-night",
+       "kind": "core",
+       "title": "My day and night",
+       "critical": true,
+       "ccss": "",
+       "unit": "PK.G.3",
+       "unit_name": "Shapes with 4 Sides; Day & Night",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [],
+       "chain": [],
+       "built": true,
+       "lessons": [
+        "PK_My_day_and_night"
+       ],
+       "critical_from": "essential",
+       "level": 6,
+       "grade_of": "PK",
+       "builds_on": []
       },
       {
        "step": "pk-find-a-balance",
@@ -26842,6 +26849,86 @@
      "name": "PK4",
      "steps": [
       {
+       "step": "pk-explore-simple-patterns",
+       "kind": "core",
+       "title": "Explore simple patterns",
+       "critical": true,
+       "ccss": "PRE-KREADINESS(PATTERNS, LEADSTOK.OA)",
+       "unit": "PK.G.1",
+       "unit_name": "Compare Size, Mass & Capacity; Patterns",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [],
+       "chain": [],
+       "built": true,
+       "lessons": [
+        "PK_Explore_simple_patterns"
+       ],
+       "critical_from": "essential",
+       "level": 1,
+       "grade_of": "PK",
+       "builds_on": []
+      },
+      {
+       "step": "pk-copy-and-continue-simple-patterns",
+       "kind": "core",
+       "title": "Copy and continue simple patterns",
+       "critical": true,
+       "ccss": "",
+       "unit": "PK.G.1",
+       "unit_name": "Compare Size, Mass & Capacity; Patterns",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "pk-explore-simple-patterns"
+       ],
+       "chain": [],
+       "built": true,
+       "lessons": [
+        "PK_Copy_and_continue_simple_patterns"
+       ],
+       "critical_from": "essential",
+       "level": 2,
+       "grade_of": "PK",
+       "builds_on": [
+        {
+         "step": "pk-explore-simple-patterns",
+         "title": "Explore simple patterns",
+         "strand": "geometry",
+         "grade": "PK"
+        }
+       ]
+      },
+      {
+       "step": "pk-create-simple-patterns",
+       "kind": "optional",
+       "title": "Create simple patterns",
+       "critical": false,
+       "ccss": "",
+       "unit": "PK.G.1",
+       "unit_name": "Compare Size, Mass & Capacity; Patterns",
+       "pacings": [
+        "standard"
+       ],
+       "requires": [
+        "pk-copy-and-continue-simple-patterns"
+       ],
+       "chain": [],
+       "built": true,
+       "lessons": [
+        "PK_Create_simple_patterns"
+       ],
+       "critical_from": "essential",
+       "level": 3,
+       "grade_of": "PK"
+      },
+      {
        "step": "pk-identify-and-name-circles-and-triangles",
        "kind": "core",
        "title": "Identify and name circles and triangles",
@@ -26861,7 +26948,7 @@
         "PK_Identify_and_name_circles_and_triangles"
        ],
        "critical_from": "essential",
-       "level": 1,
+       "level": 4,
        "grade_of": "PK",
        "builds_on": []
       },
@@ -26885,7 +26972,7 @@
         "PK_Compare_circles_and_triangles"
        ],
        "critical_from": "essential",
-       "level": 2,
+       "level": 5,
        "grade_of": "PK"
       },
       {
@@ -26909,7 +26996,7 @@
         "PK_Shapes_in_the_environment"
        ],
        "critical_from": "essential",
-       "level": 3,
+       "level": 6,
        "grade_of": "PK"
       },
       {
@@ -26932,7 +27019,7 @@
         "PK_Describe_position"
        ],
        "critical_from": "essential",
-       "level": 4,
+       "level": 7,
        "grade_of": "PK",
        "builds_on": []
       },
@@ -26956,7 +27043,7 @@
         "PK_Identify_and_name_shapes_with_4_sides"
        ],
        "critical_from": "essential",
-       "level": 5,
+       "level": 8,
        "grade_of": "PK",
        "builds_on": []
       },
@@ -26980,7 +27067,7 @@
         "PK_Combine_shapes_with_4_sides"
        ],
        "critical_from": "essential",
-       "level": 6,
+       "level": 9,
        "grade_of": "PK"
       },
       {
@@ -27003,7 +27090,7 @@
         "PK_Recognise_and_name_3_D_shapes"
        ],
        "critical_from": "essential",
-       "level": 7,
+       "level": 10,
        "grade_of": "PK",
        "builds_on": []
       },
@@ -27028,7 +27115,7 @@
         "PK_Find_2_D_shapes_within_3_D_shapes"
        ],
        "critical_from": "essential",
-       "level": 8,
+       "level": 11,
        "grade_of": "PK"
       },
       {
@@ -27052,7 +27139,7 @@
         "PK_Find_2_D_shapes_within_3_D_shapes_summer"
        ],
        "critical_from": "essential",
-       "level": 9,
+       "level": 12,
        "grade_of": "PK"
       },
       {
@@ -27075,7 +27162,7 @@
         "PK_Use_3_D_shapes_for_tasks"
        ],
        "critical_from": "essential",
-       "level": 10,
+       "level": 13,
        "grade_of": "PK"
       },
       {
@@ -27100,7 +27187,7 @@
         "PK_Copy_and_continue_patterns"
        ],
        "critical_from": "essential",
-       "level": 11,
+       "level": 14,
        "grade_of": "PK",
        "builds_on": [
         {
@@ -27132,7 +27219,7 @@
         "PK_3_D_shapes_in_the_environment"
        ],
        "critical_from": "essential",
-       "level": 12,
+       "level": 15,
        "grade_of": "PK"
       },
       {
@@ -27155,7 +27242,7 @@
         "PK_Identify_more_complex_patterns"
        ],
        "critical_from": "essential",
-       "level": 13,
+       "level": 16,
        "grade_of": "PK"
       },
       {
@@ -27178,7 +27265,7 @@
         "PK_Patterns_in_the_environment"
        ],
        "critical_from": "essential",
-       "level": 14,
+       "level": 17,
        "grade_of": "PK"
       },
       {
@@ -27200,7 +27287,7 @@
         "PK_Select_shapes_for_a_purpose"
        ],
        "critical_from": "essential",
-       "level": 15,
+       "level": 18,
        "grade_of": "PK"
       },
       {
@@ -27224,7 +27311,7 @@
         "PK_Rotate_shapes"
        ],
        "critical_from": "essential",
-       "level": 16,
+       "level": 19,
        "grade_of": "PK"
       },
       {
@@ -27248,7 +27335,7 @@
         "PK_Manipulate_shapes"
        ],
        "critical_from": "essential",
-       "level": 17,
+       "level": 20,
        "grade_of": "PK",
        "connection": true,
        "needed_for": [
@@ -27281,7 +27368,7 @@
         "PK_Compose_shapes"
        ],
        "critical_from": "essential",
-       "level": 18,
+       "level": 21,
        "grade_of": "PK",
        "builds_on": [
         {
@@ -27312,7 +27399,7 @@
         "PK_Explain_shape_arrangements"
        ],
        "critical_from": "essential",
-       "level": 19,
+       "level": 22,
        "grade_of": "PK",
        "connection": true,
        "needed_for": [
@@ -27345,7 +27432,7 @@
         "PK_Decompose_shapes"
        ],
        "critical_from": "essential",
-       "level": 20,
+       "level": 23,
        "grade_of": "PK",
        "builds_on": [
         {
@@ -27376,7 +27463,7 @@
         "PK_Copy_2_D_shape_pictures"
        ],
        "critical_from": "essential",
-       "level": 21,
+       "level": 24,
        "grade_of": "PK"
       },
       {
@@ -27399,7 +27486,7 @@
         "PK_Identify_units_of_repeating_patterns"
        ],
        "critical_from": "essential",
-       "level": 22,
+       "level": 25,
        "grade_of": "PK",
        "builds_on": []
       },
@@ -27424,7 +27511,7 @@
         "PK_Create_own_pattern_rules"
        ],
        "critical_from": "essential",
-       "level": 23,
+       "level": 26,
        "grade_of": "PK"
       },
       {
@@ -27447,7 +27534,7 @@
         "PK_Explore_own_pattern_rules"
        ],
        "critical_from": "essential",
-       "level": 24,
+       "level": 27,
        "grade_of": "PK"
       },
       {
@@ -27471,7 +27558,7 @@
         "PK_Replicate_and_build_scenes_and_constructions"
        ],
        "critical_from": "essential",
-       "level": 25,
+       "level": 28,
        "grade_of": "PK"
       },
       {
@@ -27496,7 +27583,7 @@
         "PK_Describe_positions"
        ],
        "critical_from": "essential",
-       "level": 26,
+       "level": 29,
        "grade_of": "PK",
        "builds_on": [
         {
@@ -27527,7 +27614,7 @@
         "PK_Visualise_from_different_positions"
        ],
        "critical_from": "essential",
-       "level": 27,
+       "level": 30,
        "grade_of": "PK"
       },
       {
@@ -27550,7 +27637,7 @@
         "PK_Give_instructions_to_build"
        ],
        "critical_from": "essential",
-       "level": 28,
+       "level": 31,
        "grade_of": "PK"
       },
       {
@@ -27574,7 +27661,7 @@
         "PK_Explore_mapping"
        ],
        "critical_from": "essential",
-       "level": 29,
+       "level": 32,
        "grade_of": "PK"
       },
       {
@@ -27597,7 +27684,7 @@
         "PK_Represent_maps_with_models"
        ],
        "critical_from": "essential",
-       "level": 30,
+       "level": 33,
        "grade_of": "PK"
       },
       {
@@ -27620,7 +27707,7 @@
         "PK_Create_own_maps_from_familiar_places"
        ],
        "critical_from": "essential",
-       "level": 31,
+       "level": 34,
        "grade_of": "PK"
       },
       {
@@ -27641,86 +27728,6 @@
        "built": true,
        "lessons": [
         "PK_Create_own_maps_and_plans_from_story_situations"
-       ],
-       "critical_from": "essential",
-       "level": 32,
-       "grade_of": "PK"
-      },
-      {
-       "step": "pk-explore-simple-patterns",
-       "kind": "core",
-       "title": "Explore simple patterns",
-       "critical": true,
-       "ccss": "PRE-KREADINESS(PATTERNS, LEADSTOK.OA)",
-       "unit": "PK.G.1",
-       "unit_name": "Compare Size, Mass & Capacity; Patterns",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [],
-       "chain": [],
-       "built": true,
-       "lessons": [
-        "PK_Explore_simple_patterns"
-       ],
-       "critical_from": "essential",
-       "level": 33,
-       "grade_of": "PK",
-       "builds_on": []
-      },
-      {
-       "step": "pk-copy-and-continue-simple-patterns",
-       "kind": "core",
-       "title": "Copy and continue simple patterns",
-       "critical": true,
-       "ccss": "",
-       "unit": "PK.G.1",
-       "unit_name": "Compare Size, Mass & Capacity; Patterns",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "pk-explore-simple-patterns"
-       ],
-       "chain": [],
-       "built": true,
-       "lessons": [
-        "PK_Copy_and_continue_simple_patterns"
-       ],
-       "critical_from": "essential",
-       "level": 34,
-       "grade_of": "PK",
-       "builds_on": [
-        {
-         "step": "pk-explore-simple-patterns",
-         "title": "Explore simple patterns",
-         "strand": "geometry",
-         "grade": "PK"
-        }
-       ]
-      },
-      {
-       "step": "pk-create-simple-patterns",
-       "kind": "optional",
-       "title": "Create simple patterns",
-       "critical": false,
-       "ccss": "",
-       "unit": "PK.G.1",
-       "unit_name": "Compare Size, Mass & Capacity; Patterns",
-       "pacings": [
-        "standard"
-       ],
-       "requires": [
-        "pk-copy-and-continue-simple-patterns"
-       ],
-       "chain": [],
-       "built": true,
-       "lessons": [
-        "PK_Create_simple_patterns"
        ],
        "critical_from": "essential",
        "level": 35,
@@ -27959,8 +27966,8 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g1-count-faces-on-3d-shapes",
-         "title": "Count faces on 3D shapes",
+         "step": "g1-count-edges-on-3d-shapes",
+         "title": "Count edges on 3D shapes",
          "strand": "geometry"
         },
         {
@@ -27969,8 +27976,8 @@
          "strand": "geometry"
         },
         {
-         "step": "g1-count-edges-on-3d-shapes",
-         "title": "Count edges on 3D shapes",
+         "step": "g1-count-faces-on-3d-shapes",
+         "title": "Count faces on 3D shapes",
          "strand": "geometry"
         }
        ]
@@ -28149,13 +28156,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g1-count-vertices-on-2d-shapes",
-         "title": "Count vertices on 2D shapes",
+         "step": "g1-count-sides-on-2d-shapes",
+         "title": "Count sides on 2D shapes",
          "strand": "geometry"
         },
         {
-         "step": "g1-count-sides-on-2d-shapes",
-         "title": "Count sides on 2D shapes",
+         "step": "g1-count-vertices-on-2d-shapes",
+         "title": "Count vertices on 2D shapes",
          "strand": "geometry"
         },
         {
@@ -28828,13 +28835,13 @@
        "connection": true,
        "needed_for": [
         {
-         "step": "g2-right-angles",
-         "title": "Right angles",
+         "step": "g2-turns-and-angles",
+         "title": "Turns and angles",
          "strand": "geometry"
         },
         {
-         "step": "g2-turns-and-angles",
-         "title": "Turns and angles",
+         "step": "g2-right-angles",
+         "title": "Right angles",
          "strand": "geometry"
         }
        ]
@@ -29892,6 +29899,59 @@
        "grade_of": "G4"
       },
       {
+       "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+       "kind": "core",
+       "title": "Angles are additive: find an unknown angle in a decomposed angle",
+       "critical": false,
+       "ccss": "4.MD.C.7",
+       "unit": "G4.MD.2",
+       "unit_name": "Statistics",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g4-measure-angles-up-to-180"
+       ],
+       "chain": [
+        {
+         "grade": "G3",
+         "step": "g3-quadrilaterals"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-right-angles"
+        },
+        {
+         "grade": "G1",
+         "step": "g1-draw-2d-shapes"
+        },
+        {
+         "grade": "K",
+         "step": "k-describe-turns"
+        },
+        {
+         "grade": "PK",
+         "step": "pk-replicate-and-build-scenes-and-constructions"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G4_Angles_are_additive"
+       ],
+       "level": 9,
+       "grade_of": "G4",
+       "connection": true,
+       "needed_for": [
+        {
+         "step": "g4-lengths-and-angles-in-shapes",
+         "title": "Lengths and angles in shapes",
+         "strand": "geometry"
+        }
+       ]
+      },
+      {
        "step": "g4-estimate-angles",
        "kind": "optional",
        "title": "Estimate angles",
@@ -29932,7 +29992,7 @@
        "lessons": [
         "G4_Estimate_angles"
        ],
-       "level": 9,
+       "level": 10,
        "grade_of": "G4",
        "connection": true,
        "needed_for": [
@@ -29988,7 +30048,7 @@
        "lessons": [
         "G4_Lengths_and_angles_in_shapes"
        ],
-       "level": 10,
+       "level": 11,
        "grade_of": "G4",
        "builds_on": [
         {
@@ -30058,7 +30118,7 @@
        "lessons": [
         "G4_Calculate_angles_around_a_point"
        ],
-       "level": 11,
+       "level": 12,
        "grade_of": "G4"
       },
       {
@@ -30102,61 +30162,8 @@
        "lessons": [
         "G4_Calculate_angles_on_a_straight_line"
        ],
-       "level": 12,
-       "grade_of": "G4"
-      },
-      {
-       "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
-       "kind": "core",
-       "title": "Angles are additive: find an unknown angle in a decomposed angle",
-       "critical": false,
-       "ccss": "4.MD.C.7",
-       "unit": "G4.MD.2",
-       "unit_name": "Statistics",
-       "pacings": [
-        "essential",
-        "priority",
-        "standard"
-       ],
-       "requires": [
-        "g4-measure-angles-up-to-180"
-       ],
-       "chain": [
-        {
-         "grade": "G3",
-         "step": "g3-quadrilaterals"
-        },
-        {
-         "grade": "G2",
-         "step": "g2-right-angles"
-        },
-        {
-         "grade": "G1",
-         "step": "g1-draw-2d-shapes"
-        },
-        {
-         "grade": "K",
-         "step": "k-describe-turns"
-        },
-        {
-         "grade": "PK",
-         "step": "pk-replicate-and-build-scenes-and-constructions"
-        }
-       ],
-       "built": true,
-       "lessons": [
-        "G4_Angles_are_additive"
-       ],
        "level": 13,
-       "grade_of": "G4",
-       "connection": true,
-       "needed_for": [
-        {
-         "step": "g4-lengths-and-angles-in-shapes",
-         "title": "Lengths and angles in shapes",
-         "strand": "geometry"
-        }
-       ]
+       "grade_of": "G4"
       }
      ]
     },
