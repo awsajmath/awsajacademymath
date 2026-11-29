@@ -274,6 +274,8 @@
        "help": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2 feet = ___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-1.png",
        "source_lesson": {
@@ -308,8 +310,10 @@
        "help": "Say: \"A rectangle is 5 cm by 2 cm. Find its area.\" Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A rectangle is 5 cm by 2 cm. Find its area.\" Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm²",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Shapes_same_area",
         "title": "Shapes - same area",
@@ -348,6 +352,8 @@
        "help": "Say: \"Find the area and the perimeter.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area and the perimeter.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Area = ___ square cm Perimeter = ___ cm",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-3.png",
        "source_lesson": {
@@ -377,12 +383,14 @@
         "6; 4; 8",
         "6, 4, 8"
        ],
-       "paper_answer": "6 full and 4 half squares",
+       "paper_answer": "8 square cm",
        "answer_full": "6 full and 4 half squares. 8 square cm.",
        "points": 1,
        "help": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ full squares ___ half squares Area = ___ square cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-4.png",
        "source_lesson": {
@@ -418,6 +426,8 @@
        "help": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-5.png",
        "source_lesson": {
@@ -454,6 +464,8 @@
        "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ × ___ × ___ = ___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-6.png",
        "source_lesson": {
@@ -490,6 +502,8 @@
        "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-7.png",
        "source_lesson": {
@@ -524,6 +538,8 @@
        "help": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ strings",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-8.png",
        "source_lesson": {
@@ -567,6 +583,8 @@
        "help": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 yards = ___ feet",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-1.png",
        "source_lesson": {
@@ -601,8 +619,10 @@
        "help": "Say: \"A rectangle is 8 cm by 5 cm. Find its area.\" Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A rectangle is 8 cm by 5 cm. Find its area.\" Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm²",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Shapes_same_area",
         "title": "Shapes - same area",
@@ -630,17 +650,18 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
+       "answer": "28 cm",
        "accept": [
-        "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
-        "area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm"
+        "28 cm"
        ],
-       "paper_answer": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
+       "paper_answer": "28 cm",
        "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
        "points": 1,
        "help": "Say: \"Find the area and the perimeter of the rectilinear shape.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area and the perimeter of the rectilinear shape.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Area = ___ square cm Perimeter = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-3.png",
        "source_lesson": {
@@ -670,12 +691,14 @@
         "6; 6; 9",
         "6, 6, 9"
        ],
-       "paper_answer": "6 full and 6 half squares",
+       "paper_answer": "9 square cm",
        "answer_full": "6 full and 6 half squares. 9 square cm.",
        "points": 1,
        "help": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ full squares ___ half squares Area = ___ square cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-4.png",
        "source_lesson": {
@@ -711,6 +734,8 @@
        "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-5.png",
        "source_lesson": {
@@ -747,6 +772,8 @@
        "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ × ___ × ___ = ___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-6.png",
        "source_lesson": {
@@ -783,6 +810,8 @@
        "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-7.png",
        "source_lesson": {
@@ -817,6 +846,8 @@
        "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ feet",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-8.png",
        "source_lesson": {
@@ -1063,6 +1094,8 @@
        "help": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2 feet = ___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-1.png",
        "source_lesson": {
@@ -1099,6 +1132,8 @@
        "help": "Say: \"Find the area and the perimeter.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area and the perimeter.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Area = ___ square cm Perimeter = ___ cm",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-2.png",
        "source_lesson": {
@@ -1128,12 +1163,14 @@
         "6; 4; 8",
         "6, 4, 8"
        ],
-       "paper_answer": "6 full and 4 half squares",
+       "paper_answer": "8 square cm",
        "answer_full": "6 full and 4 half squares. 8 square cm.",
        "points": 1,
        "help": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ full squares ___ half squares Area = ___ square cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-3.png",
        "source_lesson": {
@@ -1169,6 +1206,8 @@
        "help": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-4.png",
        "source_lesson": {
@@ -1205,6 +1244,8 @@
        "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ × ___ × ___ = ___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-5.png",
        "source_lesson": {
@@ -1241,6 +1282,8 @@
        "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-6.png",
        "source_lesson": {
@@ -1275,6 +1318,8 @@
        "help": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ strings",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-7.png",
        "source_lesson": {
@@ -1318,6 +1363,8 @@
        "help": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 yards = ___ feet",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-1.png",
        "source_lesson": {
@@ -1343,17 +1390,18 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
+       "answer": "28 cm",
        "accept": [
-        "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
-        "area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm"
+        "28 cm"
        ],
-       "paper_answer": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
+       "paper_answer": "28 cm",
        "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
        "points": 1,
        "help": "Say: \"Find the area and the perimeter of the rectilinear shape.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area and the perimeter of the rectilinear shape.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Area = ___ square cm Perimeter = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-2.png",
        "source_lesson": {
@@ -1383,12 +1431,14 @@
         "6; 6; 9",
         "6, 6, 9"
        ],
-       "paper_answer": "6 full and 6 half squares",
+       "paper_answer": "9 square cm",
        "answer_full": "6 full and 6 half squares. 9 square cm.",
        "points": 1,
        "help": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ full squares ___ half squares Area = ___ square cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-3.png",
        "source_lesson": {
@@ -1424,6 +1474,8 @@
        "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-4.png",
        "source_lesson": {
@@ -1460,6 +1512,8 @@
        "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ × ___ × ___ = ___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-5.png",
        "source_lesson": {
@@ -1496,6 +1550,8 @@
        "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-6.png",
        "source_lesson": {
@@ -1530,6 +1586,8 @@
        "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ feet",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-7.png",
        "source_lesson": {
@@ -1743,6 +1801,8 @@
        "help": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2 feet = ___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-1.png",
        "source_lesson": {
@@ -1779,6 +1839,8 @@
        "help": "Say: \"Find the area and the perimeter.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area and the perimeter.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Area = ___ square cm Perimeter = ___ cm",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-2.png",
        "source_lesson": {
@@ -1814,6 +1876,8 @@
        "help": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-3.png",
        "source_lesson": {
@@ -1850,6 +1914,8 @@
        "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ × ___ × ___ = ___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-4.png",
        "source_lesson": {
@@ -1886,6 +1952,8 @@
        "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-5.png",
        "source_lesson": {
@@ -1920,6 +1988,8 @@
        "help": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ strings",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-6.png",
        "source_lesson": {
@@ -1963,6 +2033,8 @@
        "help": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 yards = ___ feet",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-1.png",
        "source_lesson": {
@@ -1988,17 +2060,18 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
+       "answer": "28 cm",
        "accept": [
-        "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
-        "area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm"
+        "28 cm"
        ],
-       "paper_answer": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
+       "paper_answer": "28 cm",
        "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
        "points": 1,
        "help": "Say: \"Find the area and the perimeter of the rectilinear shape.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area and the perimeter of the rectilinear shape.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Area = ___ square cm Perimeter = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-2.png",
        "source_lesson": {
@@ -2034,6 +2107,8 @@
        "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-3.png",
        "source_lesson": {
@@ -2070,6 +2145,8 @@
        "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ × ___ × ___ = ___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-4.png",
        "source_lesson": {
@@ -2106,6 +2183,8 @@
        "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-5.png",
        "source_lesson": {
@@ -2140,6 +2219,8 @@
        "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ feet",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-6.png",
        "source_lesson": {

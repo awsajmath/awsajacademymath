@@ -265,6 +265,8 @@
        "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-1.png",
        "source_lesson": {
@@ -300,6 +302,8 @@
        "help": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-2.png",
        "source_lesson": {
@@ -335,6 +339,8 @@
        "help": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-3.png",
        "source_lesson": {
@@ -370,6 +376,8 @@
        "help": "Say: \"Point to the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Point to the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-4.png",
        "source_lesson": {
@@ -406,6 +414,8 @@
        "help": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-5.png",
        "source_lesson": {
@@ -444,6 +454,8 @@
        "help": "Say: \"Say the parts and the whole. Then show 7 a different way.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Say the parts and the whole. Then show 7 a different way.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-pre-6.png",
        "source_lesson": {
@@ -487,6 +499,8 @@
        "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-1.png",
        "source_lesson": {
@@ -522,6 +536,8 @@
        "help": "Say: \"Count the counters. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the counters. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-2.png",
        "source_lesson": {
@@ -557,6 +573,8 @@
        "help": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-3.png",
        "source_lesson": {
@@ -591,6 +609,8 @@
        "help": "Say: \"Circle the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-4.png",
        "source_lesson": {
@@ -627,6 +647,8 @@
        "help": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-5.png",
        "source_lesson": {
@@ -665,6 +687,8 @@
        "help": "Say: \"Find the parts. Circle the whole.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the parts. Circle the whole.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-standard-post-6.png",
        "source_lesson": {
@@ -923,6 +947,8 @@
        "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-1.png",
        "source_lesson": {
@@ -958,6 +984,8 @@
        "help": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-2.png",
        "source_lesson": {
@@ -993,6 +1021,8 @@
        "help": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-3.png",
        "source_lesson": {
@@ -1028,6 +1058,8 @@
        "help": "Say: \"Point to the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Point to the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-4.png",
        "source_lesson": {
@@ -1064,6 +1096,8 @@
        "help": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-5.png",
        "source_lesson": {
@@ -1102,6 +1136,8 @@
        "help": "Say: \"Say the parts and the whole. Then show 7 a different way.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Say the parts and the whole. Then show 7 a different way.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-pre-6.png",
        "source_lesson": {
@@ -1145,6 +1181,8 @@
        "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-1.png",
        "source_lesson": {
@@ -1180,6 +1218,8 @@
        "help": "Say: \"Count the counters. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the counters. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-2.png",
        "source_lesson": {
@@ -1215,6 +1255,8 @@
        "help": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-3.png",
        "source_lesson": {
@@ -1249,6 +1291,8 @@
        "help": "Say: \"Circle the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-4.png",
        "source_lesson": {
@@ -1285,6 +1329,8 @@
        "help": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-5.png",
        "source_lesson": {
@@ -1323,6 +1369,8 @@
        "help": "Say: \"Find the parts. Circle the whole.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the parts. Circle the whole.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-priority-post-6.png",
        "source_lesson": {
@@ -1550,6 +1598,8 @@
        "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-1.png",
        "source_lesson": {
@@ -1585,6 +1635,8 @@
        "help": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Build 7 on the ten frame. 2. Find how many in the top row.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-2.png",
        "source_lesson": {
@@ -1619,6 +1671,8 @@
        "help": "Say: \"The whole is 6. How many spots on the other wing?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 6. How many spots on the other wing?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-3.png",
        "source_lesson": {
@@ -1654,6 +1708,8 @@
        "help": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-4.png",
        "source_lesson": {
@@ -1689,6 +1745,8 @@
        "help": "Say: \"Point to the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Point to the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-5.png",
        "source_lesson": {
@@ -1725,6 +1783,8 @@
        "help": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 here and 3 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-pre-6.png",
        "source_lesson": {
@@ -1771,6 +1831,8 @@
        "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-1.png",
        "source_lesson": {
@@ -1806,6 +1868,8 @@
        "help": "Say: \"Count the counters. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the counters. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-2.png",
        "source_lesson": {
@@ -1840,6 +1904,8 @@
        "help": "Say: \"Count the spots. Circle the whole.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the spots. Circle the whole.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-3.png",
        "source_lesson": {
@@ -1875,6 +1941,8 @@
        "help": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-4.png",
        "source_lesson": {
@@ -1909,6 +1977,8 @@
        "help": "Say: \"Circle the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-5.png",
        "source_lesson": {
@@ -1945,6 +2015,8 @@
        "help": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 here and 4 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-6-7-8-doubles/img/PK_CC_5-essential-post-6.png",
        "source_lesson": {

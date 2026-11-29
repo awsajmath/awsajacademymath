@@ -98,7 +98,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -111,6 +111,12 @@
       "where": "G4.G.1 Standard pre 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
@@ -141,6 +147,12 @@
       "where": "G4.G.1 Standard post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
@@ -196,6 +208,8 @@
        "help": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-1.png",
        "source_lesson": {
@@ -231,6 +245,8 @@
        "help": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It turns ___ °.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-2.png",
        "source_lesson": {
@@ -265,6 +281,8 @@
        "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The angle is ___ °.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-3.png",
        "source_lesson": {
@@ -286,8 +304,8 @@
        "ccss": [
         "4.G.A.1"
        ],
-       "prompt": "Circle the name of each angle.",
-       "form_prompt": "Circle the name of each angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle all the shapes with an obtuse angle.",
+       "form_prompt": "Circle all the shapes with an obtuse angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -295,27 +313,26 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "45° acute, 110° obtuse, 200° reflex",
-       "answer_full": "45° acute, 110° obtuse, 200° reflex",
+       "paper_answer": "B, D, F and H",
+       "answer_full": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
        "points": 1,
-       "help": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
         "week": "W22",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "Exit ticket 1",
+        "helper": "W"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "120": "110",
-        "300": "200"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_G_1-standard-pre-5",
@@ -339,6 +356,8 @@
        "help": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-5.png",
        "source_lesson": {
@@ -375,6 +394,8 @@
        "help": "Say: \"Name the shape.\" Point to the picture. Read the answer line: \"It is a blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Name the shape.\" Point to the picture. Read the answer line: \"It is a blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is a ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-6.png",
        "source_lesson": {
@@ -409,6 +430,8 @@
        "help": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "regular irregular",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-7.png",
        "source_lesson": {
@@ -452,6 +475,8 @@
        "help": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-1.png",
        "source_lesson": {
@@ -487,6 +512,8 @@
        "help": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It turns ___ °.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-2.png",
        "source_lesson": {
@@ -521,6 +548,8 @@
        "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The angle is ___ °.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-3.png",
        "source_lesson": {
@@ -542,8 +571,8 @@
        "ccss": [
         "4.G.A.1"
        ],
-       "prompt": "Circle the name of each angle.",
-       "form_prompt": "Circle the name of each angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle all the acute angles.",
+       "form_prompt": "Circle all the acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -551,27 +580,26 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "45° acute, 130° obtuse, 200° reflex",
-       "answer_full": "45° acute, 130° obtuse, 200° reflex",
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
        "points": 1,
-       "help": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
         "week": "W22",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "W"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "120": "130",
-        "300": "200"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_G_1-standard-post-5",
@@ -595,6 +623,8 @@
        "help": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-5.png",
        "source_lesson": {
@@ -632,6 +662,8 @@
        "help": "Say: \"Count the faces, edges and vertices of the triangular-based pyramid.\" Point to the picture. Read the answer line: \"faces blank edges blank vertices blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the faces, edges and vertices of the triangular-based pyramid.\" Point to the picture. Read the answer line: \"faces blank edges blank vertices blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "faces ___ edges ___ vertices ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-6.png",
        "source_lesson": {
@@ -661,12 +693,14 @@
         "8; ; 32",
         "8, , 32"
        ],
-       "paper_answer": "8 sides; 32 cm",
+       "paper_answer": "32 cm",
        "answer_full": "8 sides; 32 cm",
        "points": 1,
        "help": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ sides ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-7.png",
        "source_lesson": {
@@ -749,7 +783,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
@@ -762,6 +796,12 @@
       "where": "G4.G.1 Priority pre 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
@@ -780,6 +820,12 @@
       "where": "G4.G.1 Priority post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
@@ -823,6 +869,8 @@
        "help": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-1.png",
        "source_lesson": {
@@ -858,6 +906,8 @@
        "help": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It turns ___ °.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-2.png",
        "source_lesson": {
@@ -892,6 +942,8 @@
        "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The angle is ___ °.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-3.png",
        "source_lesson": {
@@ -913,8 +965,8 @@
        "ccss": [
         "4.G.A.1"
        ],
-       "prompt": "Circle the name of each angle.",
-       "form_prompt": "Circle the name of each angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle all the shapes with an obtuse angle.",
+       "form_prompt": "Circle all the shapes with an obtuse angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -922,27 +974,26 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "45° acute, 110° obtuse, 200° reflex",
-       "answer_full": "45° acute, 110° obtuse, 200° reflex",
+       "paper_answer": "B, D, F and H",
+       "answer_full": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
        "points": 1,
-       "help": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
         "week": "W22",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "Exit ticket 1",
+        "helper": "W"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "120": "110",
-        "300": "200"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_G_1-priority-pre-5",
@@ -966,6 +1017,8 @@
        "help": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-5.png",
        "source_lesson": {
@@ -1002,6 +1055,8 @@
        "help": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "regular irregular",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-6.png",
        "source_lesson": {
@@ -1045,6 +1100,8 @@
        "help": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-1.png",
        "source_lesson": {
@@ -1080,6 +1137,8 @@
        "help": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It turns ___ °.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-2.png",
        "source_lesson": {
@@ -1114,6 +1173,8 @@
        "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The angle is ___ °.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-3.png",
        "source_lesson": {
@@ -1135,8 +1196,8 @@
        "ccss": [
         "4.G.A.1"
        ],
-       "prompt": "Circle the name of each angle.",
-       "form_prompt": "Circle the name of each angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle all the acute angles.",
+       "form_prompt": "Circle all the acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1144,27 +1205,26 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "45° acute, 130° obtuse, 200° reflex",
-       "answer_full": "45° acute, 130° obtuse, 200° reflex",
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
        "points": 1,
-       "help": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
         "week": "W22",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "W"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "120": "130",
-        "300": "200"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_G_1-priority-post-5",
@@ -1188,6 +1248,8 @@
        "help": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-5.png",
        "source_lesson": {
@@ -1219,12 +1281,14 @@
         "8; ; 32",
         "8, , 32"
        ],
-       "paper_answer": "8 sides; 32 cm",
+       "paper_answer": "32 cm",
        "answer_full": "8 sides; 32 cm",
        "points": 1,
        "help": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ sides ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-6.png",
        "source_lesson": {
@@ -1307,7 +1371,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
@@ -1320,6 +1384,12 @@
       "where": "G4.G.1 Essential pre 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1338,6 +1408,12 @@
       "where": "G4.G.1 Essential post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1381,6 +1457,8 @@
        "help": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-1.png",
        "source_lesson": {
@@ -1416,6 +1494,8 @@
        "help": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It turns ___ °.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-2.png",
        "source_lesson": {
@@ -1450,6 +1530,8 @@
        "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The angle is ___ °.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-3.png",
        "source_lesson": {
@@ -1471,8 +1553,8 @@
        "ccss": [
         "4.G.A.1"
        ],
-       "prompt": "Circle the name of each angle.",
-       "form_prompt": "Circle the name of each angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle all the shapes with an obtuse angle.",
+       "form_prompt": "Circle all the shapes with an obtuse angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1480,27 +1562,26 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "45° acute, 110° obtuse, 200° reflex",
-       "answer_full": "45° acute, 110° obtuse, 200° reflex",
+       "paper_answer": "B, D, F and H",
+       "answer_full": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
        "points": 1,
-       "help": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
         "week": "W22",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "Exit ticket 1",
+        "helper": "W"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "120": "110",
-        "300": "200"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_G_1-essential-pre-5",
@@ -1524,6 +1605,8 @@
        "help": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-5.png",
        "source_lesson": {
@@ -1560,6 +1643,8 @@
        "help": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "regular irregular",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-6.png",
        "source_lesson": {
@@ -1603,6 +1688,8 @@
        "help": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-1.png",
        "source_lesson": {
@@ -1638,6 +1725,8 @@
        "help": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It turns ___ °.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-2.png",
        "source_lesson": {
@@ -1672,6 +1761,8 @@
        "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The angle is ___ °.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-3.png",
        "source_lesson": {
@@ -1693,8 +1784,8 @@
        "ccss": [
         "4.G.A.1"
        ],
-       "prompt": "Circle the name of each angle.",
-       "form_prompt": "Circle the name of each angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle all the acute angles.",
+       "form_prompt": "Circle all the acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1702,27 +1793,26 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "45° acute, 130° obtuse, 200° reflex",
-       "answer_full": "45° acute, 130° obtuse, 200° reflex",
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
        "points": 1,
-       "help": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
         "week": "W22",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "W"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "120": "130",
-        "300": "200"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_G_1-essential-post-5",
@@ -1746,6 +1836,8 @@
        "help": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-5.png",
        "source_lesson": {
@@ -1777,12 +1869,14 @@
         "8; ; 32",
         "8, , 32"
        ],
-       "paper_answer": "8 sides; 32 cm",
+       "paper_answer": "32 cm",
        "answer_full": "8 sides; 32 cm",
        "points": 1,
        "help": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ sides ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-6.png",
        "source_lesson": {

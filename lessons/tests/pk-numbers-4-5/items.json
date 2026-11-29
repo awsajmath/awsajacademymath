@@ -196,6 +196,8 @@
        "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-standard-pre-1.png",
        "source_lesson": {
@@ -231,6 +233,8 @@
        "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-standard-pre-2.png",
        "source_lesson": {
@@ -265,6 +269,8 @@
        "help": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-standard-pre-3.png",
        "source_lesson": {
@@ -302,6 +308,8 @@
        "help": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-standard-pre-4.png",
        "source_lesson": {
@@ -336,6 +344,8 @@
        "help": "Say: \"There are 5 frogs. 2 are on the log. How many are in the pool?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"There are 5 frogs. 2 are on the log. How many are in the pool?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-standard-pre-5.png",
        "source_lesson": {
@@ -370,6 +380,8 @@
        "help": "Say: \"5 beanbags. 1 is inside. How many are outside?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"5 beanbags. 1 is inside. How many are outside?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-standard-pre-6.png",
        "source_lesson": {
@@ -413,6 +425,8 @@
        "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-standard-post-1.png",
        "source_lesson": {
@@ -448,6 +462,8 @@
        "help": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-standard-post-2.png",
        "source_lesson": {
@@ -482,6 +498,8 @@
        "help": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-standard-post-3.png",
        "source_lesson": {
@@ -519,6 +537,8 @@
        "help": "Say: \"Draw 5 candles on the cake.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 5 candles on the cake.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-standard-post-4.png",
        "source_lesson": {
@@ -553,6 +573,8 @@
        "help": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-standard-post-5.png",
        "source_lesson": {
@@ -587,6 +609,8 @@
        "help": "Say: \"Count the beanbags outside. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the beanbags outside. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-standard-post-6.png",
        "source_lesson": {
@@ -776,6 +800,8 @@
        "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-priority-pre-1.png",
        "source_lesson": {
@@ -811,6 +837,8 @@
        "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-priority-pre-2.png",
        "source_lesson": {
@@ -845,6 +873,8 @@
        "help": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-priority-pre-3.png",
        "source_lesson": {
@@ -882,6 +912,8 @@
        "help": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-priority-pre-4.png",
        "source_lesson": {
@@ -916,6 +948,8 @@
        "help": "Say: \"There are 5 frogs. 2 are on the log. How many are in the pool?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"There are 5 frogs. 2 are on the log. How many are in the pool?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-priority-pre-5.png",
        "source_lesson": {
@@ -950,6 +984,8 @@
        "help": "Say: \"5 beanbags. 1 is inside. How many are outside?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"5 beanbags. 1 is inside. How many are outside?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-priority-pre-6.png",
        "source_lesson": {
@@ -993,6 +1029,8 @@
        "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-priority-post-1.png",
        "source_lesson": {
@@ -1028,6 +1066,8 @@
        "help": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-priority-post-2.png",
        "source_lesson": {
@@ -1062,6 +1102,8 @@
        "help": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-priority-post-3.png",
        "source_lesson": {
@@ -1099,6 +1141,8 @@
        "help": "Say: \"Draw 5 candles on the cake.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 5 candles on the cake.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-priority-post-4.png",
        "source_lesson": {
@@ -1133,6 +1177,8 @@
        "help": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-priority-post-5.png",
        "source_lesson": {
@@ -1167,6 +1213,8 @@
        "help": "Say: \"Count the beanbags outside. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the beanbags outside. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-priority-post-6.png",
        "source_lesson": {
@@ -1356,6 +1404,8 @@
        "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-essential-pre-1.png",
        "source_lesson": {
@@ -1391,6 +1441,8 @@
        "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-essential-pre-2.png",
        "source_lesson": {
@@ -1425,6 +1477,8 @@
        "help": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-essential-pre-3.png",
        "source_lesson": {
@@ -1462,6 +1516,8 @@
        "help": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-essential-pre-4.png",
        "source_lesson": {
@@ -1496,6 +1552,8 @@
        "help": "Say: \"There are 5 frogs. 2 are on the log. How many are in the pool?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"There are 5 frogs. 2 are on the log. How many are in the pool?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-essential-pre-5.png",
        "source_lesson": {
@@ -1530,6 +1588,8 @@
        "help": "Say: \"5 beanbags. 1 is inside. How many are outside?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"5 beanbags. 1 is inside. How many are outside?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-essential-pre-6.png",
        "source_lesson": {
@@ -1573,6 +1633,8 @@
        "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-essential-post-1.png",
        "source_lesson": {
@@ -1608,6 +1670,8 @@
        "help": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-essential-post-2.png",
        "source_lesson": {
@@ -1642,6 +1706,8 @@
        "help": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-essential-post-3.png",
        "source_lesson": {
@@ -1679,6 +1745,8 @@
        "help": "Say: \"Draw 5 candles on the cake.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 5 candles on the cake.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-essential-post-4.png",
        "source_lesson": {
@@ -1713,6 +1781,8 @@
        "help": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the frogs in the pool. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-essential-post-5.png",
        "source_lesson": {
@@ -1747,6 +1817,8 @@
        "help": "Say: \"Count the beanbags outside. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the beanbags outside. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-4-5/img/PK_CC_3-essential-post-6.png",
        "source_lesson": {

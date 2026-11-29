@@ -112,6 +112,8 @@
        "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-1.png",
        "source_lesson": {
@@ -149,6 +151,8 @@
        "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-2.png",
        "source_lesson": {
@@ -186,6 +190,8 @@
        "help": "Say: \"Shade 3 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade 3 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-3.png",
        "source_lesson": {
@@ -222,6 +228,8 @@
        "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-4.png",
        "source_lesson": {
@@ -259,6 +267,8 @@
        "help": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No 4 − 1 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-5.png",
        "source_lesson": {
@@ -306,6 +316,8 @@
        "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-1.png",
        "source_lesson": {
@@ -343,6 +355,8 @@
        "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-2.png",
        "source_lesson": {
@@ -380,6 +394,8 @@
        "help": "Say: \"Shade 5 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade 5 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-3.png",
        "source_lesson": {
@@ -416,6 +432,8 @@
        "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-4.png",
        "source_lesson": {
@@ -453,6 +471,8 @@
        "help": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No 7 − 1 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-5.png",
        "source_lesson": {
@@ -589,6 +609,8 @@
        "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-1.png",
        "source_lesson": {
@@ -626,6 +648,8 @@
        "help": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-2.png",
        "source_lesson": {
@@ -660,6 +684,8 @@
        "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-3.png",
        "source_lesson": {
@@ -697,6 +723,8 @@
        "help": "Say: \"Find how many more chose chocolate than vanilla.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how many more chose chocolate than vanilla.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-4.png",
        "source_lesson": {
@@ -731,6 +759,8 @@
        "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-5.png",
        "source_lesson": {
@@ -768,6 +798,8 @@
        "help": "Say: \"2 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"2 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-6.png",
        "source_lesson": {
@@ -804,6 +836,8 @@
        "help": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No 4 − 1 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-7.png",
        "source_lesson": {
@@ -846,6 +880,8 @@
        "help": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"fish\", \"salad\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"fish\", \"salad\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "rice fish salad",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-8.png",
        "source_lesson": {
@@ -889,6 +925,8 @@
        "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-1.png",
        "source_lesson": {
@@ -926,6 +964,8 @@
        "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-2.png",
        "source_lesson": {
@@ -960,6 +1000,8 @@
        "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-3.png",
        "source_lesson": {
@@ -1001,6 +1043,8 @@
        "help": "Say: \"Which pet is the most popular? Circle.\" Point to the picture. Read the choices: \"fish\", \"dog\", \"cat\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Which pet is the most popular? Circle.\" Point to the picture. Read the choices: \"fish\", \"dog\", \"cat\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "fish dog cat",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-4.png",
        "source_lesson": {
@@ -1035,6 +1079,8 @@
        "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-5.png",
        "source_lesson": {
@@ -1072,6 +1118,8 @@
        "help": "Say: \"3 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"3 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-6.png",
        "source_lesson": {
@@ -1108,6 +1156,8 @@
        "help": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No 7 − 1 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-7.png",
        "source_lesson": {
@@ -1146,6 +1196,8 @@
        "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-8.png",
        "source_lesson": {
@@ -1257,6 +1309,8 @@
        "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-1.png",
        "source_lesson": {
@@ -1294,6 +1348,8 @@
        "help": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-2.png",
        "source_lesson": {
@@ -1328,6 +1384,8 @@
        "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-3.png",
        "source_lesson": {
@@ -1365,6 +1423,8 @@
        "help": "Say: \"2 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"2 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-4.png",
        "source_lesson": {
@@ -1401,6 +1461,8 @@
        "help": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No 4 − 1 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-5.png",
        "source_lesson": {
@@ -1443,6 +1505,8 @@
        "help": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"fish\", \"salad\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"fish\", \"salad\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "rice fish salad",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-6.png",
        "source_lesson": {
@@ -1486,6 +1550,8 @@
        "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-1.png",
        "source_lesson": {
@@ -1523,6 +1589,8 @@
        "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-2.png",
        "source_lesson": {
@@ -1557,6 +1625,8 @@
        "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-3.png",
        "source_lesson": {
@@ -1594,6 +1664,8 @@
        "help": "Say: \"3 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"3 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-4.png",
        "source_lesson": {
@@ -1630,6 +1702,8 @@
        "help": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No 7 − 1 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-5.png",
        "source_lesson": {
@@ -1668,6 +1742,8 @@
        "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-6.png",
        "source_lesson": {

@@ -195,6 +195,8 @@
        "help": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-pre-1.png",
        "source_lesson": {
@@ -229,6 +231,8 @@
        "help": "Say: \"Circle the things that are circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the things that are circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-pre-2.png",
        "source_lesson": {
@@ -263,6 +267,8 @@
        "help": "Say: \"Circle the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-pre-3.png",
        "source_lesson": {
@@ -297,6 +303,8 @@
        "help": "Say: \"Circle the square.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the square.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-pre-4.png",
        "source_lesson": {
@@ -331,6 +339,8 @@
        "help": "Say: \"Fold the square. Circle the shape you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Fold the square. Circle the shape you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-pre-5.png",
        "source_lesson": {
@@ -366,6 +376,8 @@
        "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-pre-6.png",
        "source_lesson": {
@@ -409,6 +421,8 @@
        "help": "Say: \"Trace the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Trace the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-post-1.png",
        "source_lesson": {
@@ -443,6 +457,8 @@
        "help": "Say: \"Match each one to its shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each one to its shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-post-2.png",
        "source_lesson": {
@@ -477,6 +493,8 @@
        "help": "Say: \"Color the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-post-3.png",
        "source_lesson": {
@@ -511,6 +529,8 @@
        "help": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-post-4.png",
        "source_lesson": {
@@ -545,6 +565,8 @@
        "help": "Say: \"Circle the shape they make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape they make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-post-5.png",
        "source_lesson": {
@@ -580,6 +602,8 @@
        "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-post-6.png",
        "source_lesson": {
@@ -783,6 +807,8 @@
        "help": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-pre-1.png",
        "source_lesson": {
@@ -817,6 +843,8 @@
        "help": "Say: \"Circle the things that are circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the things that are circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-pre-2.png",
        "source_lesson": {
@@ -851,6 +879,8 @@
        "help": "Say: \"Circle the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-pre-3.png",
        "source_lesson": {
@@ -885,6 +915,8 @@
        "help": "Say: \"Circle the square.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the square.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-pre-4.png",
        "source_lesson": {
@@ -920,6 +952,8 @@
        "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-pre-5.png",
        "source_lesson": {
@@ -955,6 +989,8 @@
        "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-pre-6.png",
        "source_lesson": {
@@ -998,6 +1034,8 @@
        "help": "Say: \"Trace the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Trace the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-post-1.png",
        "source_lesson": {
@@ -1032,6 +1070,8 @@
        "help": "Say: \"Match each one to its shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each one to its shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-post-2.png",
        "source_lesson": {
@@ -1066,6 +1106,8 @@
        "help": "Say: \"Color the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-post-3.png",
        "source_lesson": {
@@ -1100,6 +1142,8 @@
        "help": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-post-4.png",
        "source_lesson": {
@@ -1135,6 +1179,8 @@
        "help": "Say: \"Circle what we do in the day.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what we do in the day.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-post-5.png",
        "source_lesson": {
@@ -1170,6 +1216,8 @@
        "help": "Say: \"Match each picture to day or night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each picture to day or night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-post-6.png",
        "source_lesson": {
@@ -1340,6 +1388,8 @@
        "help": "Say: \"Circle the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-pre-1.png",
        "source_lesson": {
@@ -1374,6 +1424,8 @@
        "help": "Say: \"Circle the square.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the square.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-pre-2.png",
        "source_lesson": {
@@ -1409,6 +1461,8 @@
        "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-pre-3.png",
        "source_lesson": {
@@ -1444,6 +1498,8 @@
        "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-pre-4.png",
        "source_lesson": {
@@ -1487,6 +1543,8 @@
        "help": "Say: \"Color the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-post-1.png",
        "source_lesson": {
@@ -1521,6 +1579,8 @@
        "help": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-post-2.png",
        "source_lesson": {
@@ -1556,6 +1616,8 @@
        "help": "Say: \"Circle what we do in the day.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what we do in the day.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-post-3.png",
        "source_lesson": {
@@ -1591,6 +1653,8 @@
        "help": "Say: \"Match each picture to day or night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each picture to day or night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-post-4.png",
        "source_lesson": {

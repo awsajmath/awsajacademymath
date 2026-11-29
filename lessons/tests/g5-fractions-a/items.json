@@ -284,6 +284,8 @@
        "help": "Say: \"Simplify 9/12.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Simplify 9/12.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-1.png",
        "source_lesson": {
@@ -318,6 +320,8 @@
        "help": "Say: \"Write the point two ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the point two ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-2.png",
        "source_lesson": {
@@ -356,8 +360,10 @@
        "help": "Say: \"True or false? With the same denominator, the greater numerator is the greater fraction.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? With the same denominator, the greater numerator is the greater fraction.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "False True",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Compare_and_order_denominator",
         "title": "Compare and order (denominator)",
@@ -390,6 +396,8 @@
        "help": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-4.png",
        "source_lesson": {
@@ -428,6 +436,8 @@
        "help": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"7/10\", \"2/10\", \"2/7\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"7/10\", \"2/10\", \"2/7\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "7/10 2/10 2/7",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-5.png",
        "source_lesson": {
@@ -466,6 +476,8 @@
        "help": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 3/4\", \"3 2/4\", \"3 2/6\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 3/4\", \"3 2/4\", \"3 2/6\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 3/4 3 2/4 3 2/6",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-6.png",
        "source_lesson": {
@@ -504,6 +516,8 @@
        "help": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 1/4 7 3/4 3 1/2",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-7.png",
        "source_lesson": {
@@ -538,6 +552,8 @@
        "help": "Say: \"How much more water than milk does Noor drink?\" Point to the picture. Read the answer line: \"blank cup\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much more water than milk does Noor drink?\" Point to the picture. Read the answer line: \"blank cup\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cup",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-pre-8.png",
        "source_lesson": {
@@ -585,6 +601,8 @@
        "help": "Say: \"Can 7/10 be simplified? Circle Yes or No.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Can 7/10 be simplified? Circle Yes or No.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "No Yes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-1.png",
        "source_lesson": {
@@ -619,6 +637,8 @@
        "help": "Say: \"Write 6/10 in its simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 6/10 in its simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-2.png",
        "source_lesson": {
@@ -653,6 +673,8 @@
        "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-3.png",
        "source_lesson": {
@@ -687,6 +709,8 @@
        "help": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-4.png",
        "source_lesson": {
@@ -725,6 +749,8 @@
        "help": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2/7 2/10 7/10",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-5.png",
        "source_lesson": {
@@ -763,6 +789,8 @@
        "help": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 2/6 3 2/4 3 3/4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-6.png",
        "source_lesson": {
@@ -801,6 +829,8 @@
        "help": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 1/4 7 3/4 3 1/2",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-7.png",
        "source_lesson": {
@@ -835,6 +865,8 @@
        "help": "Say: \"Find the answer.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-8.png",
        "source_lesson": {
@@ -1052,7 +1084,7 @@
       "level": "WARN",
       "where": "G5.NF.1 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Compare_and_order_numerator as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Compare_and_order_numerator as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1109,6 +1141,8 @@
        "help": "Say: \"Simplify 9/12.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Simplify 9/12.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-1.png",
        "source_lesson": {
@@ -1143,6 +1177,8 @@
        "help": "Say: \"Write the point two ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the point two ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-2.png",
        "source_lesson": {
@@ -1181,8 +1217,10 @@
        "help": "Say: \"True or false? With the same denominator, the greater numerator is the greater fraction.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? With the same denominator, the greater numerator is the greater fraction.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "False True",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Compare_and_order_denominator",
         "title": "Compare and order (denominator)",
@@ -1216,6 +1254,8 @@
        "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-4.png",
        "source_lesson": {
@@ -1250,6 +1290,8 @@
        "help": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-5.png",
        "source_lesson": {
@@ -1288,6 +1330,8 @@
        "help": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"7/10\", \"2/10\", \"2/7\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"7/10\", \"2/10\", \"2/7\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "7/10 2/10 2/7",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-6.png",
        "source_lesson": {
@@ -1326,6 +1370,8 @@
        "help": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 3/4\", \"3 2/4\", \"3 2/6\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 3/4\", \"3 2/4\", \"3 2/6\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 3/4 3 2/4 3 2/6",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-7.png",
        "source_lesson": {
@@ -1364,6 +1410,8 @@
        "help": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 1/4 7 3/4 3 1/2",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-pre-8.png",
        "source_lesson": {
@@ -1411,6 +1459,8 @@
        "help": "Say: \"Can 7/10 be simplified? Circle Yes or No.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Can 7/10 be simplified? Circle Yes or No.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "No Yes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-1.png",
        "source_lesson": {
@@ -1445,6 +1495,8 @@
        "help": "Say: \"Write 6/10 in its simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 6/10 in its simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-2.png",
        "source_lesson": {
@@ -1479,6 +1531,8 @@
        "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-3.png",
        "source_lesson": {
@@ -1498,21 +1552,23 @@
        "ccss": [
         "4.NF.A.2"
        ],
-       "prompt": "Order 4/5, 4/11 and 4/7 from greatest to smallest.",
-       "form_prompt": "Order 4/5, 4/11 and 4/7 from greatest to smallest.",
+       "prompt": "Order 3/8, 3/11 and 3/5 from smallest to greatest.",
+       "form_prompt": "Order 3/8, 3/11 and 3/5 from smallest to greatest.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4/5, 4/7, 4/11",
+       "answer": "3/11, 3/8, 3/5",
        "accept": [
-        "4/5, 4/7, 4/11"
+        "3/11, 3/8, 3/5"
        ],
-       "paper_answer": "4/5, 4/7, 4/11",
-       "answer_full": "4/5, 4/7, 4/11",
+       "paper_answer": "3/11, 3/8, 3/5",
+       "answer_full": "3/11, 3/8, 3/5",
        "points": 1,
-       "help": "Say: \"Order 4/5, 4/11 and 4/7 from greatest to smallest.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order 4/5, 4/11 and 4/7 from greatest to smallest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Order 3/8, 3/11 and 3/5 from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order 3/8, 3/11 and 3/5 from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-4.png",
        "source_lesson": {
@@ -1520,7 +1576,7 @@
         "title": "Compare and order (numerator)",
         "url": "/lessons/g5-compare-and-order-numerator/",
         "week": "W14",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 2",
         "helper": "order_row"
        },
        "how": "as in the lesson, no number to change",
@@ -1547,6 +1603,8 @@
        "help": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-5.png",
        "source_lesson": {
@@ -1585,6 +1643,8 @@
        "help": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2/7 2/10 7/10",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-6.png",
        "source_lesson": {
@@ -1623,6 +1683,8 @@
        "help": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 2/6 3 2/4 3 3/4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-7.png",
        "source_lesson": {
@@ -1661,6 +1723,8 @@
        "help": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 1/4 7 3/4 3 1/2",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-8.png",
        "source_lesson": {
@@ -1902,6 +1966,8 @@
        "help": "Say: \"Simplify 9/12.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Simplify 9/12.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-1.png",
        "source_lesson": {
@@ -1936,6 +2002,8 @@
        "help": "Say: \"Write the point two ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the point two ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-2.png",
        "source_lesson": {
@@ -1974,8 +2042,10 @@
        "help": "Say: \"True or false? With the same denominator, the greater numerator is the greater fraction.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? With the same denominator, the greater numerator is the greater fraction.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "False True",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Compare_and_order_denominator",
         "title": "Compare and order (denominator)",
@@ -2008,6 +2078,8 @@
        "help": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-4.png",
        "source_lesson": {
@@ -2046,6 +2118,8 @@
        "help": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"7/10\", \"2/10\", \"2/7\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"7/10\", \"2/10\", \"2/7\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "7/10 2/10 2/7",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-5.png",
        "source_lesson": {
@@ -2084,6 +2158,8 @@
        "help": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 3/4\", \"3 2/4\", \"3 2/6\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 3/4\", \"3 2/4\", \"3 2/6\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 3/4 3 2/4 3 2/6",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-6.png",
        "source_lesson": {
@@ -2122,6 +2198,8 @@
        "help": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 1/4 7 3/4 3 1/2",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-pre-7.png",
        "source_lesson": {
@@ -2169,6 +2247,8 @@
        "help": "Say: \"Can 7/10 be simplified? Circle Yes or No.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Can 7/10 be simplified? Circle Yes or No.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "No Yes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-1.png",
        "source_lesson": {
@@ -2203,6 +2283,8 @@
        "help": "Say: \"Write 6/10 in its simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 6/10 in its simplest form.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-2.png",
        "source_lesson": {
@@ -2237,6 +2319,8 @@
        "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-3.png",
        "source_lesson": {
@@ -2271,6 +2355,8 @@
        "help": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-4.png",
        "source_lesson": {
@@ -2309,6 +2395,8 @@
        "help": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2/7 2/10 7/10",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-5.png",
        "source_lesson": {
@@ -2347,6 +2435,8 @@
        "help": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 2/6 3 2/4 3 3/4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-6.png",
        "source_lesson": {
@@ -2385,6 +2475,8 @@
        "help": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 1/4 7 3/4 3 1/2",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-7.png",
        "source_lesson": {

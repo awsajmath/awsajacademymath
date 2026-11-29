@@ -99,6 +99,8 @@
        "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "B is ___ times the size of A.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-1.png",
        "source_lesson": {
@@ -138,6 +140,8 @@
        "help": "Say: \"Link 3 and 9 in 2 ways.\" Point to the picture. Read the answer line: \"9 is blank more than 3. 9 is blank times the size of 3.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Link 3 and 9 in 2 ways.\" Point to the picture. Read the answer line: \"9 is blank more than 3. 9 is blank times the size of 3.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "9 is ___ more than 3. 9 is ___ times the size of 3.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-2.png",
        "source_lesson": {
@@ -172,6 +176,8 @@
        "help": "Say: \"Link 5 and 15 by adding. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Link 5 and 15 by adding. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-3.png",
        "source_lesson": {
@@ -215,6 +221,8 @@
        "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "B is ___ times the size of A.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-1.png",
        "source_lesson": {
@@ -253,6 +261,8 @@
        "help": "Say: \"Link 5 and 15 by multiplying. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Link 5 and 15 by multiplying. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-2.png",
        "source_lesson": {
@@ -288,8 +298,10 @@
        "help": "Say: \"Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.\" Read the answer line: \"Add 14: blank Multiply by 3: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.\" Read the answer line: \"Add 14: blank Multiply by 3: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Add 14: ___ Multiply by 3: ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",

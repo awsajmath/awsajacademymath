@@ -166,6 +166,8 @@
        "help": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is an ___ . Its sides are equal different",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-pre-1.png",
        "source_lesson": {
@@ -200,6 +202,8 @@
        "help": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-pre-2.png",
        "source_lesson": {
@@ -236,6 +240,8 @@
        "help": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-pre-3.png",
        "source_lesson": {
@@ -270,6 +276,8 @@
        "help": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-pre-4.png",
        "source_lesson": {
@@ -304,6 +312,8 @@
        "help": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-pre-5.png",
        "source_lesson": {
@@ -338,6 +348,8 @@
        "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "square rectangle rhombus",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-pre-6.png",
        "source_lesson": {
@@ -381,6 +393,8 @@
        "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-post-1.png",
        "source_lesson": {
@@ -416,6 +430,8 @@
        "help": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-post-2.png",
        "source_lesson": {
@@ -451,6 +467,8 @@
        "help": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-post-3.png",
        "source_lesson": {
@@ -491,8 +509,10 @@
        "help": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) equilateral b) isosceles c) scalene",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -525,6 +545,8 @@
        "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "rhombus parallelogram trapezoid",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-post-5.png",
        "source_lesson": {
@@ -559,6 +581,8 @@
        "help": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ right angles",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-post-6.png",
        "source_lesson": {
@@ -718,6 +742,8 @@
        "help": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is an ___ . Its sides are equal different",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-pre-1.png",
        "source_lesson": {
@@ -752,6 +778,8 @@
        "help": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-pre-2.png",
        "source_lesson": {
@@ -788,6 +816,8 @@
        "help": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-pre-3.png",
        "source_lesson": {
@@ -822,6 +852,8 @@
        "help": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-pre-4.png",
        "source_lesson": {
@@ -856,6 +888,8 @@
        "help": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-pre-5.png",
        "source_lesson": {
@@ -890,6 +924,8 @@
        "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "square rectangle rhombus",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-pre-6.png",
        "source_lesson": {
@@ -933,6 +969,8 @@
        "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-post-1.png",
        "source_lesson": {
@@ -968,6 +1006,8 @@
        "help": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-post-2.png",
        "source_lesson": {
@@ -1003,6 +1043,8 @@
        "help": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-post-3.png",
        "source_lesson": {
@@ -1043,8 +1085,10 @@
        "help": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) equilateral b) isosceles c) scalene",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -1077,6 +1121,8 @@
        "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "rhombus parallelogram trapezoid",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-post-5.png",
        "source_lesson": {
@@ -1111,6 +1157,8 @@
        "help": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ right angles",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-post-6.png",
        "source_lesson": {
@@ -1216,6 +1264,8 @@
        "help": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-essential-pre-1.png",
        "source_lesson": {
@@ -1250,6 +1300,8 @@
        "help": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-essential-pre-2.png",
        "source_lesson": {
@@ -1290,8 +1342,10 @@
        "help": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) equilateral b) isosceles c) scalene",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-shape/img/G3_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -1334,6 +1388,8 @@
        "help": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-shape/img/G3_G_1-essential-post-1.png",
        "source_lesson": {
@@ -1369,8 +1425,10 @@
        "help": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-shape/img/G3_G_1-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -1409,8 +1467,10 @@
        "help": "Say: \"A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) equilateral b) isosceles c) scalene",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-shape/img/G3_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",

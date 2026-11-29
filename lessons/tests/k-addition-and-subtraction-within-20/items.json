@@ -151,6 +151,8 @@
        "help": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-pre-1.png",
        "source_lesson": {
@@ -188,8 +190,10 @@
        "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 5 3 + 5 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
@@ -225,6 +229,8 @@
        "help": "Say: \"I double a number. I get 8. Find the number.\" Point to the picture. Read the answer line: \"Double blank is 8.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"I double a number. I get 8. Find the number.\" Point to the picture. Read the answer line: \"Double blank is 8.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Double ___ is 8.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-pre-3.png",
        "source_lesson": {
@@ -260,6 +266,8 @@
        "help": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "8 − ___ = 4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-pre-4.png",
        "source_lesson": {
@@ -294,6 +302,8 @@
        "help": "Say: \"Mo has 4 cars. Ali has 7 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Mo has 4 cars. Ali has 7 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Ali has ___ more.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-pre-5.png",
        "source_lesson": {
@@ -332,6 +342,8 @@
        "help": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"3 + blank = 7\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"3 + blank = 7\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 + ___ = 7",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-pre-6.png",
        "source_lesson": {
@@ -379,6 +391,8 @@
        "help": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-post-1.png",
        "source_lesson": {
@@ -416,8 +430,10 @@
        "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 4 3 + 4 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-post-2.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
@@ -454,6 +470,8 @@
        "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"Double 1 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"Double 1 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Double 1 is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-post-3.png",
        "source_lesson": {
@@ -489,6 +507,8 @@
        "help": "Say: \"Start at 8. Count back 5. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start at 8. Count back 5. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "I end on ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-post-4.png",
        "source_lesson": {
@@ -523,6 +543,8 @@
        "help": "Say: \"Mo has 6 cars. Ali has 8 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Mo has 6 cars. Ali has 8 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Ali has ___ more.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-post-5.png",
        "source_lesson": {
@@ -561,6 +583,8 @@
        "help": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"3 + blank = 8\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"3 + blank = 8\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 + ___ = 8",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-post-6.png",
        "source_lesson": {
@@ -699,6 +723,8 @@
        "help": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-priority-pre-1.png",
        "source_lesson": {
@@ -736,8 +762,10 @@
        "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 5 3 + 5 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
@@ -773,6 +801,8 @@
        "help": "Say: \"I double a number. I get 8. Find the number.\" Point to the picture. Read the answer line: \"Double blank is 8.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"I double a number. I get 8. Find the number.\" Point to the picture. Read the answer line: \"Double blank is 8.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Double ___ is 8.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-priority-pre-3.png",
        "source_lesson": {
@@ -808,6 +838,8 @@
        "help": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "8 − ___ = 4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-priority-pre-4.png",
        "source_lesson": {
@@ -842,6 +874,8 @@
        "help": "Say: \"Mo has 4 cars. Ali has 7 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Mo has 4 cars. Ali has 7 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Ali has ___ more.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-priority-pre-5.png",
        "source_lesson": {
@@ -889,6 +923,8 @@
        "help": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-priority-post-1.png",
        "source_lesson": {
@@ -926,8 +962,10 @@
        "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 4 3 + 4 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-priority-post-2.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
@@ -964,6 +1002,8 @@
        "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"Double 1 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"Double 1 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Double 1 is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-priority-post-3.png",
        "source_lesson": {
@@ -999,6 +1039,8 @@
        "help": "Say: \"Start at 8. Count back 5. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start at 8. Count back 5. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "I end on ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-priority-post-4.png",
        "source_lesson": {
@@ -1033,6 +1075,8 @@
        "help": "Say: \"Mo has 6 cars. Ali has 8 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Mo has 6 cars. Ali has 8 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Ali has ___ more.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-priority-post-5.png",
        "source_lesson": {
@@ -1171,6 +1215,8 @@
        "help": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-pre-1.png",
        "source_lesson": {
@@ -1208,8 +1254,10 @@
        "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 5 3 + 5 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
@@ -1245,6 +1293,8 @@
        "help": "Say: \"I double a number. I get 8. Find the number.\" Point to the picture. Read the answer line: \"Double blank is 8.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"I double a number. I get 8. Find the number.\" Point to the picture. Read the answer line: \"Double blank is 8.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Double ___ is 8.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-pre-3.png",
        "source_lesson": {
@@ -1280,6 +1330,8 @@
        "help": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the jumps from 8 to 4. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "8 − ___ = 4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-pre-4.png",
        "source_lesson": {
@@ -1314,6 +1366,8 @@
        "help": "Say: \"Mo has 4 cars. Ali has 7 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Mo has 4 cars. Ali has 7 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Ali has ___ more.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-pre-5.png",
        "source_lesson": {
@@ -1361,6 +1415,8 @@
        "help": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-post-1.png",
        "source_lesson": {
@@ -1398,8 +1454,10 @@
        "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 4 3 + 4 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-post-2.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
@@ -1436,6 +1494,8 @@
        "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"Double 1 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"Double 1 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Double 1 is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-post-3.png",
        "source_lesson": {
@@ -1471,6 +1531,8 @@
        "help": "Say: \"Start at 8. Count back 5. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start at 8. Count back 5. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "I end on ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-post-4.png",
        "source_lesson": {
@@ -1505,6 +1567,8 @@
        "help": "Say: \"Mo has 6 cars. Ali has 8 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Mo has 6 cars. Ali has 8 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Ali has ___ more.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-post-5.png",
        "source_lesson": {

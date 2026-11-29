@@ -174,6 +174,8 @@
        "help": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-1.png",
        "source_lesson": {
@@ -208,6 +210,8 @@
        "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-2.png",
        "source_lesson": {
@@ -242,6 +246,8 @@
        "help": "Say: \"Show the cup that holds more. Say: “The ___ holds more.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show the cup that holds more. Say: “The ___ holds more.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-3.png",
        "source_lesson": {
@@ -276,6 +282,8 @@
        "help": "Say: \"Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-4.png",
        "source_lesson": {
@@ -311,6 +319,8 @@
        "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-5.png",
        "source_lesson": {
@@ -345,6 +355,8 @@
        "help": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-6.png",
        "source_lesson": {
@@ -388,6 +400,8 @@
        "help": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-1.png",
        "source_lesson": {
@@ -422,6 +436,8 @@
        "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-2.png",
        "source_lesson": {
@@ -456,6 +472,8 @@
        "help": "Say: \"Circle the full cup.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the full cup.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-3.png",
        "source_lesson": {
@@ -490,6 +508,8 @@
        "help": "Say: \"Match each toy to a box it fits in. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each toy to a box it fits in. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-4.png",
        "source_lesson": {
@@ -524,6 +544,8 @@
        "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-5.png",
        "source_lesson": {
@@ -558,6 +580,8 @@
        "help": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-6.png",
        "source_lesson": {
@@ -683,6 +707,8 @@
        "help": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-pre-1.png",
        "source_lesson": {
@@ -717,6 +743,8 @@
        "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-pre-2.png",
        "source_lesson": {
@@ -751,6 +779,8 @@
        "help": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-pre-3.png",
        "source_lesson": {
@@ -785,6 +815,8 @@
        "help": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-pre-4.png",
        "source_lesson": {
@@ -828,6 +860,8 @@
        "help": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-post-1.png",
        "source_lesson": {
@@ -862,6 +896,8 @@
        "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-post-2.png",
        "source_lesson": {
@@ -896,6 +932,8 @@
        "help": "Say: \"Count the shells in the jug. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the shells in the jug. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-post-3.png",
        "source_lesson": {
@@ -930,6 +968,8 @@
        "help": "Say: \"Draw stones. Fill the jug to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw stones. Fill the jug to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-post-4.png",
        "source_lesson": {
@@ -1055,6 +1095,8 @@
        "help": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-pre-1.png",
        "source_lesson": {
@@ -1089,6 +1131,8 @@
        "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-pre-2.png",
        "source_lesson": {
@@ -1123,6 +1167,8 @@
        "help": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-pre-3.png",
        "source_lesson": {
@@ -1157,6 +1203,8 @@
        "help": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-pre-4.png",
        "source_lesson": {
@@ -1200,6 +1248,8 @@
        "help": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-post-1.png",
        "source_lesson": {
@@ -1234,6 +1284,8 @@
        "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-post-2.png",
        "source_lesson": {
@@ -1268,6 +1320,8 @@
        "help": "Say: \"Count the shells in the jug. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the shells in the jug. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-post-3.png",
        "source_lesson": {
@@ -1302,6 +1356,8 @@
        "help": "Say: \"Draw stones. Fill the jug to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw stones. Fill the jug to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-post-4.png",
        "source_lesson": {

@@ -275,6 +275,8 @@
        "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-pre-1.png",
        "source_lesson": {
@@ -310,6 +312,8 @@
        "help": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-pre-2.png",
        "source_lesson": {
@@ -344,6 +348,8 @@
        "help": "Say: \"Circle the shape that will roll down the ramp.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that will roll down the ramp.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-pre-3.png",
        "source_lesson": {
@@ -379,6 +385,8 @@
        "help": "Say: \"1. Show the same pattern. 2. Show the part that repeats.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Show the same pattern. 2. Show the part that repeats.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-pre-4.png",
        "source_lesson": {
@@ -414,6 +422,8 @@
        "help": "Say: \"1. Show the same pattern. 2. Show the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Show the same pattern. 2. Show the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-pre-5.png",
        "source_lesson": {
@@ -449,6 +459,8 @@
        "help": "Say: \"Circle the pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-pre-6.png",
        "source_lesson": {
@@ -493,6 +505,8 @@
        "help": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-post-1.png",
        "source_lesson": {
@@ -528,6 +542,8 @@
        "help": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-post-2.png",
        "source_lesson": {
@@ -562,6 +578,8 @@
        "help": "Say: \"Circle the best shape for a ball game.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the best shape for a ball game.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-post-3.png",
        "source_lesson": {
@@ -597,6 +615,8 @@
        "help": "Say: \"Circle the part that repeats.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the part that repeats.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-post-4.png",
        "source_lesson": {
@@ -632,6 +652,8 @@
        "help": "Say: \"Color the next bead.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the next bead.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-post-5.png",
        "source_lesson": {
@@ -667,6 +689,8 @@
        "help": "Say: \"Circle the pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-post-6.png",
        "source_lesson": {
@@ -858,6 +882,8 @@
        "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-pre-1.png",
        "source_lesson": {
@@ -893,6 +919,8 @@
        "help": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-pre-2.png",
        "source_lesson": {
@@ -928,6 +956,8 @@
        "help": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-pre-3.png",
        "source_lesson": {
@@ -963,6 +993,8 @@
        "help": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-pre-4.png",
        "source_lesson": {
@@ -997,6 +1029,8 @@
        "help": "Say: \"1. Find the cylinder. 2. Find a cube in our room.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Find the cylinder. 2. Find a cube in our room.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-pre-5.png",
        "source_lesson": {
@@ -1032,6 +1066,8 @@
        "help": "Say: \"1. Show the same pattern. 2. Show the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Show the same pattern. 2. Show the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-pre-6.png",
        "source_lesson": {
@@ -1076,6 +1112,8 @@
        "help": "Say: \"Circle the shapes that roll.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shapes that roll.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-post-1.png",
        "source_lesson": {
@@ -1111,6 +1149,8 @@
        "help": "Say: \"1. Find the sphere. 2. Explain: roll or stack?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Find the sphere. 2. Explain: roll or stack?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-post-2.png",
        "source_lesson": {
@@ -1146,6 +1186,8 @@
        "help": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-post-3.png",
        "source_lesson": {
@@ -1181,6 +1223,8 @@
        "help": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-post-4.png",
        "source_lesson": {
@@ -1215,6 +1259,8 @@
        "help": "Say: \"Circle the things that are spheres.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the things that are spheres.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-post-5.png",
        "source_lesson": {
@@ -1250,6 +1296,8 @@
        "help": "Say: \"Color the next bead.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the next bead.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-post-6.png",
        "source_lesson": {
@@ -1422,6 +1470,8 @@
        "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-pre-1.png",
        "source_lesson": {
@@ -1457,6 +1507,8 @@
        "help": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-pre-2.png",
        "source_lesson": {
@@ -1492,6 +1544,8 @@
        "help": "Say: \"1. Show the same pattern. 2. Show the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Show the same pattern. 2. Show the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-pre-3.png",
        "source_lesson": {
@@ -1527,6 +1581,8 @@
        "help": "Say: \"Color the next bead.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the next bead.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-pre-4.png",
        "source_lesson": {
@@ -1571,6 +1627,8 @@
        "help": "Say: \"Circle the shapes that roll.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shapes that roll.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-post-1.png",
        "source_lesson": {
@@ -1606,6 +1664,8 @@
        "help": "Say: \"1. Find the sphere. 2. Explain: roll or stack?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Find the sphere. 2. Explain: roll or stack?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-post-2.png",
        "source_lesson": {
@@ -1641,6 +1701,8 @@
        "help": "Say: \"Color the cubes under it. Show the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the cubes under it. Show the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-post-3.png",
        "source_lesson": {
@@ -1676,6 +1738,8 @@
        "help": "Say: \"Draw the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-post-4.png",
        "source_lesson": {

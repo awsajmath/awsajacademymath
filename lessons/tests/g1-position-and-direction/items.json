@@ -215,6 +215,8 @@
        "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-1.png",
        "source_lesson": {
@@ -251,6 +253,8 @@
        "help": "Say: \"Circle 2 words.\" Point to the picture. Read the answer line: \"The ball is between the blank and the blank. book ball can\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle 2 words.\" Point to the picture. Read the answer line: \"The ball is between the blank and the blank. book ball can\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The ball is between the ___ and the ___. book ball can",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-2.png",
        "source_lesson": {
@@ -285,6 +289,8 @@
        "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ squares down",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-3.png",
        "source_lesson": {
@@ -327,6 +333,8 @@
        "help": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "A B C D",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-4.png",
        "source_lesson": {
@@ -364,6 +372,8 @@
        "help": "Say: \"A left turn is the same as a quarter turn ___. Circle the word.\" Point to the picture. Read the choices: \"counterclockwise\", \"clockwise\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A left turn is the same as a quarter turn ___. Circle the word.\" Point to the picture. Read the choices: \"counterclockwise\", \"clockwise\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "counterclockwise clockwise",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-5.png",
        "source_lesson": {
@@ -398,6 +408,8 @@
        "help": "Say: \"Draw the next shape. Complete the sentence.\" Point to the picture. Read the answer line: \"The shape makes a blank turn counterclockwise each time.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw the next shape. Complete the sentence.\" Point to the picture. Read the answer line: \"The shape makes a blank turn counterclockwise each time.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The shape makes a ___ turn counterclockwise each time.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-6.png",
        "source_lesson": {
@@ -441,6 +453,8 @@
        "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-1.png",
        "source_lesson": {
@@ -478,6 +492,8 @@
        "help": "Say: \"Tiny says: “The apple is to the right of the banana.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Tiny says: “The apple is to the right of the banana.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-2.png",
        "source_lesson": {
@@ -512,6 +528,8 @@
        "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ squares down",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-3.png",
        "source_lesson": {
@@ -552,6 +570,8 @@
        "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is a ___ turn. full half quarter",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-4.png",
        "source_lesson": {
@@ -586,6 +606,8 @@
        "help": "Say: \"How many squares does the token move forwards?\" Point to the picture. Read the answer line: \"It moves blank squares forwards.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many squares does the token move forwards?\" Point to the picture. Read the answer line: \"It moves blank squares forwards.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It moves ___ squares forwards.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-5.png",
        "source_lesson": {
@@ -620,6 +642,8 @@
        "help": "Say: \"Draw the next shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw the next shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-6.png",
        "source_lesson": {
@@ -846,6 +870,8 @@
        "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-1.png",
        "source_lesson": {
@@ -885,6 +911,8 @@
        "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "circle square",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-2.png",
        "source_lesson": {
@@ -919,6 +947,8 @@
        "help": "Say: \"Circle 2 words.\" Point to the picture. Read the answer line: \"The ball is between the blank and the blank. book ball can\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle 2 words.\" Point to the picture. Read the answer line: \"The ball is between the blank and the blank. book ball can\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The ball is between the ___ and the ___. book ball can",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-3.png",
        "source_lesson": {
@@ -953,6 +983,8 @@
        "help": "Say: \"Circle the thing to the left of the ball.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the thing to the left of the ball.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "apple car",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-4.png",
        "source_lesson": {
@@ -987,6 +1019,8 @@
        "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ squares down",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-5.png",
        "source_lesson": {
@@ -1018,12 +1052,14 @@
         "5; ; 3",
         "5, , 3"
        ],
-       "paper_answer": "5 squares up; 3 squares right",
+       "paper_answer": "3 squares right",
        "answer_full": "5 squares up; 3 squares right",
        "points": 1,
        "help": "Say: \"The counter moves to the star. Complete the moves.\" Point to the picture. Read the answer line: \"blank squares up blank squares right\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The counter moves to the star. Complete the moves.\" Point to the picture. Read the answer line: \"blank squares up blank squares right\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ squares up ___ squares right",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-6.png",
        "source_lesson": {
@@ -1067,6 +1103,8 @@
        "help": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "A B C D",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-7.png",
        "source_lesson": {
@@ -1105,6 +1143,8 @@
        "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is a ___ turn. full half quarter",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-8.png",
        "source_lesson": {
@@ -1148,6 +1188,8 @@
        "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-1.png",
        "source_lesson": {
@@ -1184,6 +1226,8 @@
        "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-2.png",
        "source_lesson": {
@@ -1219,6 +1263,8 @@
        "help": "Say: \"Tiny says: “The apple is to the right of the banana.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Tiny says: “The apple is to the right of the banana.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-3.png",
        "source_lesson": {
@@ -1253,6 +1299,8 @@
        "help": "Say: \"Circle the animal between the cat and the frog.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the animal between the cat and the frog.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "cat bird frog",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-4.png",
        "source_lesson": {
@@ -1287,6 +1335,8 @@
        "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ squares down",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-5.png",
        "source_lesson": {
@@ -1318,12 +1368,14 @@
         "4; ; 3",
         "4, , 3"
        ],
-       "paper_answer": "4 squares up; 3 squares right",
+       "paper_answer": "3 squares right",
        "answer_full": "4 squares up; 3 squares right",
        "points": 1,
        "help": "Say: \"The counter moves to the star. Complete the moves.\" Point to the picture. Read the answer line: \"blank squares up blank squares right\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The counter moves to the star. Complete the moves.\" Point to the picture. Read the answer line: \"blank squares up blank squares right\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ squares up ___ squares right",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-6.png",
        "source_lesson": {
@@ -1364,6 +1416,8 @@
        "help": "Say: \"Circle the way it turns.\" Point to the picture. Read the choices: \"clockwise\", \"counterclockwise\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the way it turns.\" Point to the picture. Read the choices: \"clockwise\", \"counterclockwise\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It turns ___. clockwise counterclockwise",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-7.png",
        "source_lesson": {
@@ -1398,6 +1452,8 @@
        "help": "Say: \"The arrow does a full turn. Draw the arrow after.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The arrow does a full turn. Draw the arrow after.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-8.png",
        "source_lesson": {
@@ -1591,6 +1647,8 @@
        "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-1.png",
        "source_lesson": {
@@ -1630,6 +1688,8 @@
        "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "circle square",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-2.png",
        "source_lesson": {
@@ -1664,6 +1724,8 @@
        "help": "Say: \"Circle 2 words.\" Point to the picture. Read the answer line: \"The ball is between the blank and the blank. book ball can\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle 2 words.\" Point to the picture. Read the answer line: \"The ball is between the blank and the blank. book ball can\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The ball is between the ___ and the ___. book ball can",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-3.png",
        "source_lesson": {
@@ -1698,6 +1760,8 @@
        "help": "Say: \"Circle the thing to the left of the ball.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the thing to the left of the ball.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "apple car",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-4.png",
        "source_lesson": {
@@ -1738,6 +1802,8 @@
        "help": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "A B C D",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-5.png",
        "source_lesson": {
@@ -1776,6 +1842,8 @@
        "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is a ___ turn. full half quarter",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-6.png",
        "source_lesson": {
@@ -1819,6 +1887,8 @@
        "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-1.png",
        "source_lesson": {
@@ -1855,6 +1925,8 @@
        "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-2.png",
        "source_lesson": {
@@ -1890,6 +1962,8 @@
        "help": "Say: \"Tiny says: “The apple is to the right of the banana.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Tiny says: “The apple is to the right of the banana.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-3.png",
        "source_lesson": {
@@ -1924,6 +1998,8 @@
        "help": "Say: \"Circle the animal between the cat and the frog.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the animal between the cat and the frog.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "cat bird frog",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-4.png",
        "source_lesson": {
@@ -1961,6 +2037,8 @@
        "help": "Say: \"Circle the way it turns.\" Point to the picture. Read the choices: \"clockwise\", \"counterclockwise\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the way it turns.\" Point to the picture. Read the choices: \"clockwise\", \"counterclockwise\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It turns ___. clockwise counterclockwise",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-5.png",
        "source_lesson": {
@@ -1995,6 +2073,8 @@
        "help": "Say: \"The arrow does a full turn. Draw the arrow after.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The arrow does a full turn. Draw the arrow after.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-6.png",
        "source_lesson": {

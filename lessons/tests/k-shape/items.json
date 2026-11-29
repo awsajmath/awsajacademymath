@@ -217,6 +217,8 @@
        "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-1.png",
        "source_lesson": {
@@ -252,6 +254,8 @@
        "help": "Say: \"Circle the odd one out.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-2.png",
        "source_lesson": {
@@ -290,6 +294,8 @@
        "help": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ sides triangle square",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-3.png",
        "source_lesson": {
@@ -325,6 +331,8 @@
        "help": "Say: \"Sort the shapes. Write the letters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Sort the shapes. Write the letters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-4.png",
        "source_lesson": {
@@ -359,6 +367,8 @@
        "help": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-5.png",
        "source_lesson": {
@@ -396,6 +406,8 @@
        "help": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ sides square triangle",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-6.png",
        "source_lesson": {
@@ -433,6 +445,8 @@
        "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "circle rectangle",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-7.png",
        "source_lesson": {
@@ -477,6 +491,8 @@
        "help": "Say: \"Circle the cubes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cubes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-1.png",
        "source_lesson": {
@@ -512,6 +528,8 @@
        "help": "Say: \"Sort the shapes. Write the letters in the hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Sort the shapes. Write the letters in the hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-2.png",
        "source_lesson": {
@@ -547,6 +565,8 @@
        "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-3.png",
        "source_lesson": {
@@ -585,6 +605,8 @@
        "help": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"rectangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"rectangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "rectangles squares",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-4.png",
        "source_lesson": {
@@ -622,6 +644,8 @@
        "help": "Say: \"The repeating pattern is ___, ___. Circle.\" Point to the picture. Read the choices: \"square, square\", \"square, triangle\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The repeating pattern is ___, ___. Circle.\" Point to the picture. Read the choices: \"square, square\", \"square, triangle\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "square, square square, triangle",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-5.png",
        "source_lesson": {
@@ -656,6 +680,8 @@
        "help": "Say: \"Draw a rectangle. Use the dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a rectangle. Use the dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-6.png",
        "source_lesson": {
@@ -690,6 +716,8 @@
        "help": "Say: \"Count the squares in the rectangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the squares in the rectangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-7.png",
        "source_lesson": {
@@ -879,6 +907,8 @@
        "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-1.png",
        "source_lesson": {
@@ -914,6 +944,8 @@
        "help": "Say: \"Circle the odd one out.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-2.png",
        "source_lesson": {
@@ -952,6 +984,8 @@
        "help": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ sides triangle square",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-3.png",
        "source_lesson": {
@@ -987,6 +1021,8 @@
        "help": "Say: \"Sort the shapes. Write the letters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Sort the shapes. Write the letters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-4.png",
        "source_lesson": {
@@ -1024,6 +1060,8 @@
        "help": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ sides square triangle",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-5.png",
        "source_lesson": {
@@ -1061,6 +1099,8 @@
        "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "circle rectangle",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-6.png",
        "source_lesson": {
@@ -1105,6 +1145,8 @@
        "help": "Say: \"Circle the cubes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cubes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-1.png",
        "source_lesson": {
@@ -1140,6 +1182,8 @@
        "help": "Say: \"Sort the shapes. Write the letters in the hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Sort the shapes. Write the letters in the hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-2.png",
        "source_lesson": {
@@ -1175,6 +1219,8 @@
        "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-3.png",
        "source_lesson": {
@@ -1213,6 +1259,8 @@
        "help": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"rectangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the label for this group.\" Point to the picture. Read the choices: \"rectangles\", \"squares\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "rectangles squares",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-4.png",
        "source_lesson": {
@@ -1247,6 +1295,8 @@
        "help": "Say: \"Draw a rectangle. Use the dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a rectangle. Use the dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-5.png",
        "source_lesson": {
@@ -1281,6 +1331,8 @@
        "help": "Say: \"Count the squares in the rectangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the squares in the rectangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-6.png",
        "source_lesson": {
@@ -1474,6 +1526,8 @@
        "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-1.png",
        "source_lesson": {
@@ -1509,6 +1563,8 @@
        "help": "Say: \"Circle the cubes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cubes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-2.png",
        "source_lesson": {
@@ -1547,6 +1603,8 @@
        "help": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"square\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ sides triangle square",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-3.png",
        "source_lesson": {
@@ -1582,6 +1640,8 @@
        "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-4.png",
        "source_lesson": {
@@ -1619,6 +1679,8 @@
        "help": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ sides square triangle",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-5.png",
        "source_lesson": {
@@ -1653,6 +1715,8 @@
        "help": "Say: \"Draw a rectangle. Use the dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a rectangle. Use the dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-6.png",
        "source_lesson": {
@@ -1690,6 +1754,8 @@
        "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "circle rectangle",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-7.png",
        "source_lesson": {
@@ -1724,6 +1790,8 @@
        "help": "Say: \"Count the squares in the rectangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the squares in the rectangle.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-8.png",
        "source_lesson": {
@@ -1768,6 +1836,8 @@
        "help": "Say: \"Circle the cone.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cone.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-1.png",
        "source_lesson": {
@@ -1803,6 +1873,8 @@
        "help": "Say: \"Color the flat shapes blue. Color the solid shapes red.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the flat shapes blue. Color the solid shapes red.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-2.png",
        "source_lesson": {
@@ -1841,6 +1913,8 @@
        "help": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"square\", \"circle\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"square\", \"circle\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "square circle",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-3.png",
        "source_lesson": {
@@ -1879,6 +1953,8 @@
        "help": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"triangle\", \"rectangle\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "triangle rectangle",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-4.png",
        "source_lesson": {
@@ -1913,6 +1989,8 @@
        "help": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ sides",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-5.png",
        "source_lesson": {
@@ -1947,6 +2025,8 @@
        "help": "Say: \"Complete the triangle. Draw the last side.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the triangle. Draw the last side.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-6.png",
        "source_lesson": {
@@ -1984,6 +2064,8 @@
        "help": "Say: \"Circle the shape the 2 rectangles make.\" Point to the picture. Read the choices: \"square\", \"circle\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape the 2 rectangles make.\" Point to the picture. Read the choices: \"square\", \"circle\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "square circle",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-7.png",
        "source_lesson": {
@@ -2018,6 +2100,8 @@
        "help": "Say: \"Count the triangles in the square.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the triangles in the square.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-8.png",
        "source_lesson": {

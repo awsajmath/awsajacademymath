@@ -122,6 +122,8 @@
        "help": "Say: \"The bottle is half full. 200 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The bottle is half full. 200 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "about ___ mL",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-1.png",
        "source_lesson": {
@@ -155,12 +157,14 @@
         "500; 1000",
         "500, 1,000"
        ],
-       "paper_answer": "500 mL; 1,000 mL",
+       "paper_answer": "1,000 mL",
        "answer_full": "500 mL; 1,000 mL",
        "points": 1,
        "help": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Volume: ___ mL Capacity: ___ mL",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-2.png",
        "source_lesson": {
@@ -197,8 +201,10 @@
        "help": "Say: \"A bottle is a quarter full with 150 mL inside. Estimate its capacity.\" Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A bottle is a quarter full with 150 mL inside. Estimate its capacity.\" Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "about ___ mL",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
@@ -240,6 +246,8 @@
        "help": "Say: \"The bottle is half full. 100 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The bottle is half full. 100 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "about ___ mL",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-1.png",
        "source_lesson": {
@@ -273,12 +281,14 @@
         "900; 1000",
         "900, 1,000"
        ],
-       "paper_answer": "900 mL; 1,000 mL",
+       "paper_answer": "1,000 mL",
        "answer_full": "900 mL; 1,000 mL",
        "points": 1,
        "help": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Volume: ___ mL Capacity: ___ mL",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-2.png",
        "source_lesson": {
@@ -315,8 +325,10 @@
        "help": "Say: \"A 500 mL carton fills a glass to half full. Estimate the capacity of the glass.\" Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A 500 mL carton fills a glass to half full. Estimate the capacity of the glass.\" Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "about ___ mL",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",

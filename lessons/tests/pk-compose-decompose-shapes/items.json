@@ -223,6 +223,8 @@
        "help": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-standard-pre-1.png",
        "source_lesson": {
@@ -258,6 +260,8 @@
        "help": "Say: \"Compare the 2 shapes. Circle yes if they are the same shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Compare the 2 shapes. Circle yes if they are the same shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-standard-pre-2.png",
        "source_lesson": {
@@ -292,6 +296,8 @@
        "help": "Say: \"Circle the shape that fits the door.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that fits the door.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-standard-pre-3.png",
        "source_lesson": {
@@ -326,6 +332,8 @@
        "help": "Say: \"Circle the shape next to the circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape next to the circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-standard-pre-4.png",
        "source_lesson": {
@@ -360,6 +368,8 @@
        "help": "Say: \"Show the triangle with shapes. Count the pieces.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show the triangle with shapes. Count the pieces.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-standard-pre-5.png",
        "source_lesson": {
@@ -396,6 +406,8 @@
        "help": "Say: \"Copy the house. Draw the 2 missing shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Copy the house. Draw the 2 missing shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-standard-pre-6.png",
        "source_lesson": {
@@ -440,6 +452,8 @@
        "help": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-standard-post-1.png",
        "source_lesson": {
@@ -474,6 +488,8 @@
        "help": "Say: \"Circle the shape that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-standard-post-2.png",
        "source_lesson": {
@@ -508,6 +524,8 @@
        "help": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-standard-post-3.png",
        "source_lesson": {
@@ -542,6 +560,8 @@
        "help": "Say: \"Circle the shape between the 2 circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape between the 2 circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-standard-post-4.png",
        "source_lesson": {
@@ -576,6 +596,8 @@
        "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-standard-post-5.png",
        "source_lesson": {
@@ -610,6 +632,8 @@
        "help": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-standard-post-6.png",
        "source_lesson": {
@@ -796,6 +820,8 @@
        "help": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-priority-pre-1.png",
        "source_lesson": {
@@ -831,6 +857,8 @@
        "help": "Say: \"Compare the 2 shapes. Circle yes if they are the same shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Compare the 2 shapes. Circle yes if they are the same shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-priority-pre-2.png",
        "source_lesson": {
@@ -865,6 +893,8 @@
        "help": "Say: \"Circle the shape that fits the door.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that fits the door.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-priority-pre-3.png",
        "source_lesson": {
@@ -899,6 +929,8 @@
        "help": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-priority-pre-4.png",
        "source_lesson": {
@@ -933,6 +965,8 @@
        "help": "Say: \"Show the triangle with shapes. Count the pieces.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show the triangle with shapes. Count the pieces.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-priority-pre-5.png",
        "source_lesson": {
@@ -967,6 +1001,8 @@
        "help": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-priority-pre-6.png",
        "source_lesson": {
@@ -1011,6 +1047,8 @@
        "help": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-priority-post-1.png",
        "source_lesson": {
@@ -1045,6 +1083,8 @@
        "help": "Say: \"Circle the shape that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that does not belong.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-priority-post-2.png",
        "source_lesson": {
@@ -1079,6 +1119,8 @@
        "help": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-priority-post-3.png",
        "source_lesson": {
@@ -1113,6 +1155,8 @@
        "help": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-priority-post-4.png",
        "source_lesson": {
@@ -1147,6 +1191,8 @@
        "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-priority-post-5.png",
        "source_lesson": {
@@ -1181,6 +1227,8 @@
        "help": "Say: \"Cut on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Cut on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-priority-post-6.png",
        "source_lesson": {
@@ -1305,6 +1353,8 @@
        "help": "Say: \"Show the triangle with shapes. Count the pieces.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show the triangle with shapes. Count the pieces.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-essential-pre-1.png",
        "source_lesson": {
@@ -1339,6 +1389,8 @@
        "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-essential-pre-2.png",
        "source_lesson": {
@@ -1373,6 +1425,8 @@
        "help": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-essential-pre-3.png",
        "source_lesson": {
@@ -1407,6 +1461,8 @@
        "help": "Say: \"Cut on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Cut on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-essential-pre-4.png",
        "source_lesson": {
@@ -1450,6 +1506,8 @@
        "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-essential-post-1.png",
        "source_lesson": {
@@ -1484,6 +1542,8 @@
        "help": "Say: \"Circle the 2 shapes that make the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the 2 shapes that make the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-essential-post-2.png",
        "source_lesson": {
@@ -1518,6 +1578,8 @@
        "help": "Say: \"Cut on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Cut on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-essential-post-3.png",
        "source_lesson": {
@@ -1552,6 +1614,8 @@
        "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compose-decompose-shapes/img/PK_G_5-essential-post-4.png",
        "source_lesson": {

@@ -213,6 +213,8 @@
        "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-1.png",
        "source_lesson": {
@@ -248,6 +250,8 @@
        "help": "Say: \"Circle the picture that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the picture that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-2.png",
        "source_lesson": {
@@ -283,6 +287,8 @@
        "help": "Say: \"Circle the card that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the card that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-3.png",
        "source_lesson": {
@@ -318,6 +324,8 @@
        "help": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-4.png",
        "source_lesson": {
@@ -352,6 +360,8 @@
        "help": "Say: \"Color 1 red. Color 3 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color 1 red. Color 3 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-5.png",
        "source_lesson": {
@@ -390,6 +400,8 @@
        "help": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-6.png",
        "source_lesson": {
@@ -433,6 +445,8 @@
        "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-post-1.png",
        "source_lesson": {
@@ -468,6 +482,8 @@
        "help": "Say: \"Circle the bowl with zero fish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the bowl with zero fish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-post-2.png",
        "source_lesson": {
@@ -503,6 +519,8 @@
        "help": "Say: \"Count the balls. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the balls. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-post-3.png",
        "source_lesson": {
@@ -538,6 +556,8 @@
        "help": "Say: \"Match the same number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match the same number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-post-4.png",
        "source_lesson": {
@@ -572,6 +592,8 @@
        "help": "Say: \"Color 1 red. Color 2 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color 1 red. Color 2 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-post-5.png",
        "source_lesson": {
@@ -610,6 +632,8 @@
        "help": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-post-6.png",
        "source_lesson": {
@@ -816,6 +840,8 @@
        "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-1.png",
        "source_lesson": {
@@ -851,6 +877,8 @@
        "help": "Say: \"Circle the picture that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the picture that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-2.png",
        "source_lesson": {
@@ -886,6 +914,8 @@
        "help": "Say: \"Circle the card that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the card that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-3.png",
        "source_lesson": {
@@ -921,6 +951,8 @@
        "help": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-4.png",
        "source_lesson": {
@@ -955,6 +987,8 @@
        "help": "Say: \"Color 1 red. Color 3 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color 1 red. Color 3 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-5.png",
        "source_lesson": {
@@ -993,6 +1027,8 @@
        "help": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-6.png",
        "source_lesson": {
@@ -1036,6 +1072,8 @@
        "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-post-1.png",
        "source_lesson": {
@@ -1071,6 +1109,8 @@
        "help": "Say: \"Circle the bowl with zero fish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the bowl with zero fish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-post-2.png",
        "source_lesson": {
@@ -1106,6 +1146,8 @@
        "help": "Say: \"Count the balls. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the balls. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-post-3.png",
        "source_lesson": {
@@ -1141,6 +1183,8 @@
        "help": "Say: \"Match the same number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match the same number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-post-4.png",
        "source_lesson": {
@@ -1175,6 +1219,8 @@
        "help": "Say: \"Color 1 red. Color 2 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color 1 red. Color 2 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-post-5.png",
        "source_lesson": {
@@ -1213,6 +1259,8 @@
        "help": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-post-6.png",
        "source_lesson": {
@@ -1419,6 +1467,8 @@
        "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-1.png",
        "source_lesson": {
@@ -1454,6 +1504,8 @@
        "help": "Say: \"Circle the picture that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the picture that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-2.png",
        "source_lesson": {
@@ -1489,6 +1541,8 @@
        "help": "Say: \"Circle the card that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the card that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-3.png",
        "source_lesson": {
@@ -1524,6 +1578,8 @@
        "help": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-4.png",
        "source_lesson": {
@@ -1558,6 +1614,8 @@
        "help": "Say: \"Color 1 red. Color 3 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color 1 red. Color 3 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-5.png",
        "source_lesson": {
@@ -1596,6 +1654,8 @@
        "help": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-6.png",
        "source_lesson": {
@@ -1639,6 +1699,8 @@
        "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-post-1.png",
        "source_lesson": {
@@ -1674,6 +1736,8 @@
        "help": "Say: \"Circle the bowl with zero fish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the bowl with zero fish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-post-2.png",
        "source_lesson": {
@@ -1709,6 +1773,8 @@
        "help": "Say: \"Count the balls. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the balls. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-post-3.png",
        "source_lesson": {
@@ -1744,6 +1810,8 @@
        "help": "Say: \"Match the same number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match the same number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-post-4.png",
        "source_lesson": {
@@ -1778,6 +1846,8 @@
        "help": "Say: \"Color 1 red. Color 2 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color 1 red. Color 2 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-post-5.png",
        "source_lesson": {
@@ -1816,6 +1886,8 @@
        "help": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-post-6.png",
        "source_lesson": {

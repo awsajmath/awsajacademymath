@@ -232,6 +232,8 @@
        "help": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-1.png",
        "source_lesson": {
@@ -267,6 +269,8 @@
        "help": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-2.png",
        "source_lesson": {
@@ -302,6 +306,8 @@
        "help": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-3.png",
        "source_lesson": {
@@ -337,8 +343,10 @@
        "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "812 rounds to ___ 145 rounds to ___ 797 rounds to ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -379,8 +387,10 @@
        "help": "Say: \"Round 613 to the nearest 100.\" Read the answer line: \"613 is between blank and blank . 613 rounds to blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 613 to the nearest 100.\" Read the answer line: \"613 is between blank and blank . 613 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "613 is between ___ and ___ . 613 rounds to ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -418,6 +428,8 @@
        "help": "Say: \"Round 3,152 to the nearest 10.\" Point to the picture. Read the answer line: \"3,152 → blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 3,152 to the nearest 10.\" Point to the picture. Read the answer line: \"3,152 → blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3,152 → ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-6.png",
        "source_lesson": {
@@ -466,6 +478,8 @@
        "help": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-1.png",
        "source_lesson": {
@@ -501,6 +515,8 @@
        "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-2.png",
        "source_lesson": {
@@ -536,6 +552,8 @@
        "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-3.png",
        "source_lesson": {
@@ -571,8 +589,10 @@
        "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 135 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 135 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "612 rounds to ___ 135 rounds to ___ 597 rounds to ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -613,8 +633,10 @@
        "help": "Say: \"Round 733 to the nearest 100.\" Read the answer line: \"733 is between blank and blank . 733 rounds to blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 733 to the nearest 100.\" Read the answer line: \"733 is between blank and blank . 733 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "733 is between ___ and ___ . 733 rounds to ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -650,6 +672,8 @@
        "help": "Say: \"Round 3,252 to the nearest 10.\" Point to the picture. Read the answer line: \"3,252 → blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 3,252 to the nearest 10.\" Point to the picture. Read the answer line: \"3,252 → blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3,252 → ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-6.png",
        "source_lesson": {
@@ -879,6 +903,8 @@
        "help": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-1.png",
        "source_lesson": {
@@ -914,6 +940,8 @@
        "help": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-2.png",
        "source_lesson": {
@@ -949,6 +977,8 @@
        "help": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-3.png",
        "source_lesson": {
@@ -984,8 +1014,10 @@
        "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "812 rounds to ___ 145 rounds to ___ 797 rounds to ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -1026,8 +1058,10 @@
        "help": "Say: \"Round 613 to the nearest 100.\" Read the answer line: \"613 is between blank and blank . 613 rounds to blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 613 to the nearest 100.\" Read the answer line: \"613 is between blank and blank . 613 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "613 is between ___ and ___ . 613 rounds to ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -1065,6 +1099,8 @@
        "help": "Say: \"Round 3,152 to the nearest 10.\" Point to the picture. Read the answer line: \"3,152 → blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 3,152 to the nearest 10.\" Point to the picture. Read the answer line: \"3,152 → blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3,152 → ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-6.png",
        "source_lesson": {
@@ -1113,6 +1149,8 @@
        "help": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-1.png",
        "source_lesson": {
@@ -1148,6 +1186,8 @@
        "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-2.png",
        "source_lesson": {
@@ -1183,6 +1223,8 @@
        "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-3.png",
        "source_lesson": {
@@ -1218,8 +1260,10 @@
        "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 135 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 135 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "612 rounds to ___ 135 rounds to ___ 597 rounds to ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -1260,8 +1304,10 @@
        "help": "Say: \"Round 733 to the nearest 100.\" Read the answer line: \"733 is between blank and blank . 733 rounds to blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 733 to the nearest 100.\" Read the answer line: \"733 is between blank and blank . 733 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "733 is between ___ and ___ . 733 rounds to ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -1297,6 +1343,8 @@
        "help": "Say: \"Round 3,252 to the nearest 10.\" Point to the picture. Read the answer line: \"3,252 → blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 3,252 to the nearest 10.\" Point to the picture. Read the answer line: \"3,252 → blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3,252 → ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-6.png",
        "source_lesson": {
@@ -1480,6 +1528,8 @@
        "help": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-1.png",
        "source_lesson": {
@@ -1515,6 +1565,8 @@
        "help": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-2.png",
        "source_lesson": {
@@ -1550,8 +1602,10 @@
        "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "812 rounds to ___ 145 rounds to ___ 797 rounds to ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -1592,8 +1646,10 @@
        "help": "Say: \"Round 613 to the nearest 100.\" Read the answer line: \"613 is between blank and blank . 613 rounds to blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 613 to the nearest 100.\" Read the answer line: \"613 is between blank and blank . 613 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "613 is between ___ and ___ . 613 rounds to ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -1631,6 +1687,8 @@
        "help": "Say: \"Round 3,152 to the nearest 10.\" Point to the picture. Read the answer line: \"3,152 → blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 3,152 to the nearest 10.\" Point to the picture. Read the answer line: \"3,152 → blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3,152 → ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-5.png",
        "source_lesson": {
@@ -1679,6 +1737,8 @@
        "help": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-1.png",
        "source_lesson": {
@@ -1714,6 +1774,8 @@
        "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-2.png",
        "source_lesson": {
@@ -1749,8 +1811,10 @@
        "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 135 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 135 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "612 rounds to ___ 135 rounds to ___ 597 rounds to ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -1791,8 +1855,10 @@
        "help": "Say: \"Round 733 to the nearest 100.\" Read the answer line: \"733 is between blank and blank . 733 rounds to blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 733 to the nearest 100.\" Read the answer line: \"733 is between blank and blank . 733 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "733 is between ___ and ___ . 733 rounds to ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -1828,6 +1894,8 @@
        "help": "Say: \"Round 3,252 to the nearest 10.\" Point to the picture. Read the answer line: \"3,252 → blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 3,252 to the nearest 10.\" Point to the picture. Read the answer line: \"3,252 → blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3,252 → ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-5.png",
        "source_lesson": {

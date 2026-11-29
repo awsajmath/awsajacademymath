@@ -158,6 +158,8 @@
        "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is half past ___ . ___ : ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-1.png",
        "source_lesson": {
@@ -194,6 +196,8 @@
        "help": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-2.png",
        "source_lesson": {
@@ -228,8 +232,10 @@
        "help": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ hours",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-3.png",
        "source_lesson": {
         "id": "G1_Hours_in_a_day",
         "title": "Hours in a day",
@@ -267,8 +273,10 @@
        "help": "Say: \"Circle the time when a new day starts.\" Read the choices: \"a) noon\", \"b) midnight\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the time when a new day starts.\" Read the choices: \"a) noon\", \"b) midnight\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) noon b) midnight",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-4.png",
        "source_lesson": {
         "id": "G1_Hours_in_a_day",
         "title": "Hours in a day",
@@ -301,6 +309,8 @@
        "help": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-5.png",
        "source_lesson": {
@@ -330,14 +340,16 @@
         "60; 15",
         "60, 15"
        ],
-       "paper_answer": "60; 15",
+       "paper_answer": "15",
        "answer_full": "60; 15",
        "points": 1,
        "help": "Say: \"Complete.\" Read the answer line: \"1 hour: blank minutes A quarter of an hour: blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 hour: blank minutes A quarter of an hour: blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1 hour: ___ minutes A quarter of an hour: ___ minutes",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-6.png",
        "source_lesson": {
         "id": "G1_Minutes_in_an_hour",
         "title": "Minutes in an hour",
@@ -380,6 +392,8 @@
        "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is half past ___ . ___ : ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-1.png",
        "source_lesson": {
@@ -416,6 +430,8 @@
        "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is half past ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-2.png",
        "source_lesson": {
@@ -457,6 +473,8 @@
        "help": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"a) 2 at night\", \"b) 2 in the day\", \"c) half past 10 at night\", \"d) half past 10 in the morning\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"a) 2 at night\", \"b) 2 in the day\", \"c) half past 10 at night\", \"d) half past 10 in the morning\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) 2 at night b) 2 in the day c) half past 10 at night d) half past 10 in the morning",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-3.png",
        "source_lesson": {
@@ -491,8 +509,10 @@
        "help": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ hours",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-4.png",
        "source_lesson": {
         "id": "G1_Hours_in_a_day",
         "title": "Hours in a day",
@@ -525,6 +545,8 @@
        "help": "Say: \"1 hour and 10 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1 hour and 10 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-5.png",
        "source_lesson": {
@@ -559,6 +581,8 @@
        "help": "Say: \"85 minutes is 1 hour and how many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"85 minutes is 1 hour and how many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-6.png",
        "source_lesson": {
@@ -651,6 +675,8 @@
        "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is half past ___ . ___ : ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-1.png",
        "source_lesson": {
@@ -687,6 +713,8 @@
        "help": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-2.png",
        "source_lesson": {
@@ -721,6 +749,8 @@
        "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is half past ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-3.png",
        "source_lesson": {
@@ -765,6 +795,8 @@
        "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is half past ___ . ___ : ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-post-1.png",
        "source_lesson": {
@@ -801,6 +833,8 @@
        "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is ___ o’clock.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-post-2.png",
        "source_lesson": {
@@ -836,6 +870,8 @@
        "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-post-3.png",
        "source_lesson": {
@@ -928,6 +964,8 @@
        "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is half past ___ . ___ : ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-1.png",
        "source_lesson": {
@@ -964,6 +1002,8 @@
        "help": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-2.png",
        "source_lesson": {
@@ -998,6 +1038,8 @@
        "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is half past ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-3.png",
        "source_lesson": {
@@ -1042,6 +1084,8 @@
        "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is half past ___ . ___ : ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-post-1.png",
        "source_lesson": {
@@ -1078,6 +1122,8 @@
        "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is ___ o’clock.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-post-2.png",
        "source_lesson": {
@@ -1113,6 +1159,8 @@
        "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-post-3.png",
        "source_lesson": {

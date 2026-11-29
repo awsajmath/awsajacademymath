@@ -60,45 +60,6 @@
         "5.G.A.1",
         "5.G.A.2"
        ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "form_prompt": "These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0; 6; 3; 0",
-       "accept": [
-        "0; 6; 3; 0",
-        "0, 6, 3, 0"
-       ],
-       "paper_answer": "D",
-       "answer_full": "D (0, 6) · E (3, 0)",
-       "points": 1,
-       "help": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-pre-1.png",
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W13",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "7": "6"
-       }
-      },
-      {
-       "id": "G5_G_2-standard-pre-2",
-       "n": 2,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
        "prompt": "Write the coordinates of a point 4 across and 7 up.",
        "form_prompt": "Write the coordinates of a point 4 across and 7 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -114,6 +75,8 @@
        "help": "Say: \"Write the coordinates of a point 4 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -131,8 +94,8 @@
        }
       },
       {
-       "id": "G5_G_2-standard-pre-3",
-       "n": 3,
+       "id": "G5_G_2-standard-pre-2",
+       "n": 2,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -153,6 +116,8 @@
        "help": "Say: \"A point is on the y-axis, 7 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A point is on the y-axis, 7 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -167,6 +132,50 @@
        "numbers_changed": {
         "6": "7"
        }
+      },
+      {
+       "id": "G5_G_2-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "Tiny says this point is (4, 3). Is Tiny correct? Circle.",
+       "form_prompt": "Tiny says this point is (4, 3). Is Tiny correct? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. T is (3, 4): across 3, then up 4.",
+       "points": 1,
+       "help": "Say: \"Tiny says this point is (4, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says this point is (4, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No T ( ___ , ___ )",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W13",
+        "problem": "You Do 5",
+        "helper": "RG"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "5": "4"
+       }
       }
      ]
     },
@@ -180,45 +189,6 @@
       {
        "id": "G5_G_2-standard-post-1",
        "n": 1,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "form_prompt": "These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0; 9; 6; 0",
-       "accept": [
-        "0; 9; 6; 0",
-        "0, 9, 6, 0"
-       ],
-       "paper_answer": "D",
-       "answer_full": "D (0, 9) · E (6, 0)",
-       "points": 1,
-       "help": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-post-1.png",
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W13",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6",
-        "7": "9"
-       }
-      },
-      {
-       "id": "G5_G_2-standard-post-2",
-       "n": 2,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -238,6 +208,8 @@
        "help": "Say: \"Write the coordinates of a point 4 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -255,8 +227,8 @@
        }
       },
       {
-       "id": "G5_G_2-standard-post-3",
-       "n": 3,
+       "id": "G5_G_2-standard-post-2",
+       "n": 2,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -277,6 +249,8 @@
        "help": "Say: \"A point is on the y-axis, 4 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A point is on the y-axis, 4 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -290,6 +264,50 @@
        "how": "numbers changed",
        "numbers_changed": {
         "6": "4"
+       }
+      },
+      {
+       "id": "G5_G_2-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "Tiny says this point is (6, 4). Is Tiny correct? Circle.",
+       "form_prompt": "Tiny says this point is (6, 4). Is Tiny correct? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. T is (4, 6): across 4, then up 6.",
+       "points": 1,
+       "help": "Say: \"Tiny says this point is (6, 4). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says this point is (6, 4). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No T ( ___ , ___ )",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-post-3.png",
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W13",
+        "problem": "You Do 5",
+        "helper": "RG"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4",
+        "5": "6"
        }
       }
      ]
@@ -332,45 +350,6 @@
         "5.G.A.1",
         "5.G.A.2"
        ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "form_prompt": "These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0; 6; 3; 0",
-       "accept": [
-        "0; 6; 3; 0",
-        "0, 6, 3, 0"
-       ],
-       "paper_answer": "D",
-       "answer_full": "D (0, 6) · E (3, 0)",
-       "points": 1,
-       "help": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-pre-1.png",
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W13",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "7": "6"
-       }
-      },
-      {
-       "id": "G5_G_2-priority-pre-2",
-       "n": 2,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
        "prompt": "Write the coordinates of a point 4 across and 7 up.",
        "form_prompt": "Write the coordinates of a point 4 across and 7 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -386,6 +365,8 @@
        "help": "Say: \"Write the coordinates of a point 4 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -403,8 +384,8 @@
        }
       },
       {
-       "id": "G5_G_2-priority-pre-3",
-       "n": 3,
+       "id": "G5_G_2-priority-pre-2",
+       "n": 2,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -425,6 +406,8 @@
        "help": "Say: \"A point is on the y-axis, 7 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A point is on the y-axis, 7 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -439,6 +422,50 @@
        "numbers_changed": {
         "6": "7"
        }
+      },
+      {
+       "id": "G5_G_2-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "Tiny says this point is (4, 3). Is Tiny correct? Circle.",
+       "form_prompt": "Tiny says this point is (4, 3). Is Tiny correct? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. T is (3, 4): across 3, then up 4.",
+       "points": 1,
+       "help": "Say: \"Tiny says this point is (4, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says this point is (4, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No T ( ___ , ___ )",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W13",
+        "problem": "You Do 5",
+        "helper": "RG"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "5": "4"
+       }
       }
      ]
     },
@@ -452,45 +479,6 @@
       {
        "id": "G5_G_2-priority-post-1",
        "n": 1,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "form_prompt": "These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0; 9; 6; 0",
-       "accept": [
-        "0; 9; 6; 0",
-        "0, 9, 6, 0"
-       ],
-       "paper_answer": "D",
-       "answer_full": "D (0, 9) · E (6, 0)",
-       "points": 1,
-       "help": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-post-1.png",
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W13",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6",
-        "7": "9"
-       }
-      },
-      {
-       "id": "G5_G_2-priority-post-2",
-       "n": 2,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -510,6 +498,8 @@
        "help": "Say: \"Write the coordinates of a point 4 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -527,8 +517,8 @@
        }
       },
       {
-       "id": "G5_G_2-priority-post-3",
-       "n": 3,
+       "id": "G5_G_2-priority-post-2",
+       "n": 2,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -549,6 +539,8 @@
        "help": "Say: \"A point is on the y-axis, 4 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A point is on the y-axis, 4 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -562,6 +554,50 @@
        "how": "numbers changed",
        "numbers_changed": {
         "6": "4"
+       }
+      },
+      {
+       "id": "G5_G_2-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "Tiny says this point is (6, 4). Is Tiny correct? Circle.",
+       "form_prompt": "Tiny says this point is (6, 4). Is Tiny correct? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. T is (4, 6): across 4, then up 6.",
+       "points": 1,
+       "help": "Say: \"Tiny says this point is (6, 4). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says this point is (6, 4). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No T ( ___ , ___ )",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-post-3.png",
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W13",
+        "problem": "You Do 5",
+        "helper": "RG"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4",
+        "5": "6"
        }
       }
      ]
@@ -604,45 +640,6 @@
         "5.G.A.1",
         "5.G.A.2"
        ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "form_prompt": "These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0; 6; 3; 0",
-       "accept": [
-        "0; 6; 3; 0",
-        "0, 6, 3, 0"
-       ],
-       "paper_answer": "D",
-       "answer_full": "D (0, 6) · E (3, 0)",
-       "points": 1,
-       "help": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-pre-1.png",
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W12",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "7": "6"
-       }
-      },
-      {
-       "id": "G5_G_2-essential-pre-2",
-       "n": 2,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
        "prompt": "Write the coordinates of a point 4 across and 7 up.",
        "form_prompt": "Write the coordinates of a point 4 across and 7 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -658,6 +655,8 @@
        "help": "Say: \"Write the coordinates of a point 4 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -675,8 +674,8 @@
        }
       },
       {
-       "id": "G5_G_2-essential-pre-3",
-       "n": 3,
+       "id": "G5_G_2-essential-pre-2",
+       "n": 2,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -697,6 +696,8 @@
        "help": "Say: \"A point is on the y-axis, 7 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A point is on the y-axis, 7 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -711,6 +712,50 @@
        "numbers_changed": {
         "6": "7"
        }
+      },
+      {
+       "id": "G5_G_2-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "Tiny says this point is (4, 3). Is Tiny correct? Circle.",
+       "form_prompt": "Tiny says this point is (4, 3). Is Tiny correct? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. T is (3, 4): across 3, then up 4.",
+       "points": 1,
+       "help": "Say: \"Tiny says this point is (4, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says this point is (4, 3). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No T ( ___ , ___ )",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W12",
+        "problem": "You Do 5",
+        "helper": "RG"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "5": "4"
+       }
       }
      ]
     },
@@ -724,45 +769,6 @@
       {
        "id": "G5_G_2-essential-post-1",
        "n": 1,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "form_prompt": "These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0; 9; 6; 0",
-       "accept": [
-        "0; 9; 6; 0",
-        "0, 9, 6, 0"
-       ],
-       "paper_answer": "D",
-       "answer_full": "D (0, 9) · E (6, 0)",
-       "points": 1,
-       "help": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-post-1.png",
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W12",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6",
-        "7": "9"
-       }
-      },
-      {
-       "id": "G5_G_2-essential-post-2",
-       "n": 2,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -782,6 +788,8 @@
        "help": "Say: \"Write the coordinates of a point 4 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -799,8 +807,8 @@
        }
       },
       {
-       "id": "G5_G_2-essential-post-3",
-       "n": 3,
+       "id": "G5_G_2-essential-post-2",
+       "n": 2,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -821,6 +829,8 @@
        "help": "Say: \"A point is on the y-axis, 4 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A point is on the y-axis, 4 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -834,6 +844,50 @@
        "how": "numbers changed",
        "numbers_changed": {
         "6": "4"
+       }
+      },
+      {
+       "id": "G5_G_2-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "Tiny says this point is (6, 4). Is Tiny correct? Circle.",
+       "form_prompt": "Tiny says this point is (6, 4). Is Tiny correct? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. T is (4, 6): across 4, then up 6.",
+       "points": 1,
+       "help": "Say: \"Tiny says this point is (6, 4). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says this point is (6, 4). Is Tiny correct? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No T ( ___ , ___ )",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-post-3.png",
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W12",
+        "problem": "You Do 5",
+        "helper": "RG"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4",
+        "5": "6"
        }
       }
      ]

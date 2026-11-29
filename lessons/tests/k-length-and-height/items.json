@@ -111,6 +111,8 @@
        "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-pre-1.png",
        "source_lesson": {
@@ -150,6 +152,8 @@
        "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-pre-2.png",
        "source_lesson": {
@@ -188,6 +192,8 @@
        "help": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "short long heavy light large small",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-pre-3.png",
        "source_lesson": {
@@ -226,6 +232,8 @@
        "help": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "shorter longer",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-pre-4.png",
        "source_lesson": {
@@ -270,6 +278,8 @@
        "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-post-1.png",
        "source_lesson": {
@@ -308,6 +318,8 @@
        "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-post-2.png",
        "source_lesson": {
@@ -351,6 +363,8 @@
        "help": "Say: \"Circle the taller flower.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the taller flower.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-post-3.png",
        "source_lesson": {
@@ -390,6 +404,8 @@
        "help": "Say: \"Circle the shorter tree.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shorter tree.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-post-4.png",
        "source_lesson": {
@@ -494,6 +510,8 @@
        "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-pre-1.png",
        "source_lesson": {
@@ -533,6 +551,8 @@
        "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-pre-2.png",
        "source_lesson": {
@@ -571,6 +591,8 @@
        "help": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "short long heavy light large small",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-pre-3.png",
        "source_lesson": {
@@ -609,6 +631,8 @@
        "help": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "shorter longer",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-pre-4.png",
        "source_lesson": {
@@ -653,6 +677,8 @@
        "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-post-1.png",
        "source_lesson": {
@@ -691,6 +717,8 @@
        "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-post-2.png",
        "source_lesson": {
@@ -734,6 +762,8 @@
        "help": "Say: \"Circle the taller flower.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the taller flower.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-post-3.png",
        "source_lesson": {
@@ -773,6 +803,8 @@
        "help": "Say: \"Circle the shorter tree.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shorter tree.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-post-4.png",
        "source_lesson": {
@@ -877,6 +909,8 @@
        "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-pre-1.png",
        "source_lesson": {
@@ -916,6 +950,8 @@
        "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-pre-2.png",
        "source_lesson": {
@@ -954,6 +990,8 @@
        "help": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "short long heavy light large small",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-pre-3.png",
        "source_lesson": {
@@ -992,6 +1030,8 @@
        "help": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "shorter longer",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-pre-4.png",
        "source_lesson": {
@@ -1036,6 +1076,8 @@
        "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-post-1.png",
        "source_lesson": {
@@ -1074,6 +1116,8 @@
        "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-post-2.png",
        "source_lesson": {
@@ -1117,6 +1161,8 @@
        "help": "Say: \"Circle the taller flower.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the taller flower.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-post-3.png",
        "source_lesson": {
@@ -1156,6 +1202,8 @@
        "help": "Say: \"Circle the shorter tree.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shorter tree.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-post-4.png",
        "source_lesson": {

@@ -336,6 +336,8 @@
        "help": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-pre-1.png",
        "source_lesson": {
@@ -371,6 +373,8 @@
        "help": "Say: \"Draw the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-pre-2.png",
        "source_lesson": {
@@ -405,6 +409,8 @@
        "help": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-pre-3.png",
        "source_lesson": {
@@ -439,6 +445,8 @@
        "help": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-pre-4.png",
        "source_lesson": {
@@ -476,6 +484,8 @@
        "help": "Say: \"1. Find the house on the map. 2. Find it on the model.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Find the house on the map. 2. Find it on the model.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-pre-5.png",
        "source_lesson": {
@@ -512,6 +522,8 @@
        "help": "Say: \"Find the end of the map path.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the end of the map path.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-pre-6.png",
        "source_lesson": {
@@ -556,6 +568,8 @@
        "help": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-post-1.png",
        "source_lesson": {
@@ -591,6 +605,8 @@
        "help": "Say: \"Color the jewels. Show the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the jewels. Show the same pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-post-2.png",
        "source_lesson": {
@@ -625,6 +641,8 @@
        "help": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-post-3.png",
        "source_lesson": {
@@ -659,6 +677,8 @@
        "help": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-post-4.png",
        "source_lesson": {
@@ -694,6 +714,8 @@
        "help": "Say: \"Circle the tree on the map and the model.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the tree on the map and the model.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-post-5.png",
        "source_lesson": {
@@ -729,6 +751,8 @@
        "help": "Say: \"Draw the way to Grandma's house.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw the way to Grandma's house.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-standard-post-6.png",
        "source_lesson": {
@@ -937,6 +961,8 @@
        "help": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-pre-1.png",
        "source_lesson": {
@@ -972,6 +998,8 @@
        "help": "Say: \"Color a necklace with your rule. Say: “My rule is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color a necklace with your rule. Say: “My rule is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-pre-2.png",
        "source_lesson": {
@@ -1006,6 +1034,8 @@
        "help": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-pre-3.png",
        "source_lesson": {
@@ -1040,6 +1070,8 @@
        "help": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-pre-4.png",
        "source_lesson": {
@@ -1074,6 +1106,8 @@
        "help": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-pre-5.png",
        "source_lesson": {
@@ -1118,6 +1152,8 @@
        "help": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-post-1.png",
        "source_lesson": {
@@ -1153,6 +1189,8 @@
        "help": "Say: \"Color the plate: blue, yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the plate: blue, yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-post-2.png",
        "source_lesson": {
@@ -1187,6 +1225,8 @@
        "help": "Say: \"Color the tower the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the tower the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-post-3.png",
        "source_lesson": {
@@ -1221,6 +1261,8 @@
        "help": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-post-4.png",
        "source_lesson": {
@@ -1255,6 +1297,8 @@
        "help": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-priority-post-5.png",
        "source_lesson": {
@@ -1426,6 +1470,8 @@
        "help": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show the repeat. Say: “The repeat is ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-pre-1.png",
        "source_lesson": {
@@ -1461,6 +1507,8 @@
        "help": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-pre-2.png",
        "source_lesson": {
@@ -1495,6 +1543,8 @@
        "help": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-pre-3.png",
        "source_lesson": {
@@ -1529,6 +1579,8 @@
        "help": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-pre-4.png",
        "source_lesson": {
@@ -1573,6 +1625,8 @@
        "help": "Say: \"Draw a loop around 1 repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a loop around 1 repeat.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-post-1.png",
        "source_lesson": {
@@ -1608,6 +1662,8 @@
        "help": "Say: \"Color the repeat. Then color it again.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the repeat. Then color it again.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-post-2.png",
        "source_lesson": {
@@ -1642,6 +1698,8 @@
        "help": "Say: \"Draw a ball in front of the school.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a ball in front of the school.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-post-3.png",
        "source_lesson": {
@@ -1677,6 +1735,8 @@
        "help": "Say: \"Find the ball. Explain: “It is in between the ___ and the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the ball. Explain: “It is in between the ___ and the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-patterns-position-maps/img/PK_G_6-essential-post-4.png",
        "source_lesson": {

@@ -174,6 +174,8 @@
        "help": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-pre-1.png",
        "source_lesson": {
@@ -208,6 +210,8 @@
        "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-pre-2.png",
        "source_lesson": {
@@ -243,6 +247,8 @@
        "help": "Say: \"Is this a triangle? Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Is this a triangle? Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-pre-3.png",
        "source_lesson": {
@@ -277,6 +283,8 @@
        "help": "Say: \"Circle the shape that is different.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that is different.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-pre-4.png",
        "source_lesson": {
@@ -311,6 +319,8 @@
        "help": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-pre-5.png",
        "source_lesson": {
@@ -346,6 +356,8 @@
        "help": "Say: \"Where is teddy? Say: Teddy is ___ the ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Where is teddy? Say: Teddy is ___ the ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-pre-6.png",
        "source_lesson": {
@@ -389,6 +401,8 @@
        "help": "Say: \"Trace the circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Trace the circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-post-1.png",
        "source_lesson": {
@@ -423,6 +437,8 @@
        "help": "Say: \"Color the circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-post-2.png",
        "source_lesson": {
@@ -457,6 +473,8 @@
        "help": "Say: \"Match the same shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match the same shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-post-3.png",
        "source_lesson": {
@@ -491,6 +509,8 @@
        "help": "Say: \"Color all the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color all the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-post-4.png",
        "source_lesson": {
@@ -525,6 +545,8 @@
        "help": "Say: \"Circle the things that are circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the things that are circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-post-5.png",
        "source_lesson": {
@@ -559,6 +581,8 @@
        "help": "Say: \"Circle the cat on the table.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cat on the table.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-post-6.png",
        "source_lesson": {
@@ -717,6 +741,8 @@
        "help": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-pre-1.png",
        "source_lesson": {
@@ -751,6 +777,8 @@
        "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-pre-2.png",
        "source_lesson": {
@@ -785,6 +813,8 @@
        "help": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-pre-3.png",
        "source_lesson": {
@@ -819,6 +849,8 @@
        "help": "Say: \"Circle the things that are circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the things that are circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-pre-4.png",
        "source_lesson": {
@@ -854,6 +886,8 @@
        "help": "Say: \"Where is teddy? Say: Teddy is ___ the ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Where is teddy? Say: Teddy is ___ the ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-pre-5.png",
        "source_lesson": {
@@ -888,6 +922,8 @@
        "help": "Say: \"Circle the cat on the table.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cat on the table.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-pre-6.png",
        "source_lesson": {
@@ -931,6 +967,8 @@
        "help": "Say: \"Trace the circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Trace the circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-post-1.png",
        "source_lesson": {
@@ -965,6 +1003,8 @@
        "help": "Say: \"Color the circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-post-2.png",
        "source_lesson": {
@@ -999,6 +1039,8 @@
        "help": "Say: \"Trace the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Trace the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-post-3.png",
        "source_lesson": {
@@ -1033,6 +1075,8 @@
        "help": "Say: \"Match each one to its shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each one to its shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-post-4.png",
        "source_lesson": {
@@ -1067,6 +1111,8 @@
        "help": "Say: \"Color the duck under the chair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the duck under the chair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-post-5.png",
        "source_lesson": {
@@ -1101,6 +1147,8 @@
        "help": "Say: \"Draw a ball on the table.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a ball on the table.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-post-6.png",
        "source_lesson": {
@@ -1226,6 +1274,8 @@
        "help": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-pre-1.png",
        "source_lesson": {
@@ -1260,6 +1310,8 @@
        "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-pre-2.png",
        "source_lesson": {
@@ -1295,6 +1347,8 @@
        "help": "Say: \"Where is teddy? Say: Teddy is ___ the ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Where is teddy? Say: Teddy is ___ the ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-pre-3.png",
        "source_lesson": {
@@ -1329,6 +1383,8 @@
        "help": "Say: \"Circle the cat on the table.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cat on the table.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-pre-4.png",
        "source_lesson": {
@@ -1372,6 +1428,8 @@
        "help": "Say: \"Trace the circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Trace the circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-post-1.png",
        "source_lesson": {
@@ -1406,6 +1464,8 @@
        "help": "Say: \"Color the circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-post-2.png",
        "source_lesson": {
@@ -1440,6 +1500,8 @@
        "help": "Say: \"Color the duck under the chair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the duck under the chair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-post-3.png",
        "source_lesson": {
@@ -1474,6 +1536,8 @@
        "help": "Say: \"Draw a ball on the table.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a ball on the table.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-post-4.png",
        "source_lesson": {

@@ -171,6 +171,8 @@
        "help": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "The bucket is heavier lighter than the ball.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-1.png",
        "source_lesson": {
@@ -206,6 +208,8 @@
        "help": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-2.png",
        "source_lesson": {
@@ -242,6 +246,8 @@
        "help": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"4 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"4 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 − 2 = ___ cubes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-3.png",
        "source_lesson": {
@@ -283,6 +289,8 @@
        "help": "Say: \"Which can hold the most water? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Which can hold the most water? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-4.png",
        "source_lesson": {
@@ -317,6 +325,8 @@
        "help": "Say: \"Draw the water. Make the glass half full.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw the water. Make the glass half full.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-5.png",
        "source_lesson": {
@@ -352,6 +362,8 @@
        "help": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "The capacity is ___ cups.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-6.png",
        "source_lesson": {
@@ -388,6 +400,8 @@
        "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 ___ 3",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-7.png",
        "source_lesson": {
@@ -434,6 +448,8 @@
        "help": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "heavy light large small",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-1.png",
        "source_lesson": {
@@ -469,6 +485,8 @@
        "help": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-2.png",
        "source_lesson": {
@@ -505,6 +523,8 @@
        "help": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"6 − 3 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"6 − 3 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "6 − 3 = ___ cubes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-3.png",
        "source_lesson": {
@@ -547,6 +567,8 @@
        "help": "Say: \"Circle the glass that is nearly full.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the glass that is nearly full.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-4.png",
        "source_lesson": {
@@ -584,6 +606,8 @@
        "help": "Say: \"Glass A has ___ water than glass B. Circle the word.\" Point to the picture. Read the choices: \"more\", \"less\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Glass A has ___ water than glass B. Circle the word.\" Point to the picture. Read the choices: \"more\", \"less\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "more less",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-5.png",
        "source_lesson": {
@@ -619,6 +643,8 @@
        "help": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "The capacity is ___ cups.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-6.png",
        "source_lesson": {
@@ -655,6 +681,8 @@
        "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 ___ 4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-7.png",
        "source_lesson": {
@@ -779,6 +807,8 @@
        "help": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "The bucket is heavier lighter than the ball.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-1.png",
        "source_lesson": {
@@ -814,6 +844,8 @@
        "help": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-2.png",
        "source_lesson": {
@@ -850,6 +882,8 @@
        "help": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"4 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"4 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 − 2 = ___ cubes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-3.png",
        "source_lesson": {
@@ -888,6 +922,8 @@
        "help": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "The capacity is ___ cups.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-4.png",
        "source_lesson": {
@@ -924,6 +960,8 @@
        "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 ___ 3",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-5.png",
        "source_lesson": {
@@ -970,6 +1008,8 @@
        "help": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "heavy light large small",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-1.png",
        "source_lesson": {
@@ -1005,6 +1045,8 @@
        "help": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-2.png",
        "source_lesson": {
@@ -1041,6 +1083,8 @@
        "help": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"6 − 3 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"6 − 3 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "6 − 3 = ___ cubes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-3.png",
        "source_lesson": {
@@ -1079,6 +1123,8 @@
        "help": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "The capacity is ___ cups.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-4.png",
        "source_lesson": {
@@ -1115,6 +1161,8 @@
        "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 ___ 4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-5.png",
        "source_lesson": {
@@ -1241,6 +1289,8 @@
        "help": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "The bucket is heavier lighter than the ball.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-1.png",
        "source_lesson": {
@@ -1276,6 +1326,8 @@
        "help": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "heavy light large small",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-2.png",
        "source_lesson": {
@@ -1310,6 +1362,8 @@
        "help": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"4 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"4 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 − 2 = ___ cubes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-3.png",
        "source_lesson": {
@@ -1347,6 +1401,8 @@
        "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-4.png",
        "source_lesson": {
@@ -1383,6 +1439,8 @@
        "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 ___ 3",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-5.png",
        "source_lesson": {
@@ -1423,6 +1481,8 @@
        "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-6.png",
        "source_lesson": {
@@ -1470,6 +1530,8 @@
        "help": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"clip\", \"book\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"clip\", \"book\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "clip book",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-1.png",
        "source_lesson": {
@@ -1508,6 +1570,8 @@
        "help": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"spoon\", \"bucket\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"spoon\", \"bucket\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "spoon bucket",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-2.png",
        "source_lesson": {
@@ -1542,6 +1606,8 @@
        "help": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"6 − 3 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How much heavier is the book?\" Point to the picture. Read the answer line: \"6 − 3 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "6 − 3 = ___ cubes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-3.png",
        "source_lesson": {
@@ -1579,6 +1645,8 @@
        "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-4.png",
        "source_lesson": {
@@ -1615,6 +1683,8 @@
        "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 ___ 4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-5.png",
        "source_lesson": {
@@ -1655,6 +1725,8 @@
        "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-6.png",
        "source_lesson": {

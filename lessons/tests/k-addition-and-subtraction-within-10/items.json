@@ -289,6 +289,8 @@
        "help": "Say: \"The parts are 2 and 5. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The parts are 2 and 5. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-1.png",
        "source_lesson": {
@@ -327,6 +329,8 @@
        "help": "Say: \"4 + 2 = 6. Swap the parts. Complete.\" Point to the picture. Read the answer line: \"2 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"4 + 2 = 6. Swap the parts. Complete.\" Point to the picture. Read the answer line: \"2 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "2 + 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-2.png",
        "source_lesson": {
@@ -361,6 +365,8 @@
        "help": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "2 + ___ = 10",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-3.png",
        "source_lesson": {
@@ -398,6 +404,8 @@
        "help": "Say: \"4 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"4 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"4 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"4 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 + 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-4.png",
        "source_lesson": {
@@ -436,6 +444,8 @@
        "help": "Say: \"First there were 5. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"5 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First there were 5. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"5 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "5 + 3 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-5.png",
        "source_lesson": {
@@ -473,6 +483,8 @@
        "help": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 4 = blank 7 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 4 = blank 7 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "7 − 4 = ___ 7 − 3 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-6.png",
        "source_lesson": {
@@ -512,6 +524,8 @@
        "help": "Say: \"7 counters. 3 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"7 counters. 3 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-7.png",
        "source_lesson": {
@@ -550,6 +564,8 @@
        "help": "Say: \"Jo has 8 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"8 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Jo has 8 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"8 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "8 − 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-8.png",
        "source_lesson": {
@@ -597,6 +613,8 @@
        "help": "Say: \"The parts are 2 and 3. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The parts are 2 and 3. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-1.png",
        "source_lesson": {
@@ -637,6 +655,8 @@
        "help": "Say: \"Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts.\" Read the answer line: \"blank = blank + blank blank = blank + blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts.\" Read the answer line: \"blank = blank + blank blank = blank + blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -671,6 +691,8 @@
        "help": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 + ___ = 10",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-3.png",
        "source_lesson": {
@@ -708,6 +730,8 @@
        "help": "Say: \"3 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"3 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 + 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-4.png",
        "source_lesson": {
@@ -746,6 +770,8 @@
        "help": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 + 3 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-5.png",
        "source_lesson": {
@@ -784,6 +810,8 @@
        "help": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"8 − 5 = blank 8 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"8 − 5 = blank 8 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "8 − 5 = ___ 8 − 3 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-6.png",
        "source_lesson": {
@@ -822,6 +850,8 @@
        "help": "Say: \"7 counters. 2 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"7 counters. 2 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-7.png",
        "source_lesson": {
@@ -859,6 +889,8 @@
        "help": "Say: \"Jo has 7 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"7 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Jo has 7 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"7 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "7 − 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-8.png",
        "source_lesson": {
@@ -1144,6 +1176,8 @@
        "help": "Say: \"The parts are 2 and 5. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The parts are 2 and 5. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-1.png",
        "source_lesson": {
@@ -1182,6 +1216,8 @@
        "help": "Say: \"4 + 2 = 6. Swap the parts. Complete.\" Point to the picture. Read the answer line: \"2 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"4 + 2 = 6. Swap the parts. Complete.\" Point to the picture. Read the answer line: \"2 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "2 + 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-2.png",
        "source_lesson": {
@@ -1216,6 +1252,8 @@
        "help": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "2 + ___ = 10",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-3.png",
        "source_lesson": {
@@ -1253,6 +1291,8 @@
        "help": "Say: \"4 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"4 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"4 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"4 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 + 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-4.png",
        "source_lesson": {
@@ -1291,6 +1331,8 @@
        "help": "Say: \"First there were 5. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"5 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First there were 5. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"5 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "5 + 3 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-5.png",
        "source_lesson": {
@@ -1328,6 +1370,8 @@
        "help": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 4 = blank 7 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 4 = blank 7 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "7 − 4 = ___ 7 − 3 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-6.png",
        "source_lesson": {
@@ -1367,6 +1411,8 @@
        "help": "Say: \"7 counters. 3 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"7 counters. 3 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-7.png",
        "source_lesson": {
@@ -1405,6 +1451,8 @@
        "help": "Say: \"Jo has 8 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"8 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Jo has 8 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"8 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "8 − 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-8.png",
        "source_lesson": {
@@ -1452,6 +1500,8 @@
        "help": "Say: \"The parts are 2 and 3. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The parts are 2 and 3. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-1.png",
        "source_lesson": {
@@ -1492,6 +1542,8 @@
        "help": "Say: \"Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts.\" Read the answer line: \"blank = blank + blank blank = blank + blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts.\" Read the answer line: \"blank = blank + blank blank = blank + blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1526,6 +1578,8 @@
        "help": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 + ___ = 10",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-3.png",
        "source_lesson": {
@@ -1563,6 +1617,8 @@
        "help": "Say: \"3 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"3 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "3 + 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-4.png",
        "source_lesson": {
@@ -1601,6 +1657,8 @@
        "help": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 + 3 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-5.png",
        "source_lesson": {
@@ -1639,6 +1697,8 @@
        "help": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"8 − 5 = blank 8 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"8 − 5 = blank 8 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "8 − 5 = ___ 8 − 3 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-6.png",
        "source_lesson": {
@@ -1677,6 +1737,8 @@
        "help": "Say: \"7 counters. 2 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"7 counters. 2 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-7.png",
        "source_lesson": {
@@ -1714,6 +1776,8 @@
        "help": "Say: \"Jo has 7 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"7 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Jo has 7 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"7 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "7 − 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-8.png",
        "source_lesson": {
@@ -1922,6 +1986,8 @@
        "help": "Say: \"The parts are 2 and 5. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The parts are 2 and 5. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-1.png",
        "source_lesson": {
@@ -1960,6 +2026,8 @@
        "help": "Say: \"4 + 2 = 6. Swap the parts. Complete.\" Point to the picture. Read the answer line: \"2 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"4 + 2 = 6. Swap the parts. Complete.\" Point to the picture. Read the answer line: \"2 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "2 + 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-2.png",
        "source_lesson": {
@@ -1995,6 +2063,8 @@
        "help": "Say: \"Write the bond. All are yellow.\" Point to the picture. Read the answer line: \"blank + blank = 5\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write the bond. All are yellow.\" Point to the picture. Read the answer line: \"blank + blank = 5\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ + ___ = 5",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-3.png",
        "source_lesson": {
@@ -2031,6 +2101,8 @@
        "help": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "2 + ___ = 10",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-4.png",
        "source_lesson": {
@@ -2068,6 +2140,8 @@
        "help": "Say: \"First there were 5. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"5 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First there were 5. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"5 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "5 + 3 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-5.png",
        "source_lesson": {
@@ -2105,6 +2179,8 @@
        "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"7 − 6 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"7 − 6 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "7 − 6 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-6.png",
        "source_lesson": {
@@ -2143,6 +2219,8 @@
        "help": "Say: \"7 counters. 3 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"7 counters. 3 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-7.png",
        "source_lesson": {
@@ -2181,6 +2259,8 @@
        "help": "Say: \"Jo has 8 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"8 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Jo has 8 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"8 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "8 − 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-8.png",
        "source_lesson": {
@@ -2228,6 +2308,8 @@
        "help": "Say: \"The parts are 2 and 3. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The parts are 2 and 3. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-1.png",
        "source_lesson": {
@@ -2268,6 +2350,8 @@
        "help": "Say: \"Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts.\" Read the answer line: \"blank = blank + blank blank = blank + blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts.\" Read the answer line: \"blank = blank + blank blank = blank + blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -2303,6 +2387,8 @@
        "help": "Say: \"Write the bond. All are yellow.\" Point to the picture. Read the answer line: \"blank + blank = 6\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write the bond. All are yellow.\" Point to the picture. Read the answer line: \"blank + blank = 6\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ + ___ = 6",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-3.png",
        "source_lesson": {
@@ -2339,6 +2425,8 @@
        "help": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 + ___ = 10",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-4.png",
        "source_lesson": {
@@ -2376,6 +2464,8 @@
        "help": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "4 + 3 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-5.png",
        "source_lesson": {
@@ -2414,6 +2504,8 @@
        "help": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"6 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Read the answer line: \"6 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "6 − 5 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-6.png",
        "source_lesson": {
@@ -2452,6 +2544,8 @@
        "help": "Say: \"7 counters. 2 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"7 counters. 2 are taken away. Write the subtraction.\" Point to the picture. Read the answer line: \"blank − blank = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-7.png",
        "source_lesson": {
@@ -2489,6 +2583,8 @@
        "help": "Say: \"Jo has 7 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"7 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Jo has 7 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"7 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "7 − 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-8.png",
        "source_lesson": {

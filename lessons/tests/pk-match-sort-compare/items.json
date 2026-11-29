@@ -279,6 +279,8 @@
        "help": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-pre-1.png",
        "source_lesson": {
@@ -314,6 +316,8 @@
        "help": "Say: \"Find the card that matches. Say: “The ball matches the picture.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the card that matches. Say: “The ball matches the picture.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-pre-2.png",
        "source_lesson": {
@@ -349,6 +353,8 @@
        "help": "Say: \"Circle the lunch box that is a set.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the lunch box that is a set.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-pre-3.png",
        "source_lesson": {
@@ -383,6 +389,8 @@
        "help": "Say: \"Sort the buttons. Say: “I sorted by ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Sort the buttons. Say: “I sorted by ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-pre-4.png",
        "source_lesson": {
@@ -418,6 +426,8 @@
        "help": "Say: \"Find the odd one out. Say: “My rule is: all the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the odd one out. Say: “My rule is: all the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-pre-5.png",
        "source_lesson": {
@@ -452,6 +462,8 @@
        "help": "Say: \"Circle the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-pre-6.png",
        "source_lesson": {
@@ -496,6 +508,8 @@
        "help": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-post-1.png",
        "source_lesson": {
@@ -531,6 +545,8 @@
        "help": "Say: \"Circle the card that matches.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the card that matches.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-post-2.png",
        "source_lesson": {
@@ -566,6 +582,8 @@
        "help": "Say: \"Draw the missing apple.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw the missing apple.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-post-3.png",
        "source_lesson": {
@@ -600,6 +618,8 @@
        "help": "Say: \"Circle all the big buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle all the big buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-post-4.png",
        "source_lesson": {
@@ -634,6 +654,8 @@
        "help": "Say: \"Circle the odd one out.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-post-5.png",
        "source_lesson": {
@@ -668,6 +690,8 @@
        "help": "Say: \"Match each mug to a spoon. Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each mug to a spoon. Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-post-6.png",
        "source_lesson": {
@@ -940,6 +964,8 @@
        "help": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-pre-1.png",
        "source_lesson": {
@@ -975,6 +1001,8 @@
        "help": "Say: \"Find the card that matches. Say: “The ball matches the picture.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the card that matches. Say: “The ball matches the picture.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-pre-2.png",
        "source_lesson": {
@@ -1010,6 +1038,8 @@
        "help": "Say: \"Circle the lunch box that is a set.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the lunch box that is a set.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-pre-3.png",
        "source_lesson": {
@@ -1044,6 +1074,8 @@
        "help": "Say: \"Sort the buttons. Say: “I sorted by ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Sort the buttons. Say: “I sorted by ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-pre-4.png",
        "source_lesson": {
@@ -1079,6 +1111,8 @@
        "help": "Say: \"Find the odd one out. Say: “My rule is: all the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the odd one out. Say: “My rule is: all the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-pre-5.png",
        "source_lesson": {
@@ -1113,6 +1147,8 @@
        "help": "Say: \"Circle the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-pre-6.png",
        "source_lesson": {
@@ -1157,6 +1193,8 @@
        "help": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-post-1.png",
        "source_lesson": {
@@ -1192,6 +1230,8 @@
        "help": "Say: \"Circle the card that matches.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the card that matches.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-post-2.png",
        "source_lesson": {
@@ -1227,6 +1267,8 @@
        "help": "Say: \"Draw the missing apple.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw the missing apple.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-post-3.png",
        "source_lesson": {
@@ -1261,6 +1303,8 @@
        "help": "Say: \"Circle all the big buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle all the big buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-post-4.png",
        "source_lesson": {
@@ -1295,6 +1339,8 @@
        "help": "Say: \"Circle the odd one out.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-post-5.png",
        "source_lesson": {
@@ -1329,6 +1375,8 @@
        "help": "Say: \"Match each mug to a spoon. Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each mug to a spoon. Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-post-6.png",
        "source_lesson": {
@@ -1535,6 +1583,8 @@
        "help": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-pre-1.png",
        "source_lesson": {
@@ -1570,6 +1620,8 @@
        "help": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-pre-2.png",
        "source_lesson": {
@@ -1604,6 +1656,8 @@
        "help": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-pre-3.png",
        "source_lesson": {
@@ -1638,6 +1692,8 @@
        "help": "Say: \"Circle all the acorns.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle all the acorns.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-pre-4.png",
        "source_lesson": {
@@ -1672,6 +1728,8 @@
        "help": "Say: \"Circle the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-pre-5.png",
        "source_lesson": {
@@ -1706,6 +1764,8 @@
        "help": "Say: \"Match each mug to a spoon. Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each mug to a spoon. Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-pre-6.png",
        "source_lesson": {
@@ -1750,6 +1810,8 @@
        "help": "Say: \"Match. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-post-1.png",
        "source_lesson": {
@@ -1785,6 +1847,8 @@
        "help": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the match.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-post-2.png",
        "source_lesson": {
@@ -1819,6 +1883,8 @@
        "help": "Say: \"Circle all the star buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle all the star buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-post-3.png",
        "source_lesson": {
@@ -1853,6 +1919,8 @@
        "help": "Say: \"Match each one to its hoop. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each one to its hoop. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-post-4.png",
        "source_lesson": {
@@ -1887,6 +1955,8 @@
        "help": "Say: \"Circle the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the set with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-post-5.png",
        "source_lesson": {
@@ -1921,6 +1991,8 @@
        "help": "Say: \"Match each mug to a spoon. Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each mug to a spoon. Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-post-6.png",
        "source_lesson": {

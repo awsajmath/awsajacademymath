@@ -5187,7 +5187,7 @@
         "paper": "g4-addition-and-subtraction/standard-post.pdf",
         "key": "g4-addition-and-subtraction/standard-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -5207,7 +5207,7 @@
         "paper": "g4-addition-and-subtraction/priority-pre.pdf",
         "key": "g4-addition-and-subtraction/priority-pre-key.pdf",
         "items": 7,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "g4-addition-and-subtraction/priority-post.pdf",
@@ -5569,7 +5569,7 @@
         "paper": "g4-fractions-b/standard-pre.pdf",
         "key": "g4-fractions-b/standard-pre-key.pdf",
         "items": 7,
-        "pages": 4
+        "pages": 3
        },
        "post": {
         "paper": "g4-fractions-b/standard-post.pdf",
@@ -6983,7 +6983,7 @@
         "paper": "g5-statistics/priority-post.pdf",
         "key": "g5-statistics/priority-post-key.pdf",
         "items": 4,
-        "pages": 2
+        "pages": 1
        }
       }
      },
@@ -7004,7 +7004,7 @@
         "paper": "g5-statistics/essential-post.pdf",
         "key": "g5-statistics/essential-post-key.pdf",
         "items": 4,
-        "pages": 2
+        "pages": 1
        }
       }
      }

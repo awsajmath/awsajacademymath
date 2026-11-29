@@ -109,6 +109,8 @@
        "help": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-1.png",
        "source_lesson": {
@@ -143,6 +145,8 @@
        "help": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "6 × 10 = ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-2.png",
        "source_lesson": {
@@ -177,6 +181,8 @@
        "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"2 × 4 blank 4 × 2\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"2 × 4 blank 4 × 2\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2 × 4 ___ 4 × 2",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-3.png",
        "source_lesson": {
@@ -217,6 +223,8 @@
        "help": "Say: \"Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "30 ÷ 6 = ___ 30 ÷ 5 = ___ bowl plate",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-4.png",
        "source_lesson": {
@@ -264,6 +272,8 @@
        "help": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "I know ___ is a multiple of 10 because ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-1.png",
        "source_lesson": {
@@ -299,6 +309,8 @@
        "help": "Say: \"Use the ten frames. Complete.\" Point to the picture. Read the answer line: \"24 × 10 = blank 24 tens is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the ten frames. Complete.\" Point to the picture. Read the answer line: \"24 × 10 = blank 24 tens is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "24 × 10 = ___ 24 tens is ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-2.png",
        "source_lesson": {
@@ -333,6 +345,8 @@
        "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 × 8 blank 8 × 4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 × 8 blank 8 × 4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "4 × 8 ___ 8 × 4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-3.png",
        "source_lesson": {
@@ -373,6 +387,8 @@
        "help": "Say: \"Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "20 ÷ 5 = ___ 20 ÷ 4 = ___ bowl plate",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-4.png",
        "source_lesson": {
@@ -479,6 +495,8 @@
        "help": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-1.png",
        "source_lesson": {
@@ -513,6 +531,8 @@
        "help": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "6 × 10 = ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-2.png",
        "source_lesson": {
@@ -547,6 +567,8 @@
        "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"2 × 4 blank 4 × 2\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"2 × 4 blank 4 × 2\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2 × 4 ___ 4 × 2",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-3.png",
        "source_lesson": {
@@ -587,6 +609,8 @@
        "help": "Say: \"Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "30 ÷ 6 = ___ 30 ÷ 5 = ___ bowl plate",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-4.png",
        "source_lesson": {
@@ -634,6 +658,8 @@
        "help": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "I know ___ is a multiple of 10 because ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-1.png",
        "source_lesson": {
@@ -669,6 +695,8 @@
        "help": "Say: \"Use the ten frames. Complete.\" Point to the picture. Read the answer line: \"24 × 10 = blank 24 tens is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the ten frames. Complete.\" Point to the picture. Read the answer line: \"24 × 10 = blank 24 tens is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "24 × 10 = ___ 24 tens is ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-2.png",
        "source_lesson": {
@@ -703,6 +731,8 @@
        "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 × 8 blank 8 × 4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 × 8 blank 8 × 4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "4 × 8 ___ 8 × 4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-3.png",
        "source_lesson": {
@@ -743,6 +773,8 @@
        "help": "Say: \"Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "20 ÷ 5 = ___ 20 ÷ 4 = ___ bowl plate",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-4.png",
        "source_lesson": {
@@ -851,6 +883,8 @@
        "help": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-pre-1.png",
        "source_lesson": {
@@ -885,6 +919,8 @@
        "help": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "6 × 10 = ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-pre-2.png",
        "source_lesson": {
@@ -919,6 +955,8 @@
        "help": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "I know ___ is a multiple of 10 because ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-pre-3.png",
        "source_lesson": {
@@ -963,6 +1001,8 @@
        "help": "Say: \"Use the ten frames. Complete.\" Point to the picture. Read the answer line: \"24 × 10 = blank 24 tens is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the ten frames. Complete.\" Point to the picture. Read the answer line: \"24 × 10 = blank 24 tens is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "24 × 10 = ___ 24 tens is ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-post-1.png",
        "source_lesson": {
@@ -997,6 +1037,8 @@
        "help": "Say: \"Circle the multiples of 10. How do you know?\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the multiples of 10. How do you know?\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "I know ___ is a multiple of 10 because ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-post-2.png",
        "source_lesson": {
@@ -1026,12 +1068,14 @@
         "100; 100; 70; 270",
         "100, 100, 70, 270"
        ],
-       "paper_answer": "100",
+       "paper_answer": "270",
        "answer_full": "100 · 100 · 70 · 270",
        "points": 1,
        "help": "Say: \"27 × 10. Use the ten frames.\" Point to the picture. Read the answer line: \"10 × 10 = blank 10 × 10 = blank 7 × 10 = blank 27 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"27 × 10. Use the ten frames.\" Point to the picture. Read the answer line: \"10 × 10 = blank 10 × 10 = blank 7 × 10 = blank 27 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "10 × 10 = ___ 10 × 10 = ___ 7 × 10 = ___ 27 × 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-post-3.png",
        "source_lesson": {

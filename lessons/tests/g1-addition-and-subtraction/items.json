@@ -214,6 +214,8 @@
        "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 + 8 = ___ 11 − 8 = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-1.png",
        "source_lesson": {
@@ -258,8 +260,10 @@
        "help": "Say: \"Which fact is related to 2 + 7 = 9? Circle it.\" Read the choices: \"a) 20 + 70 = 90\", \"b) 20 + 7 = 90\", \"c) 2 + 70 = 90\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Which fact is related to 2 + 7 = 9? Circle it.\" Read the choices: \"a) 20 + 70 = 90\", \"b) 20 + 7 = 90\", \"c) 2 + 70 = 90\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) 20 + 70 = 90 b) 20 + 7 = 90 c) 2 + 70 = 90",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G1_Related_facts",
         "title": "Related facts",
@@ -298,6 +302,8 @@
        "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-3.png",
        "source_lesson": {
@@ -332,12 +338,14 @@
         "1; 2; 12",
         "1, 2, 12"
        ],
-       "paper_answer": "1; 2; 12",
+       "paper_answer": "12",
        "answer_full": "1; 2; 12",
        "points": 1,
        "help": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "9 + ___ = 10 10 + ___ = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-4.png",
        "source_lesson": {
@@ -373,6 +381,8 @@
        "help": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2 + 5 + 8 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-5.png",
        "source_lesson": {
@@ -407,6 +417,8 @@
        "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "6 + 5 ___ 6 + 7",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-6.png",
        "source_lesson": {
@@ -445,6 +457,8 @@
        "help": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "10 + 4 = 12 + ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-7.png",
        "source_lesson": {
@@ -479,6 +493,8 @@
        "help": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-8.png",
        "source_lesson": {
@@ -526,6 +542,8 @@
        "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 + 7 = ___ 10 − 7 = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-1.png",
        "source_lesson": {
@@ -571,8 +589,10 @@
        "help": "Say: \"Which fact is related to 2 + 6 = 8? Circle it.\" Read the choices: \"a) 20 + 60 = 80\", \"b) 20 + 6 = 80\", \"c) 2 + 60 = 80\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Which fact is related to 2 + 6 = 8? Circle it.\" Read the choices: \"a) 20 + 60 = 80\", \"b) 20 + 6 = 80\", \"c) 2 + 60 = 80\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) 20 + 60 = 80 b) 20 + 6 = 80 c) 2 + 60 = 80",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-2.png",
        "source_lesson": {
         "id": "G1_Related_facts",
         "title": "Related facts",
@@ -613,6 +633,8 @@
        "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-3.png",
        "source_lesson": {
@@ -647,12 +669,14 @@
         "4; 1; 11",
         "4, 1, 11"
        ],
-       "paper_answer": "4; 1; 11",
+       "paper_answer": "11",
        "answer_full": "4; 1; 11",
        "points": 1,
        "help": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "6 + ___ = 10 10 + ___ = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-4.png",
        "source_lesson": {
@@ -688,8 +712,10 @@
        "help": "Say: \"Find the missing number.\" Read the answer line: \"8 + blank = 15\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"8 + blank = 15\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "8 + ___ = 15",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-5.png",
        "source_lesson": {
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
@@ -722,6 +748,8 @@
        "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 + 2 ___ 3 + 4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-6.png",
        "source_lesson": {
@@ -760,8 +788,10 @@
        "help": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "20 + 9 = 25 + ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-7.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
@@ -794,6 +824,8 @@
        "help": "Say: \"There are 9 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"There are 9 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-8.png",
        "source_lesson": {
@@ -1004,6 +1036,8 @@
        "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 + 8 = ___ 11 − 8 = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-1.png",
        "source_lesson": {
@@ -1048,8 +1082,10 @@
        "help": "Say: \"Which fact is related to 2 + 7 = 9? Circle it.\" Read the choices: \"a) 20 + 70 = 90\", \"b) 20 + 7 = 90\", \"c) 2 + 70 = 90\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Which fact is related to 2 + 7 = 9? Circle it.\" Read the choices: \"a) 20 + 70 = 90\", \"b) 20 + 7 = 90\", \"c) 2 + 70 = 90\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) 20 + 70 = 90 b) 20 + 7 = 90 c) 2 + 70 = 90",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G1_Related_facts",
         "title": "Related facts",
@@ -1088,6 +1124,8 @@
        "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-3.png",
        "source_lesson": {
@@ -1122,12 +1160,14 @@
         "1; 2; 12",
         "1, 2, 12"
        ],
-       "paper_answer": "1; 2; 12",
+       "paper_answer": "12",
        "answer_full": "1; 2; 12",
        "points": 1,
        "help": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "9 + ___ = 10 10 + ___ = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-4.png",
        "source_lesson": {
@@ -1163,6 +1203,8 @@
        "help": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2 + 5 + 8 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-5.png",
        "source_lesson": {
@@ -1197,6 +1239,8 @@
        "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "6 + 5 ___ 6 + 7",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-6.png",
        "source_lesson": {
@@ -1235,6 +1279,8 @@
        "help": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "10 + 4 = 12 + ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-7.png",
        "source_lesson": {
@@ -1269,6 +1315,8 @@
        "help": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-8.png",
        "source_lesson": {
@@ -1316,6 +1364,8 @@
        "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 + 7 = ___ 10 − 7 = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-1.png",
        "source_lesson": {
@@ -1361,8 +1411,10 @@
        "help": "Say: \"Which fact is related to 2 + 6 = 8? Circle it.\" Read the choices: \"a) 20 + 60 = 80\", \"b) 20 + 6 = 80\", \"c) 2 + 60 = 80\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Which fact is related to 2 + 6 = 8? Circle it.\" Read the choices: \"a) 20 + 60 = 80\", \"b) 20 + 6 = 80\", \"c) 2 + 60 = 80\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) 20 + 60 = 80 b) 20 + 6 = 80 c) 2 + 60 = 80",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-2.png",
        "source_lesson": {
         "id": "G1_Related_facts",
         "title": "Related facts",
@@ -1403,6 +1455,8 @@
        "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-3.png",
        "source_lesson": {
@@ -1437,12 +1491,14 @@
         "4; 1; 11",
         "4, 1, 11"
        ],
-       "paper_answer": "4; 1; 11",
+       "paper_answer": "11",
        "answer_full": "4; 1; 11",
        "points": 1,
        "help": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "6 + ___ = 10 10 + ___ = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-4.png",
        "source_lesson": {
@@ -1478,8 +1534,10 @@
        "help": "Say: \"Find the missing number.\" Read the answer line: \"8 + blank = 15\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"8 + blank = 15\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "8 + ___ = 15",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-5.png",
        "source_lesson": {
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
@@ -1512,6 +1570,8 @@
        "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 + 2 ___ 3 + 4",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-6.png",
        "source_lesson": {
@@ -1550,8 +1610,10 @@
        "help": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "20 + 9 = 25 + ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-7.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
@@ -1584,6 +1646,8 @@
        "help": "Say: \"There are 9 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"There are 9 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-8.png",
        "source_lesson": {
@@ -1739,6 +1803,8 @@
        "help": "Say: \"Complete the number bond.\" Point to the picture. Read the answer line: \"7 + blank = 10\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the number bond.\" Point to the picture. Read the answer line: \"7 + blank = 10\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "7 + ___ = 10",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-1.png",
        "source_lesson": {
@@ -1777,6 +1843,8 @@
        "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 + 8 = ___ 11 − 8 = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-2.png",
        "source_lesson": {
@@ -1810,12 +1878,14 @@
         "1; 2; 12",
         "1, 2, 12"
        ],
-       "paper_answer": "1; 2; 12",
+       "paper_answer": "12",
        "answer_full": "1; 2; 12",
        "points": 1,
        "help": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "9 + ___ = 10 10 + ___ = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-3.png",
        "source_lesson": {
@@ -1850,6 +1920,8 @@
        "help": "Say: \"Add or subtract.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add or subtract.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-4.png",
        "source_lesson": {
@@ -1884,6 +1956,8 @@
        "help": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "10 + 4 = 12 + ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-5.png",
        "source_lesson": {
@@ -1918,6 +1992,8 @@
        "help": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-6.png",
        "source_lesson": {
@@ -1964,6 +2040,8 @@
        "help": "Say: \"Complete the number bond.\" Point to the picture. Read the answer line: \"8 + blank = 10\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the number bond.\" Point to the picture. Read the answer line: \"8 + blank = 10\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "8 + ___ = 10",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-1.png",
        "source_lesson": {
@@ -2002,6 +2080,8 @@
        "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3 + 7 = ___ 10 − 7 = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-2.png",
        "source_lesson": {
@@ -2036,12 +2116,14 @@
         "4; 1; 11",
         "4, 1, 11"
        ],
-       "paper_answer": "4; 1; 11",
+       "paper_answer": "11",
        "answer_full": "4; 1; 11",
        "points": 1,
        "help": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "6 + ___ = 10 10 + ___ = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-3.png",
        "source_lesson": {
@@ -2071,12 +2153,14 @@
         "10; 8",
         "10, 8"
        ],
-       "paper_answer": "10; 8",
+       "paper_answer": "8",
        "answer_full": "10; 8",
        "points": 1,
        "help": "Say: \"Find 15 − 7. Get to 10 first.\" Point to the picture. Read the answer line: \"15 − 5 = blank 10 − 2 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 15 − 7. Get to 10 first.\" Point to the picture. Read the answer line: \"15 − 5 = blank 10 − 2 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "15 − 5 = ___ 10 − 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-4.png",
        "source_lesson": {
@@ -2111,8 +2195,10 @@
        "help": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "20 + 9 = 25 + ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-5.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
@@ -2145,6 +2231,8 @@
        "help": "Say: \"There are 9 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"There are 9 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-6.png",
        "source_lesson": {

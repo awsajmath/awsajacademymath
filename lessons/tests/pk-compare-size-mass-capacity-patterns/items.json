@@ -223,6 +223,8 @@
        "help": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-pre-1.png",
        "source_lesson": {
@@ -258,6 +260,8 @@
        "help": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-pre-2.png",
        "source_lesson": {
@@ -292,6 +296,8 @@
        "help": "Say: \"Show the cup that holds more. Say: “The ___ holds more.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show the cup that holds more. Say: “The ___ holds more.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-pre-3.png",
        "source_lesson": {
@@ -326,6 +332,8 @@
        "help": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-pre-4.png",
        "source_lesson": {
@@ -361,6 +369,8 @@
        "help": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-pre-5.png",
        "source_lesson": {
@@ -395,6 +405,8 @@
        "help": "Say: \"Color a pattern. Use these 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color a pattern. Use these 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-pre-6.png",
        "source_lesson": {
@@ -438,6 +450,8 @@
        "help": "Say: \"Circle the big ball.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the big ball.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-post-1.png",
        "source_lesson": {
@@ -472,6 +486,8 @@
        "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-post-2.png",
        "source_lesson": {
@@ -506,6 +522,8 @@
        "help": "Say: \"Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-post-3.png",
        "source_lesson": {
@@ -540,6 +558,8 @@
        "help": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-post-4.png",
        "source_lesson": {
@@ -574,6 +594,8 @@
        "help": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-post-5.png",
        "source_lesson": {
@@ -608,6 +630,8 @@
        "help": "Say: \"Color a pattern. Use 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color a pattern. Use 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-post-6.png",
        "source_lesson": {
@@ -796,6 +820,8 @@
        "help": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-pre-1.png",
        "source_lesson": {
@@ -830,6 +856,8 @@
        "help": "Say: \"Circle the big ball.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the big ball.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-pre-2.png",
        "source_lesson": {
@@ -865,6 +893,8 @@
        "help": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-pre-3.png",
        "source_lesson": {
@@ -899,6 +929,8 @@
        "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-pre-4.png",
        "source_lesson": {
@@ -933,6 +965,8 @@
        "help": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-pre-5.png",
        "source_lesson": {
@@ -968,6 +1002,8 @@
        "help": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-pre-6.png",
        "source_lesson": {
@@ -1011,6 +1047,8 @@
        "help": "Say: \"Circle the small camel.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the small camel.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-post-1.png",
        "source_lesson": {
@@ -1045,6 +1083,8 @@
        "help": "Say: \"Match each bear to its cup. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each bear to its cup. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-post-2.png",
        "source_lesson": {
@@ -1079,6 +1119,8 @@
        "help": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-post-3.png",
        "source_lesson": {
@@ -1113,6 +1155,8 @@
        "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-post-4.png",
        "source_lesson": {
@@ -1147,6 +1191,8 @@
        "help": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-post-5.png",
        "source_lesson": {
@@ -1181,6 +1227,8 @@
        "help": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-post-6.png",
        "source_lesson": {
@@ -1384,6 +1432,8 @@
        "help": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-pre-1.png",
        "source_lesson": {
@@ -1418,6 +1468,8 @@
        "help": "Say: \"Circle the big ball.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the big ball.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-pre-2.png",
        "source_lesson": {
@@ -1452,6 +1504,8 @@
        "help": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-pre-3.png",
        "source_lesson": {
@@ -1486,6 +1540,8 @@
        "help": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-pre-4.png",
        "source_lesson": {
@@ -1521,6 +1577,8 @@
        "help": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-pre-5.png",
        "source_lesson": {
@@ -1555,6 +1613,8 @@
        "help": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-pre-6.png",
        "source_lesson": {
@@ -1598,6 +1658,8 @@
        "help": "Say: \"Circle the small camel.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the small camel.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-post-1.png",
        "source_lesson": {
@@ -1632,6 +1694,8 @@
        "help": "Say: \"Match each bear to its cup. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each bear to its cup. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-post-2.png",
        "source_lesson": {
@@ -1666,6 +1730,8 @@
        "help": "Say: \"Match the same patterns. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match the same patterns. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-post-3.png",
        "source_lesson": {
@@ -1700,6 +1766,8 @@
        "help": "Say: \"Circle the check pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the check pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-post-4.png",
        "source_lesson": {
@@ -1734,6 +1802,8 @@
        "help": "Say: \"Circle what comes next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what comes next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-post-5.png",
        "source_lesson": {
@@ -1768,6 +1838,8 @@
        "help": "Say: \"Color to copy the pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color to copy the pattern.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-post-6.png",
        "source_lesson": {

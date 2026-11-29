@@ -188,6 +188,8 @@
        "help": "Say: \"The arrow turns. What turn is it?\" Point to the picture. Read the choices: \"a) quarter turn\", \"b) half turn\", \"c) full turn\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The arrow turns. What turn is it?\" Point to the picture. Read the choices: \"a) quarter turn\", \"b) half turn\", \"c) full turn\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "a) quarter turn b) half turn c) full turn",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-1.png",
        "source_lesson": {
@@ -222,6 +224,8 @@
        "help": "Say: \"Move the triangle 2 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Move the triangle 2 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-2.png",
        "source_lesson": {
@@ -256,6 +260,8 @@
        "help": "Say: \"The car moves 3 squares. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The car moves 3 squares. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "forwards backwards",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-3.png",
        "source_lesson": {
@@ -290,6 +296,8 @@
        "help": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "above below",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-4.png",
        "source_lesson": {
@@ -324,6 +332,8 @@
        "help": "Say: \"Start at the front. Circle the 3rd one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start at the front. Circle the 3rd one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-5.png",
        "source_lesson": {
@@ -367,6 +377,8 @@
        "help": "Say: \"Complete the sentence. Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the sentence. Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "This is a quarter turn half turn .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-1.png",
        "source_lesson": {
@@ -401,6 +413,8 @@
        "help": "Say: \"Draw a square to the right of the star.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a square to the right of the star.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-2.png",
        "source_lesson": {
@@ -435,6 +449,8 @@
        "help": "Say: \"The bus moves 2 squares forwards. Draw a dot where it stops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The bus moves 2 squares forwards. Draw a dot where it stops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-3.png",
        "source_lesson": {
@@ -469,6 +485,8 @@
        "help": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-4.png",
        "source_lesson": {
@@ -503,6 +521,8 @@
        "help": "Say: \"Color the 5th star. Is it the last one? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the 5th star. Is it the last one? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-5.png",
        "source_lesson": {
@@ -717,6 +737,8 @@
        "help": "Say: \"Move the triangle 2 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Move the triangle 2 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-1.png",
        "source_lesson": {
@@ -751,6 +773,8 @@
        "help": "Say: \"Draw a square to the right of the star.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a square to the right of the star.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-2.png",
        "source_lesson": {
@@ -785,6 +809,8 @@
        "help": "Say: \"The car moves 3 squares. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The car moves 3 squares. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "forwards backwards",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-3.png",
        "source_lesson": {
@@ -819,6 +845,8 @@
        "help": "Say: \"The bus moves 2 squares forwards. Draw a dot where it stops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The bus moves 2 squares forwards. Draw a dot where it stops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-4.png",
        "source_lesson": {
@@ -853,6 +881,8 @@
        "help": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "above below",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-5.png",
        "source_lesson": {
@@ -887,6 +917,8 @@
        "help": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-6.png",
        "source_lesson": {
@@ -921,6 +953,8 @@
        "help": "Say: \"Start at the front. Circle the 3rd one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start at the front. Circle the 3rd one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-7.png",
        "source_lesson": {
@@ -955,6 +989,8 @@
        "help": "Say: \"Color the 5th star. Is it the last one? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color the 5th star. Is it the last one? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-8.png",
        "source_lesson": {
@@ -998,6 +1034,8 @@
        "help": "Say: \"Move the circle 4 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Move the circle 4 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-1.png",
        "source_lesson": {
@@ -1032,6 +1070,8 @@
        "help": "Say: \"Move the triangle 3 squares to the left. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Move the triangle 3 squares to the left. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-2.png",
        "source_lesson": {
@@ -1066,6 +1106,8 @@
        "help": "Say: \"The car moves to the dot. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The car moves to the dot. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "forwards backwards",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-3.png",
        "source_lesson": {
@@ -1100,6 +1142,8 @@
        "help": "Say: \"The car moves to the dot. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The car moves to the dot. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "forwards backwards",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-4.png",
        "source_lesson": {
@@ -1134,6 +1178,8 @@
        "help": "Say: \"The triangle is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The triangle is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "above below",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-5.png",
        "source_lesson": {
@@ -1168,6 +1214,8 @@
        "help": "Say: \"The apple is ___ the cup. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The apple is ___ the cup. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "above below",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-6.png",
        "source_lesson": {
@@ -1202,6 +1250,8 @@
        "help": "Say: \"Start at the front. Circle the 2nd apple.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start at the front. Circle the 2nd apple.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-7.png",
        "source_lesson": {
@@ -1236,6 +1286,8 @@
        "help": "Say: \"Circle the last cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the last cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-8.png",
        "source_lesson": {
@@ -1393,6 +1445,8 @@
        "help": "Say: \"Move the triangle 2 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Move the triangle 2 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-1.png",
        "source_lesson": {
@@ -1427,6 +1481,8 @@
        "help": "Say: \"Draw a square to the right of the star.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a square to the right of the star.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-2.png",
        "source_lesson": {
@@ -1461,6 +1517,8 @@
        "help": "Say: \"The car moves 3 squares. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The car moves 3 squares. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "forwards backwards",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-3.png",
        "source_lesson": {
@@ -1495,6 +1553,8 @@
        "help": "Say: \"The bus moves 2 squares forwards. Draw a dot where it stops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The bus moves 2 squares forwards. Draw a dot where it stops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-4.png",
        "source_lesson": {
@@ -1529,6 +1589,8 @@
        "help": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "above below",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-5.png",
        "source_lesson": {
@@ -1563,6 +1625,8 @@
        "help": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-6.png",
        "source_lesson": {
@@ -1606,6 +1670,8 @@
        "help": "Say: \"Move the circle 4 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Move the circle 4 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-1.png",
        "source_lesson": {
@@ -1640,6 +1706,8 @@
        "help": "Say: \"Move the triangle 3 squares to the left. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Move the triangle 3 squares to the left. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-2.png",
        "source_lesson": {
@@ -1674,6 +1742,8 @@
        "help": "Say: \"The car moves to the dot. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The car moves to the dot. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "forwards backwards",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-3.png",
        "source_lesson": {
@@ -1708,6 +1778,8 @@
        "help": "Say: \"The car moves to the dot. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The car moves to the dot. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "forwards backwards",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-4.png",
        "source_lesson": {
@@ -1742,6 +1814,8 @@
        "help": "Say: \"The triangle is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The triangle is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "above below",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-5.png",
        "source_lesson": {
@@ -1776,6 +1850,8 @@
        "help": "Say: \"The apple is ___ the cup. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The apple is ___ the cup. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "above below",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-6.png",
        "source_lesson": {

@@ -133,6 +133,8 @@
        "help": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-1.png",
        "source_lesson": {
@@ -168,6 +170,8 @@
        "help": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-2.png",
        "source_lesson": {
@@ -202,6 +206,8 @@
        "help": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Double 2 is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-3.png",
        "source_lesson": {
@@ -237,6 +243,8 @@
        "help": "Say: \"Draw the same on the empty ten frame. Complete.\" Point to the picture. Read the answer line: \"5 + 5 = blank Double 5 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw the same on the empty ten frame. Complete.\" Point to the picture. Read the answer line: \"5 + 5 = blank Double 5 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "5 + 5 = ___ Double 5 is ___ .",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-4.png",
        "source_lesson": {
@@ -275,12 +283,14 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "2 groups of 10",
+       "paper_answer": "20 altogether",
        "answer_full": "2 groups of 10. 20 altogether.",
        "points": 1,
        "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "There are ___ groups of 10. There are ___ altogether.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-1.png",
        "source_lesson": {
@@ -310,12 +320,14 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "2 frames",
+       "paper_answer": "20 in total",
        "answer_full": "2 frames. 20 in total.",
        "points": 1,
        "help": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "I have ___ full ten frames. I have ___ in total.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-2.png",
        "source_lesson": {
@@ -350,6 +362,8 @@
        "help": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Double 2 is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-3.png",
        "source_lesson": {
@@ -384,6 +398,8 @@
        "help": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 4 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 4 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Double 4 is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-4.png",
        "source_lesson": {
@@ -488,6 +504,8 @@
        "help": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-pre-1.png",
        "source_lesson": {
@@ -523,6 +541,8 @@
        "help": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-pre-2.png",
        "source_lesson": {
@@ -552,12 +572,14 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "2 groups of 10",
+       "paper_answer": "20 altogether",
        "answer_full": "2 groups of 10. 20 altogether.",
        "points": 1,
        "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "There are ___ groups of 10. There are ___ altogether.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-pre-3.png",
        "source_lesson": {
@@ -596,12 +618,14 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "2 frames",
+       "paper_answer": "20 in total",
        "answer_full": "2 frames. 20 in total.",
        "points": 1,
        "help": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "I have ___ full ten frames. I have ___ in total.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-post-1.png",
        "source_lesson": {
@@ -636,6 +660,8 @@
        "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-post-2.png",
        "source_lesson": {
@@ -670,6 +696,8 @@
        "help": "Say: \"Count back in 10s. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count back in 10s. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-post-3.png",
        "source_lesson": {
@@ -774,6 +802,8 @@
        "help": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-pre-1.png",
        "source_lesson": {
@@ -809,6 +839,8 @@
        "help": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-pre-2.png",
        "source_lesson": {
@@ -838,12 +870,14 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "2 groups of 10",
+       "paper_answer": "20 altogether",
        "answer_full": "2 groups of 10. 20 altogether.",
        "points": 1,
        "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "There are ___ groups of 10. There are ___ altogether.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-pre-3.png",
        "source_lesson": {
@@ -882,12 +916,14 @@
         "2; 20",
         "2, 20"
        ],
-       "paper_answer": "2 frames",
+       "paper_answer": "20 in total",
        "answer_full": "2 frames. 20 in total.",
        "points": 1,
        "help": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "I have ___ full ten frames. I have ___ in total.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-post-1.png",
        "source_lesson": {
@@ -922,6 +958,8 @@
        "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-post-2.png",
        "source_lesson": {
@@ -956,6 +994,8 @@
        "help": "Say: \"Count back in 10s. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count back in 10s. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-post-3.png",
        "source_lesson": {

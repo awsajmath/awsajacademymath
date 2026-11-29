@@ -215,6 +215,8 @@
        "help": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-pre-1.png",
        "source_lesson": {
@@ -251,6 +253,8 @@
        "help": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-pre-2.png",
        "source_lesson": {
@@ -285,6 +289,8 @@
        "help": "Say: \"Draw 2 sheep in each field. Count the fields you use.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 2 sheep in each field. Count the fields you use.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-pre-3.png",
        "source_lesson": {
@@ -319,6 +325,8 @@
        "help": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-pre-4.png",
        "source_lesson": {
@@ -353,6 +361,8 @@
        "help": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-pre-5.png",
        "source_lesson": {
@@ -387,6 +397,8 @@
        "help": "Say: \"Show double 4. Count it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show double 4. Count it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-pre-6.png",
        "source_lesson": {
@@ -430,6 +442,8 @@
        "help": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-post-1.png",
        "source_lesson": {
@@ -466,6 +480,8 @@
        "help": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-post-2.png",
        "source_lesson": {
@@ -500,6 +516,8 @@
        "help": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-post-3.png",
        "source_lesson": {
@@ -534,6 +552,8 @@
        "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-post-4.png",
        "source_lesson": {
@@ -568,6 +588,8 @@
        "help": "Say: \"Count each plate. Circle even or odd.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count each plate. Circle even or odd.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-post-5.png",
        "source_lesson": {
@@ -602,6 +624,8 @@
        "help": "Say: \"Draw the same spots on the other wing.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw the same spots on the other wing.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-post-6.png",
        "source_lesson": {
@@ -816,6 +840,8 @@
        "help": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-pre-1.png",
        "source_lesson": {
@@ -852,6 +878,8 @@
        "help": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-pre-2.png",
        "source_lesson": {
@@ -886,6 +914,8 @@
        "help": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-pre-3.png",
        "source_lesson": {
@@ -920,6 +950,8 @@
        "help": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-pre-4.png",
        "source_lesson": {
@@ -954,6 +986,8 @@
        "help": "Say: \"Draw 2 sheep in each field. Count the fields you use.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 2 sheep in each field. Count the fields you use.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-pre-5.png",
        "source_lesson": {
@@ -988,6 +1022,8 @@
        "help": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-pre-6.png",
        "source_lesson": {
@@ -1031,6 +1067,8 @@
        "help": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-post-1.png",
        "source_lesson": {
@@ -1067,6 +1105,8 @@
        "help": "Say: \"Circle the plates that are fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the plates that are fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-post-2.png",
        "source_lesson": {
@@ -1101,6 +1141,8 @@
        "help": "Say: \"Share 3 apples between 3 teddies. Circle how many each.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 3 apples between 3 teddies. Circle how many each.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-post-3.png",
        "source_lesson": {
@@ -1135,6 +1177,8 @@
        "help": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-post-4.png",
        "source_lesson": {
@@ -1169,6 +1213,8 @@
        "help": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-post-5.png",
        "source_lesson": {
@@ -1203,6 +1249,8 @@
        "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-post-6.png",
        "source_lesson": {
@@ -1351,6 +1399,8 @@
        "help": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-essential-pre-1.png",
        "source_lesson": {
@@ -1385,6 +1435,8 @@
        "help": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-essential-pre-2.png",
        "source_lesson": {
@@ -1419,6 +1471,8 @@
        "help": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-essential-pre-3.png",
        "source_lesson": {
@@ -1453,6 +1507,8 @@
        "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-essential-pre-4.png",
        "source_lesson": {
@@ -1496,6 +1552,8 @@
        "help": "Say: \"Share 3 apples between 3 teddies. Circle how many each.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 3 apples between 3 teddies. Circle how many each.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-essential-post-1.png",
        "source_lesson": {
@@ -1530,6 +1588,8 @@
        "help": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-essential-post-2.png",
        "source_lesson": {
@@ -1564,6 +1624,8 @@
        "help": "Say: \"1. Circle groups of 3. 2. Color the one left over.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Circle groups of 3. 2. Color the one left over.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-essential-post-3.png",
        "source_lesson": {
@@ -1598,6 +1660,8 @@
        "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-essential-post-4.png",
        "source_lesson": {

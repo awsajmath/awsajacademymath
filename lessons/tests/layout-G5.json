@@ -332,7 +332,7 @@
  "G5.MD.3 standard-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "G5.MD.3 priority-pre": {
@@ -342,9 +342,9 @@
   "findings": []
  },
  "G5.MD.3 priority-post": {
-  "pages": 2,
+  "pages": 1,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "G5.MD.3 essential-pre": {
@@ -354,9 +354,9 @@
   "findings": []
  },
  "G5.MD.3 essential-post": {
-  "pages": 2,
+  "pages": 1,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "G5.G.1 standard-pre": {

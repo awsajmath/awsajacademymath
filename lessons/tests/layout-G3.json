@@ -224,7 +224,7 @@
  "G3.MD.2 standard-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 3,
+  "warn": 2,
   "findings": []
  },
  "G3.MD.2 priority-pre": {
@@ -236,7 +236,7 @@
  "G3.MD.2 priority-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 3,
+  "warn": 2,
   "findings": []
  },
  "G3.MD.2 essential-pre": {
@@ -248,7 +248,7 @@
  "G3.MD.2 essential-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 3,
+  "warn": 2,
   "findings": []
  },
  "G3.MD.3 standard-pre": {

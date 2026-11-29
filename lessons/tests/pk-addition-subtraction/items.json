@@ -179,6 +179,8 @@
        "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-pre-1.png",
        "source_lesson": {
@@ -214,6 +216,8 @@
        "help": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-pre-2.png",
        "source_lesson": {
@@ -249,6 +253,8 @@
        "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-pre-3.png",
        "source_lesson": {
@@ -284,6 +290,8 @@
        "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-pre-4.png",
        "source_lesson": {
@@ -319,6 +327,8 @@
        "help": "Say: \"First 7 buns. Take away 3. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 7 buns. Take away 3. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-pre-5.png",
        "source_lesson": {
@@ -354,6 +364,8 @@
        "help": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-pre-6.png",
        "source_lesson": {
@@ -398,6 +410,8 @@
        "help": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-1.png",
        "source_lesson": {
@@ -433,6 +447,8 @@
        "help": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-2.png",
        "source_lesson": {
@@ -468,6 +484,8 @@
        "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-3.png",
        "source_lesson": {
@@ -503,6 +521,8 @@
        "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-4.png",
        "source_lesson": {
@@ -538,6 +558,8 @@
        "help": "Say: \"Draw an X on 1 apple. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw an X on 1 apple. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-5.png",
        "source_lesson": {
@@ -573,6 +595,8 @@
        "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-standard-post-6.png",
        "source_lesson": {
@@ -745,6 +769,8 @@
        "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-pre-1.png",
        "source_lesson": {
@@ -780,6 +806,8 @@
        "help": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-pre-2.png",
        "source_lesson": {
@@ -815,6 +843,8 @@
        "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-pre-3.png",
        "source_lesson": {
@@ -850,6 +880,8 @@
        "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-pre-4.png",
        "source_lesson": {
@@ -885,6 +917,8 @@
        "help": "Say: \"First 7 buns. Take away 3. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 7 buns. Take away 3. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-pre-5.png",
        "source_lesson": {
@@ -920,6 +954,8 @@
        "help": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-pre-6.png",
        "source_lesson": {
@@ -964,6 +1000,8 @@
        "help": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-1.png",
        "source_lesson": {
@@ -999,6 +1037,8 @@
        "help": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-2.png",
        "source_lesson": {
@@ -1034,6 +1074,8 @@
        "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-3.png",
        "source_lesson": {
@@ -1069,6 +1111,8 @@
        "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-4.png",
        "source_lesson": {
@@ -1104,6 +1148,8 @@
        "help": "Say: \"Draw an X on 1 apple. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw an X on 1 apple. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-5.png",
        "source_lesson": {
@@ -1139,6 +1185,8 @@
        "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-priority-post-6.png",
        "source_lesson": {
@@ -1301,6 +1349,8 @@
        "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-pre-1.png",
        "source_lesson": {
@@ -1336,6 +1386,8 @@
        "help": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-pre-2.png",
        "source_lesson": {
@@ -1371,6 +1423,8 @@
        "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-pre-3.png",
        "source_lesson": {
@@ -1406,6 +1460,8 @@
        "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-pre-4.png",
        "source_lesson": {
@@ -1441,6 +1497,8 @@
        "help": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-pre-5.png",
        "source_lesson": {
@@ -1476,6 +1534,8 @@
        "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-pre-6.png",
        "source_lesson": {
@@ -1520,6 +1580,8 @@
        "help": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-1.png",
        "source_lesson": {
@@ -1555,6 +1617,8 @@
        "help": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-2.png",
        "source_lesson": {
@@ -1590,6 +1654,8 @@
        "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-3.png",
        "source_lesson": {
@@ -1625,6 +1691,8 @@
        "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-4.png",
        "source_lesson": {
@@ -1660,6 +1728,8 @@
        "help": "Say: \"First 5 apples. Now 3. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 5 apples. Now 3. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-5.png",
        "source_lesson": {
@@ -1695,6 +1765,8 @@
        "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-addition-subtraction/img/PK_OA_1-essential-post-6.png",
        "source_lesson": {

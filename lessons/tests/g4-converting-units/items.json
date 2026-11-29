@@ -157,7 +157,7 @@
       "level": "WARN",
       "where": "G4.MD.3 Standard pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -205,7 +205,7 @@
       "level": "WARN",
       "where": "G4.MD.3 Standard post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G4_Measurement_word_problems as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -250,6 +250,8 @@
        "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-1.png",
        "source_lesson": {
@@ -285,8 +287,10 @@
        "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -320,6 +324,8 @@
        "help": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-3.png",
        "source_lesson": {
@@ -354,8 +360,10 @@
        "help": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "7 minutes = ___ seconds",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -388,6 +396,8 @@
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-5.png",
        "source_lesson": {
@@ -423,6 +433,8 @@
        "help": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2 inches is about ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-6.png",
        "source_lesson": {
@@ -442,30 +454,32 @@
        "ccss": [
         "4.MD.A.2"
        ],
-       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
-       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
+       "prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples.",
+       "form_prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples. ___ g",
        "form": "as on paper",
-       "kind": "time",
+       "kind": "number",
        "choices": [],
-       "answer": "6:55",
+       "answer": "600",
        "accept": [
-        "6:55"
+        "600"
        ],
-       "paper_answer": "6:55 a.m",
-       "answer_full": "6:55 a.m.",
+       "paper_answer": "600 g",
+       "answer_full": "600 g",
        "points": 1,
-       "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
         "week": "W31",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "bm"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -491,6 +505,8 @@
        "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-8.png",
        "source_lesson": {
@@ -534,6 +550,8 @@
        "help": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-1.png",
        "source_lesson": {
@@ -568,8 +586,10 @@
        "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -603,8 +623,10 @@
        "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "16.5 m = ___ cm",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -638,8 +660,10 @@
        "help": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "45 days = ___ weeks and ___ days",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -672,6 +696,8 @@
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-5.png",
        "source_lesson": {
@@ -707,6 +733,8 @@
        "help": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "20 cm is about ___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-6.png",
        "source_lesson": {
@@ -726,30 +754,32 @@
        "ccss": [
         "4.MD.A.2"
        ],
-       "prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks.",
-       "form_prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks. QR ___",
+       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "time",
        "choices": [],
-       "answer": "7",
+       "answer": "6:55",
        "accept": [
-        "7"
+        "6:55"
        ],
-       "paper_answer": "QR 7.50",
-       "answer_full": "QR 7.50",
+       "paper_answer": "6:55 a.m",
+       "answer_full": "6:55 a.m.",
        "points": 1,
-       "help": "Say: \"1 notebook costs QR 2.50. Find the cost of 3 notebooks.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 notebook costs QR 2.50. Find the cost of 3 notebooks.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": true,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": false,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
         "week": "W31",
-        "problem": "You Do 5",
-        "helper": "tag"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -775,6 +805,8 @@
        "help": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-8.png",
        "source_lesson": {
@@ -925,7 +957,7 @@
       "level": "WARN",
       "where": "G4.MD.3 Priority pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -973,7 +1005,7 @@
       "level": "WARN",
       "where": "G4.MD.3 Priority post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G4_Measurement_word_problems as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1018,6 +1050,8 @@
        "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-1.png",
        "source_lesson": {
@@ -1053,8 +1087,10 @@
        "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1088,6 +1124,8 @@
        "help": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-3.png",
        "source_lesson": {
@@ -1122,8 +1160,10 @@
        "help": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "7 minutes = ___ seconds",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1156,6 +1196,8 @@
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-5.png",
        "source_lesson": {
@@ -1191,6 +1233,8 @@
        "help": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "2 inches is about ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-6.png",
        "source_lesson": {
@@ -1210,30 +1254,32 @@
        "ccss": [
         "4.MD.A.2"
        ],
-       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
-       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
+       "prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples.",
+       "form_prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples. ___ g",
        "form": "as on paper",
-       "kind": "time",
+       "kind": "number",
        "choices": [],
-       "answer": "6:55",
+       "answer": "600",
        "accept": [
-        "6:55"
+        "600"
        ],
-       "paper_answer": "6:55 a.m",
-       "answer_full": "6:55 a.m.",
+       "paper_answer": "600 g",
+       "answer_full": "600 g",
        "points": 1,
-       "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
         "week": "W32",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "bm"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1259,6 +1305,8 @@
        "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-8.png",
        "source_lesson": {
@@ -1302,6 +1350,8 @@
        "help": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-1.png",
        "source_lesson": {
@@ -1336,8 +1386,10 @@
        "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1371,8 +1423,10 @@
        "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "16.5 m = ___ cm",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -1406,8 +1460,10 @@
        "help": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "45 days = ___ weeks and ___ days",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1440,6 +1496,8 @@
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-5.png",
        "source_lesson": {
@@ -1475,6 +1533,8 @@
        "help": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "20 cm is about ___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-6.png",
        "source_lesson": {
@@ -1494,30 +1554,32 @@
        "ccss": [
         "4.MD.A.2"
        ],
-       "prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks.",
-       "form_prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks. QR ___",
+       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "time",
        "choices": [],
-       "answer": "7",
+       "answer": "6:55",
        "accept": [
-        "7"
+        "6:55"
        ],
-       "paper_answer": "QR 7.50",
-       "answer_full": "QR 7.50",
+       "paper_answer": "6:55 a.m",
+       "answer_full": "6:55 a.m.",
        "points": 1,
-       "help": "Say: \"1 notebook costs QR 2.50. Find the cost of 3 notebooks.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 notebook costs QR 2.50. Find the cost of 3 notebooks.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": true,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": false,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
         "week": "W32",
-        "problem": "You Do 5",
-        "helper": "tag"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1543,6 +1605,8 @@
        "help": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-8.png",
        "source_lesson": {
@@ -1683,7 +1747,7 @@
       "level": "WARN",
       "where": "G4.MD.3 Essential pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1731,7 +1795,7 @@
       "level": "WARN",
       "where": "G4.MD.3 Essential post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G4_Measurement_word_problems as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1770,6 +1834,8 @@
        "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-1.png",
        "source_lesson": {
@@ -1805,8 +1871,10 @@
        "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1840,6 +1908,8 @@
        "help": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-3.png",
        "source_lesson": {
@@ -1874,8 +1944,10 @@
        "help": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "7 minutes = ___ seconds",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1908,6 +1980,8 @@
        "help": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-5.png",
        "source_lesson": {
@@ -1942,6 +2016,8 @@
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-6.png",
        "source_lesson": {
@@ -1961,30 +2037,32 @@
        "ccss": [
         "4.MD.A.2"
        ],
-       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
-       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
+       "prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples.",
+       "form_prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples. ___ g",
        "form": "as on paper",
-       "kind": "time",
+       "kind": "number",
        "choices": [],
-       "answer": "6:55",
+       "answer": "600",
        "accept": [
-        "6:55"
+        "600"
        ],
-       "paper_answer": "6:55 a.m",
-       "answer_full": "6:55 a.m.",
+       "paper_answer": "600 g",
+       "answer_full": "600 g",
        "points": 1,
-       "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
         "week": "W32",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "bm"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2010,6 +2088,8 @@
        "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-8.png",
        "source_lesson": {
@@ -2053,6 +2133,8 @@
        "help": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-1.png",
        "source_lesson": {
@@ -2087,8 +2169,10 @@
        "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -2122,8 +2206,10 @@
        "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "16.5 m = ___ cm",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -2157,8 +2243,10 @@
        "help": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "45 days = ___ weeks and ___ days",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -2191,6 +2279,8 @@
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-5.png",
        "source_lesson": {
@@ -2225,6 +2315,8 @@
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-6.png",
        "source_lesson": {
@@ -2244,30 +2336,32 @@
        "ccss": [
         "4.MD.A.2"
        ],
-       "prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks.",
-       "form_prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks. QR ___",
+       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "time",
        "choices": [],
-       "answer": "7",
+       "answer": "6:55",
        "accept": [
-        "7"
+        "6:55"
        ],
-       "paper_answer": "QR 7.50",
-       "answer_full": "QR 7.50",
+       "paper_answer": "6:55 a.m",
+       "answer_full": "6:55 a.m.",
        "points": 1,
-       "help": "Say: \"1 notebook costs QR 2.50. Find the cost of 3 notebooks.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 notebook costs QR 2.50. Find the cost of 3 notebooks.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": true,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": false,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
         "week": "W32",
-        "problem": "You Do 5",
-        "helper": "tag"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2293,6 +2387,8 @@
        "help": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-8.png",
        "source_lesson": {

@@ -194,6 +194,8 @@
        "help": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-1.png",
        "source_lesson": {
@@ -228,6 +230,8 @@
        "help": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-2.png",
        "source_lesson": {
@@ -263,6 +267,8 @@
        "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-3.png",
        "source_lesson": {
@@ -297,6 +303,8 @@
        "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-4.png",
        "source_lesson": {
@@ -331,6 +339,8 @@
        "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-5.png",
        "source_lesson": {
@@ -365,6 +375,8 @@
        "help": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-6.png",
        "source_lesson": {
@@ -409,6 +421,8 @@
        "help": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-1.png",
        "source_lesson": {
@@ -443,6 +457,8 @@
        "help": "Say: \"Circle the plates with 2 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the plates with 2 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-2.png",
        "source_lesson": {
@@ -478,6 +494,8 @@
        "help": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-3.png",
        "source_lesson": {
@@ -512,6 +530,8 @@
        "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-4.png",
        "source_lesson": {
@@ -546,6 +566,8 @@
        "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-5.png",
        "source_lesson": {
@@ -580,6 +602,8 @@
        "help": "Say: \"Draw 3 sheep in the 2 fields.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 3 sheep in the 2 fields.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-6.png",
        "source_lesson": {
@@ -767,6 +791,8 @@
        "help": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-1.png",
        "source_lesson": {
@@ -801,6 +827,8 @@
        "help": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-2.png",
        "source_lesson": {
@@ -836,6 +864,8 @@
        "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-3.png",
        "source_lesson": {
@@ -870,6 +900,8 @@
        "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-4.png",
        "source_lesson": {
@@ -904,6 +936,8 @@
        "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-5.png",
        "source_lesson": {
@@ -938,6 +972,8 @@
        "help": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-6.png",
        "source_lesson": {
@@ -982,6 +1018,8 @@
        "help": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-1.png",
        "source_lesson": {
@@ -1016,6 +1054,8 @@
        "help": "Say: \"Circle the plates with 2 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the plates with 2 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-2.png",
        "source_lesson": {
@@ -1051,6 +1091,8 @@
        "help": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-3.png",
        "source_lesson": {
@@ -1085,6 +1127,8 @@
        "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-4.png",
        "source_lesson": {
@@ -1119,6 +1163,8 @@
        "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-5.png",
        "source_lesson": {
@@ -1153,6 +1199,8 @@
        "help": "Say: \"Draw 3 sheep in the 2 fields.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 3 sheep in the 2 fields.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-6.png",
        "source_lesson": {
@@ -1340,6 +1388,8 @@
        "help": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-1.png",
        "source_lesson": {
@@ -1374,6 +1424,8 @@
        "help": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-2.png",
        "source_lesson": {
@@ -1409,6 +1461,8 @@
        "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-3.png",
        "source_lesson": {
@@ -1443,6 +1497,8 @@
        "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-4.png",
        "source_lesson": {
@@ -1477,6 +1533,8 @@
        "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-5.png",
        "source_lesson": {
@@ -1511,6 +1569,8 @@
        "help": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-6.png",
        "source_lesson": {
@@ -1555,6 +1615,8 @@
        "help": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-1.png",
        "source_lesson": {
@@ -1589,6 +1651,8 @@
        "help": "Say: \"Circle the plates with 2 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the plates with 2 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-2.png",
        "source_lesson": {
@@ -1624,6 +1688,8 @@
        "help": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-3.png",
        "source_lesson": {
@@ -1658,6 +1724,8 @@
        "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-4.png",
        "source_lesson": {
@@ -1692,6 +1760,8 @@
        "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-5.png",
        "source_lesson": {
@@ -1726,6 +1796,8 @@
        "help": "Say: \"Draw 3 sheep in the 2 fields.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 3 sheep in the 2 fields.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-6.png",
        "source_lesson": {

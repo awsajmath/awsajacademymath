@@ -197,6 +197,8 @@
        "help": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-pre-1.png",
        "source_lesson": {
@@ -233,6 +235,8 @@
        "help": "Say: \"Say what comes after 10. Count on: 11, 12, ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Say what comes after 10. Count on: 11, 12, ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-pre-2.png",
        "source_lesson": {
@@ -268,6 +272,8 @@
        "help": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-pre-3.png",
        "source_lesson": {
@@ -305,6 +311,8 @@
        "help": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-pre-4.png",
        "source_lesson": {
@@ -340,6 +348,8 @@
        "help": "Say: \"Start at 18. Count on. Say what comes after 24.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start at 18. Count on. Say what comes after 24.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-pre-5.png",
        "source_lesson": {
@@ -375,6 +385,8 @@
        "help": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-pre-6.png",
        "source_lesson": {
@@ -419,6 +431,8 @@
        "help": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-post-1.png",
        "source_lesson": {
@@ -454,6 +468,8 @@
        "help": "Say: \"Circle the number that comes after 11.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the number that comes after 11.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-post-2.png",
        "source_lesson": {
@@ -489,6 +505,8 @@
        "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-post-3.png",
        "source_lesson": {
@@ -524,6 +542,8 @@
        "help": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-post-4.png",
        "source_lesson": {
@@ -558,6 +578,8 @@
        "help": "Say: \"Count the fish. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the fish. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-post-5.png",
        "source_lesson": {
@@ -593,6 +615,8 @@
        "help": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-post-6.png",
        "source_lesson": {
@@ -783,6 +807,8 @@
        "help": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-pre-1.png",
        "source_lesson": {
@@ -819,6 +845,8 @@
        "help": "Say: \"Say what comes after 10. Count on: 11, 12, ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Say what comes after 10. Count on: 11, 12, ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-pre-2.png",
        "source_lesson": {
@@ -854,6 +882,8 @@
        "help": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-pre-3.png",
        "source_lesson": {
@@ -891,6 +921,8 @@
        "help": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-pre-4.png",
        "source_lesson": {
@@ -926,6 +958,8 @@
        "help": "Say: \"Start at 18. Count on. Say what comes after 24.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start at 18. Count on. Say what comes after 24.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-pre-5.png",
        "source_lesson": {
@@ -961,6 +995,8 @@
        "help": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-pre-6.png",
        "source_lesson": {
@@ -1005,6 +1041,8 @@
        "help": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-post-1.png",
        "source_lesson": {
@@ -1040,6 +1078,8 @@
        "help": "Say: \"Circle the number that comes after 11.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the number that comes after 11.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-post-2.png",
        "source_lesson": {
@@ -1075,6 +1115,8 @@
        "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-post-3.png",
        "source_lesson": {
@@ -1110,6 +1152,8 @@
        "help": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-post-4.png",
        "source_lesson": {
@@ -1144,6 +1188,8 @@
        "help": "Say: \"Count the fish. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the fish. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-post-5.png",
        "source_lesson": {
@@ -1179,6 +1225,8 @@
        "help": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-post-6.png",
        "source_lesson": {
@@ -1369,6 +1417,8 @@
        "help": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-pre-1.png",
        "source_lesson": {
@@ -1405,6 +1455,8 @@
        "help": "Say: \"Say what comes after 10. Count on: 11, 12, ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Say what comes after 10. Count on: 11, 12, ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-pre-2.png",
        "source_lesson": {
@@ -1440,6 +1492,8 @@
        "help": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-pre-3.png",
        "source_lesson": {
@@ -1477,6 +1531,8 @@
        "help": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-pre-4.png",
        "source_lesson": {
@@ -1512,6 +1568,8 @@
        "help": "Say: \"Start at 18. Count on. Say what comes after 24.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Start at 18. Count on. Say what comes after 24.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-pre-5.png",
        "source_lesson": {
@@ -1547,6 +1605,8 @@
        "help": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-pre-6.png",
        "source_lesson": {
@@ -1591,6 +1651,8 @@
        "help": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-post-1.png",
        "source_lesson": {
@@ -1626,6 +1688,8 @@
        "help": "Say: \"Circle the number that comes after 11.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the number that comes after 11.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-post-2.png",
        "source_lesson": {
@@ -1661,6 +1725,8 @@
        "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-post-3.png",
        "source_lesson": {
@@ -1696,6 +1762,8 @@
        "help": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-post-4.png",
        "source_lesson": {
@@ -1730,6 +1798,8 @@
        "help": "Say: \"Count the fish. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the fish. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-post-5.png",
        "source_lesson": {
@@ -1765,6 +1835,8 @@
        "help": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-post-6.png",
        "source_lesson": {

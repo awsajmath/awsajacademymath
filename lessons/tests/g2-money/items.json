@@ -90,7 +90,7 @@
       "level": "WARN",
       "where": "G2.MD.3 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Pounds_and_pence as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Pounds_and_pence as the lesson has it"
      },
      {
       "level": "WARN",
@@ -120,13 +120,13 @@
       "level": "WARN",
       "where": "G2.MD.3 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Pounds_and_pence as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.MD.3 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_Pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Pounds_and_pence as the lesson has it"
      },
      {
       "level": "WARN",
@@ -190,6 +190,8 @@
        "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals and blank dirhams\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals and blank dirhams\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ riyals and ___ dirhams",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-1.png",
        "source_lesson": {
@@ -209,21 +211,24 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Count the money.",
-       "form_prompt": "Count the money. ___ dirhams",
+       "prompt": "True or false? You can make 1 riyal with coins.",
+       "form_prompt": "True or false? You can make 1 riyal with coins.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "27",
+       "answer": "True",
        "accept": [
-        "27"
+        "True",
+        "true"
        ],
-       "paper_answer": "27 dirhams",
-       "answer_full": "27 dirhams",
+       "paper_answer": "True",
+       "answer_full": "True. 25 + 25 + 25 + 25 = 100 dirhams = 1 riyal.",
        "points": 1,
-       "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank dirhams\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank dirhams\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? You can make 1 riyal with coins.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? You can make 1 riyal with coins.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-2.png",
        "source_lesson": {
@@ -231,7 +236,7 @@
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
         "week": "W19",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 2",
         "helper": "C"
        },
        "how": "as in the lesson, no number to change",
@@ -259,6 +264,8 @@
        "help": "Say: \"How much money? Write it 2 ways.\" Point to the picture. Read the answer line: \"blank dh QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much money? Write it 2 ways.\" Point to the picture. Read the answer line: \"blank dh QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ dh QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-3.png",
        "source_lesson": {
@@ -293,8 +300,10 @@
        "help": "Say: \"Convert to dirhams.\" Read the answer line: \"QR 3 and 52 dh = blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert to dirhams.\" Read the answer line: \"QR 3 and 52 dh = blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 3 and 52 dh = ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -328,6 +337,8 @@
        "help": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-5.png",
        "source_lesson": {
@@ -369,6 +380,8 @@
        "help": "Say: \"How much money?\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-6.png",
        "source_lesson": {
@@ -404,8 +417,10 @@
        "help": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 70 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 70 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 5 and 70 dh − QR 3 and 30 dh = QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -446,8 +461,10 @@
        "help": "Say: \"Subtract the money.\" Read the answer line: \"QR 6 and 75 dh − QR 2 and 40 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract the money.\" Read the answer line: \"QR 6 and 75 dh − QR 2 and 40 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 6 and 75 dh − QR 2 and 40 dh = QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-pre-8.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -474,6 +491,42 @@
        "ccss": [
         "2.MD.C.8"
        ],
+       "prompt": "Count the money.",
+       "form_prompt": "Count the money. ___ dirhams",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "27",
+       "accept": [
+        "27"
+       ],
+       "paper_answer": "27 dirhams",
+       "answer_full": "27 dirhams",
+       "points": 1,
+       "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank dirhams\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank dirhams\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ dirhams",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-1.png",
+       "source_lesson": {
+        "id": "G2_Pounds_and_pence",
+        "title": "Riyals and dirhams",
+        "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "C"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_3-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.C.8"
+       ],
        "prompt": "Circle the money with the greater value.",
        "form_prompt": "Circle the money with the greater value.",
        "form": "as on paper",
@@ -493,8 +546,10 @@
        "help": "Say: \"Circle the money with the greater value.\" Point to the picture. Read the choices: \"50 dh\", \"QR 1\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the money with the greater value.\" Point to the picture. Read the choices: \"50 dh\", \"QR 1\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "50 dh QR 1",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-1.png",
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -504,40 +559,6 @@
         "helper": "M"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_MD_3-standard-post-2",
-       "n": 2,
-       "ccss": [
-        "2.MD.C.8"
-       ],
-       "prompt": "Circle the coins that make 60 dirhams.",
-       "form_prompt": "Circle the coins that make 60 dirhams. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "50 dh and 10 dh",
-       "answer_full": "50 dh and 10 dh",
-       "points": 1,
-       "help": "Say: \"Circle the coins that make 60 dirhams.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the coins that make 60 dirhams.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-2.png",
-       "source_lesson": {
-        "id": "G2_Pounds_and_pence",
-        "title": "Riyals and dirhams",
-        "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W19",
-        "problem": "You Do 5",
-        "helper": "C"
-       },
-       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
@@ -562,8 +583,10 @@
        "help": "Say: \"Convert to riyals and dirhams.\" Read the answer line: \"718 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert to riyals and dirhams.\" Read the answer line: \"718 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "718 dh = QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -597,8 +620,10 @@
        "help": "Say: \"How much money? Write it 2 ways.\" Read the answer line: \"QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR blank and blank dh That is blank dh.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much money? Write it 2 ways.\" Read the answer line: \"QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR blank and blank dh That is blank dh.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR ___ and ___ dh That is ___ dh.",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -632,6 +657,8 @@
        "help": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-5.png",
        "source_lesson": {
@@ -673,6 +700,8 @@
        "help": "Say: \"Find the total cost.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the total cost.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-6.png",
        "source_lesson": {
@@ -708,8 +737,10 @@
        "help": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 80 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 80 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 5 and 80 dh − QR 3 and 30 dh = QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-7.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -748,6 +779,8 @@
        "help": "Say: \"Complete the bar model. Write the missing part.\" Point to the picture. Read the answer line: \"blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the bar model. Write the missing part.\" Point to the picture. Read the answer line: \"blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-8.png",
        "source_lesson": {
@@ -831,7 +864,7 @@
       "level": "WARN",
       "where": "G2.MD.3 Priority pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Pounds_and_pence as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Pounds_and_pence as the lesson has it"
      },
      {
       "level": "WARN",
@@ -861,13 +894,13 @@
       "level": "WARN",
       "where": "G2.MD.3 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Pounds_and_pence as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.MD.3 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_Pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Pounds_and_pence as the lesson has it"
      },
      {
       "level": "WARN",
@@ -931,6 +964,8 @@
        "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals and blank dirhams\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals and blank dirhams\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ riyals and ___ dirhams",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-1.png",
        "source_lesson": {
@@ -950,21 +985,24 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Count the money.",
-       "form_prompt": "Count the money. ___ dirhams",
+       "prompt": "True or false? You can make 1 riyal with coins.",
+       "form_prompt": "True or false? You can make 1 riyal with coins.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "27",
+       "answer": "True",
        "accept": [
-        "27"
+        "True",
+        "true"
        ],
-       "paper_answer": "27 dirhams",
-       "answer_full": "27 dirhams",
+       "paper_answer": "True",
+       "answer_full": "True. 25 + 25 + 25 + 25 = 100 dirhams = 1 riyal.",
        "points": 1,
-       "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank dirhams\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank dirhams\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? You can make 1 riyal with coins.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? You can make 1 riyal with coins.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-2.png",
        "source_lesson": {
@@ -972,7 +1010,7 @@
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
         "week": "W20",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 2",
         "helper": "C"
        },
        "how": "as in the lesson, no number to change",
@@ -1000,6 +1038,8 @@
        "help": "Say: \"How much money? Write it 2 ways.\" Point to the picture. Read the answer line: \"blank dh QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much money? Write it 2 ways.\" Point to the picture. Read the answer line: \"blank dh QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ dh QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-3.png",
        "source_lesson": {
@@ -1034,8 +1074,10 @@
        "help": "Say: \"Convert to dirhams.\" Read the answer line: \"QR 3 and 52 dh = blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert to dirhams.\" Read the answer line: \"QR 3 and 52 dh = blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 3 and 52 dh = ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -1069,6 +1111,8 @@
        "help": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-5.png",
        "source_lesson": {
@@ -1110,6 +1154,8 @@
        "help": "Say: \"How much money?\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-6.png",
        "source_lesson": {
@@ -1145,8 +1191,10 @@
        "help": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 70 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 70 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 5 and 70 dh − QR 3 and 30 dh = QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-7.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -1187,8 +1235,10 @@
        "help": "Say: \"Subtract the money.\" Read the answer line: \"QR 6 and 75 dh − QR 2 and 40 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract the money.\" Read the answer line: \"QR 6 and 75 dh − QR 2 and 40 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 6 and 75 dh − QR 2 and 40 dh = QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-pre-8.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -1215,6 +1265,42 @@
        "ccss": [
         "2.MD.C.8"
        ],
+       "prompt": "Count the money.",
+       "form_prompt": "Count the money. ___ dirhams",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "27",
+       "accept": [
+        "27"
+       ],
+       "paper_answer": "27 dirhams",
+       "answer_full": "27 dirhams",
+       "points": 1,
+       "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank dirhams\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank dirhams\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ dirhams",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-1.png",
+       "source_lesson": {
+        "id": "G2_Pounds_and_pence",
+        "title": "Riyals and dirhams",
+        "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "C"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_3-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.C.8"
+       ],
        "prompt": "Circle the money with the greater value.",
        "form_prompt": "Circle the money with the greater value.",
        "form": "as on paper",
@@ -1234,8 +1320,10 @@
        "help": "Say: \"Circle the money with the greater value.\" Point to the picture. Read the choices: \"50 dh\", \"QR 1\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the money with the greater value.\" Point to the picture. Read the choices: \"50 dh\", \"QR 1\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "50 dh QR 1",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-1.png",
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -1245,40 +1333,6 @@
         "helper": "M"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_MD_3-priority-post-2",
-       "n": 2,
-       "ccss": [
-        "2.MD.C.8"
-       ],
-       "prompt": "Circle the coins that make 60 dirhams.",
-       "form_prompt": "Circle the coins that make 60 dirhams. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "50 dh and 10 dh",
-       "answer_full": "50 dh and 10 dh",
-       "points": 1,
-       "help": "Say: \"Circle the coins that make 60 dirhams.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the coins that make 60 dirhams.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-2.png",
-       "source_lesson": {
-        "id": "G2_Pounds_and_pence",
-        "title": "Riyals and dirhams",
-        "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W20",
-        "problem": "You Do 5",
-        "helper": "C"
-       },
-       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
@@ -1303,8 +1357,10 @@
        "help": "Say: \"Convert to riyals and dirhams.\" Read the answer line: \"718 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert to riyals and dirhams.\" Read the answer line: \"718 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "718 dh = QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -1338,8 +1394,10 @@
        "help": "Say: \"How much money? Write it 2 ways.\" Read the answer line: \"QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR blank and blank dh That is blank dh.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much money? Write it 2 ways.\" Read the answer line: \"QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR blank and blank dh That is blank dh.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR ___ and ___ dh That is ___ dh.",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -1373,6 +1431,8 @@
        "help": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-5.png",
        "source_lesson": {
@@ -1414,6 +1474,8 @@
        "help": "Say: \"Find the total cost.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the total cost.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-6.png",
        "source_lesson": {
@@ -1449,8 +1511,10 @@
        "help": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 80 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 80 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 5 and 80 dh − QR 3 and 30 dh = QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-7.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -1489,6 +1553,8 @@
        "help": "Say: \"Complete the bar model. Write the missing part.\" Point to the picture. Read the answer line: \"blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the bar model. Write the missing part.\" Point to the picture. Read the answer line: \"blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-8.png",
        "source_lesson": {
@@ -1572,7 +1638,7 @@
       "level": "WARN",
       "where": "G2.MD.3 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Pounds_and_pence as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Pounds_and_pence as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1602,13 +1668,13 @@
       "level": "WARN",
       "where": "G2.MD.3 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Pounds_and_pence as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.MD.3 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_Pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Pounds_and_pence as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1672,6 +1738,8 @@
        "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals and blank dirhams\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals and blank dirhams\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ riyals and ___ dirhams",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-1.png",
        "source_lesson": {
@@ -1691,21 +1759,24 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Count the money.",
-       "form_prompt": "Count the money. ___ dirhams",
+       "prompt": "True or false? You can make 1 riyal with coins.",
+       "form_prompt": "True or false? You can make 1 riyal with coins.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "27",
+       "answer": "True",
        "accept": [
-        "27"
+        "True",
+        "true"
        ],
-       "paper_answer": "27 dirhams",
-       "answer_full": "27 dirhams",
+       "paper_answer": "True",
+       "answer_full": "True. 25 + 25 + 25 + 25 = 100 dirhams = 1 riyal.",
        "points": 1,
-       "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank dirhams\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank dirhams\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? You can make 1 riyal with coins.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? You can make 1 riyal with coins.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-2.png",
        "source_lesson": {
@@ -1713,7 +1784,7 @@
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
         "week": "W20",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 2",
         "helper": "C"
        },
        "how": "as in the lesson, no number to change",
@@ -1741,6 +1812,8 @@
        "help": "Say: \"How much money? Write it 2 ways.\" Point to the picture. Read the answer line: \"blank dh QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much money? Write it 2 ways.\" Point to the picture. Read the answer line: \"blank dh QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ dh QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-3.png",
        "source_lesson": {
@@ -1775,8 +1848,10 @@
        "help": "Say: \"Convert to dirhams.\" Read the answer line: \"QR 3 and 52 dh = blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert to dirhams.\" Read the answer line: \"QR 3 and 52 dh = blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 3 and 52 dh = ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -1810,6 +1885,8 @@
        "help": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-5.png",
        "source_lesson": {
@@ -1851,6 +1928,8 @@
        "help": "Say: \"How much money?\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-6.png",
        "source_lesson": {
@@ -1886,8 +1965,10 @@
        "help": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 70 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 70 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 5 and 70 dh − QR 3 and 30 dh = QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-7.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -1928,8 +2009,10 @@
        "help": "Say: \"Subtract the money.\" Read the answer line: \"QR 6 and 75 dh − QR 2 and 40 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract the money.\" Read the answer line: \"QR 6 and 75 dh − QR 2 and 40 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 6 and 75 dh − QR 2 and 40 dh = QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-pre-8.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -1956,6 +2039,42 @@
        "ccss": [
         "2.MD.C.8"
        ],
+       "prompt": "Count the money.",
+       "form_prompt": "Count the money. ___ dirhams",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "27",
+       "accept": [
+        "27"
+       ],
+       "paper_answer": "27 dirhams",
+       "answer_full": "27 dirhams",
+       "points": 1,
+       "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank dirhams\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank dirhams\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ dirhams",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-1.png",
+       "source_lesson": {
+        "id": "G2_Pounds_and_pence",
+        "title": "Riyals and dirhams",
+        "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "C"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_3-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.C.8"
+       ],
        "prompt": "Circle the money with the greater value.",
        "form_prompt": "Circle the money with the greater value.",
        "form": "as on paper",
@@ -1975,8 +2094,10 @@
        "help": "Say: \"Circle the money with the greater value.\" Point to the picture. Read the choices: \"50 dh\", \"QR 1\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the money with the greater value.\" Point to the picture. Read the choices: \"50 dh\", \"QR 1\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "50 dh QR 1",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-1.png",
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -1986,40 +2107,6 @@
         "helper": "M"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_MD_3-essential-post-2",
-       "n": 2,
-       "ccss": [
-        "2.MD.C.8"
-       ],
-       "prompt": "Circle the coins that make 60 dirhams.",
-       "form_prompt": "Circle the coins that make 60 dirhams. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "50 dh and 10 dh",
-       "answer_full": "50 dh and 10 dh",
-       "points": 1,
-       "help": "Say: \"Circle the coins that make 60 dirhams.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the coins that make 60 dirhams.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-2.png",
-       "source_lesson": {
-        "id": "G2_Pounds_and_pence",
-        "title": "Riyals and dirhams",
-        "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
-        "week": "W20",
-        "problem": "You Do 5",
-        "helper": "C"
-       },
-       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
@@ -2044,8 +2131,10 @@
        "help": "Say: \"Convert to riyals and dirhams.\" Read the answer line: \"718 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert to riyals and dirhams.\" Read the answer line: \"718 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "718 dh = QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -2079,8 +2168,10 @@
        "help": "Say: \"How much money? Write it 2 ways.\" Read the answer line: \"QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR blank and blank dh That is blank dh.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How much money? Write it 2 ways.\" Read the answer line: \"QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR blank and blank dh That is blank dh.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR ___ and ___ dh That is ___ dh.",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
@@ -2114,6 +2205,8 @@
        "help": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-5.png",
        "source_lesson": {
@@ -2155,6 +2248,8 @@
        "help": "Say: \"Find the total cost.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the total cost.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-6.png",
        "source_lesson": {
@@ -2190,8 +2285,10 @@
        "help": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 80 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 80 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "QR 5 and 80 dh − QR 3 and 30 dh = QR ___ and ___ dh",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-7.png",
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
@@ -2230,6 +2327,8 @@
        "help": "Say: \"Complete the bar model. Write the missing part.\" Point to the picture. Read the answer line: \"blank dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the bar model. Write the missing part.\" Point to the picture. Read the answer line: \"blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ dh",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-8.png",
        "source_lesson": {

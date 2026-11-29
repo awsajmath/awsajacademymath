@@ -173,6 +173,8 @@
        "help": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ more children",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-1.png",
        "source_lesson": {
@@ -213,6 +215,8 @@
        "help": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Amir Dana Rami Omar",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-2.png",
        "source_lesson": {
@@ -248,6 +252,8 @@
        "help": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ hours ___ minutes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-3.png",
        "source_lesson": {
@@ -282,6 +288,8 @@
        "help": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-4.png",
        "source_lesson": {
@@ -316,6 +324,8 @@
        "help": "Say: \"How many boys go by bus?\" Point to the picture. Read the answer line: \"blank boys\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many boys go by bus?\" Point to the picture. Read the answer line: \"blank boys\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ boys",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-5.png",
        "source_lesson": {
@@ -345,12 +355,14 @@
         "13; 20",
         "13, 20"
        ],
-       "paper_answer": "13; 20",
+       "paper_answer": "20",
        "answer_full": "13; 20",
        "points": 1,
        "help": "Say: \"Find a and b.\" Point to the picture. Read the answer line: \"a = blank b = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find a and b.\" Point to the picture. Read the answer line: \"a = blank b = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a = ___ b = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-6.png",
        "source_lesson": {
@@ -385,6 +397,8 @@
        "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "90 − 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-7.png",
        "source_lesson": {
@@ -422,6 +436,8 @@
        "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "170 − 90 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-8.png",
        "source_lesson": {
@@ -468,6 +484,8 @@
        "help": "Say: \"Find the books on Tuesday.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the books on Tuesday.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-1.png",
        "source_lesson": {
@@ -510,6 +528,8 @@
        "help": "Say: \"Circle the day with the most books.\" Point to the picture. Read the choices: \"a) Sunday\", \"b) Monday\", \"c) Wednesday\", \"d) Thursday\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the day with the most books.\" Point to the picture. Read the choices: \"a) Sunday\", \"b) Monday\", \"c) Wednesday\", \"d) Thursday\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) Sunday b) Monday c) Wednesday d) Thursday",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-2.png",
        "source_lesson": {
@@ -551,6 +571,8 @@
        "help": "Say: \"The 06:40 bus leaves Palm Street. Circle the time it is at the Market.\" Point to the picture. Read the choices: \"a) 06:52\", \"b) 07:05\", \"c) 07:15\", \"d) 07:25\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The 06:40 bus leaves Palm Street. Circle the time it is at the Market.\" Point to the picture. Read the choices: \"a) 06:52\", \"b) 07:05\", \"c) 07:15\", \"d) 07:25\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) 06:52 b) 07:05 c) 07:15 d) 07:25",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-3.png",
        "source_lesson": {
@@ -585,6 +607,8 @@
        "help": "Say: \"Find how long the 07:20 bus takes from Palm Street to School.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how long the 07:20 bus takes from Palm Street to School.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-4.png",
        "source_lesson": {
@@ -619,6 +643,8 @@
        "help": "Say: \"How many children in Grade 4 like bananas?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many children in Grade 4 like bananas?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-5.png",
        "source_lesson": {
@@ -653,6 +679,8 @@
        "help": "Say: \"How many children like apples altogether?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many children like apples altogether?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-6.png",
        "source_lesson": {
@@ -687,6 +715,8 @@
        "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "90 − 20 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-7.png",
        "source_lesson": {
@@ -724,6 +754,8 @@
        "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "160 − 90 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-8.png",
        "source_lesson": {
@@ -828,6 +860,8 @@
        "help": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ hours ___ minutes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-1.png",
        "source_lesson": {
@@ -862,6 +896,8 @@
        "help": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-2.png",
        "source_lesson": {
@@ -896,6 +932,8 @@
        "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "90 − 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-3.png",
        "source_lesson": {
@@ -933,6 +971,8 @@
        "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "170 − 90 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-4.png",
        "source_lesson": {
@@ -986,6 +1026,8 @@
        "help": "Say: \"The 06:40 bus leaves Palm Street. Circle the time it is at the Market.\" Point to the picture. Read the choices: \"a) 06:52\", \"b) 07:05\", \"c) 07:15\", \"d) 07:25\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The 06:40 bus leaves Palm Street. Circle the time it is at the Market.\" Point to the picture. Read the choices: \"a) 06:52\", \"b) 07:05\", \"c) 07:15\", \"d) 07:25\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) 06:52 b) 07:05 c) 07:15 d) 07:25",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-1.png",
        "source_lesson": {
@@ -1020,6 +1062,8 @@
        "help": "Say: \"Find how long the 07:20 bus takes from Palm Street to School.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how long the 07:20 bus takes from Palm Street to School.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-2.png",
        "source_lesson": {
@@ -1054,6 +1098,8 @@
        "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "90 − 20 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-3.png",
        "source_lesson": {
@@ -1091,6 +1137,8 @@
        "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "160 − 90 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-4.png",
        "source_lesson": {
@@ -1195,6 +1243,8 @@
        "help": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ hours ___ minutes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-1.png",
        "source_lesson": {
@@ -1229,6 +1279,8 @@
        "help": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-2.png",
        "source_lesson": {
@@ -1263,6 +1315,8 @@
        "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "90 − 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-3.png",
        "source_lesson": {
@@ -1300,6 +1354,8 @@
        "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "170 − 90 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-4.png",
        "source_lesson": {
@@ -1353,6 +1409,8 @@
        "help": "Say: \"The 06:40 bus leaves Palm Street. Circle the time it is at the Market.\" Point to the picture. Read the choices: \"a) 06:52\", \"b) 07:05\", \"c) 07:15\", \"d) 07:25\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The 06:40 bus leaves Palm Street. Circle the time it is at the Market.\" Point to the picture. Read the choices: \"a) 06:52\", \"b) 07:05\", \"c) 07:15\", \"d) 07:25\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) 06:52 b) 07:05 c) 07:15 d) 07:25",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-1.png",
        "source_lesson": {
@@ -1387,6 +1445,8 @@
        "help": "Say: \"Find how long the 07:20 bus takes from Palm Street to School.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how long the 07:20 bus takes from Palm Street to School.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-2.png",
        "source_lesson": {
@@ -1421,6 +1481,8 @@
        "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "90 − 20 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-3.png",
        "source_lesson": {
@@ -1458,6 +1520,8 @@
        "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "160 − 90 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-4.png",
        "source_lesson": {

@@ -237,6 +237,8 @@
        "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The whole is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-1.png",
        "source_lesson": {
@@ -271,6 +273,8 @@
        "help": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-2.png",
        "source_lesson": {
@@ -307,6 +311,8 @@
        "help": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-3.png",
        "source_lesson": {
@@ -341,6 +347,8 @@
        "help": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-4.png",
        "source_lesson": {
@@ -375,6 +383,8 @@
        "help": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/4 of 16 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-5.png",
        "source_lesson": {
@@ -409,6 +419,8 @@
        "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"1/3 of blank = 5\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"1/3 of blank = 5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/3 of ___ = 5",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-6.png",
        "source_lesson": {
@@ -443,6 +455,8 @@
        "help": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1 ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-7.png",
        "source_lesson": {
@@ -467,17 +481,18 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "any 3 parts colored; 3/4",
+       "answer": "3/4",
        "accept": [
-        "any 3 parts colored; 3/4",
-        "any 3 parts colored, 3/4"
+        "3/4"
        ],
-       "paper_answer": "any 3 parts colored; 3/4",
+       "paper_answer": "3/4",
        "answer_full": "any 3 parts colored; 3/4",
        "points": 1,
        "help": "Say: \"1. Color three quarters of the circle. 2. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1. Color three quarters of the circle. 2. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-8.png",
        "source_lesson": {
@@ -525,6 +540,8 @@
        "help": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"4\", \"9\", \"5\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"4\", \"9\", \"5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "4 9 5",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-1.png",
        "source_lesson": {
@@ -559,6 +576,8 @@
        "help": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-2.png",
        "source_lesson": {
@@ -599,6 +618,8 @@
        "help": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-3.png",
        "source_lesson": {
@@ -634,6 +655,8 @@
        "help": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-4.png",
        "source_lesson": {
@@ -668,6 +691,8 @@
        "help": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-5.png",
        "source_lesson": {
@@ -702,6 +727,8 @@
        "help": "Say: \"Kay runs 10 m. That is 1/2 of the race. Find the length of the race.\" Point to the picture. Read the answer line: \"The race is blank m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Kay runs 10 m. That is 1/2 of the race. Find the length of the race.\" Point to the picture. Read the answer line: \"The race is blank m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The race is ___ m.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-6.png",
        "source_lesson": {
@@ -736,6 +763,8 @@
        "help": "Say: \"Circle the unit fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the unit fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-7.png",
        "source_lesson": {
@@ -776,6 +805,8 @@
        "help": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) one quarter b) three quarters c) one whole",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-8.png",
        "source_lesson": {
@@ -1006,6 +1037,8 @@
        "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The whole is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-1.png",
        "source_lesson": {
@@ -1040,6 +1073,8 @@
        "help": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-2.png",
        "source_lesson": {
@@ -1076,6 +1111,8 @@
        "help": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-3.png",
        "source_lesson": {
@@ -1110,6 +1147,8 @@
        "help": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-4.png",
        "source_lesson": {
@@ -1144,6 +1183,8 @@
        "help": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/4 of 16 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-5.png",
        "source_lesson": {
@@ -1178,6 +1219,8 @@
        "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"1/3 of blank = 5\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"1/3 of blank = 5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/3 of ___ = 5",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-6.png",
        "source_lesson": {
@@ -1212,6 +1255,8 @@
        "help": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1 ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-7.png",
        "source_lesson": {
@@ -1236,17 +1281,18 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "any 3 parts colored; 3/4",
+       "answer": "3/4",
        "accept": [
-        "any 3 parts colored; 3/4",
-        "any 3 parts colored, 3/4"
+        "3/4"
        ],
-       "paper_answer": "any 3 parts colored; 3/4",
+       "paper_answer": "3/4",
        "answer_full": "any 3 parts colored; 3/4",
        "points": 1,
        "help": "Say: \"1. Color three quarters of the circle. 2. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1. Color three quarters of the circle. 2. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-8.png",
        "source_lesson": {
@@ -1294,6 +1340,8 @@
        "help": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"4\", \"9\", \"5\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"4\", \"9\", \"5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "4 9 5",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-1.png",
        "source_lesson": {
@@ -1328,6 +1376,8 @@
        "help": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-2.png",
        "source_lesson": {
@@ -1368,6 +1418,8 @@
        "help": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-3.png",
        "source_lesson": {
@@ -1403,6 +1455,8 @@
        "help": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-4.png",
        "source_lesson": {
@@ -1437,6 +1491,8 @@
        "help": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-5.png",
        "source_lesson": {
@@ -1471,6 +1527,8 @@
        "help": "Say: \"Kay runs 10 m. That is 1/2 of the race. Find the length of the race.\" Point to the picture. Read the answer line: \"The race is blank m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Kay runs 10 m. That is 1/2 of the race. Find the length of the race.\" Point to the picture. Read the answer line: \"The race is blank m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The race is ___ m.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-6.png",
        "source_lesson": {
@@ -1505,6 +1563,8 @@
        "help": "Say: \"Circle the unit fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the unit fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-7.png",
        "source_lesson": {
@@ -1545,6 +1605,8 @@
        "help": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) one quarter b) three quarters c) one whole",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-8.png",
        "source_lesson": {
@@ -1759,6 +1821,8 @@
        "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The whole is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-1.png",
        "source_lesson": {
@@ -1793,6 +1857,8 @@
        "help": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-2.png",
        "source_lesson": {
@@ -1829,6 +1895,8 @@
        "help": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the square in half. Shade 1 part. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-3.png",
        "source_lesson": {
@@ -1863,6 +1931,8 @@
        "help": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/2 of 16 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-4.png",
        "source_lesson": {
@@ -1897,6 +1967,8 @@
        "help": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-5.png",
        "source_lesson": {
@@ -1931,6 +2003,8 @@
        "help": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/4 of 16 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-6.png",
        "source_lesson": {
@@ -1965,6 +2039,8 @@
        "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"1/3 of blank = 5\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"1/3 of blank = 5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "1/3 of ___ = 5",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-7.png",
        "source_lesson": {
@@ -1989,17 +2065,18 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "any 3 parts colored; 3/4",
+       "answer": "3/4",
        "accept": [
-        "any 3 parts colored; 3/4",
-        "any 3 parts colored, 3/4"
+        "3/4"
        ],
-       "paper_answer": "any 3 parts colored; 3/4",
+       "paper_answer": "3/4",
        "answer_full": "any 3 parts colored; 3/4",
        "points": 1,
        "help": "Say: \"1. Color three quarters of the circle. 2. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1. Color three quarters of the circle. 2. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-8.png",
        "source_lesson": {
@@ -2047,6 +2124,8 @@
        "help": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"4\", \"9\", \"5\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"4\", \"9\", \"5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "4 9 5",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-1.png",
        "source_lesson": {
@@ -2081,6 +2160,8 @@
        "help": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal parts.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-2.png",
        "source_lesson": {
@@ -2121,6 +2202,8 @@
        "help": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-3.png",
        "source_lesson": {
@@ -2155,6 +2238,8 @@
        "help": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-4.png",
        "source_lesson": {
@@ -2190,6 +2275,8 @@
        "help": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-5.png",
        "source_lesson": {
@@ -2224,6 +2311,8 @@
        "help": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-6.png",
        "source_lesson": {
@@ -2258,6 +2347,8 @@
        "help": "Say: \"Kay runs 10 m. That is 1/2 of the race. Find the length of the race.\" Point to the picture. Read the answer line: \"The race is blank m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Kay runs 10 m. That is 1/2 of the race. Find the length of the race.\" Point to the picture. Read the answer line: \"The race is blank m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "The race is ___ m.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-7.png",
        "source_lesson": {
@@ -2298,6 +2389,8 @@
        "help": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) one quarter b) three quarters c) one whole",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-8.png",
        "source_lesson": {

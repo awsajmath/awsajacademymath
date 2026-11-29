@@ -236,6 +236,8 @@
        "help": "Say: \"Point to the long one. Point to the short one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Point to the long one. Point to the short one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-1.png",
        "source_lesson": {
@@ -271,6 +273,8 @@
        "help": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-2.png",
        "source_lesson": {
@@ -305,6 +309,8 @@
        "help": "Say: \"1. Show the tall tower. 2. Show the short tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"1. Show the tall tower. 2. Show the short tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-3.png",
        "source_lesson": {
@@ -339,6 +345,8 @@
        "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-4.png",
        "source_lesson": {
@@ -374,6 +382,8 @@
        "help": "Say: \"Circle the timer that has finished.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the timer that has finished.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-5.png",
        "source_lesson": {
@@ -409,6 +419,8 @@
        "help": "Say: \"Circle what comes first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what comes first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-6.png",
        "source_lesson": {
@@ -452,6 +464,8 @@
        "help": "Say: \"Circle the long one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the long one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-1.png",
        "source_lesson": {
@@ -486,6 +500,8 @@
        "help": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-2.png",
        "source_lesson": {
@@ -520,6 +536,8 @@
        "help": "Say: \"Circle the tall tree.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the tall tree.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-3.png",
        "source_lesson": {
@@ -554,6 +572,8 @@
        "help": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-4.png",
        "source_lesson": {
@@ -589,6 +609,8 @@
        "help": "Say: \"Count Huda's marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count Huda's marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-5.png",
        "source_lesson": {
@@ -624,6 +646,8 @@
        "help": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-6.png",
        "source_lesson": {
@@ -828,6 +852,8 @@
        "help": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-1.png",
        "source_lesson": {
@@ -862,6 +888,8 @@
        "help": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-2.png",
        "source_lesson": {
@@ -896,6 +924,8 @@
        "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-3.png",
        "source_lesson": {
@@ -930,6 +960,8 @@
        "help": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-4.png",
        "source_lesson": {
@@ -965,6 +997,8 @@
        "help": "Say: \"Circle what comes first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what comes first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-5.png",
        "source_lesson": {
@@ -1000,6 +1034,8 @@
        "help": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-6.png",
        "source_lesson": {
@@ -1043,6 +1079,8 @@
        "help": "Say: \"Circle the shorter pencil.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shorter pencil.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-1.png",
        "source_lesson": {
@@ -1077,6 +1115,8 @@
        "help": "Say: \"Circle the 2 ribbons that are the same length.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the 2 ribbons that are the same length.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-2.png",
        "source_lesson": {
@@ -1111,6 +1151,8 @@
        "help": "Say: \"Circle the tallest flower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the tallest flower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-3.png",
        "source_lesson": {
@@ -1146,6 +1188,8 @@
        "help": "Say: \"Find the taller one. Explain: “The ___ is taller.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the taller one. Explain: “The ___ is taller.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-4.png",
        "source_lesson": {
@@ -1181,6 +1225,8 @@
        "help": "Say: \"Order the towers from short to tall. Write 1, 2, 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Order the towers from short to tall. Write 1, 2, 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-5.png",
        "source_lesson": {
@@ -1217,6 +1263,8 @@
        "help": "Say: \"Order the pictures. Explain: “First ___, then ___, finally ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Order the pictures. Explain: “First ___, then ___, finally ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-6.png",
        "source_lesson": {
@@ -1342,6 +1390,8 @@
        "help": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-pre-1.png",
        "source_lesson": {
@@ -1376,6 +1426,8 @@
        "help": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-pre-2.png",
        "source_lesson": {
@@ -1410,6 +1462,8 @@
        "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-pre-3.png",
        "source_lesson": {
@@ -1444,6 +1498,8 @@
        "help": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-pre-4.png",
        "source_lesson": {
@@ -1487,6 +1543,8 @@
        "help": "Say: \"Circle the shorter pencil.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shorter pencil.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-post-1.png",
        "source_lesson": {
@@ -1521,6 +1579,8 @@
        "help": "Say: \"Circle the 2 ribbons that are the same length.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the 2 ribbons that are the same length.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-post-2.png",
        "source_lesson": {
@@ -1555,6 +1615,8 @@
        "help": "Say: \"Circle the tallest flower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the tallest flower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-post-3.png",
        "source_lesson": {
@@ -1590,6 +1652,8 @@
        "help": "Say: \"Find the taller one. Explain: “The ___ is taller.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the taller one. Explain: “The ___ is taller.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-post-4.png",
        "source_lesson": {

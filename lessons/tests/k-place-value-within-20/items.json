@@ -205,6 +205,8 @@
        "help": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-1.png",
        "source_lesson": {
@@ -240,6 +242,8 @@
        "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-2.png",
        "source_lesson": {
@@ -274,6 +278,8 @@
        "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-3.png",
        "source_lesson": {
@@ -308,6 +314,8 @@
        "help": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-4.png",
        "source_lesson": {
@@ -348,6 +356,8 @@
        "help": "Say: \"Which arrow shows 14? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Which arrow shows 14? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-5.png",
        "source_lesson": {
@@ -383,6 +393,8 @@
        "help": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Ali Noor",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-6.png",
        "source_lesson": {
@@ -417,6 +429,8 @@
        "help": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-7.png",
        "source_lesson": {
@@ -461,6 +475,8 @@
        "help": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ counters",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-1.png",
        "source_lesson": {
@@ -495,6 +511,8 @@
        "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "1 more than 13 is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-2.png",
        "source_lesson": {
@@ -529,6 +547,8 @@
        "help": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-3.png",
        "source_lesson": {
@@ -563,6 +583,8 @@
        "help": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-4.png",
        "source_lesson": {
@@ -599,6 +621,8 @@
        "help": "Say: \"Draw an arrow to estimate 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw an arrow to estimate 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-5.png",
        "source_lesson": {
@@ -636,6 +660,8 @@
        "help": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "16 8",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-6.png",
        "source_lesson": {
@@ -670,6 +696,8 @@
        "help": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-7.png",
        "source_lesson": {
@@ -868,6 +896,8 @@
        "help": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-1.png",
        "source_lesson": {
@@ -903,6 +933,8 @@
        "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-2.png",
        "source_lesson": {
@@ -937,6 +969,8 @@
        "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-3.png",
        "source_lesson": {
@@ -971,6 +1005,8 @@
        "help": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-4.png",
        "source_lesson": {
@@ -1011,6 +1047,8 @@
        "help": "Say: \"Which arrow shows 14? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Which arrow shows 14? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-5.png",
        "source_lesson": {
@@ -1046,6 +1084,8 @@
        "help": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Ali Noor",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-6.png",
        "source_lesson": {
@@ -1080,6 +1120,8 @@
        "help": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-7.png",
        "source_lesson": {
@@ -1124,6 +1166,8 @@
        "help": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ counters",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-1.png",
        "source_lesson": {
@@ -1158,6 +1202,8 @@
        "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "1 more than 13 is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-2.png",
        "source_lesson": {
@@ -1192,6 +1238,8 @@
        "help": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-3.png",
        "source_lesson": {
@@ -1226,6 +1274,8 @@
        "help": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-4.png",
        "source_lesson": {
@@ -1262,6 +1312,8 @@
        "help": "Say: \"Draw an arrow to estimate 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw an arrow to estimate 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-5.png",
        "source_lesson": {
@@ -1299,6 +1351,8 @@
        "help": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "16 8",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-6.png",
        "source_lesson": {
@@ -1333,6 +1387,8 @@
        "help": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-7.png",
        "source_lesson": {
@@ -1501,6 +1557,8 @@
        "help": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-1.png",
        "source_lesson": {
@@ -1536,6 +1594,8 @@
        "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-2.png",
        "source_lesson": {
@@ -1570,6 +1630,8 @@
        "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-3.png",
        "source_lesson": {
@@ -1605,6 +1667,8 @@
        "help": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "Ali Noor",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-4.png",
        "source_lesson": {
@@ -1639,6 +1703,8 @@
        "help": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-5.png",
        "source_lesson": {
@@ -1683,6 +1749,8 @@
        "help": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "___ counters",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-1.png",
        "source_lesson": {
@@ -1717,6 +1785,8 @@
        "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "1 more than 13 is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-2.png",
        "source_lesson": {
@@ -1751,6 +1821,8 @@
        "help": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-3.png",
        "source_lesson": {
@@ -1788,6 +1860,8 @@
        "help": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": "16 8",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-4.png",
        "source_lesson": {
@@ -1822,6 +1896,8 @@
        "help": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-5.png",
        "source_lesson": {
