@@ -403,6 +403,6 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put 10 counters.', correct_when='Builds it: any 3 parts that make 10, for example 3, 5 and 2', tool={'k': 'partmat', 'whole': 10, 'parts': [3, 5, 2], 'start': 'parts', 'kind': 'duck'}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me your answer.', frame='___ here, ___ there and ___ there. ___ altogether.', correct_when='Says it (or points while the adult says it): “6 here, 3 there and 1 there. 10 altogether.”', tool={'k': 'partwhole', 'whole': 10, 'parts': [6, 3, 1]}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ here.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '___ there and ... there.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '3 there and ___ there.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '___ altogether.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}], correct_when='Says it (or points while the adult says it): “6 here, 3 there and 1 there. 10 altogether.”', tool={'k': 'partwhole', 'whole': 10, 'parts': [6, 3, 1]}),
     ],
 })
