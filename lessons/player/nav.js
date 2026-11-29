@@ -168,6 +168,30 @@
   const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : true;
   let pick = (() => { try { const v = JSON.parse(lsGet('printPick', 'null')); if (v && typeof v === 'object') return v; } catch (e) { } return { warm: true, lesson: true, extra: false, twl: false, twx: false }; })();
   const savePick = () => lsSet('printPick', JSON.stringify(pick));
+  /* ---------- print: teacher wording switches (what goes into the teacher wording; remembered as 'printTw') ---------- */
+  const TW_SEC = { 'Warm-up': 'warm', Check: 'warm', Learn: 'ido', 'I Do': 'ido', 'We Do': 'wedo', 'You Do': 'youdo', Exit: 'exit', XP: 'xp' };
+  const TW_PARTS = [['warm', 'Warm-up'], ['ido', 'I Do'], ['wedo', 'We Do'], ['youdo', 'You Do'], ['exit', 'Exit ticket'], ['xp', 'Extra Practice']];
+  const TW_TOOLS = [['toolnotes', 'Tool notes', 'The "Best tools" and "Tools" lines'], ['toolpics', 'Tool pictures', 'Pictures of the tools, where the wording has them']];
+  const TW_SUPS = [['sup', 'Additional supports', 'The visual / concrete support card'], ['ell', 'ELL access', 'Language help for English learners'],
+    ['tier2', 'Tier 2-3 access', 'Tier 2 / SPED steps'], ['visual', 'Concrete/visual access', 'The Concrete and Visual parts of the support card'],
+    ['nowrite', 'No writing access', 'The no-pencil way to answer, where the wording has it']];
+  const TW_KEYS = TW_PARTS.concat(TW_TOOLS, TW_SUPS).map(x => x[0]);
+  let twOpt = (() => { const o = {}; TW_KEYS.forEach(k => { o[k] = true; });
+    try { const v = JSON.parse(lsGet('printTw', 'null')); if (v && typeof v === 'object') TW_KEYS.forEach(k => { if (typeof v[k] === 'boolean') o[k] = v[k]; }); } catch (e) { }
+    return o; })();
+  const saveTw = () => lsSet('printTw', JSON.stringify(twOpt));
+  function twPreset(P) { TW_KEYS.forEach(k => { twOpt[k] = P === 'all' || TW_PARTS.some(x => x[0] === k); }); saveTw(); }
+  function twOptsHtml() {
+    const lw = pick.twl && canPart('twl'), xw = pick.twx && canPart('twx'); if (!lw && !xw) return '';
+    const has = new Set(TOC.filter(p => p.xp ? xw : lw).map(p => TW_SEC[p.sec]).filter(Boolean));
+    const sw = ([k, t, sub]) => `<label class="tw-sw"><input type="checkbox" role="switch" data-tw="${k}" ${twOpt[k] ? 'checked' : ''}><span class="tw-tr" aria-hidden="true"></span><span><b>${t}</b>${sub ? `<small>${sub}</small>` : ''}</span></label>`;
+    const parts = TW_PARTS.filter(([k]) => has.has(k));
+    return `<div class="tw-opts" role="group" aria-label="What the teacher wording includes"><div class="tw-h">${LU('settings')} What the teacher wording includes</div>` +
+      `<div class="tw-pre" role="group" aria-label="Teacher wording presets"><button data-twpre="core">${LU('check')} Core only</button><button data-twpre="all">${LU('sparkles')} Everything</button></div>` +
+      (parts.length ? `<div class="tw-g"><div class="tw-gh">${LU('list')} Lesson parts</div>${parts.map(sw).join('')}</div>` : '') +
+      `<div class="tw-g"><div class="tw-gh">${LU('toolbox')} Tools</div>${TW_TOOLS.map(sw).join('')}</div>` +
+      `<div class="tw-g"><div class="tw-gh">${LU('puzzle')} Supports</div>${TW_SUPS.map(sw).join('')}</div></div>`;
+  }
   function renderPrint() {
     const sheetMode = mode() === 'sheet';
     const open = (url, t) => url ? `<a class="npo" href="${esc(url)}" target="_blank" rel="noopener">${t} ${LU('external-link', 'lu-s')}</a>` : '';
@@ -175,6 +199,7 @@
     h += `<div class="pp-pre" role="group" aria-label="Presets"><button data-pre="lesson">Lesson only</button><button data-pre="all">Everything</button><button data-pre="none">Clear</button></div>`;
     h += '<div class="pp-list">' + PPARTS.map(([k, ic, tt, sub]) => { const ok = canPart(k);
       return `<label class="pp-row${ok ? '' : ' off'}"><input type="checkbox" data-k="${k}" ${pick[k] && ok ? 'checked' : ''} ${ok ? '' : 'disabled'}><span class="ic">${LU(ic)}</span><span><b>${tt}</b><small>${ok ? sub : 'Not in this lesson'}</small></span></label>`; }).join('') + '</div>';
+    h += twOptsHtml();                                   // teacher wording switches (under the Teacher wording rows)
     h += `<div class="twlay" role="group" aria-label="Teacher wording layout"><button data-l="cards" class="${twLayout === 'cards' ? 'on' : ''}"><b>${LU('layout-grid')} Cards</b><small>2 per row · portrait</small></button>` +
       `<button data-l="table" class="${twLayout === 'table' ? 'on' : ''}"><b>${LU('table-2')} Table</b><small>a row per problem · landscape</small></button></div>`;
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
@@ -183,9 +208,12 @@
     if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">${LU('pen-line')}</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
     printBox.innerHTML = h + '</div>';
   }
-  printBox.addEventListener('change', e => { const c = e.target.closest('input[data-k]'); if (!c) return; pick[c.dataset.k] = c.checked; savePick(); renderPrint(); });
+  printBox.addEventListener('change', e => {
+    /* teacher wording switches */ const tc = e.target.closest('input[data-tw]'); if (tc) { twOpt[tc.dataset.tw] = tc.checked; saveTw(); return; }
+    const c = e.target.closest('input[data-k]'); if (!c) return; pick[c.dataset.k] = c.checked; savePick(); renderPrint(); });
   printBox.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
+    /* teacher wording presets */ if (b.dataset.twpre) { twPreset(b.dataset.twpre); return renderPrint(); }
     if (b.dataset.x) return closeAll();
     if (b.dataset.l) { twLayout = b.dataset.l; lsSet('twLayout', twLayout); return renderPrint(); }
     if (b.dataset.pre) {
@@ -288,7 +316,7 @@
     let tw = '';
     const which = sel.twl && sel.twx ? 'both' : sel.twl ? 'lesson' : sel.twx ? 'xp' : '';
     if (which) {
-      const T = teacherParts(which, layout, { warm: !!sel.warm || !(sel.lesson || sel.extra) });
+      const T = teacherParts(which, layout, { warm: !!sel.warm || !(sel.lesson || sel.extra), tw: Object.assign({}, twOpt) });
       tw = `<style>${scopeCss(T.css, '.twdoc')}\n.twdoc{page:${T.portrait ? 'twport' : 'twland'};font:${T.portrait ? '10.5pt/1.35' : '10pt/1.3'} Lexend,'Segoe UI',sans-serif;color:#111;-webkit-print-color-adjust:exact;print-color-adjust:exact}</style><div class="twdoc">${T.body}</div>`;
     }
     const head = `${L.title || ''} · ${L.gradeName || L.grade || ''}`;
@@ -582,18 +610,38 @@ ${main}${tw}</body></html>`;
   const notePartsOf = (html, intro) => { const box = shapedBox(html, intro); return parts(box); };
   // the Visual / concrete support card in print: its parts, and its tools by name
   function supportHtml(P) {
-    const d = P.support; if (!d) return '';
+    const d = P.support; if (!d || !twOn('sup')) return '';
     const c = d.cloneNode(true); const sm = c.querySelector('summary'); if (sm) sm.remove();
     let tl = ''; c.querySelectorAll('.gtools').forEach(g => { let l = []; try { l = JSON.parse(g.dataset.tools || '[]'); } catch (e) { }
       if (l.length) tl = l.map(x => esc(x.label || toolName(x.k))).join(' · '); g.remove(); });
     c.querySelectorAll('.gstool').forEach(g => { let l = [], m = {}; try { l = JSON.parse(g.dataset.best || '[]'); } catch (e) { }   // the concrete / visual tool, as text
       try { m = JSON.parse(g.dataset.meta || '{}') || {}; } catch (e) { } const T = (window.AwsajPlayer || {}).TOOLS || {};
-      const s = document.createElement('span'); s.className = 'stl';
+      const s = document.createElement('span'); s.className = 'stl tw-toolnotes';
       s.innerHTML = l.length ? ` <b>Tool:</b> ` + l.map(x => esc(x.label || (T[x.k] ? T[x.k][0] : (m[x.k] && m[x.k].name) || x.k)) + (T[x.k] ? '' : ' (coming soon)')).join(' · ') : '';
-      g.replaceWith(s); });
+      if (twOn('toolnotes')) g.replaceWith(s); else g.remove(); });
+    twMark(c);
     c.querySelectorAll('h5').forEach(h => { const b = document.createElement('b'); b.className = 'sh'; b.textContent = h.textContent + ': '; h.replaceWith(b); });
-    return c.innerHTML + (tl ? `<div class="tl"><b>Tools:</b> ${tl}</div>` : '');
+    if (!c.textContent.trim() && !c.querySelector('img, svg, canvas')) return '';
+    return c.innerHTML + (tl && twOn('toolnotes') ? `<div class="tl tw-toolnotes"><b>Tools:</b> ${tl}</div>` : '');
   }
+  /* teacher wording print switches (data-tw keys): the support card's sections by heading, Concrete / Visual -> tw-visual,
+     "No writing" / "No pencil" -> tw-nowrite; tool pictures (img / svg / canvas) -> tw-toolpics. Off = left out. */
+  const TW_NW = /no[- ]?(writing|pencil)/i;
+  let twCur = null;                                  // the switches while teacherParts builds (null = everything on)
+  const twOn = k => !twCur || twCur[k] !== false;
+  function twMark(c) {
+    let grp = null;
+    [...c.childNodes].forEach(n => {
+      if (n.nodeType === 1 && n.tagName === 'H5') { const t = n.textContent, k = TW_NW.test(t) ? 'nowrite' : /concrete|visual/i.test(t) ? 'visual' : '';
+        grp = k ? document.createElement('div') : null; if (grp) { grp.className = 'tw-' + k; grp.dataset.twk = k; n.before(grp); } }
+      if (grp) grp.appendChild(n);
+    });
+    c.querySelectorAll('[data-twk]').forEach(g => { if (!twOn(g.dataset.twk)) g.remove(); else delete g.dataset.twk; });
+    c.querySelectorAll('img, svg, canvas').forEach(x => { if (!twOn('toolpics')) x.remove(); else x.classList.add('tw-toolpics'); });
+  }
+  const twOther = P => P.other.filter(o => !TW_NW.test(o.label) || twOn('nowrite')).map(o => Object.assign({}, o, { nw: TW_NW.test(o.label) }));
+  const twAcc = P => (twOn('ell') ? P.ell.map(x => `<span class="tw-ell"><b>ELL:</b> ${x}</span>`) : [])
+    .concat(twOn('tier2') ? P.tier2.map(x => `<span class="tw-tier2"><b>Tier 2:</b> ${x}</span>`) : []);
   // one entry per problem: { label, q, P, same } (P = the note in parts; same = the label of the problem with the same note)
   function entries(p) {
     const out = [], seen = new Set(); let prev = null;
@@ -626,13 +674,13 @@ ${main}${tw}</body></html>`;
     if (e.same) return h + `<div class="same">Same notes as ${esc(e.same)}.</div></div>`;
     if (P.point.length) h += `<h5 class="pt">Point</h5><p>${P.point.join(' ')}</p>`;
     if (P.steps.length) h += `<h5 class="do">Do</h5>${li(P.steps)}`;
-    P.other.forEach(o => { h += `<h5 class="do">${esc(o.label)}</h5><p>${o.html}</p>`; });
+    twOther(P).forEach(o => { h += (o.nw ? '<div class="tw-nowrite">' : '') + `<h5 class="do">${esc(o.label)}</h5><p>${o.html}</p>` + (o.nw ? '</div>' : ''); });
     if (P.say.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
     if (P.watch.length) h += `<h5 class="watch">Watch for</h5><p>${P.watch.map(watchHtml).join('<br>')}</p>`;
-    if (P.ell.length || P.tier2.length) h += `<h5 class="ell">Additional supports: ELL / Tier 2</h5><p>${P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>')}</p>`;
-    const bt = bestText(P); if (bt) h += `<div class="tl bt"><b>Best tools:</b> ${bt}</div>`;
-    const t = toolsText(P); if (t) h += `<div class="tl"><b>Tools:</b> ${t}</div>`;
-    const s = supportHtml(P); if (s) h += `<div class="sup"><h5>🧩 Additional supports: visual / concrete</h5>${s}</div>`;
+    const acc = twAcc(P); if (acc.length) h += `<h5 class="ell">Additional supports: ELL / Tier 2</h5><p>${acc.join('<br>')}</p>`;
+    const bt = twOn('toolnotes') && bestText(P); if (bt) h += `<div class="tl bt tw-toolnotes"><b>Best tools:</b> ${bt}</div>`;
+    const t = twOn('toolnotes') && toolsText(P); if (t) h += `<div class="tl tw-toolnotes"><b>Tools:</b> ${t}</div>`;
+    const s = supportHtml(P); if (s) h += `<div class="sup tw-sup"><h5>🧩 Additional supports: visual / concrete</h5>${s}</div>`;
     return h + '</div>';
   }
   function row(e) {
@@ -641,19 +689,21 @@ ${main}${tw}</body></html>`;
     if (e.learn) c1 += keyWordsHtml();
     if (P.point.length && !e.same) c1 += `<div class="ptl"><b class="pt">Point:</b> ${P.point.join(' ')}</div>`;
     if (e.same) return `<tr><td>${c1}</td><td colspan="4" class="same">Same notes as ${esc(e.same)}.</td></tr>`;
-    const c2 = li(P.steps) + P.other.map(o => `<p><b>${esc(o.label)}:</b> ${o.html}</p>`).join('') + (bestText(P) ? `<p class="tl bt"><b>Best tools:</b> ${bestText(P)}</p>` : '') + (toolsText(P) ? `<p class="tl"><b>Tools:</b> ${toolsText(P)}</p>` : '');
+    const tn = twOn('toolnotes');
+    const c2 = li(P.steps) + twOther(P).map(o => `<p${o.nw ? ' class="tw-nowrite"' : ''}><b>${esc(o.label)}:</b> ${o.html}</p>`).join('') + (tn && bestText(P) ? `<p class="tl bt tw-toolnotes"><b>Best tools:</b> ${bestText(P)}</p>` : '') + (tn && toolsText(P) ? `<p class="tl tw-toolnotes"><b>Tools:</b> ${toolsText(P)}</p>` : '');
     const c3 = P.say.map(s => `<b>${unq(s)}</b>`).join('<br>') + (P.student.length ? `<br>Students: ${P.student.map(unq).join(' ')}` : '');
     const c4 = P.watch.map(watchHtml).join('<br>');
-    const c5 = P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>');
+    const c5 = twAcc(P).join('<br>');
     const s = supportHtml(P);
-    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>` + (s ? `<tr class="suprow"><td class="suph">🧩 Additional supports: visual / concrete</td><td colspan="4" class="sup">${s}</td></tr>` : '');
+    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>` + (s ? `<tr class="suprow tw-sup"><td class="suph">🧩 Additional supports: visual / concrete</td><td colspan="4" class="sup">${s}</td></tr>` : '');
   }
   function teacherDoc(which, layout, opt) { const T = teacherParts(which, layout, opt); return T.doc; }
   // the teacher wording as parts: { css, body, doc (a whole A4 document), portrait }; opt.warm === false leaves out the
   // Warm-up and Check (the print checklist's "Lesson only")
   function teacherParts(which, layout, opt) {
     which = which || 'lesson'; layout = layout === 'table' ? 'table' : 'cards'; opt = opt || {};
-    const parts_ = TOC.filter(p => (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')));
+    twCur = opt.tw && typeof opt.tw === 'object' ? opt.tw : null;     // the print panel's switches (default: everything on)
+    const parts_ = TOC.filter(p => (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')) && twOn(TW_SEC[p.sec] || ''));
     const what = which === 'xp' ? 'Extra Practice' : which === 'both' ? 'Lesson and Extra Practice' : 'Lesson';
     let body = '';
     const THEAD = '<thead><tr><th>Problem</th><th class="do">Do</th><th class="say">Say</th><th class="watch">Watch for</th><th class="ell">ELL / Tier 2</th></tr></thead>';
@@ -662,11 +712,12 @@ ${main}${tw}</body></html>`;
       grp.forEach(p => {
         const es = entries(p); if (!es.length) return;
         const brk = gi && body ? ' brk' : '';                          // Both: Extra Practice starts on a new page
-        if (layout === 'cards') body += `<h2 class="sec${brk}" style="--pc:${esc(p.color)}">${esc(p.title)}</h2><div class="twgrid">${es.map(card).join('')}</div>`;
-        else rows += `<tr class="sec" style="--pc:${esc(p.color)}"><td colspan="5">${esc(p.title)}</td></tr>${es.map(row).join('')}`;
+        if (layout === 'cards') body += `<h2 class="sec${brk}" data-sec="${esc(p.sec)}" style="--pc:${esc(p.color)}">${esc(p.title)}</h2><div class="twgrid">${es.map(card).join('')}</div>`;
+        else rows += `<tr class="sec" data-sec="${esc(p.sec)}" style="--pc:${esc(p.color)}"><td colspan="5">${esc(p.title)}</td></tr>${es.map(row).join('')}`;
       });
       if (rows) body += `<table class="${gi && body ? 'brk' : ''}">${THEAD}<tbody>${rows}</tbody></table>`;
     });
+    twCur = null;
     const font = f => `${PLAYER_DIR}fonts/${f}`;
     const head = `${L.title || ''} · ${L.gradeName || L.grade || ''}`.replace(/["\\<>]/g, '');
     const portrait = layout === 'cards';
