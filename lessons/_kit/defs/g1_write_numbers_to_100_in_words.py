@@ -374,7 +374,7 @@ set_nopencil(L, {
     "prereq": [
         dict(mode='tap', card='word', prompt='Point to the word for 9.', choices=['eight', 'nine', 'ten'], answer='nine', correct_when='Points to or taps nine: nine', tool={'k': 'tenframe', 'count': 9}),
         dict(mode='tap', card='word', prompt='Point to the word for 17.', choices=['sixteen', 'seventeen', 'eighteen'], answer='seventeen', correct_when='Points to or taps seventeen: seventeen', tool={'k': 'bundles', 'tens': 1, 'ones': 7}),
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ tens ___ ones', correct_when='Says 3 and 5 (or holds up the cards): 3 tens 5 ones', tool={'k': 'bundles', 'tens': 3, 'ones': 5}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ tens ... ones.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '3 tens ___ ones.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}], correct_when='Says 3 and 5 (or holds up the cards): 3 tens 5 ones', tool={'k': 'bundles', 'tens': 3, 'ones': 5}),
     ],
     "ido": [
         dict(mode='tap', card='word', prompt='Point to the word for 76.', choices=['seventy-five', 'seventy-six', 'seventy-seven'], answer='seventy-six', correct_when='Points to or taps seventy-six: seventy-six', tool={'k': 'bundles', 'tens': 7, 'ones': 6}),
@@ -394,7 +394,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[35, 36, 37], answer=36, correct_when='Shows 36 (the number cards): 36 cubes', tool={'k': 'bundles', 'tens': 3, 'ones': 6}),
         dict(mode='tap', card='word', prompt='Point to the word for 87.', choices=['eighty-six', 'eighty-seven', 'eighty-eight'], answer='eighty-seven', correct_when='Points to or taps eighty-seven: eighty-seven', tool={'k': 'bundles', 'tens': 8, 'ones': 7}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[402, 42, 24], answer=42, correct_when='Points to or taps 42: b) 42', tool={'k': 'bundles', 'tens': 4, 'ones': 2}),
-        dict(mode='point', prompt='Point to all the words spelled the right way.', correct_when='Points to forty and twenty', tool={'k': 'bundles', 'tens': 4, 'ones': 0}),
+        dict(mode='tap', card='word', prompt='Point to all the words spelled the right way.', choices=['forty', 'fourty', 'twenty', 'twoty'], answers=['forty', 'twenty'], correct_when='Points to forty and twenty', tool={'k': 'bundles', 'tens': 4, 'ones': 0}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. fifty-seven', tool={'k': 'bundles', 'tens': 5, 'ones': 7}),
     ],
     "exit": [

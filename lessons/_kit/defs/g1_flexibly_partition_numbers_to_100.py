@@ -332,7 +332,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9', tool={'k': 'clock', 'time': '9:30'}),
     ],
     "prereq": [
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ tens and ___ ones', correct_when='Says 4 and 5 (or holds up the cards): 4 tens and 5 ones', tool={'k': 'base10', 'a': 45, 'op': 'show', 'cols': ['T', 'O']}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ tens and ... ones.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '4 tens and ___ ones.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}], correct_when='Says 4 and 5 (or holds up the cards): 4 tens and 5 ones', tool={'k': 'base10', 'a': 45, 'op': 'show', 'cols': ['T', 'O']}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'partwhole', 'whole': 45, 'parts': [40, 5]}),
         dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[31, 32, 33], answer=32, correct_when='Shows 32 (the number cards): 32', tool={'k': 'base10', 'a': 32, 'op': 'show', 'cols': ['T', 'O']}),
     ],
@@ -349,15 +349,15 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[16, 17, 18], answer=17, correct_when='Shows 17 (the number cards): 17', tool={'k': 'partwhole', 'whole': 27, 'parts': [10, 17]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[17, 18, 19], answer=18, correct_when='Shows 18 (the number cards): 18', tool={'k': 'partwhole', 'whole': 38, 'parts': [20, 18]}),
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='45 = 40 + ___, 45 = 30 + ___', correct_when='Says 5 and 15 (or holds up the cards): 5 · 15', tool={'k': 'base10', 'a': 45, 'op': 'show', 'cols': ['T', 'O']}),
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='63 = 50 + ___, 63 = 40 + ___', correct_when='Says 13 and 23 (or holds up the cards): 13 · 23', tool={'k': 'base10', 'a': 63, 'op': 'show', 'cols': ['T', 'O']}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '45 = 40 + ___.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '45 = 30 + ___.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says 5 and 15 (or holds up the cards): 5 · 15', tool={'k': 'base10', 'a': 45, 'op': 'show', 'cols': ['T', 'O']}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '63 = 50 + ___.', 'choices': [12, 13, 14], 'answer': 13, 'card': 'number'}, {'prompt': '63 = 40 + ___.', 'choices': [22, 23, 24], 'answer': 23, 'card': 'number'}], correct_when='Says 13 and 23 (or holds up the cards): 13 · 23', tool={'k': 'base10', 'a': 63, 'op': 'show', 'cols': ['T', 'O']}),
         dict(mode='point', prompt='Point to all the ways to make 52.', correct_when='Points to 40 + 12, 30 + 22 and 20 + 32', tool={'k': 'base10', 'a': 52, 'op': 'show', 'cols': ['T', 'O']}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[215, 35, 25], answer=35, correct_when='Points to or taps 35: b) 35', tool={'k': 'base10', 'a': 35, 'op': 'show', 'cols': ['T', 'O']}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[59, 60, 61], answer=60, correct_when='Shows 60 (the number cards): 60', tool={'k': 'partwhole', 'whole': 81, 'parts': [60, 21]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. It is 33.', tool={'k': 'base10', 'a': 33, 'op': 'show', 'cols': ['T', 'O']}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='53 = 50 + ___, 53 = 40 + ___', correct_when='Says 3 and 13 (or holds up the cards): 3 · 13', tool={'k': 'partwhole', 'whole': 53, 'parts': [40, 13]}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '53 = 50 + ___.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '53 = 40 + ___.', 'choices': [12, 13, 14], 'answer': 13, 'card': 'number'}], correct_when='Says 3 and 13 (or holds up the cards): 3 · 13', tool={'k': 'partwhole', 'whole': 53, 'parts': [40, 13]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 30 + 40 = 70, not 74.', tool={'k': 'partwhole', 'whole': 74, 'parts': [70, 4]}),
     ],
 })

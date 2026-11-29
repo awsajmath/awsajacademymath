@@ -342,7 +342,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['sun up', 'moon up'], answer='moon up', correct_when='Points to or taps moon up: moon up', tool={'k': 'numberline', 'from': 0, 'to': 24, 'step': 1, 'labels': [0, 6, 12, 18, 24], 'jumps': [[0, 12, '12 hours'], [12, 24, '12 hours']]}),
     ],
     "ido": [
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='12 + 12 = ___, ___ hours', correct_when='Says 24 and 24 (or holds up the cards): 24; 24 hours', tool={'k': 'clock', 'time': '12:00', 'digital': False, 'hands': True}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '12 + 12 = ___.', 'choices': [23, 24, 25], 'answer': 24, 'card': 'number'}, {'prompt': '___ hours.', 'choices': [23, 24, 25], 'answer': 24, 'card': 'number'}], correct_when='Says 24 and 24 (or holds up the cards): 24; 24 hours', tool={'k': 'clock', 'time': '12:00', 'digital': False, 'hands': True}),
         dict(mode='point', prompt='Point to the 2 times this clock shows in 1 day.', correct_when='Points to 8 in the morning and 8 at night', tool={'k': 'clock', 'time': '8:00', 'digital': False, 'hands': True}),
         dict(mode='say', prompt='Tell me the answer.', frame='12 at night is ___., 12 in the day is ___.', correct_when='Says it (or points while the adult says it): midnight; noon', tool={'k': 'clock', 'time': '12:00', 'digital': False, 'hands': True}),
     ],
@@ -357,10 +357,10 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['12 in the day', '12 at night'], answer='12 in the day', correct_when='Points to or taps 12 in the day: a) 12 in the day', tool={'k': 'clock', 'time': '12:00', 'digital': False, 'hands': True}),
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['seconds', 'minutes', 'hours'], answer='seconds', correct_when='Points to or taps seconds: seconds', tool={'k': 'clock', 'time': '12:00'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[23, 24, 25], answer=24, correct_when='Shows 24 (the number cards): 24', tool={'k': 'numberline', 'from': 0, 'to': 30}),
-        dict(mode='point', prompt='Point to the times you could be asleep.', correct_when='Points to a) and c)', tool={'k': 'clock', 'time': '2:00', 'digital': False, 'hands': True}),
+        dict(mode='tap', card='word', prompt='Point to the times you could be asleep.', choices=['2 at night', '2 in the day', 'half past 10 at night', 'half past 10 in the morning'], answers=['2 at night', 'half past 10 at night'], correct_when='Points to a) and c)', tool={'k': 'clock', 'time': '2:00', 'digital': False, 'hands': True}),
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['seconds', 'minutes', 'hours'], answer='hours', correct_when='Points to or taps hours: hours', tool={'k': 'clock', 'time': '12:00'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many hours on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7 hours', tool={'k': 'numberline', 'from': 0, 'to': 24, 'labels': [0, 7, 13, 24], 'jumps': [[24, 13, '−11'], [13, 7, '−6']]}),
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='The hour hand goes round ___ times., 12 + 12 = ___', correct_when='Says 2 and 24 (or holds up the cards): 2; 24', tool={'k': 'clock', 'time': '12:00', 'digital': False, 'hands': True}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The hour hand goes round ___ times.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '12 + 12 = ___.', 'choices': [23, 24, 25], 'answer': 24, 'card': 'number'}], correct_when='Says 2 and 24 (or holds up the cards): 2; 24', tool={'k': 'clock', 'time': '12:00', 'digital': False, 'hands': True}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[23, 24, 25], answer=24, correct_when='Shows 24 (the number cards): 24 hours', tool={'k': 'clock', 'time': '12:00', 'digital': False, 'hands': True}),

@@ -385,7 +385,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are the groups equal?', choices=['yes', 'no'], answer='no', correct_when='Shows no: no (3 and 4)', tool={'k': 'counters', 'n': 7}),
     ],
     "ido": [
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ altogether, ___ in each group, a half of 8 = ___', correct_when='Says 8, 4, 8 and 4 (or holds up the cards): 8 altogether, 4 in each group. Half of 8 is 4.', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'item': 'sweets'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ altogether.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '___ in each group.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': 'a half of 8 = ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}], correct_when='Says 8, 4, 8 and 4 (or holds up the cards): 8 altogether, 4 in each group. Half of 8 is 4.', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'item': 'sweets'}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'equalgroups', 'groups': 2, 'each': 5, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9', tool={'k': 'array', 'rows': 3, 'cols': 6, 'split': 3}),
     ],

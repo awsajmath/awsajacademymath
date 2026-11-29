@@ -391,8 +391,8 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['pentagon', 'hexagon'], answer='pentagon', correct_when='Points to or taps pentagon: pentagon', tool={'k': 'shapes2d', 'shapes': ['pentagon', 'hexagon']}),
     ],
     "ido": [
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='square: ___D, cube: ___D', correct_when='Says 2 and 3 (or holds up the cards): square: 2D · cube: 3D', tool={'k': 'shapes3d', 'shapes': ['cube']}),
-        dict(mode='point', prompt='Point to the hexagons.', correct_when='Points to A, B and C (6 sides each). D is a pentagon (5 sides).', tool={'k': 'shapes2d', 'shapes': ['hexagon', {'name': 'hexagon', 'rotate': 30}, {'name': 'hexagon', 'regular': False}, 'pentagon']}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'square: ___D.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': 'cube: ___D.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says 2 and 3 (or holds up the cards): square: 2D · cube: 3D', tool={'k': 'shapes3d', 'shapes': ['cube']}),
+        dict(mode='tap', card='word', prompt='Point to the hexagons.', choices=['A', 'B', 'C', 'D'], answers=['A', 'B', 'C'], correct_when='Points to A, B and C (6 sides each). D is a pentagon (5 sides).', tool={'k': 'shapes2d', 'shapes': ['hexagon', {'name': 'hexagon', 'rotate': 30}, {'name': 'hexagon', 'regular': False}, 'pentagon']}),
     ],
     "wedo": [
         dict(mode='sort', prompt='Sort the shapes into the groups.', groups={'2D': ['A', 'E', 'F'], '3D': ['B', 'C', 'D']}, correct_when='Sorts: 2D: A, E, F · 3D: B, C, D', tool={'k': 'shapes3d', 'shapes': ['square pyramid', 'cylinder', 'cube']}),
@@ -406,9 +406,9 @@ set_nopencil(L, {
         dict(mode='match', prompt='Match each name to its shape.', pairs=[['cuboid', 'C'], ['cube', 'A'], ['pyramid', 'B']], correct_when='Matches: cuboid C · cube A · pyramid B', tool={'k': 'shapes3d', 'shapes': ['cube', 'square pyramid', 'cuboid']}),
         dict(mode='point', prompt='Point to the odd one out.', at=3, correct_when='Points to C, the cube. It is the only 3D shape.', tool={'k': 'shapes3d', 'shapes': ['cube']}),
         dict(mode='sort', prompt='Sort the shapes into the groups.', groups={'2D': ['B', 'D', 'F'], '3D': ['A', 'C', 'E']}, correct_when='Sorts: 2D: B, D, F · 3D: A, C, E', tool={'k': 'shapes3d', 'shapes': ['cone', 'sphere', 'cuboid']}),
-        dict(mode='point', prompt='Point to the triangles.', correct_when='Points to A, B and D (3 sides each). C has 4 sides.', tool={'k': 'shapes2d', 'shapes': [{'name': 'triangle', 'rotate': 180}, {'name': 'triangle', 'regular': False}, 'right triangle']}),
+        dict(mode='tap', card='word', prompt='Point to the triangles.', choices=['A', 'B', 'C', 'D'], answers=['A', 'B', 'D'], correct_when='Points to A, B and D (3 sides each). C has 4 sides.', tool={'k': 'shapes2d', 'shapes': [{'name': 'triangle', 'rotate': 180}, {'name': 'triangle', 'regular': False}, 'right triangle']}),
         dict(mode='point', prompt="Point to Tiny's shape.", at=3, correct_when='Points to C, the pentagon', tool={'k': 'shapes3d', 'shapes': ['square pyramid']}),
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='triangle ___, circle ___, square ___, rectangle ___', correct_when='Says 5, 4, 3 and 2 (or holds up the cards): triangle 5 · circle 4 · square 3 · rectangle 2', tool={'k': 'shapes2d', 'shapes': ['triangle', 'circle', 'square', 'rectangle']}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'triangle ___.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': 'circle ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'square ___.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': 'rectangle ___.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}], correct_when='Says 5, 4, 3 and 2 (or holds up the cards): triangle 5 · circle 4 · square 3 · rectangle 2', tool={'k': 'shapes2d', 'shapes': ['triangle', 'circle', 'square', 'rectangle']}),
     ],
     "exit": [
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. A cube is solid.', tool={'k': 'shapes3d', 'shapes': ['cube']}),

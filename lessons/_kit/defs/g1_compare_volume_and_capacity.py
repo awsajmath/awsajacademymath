@@ -386,7 +386,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the glass that is nearly empty.', at=2, correct_when='Points to B', tool={'k': 'jug', 'scale': False, 'jugs': [0.9, 0.1, 0]}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows <: A < B', tool={'k': 'jug', 'scale': False, 'jugs': [0.3, 0.7]}),
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['pour one into the other', 'look again'], answer='pour one into the other', correct_when='Points to or taps pour one into the other: pour one into the other', tool={'k': 'jug', 'scale': False, 'jugs': [0.6, 0.5]}),
-        dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: B, A, C', tool={'k': 'jug', 'scale': False, 'jugs': [0.6, 0.2, 0.9]}),
+        dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C'], 'answer': 'B', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C'], 'answer': 'A', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C'], 'answer': 'C', 'card': 'word'}], correct_when='Points to them in order: B, A, C', tool={'k': 'jug', 'scale': False, 'jugs': [0.6, 0.2, 0.9]}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the empty glass.', at=2, correct_when='Points to B', tool={'k': 'jug', 'scale': False, 'jugs': [0.5, 0, 1]}),
@@ -394,8 +394,8 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the one with the greater capacity.', correct_when='Points to A (the bath)', tool={'k': 'jug', 'scale': False, 'jugs': [0.2, 0.9]}),
         dict(mode='say', prompt='Say greater than, less than or equal to for each one.', frame='A is ___ B.', correct_when='Says it (or shows the sign cards): A = B', tool={'k': 'jug', 'scale': False, 'jugs': [0.5, 0.5]}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['more', 'less'], answer='less', correct_when='Shows less: less', tool={'k': 'jug', 'scale': False, 'jugs': [0.2, 0.6]}),
-        dict(mode='point', prompt='Point to all the glasses with more water than A.', correct_when='Points to B and D', tool={'k': 'jug', 'scale': False, 'jugs': [0.5, 0.9, 0.2, 0.7]}),
-        dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: B (spoon), C (cup), A (bucket)', tool={'k': 'jug', 'scale': False, 'jugs': [0.1, 0.4, 0.9]}),
+        dict(mode='tap', card='word', prompt='Point to all the glasses with more water than A.', choices=['B', 'C', 'D'], answers=['B', 'D'], correct_when='Points to B and D', tool={'k': 'jug', 'scale': False, 'jugs': [0.5, 0.9, 0.2, 0.7]}),
+        dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C'], 'answer': 'B', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C'], 'answer': 'C', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C'], 'answer': 'A', 'card': 'word'}], correct_when='Points to them in order: B (spoon), C (cup), A (bucket)', tool={'k': 'jug', 'scale': False, 'jugs': [0.1, 0.4, 0.9]}),
         dict(mode='point', prompt='Point to True or False for each.', correct_when='Points to A < B True. A = C True.', tool={'k': 'jug', 'scale': False, 'jugs': [0.4, 0.8, 0.4]}),
     ],
     "exit": [

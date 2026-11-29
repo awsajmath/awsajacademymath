@@ -364,10 +364,10 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[24, 25, 26], answer=25, correct_when='Shows 25 (the number cards): 25', tool={'k': 'numberline', 'from': 60, 'to': 90}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>', correct_when='Shows >: >', tool={'k': 'numberline', 'from': 50, 'to': 70, 'marks': [60, 50]}),
         dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Amir', 'Ann'], answer='Ann', correct_when='Points to or taps Ann: 65; Ann', tool={'k': 'numberline', 'from': 60, 'to': 80, 'marks': [65, 70]}),
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='1 hour is ___ minutes., Half of 60 is ___.', correct_when='Says 60 and 30 (or holds up the cards): 60; 30', tool={'k': 'clock', 'time': '12:30', 'digital': False, 'hands': True}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '1 hour is ___ minutes.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'Half of 60 is ___.', 'choices': [29, 30, 31], 'answer': 30, 'card': 'number'}], correct_when='Says 60 and 30 (or holds up the cards): 60; 30', tool={'k': 'clock', 'time': '12:30', 'digital': False, 'hands': True}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='1 hour: ___ minutes, A quarter of an hour: ___ minutes', correct_when='Says 60 and 15 (or holds up the cards): 60; 15', tool={'k': 'clock', 'time': '12:15', 'digital': False, 'hands': True}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '1 hour: ___ minutes.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'A quarter of an hour: ___ minutes.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says 60 and 15 (or holds up the cards): 60; 15', tool={'k': 'clock', 'time': '12:15', 'digital': False, 'hands': True}),
         dict(mode='hold_up', card='number', prompt='Show how many minutes with your number cards.', choices=[74, 75, 76], answer=75, correct_when='Shows 75 (the number cards): 75', tool={'k': 'numberline', 'from': 0, 'to': 85, 'step': 10, 'labels': 'all', 'jumps': [[0, 60, '1 hour'], [60, 75, '+15']]}),
     ],
 })

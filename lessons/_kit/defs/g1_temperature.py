@@ -340,7 +340,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[25, 18], answer=25, correct_when='Points to or taps 25: 25', tool={'k': 'numberline', 'from': 0, 'to': 30, 'step': 1, 'labels': 'all'}),
     ],
     "ido": [
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='1 mark = ___, ___ °C', correct_when='Says 2 and 14 (or holds up the cards): 2 · 14 °C', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 2, 'labels': 'all'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '1 mark = ___.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '___ °C.', 'choices': [13, 14, 15], 'answer': 14, 'card': 'number'}], correct_when='Says 2 and 14 (or holds up the cards): 2 · 14 °C', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 2, 'labels': 'all'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[34, 35, 36], answer=35, correct_when='Shows 35 (the number cards): 35 °C', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 5, 'labels': 'all'}),
         dict(mode='build', prompt='Put a counter on the thermometer at 30 °C.', correct_when='Builds it: Red line to 30 °C', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 5, 'labels': 'all', 'marks': [30], 'label': 'Thermometer 0 to 50: 30 °C'}),
     ],
@@ -354,14 +354,14 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9 °C', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 1, 'labels': 'all'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[39, 40, 41], answer=40, correct_when='Shows 40 (the number cards): 40 °C', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 10, 'labels': 'all'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[59, 60, 61], answer=60, correct_when='Shows 60 (the number cards): 60 °C', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': 'all'}),
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='1 mark = ___, ___ °C', correct_when='Says 2 and 16 (or holds up the cards): 2 · 16 °C', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 2, 'labels': 'all'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '1 mark = ___.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '___ °C.', 'choices': [15, 16, 17], 'answer': 16, 'card': 'number'}], correct_when='Says 2 and 16 (or holds up the cards): 2 · 16 °C', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 2, 'labels': 'all'}),
         dict(mode='build', prompt='Put a counter on the thermometer at 45 °C.', correct_when='Builds it: Red line to 45 °C', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 5, 'labels': 'all', 'marks': [45], 'label': 'Thermometer 0 to 50: 45 °C'}),
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['25 °C', '9 °C', '31 °C'], answer='9 °C', correct_when='Points to or taps 9 °C: b) 9 °C', tool={'k': 'numberline', 'from': 0, 'to': 40, 'step': 5, 'marks': [9, 25, 31]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[17, 18, 19], answer=18, correct_when='Shows 18 (the number cards): 18 °C', tool={'k': 'numberline', 'from': 0, 'to': 40, 'step': 2, 'labels': 'all'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 1, 'labels': 'all', 'marks': [19], 'label': 'Thermometer 0 to 20: 19 °C'}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='1 mark = ___, ___ °C', correct_when='Says 2 and 12 (or holds up the cards): 2 · 12 °C', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 2, 'labels': 'all', 'marks': [12], 'label': 'Thermometer 0 to 20: 12 °C'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '1 mark = ___.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '___ °C.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}], correct_when='Says 2 and 12 (or holds up the cards): 2 · 12 °C', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 2, 'labels': 'all', 'marks': [12], 'label': 'Thermometer 0 to 20: 12 °C'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[13, 14, 15], answer=14, correct_when='Shows 14 (the number cards): 14 °C', tool={'k': 'numberline', 'from': 10, 'to': 20, 'jumps': [[17, 14, '−3']]}),
     ],
 })

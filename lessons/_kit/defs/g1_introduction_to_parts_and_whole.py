@@ -354,26 +354,26 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right word.', choices=['part', 'whole'], answer='part', correct_when='Points to or taps part: part', tool={'k': 'partwhole', 'whole': 'pizza', 'parts': ['slice', '?']}),
     ],
     "ido": [
-        dict(mode='point', prompt='Point to the parts of the house.', correct_when='Points to door, window, roof', tool={'k': 'partwhole', 'whole': 'house', 'parts': ['door', 'roof']}),
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='The whole is ___., The parts are ___ and ___.', correct_when='Says 12, 4 and 8 (or holds up the cards): The whole is 12. The parts are 4 and 8.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 12, 'parts': [4, 8]}),
+        dict(mode='tap', card='word', prompt='Point to the parts of the house.', choices=['door', 'window', 'tree', 'roof', 'car'], answers=['door', 'window', 'roof'], correct_when='Points to door, window, roof', tool={'k': 'partwhole', 'whole': 'house', 'parts': ['door', 'roof']}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The whole is ___.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}, {'prompt': 'The parts are ___ and ....', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'The parts are 4 and ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}], correct_when='Says 12, 4 and 8 (or holds up the cards): The whole is 12. The parts are 4 and 8.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 12, 'parts': [4, 8]}),
     ],
     "wedo": [
-        dict(mode='point', prompt='Point to the parts of the tree.', correct_when='Points to leaf, trunk', tool={'k': 'partwhole', 'whole': 'tree', 'parts': ['leaf', 'trunk']}),
+        dict(mode='tap', card='word', prompt='Point to the parts of the tree.', choices=['leaf', 'trunk', 'bird', 'cloud'], answers=['leaf', 'trunk'], correct_when='Points to leaf, trunk', tool={'k': 'partwhole', 'whole': 'tree', 'parts': ['leaf', 'trunk']}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): The whole is 15. The parts are 9 and 6.', tool={'k': 'partwhole', 'whole': 15, 'parts': [9, 6]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 20 is the whole. 4 is a part.', tool={'k': 'partwhole', 'whole': 20, 'parts': [2, 18]}),
     ],
     "youdo": [
-        dict(mode='point', prompt='Point to the parts of the car.', correct_when='Points to wheel, door, window', tool={'k': 'partwhole', 'whole': 'car', 'parts': ['wheel', 'door']}),
+        dict(mode='tap', card='word', prompt='Point to the parts of the car.', choices=['wheel', 'door', 'house', 'window'], answers=['wheel', 'door', 'window'], correct_when='Points to wheel, door, window', tool={'k': 'partwhole', 'whole': 'car', 'parts': ['wheel', 'door']}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[9, 5, 4], answer=9, correct_when='Points to or taps 9: 9', tool={'k': 'partwhole', 'whole': 9, 'parts': [5, 4]}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 10, 'parts': [7, 3]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True', tool={'k': 'partwhole', 'whole': 6, 'parts': [2, 4]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[4, 20, 16], answer=16, correct_when='Points to or taps 16: 16', tool={'k': 'partwhole', 'whole': 20, 'parts': [2, 18]}),
-        dict(mode='point', prompt='Point to all the parts.', correct_when='Points to finger, thumb, nail', tool={'k': 'partwhole', 'whole': 'hand', 'parts': ['finger', 'thumb']}),
+        dict(mode='tap', card='word', prompt='Point to all the parts.', choices=['finger', 'thumb', 'nail', 'shoe'], answers=['finger', 'thumb', 'nail'], correct_when='Points to finger, thumb, nail', tool={'k': 'partwhole', 'whole': 'hand', 'parts': ['finger', 'thumb']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is the sun a part of the house?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The sun is not in the house. It is in the sky.', tool={'k': 'partwhole', 'whole': 'house', 'parts': ['door', 'roof']}),
         dict(mode='hold_up', card='fingers', prompt='Show how many cubes on your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 after the steps: 4 + 3 = 7 · 7 + 2 = 9 cubes', tool={'k': 'partwhole', 'whole': '?', 'parts': [4, 3, 2]}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): The whole is 7. The parts are 4 and 3.', tool={'k': 'partwhole', 'whole': 7, 'parts': [4, 3]}),
-        dict(mode='point', prompt='Point to the parts.', correct_when='Points to roof, door, window', tool={'k': 'partwhole', 'whole': 'house', 'parts': ['roof', 'door']}),
+        dict(mode='tap', card='word', prompt='Point to the parts.', choices=['roof', 'door', 'ball', 'window'], answers=['roof', 'door', 'window'], correct_when='Points to roof, door, window', tool={'k': 'partwhole', 'whole': 'house', 'parts': ['roof', 'door']}),
     ],
 })

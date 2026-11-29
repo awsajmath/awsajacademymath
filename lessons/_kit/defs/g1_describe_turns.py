@@ -365,7 +365,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 9 + 6 with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 (the number cards): 15', tool={'k': 'tenframe', 'count': 9, 'count2': 6}),
         dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[33, 34, 35], answer=34, correct_when='Shows 34 (the number cards): 34', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 34}),
         dict(mode='tap', card='picture', prompt='Point to the fraction that is shaded.', choices=['1 quarter', '2 quarters', '3 quarters'], answer='3 quarters', correct_when='Points to or taps 3 quarters: 3 quarters', tool={'k': 'fractionbar', 'den': 4, 'shaded': 3}),
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___, ___', correct_when='Says 20 and 25 (or holds up the cards): 20, 25', tool={'k': 'hundred', 'multiples': 5, 'end': 100}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show missing number 1.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}], correct_when='Says 20 and 25 (or holds up the cards): 20, 25', tool={'k': 'hundred', 'multiples': 5, 'end': 100}),
     ],
     "prereq": [
         dict(mode='point', prompt='Point to the shape cut in half.', at=1, correct_when='Points to A', tool={'k': 'fractioncircles', 'den': 2}),

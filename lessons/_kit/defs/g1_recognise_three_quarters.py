@@ -378,7 +378,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'fractionbar', 'den': 4, 'shaded': 2}),
     ],
     "ido": [
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='The whole has ___ equal parts., ___ parts are shaded.', correct_when='Says 4 and 3 (or holds up the cards): 4 equal parts. 3 parts are shaded: three quarters.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 3}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The whole has ___ equal parts.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '___ parts are shaded.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says 4 and 3 (or holds up the cards): 4 equal parts. 3 parts are shaded: three quarters.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 3}),
         dict(mode='tap', card='picture', prompt='Point to the fraction that is shaded.', choices=['1 quarter', '2 quarters', '3 quarters'], answer='3 quarters', correct_when='Points to or taps 3 quarters: three quarters', tool={'k': 'fractionbar', 'den': 4, 'shaded': 3}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: does this show three quarters?', choices=['yes', 'no'], answer='no', correct_when='Shows no: no. The parts are not equal.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 3}),
     ],

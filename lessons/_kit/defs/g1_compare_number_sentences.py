@@ -439,7 +439,7 @@ from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 8 + 7 with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 (the number cards): 15', tool={'k': 'tenframe', 'count': 8, 'frames': 2, 'count2': 7}),
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ tens ___ ones', correct_when='Says 3, 6 and 36 (or holds up the cards): 3 tens 6 ones (36)', tool={'k': 'bundles', 'tens': 3, 'ones': 6}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ tens ... ones.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '3 tens ___ ones.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}], correct_when='Says 3, 6 and 36 (or holds up the cards): 3 tens 6 ones (36)', tool={'k': 'bundles', 'tens': 3, 'ones': 6}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 47 + 10 with your number cards.', choices=[56, 57, 58], answer=57, correct_when='Shows 57 (the number cards): 57', tool={'k': 'bundles', 'tens': 4, 'ones': 7}),
         dict(mode='point', prompt='Point to the shape with 4 sides.', correct_when='Points to the square', tool={'k': 'shapes2d', 'shapes': ['triangle', 'square', 'circle'], 'show': ['sides']}),
     ],
