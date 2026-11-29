@@ -91,6 +91,8 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 .wy-top { flex: none; padding: 8px 14px 6px 18px; border-bottom: 1px solid var(--line); }
 .wy-vals, .wy-inkbar { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
 .wy-vals[hidden], .wy-inkbar[hidden] { display: none; }
+/* nothing to show: Show answer is invisible but keeps its place, so the picture never jumps when it comes back (tool audit D14) */
+.wy-eye[hidden] { display: inline-flex; visibility: hidden; }
 .wy-fields { display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; }
 .wy-f { display: inline-flex; align-items: center; gap: 8px; font-size: calc(17px * var(--z)); color: var(--muted); }
 .wy-f button { min-width: 72px; min-height: 60px; padding: 0 14px; border-radius: 14px; border: 2px solid var(--line); background: var(--win2); font: 700 calc(32px * var(--z))/1 var(--num); color: var(--ink); }

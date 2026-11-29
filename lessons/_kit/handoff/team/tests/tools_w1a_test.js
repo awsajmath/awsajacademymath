@@ -152,8 +152,11 @@ async function magic(pg, color, p) { await pg.evaluate(c => { window.AwsajMagic.
 async function common(pg, k, L) {
   const P = `.panel.wyp[data-tk="${k}"]`;
   const q0 = await pg.locator(`${P} .wy-f .q`).count();
-  await pg.click(`${P} .wy-eye`); ok(await pg.locator(`${P} .wy-f .q`).count() === 0, `${L}: 👁 shows every value`);
-  await pg.click(`${P} .wy-eye`); eq(await pg.locator(`${P} .wy-f .q`).count(), q0, `${L}: 👁 hide goes back`);
+  if (await pg.evaluate(P => { const e = document.querySelector(P + ' .wy-eye'); return !e || e.hidden; }, P)) ok(q0 === 0, `${L}: nothing hidden, so no Show answer button`);
+  else {
+    await pg.click(`${P} .wy-eye`); ok(await pg.locator(`${P} .wy-f .q`).count() === 0, `${L}: 👁 shows every value`);
+    await pg.click(`${P} .wy-eye`); eq(await pg.locator(`${P} .wy-f .q`).count(), q0, `${L}: 👁 hide goes back`);
+  }
   const s0 = await S(pg, k);
   await pg.click(`${P} .wyhelp`); ok(await pg.isVisible('.wy-help'), `${L}: ? opens the help`);
   const step = () => pg.evaluate(() => (document.querySelector('.wy-help') || {}).dataset.step);
@@ -521,7 +524,8 @@ async function bmB(pg, W, theme) {
   for (const [c, want, ans] of sets) {
     await pg.evaluate(c => window.AwsajPlayer.TOOLS.barmodel[1](c), c); await pg.waitForTimeout(250);
     eq(await hdr(), want, `${L}: set-up ${JSON.stringify(c)}`);
-    if (ans) { await pg.click(`${P} .wy-eye`); eq(await hdr(), ans, `${L}: 👁 ${JSON.stringify(c)}`); await pg.click(`${P} .wy-eye`); }
+    if (ans && JSON.stringify(ans) === JSON.stringify(want)) ok(await pg.evaluate(P => document.querySelector(P + ' .wy-eye').hidden, P), `${L}: nothing hidden, so no Show answer button ${JSON.stringify(c)}`);
+    else if (ans) { await pg.click(`${P} .wy-eye`); eq(await hdr(), ans, `${L}: 👁 ${JSON.stringify(c)}`); await pg.click(`${P} .wy-eye`); }
   }
   await pg.evaluate(() => window.AwsajPlayer.TOOLS.barmodel[1]({ k: 'barmodel', mode: 'group', total: 40, each: 10, groups: '?' })); await pg.waitForTimeout(250);
   await click(pg, await cen(pg, `${P} [data-p="g"] rect`)); eq(await pg.locator(`${P} [data-p^="e"]`).count(), 4, `${L}: tap the ? groups: 4 equal parts drawn`);

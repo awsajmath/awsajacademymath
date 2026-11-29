@@ -202,7 +202,7 @@
     ctx.act = fn => { ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
     ctx.undo = () => { const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
     ctx.reset = () => { ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; if (def.onReset) def.onReset(ctx); ctx.draw(); };
-    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; def.draw(ctx); paintInk(ctx); focusables(ctx); header(ctx); persist(ctx); fit(ctx); };
+    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; def.draw(ctx); paintInk(ctx); focusables(ctx); header(ctx); persist(ctx); fit(ctx); };
     // readable drawings (tool_read): the room the picture has (px), the size the smallest number students read should show
     // at (px, grows with A− / A+), and a tool's text scale. A tool sets ctx.minFs (drawing units) in draw: the kit then
     // never draws the picture so small that this text is under txtPx (the panel scrolls instead; a band asks for the height)
@@ -212,7 +212,8 @@
     ctx.bubble = (at, spec, onClose) => bubble(ctx, at, spec, onClose);
     ctx.ask = (anchor, ed) => askValue(ctx, anchor, ed);      // a keypad / choice list from a bubble action (wave 3)
     ctx.toScreen = (x, y) => P2S(ctx, x, y);
-    ctx.shown = k => !!(ctx.s.all || ctx.s.rev[k]);
+    // counts what is still hidden (the picture and the header ask), so Show answer only shows when it has something to show (tool audit D14)
+    ctx.shown = k => { const on = !!(ctx.s.all || ctx.s.rev[k]); if (!on) ctx._hid = (ctx._hid || 0) + 1; return on; };
     // the magic-pen bridge (TOOL_DESIGN 5.1): colours belong to the tool, by stable part id
     ctx.partAt = el => (el && def.part) ? def.part(ctx, el) : null;
     ctx.getColour = id => def.getCol ? def.getCol(ctx, id) : null;
@@ -326,7 +327,7 @@
     }).join('') + '</div><div class="wy-right">' + (def.extras ? def.extras(ctx) : '') +
       `<button type="button" class="wy-tb" data-t="undo" title="Undo" aria-label="Undo"${ctx.hist.length ? '' : ' disabled'}>${icon('undo')}<span>Undo</span></button>` +
       `<button type="button" class="wy-tb" data-t="reset" title="Start again: back to how it opened" aria-label="Start again">${icon('reset')}<span class="wl">Start again</span><span class="ws">Again</span></button>` +
-      `<button type="button" class="wy-eye" data-t="eye" aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button></div>`;
+      `<button type="button" class="wy-eye" data-t="eye"${all || ctx._hid || def.answer ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button></div>`;
     v.note.innerHTML = def.note ? def.note(ctx) || '' : '';
   }
   function headClick(ctx, e) {

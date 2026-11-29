@@ -206,8 +206,11 @@ async function common(pg, k, L) {
   const P = `.panel.wyp[data-tk="${k}"]`;
   // 👁 show / hide goes back exactly
   const q0 = await pg.locator(`${P} .wy-f .q`).count();
-  await pg.click(`${P} .wy-eye`); ok(await pg.locator(`${P} .wy-f .q`).count() === 0, `${L}: 👁 shows every value`);
-  await pg.click(`${P} .wy-eye`); eq(await pg.locator(`${P} .wy-f .q`).count(), q0, `${L}: 👁 hide goes back`);
+  if (await pg.evaluate(P => { const e = document.querySelector(P + ' .wy-eye'); return !e || e.hidden; }, P)) ok(q0 === 0, `${L}: nothing hidden, so no Show answer button`);
+  else {
+    await pg.click(`${P} .wy-eye`); ok(await pg.locator(`${P} .wy-f .q`).count() === 0, `${L}: 👁 shows every value`);
+    await pg.click(`${P} .wy-eye`); eq(await pg.locator(`${P} .wy-f .q`).count(), q0, `${L}: 👁 hide goes back`);
+  }
   // undo / start again
   const s0 = await S(pg, k);
   // help: steps, back / next, teacher tips, Show me plays a ghost finger and changes nothing
