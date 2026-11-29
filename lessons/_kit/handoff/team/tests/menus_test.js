@@ -187,7 +187,7 @@ async function site(b, W, H) {
   ok(!miss2.length, `${L}: ladder page links are real lessons (${miss2.slice(0, 2).join(', ')})`);
   // strand tests (Phase 3): "When to give the assessments", Form A / B and keys, each a real file; a test row on every rung
   await p.waitForSelector('#pw-when', { timeout: 10000 });
-  const stl = await p.evaluate(() => ({ t: [...document.querySelectorAll('#pw-when a.pw-btn')].map(a => a.textContent + '=' + new URL(a.href).pathname), rungs: document.querySelectorAll('.pw-rung [data-rung-tests]').length }));
+  const stl = await p.evaluate(() => ({ t: [...document.querySelectorAll('#pw-stest a.pw-btn, #pw-when a.pw-btn')].map(a => a.textContent + '=' + new URL(a.href).pathname), rungs: document.querySelectorAll('.pw-rung [data-rung-tests]').length }));
   ok(stl.t.length === 4 && stl.t.every(x => /^Form [AB]( key)?=\/lessons\/tests\/strand-measurement\/[AB](-key)?\.pdf$/.test(x) && fs.existsSync(path.join(ROOT, x.split('=')[1]))) && stl.rungs === 7, `${L}: ladder page strand test links and rung test rows ${JSON.stringify(stl)}`);
   await inv(p, `${L} ladder page`);
   await shot(p, `page-ladder-measurement-${W}`);
