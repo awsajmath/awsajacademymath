@@ -164,7 +164,7 @@ def slots_of(node):
         for m in TOK.finditer(masked):
             tok = m.group(0)
             before = masked[:m.start()].rstrip()
-            if masked[m.end():m.end() + 2] == '. ' and (not before or before[-1] in '.!?:'): continue   # a step number: "2. Count"
+            if ctx['region'] != 'ans' and re.match(r'\. [A-Z]', masked[m.end():m.end() + 3]) and (not before or before[-1] in '.!?:'): continue   # a step number: "2. Count"
             if re.match(r'\s*(?:different )?colou?rs?\b', masked[m.end():]): continue                  # "Use 3 colors"
             pre = masked[:m.start()].rstrip()
             minute = masked[m.start() - 1:m.start()] == ':' if m.start() else False
@@ -921,7 +921,8 @@ def _checked(P, orig, node, mapping):
             return None, f'picture helper failed: {type(e).__name__}: {e}'
     if not isinstance(d, dict): return None, 'not a problem dict'
     v0, v1 = value_tokens(filled_text(orig)), value_tokens(filled_text(d))
-    if len(v0) == len(v1):
+    if len(v0) != len(v1): return None, 'the number of numbers changed'
+    if True:
         for i in range(len(v0)):
             for j in range(i + 1, len(v0)):
                 if (v0[i] == v0[j]) != (v1[i] == v1[j]) or (v0[i] < v0[j]) != (v1[i] < v1[j]) and mapping == {}:
