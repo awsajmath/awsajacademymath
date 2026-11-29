@@ -13,9 +13,11 @@
   const ic = (n, s = 22) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${P[n] || P.dots}"/></svg>`;
   const GC = { PK: ['#F2C8A0', '#1A1614'], K: ['#F6C96A', '#1A1614'], G1: ['#E86A5C', '#FFF7F3'], G2: ['#9AB88B', '#0F1C10'], G3: ['#7A9AC2', '#0B1A2E'], G4: ['#C291B8', '#1A0F18'], G5: ['#8B7FC0', '#F5F3FB'] };
   const top = `<nav class="pw-top"><a class="pw-btn" href="${ROOT}index.html">${ic('home')}Awsaj Math</a>${slug ? `<a class="pw-btn" href="${up}index.html">${ic('prev')}All strands</a>` : ''}</nav>`;
-  Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] }))]).then(([pw, ix]) => {
+  // lessons/tests/assess.js: which assessment when, and the test files that exist (lessons/tests/index.json)
+  const assess = new Promise(res => { const sc = document.createElement('script'); sc.src = ROOT + 'lessons/tests/assess.js'; sc.onload = () => res(window.AwsajAssess.load(ROOT)); sc.onerror = () => res({ T: {}, IU: {} }); document.head.appendChild(sc); });
+  Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] })), assess]).then(([pw, ix, AT]) => {
     const by = {}; (ix.lessons || []).forEach(l => { by[l.id] = l; });
-    const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the strand pre-test.</b> The result tells you where to start each student.</span></p>`;
+    const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the strand test${slug ? '' : ' (on each strand page)'}.</b> The result tells you where to start each student.${slug ? ' <a href="#pw-when">When to give each test</a>' : ''}</span></p>`;
     const draft = '';
     const s = slug && pw.strands.find(x => x.id === slug);
     if (!s) {
@@ -28,6 +30,19 @@
     const href = x => (x.strand === s.id ? '' : `${up}${x.strand}/`) + '#step-' + x.step;
     const chips = (lab, l) => l && l.length ? `<p class="pw-links"><b>${lab}</b> ${l.map(x => `<a href="${href(x)}">${esc(x.title)}${x.strand !== s.id ? ` <small>(${esc((pw.strands.find(q => q.id === x.strand) || {}).name || x.strand)})</small>` : ''}</a>`).join(' ')}</p>` : '';
     const links = st => chips('Builds on:', st.builds_on) + chips('Needed for:', st.needed_for);
+    // assessments: the strand test (top), and on each rung its rung tests and the grade-level unit tests (optional)
+    const A = window.AwsajAssess, T = AT.T || {};
+    const tl = l => `<a class="pw-btn pw-tb" href="${ROOT}${esc(l.href)}" target="_blank" rel="noreferrer">${esc(l.label)}</a>`;
+    const st0 = A ? A.strandTest(T, s.id) : [];
+    const when = `<section class="pw-when" id="pw-when"><h2>${ic('info', 20)} When to give the assessments</h2>
+      <p><b>Intervention pathway</b> (this page): ${A ? A.WHEN.intervention.map(esc).join(' ') : ''}</p>
+      <p><b>Grade level pathway</b>: ${A ? A.WHEN.grade.map(esc).join(' ') : ''}</p>
+      <div class="pw-tl"><b>Strand test (${esc(s.name)})</b>${st0.length ? st0.map(tl).join('') : '<span class="pw-nb">not published yet</span>'}</div></section>`;
+    const rungTests = r => { if (!A) return '';
+      const rt = A.rungTests(T, s.id, r.grade, s.name);
+      const ut = A.unitIds(T, s.id, r.grade).map(id => A.unitTests(T, id, 'Standard')[0]).filter(Boolean);
+      return `<div class="pw-tests" data-rung-tests="${r.grade}"><div class="pw-tl"><b>Rung tests</b>${rt.length ? rt.map(tl).join('') : '<span class="pw-nb">not built yet</span>'}</div>` +
+        (ut.length ? `<div class="pw-tl pw-opt-tests"><b>Grade-level unit tests (optional)</b>${ut.map(u => `<span class="pw-ut"><span>${esc(u.unit)}${u.name ? ' · ' + esc(u.name) : ''}</span>${u.links.map(tl).join('')}</span>`).join('')}</div>` : '') + `</div>`; };
     // Critical path (the power standards on the pacing guide) or the full chain; remembered on this device
     let full = false; try { full = localStorage.getItem('awsajPathway:view') === 'full'; } catch (e) { }
     const nX = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.connection).length, 0), nC = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical).length, 0), nA = s.rungs.reduce((a, r) => a + r.steps.length, 0);
@@ -35,10 +50,10 @@
     main.dataset.view = full ? 'full' : 'crit';
     main.addEventListener('click', e => { const b = e.target.closest('[data-view]'); if (!b) return; const f = b.dataset.view === 'full'; main.dataset.view = f ? 'full' : 'crit';
       main.querySelectorAll('[data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); try { localStorage.setItem('awsajPathway:view', f ? 'full' : 'crit'); } catch (err) { } });
-    main.innerHTML = top + `<h1>${ic(s.icon, 32)} ${esc(s.name)}</h1><p class="pw-about">${esc(s.about)}</p>` + banner + draft + views +
+    main.innerHTML = top + `<h1>${ic(s.icon, 32)} ${esc(s.name)}</h1><p class="pw-about">${esc(s.about)}</p>` + banner + when + draft + views +
       `<ol class="pw-ladder">` + s.rungs.map(r => { const c = GC[r.grade] || ['#ddd', '#111'];
         const step = st => `<li id="step-${esc(st.step)}" class="pw-step ${st.kind}${st.critical || st.connection ? ' crit' : ''}" data-kind="${st.kind}" data-critical="${st.critical ? 1 : st.connection ? 2 : 0}"><div class="pw-sh"><span class="pw-code">${esc(st.ccss)}</span>${st.critical ? `<span class="pw-crit" title="${st.critical_from ? 'Essential pacing step (no power standards are marked for this grade)' : 'Power standard on the pacing guide'}">Critical</span>` : ''}${st.connection ? `<span class="pw-conn" title="Not a power standard, but a critical step needs it first">Connection</span>` : ''}<span>${esc(st.title)}</span>${st.unit ? `<span class="pw-unit">${esc(st.unit)}${st.unit_name ? ' · ' + esc(st.unit_name) : ''}</span>` : ''}</div>
           ${links(st)}<div class="pw-ls">${st.lessons.map(id => { const l = by[id]; return l ? `<a class="pw-btn" href="${ROOT}${l.path}#slides" target="_blank" rel="noreferrer" data-lesson="${esc(id)}">${ic('play', 16)}${esc(l.title)}</a>` : `<span class="pw-nb">${esc(id.replace(/_/g, ' '))} (not built yet)</span>`; }).join('')}</div></li>`;
-        return `<li class="pw-rung" data-grade="${r.grade}"><div class="pw-rh"><span class="pw-g" style="background:${c[0]};color:${c[1]}">${esc(r.grade === 'PK' ? 'PK4' : r.grade.replace('G', ''))}</span><b>${esc(r.name)}</b><span>${r.steps.filter(x => x.critical).length} critical + ${r.steps.filter(x => x.connection).length} connections · ${r.steps.length} in the full chain</span></div><ol>${r.steps.map(step).join('')}</ol></li>`; }).join('') + `</ol>`;
+        return `<li class="pw-rung" data-grade="${r.grade}"><div class="pw-rh"><span class="pw-g" style="background:${c[0]};color:${c[1]}">${esc(r.grade === 'PK' ? 'PK4' : r.grade.replace('G', ''))}</span><b>${esc(r.name)}</b><span>${r.steps.filter(x => x.critical).length} critical + ${r.steps.filter(x => x.connection).length} connections · ${r.steps.length} in the full chain</span></div>${rungTests(r)}<ol>${r.steps.map(step).join('')}</ol></li>`; }).join('') + `</ol>`;
   }).catch(e => { main.innerHTML = top + `<p>Could not load the pathway (${esc(e.message)}).</p>`; });
 })();

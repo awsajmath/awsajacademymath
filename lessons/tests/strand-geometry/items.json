@@ -1,0 +1,1168 @@
+{
+ "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
+ "strand": "Geometry",
+ "slug": "geometry",
+ "pass_mark": 2,
+ "grades": [
+  "PK",
+  "K",
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "paper": {
+  "A": "strand-geometry/A.pdf",
+  "B": "strand-geometry/B.pdf"
+ },
+ "forms": {
+  "A": {
+   "name": "Form A",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "GEO-PK-A1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Choose the shape that is the same.",
+       "form_prompt": "Choose the shape that is the same.",
+       "help": "Look at the shape at the top. Find the shape that is the same. Square, hexagon or circle?",
+       "kind": "choice",
+       "choices": [
+        "square",
+        "hexagon",
+        "circle"
+       ],
+       "answer": "circle",
+       "accept": [
+        "circle",
+        "Circle",
+        "the circle"
+       ],
+       "read_aloud": "Look at the shape at the top. Find the shape that is the same. Square, hexagon or circle?",
+       "picture": "The lesson picture with a new target: frame(shp(\"circle\", 100), pad=10, fill=\"#fff7d6\") over opts(shp(\"square\", 80), shp(\"hex\", 90), shp(\"circle\", 84)): a circle in a pale yellow frame on top; below it a square, a hexagon and a circle in a row",
+       "image": "lessons/tests/strand-geometry/img/GEO-PK-A1.png",
+       "source_lesson": "pk-rotate-shapes"
+      },
+      {
+       "id": "GEO-PK-A2",
+       "n": 2,
+       "ccss": [
+        "K.G.B.4"
+       ],
+       "prompt": "Count the sides of the triangle.",
+       "form_prompt": "Count the sides of the triangle.",
+       "help": "Look at the triangle. Count its sides. How many sides does it have?",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3",
+        "three"
+       ],
+       "read_aloud": "Look at the triangle. Count its sides. How many sides does it have?",
+       "picture": "The lesson picture as it is: shp(\"tri_right\", 220, \"#8e5cc0\", 90): one big purple right triangle, turned, thick black outline",
+       "image": "lessons/tests/strand-geometry/img/GEO-PK-A2.png",
+       "source_lesson": "pk-compare-circles-and-triangles"
+      },
+      {
+       "id": "GEO-PK-A3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Choose where the teddy is.",
+       "form_prompt": "Choose where the teddy is.",
+       "help": "Look at the teddy and the table. Is the teddy on the table, under the table, or next to the table?",
+       "kind": "choice",
+       "choices": [
+        "on the table",
+        "under the table",
+        "next to the table"
+       ],
+       "answer": "on the table",
+       "accept": [
+        "on the table",
+        "on",
+        "on top of the table",
+        "on top of",
+        "on top"
+       ],
+       "read_aloud": "Look at the teddy and the table. Is the teddy on the table, under the table, or next to the table?",
+       "picture": "The lesson picture with a new position: pos(\"teddy\", \"on\", \"table\", W=420, H=300): a teddy on a table, on a gray ground line; each choice button shows a small picture of that position",
+       "image": "lessons/tests/strand-geometry/img/GEO-PK-A3.png",
+       "source_lesson": "pk-describe-position"
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "GEO-K-A1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "prompt": "Choose the name of this shape.",
+       "form_prompt": "Choose the name of this shape.",
+       "help": "Look at the shape. What is its name? Circle, triangle or square?",
+       "kind": "choice",
+       "choices": [
+        "circle",
+        "triangle",
+        "square"
+       ],
+       "answer": "triangle",
+       "accept": [
+        "triangle",
+        "Triangle"
+       ],
+       "read_aloud": "Look at the shape. What is its name? Circle, triangle or square?",
+       "picture": "The lesson picture with a new shape: one((TRI, \"blue\"), 150): one big blue flat triangle on its own, point at the top; each choice button shows the name and a small picture",
+       "image": "lessons/tests/strand-geometry/img/GEO-K-A1.png",
+       "source_lesson": "k-recognise-and-name-2d-shapes"
+      },
+      {
+       "id": "GEO-K-A2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "prompt": "Choose the solid shape.",
+       "form_prompt": "Choose the solid shape.",
+       "help": "Look at the 2 shapes. Which one is solid, A or B?",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a",
+        "the cylinder",
+        "cylinder"
+       ],
+       "read_aloud": "Look at the 2 shapes. Which one is solid, A or B?",
+       "picture": "The lesson picture with new shapes: mixrow([(\"cylinder\", \"blue\"), (\"flat\", \"circle\")], size=80): 2 shapes side by side, letters above: A a blue solid cylinder, B a flat circle",
+       "image": "lessons/tests/strand-geometry/img/GEO-K-A2.png",
+       "source_lesson": "k-recognise-and-name-3d-shapes"
+      },
+      {
+       "id": "GEO-K-A3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Choose the word: the triangle is ___ the circle.",
+       "form_prompt": "Choose the word: the triangle is ___ the circle.",
+       "help": "Look at the triangle and the circle. Is the triangle above or below the circle?",
+       "kind": "choice",
+       "choices": [
+        "above",
+        "below"
+       ],
+       "answer": "above",
+       "accept": [
+        "above",
+        "Above",
+        "above the circle"
+       ],
+       "read_aloud": "Look at the triangle and the circle. Is the triangle above or below the circle?",
+       "picture": "The lesson picture with new shapes: stack_v([\"triangle\", \"circle\"]): a triangle with a circle under it, in one column",
+       "image": "lessons/tests/strand-geometry/img/GEO-K-A3.png",
+       "source_lesson": "k-describe-position-above-and-below"
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "GEO-G1-A1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Count the sides of the shape.",
+       "form_prompt": "Count the sides of the shape.",
+       "help": "Look at the shape. Count its sides. How many sides?",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5",
+        "five"
+       ],
+       "read_aloud": "Look at the shape. Count its sides. How many sides?",
+       "picture": "The lesson picture with a new shape: shape(HOUSE, 230, \"orange\"): one big orange house-shaped pentagon (a square with a triangle roof), thick outline; the child marks each side as they count",
+       "image": "lessons/tests/strand-geometry/img/GEO-G1-A1.png",
+       "source_lesson": "g1-count-sides-on-2d-shapes"
+      },
+      {
+       "id": "GEO-G1-A2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Choose the shape with 6 sides.",
+       "form_prompt": "Choose the shape with 6 sides.",
+       "help": "Look at the 6 shapes. Which shape has 6 sides? Choose its letter.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": "D",
+       "accept": [
+        "D",
+        "d",
+        "the L shape"
+       ],
+       "read_aloud": "Look at the 6 shapes. Which shape has 6 sides? Choose its letter.",
+       "picture": "The lesson picture as it is, with a new number of sides to find: tick_grid([(SCALENE, \"pink\"), (THIN, \"orange\"), (ARROW, \"purple\"), (L_SHAPE, \"green\"), (TRI_R, \"yellow\"), (SQUARE, \"pink\")], box=False): 6 big shapes in a row, a big letter A to F under each; only D (the L shape) has 6 sides",
+       "image": "lessons/tests/strand-geometry/img/GEO-G1-A2.png",
+       "source_lesson": "g1-count-sides-on-2d-shapes"
+      },
+      {
+       "id": "GEO-G1-A3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Choose the turn the arrow makes.",
+       "form_prompt": "Choose the turn the arrow makes.",
+       "help": "Before, the arrow points left. After, it points up. Is that a quarter turn, a half turn or a full turn?",
+       "kind": "choice",
+       "choices": [
+        "quarter turn",
+        "half turn",
+        "full turn"
+       ],
+       "answer": "quarter turn",
+       "accept": [
+        "quarter turn",
+        "quarter",
+        "a quarter turn",
+        "quarter turn clockwise"
+       ],
+       "read_aloud": "Before, the arrow points left. After, it points up. Is that a quarter turn, a half turn or a full turn?",
+       "picture": "The lesson picture with new directions: before_after(\"arrow\", \"left\", \"up\", s=110): a Before box with the arrow pointing left, then an After box with the arrow pointing up",
+       "image": "lessons/tests/strand-geometry/img/GEO-G1-A3.png",
+       "source_lesson": "g1-describe-turns"
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "GEO-G2-A1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Count the vertices of the shape.",
+       "form_prompt": "Count the vertices of the shape.",
+       "help": "Look at the shape. Count the vertices, the corners. How many vertices?",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven"
+       ],
+       "read_aloud": "Look at the shape. Count the vertices, the corners. How many vertices?",
+       "picture": "The lesson picture with a new shape: pshape(\"heptagon\", 110): one regular heptagon, pale fill and thick outline, no dots on the vertices",
+       "image": "lessons/tests/strand-geometry/img/GEO-G2-A1.png",
+       "source_lesson": "g2-recognise-and-describe-2d-shapes"
+      },
+      {
+       "id": "GEO-G2-A2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "prompt": "Count the cubes in this shape.",
+       "form_prompt": "Count the cubes in this shape.",
+       "help": "Look at the shape made of cubes. Count the cubes. How many cubes?",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9",
+        "nine"
+       ],
+       "read_aloud": "Look at the shape made of cubes. Count the cubes. How many cubes?",
+       "picture": "The lesson picture with a new count: cubes([(0, 0, 0, 3, 1, 3, \"B\")], s=50): a wall of yellow cubes 3 across and 3 high, 1 cube deep, drawn in 3-D so every cube shows",
+       "image": "lessons/tests/strand-geometry/img/GEO-G2-A2.png",
+       "source_lesson": "g2-make-3d-shapes"
+      },
+      {
+       "id": "GEO-G2-A3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "prompt": "Choose how the angle compares to a right angle.",
+       "form_prompt": "Choose how the angle compares to a right angle.",
+       "help": "Look at the angle. Use your right angle checker. Is the angle smaller than a right angle, a right angle, or greater than a right angle?",
+       "kind": "choice",
+       "choices": [
+        "smaller than a right angle",
+        "a right angle",
+        "greater than a right angle"
+       ],
+       "answer": "greater than a right angle",
+       "accept": [
+        "greater than a right angle",
+        "greater",
+        "bigger",
+        "bigger than a right angle"
+       ],
+       "read_aloud": "Look at the angle. Use your right angle checker. Is the angle smaller than a right angle, a right angle, or greater than a right angle?",
+       "picture": "The lesson picture with a new size: angle(120, rot=10, L=140, arc=False, right_mark=False): 2 thick arms from a point, no arc and no right-angle mark; the child holds a paper right angle checker on it",
+       "image": "lessons/tests/strand-geometry/img/GEO-G2-A3.png",
+       "source_lesson": "g2-right-angles"
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "GEO-G3-A1",
+       "n": 1,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Count the right angles in the shape.",
+       "form_prompt": "Count the right angles in the shape.",
+       "help": "Look at the shape. Count the right angles. How many right angles are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "two"
+       ],
+       "read_aloud": "Look at the shape. Count the right angles. How many right angles are there?",
+       "picture": "The lesson picture with a new shape: qshape(\"dtrap\", 90, marks=False): a trapezoid with 2 right angles, pale fill, no marks; the child checks each corner with a paper right angle checker",
+       "image": "lessons/tests/strand-geometry/img/GEO-G3-A1.png",
+       "source_lesson": "g3-quadrilaterals"
+      },
+      {
+       "id": "GEO-G3-A2",
+       "n": 2,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Choose the name of this quadrilateral.",
+       "form_prompt": "Choose the name of this quadrilateral.",
+       "help": "Look at the sides and the angles. Is this shape a square, a rectangle or a rhombus?",
+       "kind": "choice",
+       "choices": [
+        "square",
+        "rectangle",
+        "rhombus"
+       ],
+       "answer": "rectangle",
+       "accept": [
+        "rectangle",
+        "Rectangle"
+       ],
+       "read_aloud": "Look at the sides and the angles. Is this shape a square, a rectangle or a rhombus?",
+       "picture": "The lesson picture with a new shape: qshape(\"tallrect\", 120): a tall rectangle standing up, with equal-side ticks and a right-angle square at every corner, no lengths",
+       "image": "lessons/tests/strand-geometry/img/GEO-G3-A2.png",
+       "source_lesson": "g3-quadrilaterals"
+      },
+      {
+       "id": "GEO-G3-A3",
+       "n": 3,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Choose the name of this triangle.",
+       "form_prompt": "Choose the name of this triangle.",
+       "help": "Look at the sides. They are 8 cm, 6 cm and 5 cm. Is this triangle equilateral, isosceles or scalene?",
+       "kind": "choice",
+       "choices": [
+        "equilateral",
+        "isosceles",
+        "scalene"
+       ],
+       "answer": "scalene",
+       "accept": [
+        "scalene",
+        "Scalene",
+        "scalene triangle"
+       ],
+       "read_aloud": "Look at the sides. They are 8 cm, 6 cm and 5 cm. Is this triangle equilateral, isosceles or scalene?",
+       "picture": "The lesson picture with new numbers: tri(SCA, s=55, labels=[\"8 cm\", \"6 cm\", \"5 cm\"]): one triangle with a length written beside each side",
+       "image": "lessons/tests/strand-geometry/img/GEO-G3-A3.png",
+       "source_lesson": "g3-triangles"
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "GEO-G4-A1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Choose the type of angle.",
+       "form_prompt": "Choose the type of angle.",
+       "help": "Look at the angle. Is it acute, right or obtuse?",
+       "kind": "choice",
+       "choices": [
+        "acute",
+        "right",
+        "obtuse"
+       ],
+       "answer": "obtuse",
+       "accept": [
+        "obtuse",
+        "Obtuse"
+       ],
+       "read_aloud": "Look at the angle. Is it acute, right or obtuse?",
+       "picture": "The lesson picture with a new size: angle(115, 20, r1=130): one angle of 115°, 2 rays from a point with a red arc, no number",
+       "image": "lessons/tests/strand-geometry/img/GEO-G4-A1.png",
+       "source_lesson": "g4-classify-angles"
+      },
+      {
+       "id": "GEO-G4-A2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle.",
+       "help": "The whole angle is 120 degrees. One part is 45 degrees. How many degrees is the other part?",
+       "kind": "measure",
+       "choices": [],
+       "answer": "75°",
+       "accept": [
+        "75",
+        "75°",
+        "75 °",
+        "75 degrees",
+        "seventy-five",
+        "seventy-five degrees",
+        "seventy five"
+       ],
+       "read_aloud": "The whole angle is 120 degrees. One part is 45 degrees. How many degrees is the other part?",
+       "picture": "The lesson picture with new numbers: angle_split([45, 75], unknown=1, whole=\"120°\", R=190): one angle split by a ray into 2 parts, one labeled 45°, the other ?, with an outer arc labeled 120°",
+       "image": "lessons/tests/strand-geometry/img/GEO-G4-A2.png",
+       "source_lesson": "g4-calculate-angles-around-a-point"
+      },
+      {
+       "id": "GEO-G4-A3",
+       "n": 3,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Count the lines of symmetry of the rhombus.",
+       "form_prompt": "Count the lines of symmetry of the rhombus.",
+       "help": "Look at the rhombus. How many lines of symmetry does it have?",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "two"
+       ],
+       "read_aloud": "Look at the rhombus. How many lines of symmetry does it have?",
+       "picture": "The lesson picture with a new shape: sshape(\"rhombus\", s=110, write=True): one rhombus standing on a corner like a diamond, pale fill; no lines drawn on it",
+       "image": "lessons/tests/strand-geometry/img/GEO-G4-A3.png",
+       "source_lesson": "g4-lines-of-symmetry"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "GEO-G5-A1",
+       "n": 1,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Choose the shape with 2 pairs of parallel sides.",
+       "form_prompt": "Choose the shape with 2 pairs of parallel sides.",
+       "help": "Look at the arrows on the sides. Which shape has 2 pairs of parallel sides, A or B?",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a",
+        "the rhombus",
+        "rhombus"
+       ],
+       "read_aloud": "Look at the arrows on the sides. Which shape has 2 pairs of parallel sides, A or B?",
+       "picture": "The lesson picture with new shapes: quads_row([\"rhombus\", \"trapezoid\"], marks=[\"arrows\"], gap=14): 2 lettered quadrilaterals with parallel-side arrows: A a rhombus (2 pairs of arrows), B a trapezoid (1 pair)",
+       "image": "lessons/tests/strand-geometry/img/GEO-G5-A1.png",
+       "source_lesson": "g5-classify-two-dimensional-figures-in-a-hierarchy"
+      },
+      {
+       "id": "GEO-G5-A2",
+       "n": 2,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Find the missing angle in the triangle.",
+       "form_prompt": "Find the missing angle in the triangle.",
+       "help": "A triangle has angles of 48 degrees and 72 degrees. How many degrees is the missing angle?",
+       "kind": "measure",
+       "choices": [],
+       "answer": "60°",
+       "accept": [
+        "60",
+        "60°",
+        "60 °",
+        "60 degrees",
+        "sixty",
+        "sixty degrees"
+       ],
+       "read_aloud": "A triangle has angles of 48 degrees and 72 degrees. How many degrees is the missing angle?",
+       "picture": "The lesson picture with new numbers: triangle_angles(48, 72): a pale orange triangle with angles labeled 48° and 72° and a red ? at the third",
+       "image": "lessons/tests/strand-geometry/img/GEO-G5-A2.png",
+       "source_lesson": "g5-classify-two-dimensional-figures-in-a-hierarchy"
+      },
+      {
+       "id": "GEO-G5-A3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "Write the coordinates of the missing corner of the rectangle.",
+       "form_prompt": "Write the coordinates of the missing corner of the rectangle.",
+       "help": "Three corners of a rectangle are plotted. Find the fourth corner. Write its coordinates.",
+       "kind": "text",
+       "choices": [],
+       "answer": "(1, 4)",
+       "accept": [
+        "(1, 4)",
+        "(1,4)",
+        "1, 4",
+        "1,4",
+        "1 4"
+       ],
+       "read_aloud": "Three corners of a rectangle are plotted. Find the fourth corner. Write its coordinates.",
+       "picture": "The lesson picture with new numbers: RG([(1, 1, \"\"), (5, 1, \"\"), (5, 4, \"\")], lines=[([(1, 1), (5, 1), (5, 4)], False, \"#888\")], write=True): a first-quadrant grid 0 to 10, 3 unlabeled corner dots joined by gray lines",
+       "image": "lessons/tests/strand-geometry/img/GEO-G5-A3.png",
+       "source_lesson": "g5-the-first-quadrant"
+      }
+     ]
+    }
+   ]
+  },
+  "B": {
+   "name": "Form B",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "GEO-PK-B1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Choose the shape that is the same.",
+       "form_prompt": "Choose the shape that is the same.",
+       "help": "Look at the shape at the top. Find the shape that is the same. Square, hexagon or circle?",
+       "kind": "choice",
+       "choices": [
+        "square",
+        "hexagon",
+        "circle"
+       ],
+       "answer": "square",
+       "accept": [
+        "square",
+        "Square",
+        "the square"
+       ],
+       "read_aloud": "Look at the shape at the top. Find the shape that is the same. Square, hexagon or circle?",
+       "picture": "The lesson picture with a new target: frame(shp(\"square\", 100), pad=10, fill=\"#fff7d6\") over opts(shp(\"square\", 80), shp(\"hex\", 90), shp(\"circle\", 84)): a square in a pale yellow frame on top; below it a square, a hexagon and a circle in a row",
+       "image": "lessons/tests/strand-geometry/img/GEO-PK-B1.png",
+       "source_lesson": "pk-rotate-shapes"
+      },
+      {
+       "id": "GEO-PK-B2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Count the sides of the turned square.",
+       "form_prompt": "Count the sides of the turned square.",
+       "help": "Look at the 2 squares. One square is turned. Count the sides of the turned square. How many sides?",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four"
+       ],
+       "read_aloud": "Look at the 2 squares. One square is turned. Count the sides of the turned square. How many sides?",
+       "picture": "The lesson picture as it is: side(shape(\"square\", 120), shape(\"square\", 110, rot=45), gap=60): 2 blue squares side by side, the second turned onto its corner",
+       "image": "lessons/tests/strand-geometry/img/GEO-PK-B2.png",
+       "source_lesson": "pk-identify-and-name-shapes-with-4-sides"
+      },
+      {
+       "id": "GEO-PK-B3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Choose where the teddy is.",
+       "form_prompt": "Choose where the teddy is.",
+       "help": "Look at the teddy and the table. Is the teddy on the table, under the table, or next to the table?",
+       "kind": "choice",
+       "choices": [
+        "on the table",
+        "under the table",
+        "next to the table"
+       ],
+       "answer": "next to the table",
+       "accept": [
+        "next to the table",
+        "next to",
+        "next",
+        "beside the table",
+        "beside"
+       ],
+       "read_aloud": "Look at the teddy and the table. Is the teddy on the table, under the table, or next to the table?",
+       "picture": "The lesson picture with a new position: pos(\"teddy\", \"next\", \"table\", W=420, H=300): a teddy next to a table, on a gray ground line; each choice button shows a small picture of that position",
+       "image": "lessons/tests/strand-geometry/img/GEO-PK-B3.png",
+       "source_lesson": "pk-describe-position"
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "GEO-K-B1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "prompt": "Choose the name of this shape.",
+       "form_prompt": "Choose the name of this shape.",
+       "help": "Look at the shape. It is turned a little. What is its name? Triangle, circle or square?",
+       "kind": "choice",
+       "choices": [
+        "triangle",
+        "circle",
+        "square"
+       ],
+       "answer": "square",
+       "accept": [
+        "square",
+        "Square"
+       ],
+       "read_aloud": "Look at the shape. It is turned a little. What is its name? Triangle, circle or square?",
+       "picture": "The lesson picture with a new shape: one((SQ_T, \"blue\"), 150): one big blue flat square on its own, turned a little; each choice button shows the name and a small picture",
+       "image": "lessons/tests/strand-geometry/img/GEO-K-B1.png",
+       "source_lesson": "k-recognise-and-name-2d-shapes"
+      },
+      {
+       "id": "GEO-K-B2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "prompt": "Choose the flat shape.",
+       "form_prompt": "Choose the flat shape.",
+       "help": "Look at the 2 shapes. Which one is flat, A or B?",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b",
+        "the triangle",
+        "triangle"
+       ],
+       "read_aloud": "Look at the 2 shapes. Which one is flat, A or B?",
+       "picture": "The lesson picture with new shapes: mixrow([(\"cone\", \"blue\"), (\"flat\", \"triangle\")], size=80): 2 shapes side by side, letters above: A a blue solid cone, B a flat triangle",
+       "image": "lessons/tests/strand-geometry/img/GEO-K-B2.png",
+       "source_lesson": "k-recognise-and-name-3d-shapes"
+      },
+      {
+       "id": "GEO-K-B3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Choose the word: the heart is ___ the star.",
+       "form_prompt": "Choose the word: the heart is ___ the star.",
+       "help": "Look at the star and the heart. Is the heart above or below the star?",
+       "kind": "choice",
+       "choices": [
+        "above",
+        "below"
+       ],
+       "answer": "below",
+       "accept": [
+        "below",
+        "Below",
+        "below the star"
+       ],
+       "read_aloud": "Look at the star and the heart. Is the heart above or below the star?",
+       "picture": "The lesson picture with new shapes: stack_v([\"star\", \"heart\"]): a star with a heart under it, in one column",
+       "image": "lessons/tests/strand-geometry/img/GEO-K-B3.png",
+       "source_lesson": "k-describe-position-above-and-below"
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "GEO-G1-B1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Count the sides of the shape.",
+       "form_prompt": "Count the sides of the shape.",
+       "help": "Look at the shape. Count its sides. How many sides?",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six"
+       ],
+       "read_aloud": "Look at the shape. Count its sides. How many sides?",
+       "picture": "The lesson picture with a new shape: shape(C_HEX, 230, \"purple\"): one big purple C-shaped hexagon, thick outline; the child marks each side as they count",
+       "image": "lessons/tests/strand-geometry/img/GEO-G1-B1.png",
+       "source_lesson": "g1-count-sides-on-2d-shapes"
+      },
+      {
+       "id": "GEO-G1-B2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Choose the shape with 5 sides.",
+       "form_prompt": "Choose the shape with 5 sides.",
+       "help": "Look at the 6 shapes. Which shape has 5 sides? Choose its letter.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b",
+        "the house",
+        "the house shape",
+        "pentagon"
+       ],
+       "read_aloud": "Look at the 6 shapes. Which shape has 5 sides? Choose its letter.",
+       "picture": "The lesson picture as it is, with a new number of sides to find: tick_grid([(HEX, \"orange\"), (HOUSE, \"purple\"), (C_HEX, \"pink\"), (L_SHAPE, \"blue\"), (star(6), \"green\"), (NOTCH8, \"yellow\")], box=False): 6 big shapes in a row, a big letter A to F under each; only B (the house) has 5 sides",
+       "image": "lessons/tests/strand-geometry/img/GEO-G1-B2.png",
+       "source_lesson": "g1-count-sides-on-2d-shapes"
+      },
+      {
+       "id": "GEO-G1-B3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Choose the turn the arrow makes.",
+       "form_prompt": "Choose the turn the arrow makes.",
+       "help": "Before, the arrow points right. After, it points left. Is that a quarter turn, a half turn or a full turn?",
+       "kind": "choice",
+       "choices": [
+        "quarter turn",
+        "half turn",
+        "full turn"
+       ],
+       "answer": "half turn",
+       "accept": [
+        "half turn",
+        "half",
+        "a half turn"
+       ],
+       "read_aloud": "Before, the arrow points right. After, it points left. Is that a quarter turn, a half turn or a full turn?",
+       "picture": "The lesson picture with new directions: before_after(\"arrow\", \"right\", \"left\", s=110): a Before box with the arrow pointing right, then an After box with the arrow pointing left",
+       "image": "lessons/tests/strand-geometry/img/GEO-G1-B3.png",
+       "source_lesson": "g1-describe-turns"
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "GEO-G2-B1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Count the vertices of the shape.",
+       "form_prompt": "Count the vertices of the shape.",
+       "help": "Look at the shape. Count the vertices, the corners. How many vertices?",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8",
+        "eight"
+       ],
+       "read_aloud": "Look at the shape. Count the vertices, the corners. How many vertices?",
+       "picture": "The lesson picture with a new shape: pshape(\"oct_irr\", 110): one uneven 8-sided shape with a step cut into it, pale fill and thick outline, no dots on the vertices",
+       "image": "lessons/tests/strand-geometry/img/GEO-G2-B1.png",
+       "source_lesson": "g2-recognise-and-describe-2d-shapes"
+      },
+      {
+       "id": "GEO-G2-B2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "prompt": "Count the cubes in this shape.",
+       "form_prompt": "Count the cubes in this shape.",
+       "help": "Look at the shape made of cubes. Count the cubes. How many cubes?",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10",
+        "ten"
+       ],
+       "read_aloud": "Look at the shape made of cubes. Count the cubes. How many cubes?",
+       "picture": "The lesson picture with a new count: cubes([(0, 0, 0, 5, 1, 2, \"B\")], s=50): a wall of yellow cubes 5 across and 2 high, 1 cube deep, drawn in 3-D so every cube shows",
+       "image": "lessons/tests/strand-geometry/img/GEO-G2-B2.png",
+       "source_lesson": "g2-make-3d-shapes"
+      },
+      {
+       "id": "GEO-G2-B3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "prompt": "Choose how the angle compares to a right angle.",
+       "form_prompt": "Choose how the angle compares to a right angle.",
+       "help": "Look at the angle. Use your right angle checker. Is the angle smaller than a right angle, a right angle, or greater than a right angle?",
+       "kind": "choice",
+       "choices": [
+        "smaller than a right angle",
+        "a right angle",
+        "greater than a right angle"
+       ],
+       "answer": "smaller than a right angle",
+       "accept": [
+        "smaller than a right angle",
+        "smaller",
+        "less than a right angle",
+        "less"
+       ],
+       "read_aloud": "Look at the angle. Use your right angle checker. Is the angle smaller than a right angle, a right angle, or greater than a right angle?",
+       "picture": "The lesson picture with a new size: angle(45, rot=10, L=140, arc=False, right_mark=False): 2 thick arms from a point, no arc and no right-angle mark; the child holds a paper right angle checker on it",
+       "image": "lessons/tests/strand-geometry/img/GEO-G2-B3.png",
+       "source_lesson": "g2-right-angles"
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "GEO-G3-B1",
+       "n": 1,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Count the right angles in the shape.",
+       "form_prompt": "Count the right angles in the shape.",
+       "help": "Look at the shape. Count the right angles. How many right angles are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four"
+       ],
+       "read_aloud": "Look at the shape. Count the right angles. How many right angles are there?",
+       "picture": "The lesson picture with a new shape: qshape(\"tallrect\", 90, marks=False): a tall rectangle standing up, pale fill, no marks; the child checks each corner with a paper right angle checker",
+       "image": "lessons/tests/strand-geometry/img/GEO-G3-B1.png",
+       "source_lesson": "g3-quadrilaterals"
+      },
+      {
+       "id": "GEO-G3-B2",
+       "n": 2,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Choose the name of this quadrilateral.",
+       "form_prompt": "Choose the name of this quadrilateral.",
+       "help": "Look at the sides and the angles. Is this shape a square, a rectangle or a rhombus?",
+       "kind": "choice",
+       "choices": [
+        "square",
+        "rectangle",
+        "rhombus"
+       ],
+       "answer": "rhombus",
+       "accept": [
+        "rhombus",
+        "Rhombus"
+       ],
+       "read_aloud": "Look at the sides and the angles. Is this shape a square, a rectangle or a rhombus?",
+       "picture": "The lesson picture, turned: qshape(\"rhombus\", 130, rot=90): a rhombus turned to stand up, with an equal-side tick on all 4 sides and no right-angle marks",
+       "image": "lessons/tests/strand-geometry/img/GEO-G3-B2.png",
+       "source_lesson": "g3-quadrilaterals"
+      },
+      {
+       "id": "GEO-G3-B3",
+       "n": 3,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Choose the name of this triangle.",
+       "form_prompt": "Choose the name of this triangle.",
+       "help": "Look at the sides. They are 9 cm, 6 cm and 4 cm. Is this triangle equilateral, isosceles or scalene?",
+       "kind": "choice",
+       "choices": [
+        "equilateral",
+        "isosceles",
+        "scalene"
+       ],
+       "answer": "scalene",
+       "accept": [
+        "scalene",
+        "Scalene",
+        "scalene triangle"
+       ],
+       "read_aloud": "Look at the sides. They are 9 cm, 6 cm and 4 cm. Is this triangle equilateral, isosceles or scalene?",
+       "picture": "The lesson picture with new numbers: tri(SCA, s=55, labels=[\"9 cm\", \"6 cm\", \"4 cm\"]): one triangle with a length written beside each side",
+       "image": "lessons/tests/strand-geometry/img/GEO-G3-B3.png",
+       "source_lesson": "g3-triangles"
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "GEO-G4-B1",
+       "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "prompt": "Choose the type of angle.",
+       "form_prompt": "Choose the type of angle.",
+       "help": "Look at the angle. Is it acute, right or obtuse?",
+       "kind": "choice",
+       "choices": [
+        "acute",
+        "right",
+        "obtuse"
+       ],
+       "answer": "acute",
+       "accept": [
+        "acute",
+        "Acute"
+       ],
+       "read_aloud": "Look at the angle. Is it acute, right or obtuse?",
+       "picture": "The lesson picture with a new size: angle(65, 15, r1=130): one angle of 65°, 2 rays from a point with a red arc, no number",
+       "image": "lessons/tests/strand-geometry/img/GEO-G4-B1.png",
+       "source_lesson": "g4-classify-angles"
+      },
+      {
+       "id": "GEO-G4-B2",
+       "n": 2,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle.",
+       "help": "The whole angle is 135 degrees. One part is 50 degrees. How many degrees is the other part?",
+       "kind": "measure",
+       "choices": [],
+       "answer": "85°",
+       "accept": [
+        "85",
+        "85°",
+        "85 °",
+        "85 degrees",
+        "eighty-five",
+        "eighty-five degrees",
+        "eighty five"
+       ],
+       "read_aloud": "The whole angle is 135 degrees. One part is 50 degrees. How many degrees is the other part?",
+       "picture": "The lesson picture with new numbers: angle_split([50, 85], unknown=1, whole=\"135°\", R=190): one angle split by a ray into 2 parts, one labeled 50°, the other ?, with an outer arc labeled 135°",
+       "image": "lessons/tests/strand-geometry/img/GEO-G4-B2.png",
+       "source_lesson": "g4-calculate-angles-around-a-point"
+      },
+      {
+       "id": "GEO-G4-B3",
+       "n": 3,
+       "ccss": [
+        "4.G.A.3"
+       ],
+       "prompt": "Count the lines of symmetry of the trapezoid.",
+       "form_prompt": "Count the lines of symmetry of the trapezoid.",
+       "help": "Look at the trapezoid. Its 2 slanted sides are the same length. How many lines of symmetry does it have?",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1",
+        "one"
+       ],
+       "read_aloud": "Look at the trapezoid. Its 2 slanted sides are the same length. How many lines of symmetry does it have?",
+       "picture": "The lesson picture with a new shape: sshape(\"trapezoid\", s=110, write=True): one trapezoid with 2 equal slanted sides, pale fill; no lines drawn on it",
+       "image": "lessons/tests/strand-geometry/img/GEO-G4-B3.png",
+       "source_lesson": "g4-lines-of-symmetry"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "GEO-G5-B1",
+       "n": 1,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Choose the shape with 2 pairs of parallel sides.",
+       "form_prompt": "Choose the shape with 2 pairs of parallel sides.",
+       "help": "Look at the arrows on the sides. Which shape has 2 pairs of parallel sides, A or B?",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b",
+        "the rectangle",
+        "rectangle"
+       ],
+       "read_aloud": "Look at the arrows on the sides. Which shape has 2 pairs of parallel sides, A or B?",
+       "picture": "The lesson picture with new shapes: quads_row([\"kite\", \"rectangle\"], marks=[\"arrows\"], gap=14): 2 lettered quadrilaterals with parallel-side arrows: A a kite (no arrows), B a rectangle (2 pairs)",
+       "image": "lessons/tests/strand-geometry/img/GEO-G5-B1.png",
+       "source_lesson": "g5-classify-two-dimensional-figures-in-a-hierarchy"
+      },
+      {
+       "id": "GEO-G5-B2",
+       "n": 2,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Find the missing angle in the triangle.",
+       "form_prompt": "Find the missing angle in the triangle.",
+       "help": "A triangle has angles of 35 degrees and 80 degrees. How many degrees is the missing angle?",
+       "kind": "measure",
+       "choices": [],
+       "answer": "65°",
+       "accept": [
+        "65",
+        "65°",
+        "65 °",
+        "65 degrees",
+        "sixty-five",
+        "sixty-five degrees",
+        "sixty five"
+       ],
+       "read_aloud": "A triangle has angles of 35 degrees and 80 degrees. How many degrees is the missing angle?",
+       "picture": "The lesson picture with new numbers: triangle_angles(35, 80): a pale orange triangle with angles labeled 35° and 80° and a red ? at the third",
+       "image": "lessons/tests/strand-geometry/img/GEO-G5-B2.png",
+       "source_lesson": "g5-classify-two-dimensional-figures-in-a-hierarchy"
+      },
+      {
+       "id": "GEO-G5-B3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "Write the coordinates of the missing corner of the rectangle.",
+       "form_prompt": "Write the coordinates of the missing corner of the rectangle.",
+       "help": "Three corners of a rectangle are plotted. Find the fourth corner. Write its coordinates.",
+       "kind": "text",
+       "choices": [],
+       "answer": "(2, 5)",
+       "accept": [
+        "(2, 5)",
+        "(2,5)",
+        "2, 5",
+        "2,5",
+        "2 5"
+       ],
+       "read_aloud": "Three corners of a rectangle are plotted. Find the fourth corner. Write its coordinates.",
+       "picture": "The lesson picture with new numbers: RG([(2, 2, \"\"), (6, 2, \"\"), (6, 5, \"\")], lines=[([(2, 2), (6, 2), (6, 5)], False, \"#888\")], write=True): a first-quadrant grid 0 to 10, 3 unlabeled corner dots joined by gray lines",
+       "image": "lessons/tests/strand-geometry/img/GEO-G5-B3.png",
+       "source_lesson": "g5-the-first-quadrant"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

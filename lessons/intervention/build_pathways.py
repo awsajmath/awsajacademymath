@@ -48,7 +48,8 @@ def build():
     Every published small step sits on the rung of its own grade in its unit's strand (a lesson with no CCSS code is
     placed by its unit, like every other step). Core = the step is on the grade's Essential pacing (the steps a student
     must have); optional = on Standard or Priority pacing only, or on no pacing (WRM block siblings, Leftovers).
-    Order in a rung: core first, then optional; within each, prerequisite (calendar then WRM) order.
+    Order in a rung: prerequisite (calendar then WRM) order, so a step follows the steps it requires (core and optional
+    mixed on purpose: the critical path and the full chain read the same way).
     """
     sys.path.insert(0, SDIR)
     import strandlib as S

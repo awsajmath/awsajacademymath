@@ -131,7 +131,7 @@ async function site(b, W, H) {
   const labels = await p.evaluate(() => [...document.querySelectorAll('[data-pathway]')].map(b => b.textContent));
   ok(/^Grade level pathway/.test(labels[0]) && /^Intervention pathway/.test(labels[1]), `${L}: "Grade level pathway" | "Intervention pathway" ${JSON.stringify(labels)}`);
   await p.click('[data-pathway=intervention]'); await p.waitForSelector('#maStrands [data-strand]');
-  ok(await p.evaluate(() => /Give the strand pre-test\. The result tells you where to start each student\./.test((document.querySelector('#maBanner') || {}).textContent || '') && !/to be confirmed/i.test(document.body.innerText)), `${L}: the pre-test banner, no "to be confirmed"`);
+  ok(await p.evaluate(() => /Give the strand test at the start of each unit\. The result tells you where to start each student\./.test((document.querySelector('#maBanner') || {}).textContent || '') && !/to be confirmed/i.test(document.body.innerText)), `${L}: the strand test banner, no "to be confirmed"`);
   const names = await p.evaluate(() => [...document.querySelectorAll('#maStrands [data-strand]')].map(b => b.dataset.strand + '=' + b.querySelector('b').textContent));
   ok(names.join('|') === STRANDS.map(([id, n]) => id + '=' + n).join('|'), `${L}: the 7 strands, names and slugs ${JSON.stringify(names)}`);
   await inv(p, `${L} intervention`);
@@ -144,7 +144,8 @@ async function site(b, W, H) {
   });
   const GO = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
   ok(sv.rungs.length >= 4 && sv.rungs.every((r, i) => !i || GO.indexOf(r.g) > GO.indexOf(sv.rungs[i - 1].g)), `${L}: rungs by grade, low to high (${sv.rungs.map(r => r.g).join(' ')})`);
-  ok(sv.rungs.every(r => r.steps.every(([n, k], i) => n === i + 1 && (!i || !(k === 'core' && r.steps[i - 1][1] === 'optional')))), `${L}: each rung: steps 1..n, core first then optional`);
+  // steps are in prerequisite order on purpose (a step follows the steps it requires; critical first is NOT required): pathways.json is checked below
+  ok(sv.rungs.every(r => r.steps.every(([n], i) => !i || n > r.steps[i - 1][0])), `${L}: each rung: steps in order (the Critical path view shows a subset of 1..n)`);
   ok(!sv.draft && sv.page === 'lessons/intervention/fractions-decimals-percentages/', `${L}: built from the chains (no draft note) and the ladder's own page (${sv.page})`);
   const missing = sv.links.filter(h => !fs.existsSync(path.join(ROOT, h.split('#')[0], 'index.html')));
   ok(sv.links.length > 10 && !missing.length, `${L}: every strand lesson link is a real lesson (${sv.links.length}, missing ${missing.slice(0, 3).join(', ')})`);
@@ -155,13 +156,15 @@ async function site(b, W, H) {
   const bad = [];
   pw.strands.forEach(s => s.rungs.forEach((r, ri) => {
     if (ri && GO.indexOf(r.grade) <= GO.indexOf(s.rungs[ri - 1].grade)) bad.push(s.id + ' rung order ' + r.grade);
+    const at = {}; r.steps.forEach((st, i) => { at[st.step] = i; });
     r.steps.forEach((st, i) => {
       if (st.level !== i + 1) bad.push(s.id + ' level ' + st.level);
-      if (i && st.kind === 'core' && r.steps[i - 1].kind === 'optional') bad.push(s.id + ' core after optional ' + st.ccss);
+      // prerequisite order (build_pathways.py, on purpose): every step it requires on this rung comes before it
+      (st.requires || []).forEach(q => { if (q in at && at[q] > i) bad.push(s.id + ' ' + st.step + ' before its prerequisite ' + q); });
       st.lessons.forEach(id => { if (!ix[id]) { if (st.built !== false) bad.push('no lesson ' + id); } else if (ix[id].grade !== r.grade) bad.push('other grade ' + id); });
     });
   }));
-  ok(!bad.length, `${L}: pathways.json rungs in order with real lessons of their grade (${bad.slice(0, 4).join(', ')})`);
+  ok(!bad.length, `${L}: pathways.json rungs in order, steps in prerequisite order, real lessons of their grade (${bad.slice(0, 4).join(', ')})`);
   ok(await p.evaluate(() => { const t = document.querySelector('#maLessons').innerText; return !/\u2014/.test(t) && !/\bTA\b|teaching assistant/i.test(t); }), `${L}: wording in the lesson navigation: no em dashes, no "TA"`);
   await inv(p, `${L} strand`);
   await shot(p, `site-strand-fractions-${W}`);
@@ -174,7 +177,7 @@ async function site(b, W, H) {
   await inv(p, `${L} reload`);
   // ---- the static pages
   await p.goto(BASE + 'lessons/intervention/'); await p.waitForSelector('.pw-tile', { timeout: 10000 });
-  ok(await p.evaluate(n => document.querySelectorAll('.pw-tile').length === 7 && [...document.querySelectorAll('.pw-tile b')].map(b => b.textContent).join('|') === n && /Give the strand pre-test/.test(document.body.innerText), STRANDS.map(x => x[1]).join('|')), `${L}: /lessons/intervention/ lists the 7 strands with the banner`);
+  ok(await p.evaluate(n => document.querySelectorAll('.pw-tile').length === 7 && [...document.querySelectorAll('.pw-tile b')].map(b => b.textContent).join('|') === n && /Give the strand test/.test(document.body.innerText), STRANDS.map(x => x[1]).join('|')), `${L}: /lessons/intervention/ lists the 7 strands with the banner`);
   await inv(p, `${L} intervention page`);
   await shot(p, `page-intervention-${W}`);
   await p.click('.pw-tile[data-strand=measurement]'); await p.waitForSelector('.pw-rung', { timeout: 10000 });
@@ -182,6 +185,10 @@ async function site(b, W, H) {
   ok(/\/lessons\/intervention\/measurement\/$/.test(lad.url) && lad.rungs[0] === 'PK' && lad.rungs[lad.rungs.length - 1] === 'G5' && lad.links.length > 10, `${L}: /lessons/intervention/measurement/ is the ladder ${JSON.stringify(lad.rungs)}`);
   const miss2 = lad.links.filter(h => !fs.existsSync(path.join(ROOT, decodeURIComponent(h), 'index.html')));
   ok(!miss2.length, `${L}: ladder page links are real lessons (${miss2.slice(0, 2).join(', ')})`);
+  // strand tests (Phase 3): "When to give the assessments", Form A / B and keys, each a real file; a test row on every rung
+  await p.waitForSelector('#pw-when', { timeout: 10000 });
+  const stl = await p.evaluate(() => ({ t: [...document.querySelectorAll('#pw-when a.pw-btn')].map(a => a.textContent + '=' + new URL(a.href).pathname), rungs: document.querySelectorAll('.pw-rung [data-rung-tests]').length }));
+  ok(stl.t.length === 4 && stl.t.every(x => /^Form [AB]( key)?=\/lessons\/tests\/strand-measurement\/[AB](-key)?\.pdf$/.test(x) && fs.existsSync(path.join(ROOT, x.split('=')[1]))) && stl.rungs === 7, `${L}: ladder page strand test links and rung test rows ${JSON.stringify(stl)}`);
   await inv(p, `${L} ladder page`);
   await shot(p, `page-ladder-measurement-${W}`);
   await ctx.close();
@@ -284,7 +291,9 @@ async function streams(b, W, H) {
   // Essential pacing labels on the pacing guide
   await p.evaluate(() => { localStorage.setItem('awsaj_route', JSON.stringify({ g: 'G5' })); localStorage.setItem('awsaj_grade_sub_G5', JSON.stringify('weekly')); });
   await p.reload(); await p.waitForTimeout(2000);
-  const pg = await p.evaluate(() => document.body.innerText);
+  // (the "When to give the assessments" panels name both pathways on purpose: the curriculum lead, 28 Nov; the pacing labels must not)
+  const pg = await p.evaluate(() => { const c = document.body.cloneNode(true); c.querySelectorAll('[data-assess-when]').forEach(x => x.remove()); document.body.appendChild(c); c.style.position = 'absolute'; const t = c.innerText; c.remove(); return t; });
+  ok(await p.evaluate(() => document.querySelectorAll('[data-assess-when]').length > 0), `${L}: pacing guide: "When to give the assessments" under each unit`);
   ok(/ESSENTIAL/.test(pg) && /ESSENTIAL \d+ · PICK ONE/.test(pg) && !/intervention/i.test(pg) && !/\bTA\b/.test(pg), `${L}: pacing guide: Essential labels, no "Intervention", no "TA"`);
   await shot5(p, `pacing-essential-${W}`);
   await p.evaluate(() => { localStorage.setItem('awsaj_grade_sub_G5', JSON.stringify('overview')); localStorage.removeItem('awsaj_route'); });
