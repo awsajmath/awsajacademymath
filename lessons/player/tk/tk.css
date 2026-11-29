@@ -315,13 +315,13 @@ body:has(#fbm.open) .wy-coach { display: none !important; }
    each reading's label sits above its value, the buttons are 48 px, less padding. Classic windows keep their 56 px controls */
 html.aplus .wyt.narrow .wy-fields { gap: 6px 12px; }
 html.aplus .wyt.narrow .wy-f { flex-direction: column; align-items: flex-start; gap: 2px; font-size: calc(14px * var(--z, 1)); line-height: 1.15; }
-html.aplus .wyt.narrow .wy-f button { min-height: 48px; min-width: 60px; padding: 0 10px; font-size: calc(26px * var(--z, 1)); }
+html.aplus .wyt.narrow .wy-f button { min-height: 56px; min-width: 60px; padding: 0 10px; font-size: calc(26px * var(--z, 1)); }
 html.aplus .wyt.narrow .wy-f.big button { min-width: 84px; font-size: calc(30px * var(--z, 1)); }
 html.aplus .wyt.narrow .wy-vals { gap: 6px 10px; }
 html.aplus .wyt.narrow .wy-right { gap: 6px; }
 html.aplus .wyt.narrow .wy-seg { padding: 2px; border-radius: 14px; }
-html.aplus .wyt.narrow .wy-seg button, html.aplus .wyt.narrow .wy-tb, html.aplus .wyt.narrow .wy-set button { min-height: 48px; min-width: 48px; }
-html.aplus .wyt.narrow .wy-eye { min-height: 48px; min-width: 48px; padding: 0 12px; }
+html.aplus .wyt.narrow .wy-seg button, html.aplus .wyt.narrow .wy-tb, html.aplus .wyt.narrow .wy-set button { min-height: 56px; min-width: 56px; padding: 0 8px; }
+html.aplus .wyt.narrow .wy-eye { min-height: 56px; min-width: 56px; padding: 0 12px; }
 html.aplus .wyt.narrow .wy-top { padding: 4px 8px 4px 10px; }
 /* column headings over narrow columns (bundles in a deck tab): the name above, 44 px − + below, inside the column */
 .wyt .wy-head.tight .wy-colh { flex-wrap: wrap; align-content: center; gap: 2px 4px; height: calc(100% - 4px); top: 2px; padding: 0 2px; }
