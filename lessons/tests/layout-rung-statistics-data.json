@@ -1,0 +1,52 @@
+{
+ "RUNG.statistics-data.G1 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 3
+ },
+ "RUNG.statistics-data.G1 rung-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.statistics-data.G2 rung-pre": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.statistics-data.G2 rung-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.statistics-data.G3 rung-pre": {
+  "pages": 1,
+  "fail": 0,
+  "warn": 0
+ },
+ "RUNG.statistics-data.G3 rung-post": {
+  "pages": 1,
+  "fail": 0,
+  "warn": 0
+ },
+ "RUNG.statistics-data.G4 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 0
+ },
+ "RUNG.statistics-data.G4 rung-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 0
+ },
+ "RUNG.statistics-data.G5 rung-pre": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.statistics-data.G5 rung-post": {
+  "pages": 1,
+  "fail": 0,
+  "warn": 1
+ }
+}

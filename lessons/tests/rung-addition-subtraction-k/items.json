@@ -1,0 +1,896 @@
+{
+ "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.addition-subtraction.K",
+ "name": "Addition and Subtraction, Kindergarten",
+ "grade": "K",
+ "strand": "Addition and Subtraction",
+ "slug": "rung-addition-subtraction-k",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "K_Number_bonds_to_10",
+     "title": "Number bonds to 10",
+     "week": "W12",
+     "codes": [
+      "K.OA.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Fact_families_the_eight_facts",
+     "title": "Fact families - the eight facts",
+     "week": "W13",
+     "codes": [
+      "K.OA.A.1",
+      "1.OA.B.3",
+      "1.OA.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Subtraction_on_a_number_line",
+     "title": "Subtraction on a number line",
+     "week": "W14",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Add_subtract_within_5_column",
+     "title": "Add and subtract within 5 written vertically (column form)",
+     "week": "W15",
+     "codes": [
+      "K.OA.A.5"
+     ],
+     "tested": false
+    },
+    {
+     "id": "K_Add_or_subtract_1_or_2",
+     "title": "Add or subtract 1 or 2",
+     "week": "W15",
+     "codes": [
+      "K.OA.A.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Add_by_counting_on_within_20",
+     "title": "Add by counting on within 10",
+     "week": "W15",
+     "codes": [
+      "K.OA.A.2",
+      "K.OA.A.1",
+      "K.CC.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Doubles",
+     "title": "Doubles",
+     "week": "W16",
+     "codes": [
+      "K.OA.A.1",
+      "1.OA.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Subtraction_finding_the_difference",
+     "title": "Subtraction - finding the difference",
+     "week": "W17",
+     "codes": [
+      "K.OA.A.1",
+      "1.OA.C.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Missing_number_problems",
+     "title": "Missing number problems",
+     "week": "W17",
+     "codes": [
+      "K.OA.A.1",
+      "1.OA.D.8"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 17,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Number_bonds_to_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Fact_families_the_eight_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Subtraction_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Add_or_subtract_1_or_2 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Add_by_counting_on_within_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Doubles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Subtraction_finding_the_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Missing_number_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Number_bonds_to_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Fact_families_the_eight_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Subtraction_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Add_or_subtract_1_or_2 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Add_by_counting_on_within_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Doubles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Subtraction_finding_the_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Missing_number_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung",
+      "rule": "sampled",
+      "msg": "\"Add and subtract within 5 written vertically (column form)\" (K_Add_subtract_within_5_column, W15) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "rung-addition-subtraction-k/rung-pre.pdf",
+     "key": "rung-addition-subtraction-k/rung-pre-key.pdf",
+     "pages": 4,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_addition-subtraction_K-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.OA.A.4"
+       ],
+       "prompt": "The whole is 10. One part is 3. Find the other part.",
+       "form_prompt": "The whole is 10. One part is 3. Find the other part. 3 + ___ = 10",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7. 3 + 7 = 10",
+       "points": 1,
+       "help": "Say: \"The whole is 10. One part is 3. Find the other part.\" Point to the picture. Read the answer line: \"3 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 10. One part is 3. Find the other part.\" Point to the picture. Read the answer line: \"3 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-1.png",
+       "source_lesson": {
+        "id": "K_Number_bonds_to_10",
+        "title": "Number bonds to 10",
+        "url": "/lessons/k-number-bonds-to-10/",
+        "week": "W12",
+        "problem": "Exit ticket 1",
+        "helper": "pw"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "The whole is 7. The parts are 2 and 5. Finish the subtract facts.",
+       "form_prompt": "The whole is 7. The parts are 2 and 5. Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "7 − 2 = 5, 7 − 5 = 2",
+       "answer_full": "7 − 2 = 5, 7 − 5 = 2",
+       "points": 1,
+       "help": "Say: \"The whole is 7. The parts are 2 and 5. Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 2 = blank 7 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 7. The parts are 2 and 5. Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 2 = blank 7 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-2.png",
+       "source_lesson": {
+        "id": "K_Fact_families_the_eight_facts",
+        "title": "Fact families - the eight facts",
+        "url": "/lessons/k-fact-families-the-eight-facts/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "labels_only"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Circle 9. Draw 3 jumps back. Complete the subtraction.",
+       "form_prompt": "Circle 9. Draw 3 jumps back. Complete the subtraction. 9 − 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "9 − 3 = 6",
+       "answer_full": "9 − 3 = 6",
+       "points": 1,
+       "help": "Say: \"Circle 9. Draw 3 jumps back. Complete the subtraction.\" Point to the picture. Read the answer line: \"9 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle 9. Draw 3 jumps back. Complete the subtraction.\" Point to the picture. Read the answer line: \"9 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-3.png",
+       "source_lesson": {
+        "id": "K_Subtraction_on_a_number_line",
+        "title": "Subtraction on a number line",
+        "url": "/lessons/k-subtraction-on-a-number-line/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "nl10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.5"
+       ],
+       "prompt": "Jo has 9 sweets. Ben has 2 fewer than Jo. Find how many Ben has.",
+       "form_prompt": "Jo has 9 sweets. Ben has 2 fewer than Jo. Find how many Ben has. 9 − 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "9 − 2 = 7",
+       "answer_full": "9 − 2 = 7. Ben has 7 sweets.",
+       "points": 1,
+       "help": "Say: \"Jo has 9 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"9 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Jo has 9 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"9 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-4.png",
+       "source_lesson": {
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "week": "W15",
+        "problem": "Exit ticket 2",
+        "helper": "nlj"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.2",
+        "K.OA.A.1"
+       ],
+       "prompt": "Count on from 7. Find 7 + 3.",
+       "form_prompt": "Count on from 7. Find 7 + 3. 7 + 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10",
+       "points": 1,
+       "help": "Say: \"Count on from 7. Find 7 + 3.\" Point to the picture. Read the answer line: \"7 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count on from 7. Find 7 + 3.\" Point to the picture. Read the answer line: \"7 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-5.png",
+       "source_lesson": {
+        "id": "K_Add_by_counting_on_within_20",
+        "title": "Add by counting on within 10",
+        "url": "/lessons/k-add-by-counting-on-within-20/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "line"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. Double 3 is (a) ___ . 3 + 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 6",
+       "accept": [
+        "6; 6",
+        "6, 6"
+       ],
+       "paper_answer": "Double 3 is 6",
+       "answer_full": "Double 3 is 6. 3 + 3 = 6.",
+       "points": 1,
+       "help": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"Double 3 is blank . 3 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"Double 3 is blank . 3 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-6.png",
+       "source_lesson": {
+        "id": "K_Doubles",
+        "title": "Doubles",
+        "url": "/lessons/k-doubles/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "two_rows"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Mo has 5 cars. Ali has 9 cars. How many more does Ali have?",
+       "form_prompt": "Mo has 5 cars. Ali has 9 cars. How many more does Ali have? Ali has ___ more.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Mo has 5 cars. Ali has 9 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Mo has 5 cars. Ali has 9 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-7.png",
+       "source_lesson": {
+        "id": "K_Subtraction_finding_the_difference",
+        "title": "Subtraction - finding the difference",
+        "url": "/lessons/k-subtraction-finding-the-difference/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "diff_rows"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Use the number line. Find the missing number.",
+       "form_prompt": "Use the number line. Find the missing number. 2 + ___ = 9",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7. 2 + 7 = 9",
+       "points": 1,
+       "help": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"2 + blank = 9\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"2 + blank = 9\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-8.png",
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "nl10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "rung-addition-subtraction-k/rung-post.pdf",
+     "key": "rung-addition-subtraction-k/rung-post-key.pdf",
+     "pages": 4,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_addition-subtraction_K-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "K.OA.A.4"
+       ],
+       "prompt": "Find the bond to 10.",
+       "form_prompt": "Find the bond to 10. (a) ___ + (b) ___ = 10 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "9; 1",
+       "accept": [
+        "9; 1",
+        "9, 1"
+       ],
+       "paper_answer": "9 + 1 = 10",
+       "answer_full": "9 + 1 = 10",
+       "points": 1,
+       "help": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-1.png",
+       "source_lesson": {
+        "id": "K_Number_bonds_to_10",
+        "title": "Number bonds to 10",
+        "url": "/lessons/k-number-bonds-to-10/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "_tf"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "8 − 3 = 5, so 3 − 8 = 5. True or false?",
+       "form_prompt": "8 − 3 = 5, so 3 − 8 = 5. True or false?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. The whole (8) must come first. 3 − 8 does not work",
+       "points": 1,
+       "help": "Say: \"8 − 3 = 5, so 3 − 8 = 5. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"8 − 3 = 5, so 3 − 8 = 5. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-2.png",
+       "source_lesson": {
+        "id": "K_Fact_families_the_eight_facts",
+        "title": "Fact families - the eight facts",
+        "url": "/lessons/k-fact-families-the-eight-facts/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "labels_only"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Use the number line. Complete the subtraction.",
+       "form_prompt": "Use the number line. Complete the subtraction. 6 − 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "6 − 4 = 2",
+       "answer_full": "6 − 4 = 2",
+       "points": 1,
+       "help": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 4 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 4 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-3.png",
+       "source_lesson": {
+        "id": "K_Subtraction_on_a_number_line",
+        "title": "Subtraction on a number line",
+        "url": "/lessons/k-subtraction-on-a-number-line/",
+        "week": "W14",
+        "problem": "You Do 1",
+        "helper": "nl10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.5"
+       ],
+       "prompt": "Use the number line. Complete the addition.",
+       "form_prompt": "Use the number line. Complete the addition. 3 + 1 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "3 + 1 = 4",
+       "answer_full": "3 + 1 = 4",
+       "points": 1,
+       "help": "Say: \"Use the number line. Complete the addition.\" Point to the picture. Read the answer line: \"3 + 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the number line. Complete the addition.\" Point to the picture. Read the answer line: \"3 + 1 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-4.png",
+       "source_lesson": {
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "nlj"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.2",
+        "K.OA.A.1"
+       ],
+       "prompt": "First 6 children on the bus. Then 2 more get on. How many now?",
+       "form_prompt": "First 6 children on the bus. Then 2 more get on. How many now? 6 + 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"First 6 children on the bus. Then 2 more get on. How many now?\" Point to the picture. Read the answer line: \"6 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 6 children on the bus. Then 2 more get on. How many now?\" Point to the picture. Read the answer line: \"6 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-5.png",
+       "source_lesson": {
+        "id": "K_Add_by_counting_on_within_20",
+        "title": "Add by counting on within 10",
+        "url": "/lessons/k-add-by-counting-on-within-20/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "I double a number. I get 8. Find the number.",
+       "form_prompt": "I double a number. I get 8. Find the number. Double ___ is 8.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4. Double 4 is 8 (4 + 4 = 8).",
+       "points": 1,
+       "help": "Say: \"I double a number. I get 8. Find the number.\" Point to the picture. Read the answer line: \"Double blank is 8.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"I double a number. I get 8. Find the number.\" Point to the picture. Read the answer line: \"Double blank is 8.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-6.png",
+       "source_lesson": {
+        "id": "K_Doubles",
+        "title": "Doubles",
+        "url": "/lessons/k-doubles/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "The difference between 8 and 3 is 5. Circle True or False.",
+       "form_prompt": "The difference between 8 and 3 is 5. Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. 8 − 3 = 5.",
+       "points": 1,
+       "help": "Say: \"The difference between 8 and 3 is 5. Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The difference between 8 and 3 is 5. Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-7.png",
+       "source_lesson": {
+        "id": "K_Subtraction_finding_the_difference",
+        "title": "Subtraction - finding the difference",
+        "url": "/lessons/k-subtraction-finding-the-difference/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": "diff_rows"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Complete the part-whole model and the sentence.",
+       "form_prompt": "Complete the part-whole model and the sentence. 3 + ___ = 5",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2. 3 + 2 = 5",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model and the sentence.\" Point to the picture. Read the answer line: \"3 + blank = 5\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the part-whole model and the sentence.\" Point to the picture. Read the answer line: \"3 + blank = 5\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-8.png",
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "pwc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "addition-subtraction",
+ "rung": "K",
+ "critical_steps": [
+  {
+   "step": "k-number-bonds-to-10",
+   "title": "Number bonds to 10",
+   "ccss": "K.OA.A.4",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "K_Number_bonds_to_10"
+   ]
+  },
+  {
+   "step": "k-fact-families-the-eight-facts",
+   "title": "Fact families - the eight facts",
+   "ccss": "K.OA.A.1, 1.OA.B.3, 1.OA.B.4",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "K_Fact_families_the_eight_facts"
+   ]
+  },
+  {
+   "step": "k-subtraction-on-a-number-line",
+   "title": "Subtraction on a number line",
+   "ccss": "K.OA.A.1",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "K_Subtraction_on_a_number_line"
+   ]
+  },
+  {
+   "step": "k-add-and-subtract-within-5-written-vertically-column-form",
+   "title": "Add and subtract within 5 written vertically (column form)",
+   "ccss": "K.OA.A.5",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "K_Add_subtract_within_5_column"
+   ]
+  },
+  {
+   "step": "k-add-or-subtract-1-or-2",
+   "title": "Add or subtract 1 or 2",
+   "ccss": "K.OA.A.5",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "K_Add_or_subtract_1_or_2"
+   ]
+  },
+  {
+   "step": "k-add-by-counting-on-within-20",
+   "title": "Add by counting on within 10",
+   "ccss": "K.OA.A.2, K.OA.A.1, K.CC.A.2",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "K_Add_by_counting_on_within_20"
+   ]
+  },
+  {
+   "step": "k-doubles",
+   "title": "Doubles",
+   "ccss": "K.OA.A.1, 1.OA.C.6",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "K_Doubles"
+   ]
+  },
+  {
+   "step": "k-subtraction-finding-the-difference",
+   "title": "Subtraction - finding the difference",
+   "ccss": "K.OA.A.1, 1.OA.C.5",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "K_Subtraction_finding_the_difference"
+   ]
+  },
+  {
+   "step": "k-missing-number-problems",
+   "title": "Missing number problems",
+   "ccss": "K.OA.A.1, 1.OA.D.8",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "K_Missing_number_problems"
+   ]
+  }
+ ],
+ "left_out": []
+}

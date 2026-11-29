@@ -1,0 +1,2185 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G4.NF.3",
+ "name": "Decimals (tenths and hundredths)",
+ "grade": "G4",
+ "strand": "Fractions, Decimals and Percentages",
+ "slug": "g4-decimals-tenths-and-hundredths",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W20",
+   "lessons": [
+    {
+     "id": "G4_Decimals_up_to_2_decimal_places",
+     "title": "Decimals up to 2 decimal places",
+     "week": "W19",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals_tenths",
+     "title": "Equivalent fractions and decimals (tenths)",
+     "week": "W19",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+     "title": "Equivalent fractions and decimals (hundredths)",
+     "week": "W19",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals",
+     "title": "Equivalent fractions and decimals",
+     "week": "W19",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Standard post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-decimals-tenths-and-hundredths/standard-pre.pdf",
+     "key": "g4-decimals-tenths-and-hundredths/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_NF_3-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write the number on the chart.",
+       "form_prompt": "Write the number on the chart. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.23",
+       "accept": [
+        "0.23"
+       ],
+       "paper_answer": "0.23",
+       "answer_full": "0.23",
+       "points": 1,
+       "help": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "pvd"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Each small square is 1 hundredth. Write the shaded part as a decimal.",
+       "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a decimal. (a) ___ hundredths The decimal is (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 0.08",
+       "accept": [
+        "8; 0.08",
+        "8, 0.08"
+       ],
+       "paper_answer": "8 hundredths",
+       "answer_full": "8 hundredths. 0.08.",
+       "points": 1,
+       "help": "Say: \"Each small square is 1 hundredth. Write the shaded part as a decimal.\" Point to the picture. Read the answer line: \"blank hundredths The decimal is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each small square is 1 hundredth. Write the shaded part as a decimal.\" Point to the picture. Read the answer line: \"blank hundredths The decimal is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "hsq"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write the fraction as a decimal.",
+       "form_prompt": "Write the fraction as a decimal. 5/10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.5",
+       "accept": [
+        "0.5"
+       ],
+       "paper_answer": "0.5",
+       "answer_full": "0.5",
+       "points": 1,
+       "help": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"5/10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"5/10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "0.3": "0.5"
+       }
+      },
+      {
+       "id": "G4_NF_3-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Which are equal to 0.6? Circle all that apply.",
+       "form_prompt": "Which are equal to 0.6? Circle all that apply.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "6",
+        "6 tenths",
+        "0.06",
+        "6"
+       ],
+       "answer": "6/10 and 6 tenths",
+       "accept": [
+        "6/10 and 6 tenths"
+       ],
+       "paper_answer": "6/10 and 6 tenths",
+       "answer_full": "6/10 and 6 tenths.",
+       "points": 1,
+       "help": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W19",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6",
+        "0.07": "0.06",
+        "0.7": "0.6"
+       }
+      },
+      {
+       "id": "G4_NF_3-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction.",
+       "form_prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.04 and 8/100",
+       "accept": [
+        "0.04 and 8/100"
+       ],
+       "paper_answer": "0.04 and 8/100",
+       "answer_full": "0.04 and 8/100",
+       "points": 1,
+       "help": "Say: \"Write 4/100 as a decimal. Write 0.08 as a fraction.\" Read the answer line: \"4/100 = blank 0.08 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 4/100 as a decimal. Write 0.08 as a fraction.\" Read the answer line: \"4/100 = blank 0.08 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "0.03": "0.04",
+        "0.06": "0.08",
+        "6": "8"
+       }
+      },
+      {
+       "id": "G4_NF_3-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Which decimal is 9/100? Circle.",
+       "form_prompt": "Which decimal is 9/100? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 0.9",
+        "b) 0.09",
+        "c) 9.0",
+        "d) 0.17"
+       ],
+       "answer": "b) 0.09",
+       "accept": [
+        "b) 0.09",
+        "b",
+        "0.09"
+       ],
+       "paper_answer": "b) 0.09",
+       "answer_full": "b) 0.09",
+       "points": 1,
+       "help": "Say: \"Which decimal is 9/100? Circle.\" Read the choices: \"a) 0.9\", \"b) 0.09\", \"c) 9.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which decimal is 9/100? Circle.\" Read the choices: \"a) 0.9\", \"b) 0.09\", \"c) 9.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W19",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9",
+        "0.7": "0.9",
+        "0.07": "0.09"
+       }
+      },
+      {
+       "id": "G4_NF_3-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2/4; 0.5 and 0.75",
+       "answer_full": "2/4; 0.5 and 0.75",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "fline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write 1/4 and 3/5 as decimals.",
+       "form_prompt": "Write 1/4 and 3/5 as decimals. 1/4 = (a) ___ 3/5 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.25; 0.6",
+       "accept": [
+        "0.25; 0.6",
+        "0.25, 0.6"
+       ],
+       "paper_answer": "0.25 and 0.6",
+       "answer_full": "0.25 and 0.6",
+       "points": 1,
+       "help": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-decimals-tenths-and-hundredths/standard-post.pdf",
+     "key": "g4-decimals-tenths-and-hundredths/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_NF_3-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths.",
+       "form_prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.56",
+       "accept": [
+        "0.56"
+       ],
+       "paper_answer": "0.56",
+       "answer_full": "0.56",
+       "points": 1,
+       "help": "Say: \"Write the number: 0 ones, 5 tenths and 6 hundredths.\" Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number: 0 ones, 5 tenths and 6 hundredths.\" Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "What is the value of the 7 in 3.07?",
+       "form_prompt": "What is the value of the 7 in 3.07? The value is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.07",
+       "accept": [
+        "0.07"
+       ],
+       "paper_answer": "0.07",
+       "answer_full": "0.07 (7 hundredths)",
+       "points": 1,
+       "help": "Say: \"What is the value of the 7 in 3.07?\" Read the answer line: \"The value is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the value of the 7 in 3.07?\" Read the answer line: \"The value is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write the fraction as a decimal.",
+       "form_prompt": "Write the fraction as a decimal. 2/10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.2",
+       "accept": [
+        "0.2"
+       ],
+       "paper_answer": "0.2",
+       "answer_full": "0.2",
+       "points": 1,
+       "help": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"2/10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"2/10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "0.3": "0.2"
+       }
+      },
+      {
+       "id": "G4_NF_3-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Which are equal to 0.9? Circle all that apply.",
+       "form_prompt": "Which are equal to 0.9? Circle all that apply.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "9",
+        "9 tenths",
+        "0.09",
+        "9"
+       ],
+       "answer": "9/10 and 9 tenths",
+       "accept": [
+        "9/10 and 9 tenths"
+       ],
+       "paper_answer": "9/10 and 9 tenths",
+       "answer_full": "9/10 and 9 tenths.",
+       "points": 1,
+       "help": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W19",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9",
+        "0.07": "0.09",
+        "0.7": "0.9"
+       }
+      },
+      {
+       "id": "G4_NF_3-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction.",
+       "form_prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.02 and 4/100",
+       "accept": [
+        "0.02 and 4/100"
+       ],
+       "paper_answer": "0.02 and 4/100",
+       "answer_full": "0.02 and 4/100",
+       "points": 1,
+       "help": "Say: \"Write 2/100 as a decimal. Write 0.04 as a fraction.\" Read the answer line: \"2/100 = blank 0.04 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 2/100 as a decimal. Write 0.04 as a fraction.\" Read the answer line: \"2/100 = blank 0.04 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "0.03": "0.02",
+        "0.06": "0.04",
+        "6": "4"
+       }
+      },
+      {
+       "id": "G4_NF_3-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Which decimal is 8/100? Circle.",
+       "form_prompt": "Which decimal is 8/100? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 0.8",
+        "b) 0.08",
+        "c) 8.0",
+        "d) 0.17"
+       ],
+       "answer": "b) 0.08",
+       "accept": [
+        "b) 0.08",
+        "b",
+        "0.08"
+       ],
+       "paper_answer": "b) 0.08",
+       "answer_full": "b) 0.08",
+       "points": 1,
+       "help": "Say: \"Which decimal is 8/100? Circle.\" Read the choices: \"a) 0.8\", \"b) 0.08\", \"c) 8.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which decimal is 8/100? Circle.\" Read the choices: \"a) 0.8\", \"b) 0.08\", \"c) 8.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W19",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "8",
+        "0.7": "0.8",
+        "0.07": "0.08"
+       }
+      },
+      {
+       "id": "G4_NF_3-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4/10 = 0.4",
+       "accept": [
+        "4/10 = 0.4"
+       ],
+       "paper_answer": "4/10 = 0.4",
+       "answer_full": "4/10 = 0.4",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"2/5 = blank /10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"2/5 = blank /10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-standard-post-8",
+       "n": 8,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "80/100 = 0.8",
+       "accept": [
+        "80/100 = 0.8"
+       ],
+       "paper_answer": "80/100 = 0.8",
+       "answer_full": "80/100 = 0.8",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"4/5 = blank /100 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"4/5 = blank /100 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W20",
+   "lessons": [
+    {
+     "id": "G4_Decimals_up_to_2_decimal_places",
+     "title": "Decimals up to 2 decimal places",
+     "week": "W17",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals_tenths",
+     "title": "Equivalent fractions and decimals (tenths)",
+     "week": "W18",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+     "title": "Equivalent fractions and decimals (hundredths)",
+     "week": "W18",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals",
+     "title": "Equivalent fractions and decimals",
+     "week": "W19",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-decimals-tenths-and-hundredths/priority-pre.pdf",
+     "key": "g4-decimals-tenths-and-hundredths/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_NF_3-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write the number on the chart.",
+       "form_prompt": "Write the number on the chart. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.23",
+       "accept": [
+        "0.23"
+       ],
+       "paper_answer": "0.23",
+       "answer_full": "0.23",
+       "points": 1,
+       "help": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "pvd"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Each small square is 1 hundredth. Write the shaded part as a decimal.",
+       "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a decimal. (a) ___ hundredths The decimal is (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 0.08",
+       "accept": [
+        "8; 0.08",
+        "8, 0.08"
+       ],
+       "paper_answer": "8 hundredths",
+       "answer_full": "8 hundredths. 0.08.",
+       "points": 1,
+       "help": "Say: \"Each small square is 1 hundredth. Write the shaded part as a decimal.\" Point to the picture. Read the answer line: \"blank hundredths The decimal is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each small square is 1 hundredth. Write the shaded part as a decimal.\" Point to the picture. Read the answer line: \"blank hundredths The decimal is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "week": "W17",
+        "problem": "You Do 2",
+        "helper": "hsq"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write the fraction as a decimal.",
+       "form_prompt": "Write the fraction as a decimal. 5/10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.5",
+       "accept": [
+        "0.5"
+       ],
+       "paper_answer": "0.5",
+       "answer_full": "0.5",
+       "points": 1,
+       "help": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"5/10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"5/10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "0.3": "0.5"
+       }
+      },
+      {
+       "id": "G4_NF_3-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Which are equal to 0.6? Circle all that apply.",
+       "form_prompt": "Which are equal to 0.6? Circle all that apply.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "6",
+        "6 tenths",
+        "0.06",
+        "6"
+       ],
+       "answer": "6/10 and 6 tenths",
+       "accept": [
+        "6/10 and 6 tenths"
+       ],
+       "paper_answer": "6/10 and 6 tenths",
+       "answer_full": "6/10 and 6 tenths.",
+       "points": 1,
+       "help": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W18",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6",
+        "0.07": "0.06",
+        "0.7": "0.6"
+       }
+      },
+      {
+       "id": "G4_NF_3-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction.",
+       "form_prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.04 and 8/100",
+       "accept": [
+        "0.04 and 8/100"
+       ],
+       "paper_answer": "0.04 and 8/100",
+       "answer_full": "0.04 and 8/100",
+       "points": 1,
+       "help": "Say: \"Write 4/100 as a decimal. Write 0.08 as a fraction.\" Read the answer line: \"4/100 = blank 0.08 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 4/100 as a decimal. Write 0.08 as a fraction.\" Read the answer line: \"4/100 = blank 0.08 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "0.03": "0.04",
+        "0.06": "0.08",
+        "6": "8"
+       }
+      },
+      {
+       "id": "G4_NF_3-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Which decimal is 9/100? Circle.",
+       "form_prompt": "Which decimal is 9/100? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 0.9",
+        "b) 0.09",
+        "c) 9.0",
+        "d) 0.17"
+       ],
+       "answer": "b) 0.09",
+       "accept": [
+        "b) 0.09",
+        "b",
+        "0.09"
+       ],
+       "paper_answer": "b) 0.09",
+       "answer_full": "b) 0.09",
+       "points": 1,
+       "help": "Say: \"Which decimal is 9/100? Circle.\" Read the choices: \"a) 0.9\", \"b) 0.09\", \"c) 9.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which decimal is 9/100? Circle.\" Read the choices: \"a) 0.9\", \"b) 0.09\", \"c) 9.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W18",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9",
+        "0.7": "0.9",
+        "0.07": "0.09"
+       }
+      },
+      {
+       "id": "G4_NF_3-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2/4; 0.5 and 0.75",
+       "answer_full": "2/4; 0.5 and 0.75",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "fline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write 1/4 and 3/5 as decimals.",
+       "form_prompt": "Write 1/4 and 3/5 as decimals. 1/4 = (a) ___ 3/5 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.25; 0.6",
+       "accept": [
+        "0.25; 0.6",
+        "0.25, 0.6"
+       ],
+       "paper_answer": "0.25 and 0.6",
+       "answer_full": "0.25 and 0.6",
+       "points": 1,
+       "help": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-decimals-tenths-and-hundredths/priority-post.pdf",
+     "key": "g4-decimals-tenths-and-hundredths/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_NF_3-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths.",
+       "form_prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.56",
+       "accept": [
+        "0.56"
+       ],
+       "paper_answer": "0.56",
+       "answer_full": "0.56",
+       "points": 1,
+       "help": "Say: \"Write the number: 0 ones, 5 tenths and 6 hundredths.\" Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number: 0 ones, 5 tenths and 6 hundredths.\" Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "What is the value of the 7 in 3.07?",
+       "form_prompt": "What is the value of the 7 in 3.07? The value is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.07",
+       "accept": [
+        "0.07"
+       ],
+       "paper_answer": "0.07",
+       "answer_full": "0.07 (7 hundredths)",
+       "points": 1,
+       "help": "Say: \"What is the value of the 7 in 3.07?\" Read the answer line: \"The value is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the value of the 7 in 3.07?\" Read the answer line: \"The value is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write the fraction as a decimal.",
+       "form_prompt": "Write the fraction as a decimal. 2/10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.2",
+       "accept": [
+        "0.2"
+       ],
+       "paper_answer": "0.2",
+       "answer_full": "0.2",
+       "points": 1,
+       "help": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"2/10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"2/10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "0.3": "0.2"
+       }
+      },
+      {
+       "id": "G4_NF_3-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Which are equal to 0.9? Circle all that apply.",
+       "form_prompt": "Which are equal to 0.9? Circle all that apply.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "9",
+        "9 tenths",
+        "0.09",
+        "9"
+       ],
+       "answer": "9/10 and 9 tenths",
+       "accept": [
+        "9/10 and 9 tenths"
+       ],
+       "paper_answer": "9/10 and 9 tenths",
+       "answer_full": "9/10 and 9 tenths.",
+       "points": 1,
+       "help": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W18",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9",
+        "0.07": "0.09",
+        "0.7": "0.9"
+       }
+      },
+      {
+       "id": "G4_NF_3-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction.",
+       "form_prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.02 and 4/100",
+       "accept": [
+        "0.02 and 4/100"
+       ],
+       "paper_answer": "0.02 and 4/100",
+       "answer_full": "0.02 and 4/100",
+       "points": 1,
+       "help": "Say: \"Write 2/100 as a decimal. Write 0.04 as a fraction.\" Read the answer line: \"2/100 = blank 0.04 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 2/100 as a decimal. Write 0.04 as a fraction.\" Read the answer line: \"2/100 = blank 0.04 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "0.03": "0.02",
+        "0.06": "0.04",
+        "6": "4"
+       }
+      },
+      {
+       "id": "G4_NF_3-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Which decimal is 8/100? Circle.",
+       "form_prompt": "Which decimal is 8/100? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 0.8",
+        "b) 0.08",
+        "c) 8.0",
+        "d) 0.17"
+       ],
+       "answer": "b) 0.08",
+       "accept": [
+        "b) 0.08",
+        "b",
+        "0.08"
+       ],
+       "paper_answer": "b) 0.08",
+       "answer_full": "b) 0.08",
+       "points": 1,
+       "help": "Say: \"Which decimal is 8/100? Circle.\" Read the choices: \"a) 0.8\", \"b) 0.08\", \"c) 8.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which decimal is 8/100? Circle.\" Read the choices: \"a) 0.8\", \"b) 0.08\", \"c) 8.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W18",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "8",
+        "0.7": "0.8",
+        "0.07": "0.08"
+       }
+      },
+      {
+       "id": "G4_NF_3-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4/10 = 0.4",
+       "accept": [
+        "4/10 = 0.4"
+       ],
+       "paper_answer": "4/10 = 0.4",
+       "answer_full": "4/10 = 0.4",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"2/5 = blank /10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"2/5 = blank /10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "80/100 = 0.8",
+       "accept": [
+        "80/100 = 0.8"
+       ],
+       "paper_answer": "80/100 = 0.8",
+       "answer_full": "80/100 = 0.8",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"4/5 = blank /100 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"4/5 = blank /100 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W20",
+   "lessons": [
+    {
+     "id": "G4_Decimals_up_to_2_decimal_places",
+     "title": "Decimals up to 2 decimal places",
+     "week": "W17",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals_tenths",
+     "title": "Equivalent fractions and decimals (tenths)",
+     "week": "W18",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+     "title": "Equivalent fractions and decimals (hundredths)",
+     "week": "W19",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals",
+     "title": "Equivalent fractions and decimals",
+     "week": "W19",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Essential pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Essential pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Essential post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.3 Essential post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-decimals-tenths-and-hundredths/essential-pre.pdf",
+     "key": "g4-decimals-tenths-and-hundredths/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_NF_3-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write the number on the chart.",
+       "form_prompt": "Write the number on the chart. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.23",
+       "accept": [
+        "0.23"
+       ],
+       "paper_answer": "0.23",
+       "answer_full": "0.23",
+       "points": 1,
+       "help": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "pvd"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Each small square is 1 hundredth. Write the shaded part as a decimal.",
+       "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a decimal. (a) ___ hundredths The decimal is (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 0.08",
+       "accept": [
+        "8; 0.08",
+        "8, 0.08"
+       ],
+       "paper_answer": "8 hundredths",
+       "answer_full": "8 hundredths. 0.08.",
+       "points": 1,
+       "help": "Say: \"Each small square is 1 hundredth. Write the shaded part as a decimal.\" Point to the picture. Read the answer line: \"blank hundredths The decimal is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each small square is 1 hundredth. Write the shaded part as a decimal.\" Point to the picture. Read the answer line: \"blank hundredths The decimal is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "week": "W17",
+        "problem": "You Do 2",
+        "helper": "hsq"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write the fraction as a decimal.",
+       "form_prompt": "Write the fraction as a decimal. 5/10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.5",
+       "accept": [
+        "0.5"
+       ],
+       "paper_answer": "0.5",
+       "answer_full": "0.5",
+       "points": 1,
+       "help": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"5/10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"5/10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "0.3": "0.5"
+       }
+      },
+      {
+       "id": "G4_NF_3-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Which are equal to 0.6? Circle all that apply.",
+       "form_prompt": "Which are equal to 0.6? Circle all that apply.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "6",
+        "6 tenths",
+        "0.06",
+        "6"
+       ],
+       "answer": "6/10 and 6 tenths",
+       "accept": [
+        "6/10 and 6 tenths"
+       ],
+       "paper_answer": "6/10 and 6 tenths",
+       "answer_full": "6/10 and 6 tenths.",
+       "points": 1,
+       "help": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W18",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6",
+        "0.07": "0.06",
+        "0.7": "0.6"
+       }
+      },
+      {
+       "id": "G4_NF_3-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction.",
+       "form_prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.04 and 8/100",
+       "accept": [
+        "0.04 and 8/100"
+       ],
+       "paper_answer": "0.04 and 8/100",
+       "answer_full": "0.04 and 8/100",
+       "points": 1,
+       "help": "Say: \"Write 4/100 as a decimal. Write 0.08 as a fraction.\" Read the answer line: \"4/100 = blank 0.08 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 4/100 as a decimal. Write 0.08 as a fraction.\" Read the answer line: \"4/100 = blank 0.08 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "0.03": "0.04",
+        "0.06": "0.08",
+        "6": "8"
+       }
+      },
+      {
+       "id": "G4_NF_3-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Which decimal is 9/100? Circle.",
+       "form_prompt": "Which decimal is 9/100? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 0.9",
+        "b) 0.09",
+        "c) 9.0",
+        "d) 0.17"
+       ],
+       "answer": "b) 0.09",
+       "accept": [
+        "b) 0.09",
+        "b",
+        "0.09"
+       ],
+       "paper_answer": "b) 0.09",
+       "answer_full": "b) 0.09",
+       "points": 1,
+       "help": "Say: \"Which decimal is 9/100? Circle.\" Read the choices: \"a) 0.9\", \"b) 0.09\", \"c) 9.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which decimal is 9/100? Circle.\" Read the choices: \"a) 0.9\", \"b) 0.09\", \"c) 9.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W19",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9",
+        "0.7": "0.9",
+        "0.07": "0.09"
+       }
+      },
+      {
+       "id": "G4_NF_3-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2/4; 0.5 and 0.75",
+       "answer_full": "2/4; 0.5 and 0.75",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "fline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-essential-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write 1/4 and 3/5 as decimals.",
+       "form_prompt": "Write 1/4 and 3/5 as decimals. 1/4 = (a) ___ 3/5 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.25; 0.6",
+       "accept": [
+        "0.25; 0.6",
+        "0.25, 0.6"
+       ],
+       "paper_answer": "0.25 and 0.6",
+       "answer_full": "0.25 and 0.6",
+       "points": 1,
+       "help": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-decimals-tenths-and-hundredths/essential-post.pdf",
+     "key": "g4-decimals-tenths-and-hundredths/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_NF_3-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths.",
+       "form_prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.56",
+       "accept": [
+        "0.56"
+       ],
+       "paper_answer": "0.56",
+       "answer_full": "0.56",
+       "points": 1,
+       "help": "Say: \"Write the number: 0 ones, 5 tenths and 6 hundredths.\" Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number: 0 ones, 5 tenths and 6 hundredths.\" Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "What is the value of the 7 in 3.07?",
+       "form_prompt": "What is the value of the 7 in 3.07? The value is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.07",
+       "accept": [
+        "0.07"
+       ],
+       "paper_answer": "0.07",
+       "answer_full": "0.07 (7 hundredths)",
+       "points": 1,
+       "help": "Say: \"What is the value of the 7 in 3.07?\" Read the answer line: \"The value is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the value of the 7 in 3.07?\" Read the answer line: \"The value is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write the fraction as a decimal.",
+       "form_prompt": "Write the fraction as a decimal. 2/10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.2",
+       "accept": [
+        "0.2"
+       ],
+       "paper_answer": "0.2",
+       "answer_full": "0.2",
+       "points": 1,
+       "help": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"2/10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"2/10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "0.3": "0.2"
+       }
+      },
+      {
+       "id": "G4_NF_3-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Which are equal to 0.9? Circle all that apply.",
+       "form_prompt": "Which are equal to 0.9? Circle all that apply.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "9",
+        "9 tenths",
+        "0.09",
+        "9"
+       ],
+       "answer": "9/10 and 9 tenths",
+       "accept": [
+        "9/10 and 9 tenths"
+       ],
+       "paper_answer": "9/10 and 9 tenths",
+       "answer_full": "9/10 and 9 tenths.",
+       "points": 1,
+       "help": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W18",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9",
+        "0.07": "0.09",
+        "0.7": "0.9"
+       }
+      },
+      {
+       "id": "G4_NF_3-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction.",
+       "form_prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.02 and 4/100",
+       "accept": [
+        "0.02 and 4/100"
+       ],
+       "paper_answer": "0.02 and 4/100",
+       "answer_full": "0.02 and 4/100",
+       "points": 1,
+       "help": "Say: \"Write 2/100 as a decimal. Write 0.04 as a fraction.\" Read the answer line: \"2/100 = blank 0.04 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 2/100 as a decimal. Write 0.04 as a fraction.\" Read the answer line: \"2/100 = blank 0.04 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "0.03": "0.02",
+        "0.06": "0.04",
+        "6": "4"
+       }
+      },
+      {
+       "id": "G4_NF_3-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Which decimal is 8/100? Circle.",
+       "form_prompt": "Which decimal is 8/100? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 0.8",
+        "b) 0.08",
+        "c) 8.0",
+        "d) 0.17"
+       ],
+       "answer": "b) 0.08",
+       "accept": [
+        "b) 0.08",
+        "b",
+        "0.08"
+       ],
+       "paper_answer": "b) 0.08",
+       "answer_full": "b) 0.08",
+       "points": 1,
+       "help": "Say: \"Which decimal is 8/100? Circle.\" Read the choices: \"a) 0.8\", \"b) 0.08\", \"c) 8.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which decimal is 8/100? Circle.\" Read the choices: \"a) 0.8\", \"b) 0.08\", \"c) 8.0\", \"d) 0.17\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W19",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "8",
+        "0.7": "0.8",
+        "0.07": "0.08"
+       }
+      },
+      {
+       "id": "G4_NF_3-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4/10 = 0.4",
+       "accept": [
+        "4/10 = 0.4"
+       ],
+       "paper_answer": "4/10 = 0.4",
+       "answer_full": "4/10 = 0.4",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"2/5 = blank /10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"2/5 = blank /10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_3-essential-post-8",
+       "n": 8,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "80/100 = 0.8",
+       "accept": [
+        "80/100 = 0.8"
+       ],
+       "paper_answer": "80/100 = 0.8",
+       "answer_full": "80/100 = 0.8",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"4/5 = blank /100 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"4/5 = blank /100 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1189 @@
+{
+ "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.measurement.G2",
+ "name": "Measurement, Grade 2",
+ "grade": "G2",
+ "strand": "Measurement",
+ "slug": "rung-measurement-g2",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "G2_Add_and_subtract_on_a_number_line",
+     "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+     "week": "W14",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Measure_in_metres_and_centimetres",
+     "title": "Measure in meters and centimeters",
+     "week": "W14",
+     "codes": [
+      "2.MD.A.1",
+      "2.MD.A.2",
+      "4.MD.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Measure_in_millimetres",
+     "title": "Measure in millimeters",
+     "week": "W14",
+     "codes": [
+      "2.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Measure_in_centimetres_and_millimetres",
+     "title": "Measure in centimeters and millimeters",
+     "week": "W14",
+     "codes": [
+      "2.MD.A.1",
+      "2.MD.A.2",
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Metres_centimetres_and_millimetres",
+     "title": "Meters, centimeters and millimeters",
+     "week": "W14",
+     "codes": [
+      "2.MD.A.1",
+      "4.MD.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Compare_lengths",
+     "title": "Compare lengths",
+     "week": "W15",
+     "codes": [
+      "2.MD.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Add_lengths",
+     "title": "Add lengths",
+     "week": "W16",
+     "codes": [
+      "2.MD.B.5"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Subtract_lengths",
+     "title": "Subtract lengths",
+     "week": "W16",
+     "codes": [
+      "2.MD.B.5"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Measure_set_of_objects_nearest_unit",
+     "title": "Measure lengths of a set of objects to the nearest whole unit",
+     "week": "W17",
+     "codes": [
+      "2.MD.D.9"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Show_measurement_data_on_a_line_plot",
+     "title": "Show measurement data on a line plot",
+     "week": "W18",
+     "codes": [
+      "2.MD.D.9"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Solve_longer_by_problems_bar_models",
+     "title": "Solve 'longer by' problems using bar models",
+     "week": "W18",
+     "codes": [
+      "2.MD.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Solve_shorter_by_problems_bar_models",
+     "title": "Solve 'shorter by' problems using bar models",
+     "week": "W18",
+     "codes": [
+      "2.MD.B.5"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Pounds_and_pence",
+     "title": "Riyals and dirhams",
+     "week": "W00",
+     "codes": [
+      "2.MD.C.8"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Convert_pounds_and_pence",
+     "title": "Convert riyals and dirhams",
+     "week": "W00",
+     "codes": [
+      "2.MD.C.8"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Add_money",
+     "title": "Add money (riyals and dirhams)",
+     "week": "W00",
+     "codes": [
+      "2.MD.C.8"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Subtract_money",
+     "title": "Subtract money (riyals and dirhams)",
+     "week": "W00",
+     "codes": [
+      "2.MD.C.8"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Find_change",
+     "title": "Find change (riyals and dirhams)",
+     "week": "W00",
+     "codes": [
+      "1.OA.A.1",
+      "2.MD.C.8"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Read_time_on_a_digital_clock",
+     "title": "Read time on a digital clock",
+     "week": "W21",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Years_months_and_days",
+     "title": "Years, months and days",
+     "week": "W21",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Days_and_hours",
+     "title": "Days and hours",
+     "week": "W22",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Minutes_and_seconds",
+     "title": "Minutes and seconds",
+     "week": "W22",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": false
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 25,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Add_and_subtract_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Measure_in_centimetres_and_millimetres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Compare_lengths as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Solve_longer_by_problems_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Pounds_and_pence as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Add_and_subtract_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Measure_in_centimetres_and_millimetres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Compare_lengths as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Solve_longer_by_problems_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Pounds_and_pence as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W14) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Meters, centimeters and millimeters\" (G2_Metres_centimetres_and_millimetres, W14) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Add lengths\" (G2_Add_lengths, W16) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Subtract lengths\" (G2_Subtract_lengths, W16) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Measure lengths of a set of objects to the nearest whole unit\" (G2_Measure_set_of_objects_nearest_unit, W17) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W18) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Convert riyals and dirhams\" (G2_Convert_pounds_and_pence, W00) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Add money (riyals and dirhams)\" (G2_Add_money, W00) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Subtract money (riyals and dirhams)\" (G2_Subtract_money, W00) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Find change (riyals and dirhams)\" (G2_Find_change, W00) has no problem that makes a test item"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Years, months and days\" (G2_Years_months_and_days, W21) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Days and hours\" (G2_Days_and_hours, W22) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Rung",
+      "rule": "sampled",
+      "msg": "\"Minutes and seconds\" (G2_Minutes_and_seconds, W22) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "rung-measurement-g2/rung-pre.pdf",
+     "key": "rung-measurement-g2/rung-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_measurement_G2-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.B.5"
+       ],
+       "prompt": "Find 43 + 25. Draw the jumps.",
+       "form_prompt": "Find 43 + 25. Draw the jumps. 43 + 25 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "68",
+       "accept": [
+        "68"
+       ],
+       "paper_answer": "2 tens and 5 ones",
+       "answer_full": "2 tens and 5 ones · 53, 63, 64, 65, 66, 67, 68 · 43 + 25 = 68",
+       "points": 1,
+       "help": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture. Read the answer line: \"43 + 25 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture. Read the answer line: \"43 + 25 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "half_line"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "prompt": "Find the lengths that the arrows point to.",
+       "form_prompt": "Find the lengths that the arrows point to. A = (a) ___ mm B = (b) ___ mm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "9; 33",
+       "accept": [
+        "9; 33",
+        "9, 33"
+       ],
+       "paper_answer": "A = 9 mm",
+       "answer_full": "A = 9 mm · B = 33 mm",
+       "points": 1,
+       "help": "Say: \"Find the lengths that the arrows point to.\" Point to the picture. Read the answer line: \"A = blank mm B = blank mm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the lengths that the arrows point to.\" Point to the picture. Read the answer line: \"A = blank mm B = blank mm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Measure_in_millimetres",
+        "title": "Measure in millimeters",
+        "url": "/lessons/g2-measure-in-millimetres/",
+        "week": "W14",
+        "problem": "You Do 5",
+        "helper": "arrows_mm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "9",
+        "13": "33"
+       }
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.A.1",
+        "2.MD.A.2"
+       ],
+       "prompt": "Find the length of the straw.",
+       "form_prompt": "Find the length of the straw. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 5",
+       "accept": [
+        "3; 5",
+        "3, 5"
+       ],
+       "paper_answer": "3 cm and 5 mm",
+       "answer_full": "3 cm and 5 mm",
+       "points": 1,
+       "help": "Say: \"Find the length of the straw.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the length of the straw.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Measure_in_centimetres_and_millimetres",
+        "title": "Measure in centimeters and millimeters",
+        "url": "/lessons/g2-measure-in-centimetres-and-millimetres/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "meas"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.A.4"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 170 cm ___ 2 m",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "200",
+       "accept": [
+        "200"
+       ],
+       "paper_answer": "<",
+       "answer_full": "< (2 m = 200 cm)",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"170 cm blank 2 m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"170 cm blank 2 m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Compare_lengths",
+        "title": "Compare lengths",
+        "url": "/lessons/g2-compare-lengths/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "prompt": "Count the crayons that are 5 inches long.",
+       "form_prompt": "Count the crayons that are 5 inches long. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 crayons",
+       "answer_full": "3 crayons",
+       "points": 1,
+       "help": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "line_plot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "Find how much longer the marker is than the eraser.",
+       "form_prompt": "Find how much longer the marker is than the eraser. 6 + / − 2 = ? ? = ___ in",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "6 − 2 = ?",
+       "answer_full": "6 − 2 = ? · ? = 4 inches",
+       "points": 1,
+       "help": "Say: \"Find how much longer the marker is than the eraser.\" Point to the picture. Read the answer line: \"6 + / − 2 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much longer the marker is than the eraser.\" Point to the picture. Read the answer line: \"6 + / − 2 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Solve_longer_by_problems_bar_models",
+        "title": "Solve 'longer by' problems using bar models",
+        "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
+        "week": "W18",
+        "problem": "You Do 2",
+        "helper": "measure_set"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Count the money.",
+       "form_prompt": "Count the money. (a) ___ riyals and (b) ___ dirhams Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 65",
+       "accept": [
+        "7; 65",
+        "7, 65"
+       ],
+       "paper_answer": "7 riyals and 65 dirhams",
+       "answer_full": "7 riyals and 65 dirhams",
+       "points": 1,
+       "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals and blank dirhams\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals and blank dirhams\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Pounds_and_pence",
+        "title": "Riyals and dirhams",
+        "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "M"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 07",
+       "accept": [
+        "1; 07",
+        "1, 07"
+       ],
+       "paper_answer": "1:07",
+       "answer_full": "1:07",
+       "points": 1,
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-8.png",
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W21",
+        "problem": "You Do 4",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "rung-measurement-g2/rung-post.pdf",
+     "key": "rung-measurement-g2/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_measurement_G2-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.B.5"
+       ],
+       "prompt": "Find 86 − 34. Draw the jumps back.",
+       "form_prompt": "Find 86 − 34. Draw the jumps back. 86 − 34 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "52",
+       "accept": [
+        "52"
+       ],
+       "paper_answer": "3 tens and 4 ones",
+       "answer_full": "3 tens and 4 ones · 76, 66, 56, 55, 54, 53, 52 · 86 − 34 = 52",
+       "points": 1,
+       "help": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture. Read the answer line: \"86 − 34 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture. Read the answer line: \"86 − 34 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-1.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+        "week": "W14",
+        "problem": "Exit ticket 2",
+        "helper": "half_line"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "prompt": "Find the lengths that the arrows point to.",
+       "form_prompt": "Find the lengths that the arrows point to. A = (a) ___ mm B = (b) ___ mm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 23",
+       "accept": [
+        "7; 23",
+        "7, 23"
+       ],
+       "paper_answer": "A = 7 mm",
+       "answer_full": "A = 7 mm · B = 23 mm",
+       "points": 1,
+       "help": "Say: \"Find the lengths that the arrows point to.\" Point to the picture. Read the answer line: \"A = blank mm B = blank mm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the lengths that the arrows point to.\" Point to the picture. Read the answer line: \"A = blank mm B = blank mm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-2.png",
+       "source_lesson": {
+        "id": "G2_Measure_in_millimetres",
+        "title": "Measure in millimeters",
+        "url": "/lessons/g2-measure-in-millimetres/",
+        "week": "W14",
+        "problem": "You Do 5",
+        "helper": "arrows_mm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "7",
+        "13": "23"
+       }
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.A.1",
+        "2.MD.A.2"
+       ],
+       "prompt": "Find the length of the pencil.",
+       "form_prompt": "Find the length of the pencil. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 5",
+       "accept": [
+        "8; 5",
+        "8, 5"
+       ],
+       "paper_answer": "8 cm and 5 mm",
+       "answer_full": "8 cm and 5 mm",
+       "points": 1,
+       "help": "Say: \"Find the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-3.png",
+       "source_lesson": {
+        "id": "G2_Measure_in_centimetres_and_millimetres",
+        "title": "Measure in centimeters and millimeters",
+        "url": "/lessons/g2-measure-in-centimetres-and-millimetres/",
+        "week": "W14",
+        "problem": "You Do 1",
+        "helper": "meas"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.A.4"
+       ],
+       "prompt": "Order the lengths. Start with the longest.",
+       "form_prompt": "Order the lengths. Start with the longest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "8 cm, 7 cm, 60 mm",
+       "answer_full": "8 cm, 7 cm, 60 mm",
+       "points": 1,
+       "help": "Say: \"Order the lengths. Start with the longest.\" Read the answer line: \"60 mm · 8 cm · 7 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lengths. Start with the longest.\" Read the answer line: \"60 mm · 8 cm · 7 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Compare_lengths",
+        "title": "Compare lengths",
+        "url": "/lessons/g2-compare-lengths/",
+        "week": "W15",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
+       "form_prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2: 1 X",
+       "accept": [
+        "2: 1 X",
+        "2: 1 x"
+       ],
+       "paper_answer": "2: 1 X",
+       "answer_full": "2: 1 X · 3: 2 Xs · 4: 1 X",
+       "points": 1,
+       "help": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-5.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W18",
+        "problem": "You Do 2",
+        "helper": "line_plot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.",
+       "form_prompt": "The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is. 15 + / − 8 = ? ? = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "15 − 8 = ?",
+       "answer_full": "15 − 8 = ? · ? = 7 cm",
+       "points": 1,
+       "help": "Say: \"The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.\" Point to the picture. Read the answer line: \"15 + / − 8 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.\" Point to the picture. Read the answer line: \"15 + / − 8 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-6.png",
+       "source_lesson": {
+        "id": "G2_Solve_longer_by_problems_bar_models",
+        "title": "Solve 'longer by' problems using bar models",
+        "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "True or false? You can make 1 riyal with coins.",
+       "form_prompt": "True or false? You can make 1 riyal with coins.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. 25 + 25 + 25 + 25 = 100 dirhams = 1 riyal.",
+       "points": 1,
+       "help": "Say: \"True or false? You can make 1 riyal with coins.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? You can make 1 riyal with coins.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-7.png",
+       "source_lesson": {
+        "id": "G2_Pounds_and_pence",
+        "title": "Riyals and dirhams",
+        "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "C"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 06",
+       "accept": [
+        "1; 06",
+        "1, 06"
+       ],
+       "paper_answer": "1:06",
+       "answer_full": "1:06",
+       "points": 1,
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-8.png",
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W21",
+        "problem": "You Do 4",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "measurement",
+ "rung": "G2",
+ "critical_steps": [
+  {
+   "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+   "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+   "ccss": "2.MD.B.6, 2.NBT.B.5",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Add_and_subtract_on_a_number_line"
+   ]
+  },
+  {
+   "step": "g2-measure-in-metres-and-centimetres",
+   "title": "Measure in meters and centimeters",
+   "ccss": "2.MD.A.1, 2.MD.A.2, 4.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Measure_in_metres_and_centimetres"
+   ]
+  },
+  {
+   "step": "g2-measure-in-millimetres",
+   "title": "Measure in millimeters",
+   "ccss": "2.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Measure_in_millimetres"
+   ]
+  },
+  {
+   "step": "g2-measure-in-centimetres-and-millimetres",
+   "title": "Measure in centimeters and millimeters",
+   "ccss": "2.MD.A.1, 2.MD.A.2, 4.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Measure_in_centimetres_and_millimetres"
+   ]
+  },
+  {
+   "step": "g2-metres-centimetres-and-millimetres",
+   "title": "Meters, centimeters and millimeters",
+   "ccss": "2.MD.A.1, 4.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Metres_centimetres_and_millimetres"
+   ]
+  },
+  {
+   "step": "g2-compare-lengths",
+   "title": "Compare lengths",
+   "ccss": "2.MD.A.4",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G2_Compare_lengths"
+   ]
+  },
+  {
+   "step": "g2-add-lengths",
+   "title": "Add lengths",
+   "ccss": "2.MD.B.5",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Add_lengths"
+   ]
+  },
+  {
+   "step": "g2-subtract-lengths",
+   "title": "Subtract lengths",
+   "ccss": "2.MD.B.5",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Subtract_lengths"
+   ]
+  },
+  {
+   "step": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+   "title": "Measure lengths of a set of objects to the nearest whole unit",
+   "ccss": "2.MD.D.9",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G2_Measure_set_of_objects_nearest_unit"
+   ]
+  },
+  {
+   "step": "g2-show-measurement-data-on-a-line-plot",
+   "title": "Show measurement data on a line plot",
+   "ccss": "2.MD.D.9",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G2_Show_measurement_data_on_a_line_plot"
+   ]
+  },
+  {
+   "step": "g2-solve-longer-by-problems-using-bar-models",
+   "title": "Solve 'longer by' problems using bar models",
+   "ccss": "2.MD.B.5",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Solve_longer_by_problems_bar_models"
+   ]
+  },
+  {
+   "step": "g2-solve-shorter-by-problems-using-bar-models",
+   "title": "Solve 'shorter by' problems using bar models",
+   "ccss": "2.MD.B.5",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Solve_shorter_by_problems_bar_models"
+   ]
+  },
+  {
+   "step": "g2-pounds-and-pence-us-dollars-cents",
+   "title": "Riyals and dirhams",
+   "ccss": "2.MD.C.8",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Pounds_and_pence"
+   ]
+  },
+  {
+   "step": "g2-convert-pounds-and-pence-us-dollars-cents",
+   "title": "Convert riyals and dirhams",
+   "ccss": "2.MD.C.8",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Convert_pounds_and_pence"
+   ]
+  },
+  {
+   "step": "g2-add-money-us-dollars-cents",
+   "title": "Add money (riyals and dirhams)",
+   "ccss": "2.MD.C.8",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Add_money"
+   ]
+  },
+  {
+   "step": "g2-subtract-money-us-dollars-cents",
+   "title": "Subtract money (riyals and dirhams)",
+   "ccss": "2.MD.C.8",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Subtract_money"
+   ]
+  },
+  {
+   "step": "g2-find-change-us-dollars-cents",
+   "title": "Find change (riyals and dirhams)",
+   "ccss": "1.OA.A.1, 2.MD.C.8",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G2_Find_change"
+   ]
+  },
+  {
+   "step": "g2-read-time-on-a-digital-clock",
+   "title": "Read time on a digital clock",
+   "ccss": "2.MD.C.7",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G2_Read_time_on_a_digital_clock"
+   ]
+  },
+  {
+   "step": "g2-years-months-and-days",
+   "title": "Years, months and days",
+   "ccss": "2.MD.C.7",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G2_Years_months_and_days"
+   ]
+  },
+  {
+   "step": "g2-days-and-hours",
+   "title": "Days and hours",
+   "ccss": "2.MD.C.7",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G2_Days_and_hours"
+   ]
+  },
+  {
+   "step": "g2-minutes-and-seconds",
+   "title": "Minutes and seconds",
+   "ccss": "2.MD.C.7",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G2_Minutes_and_seconds"
+   ]
+  }
+ ],
+ "left_out": []
+}

@@ -1,0 +1,2016 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G1.G.3",
+ "name": "Position and Direction",
+ "grade": "G1",
+ "strand": "Geometry",
+ "slug": "g1-position-and-direction",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W20",
+   "lessons": [
+    {
+     "id": "G1_Compose_and_recompose_shapes",
+     "title": "Compose and recompose shapes",
+     "week": "W16",
+     "codes": [
+      "1.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Language_of_position",
+     "title": "Language of position",
+     "week": "W18",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Describe_movement",
+     "title": "Describe movement",
+     "week": "W19",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Describe_turns",
+     "title": "Describe turns",
+     "week": "W19",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Describe_movement_and_turns",
+     "title": "Describe movement and turns",
+     "week": "W19",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Shape_patterns_with_turns",
+     "title": "Shape patterns with turns",
+     "week": "W20",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard pre 2",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Language_of_position as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard pre 3",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard pre 4",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard pre 5",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Describe_movement_and_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Shape_patterns_with_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard post 2",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Language_of_position as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard post 3",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard post 4",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard post 5",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Describe_movement_and_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Shape_patterns_with_turns as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-position-and-direction/standard-pre.pdf",
+     "key": "g1-position-and-direction/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_G_3-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7 cubes",
+       "answer_full": "7 cubes",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "cubes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7"
+       }
+      },
+      {
+       "id": "G1_G_3-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle 2 words.",
+       "form_prompt": "Circle 2 words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "book and can",
+       "answer_full": "book and can",
+       "points": 1,
+       "help": "Say: \"Circle 2 words.\" Point to the picture. Read the answer line: \"The ball is between the blank and the blank. book ball can\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle 2 words.\" Point to the picture. Read the answer line: \"The ball is between the blank and the blank. book ball can\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Language_of_position",
+        "title": "Language of position",
+        "url": "/lessons/g1-language-of-position/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The counter moves to the star. How many squares down?",
+       "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Describe_movement",
+        "title": "Describe movement",
+        "url": "/lessons/g1-describe-movement/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "G"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4"
+       }
+      },
+      {
+       "id": "G1_G_3-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
+       "form_prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": "C",
+       "accept": [
+        "C",
+        "c"
+       ],
+       "paper_answer": "C",
+       "answer_full": "C (down)",
+       "points": 1,
+       "help": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/g1-describe-turns/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "facing_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "A left turn is the same as a quarter turn ___. Circle the word.",
+       "form_prompt": "A left turn is the same as a quarter turn ___. Circle the word.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "counterclockwise",
+        "clockwise"
+       ],
+       "answer": "counterclockwise",
+       "accept": [
+        "counterclockwise"
+       ],
+       "paper_answer": "counterclockwise",
+       "answer_full": "counterclockwise",
+       "points": 1,
+       "help": "Say: \"A left turn is the same as a quarter turn ___. Circle the word.\" Point to the picture. Read the choices: \"counterclockwise\", \"clockwise\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A left turn is the same as a quarter turn ___. Circle the word.\" Point to the picture. Read the choices: \"counterclockwise\", \"clockwise\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Describe_movement_and_turns",
+        "title": "Describe movement and turns",
+        "url": "/lessons/g1-describe-movement-and-turns/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "before_after"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Draw the next shape. Complete the sentence.",
+       "form_prompt": "Draw the next shape. Complete the sentence. The shape makes a ___ turn counterclockwise each time.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "quarter; the next half circle turned once more",
+       "answer_full": "quarter; the next half circle turned once more (like the 2nd turned upside down)",
+       "points": 1,
+       "help": "Say: \"Draw the next shape. Complete the sentence.\" Point to the picture. Read the answer line: \"The shape makes a blank turn counterclockwise each time.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the next shape. Complete the sentence.\" Point to the picture. Read the answer line: \"The shape makes a blank turn counterclockwise each time.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Shape_patterns_with_turns",
+        "title": "Shape patterns with turns",
+        "url": "/lessons/g1-shape-patterns-with-turns/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "tpat"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-position-and-direction/standard-post.pdf",
+     "key": "g1-position-and-direction/standard-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_G_3-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6 cubes",
+       "answer_full": "6 cubes",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-1.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "cubes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6"
+       }
+      },
+      {
+       "id": "G1_G_3-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
+       "form_prompt": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. The apple is to the left of the banana.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “The apple is to the right of the banana.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “The apple is to the right of the banana.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-2.png",
+       "source_lesson": {
+        "id": "G1_Language_of_position",
+        "title": "Language of position",
+        "url": "/lessons/g1-language-of-position/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The counter moves to the star. How many squares down?",
+       "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-3.png",
+       "source_lesson": {
+        "id": "G1_Describe_movement",
+        "title": "Describe movement",
+        "url": "/lessons/g1-describe-movement/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "G"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5"
+       }
+      },
+      {
+       "id": "G1_G_3-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the turn.",
+       "form_prompt": "Circle the turn.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "full",
+        "half",
+        "quarter"
+       ],
+       "answer": "half",
+       "accept": [
+        "half"
+       ],
+       "paper_answer": "half",
+       "answer_full": "half",
+       "points": 1,
+       "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-4.png",
+       "source_lesson": {
+        "id": "G1_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/g1-describe-turns/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "before_after"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "How many squares does the token move forwards?",
+       "form_prompt": "How many squares does the token move forwards? It moves ___ squares forwards.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"How many squares does the token move forwards?\" Point to the picture. Read the answer line: \"It moves blank squares forwards.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many squares does the token move forwards?\" Point to the picture. Read the answer line: \"It moves blank squares forwards.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-5.png",
+       "source_lesson": {
+        "id": "G1_Describe_movement_and_turns",
+        "title": "Describe movement and turns",
+        "url": "/lessons/g1-describe-movement-and-turns/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "route"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Draw the next shape.",
+       "form_prompt": "Draw the next shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "an arrow pointing up",
+       "answer_full": "an arrow pointing up",
+       "points": 1,
+       "help": "Say: \"Draw the next shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the next shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-6.png",
+       "source_lesson": {
+        "id": "G1_Shape_patterns_with_turns",
+        "title": "Shape patterns with turns",
+        "url": "/lessons/g1-shape-patterns-with-turns/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "tpat"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W20",
+   "lessons": [
+    {
+     "id": "G1_Compose_and_recompose_shapes",
+     "title": "Compose and recompose shapes",
+     "week": "W15",
+     "codes": [
+      "1.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Language_of_position",
+     "title": "Language of position",
+     "week": "W19",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Describe_movement",
+     "title": "Describe movement",
+     "week": "W20",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Describe_turns",
+     "title": "Describe turns",
+     "week": "W20",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 22,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Compose_and_recompose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority pre 3",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Language_of_position as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority pre 4",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Language_of_position as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority pre 5",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority pre 6",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority pre 7",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority pre 8",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Compose_and_recompose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority post 3",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Language_of_position as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority post 4",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Language_of_position as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority post 5",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority post 6",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority post 7",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority post 8",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Describe_turns as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-position-and-direction/priority-pre.pdf",
+     "key": "g1-position-and-direction/priority-pre-key.pdf",
+     "pages": 4,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G1_G_3-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7 cubes",
+       "answer_full": "7 cubes",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "cubes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7"
+       }
+      },
+      {
+       "id": "G1_G_3-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "prompt": "Circle the shape the 2 triangles make.",
+       "form_prompt": "Circle the shape the 2 triangles make.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "circle",
+        "square"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square",
+       "points": 1,
+       "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "join"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle 2 words.",
+       "form_prompt": "Circle 2 words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "book and can",
+       "answer_full": "book and can",
+       "points": 1,
+       "help": "Say: \"Circle 2 words.\" Point to the picture. Read the answer line: \"The ball is between the blank and the blank. book ball can\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle 2 words.\" Point to the picture. Read the answer line: \"The ball is between the blank and the blank. book ball can\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Language_of_position",
+        "title": "Language of position",
+        "url": "/lessons/g1-language-of-position/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the thing to the left of the ball.",
+       "form_prompt": "Circle the thing to the left of the ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the apple",
+       "answer_full": "the apple",
+       "points": 1,
+       "help": "Say: \"Circle the thing to the left of the ball.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the thing to the left of the ball.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Language_of_position",
+        "title": "Language of position",
+        "url": "/lessons/g1-language-of-position/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The counter moves to the star. How many squares down?",
+       "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Describe_movement",
+        "title": "Describe movement",
+        "url": "/lessons/g1-describe-movement/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "G"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4"
+       }
+      },
+      {
+       "id": "G1_G_3-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The counter moves to the star. Complete the moves.",
+       "form_prompt": "The counter moves to the star. Complete the moves. (a) ___ squares up (b) ___ squares right Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; ; 3",
+       "accept": [
+        "5; ; 3",
+        "5, , 3"
+       ],
+       "paper_answer": "5 squares up; 3 squares right",
+       "answer_full": "5 squares up; 3 squares right",
+       "points": 1,
+       "help": "Say: \"The counter moves to the star. Complete the moves.\" Point to the picture. Read the answer line: \"blank squares up blank squares right\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The counter moves to the star. Complete the moves.\" Point to the picture. Read the answer line: \"blank squares up blank squares right\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Describe_movement",
+        "title": "Describe movement",
+        "url": "/lessons/g1-describe-movement/",
+        "week": "W20",
+        "problem": "You Do 6",
+        "helper": "G"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "3": "5"
+       }
+      },
+      {
+       "id": "G1_G_3-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
+       "form_prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": "C",
+       "accept": [
+        "C",
+        "c"
+       ],
+       "paper_answer": "C",
+       "answer_full": "C (down)",
+       "points": 1,
+       "help": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/g1-describe-turns/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "facing_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the turn.",
+       "form_prompt": "Circle the turn.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "full",
+        "half",
+        "quarter"
+       ],
+       "answer": "half",
+       "accept": [
+        "half"
+       ],
+       "paper_answer": "half",
+       "answer_full": "half",
+       "points": 1,
+       "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/g1-describe-turns/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "before_after"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-position-and-direction/priority-post.pdf",
+     "key": "g1-position-and-direction/priority-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G1_G_3-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6 cubes",
+       "answer_full": "6 cubes",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-1.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "cubes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6"
+       }
+      },
+      {
+       "id": "G1_G_3-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 cubes",
+       "answer_full": "4 cubes",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-2.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W15",
+        "problem": "Exit ticket 2",
+        "helper": "cubes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
+       "form_prompt": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. The apple is to the left of the banana.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “The apple is to the right of the banana.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “The apple is to the right of the banana.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-3.png",
+       "source_lesson": {
+        "id": "G1_Language_of_position",
+        "title": "Language of position",
+        "url": "/lessons/g1-language-of-position/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the animal between the cat and the frog.",
+       "form_prompt": "Circle the animal between the cat and the frog. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the bird",
+       "answer_full": "the bird",
+       "points": 1,
+       "help": "Say: \"Circle the animal between the cat and the frog.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the animal between the cat and the frog.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-4.png",
+       "source_lesson": {
+        "id": "G1_Language_of_position",
+        "title": "Language of position",
+        "url": "/lessons/g1-language-of-position/",
+        "week": "W19",
+        "problem": "You Do 3",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The counter moves to the star. How many squares down?",
+       "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The counter moves to the star. How many squares down?\" Point to the picture. Read the answer line: \"blank squares down\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-5.png",
+       "source_lesson": {
+        "id": "G1_Describe_movement",
+        "title": "Describe movement",
+        "url": "/lessons/g1-describe-movement/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "G"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5"
+       }
+      },
+      {
+       "id": "G1_G_3-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The counter moves to the star. Complete the moves.",
+       "form_prompt": "The counter moves to the star. Complete the moves. (a) ___ squares up (b) ___ squares right Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; ; 3",
+       "accept": [
+        "4; ; 3",
+        "4, , 3"
+       ],
+       "paper_answer": "4 squares up; 3 squares right",
+       "answer_full": "4 squares up; 3 squares right",
+       "points": 1,
+       "help": "Say: \"The counter moves to the star. Complete the moves.\" Point to the picture. Read the answer line: \"blank squares up blank squares right\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The counter moves to the star. Complete the moves.\" Point to the picture. Read the answer line: \"blank squares up blank squares right\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-6.png",
+       "source_lesson": {
+        "id": "G1_Describe_movement",
+        "title": "Describe movement",
+        "url": "/lessons/g1-describe-movement/",
+        "week": "W20",
+        "problem": "You Do 6",
+        "helper": "G"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "3": "4"
+       }
+      },
+      {
+       "id": "G1_G_3-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the way it turns.",
+       "form_prompt": "Circle the way it turns.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "clockwise",
+        "counterclockwise"
+       ],
+       "answer": "counterclockwise",
+       "accept": [
+        "counterclockwise"
+       ],
+       "paper_answer": "counterclockwise",
+       "answer_full": "counterclockwise",
+       "points": 1,
+       "help": "Say: \"Circle the way it turns.\" Point to the picture. Read the choices: \"clockwise\", \"counterclockwise\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the way it turns.\" Point to the picture. Read the choices: \"clockwise\", \"counterclockwise\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-7.png",
+       "source_lesson": {
+        "id": "G1_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/g1-describe-turns/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "clock_dir"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The arrow does a full turn. Draw the arrow after.",
+       "form_prompt": "The arrow does a full turn. Draw the arrow after.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the arrow points right",
+       "accept": [
+        "the arrow points right"
+       ],
+       "paper_answer": "the arrow points right",
+       "answer_full": "the arrow points right (back where it started)",
+       "points": 1,
+       "help": "Say: \"The arrow does a full turn. Draw the arrow after.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The arrow does a full turn. Draw the arrow after.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-8.png",
+       "source_lesson": {
+        "id": "G1_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/g1-describe-turns/",
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": "before_after"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W20",
+   "lessons": [
+    {
+     "id": "G1_Compose_and_recompose_shapes",
+     "title": "Compose and recompose shapes",
+     "week": "W15",
+     "codes": [
+      "1.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Language_of_position",
+     "title": "Language of position",
+     "week": "W20",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Describe_turns",
+     "title": "Describe turns",
+     "week": "W20",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 18,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Compose_and_recompose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential pre 3",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Language_of_position as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential pre 4",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Language_of_position as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential pre 5",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential pre 6",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Compose_and_recompose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential post 3",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Language_of_position as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential post 4",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Language_of_position as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential post 5",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential post 6",
+      "rule": "ccss",
+      "msg": "K.G.A.1 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.3 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Describe_turns as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-position-and-direction/essential-pre.pdf",
+     "key": "g1-position-and-direction/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_G_3-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7 cubes",
+       "answer_full": "7 cubes",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "cubes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7"
+       }
+      },
+      {
+       "id": "G1_G_3-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "prompt": "Circle the shape the 2 triangles make.",
+       "form_prompt": "Circle the shape the 2 triangles make.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "circle",
+        "square"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square",
+       "points": 1,
+       "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "join"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle 2 words.",
+       "form_prompt": "Circle 2 words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "book and can",
+       "answer_full": "book and can",
+       "points": 1,
+       "help": "Say: \"Circle 2 words.\" Point to the picture. Read the answer line: \"The ball is between the blank and the blank. book ball can\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle 2 words.\" Point to the picture. Read the answer line: \"The ball is between the blank and the blank. book ball can\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Language_of_position",
+        "title": "Language of position",
+        "url": "/lessons/g1-language-of-position/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the thing to the left of the ball.",
+       "form_prompt": "Circle the thing to the left of the ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the apple",
+       "answer_full": "the apple",
+       "points": 1,
+       "help": "Say: \"Circle the thing to the left of the ball.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the thing to the left of the ball.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Language_of_position",
+        "title": "Language of position",
+        "url": "/lessons/g1-language-of-position/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
+       "form_prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": "C",
+       "accept": [
+        "C",
+        "c"
+       ],
+       "paper_answer": "C",
+       "answer_full": "C (down)",
+       "points": 1,
+       "help": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/g1-describe-turns/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "facing_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the turn.",
+       "form_prompt": "Circle the turn.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "full",
+        "half",
+        "quarter"
+       ],
+       "answer": "half",
+       "accept": [
+        "half"
+       ],
+       "paper_answer": "half",
+       "answer_full": "half",
+       "points": 1,
+       "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/g1-describe-turns/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "before_after"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-position-and-direction/essential-post.pdf",
+     "key": "g1-position-and-direction/essential-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_G_3-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6 cubes",
+       "answer_full": "6 cubes",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-1.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "cubes"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6"
+       }
+      },
+      {
+       "id": "G1_G_3-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.2"
+       ],
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 cubes",
+       "answer_full": "4 cubes",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-2.png",
+       "source_lesson": {
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "week": "W15",
+        "problem": "Exit ticket 2",
+        "helper": "cubes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
+       "form_prompt": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. The apple is to the left of the banana.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “The apple is to the right of the banana.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “The apple is to the right of the banana.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-3.png",
+       "source_lesson": {
+        "id": "G1_Language_of_position",
+        "title": "Language of position",
+        "url": "/lessons/g1-language-of-position/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the animal between the cat and the frog.",
+       "form_prompt": "Circle the animal between the cat and the frog. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the bird",
+       "answer_full": "the bird",
+       "points": 1,
+       "help": "Say: \"Circle the animal between the cat and the frog.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the animal between the cat and the frog.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-4.png",
+       "source_lesson": {
+        "id": "G1_Language_of_position",
+        "title": "Language of position",
+        "url": "/lessons/g1-language-of-position/",
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the way it turns.",
+       "form_prompt": "Circle the way it turns.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "clockwise",
+        "counterclockwise"
+       ],
+       "answer": "counterclockwise",
+       "accept": [
+        "counterclockwise"
+       ],
+       "paper_answer": "counterclockwise",
+       "answer_full": "counterclockwise",
+       "points": 1,
+       "help": "Say: \"Circle the way it turns.\" Point to the picture. Read the choices: \"clockwise\", \"counterclockwise\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the way it turns.\" Point to the picture. Read the choices: \"clockwise\", \"counterclockwise\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-5.png",
+       "source_lesson": {
+        "id": "G1_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/g1-describe-turns/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "clock_dir"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_3-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The arrow does a full turn. Draw the arrow after.",
+       "form_prompt": "The arrow does a full turn. Draw the arrow after.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the arrow points right",
+       "accept": [
+        "the arrow points right"
+       ],
+       "paper_answer": "the arrow points right",
+       "answer_full": "the arrow points right (back where it started)",
+       "points": 1,
+       "help": "Say: \"The arrow does a full turn. Draw the arrow after.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The arrow does a full turn. Draw the arrow after.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-6.png",
+       "source_lesson": {
+        "id": "G1_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/g1-describe-turns/",
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": "before_after"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,841 @@
+{
+ "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.measurement.PK",
+ "name": "Measurement, PK4",
+ "grade": "PK",
+ "strand": "Measurement",
+ "slug": "rung-measurement-pk",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "PK_Compare_size",
+     "title": "Compare size",
+     "week": "W03",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Compare_mass",
+     "title": "Compare mass",
+     "week": "W03",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Compare_capacity",
+     "title": "Compare capacity",
+     "week": "W03",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Explore_simple_patterns",
+     "title": "Explore simple patterns",
+     "week": "W03",
+     "codes": [
+      "Pre-K readiness (patterns; leads to K.OA)",
+      "PRE-KREADINESS(PATTERNS",
+      "LEADSTOK.OA)"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Compare_mass_spring",
+     "title": "Compare mass",
+     "week": "W03",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Copy_and_continue_simple_patterns",
+     "title": "Copy and continue simple patterns",
+     "week": "W04",
+     "codes": [],
+     "tested": true
+    },
+    {
+     "id": "PK_Find_a_balance",
+     "title": "Find a balance",
+     "week": "W12",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Explore_capacity",
+     "title": "Explore capacity",
+     "week": "W13",
+     "codes": [
+      "K.MD.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Explore_length",
+     "title": "Explore length",
+     "week": "W18",
+     "codes": [
+      "K.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Compare_length",
+     "title": "Compare length",
+     "week": "W18",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Compare_height",
+     "title": "Compare height",
+     "week": "W19",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 25,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung pre 2",
+      "rule": "ccss",
+      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung pre 2",
+      "rule": "ccss",
+      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_simple_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung pre 3",
+      "rule": "ccss",
+      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung pre 3",
+      "rule": "ccss",
+      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Copy_and_continue_simple_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Find_a_balance as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung post 2",
+      "rule": "ccss",
+      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung post 2",
+      "rule": "ccss",
+      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Explore_simple_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung post 3",
+      "rule": "ccss",
+      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung post 3",
+      "rule": "ccss",
+      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Copy_and_continue_simple_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Find_a_balance as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Explore_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Compare_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung",
+      "rule": "sampled",
+      "msg": "\"Compare size\" (PK_Compare_size, W03) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung",
+      "rule": "sampled",
+      "msg": "\"Compare capacity\" (PK_Compare_capacity, W03) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung",
+      "rule": "sampled",
+      "msg": "\"Compare mass\" (PK_Compare_mass_spring, W03) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung",
+      "rule": "sampled",
+      "msg": "\"Explore capacity\" (PK_Explore_capacity, W13) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.PK Rung",
+      "rule": "sampled",
+      "msg": "\"Compare length\" (PK_Compare_length, W18) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "rung-measurement-pk/rung-pre.pdf",
+     "key": "rung-measurement-pk/rung-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "RUNG_measurement_PK-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
+       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“The book is heavier than the pencil.”",
+       "accept": [
+        "“The book is heavier than the pencil.”",
+        "“the book is heavier than the pencil.”"
+       ],
+       "paper_answer": "“The book is heavier than the pencil.”",
+       "answer_full": "“The book is heavier than the pencil.”",
+       "points": 1,
+       "help": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "hands"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2",
+        "K.MD.A.1"
+       ],
+       "prompt": "Show a pattern. Say: “This is a ___ pattern.”",
+       "form_prompt": "Show a pattern. Say: “This is a ___ pattern.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any shirt named: stripy, spotty or flower pattern",
+       "answer_full": "any shirt named: stripy, spotty or flower pattern",
+       "points": 1,
+       "help": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Explore_simple_patterns",
+        "title": "Explore simple patterns",
+        "url": "/lessons/pk-explore-simple-patterns/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "shirts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2",
+        "K.MD.A.1"
+       ],
+       "prompt": "Copy the train. Add the next cube.",
+       "form_prompt": "Copy the train. Add the next cube.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "accept": [
+        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
+       ],
+       "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "points": 1,
+       "help": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Copy_and_continue_simple_patterns",
+        "title": "Copy and continue simple patterns",
+        "url": "/lessons/pk-copy-and-continue-simple-patterns/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Count the cubes. Circle the number.",
+       "form_prompt": "Count the cubes. Circle the number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
+       "accept": [
+        "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
+        "3: “the mass of the plum is 3 cubes.” heavier objects need more cubes"
+       ],
+       "paper_answer": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
+       "answer_full": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes.",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Find_a_balance",
+        "title": "Find a balance",
+        "url": "/lessons/pk-find-a-balance/",
+        "week": "W12",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Point to the long one. Point to the short one.",
+       "form_prompt": "Point to the long one. Point to the short one.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“The scarf is long",
+       "accept": [
+        "“The scarf is long",
+        "“the scarf is long"
+       ],
+       "paper_answer": "“The scarf is long",
+       "answer_full": "“The scarf is long. The clip is short.” Then makes a dough worm long.",
+       "points": 1,
+       "help": "Say: \"Point to the long one. Point to the short one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Point to the long one. Point to the short one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Explore_length",
+        "title": "Explore length",
+        "url": "/lessons/pk-explore-length/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "_left"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the taller one.",
+       "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the tree",
+       "answer_full": "the tree",
+       "points": 1,
+       "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "rung-measurement-pk/rung-post.pdf",
+     "key": "rung-measurement-pk/rung-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "RUNG_measurement_PK-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the melon",
+       "answer_full": "the melon (its side is down)",
+       "points": 1,
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2",
+        "K.MD.A.1"
+       ],
+       "prompt": "Circle the spotty T-shirt.",
+       "form_prompt": "Circle the spotty T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the spotty T-shirt",
+       "answer_full": "the spotty T-shirt (middle)",
+       "points": 1,
+       "help": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-2.png",
+       "source_lesson": {
+        "id": "PK_Explore_simple_patterns",
+        "title": "Explore simple patterns",
+        "url": "/lessons/pk-explore-simple-patterns/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2",
+        "K.MD.A.1"
+       ],
+       "prompt": "Color the next cube.",
+       "form_prompt": "Color the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "red",
+       "answer_full": "red",
+       "points": 1,
+       "help": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-3.png",
+       "source_lesson": {
+        "id": "PK_Copy_and_continue_simple_patterns",
+        "title": "Copy and continue simple patterns",
+        "url": "/lessons/pk-copy-and-continue-simple-patterns/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "train"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Count the cubes. Circle the number.",
+       "form_prompt": "Count the cubes. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-4.png",
+       "source_lesson": {
+        "id": "PK_Find_a_balance",
+        "title": "Find a balance",
+        "url": "/lessons/pk-find-a-balance/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Circle the long one.",
+       "form_prompt": "Circle the long one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the snake",
+       "answer_full": "the snake (the bottom one)",
+       "points": 1,
+       "help": "Say: \"Circle the long one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the long one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-5.png",
+       "source_lesson": {
+        "id": "PK_Explore_length",
+        "title": "Explore length",
+        "url": "/lessons/pk-explore-length/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the shorter tower.",
+       "form_prompt": "Circle the shorter tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the blue tower",
+       "answer_full": "the blue tower",
+       "points": 1,
+       "help": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-6.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "measurement",
+ "rung": "PK",
+ "critical_steps": [
+  {
+   "step": "pk-compare-size",
+   "title": "Compare size",
+   "ccss": "K.MD.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "PK_Compare_size"
+   ]
+  },
+  {
+   "step": "pk-compare-mass",
+   "title": "Compare mass",
+   "ccss": "K.MD.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "PK_Compare_mass"
+   ]
+  },
+  {
+   "step": "pk-compare-capacity",
+   "title": "Compare capacity",
+   "ccss": "K.MD.A.2",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "PK_Compare_capacity"
+   ]
+  },
+  {
+   "step": "pk-explore-simple-patterns",
+   "title": "Explore simple patterns",
+   "ccss": "PRE-KREADINESS(PATTERNS, LEADSTOK.OA)",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "PK_Explore_simple_patterns"
+   ]
+  },
+  {
+   "step": "pk-compare-mass-spring",
+   "title": "Compare mass",
+   "ccss": "K.MD.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "PK_Compare_mass_spring"
+   ]
+  },
+  {
+   "step": "pk-copy-and-continue-simple-patterns",
+   "title": "Copy and continue simple patterns",
+   "ccss": "",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "PK_Copy_and_continue_simple_patterns"
+   ]
+  },
+  {
+   "step": "pk-find-a-balance",
+   "title": "Find a balance",
+   "ccss": "K.MD.A.2",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "PK_Find_a_balance"
+   ]
+  },
+  {
+   "step": "pk-explore-capacity",
+   "title": "Explore capacity",
+   "ccss": "K.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "PK_Explore_capacity"
+   ]
+  },
+  {
+   "step": "pk-explore-length",
+   "title": "Explore length",
+   "ccss": "K.MD.A.1",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "PK_Explore_length"
+   ]
+  },
+  {
+   "step": "pk-compare-length",
+   "title": "Compare length",
+   "ccss": "K.MD.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "PK_Compare_length"
+   ]
+  },
+  {
+   "step": "pk-compare-height",
+   "title": "Compare height",
+   "ccss": "K.MD.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "PK_Compare_height"
+   ]
+  }
+ ],
+ "left_out": []
+}

@@ -1,0 +1,336 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G4.MD.4",
+ "name": "Volume",
+ "grade": "G4",
+ "strand": "Measurement",
+ "slug": "g4-volume",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W32",
+   "lessons": [
+    {
+     "id": "G4_Estimate_capacity",
+     "title": "Estimate capacity",
+     "week": "W32",
+     "codes": [
+      "3.MD.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.MD.4 Standard pre 1",
+      "rule": "ccss",
+      "msg": "3.MD.A.2 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.4 Standard pre 2",
+      "rule": "ccss",
+      "msg": "3.MD.A.2 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.4 Standard pre 3",
+      "rule": "ccss",
+      "msg": "3.MD.A.2 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.4 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Estimate_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.4 Standard post 1",
+      "rule": "ccss",
+      "msg": "3.MD.A.2 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.4 Standard post 2",
+      "rule": "ccss",
+      "msg": "3.MD.A.2 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.4 Standard post 3",
+      "rule": "ccss",
+      "msg": "3.MD.A.2 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.4 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Estimate_capacity as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-volume/standard-pre.pdf",
+     "key": "g4-volume/standard-pre-key.pdf",
+     "pages": 1,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G4_MD_4-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "The bottle is half full. 200 mL is inside. Estimate the capacity.",
+       "form_prompt": "The bottle is half full. 200 mL is inside. Estimate the capacity. about ___ mL",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "400",
+       "accept": [
+        "400"
+       ],
+       "paper_answer": "400 mL",
+       "answer_full": "400 mL",
+       "points": 1,
+       "help": "Say: \"The bottle is half full. 200 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The bottle is half full. 200 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Estimate_capacity",
+        "title": "Estimate capacity",
+        "url": "/lessons/g4-estimate-capacity/",
+        "week": "W32",
+        "problem": "You Do 1",
+        "helper": "cont"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "300": "200",
+        "600": "400"
+       }
+      },
+      {
+       "id": "G4_MD_4-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "Read the jug. The jug holds 1,000 mL when full.",
+       "form_prompt": "Read the jug. The jug holds 1,000 mL when full. Volume: (a) ___ mL Capacity: (b) ___ mL Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "500; 1,000",
+       "accept": [
+        "500; 1,000",
+        "500; 1000",
+        "500, 1,000"
+       ],
+       "paper_answer": "500 mL; 1,000 mL",
+       "answer_full": "500 mL; 1,000 mL",
+       "points": 1,
+       "help": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Estimate_capacity",
+        "title": "Estimate capacity",
+        "url": "/lessons/g4-estimate-capacity/",
+        "week": "W32",
+        "problem": "You Do 2",
+        "helper": "jug"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "500"
+       }
+      },
+      {
+       "id": "G4_MD_4-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "A bottle is a quarter full with 150 mL inside. Estimate its capacity.",
+       "form_prompt": "A bottle is a quarter full with 150 mL inside. Estimate its capacity. about ___ mL",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600 mL",
+       "answer_full": "600 mL",
+       "points": 1,
+       "help": "Say: \"A bottle is a quarter full with 150 mL inside. Estimate its capacity.\" Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A bottle is a quarter full with 150 mL inside. Estimate its capacity.\" Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Estimate_capacity",
+        "title": "Estimate capacity",
+        "url": "/lessons/g4-estimate-capacity/",
+        "week": "W32",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-volume/standard-post.pdf",
+     "key": "g4-volume/standard-post-key.pdf",
+     "pages": 1,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G4_MD_4-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "The bottle is half full. 100 mL is inside. Estimate the capacity.",
+       "form_prompt": "The bottle is half full. 100 mL is inside. Estimate the capacity. about ___ mL",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "200",
+       "accept": [
+        "200"
+       ],
+       "paper_answer": "200 mL",
+       "answer_full": "200 mL",
+       "points": 1,
+       "help": "Say: \"The bottle is half full. 100 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The bottle is half full. 100 mL is inside. Estimate the capacity.\" Point to the picture. Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-1.png",
+       "source_lesson": {
+        "id": "G4_Estimate_capacity",
+        "title": "Estimate capacity",
+        "url": "/lessons/g4-estimate-capacity/",
+        "week": "W32",
+        "problem": "You Do 1",
+        "helper": "cont"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "300": "100",
+        "600": "200"
+       }
+      },
+      {
+       "id": "G4_MD_4-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "Read the jug. The jug holds 1,000 mL when full.",
+       "form_prompt": "Read the jug. The jug holds 1,000 mL when full. Volume: (a) ___ mL Capacity: (b) ___ mL Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "900; 1,000",
+       "accept": [
+        "900; 1,000",
+        "900; 1000",
+        "900, 1,000"
+       ],
+       "paper_answer": "900 mL; 1,000 mL",
+       "answer_full": "900 mL; 1,000 mL",
+       "points": 1,
+       "help": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-2.png",
+       "source_lesson": {
+        "id": "G4_Estimate_capacity",
+        "title": "Estimate capacity",
+        "url": "/lessons/g4-estimate-capacity/",
+        "week": "W32",
+        "problem": "You Do 2",
+        "helper": "jug"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "900"
+       }
+      },
+      {
+       "id": "G4_MD_4-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "A 500 mL carton fills a glass to half full. Estimate the capacity of the glass.",
+       "form_prompt": "A 500 mL carton fills a glass to half full. Estimate the capacity of the glass. about ___ mL",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1,000 mL",
+       "answer_full": "1,000 mL (1 L)",
+       "points": 1,
+       "help": "Say: \"A 500 mL carton fills a glass to half full. Estimate the capacity of the glass.\" Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A 500 mL carton fills a glass to half full. Estimate the capacity of the glass.\" Read the answer line: \"about blank mL\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Estimate_capacity",
+        "title": "Estimate capacity",
+        "url": "/lessons/g4-estimate-capacity/",
+        "week": "W32",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

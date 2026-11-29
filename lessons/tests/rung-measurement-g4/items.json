@@ -1,0 +1,948 @@
+{
+ "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.measurement.G4",
+ "name": "Measurement, Grade 4",
+ "grade": "G4",
+ "strand": "Measurement",
+ "slug": "rung-measurement-g4",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "G4_Line_plots_with_fractions",
+     "title": "Line plots with fractions",
+     "week": "W28",
+     "codes": [
+      "4.MD.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Kilograms_and_kilometres",
+     "title": "Kilograms and kilometers",
+     "week": "W29",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Millimetres_and_millilitres",
+     "title": "Millimeters and milliliters",
+     "week": "W29",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Customary_capacity",
+     "title": "Customary capacity: cups, pints, quarts and gallons",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Convert_units_of_length",
+     "title": "Convert units of length",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.1",
+      "5.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Convert_units_of_time",
+     "title": "Convert units of time",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Customary_length_and_weight",
+     "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Measurement_word_problems",
+     "title": "Measurement word problems: distance, time, mass, money and capacity",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Convert_between_metric_and_imperial_units",
+     "title": "Convert between metric and imperial units",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.1",
+      "4.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Calculate_with_timetables",
+     "title": "Calculate with timetables",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.2"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Estimate_capacity",
+     "title": "Estimate capacity",
+     "week": "W32",
+     "codes": [
+      "3.MD.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 19,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Line_plots_with_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Kilograms_and_kilometres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Customary_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Convert_units_of_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Customary_length_and_weight as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Convert_between_metric_and_imperial_units as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung pre 8",
+      "rule": "ccss",
+      "msg": "3.MD.A.2 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Line_plots_with_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Kilograms_and_kilometres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Customary_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Convert_units_of_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Customary_length_and_weight as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Measurement_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G4_Convert_between_metric_and_imperial_units as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung post 8",
+      "rule": "ccss",
+      "msg": "3.MD.A.2 is below G4 (the lesson has no G4 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Millimeters and milliliters\" (G4_Millimetres_and_millilitres, W29) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Convert units of time\" (G4_Convert_units_of_time, W30) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Calculate with timetables\" (G4_Calculate_with_timetables, W31) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "rung-measurement-g4/rung-pre.pdf",
+     "key": "rung-measurement-g4/rung-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_measurement_G4-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "prompt": "Show the data on the line plot.",
+       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1/8: 1 X",
+       "answer_full": "1/8: 1 X · 4/8: 2 X · 6/8: 1 X",
+       "points": 1,
+       "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "show"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 5 kg = ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5,000",
+       "accept": [
+        "5,000",
+        "5000"
+       ],
+       "paper_answer": "5,000 g",
+       "answer_full": "5,000 g",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert 6 quarts to pints.",
+       "form_prompt": "Convert 6 quarts to pints.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 pints",
+       "accept": [
+        "12 pints"
+       ],
+       "paper_answer": "12 pints",
+       "answer_full": "12 pints",
+       "points": 1,
+       "help": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Customary_capacity",
+        "title": "Customary capacity: cups, pints, quarts and gallons",
+        "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": "eqs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Write the length of the pencil.",
+       "form_prompt": "Write the length of the pencil. (a) ___ cm = (b) ___ mm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 60",
+       "accept": [
+        "6; 60",
+        "6, 60"
+       ],
+       "paper_answer": "6 cm = 60 mm",
+       "answer_full": "6 cm = 60 mm",
+       "points": 1,
+       "help": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_length",
+        "title": "Convert units of length",
+        "url": "/lessons/g4-convert-units-of-length/",
+        "week": "W30",
+        "problem": "You Do 3",
+        "helper": "ruler_mm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Customary_length_and_weight",
+        "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+        "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples.",
+       "form_prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples. ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600 g",
+       "answer_full": "600 g",
+       "points": 1,
+       "help": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "week": "W31",
+        "problem": "You Do 2",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.A.1",
+        "4.MD.A.2"
+       ],
+       "prompt": "1 inch ≈ 2.5 cm. Convert.",
+       "form_prompt": "1 inch ≈ 2.5 cm. Convert. 2 inches is about ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 cm",
+       "answer_full": "5 cm",
+       "points": 1,
+       "help": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Convert_between_metric_and_imperial_units",
+        "title": "Convert between metric and imperial units",
+        "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "dnl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "Read the jug. The jug holds 1,000 mL when full.",
+       "form_prompt": "Read the jug. The jug holds 1,000 mL when full. Volume: (a) ___ mL Capacity: (b) ___ mL Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "700; 1,000",
+       "accept": [
+        "700; 1,000",
+        "700; 1000",
+        "700, 1,000"
+       ],
+       "paper_answer": "700 mL; 1,000 mL",
+       "answer_full": "700 mL; 1,000 mL",
+       "points": 1,
+       "help": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Estimate_capacity",
+        "title": "Estimate capacity",
+        "url": "/lessons/g4-estimate-capacity/",
+        "week": "W32",
+        "problem": "You Do 2",
+        "helper": "jug"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "700"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "rung-measurement-g4/rung-post.pdf",
+     "key": "rung-measurement-g4/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_measurement_G4-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6/8 − 2/8 = 4/8 inch",
+       "accept": [
+        "6/8 − 2/8 = 4/8 inch"
+       ],
+       "paper_answer": "6/8 − 2/8 = 4/8 inch",
+       "answer_full": "6/8 − 2/8 = 4/8 inch",
+       "points": 1,
+       "help": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-post-1.png",
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "diff"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 3,000 m = ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 km",
+       "answer_full": "3 km",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 gallons = 8 quarts; 3 gallons = 12 quarts",
+       "answer_full": "2 gallons = 8 quarts; 3 gallons = 12 quarts",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-post-3.png",
+       "source_lesson": {
+        "id": "G4_Customary_capacity",
+        "title": "Customary capacity: cups, pints, quarts and gallons",
+        "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
+        "week": "W30",
+        "problem": "Exit ticket 2",
+        "helper": "TAB"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 16.5 m = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,650",
+       "accept": [
+        "1,650",
+        "1650"
+       ],
+       "paper_answer": "1,650 cm",
+       "answer_full": "1,650 cm",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Convert_units_of_length",
+        "title": "Convert units of length",
+        "url": "/lessons/g4-convert-units-of-length/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-post-5.png",
+       "source_lesson": {
+        "id": "G4_Customary_length_and_weight",
+        "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+        "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+        "week": "W31",
+        "problem": "You Do 3",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "A bus goes 25 km to the museum. Then it goes 25 km back. Find the total distance.",
+       "form_prompt": "A bus goes 25 km to the museum. Then it goes 25 km back. Find the total distance. ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "50",
+       "accept": [
+        "50"
+       ],
+       "paper_answer": "50 km",
+       "answer_full": "50 km",
+       "points": 1,
+       "help": "Say: \"A bus goes 25 km to the museum. Then it goes 25 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A bus goes 25 km to the museum. Then it goes 25 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-post-6.png",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.A.1",
+        "4.MD.A.2"
+       ],
+       "prompt": "Convert cm to inches.",
+       "form_prompt": "Convert cm to inches. 20 cm is about ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8 inches",
+       "answer_full": "8 inches",
+       "points": 1,
+       "help": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-post-7.png",
+       "source_lesson": {
+        "id": "G4_Convert_between_metric_and_imperial_units",
+        "title": "Convert between metric and imperial units",
+        "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
+        "week": "W31",
+        "problem": "You Do 4",
+        "helper": "dnl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G4-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.A.2"
+       ],
+       "prompt": "Read the jug. The jug holds 1,000 mL when full.",
+       "form_prompt": "Read the jug. The jug holds 1,000 mL when full. Volume: (a) ___ mL Capacity: (b) ___ mL Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "800; 1,000",
+       "accept": [
+        "800; 1,000",
+        "800; 1000",
+        "800, 1,000"
+       ],
+       "paper_answer": "800 mL; 1,000 mL",
+       "answer_full": "800 mL; 1,000 mL",
+       "points": 1,
+       "help": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-post-8.png",
+       "source_lesson": {
+        "id": "G4_Estimate_capacity",
+        "title": "Estimate capacity",
+        "url": "/lessons/g4-estimate-capacity/",
+        "week": "W32",
+        "problem": "You Do 2",
+        "helper": "jug"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "800"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "measurement",
+ "rung": "G4",
+ "critical_steps": [
+  {
+   "step": "g4-line-plots-with-fractions",
+   "title": "Line plots with fractions",
+   "ccss": "4.MD.B.4",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G4_Line_plots_with_fractions"
+   ]
+  },
+  {
+   "step": "g4-kilograms-and-kilometres",
+   "title": "Kilograms and kilometers",
+   "ccss": "4.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Kilograms_and_kilometres"
+   ]
+  },
+  {
+   "step": "g4-millimetres-and-millilitres",
+   "title": "Millimeters and milliliters",
+   "ccss": "4.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Millimetres_and_millilitres"
+   ]
+  },
+  {
+   "step": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+   "title": "Customary capacity: cups, pints, quarts and gallons",
+   "ccss": "4.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Customary_capacity"
+   ]
+  },
+  {
+   "step": "g4-convert-units-of-length",
+   "title": "Convert units of length",
+   "ccss": "4.MD.A.1, 5.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Convert_units_of_length"
+   ]
+  },
+  {
+   "step": "g4-convert-units-of-time",
+   "title": "Convert units of time",
+   "ccss": "4.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Convert_units_of_time"
+   ]
+  },
+  {
+   "step": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+   "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+   "ccss": "4.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Customary_length_and_weight"
+   ]
+  },
+  {
+   "step": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+   "title": "Measurement word problems: distance, time, mass, money and capacity",
+   "ccss": "4.MD.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Measurement_word_problems"
+   ]
+  },
+  {
+   "step": "g4-convert-between-metric-and-imperial-units",
+   "title": "Convert between metric and imperial units",
+   "ccss": "4.MD.A.1, 4.MD.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Convert_between_metric_and_imperial_units"
+   ]
+  },
+  {
+   "step": "g4-calculate-with-timetables",
+   "title": "Calculate with timetables",
+   "ccss": "4.MD.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Calculate_with_timetables"
+   ]
+  },
+  {
+   "step": "g4-estimate-capacity",
+   "title": "Estimate capacity",
+   "ccss": "3.MD.A.2",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G4_Estimate_capacity"
+   ]
+  }
+ ],
+ "left_out": []
+}

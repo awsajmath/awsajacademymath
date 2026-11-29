@@ -1,0 +1,1337 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G5.MD.3",
+ "name": "Statistics",
+ "grade": "G5",
+ "strand": "Statistics and Data",
+ "slug": "g5-statistics",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W28",
+   "lessons": [
+    {
+     "id": "G5_Dual_bar_charts",
+     "title": "Dual bar charts",
+     "week": "W25",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_The_mean",
+     "title": "The mean",
+     "week": "W25",
+     "codes": [
+      "5.MD.B.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Line_graphs",
+     "title": "Line graphs",
+     "week": "W28",
+     "codes": [
+      "5.G.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard pre 1",
+      "rule": "ccss",
+      "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Dual_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard pre 2",
+      "rule": "ccss",
+      "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Dual_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard post 1",
+      "rule": "ccss",
+      "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Dual_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard post 2",
+      "rule": "ccss",
+      "msg": "3.MD.B.3 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Dual_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g5-statistics/standard-pre.pdf",
+     "key": "g5-statistics/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G5_MD_3-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many children had school lunch on Thursday?",
+       "form_prompt": "How many children had school lunch on Thursday? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"How many children had school lunch on Thursday?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many children had school lunch on Thursday?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "LUNCH"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_3-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Find the difference between adults and children in April.",
+       "form_prompt": "Find the difference between adults and children in April. ___ visitors",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "300",
+       "accept": [
+        "300"
+       ],
+       "paper_answer": "300",
+       "answer_full": "300 (900 − 600)",
+       "points": 1,
+       "help": "Say: \"Find the difference between adults and children in April.\" Point to the picture. Read the answer line: \"blank visitors\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the difference between adults and children in April.\" Point to the picture. Read the answer line: \"blank visitors\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "MUSEUM"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_3-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "The mean of 2 numbers is 21. What is their total?",
+       "form_prompt": "The mean of 2 numbers is 21. What is their total? Total = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "42",
+       "accept": [
+        "42"
+       ],
+       "paper_answer": "42",
+       "answer_full": "42",
+       "points": 1,
+       "help": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "11": "21",
+        "44": "42"
+       }
+      },
+      {
+       "id": "G5_MD_3-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "Find the mean of 6, 2 and 4.",
+       "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "towers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_3-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much the plant grew from week 1 to week 2.",
+       "form_prompt": "Find how much the plant grew from week 1 to week 2. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 2; 3",
+       "accept": [
+        "5; 2; 3",
+        "5, 2, 3"
+       ],
+       "paper_answer": "5 − 2 = 3",
+       "answer_full": "5 − 2 = 3",
+       "points": 1,
+       "help": "Say: \"Find how much the plant grew from week 1 to week 2.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much the plant grew from week 1 to week 2.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "You Do 4",
+        "helper": "PLANT"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "5": "3",
+        "9": "5"
+       }
+      },
+      {
+       "id": "G5_MD_3-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how far the bike has gone after 5 hours.",
+       "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16",
+       "answer_full": "16",
+       "points": 1,
+       "help": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "BIKE"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g5-statistics/standard-post.pdf",
+     "key": "g5-statistics/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G5_MD_3-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many Grade 4 students chose football?",
+       "form_prompt": "How many Grade 4 students chose football? ___ students",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Say: \"How many Grade 4 students chose football?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many Grade 4 students chose football?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-1.png",
+       "source_lesson": {
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "SPORT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_3-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many Grade 5 students chose basketball?",
+       "form_prompt": "How many Grade 5 students chose basketball? ___ students",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"How many Grade 5 students chose basketball?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many Grade 5 students chose basketball?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-2.png",
+       "source_lesson": {
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "SPORT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_3-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "The mean of 2 numbers is 31. What is their total?",
+       "form_prompt": "The mean of 2 numbers is 31. What is their total? Total = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "62",
+       "accept": [
+        "62"
+       ],
+       "paper_answer": "62",
+       "answer_full": "62",
+       "points": 1,
+       "help": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "11": "31",
+        "44": "62"
+       }
+      },
+      {
+       "id": "G5_MD_3-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+       "form_prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 16",
+        "b) 4",
+        "c) 5"
+       ],
+       "answer": "b) 4",
+       "accept": [
+        "b) 4",
+        "b",
+        "4"
+       ],
+       "paper_answer": "b) 4",
+       "answer_full": "b) 4",
+       "points": 1,
+       "help": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W25",
+        "problem": "You Do 6",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_3-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much the plant grew from week 1 to week 3.",
+       "form_prompt": "Find how much the plant grew from week 1 to week 3. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 3; 4",
+       "accept": [
+        "7; 3; 4",
+        "7, 3, 4"
+       ],
+       "paper_answer": "7 − 3 = 4",
+       "answer_full": "7 − 3 = 4",
+       "points": 1,
+       "help": "Say: \"Find how much the plant grew from week 1 to week 3.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much the plant grew from week 1 to week 3.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-5.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "You Do 4",
+        "helper": "PLANT"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "5": "4",
+        "9": "7"
+       }
+      },
+      {
+       "id": "G5_MD_3-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much colder London is than Doha in March.",
+       "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "22; 8; 14",
+       "accept": [
+        "22; 8; 14",
+        "22, 8, 14"
+       ],
+       "paper_answer": "22 − 8 = 14",
+       "answer_full": "22 − 8 = 14",
+       "points": 1,
+       "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-6.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W28",
+   "lessons": [
+    {
+     "id": "G5_The_mean",
+     "title": "The mean",
+     "week": "W26",
+     "codes": [
+      "5.MD.B.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Line_graphs",
+     "title": "Line graphs",
+     "week": "W28",
+     "codes": [
+      "5.G.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g5-statistics/priority-pre.pdf",
+     "key": "g5-statistics/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G5_MD_3-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "The mean of 2 numbers is 21. What is their total?",
+       "form_prompt": "The mean of 2 numbers is 21. What is their total? Total = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "42",
+       "accept": [
+        "42"
+       ],
+       "paper_answer": "42",
+       "answer_full": "42",
+       "points": 1,
+       "help": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "11": "21",
+        "44": "42"
+       }
+      },
+      {
+       "id": "G5_MD_3-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "Find the mean of 6, 2 and 4.",
+       "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "towers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_3-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much the plant grew from week 1 to week 2.",
+       "form_prompt": "Find how much the plant grew from week 1 to week 2. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 2; 3",
+       "accept": [
+        "5; 2; 3",
+        "5, 2, 3"
+       ],
+       "paper_answer": "5 − 2 = 3",
+       "answer_full": "5 − 2 = 3",
+       "points": 1,
+       "help": "Say: \"Find how much the plant grew from week 1 to week 2.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much the plant grew from week 1 to week 2.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "You Do 4",
+        "helper": "PLANT"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "5": "3",
+        "9": "5"
+       }
+      },
+      {
+       "id": "G5_MD_3-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how far the bike has gone after 5 hours.",
+       "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16",
+       "answer_full": "16",
+       "points": 1,
+       "help": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "BIKE"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g5-statistics/priority-post.pdf",
+     "key": "g5-statistics/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G5_MD_3-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "The mean of 2 numbers is 31. What is their total?",
+       "form_prompt": "The mean of 2 numbers is 31. What is their total? Total = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "62",
+       "accept": [
+        "62"
+       ],
+       "paper_answer": "62",
+       "answer_full": "62",
+       "points": 1,
+       "help": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "11": "31",
+        "44": "62"
+       }
+      },
+      {
+       "id": "G5_MD_3-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+       "form_prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 16",
+        "b) 4",
+        "c) 5"
+       ],
+       "answer": "b) 4",
+       "accept": [
+        "b) 4",
+        "b",
+        "4"
+       ],
+       "paper_answer": "b) 4",
+       "answer_full": "b) 4",
+       "points": 1,
+       "help": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W26",
+        "problem": "You Do 6",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_3-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much the plant grew from week 1 to week 3.",
+       "form_prompt": "Find how much the plant grew from week 1 to week 3. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 3; 4",
+       "accept": [
+        "7; 3; 4",
+        "7, 3, 4"
+       ],
+       "paper_answer": "7 − 3 = 4",
+       "answer_full": "7 − 3 = 4",
+       "points": 1,
+       "help": "Say: \"Find how much the plant grew from week 1 to week 3.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much the plant grew from week 1 to week 3.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-3.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "You Do 4",
+        "helper": "PLANT"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "5": "4",
+        "9": "7"
+       }
+      },
+      {
+       "id": "G5_MD_3-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much colder London is than Doha in March.",
+       "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "22; 8; 14",
+       "accept": [
+        "22; 8; 14",
+        "22, 8, 14"
+       ],
+       "paper_answer": "22 − 8 = 14",
+       "answer_full": "22 − 8 = 14",
+       "points": 1,
+       "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-4.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W28",
+   "lessons": [
+    {
+     "id": "G5_The_mean",
+     "title": "The mean",
+     "week": "W26",
+     "codes": [
+      "5.MD.B.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Line_graphs",
+     "title": "Line graphs",
+     "week": "W28",
+     "codes": [
+      "5.G.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g5-statistics/essential-pre.pdf",
+     "key": "g5-statistics/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G5_MD_3-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "The mean of 2 numbers is 21. What is their total?",
+       "form_prompt": "The mean of 2 numbers is 21. What is their total? Total = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "42",
+       "accept": [
+        "42"
+       ],
+       "paper_answer": "42",
+       "answer_full": "42",
+       "points": 1,
+       "help": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "11": "21",
+        "44": "42"
+       }
+      },
+      {
+       "id": "G5_MD_3-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "Find the mean of 6, 2 and 4.",
+       "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "towers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_3-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much the plant grew from week 1 to week 2.",
+       "form_prompt": "Find how much the plant grew from week 1 to week 2. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 2; 3",
+       "accept": [
+        "5; 2; 3",
+        "5, 2, 3"
+       ],
+       "paper_answer": "5 − 2 = 3",
+       "answer_full": "5 − 2 = 3",
+       "points": 1,
+       "help": "Say: \"Find how much the plant grew from week 1 to week 2.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much the plant grew from week 1 to week 2.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "You Do 4",
+        "helper": "PLANT"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "5": "3",
+        "9": "5"
+       }
+      },
+      {
+       "id": "G5_MD_3-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how far the bike has gone after 5 hours.",
+       "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16",
+       "answer_full": "16",
+       "points": 1,
+       "help": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "BIKE"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g5-statistics/essential-post.pdf",
+     "key": "g5-statistics/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G5_MD_3-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "The mean of 2 numbers is 31. What is their total?",
+       "form_prompt": "The mean of 2 numbers is 31. What is their total? Total = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "62",
+       "accept": [
+        "62"
+       ],
+       "paper_answer": "62",
+       "answer_full": "62",
+       "points": 1,
+       "help": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "11": "31",
+        "44": "62"
+       }
+      },
+      {
+       "id": "G5_MD_3-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+       "form_prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 16",
+        "b) 4",
+        "c) 5"
+       ],
+       "answer": "b) 4",
+       "accept": [
+        "b) 4",
+        "b",
+        "4"
+       ],
+       "paper_answer": "b) 4",
+       "answer_full": "b) 4",
+       "points": 1,
+       "help": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W26",
+        "problem": "You Do 6",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_3-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much the plant grew from week 1 to week 3.",
+       "form_prompt": "Find how much the plant grew from week 1 to week 3. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 3; 4",
+       "accept": [
+        "7; 3; 4",
+        "7, 3, 4"
+       ],
+       "paper_answer": "7 − 3 = 4",
+       "answer_full": "7 − 3 = 4",
+       "points": 1,
+       "help": "Say: \"Find how much the plant grew from week 1 to week 3.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much the plant grew from week 1 to week 3.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-3.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "You Do 4",
+        "helper": "PLANT"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "5": "4",
+        "9": "7"
+       }
+      },
+      {
+       "id": "G5_MD_3-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much colder London is than Doha in March.",
+       "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "22; 8; 14",
+       "accept": [
+        "22; 8; 14",
+        "22, 8, 14"
+       ],
+       "paper_answer": "22 − 8 = 14",
+       "answer_full": "22 − 8 = 14",
+       "points": 1,
+       "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-4.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

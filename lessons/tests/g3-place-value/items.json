@@ -1,0 +1,1853 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G3.NBT.1",
+ "name": "Place Value",
+ "grade": "G3",
+ "strand": "Counting and Place Value",
+ "slug": "g3-place-value",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W14",
+   "lessons": [
+    {
+     "id": "G3_Represent_numbers_to_1000",
+     "title": "Represent numbers to 1,000",
+     "week": "W11",
+     "codes": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Partition_numbers_to_1000",
+     "title": "Partition numbers to 1,000",
+     "week": "W12",
+     "codes": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Number_line_to_1000",
+     "title": "Number line to 1,000",
+     "week": "W12",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Round_to_the_nearest_10",
+     "title": "Round to the nearest 10",
+     "week": "W14",
+     "codes": [
+      "3.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Round_to_the_nearest_100",
+     "title": "Round to the nearest 100",
+     "week": "W14",
+     "codes": [
+      "3.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Round_to_nearest_10_100_or_1000",
+     "title": "Round to the nearest 10, 100 or 1,000",
+     "week": "W14",
+     "codes": [
+      "3.NBT.A.1",
+      "4.NBT.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 18,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard pre 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard pre 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Represent_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard pre 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard pre 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Partition_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard pre 3",
+      "rule": "ccss",
+      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard pre 3",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Number_line_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard post 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard post 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Represent_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard post 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard post 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Partition_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard post 3",
+      "rule": "ccss",
+      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard post 3",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Number_line_to_1000 as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-place-value/standard-pre.pdf",
+     "key": "g3-place-value/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G3_NBT_1-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Count the sweets.",
+       "form_prompt": "Count the sweets. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "243",
+       "accept": [
+        "243"
+       ],
+       "paper_answer": "243",
+       "answer_full": "243",
+       "points": 1,
+       "help": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "objects_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Partition 364.",
+       "form_prompt": "Partition 364.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "364 = 300 + 60 + 4",
+       "accept": [
+        "364 = 300 + 60 + 4"
+       ],
+       "paper_answer": "364 = 300 + 60 + 4",
+       "answer_full": "364 = 300 + 60 + 4",
+       "points": 1,
+       "help": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the number at the arrow.",
+       "form_prompt": "Write the number at the arrow.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "800",
+       "accept": [
+        "800"
+       ],
+       "paper_answer": "800",
+       "answer_full": "800 (each interval is 100)",
+       "points": 1,
+       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g3-number-line-to-1000/",
+        "week": "W12",
+        "problem": "Exit ticket 1",
+        "helper": "nline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round each number to the nearest 10.",
+       "form_prompt": "Round each number to the nearest 10. 812 rounds to (a) ___ 145 rounds to (b) ___ 797 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "810; 150; 800",
+       "accept": [
+        "810; 150; 800",
+        "810, 150, 800"
+       ],
+       "paper_answer": "810",
+       "answer_full": "810 · 150 · 800",
+       "points": 1,
+       "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "week": "W14",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "125": "145",
+        "697": "797",
+        "712": "812",
+        "130": "150",
+        "700": "800",
+        "710": "810"
+       }
+      },
+      {
+       "id": "G3_NBT_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 613 to the nearest 100.",
+       "form_prompt": "Round 613 to the nearest 100. 613 is between (a) ___ and (b) ___ . 613 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "600; 700; 600",
+       "accept": [
+        "600; 700; 600",
+        "600, 700, 600"
+       ],
+       "paper_answer": "613 is between 600 and 700",
+       "answer_full": "613 is between 600 and 700. It rounds to 600.",
+       "points": 1,
+       "help": "Say: \"Round 613 to the nearest 100.\" Read the answer line: \"613 is between blank and blank . 613 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 613 to the nearest 100.\" Read the answer line: \"613 is between blank and blank . 613 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "713": "613",
+        "700": "600",
+        "800": "700"
+       }
+      },
+      {
+       "id": "G3_NBT_1-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 3,152 to the nearest 10.",
+       "form_prompt": "Round 3,152 to the nearest 10. 3,152 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,150",
+       "accept": [
+        "3,150",
+        "3150"
+       ],
+       "paper_answer": "3,150",
+       "answer_full": "3,150",
+       "points": 1,
+       "help": "Say: \"Round 3,152 to the nearest 10.\" Point to the picture. Read the answer line: \"3,152 → blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3,152 to the nearest 10.\" Point to the picture. Read the answer line: \"3,152 → blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "week": "W14",
+        "problem": "You Do 1",
+        "helper": "half"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3452": "3152",
+        "3450": "3150",
+        "3460": "3160"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-place-value/standard-post.pdf",
+     "key": "g3-place-value/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G3_NBT_1-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the number shown.",
+       "form_prompt": "Write the number shown. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "236",
+       "accept": [
+        "236"
+       ],
+       "paper_answer": "2 hundreds, 3 tens, 6 ones",
+       "answer_full": "2 hundreds, 3 tens, 6 ones. 236.",
+       "points": 1,
+       "help": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-1.png",
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "week": "W11",
+        "problem": "You Do 2",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "491 = 400 + 90 + 1",
+       "answer_full": "491 = 400 + 90 + 1",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-2.png",
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "week": "W12",
+        "problem": "You Do 2",
+        "helper": "part_whole"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "200",
+       "accept": [
+        "200"
+       ],
+       "paper_answer": "200",
+       "answer_full": "200 · 300",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-3.png",
+       "source_lesson": {
+        "id": "G3_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g3-number-line-to-1000/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "nline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round each number to the nearest 10.",
+       "form_prompt": "Round each number to the nearest 10. 612 rounds to (a) ___ 135 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "610; 140; 600",
+       "accept": [
+        "610; 140; 600",
+        "610, 140, 600"
+       ],
+       "paper_answer": "610",
+       "answer_full": "610 · 140 · 600",
+       "points": 1,
+       "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 135 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 135 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "week": "W14",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "125": "135",
+        "697": "597",
+        "712": "612",
+        "130": "140",
+        "700": "600",
+        "710": "610"
+       }
+      },
+      {
+       "id": "G3_NBT_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 733 to the nearest 100.",
+       "form_prompt": "Round 733 to the nearest 100. 733 is between (a) ___ and (b) ___ . 733 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "700; 800; 700",
+       "accept": [
+        "700; 800; 700",
+        "700, 800, 700"
+       ],
+       "paper_answer": "733 is between 700 and 800",
+       "answer_full": "733 is between 700 and 800. It rounds to 700.",
+       "points": 1,
+       "help": "Say: \"Round 733 to the nearest 100.\" Read the answer line: \"733 is between blank and blank . 733 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 733 to the nearest 100.\" Read the answer line: \"733 is between blank and blank . 733 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "713": "733"
+       }
+      },
+      {
+       "id": "G3_NBT_1-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 3,252 to the nearest 10.",
+       "form_prompt": "Round 3,252 to the nearest 10. 3,252 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,250",
+       "accept": [
+        "3,250",
+        "3250"
+       ],
+       "paper_answer": "3,250",
+       "answer_full": "3,250",
+       "points": 1,
+       "help": "Say: \"Round 3,252 to the nearest 10.\" Point to the picture. Read the answer line: \"3,252 → blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3,252 to the nearest 10.\" Point to the picture. Read the answer line: \"3,252 → blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-6.png",
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "week": "W14",
+        "problem": "You Do 1",
+        "helper": "half"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3452": "3252",
+        "3450": "3250",
+        "3460": "3260"
+       }
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W14",
+   "lessons": [
+    {
+     "id": "G3_Represent_numbers_to_1000",
+     "title": "Represent numbers to 1,000",
+     "week": "W11",
+     "codes": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Partition_numbers_to_1000",
+     "title": "Partition numbers to 1,000",
+     "week": "W11",
+     "codes": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Number_line_to_1000",
+     "title": "Number line to 1,000",
+     "week": "W11",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Round_to_the_nearest_10",
+     "title": "Round to the nearest 10",
+     "week": "W13",
+     "codes": [
+      "3.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Round_to_the_nearest_100",
+     "title": "Round to the nearest 100",
+     "week": "W13",
+     "codes": [
+      "3.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Round_to_nearest_10_100_or_1000",
+     "title": "Round to the nearest 10, 100 or 1,000",
+     "week": "W14",
+     "codes": [
+      "3.NBT.A.1",
+      "4.NBT.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 18,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority pre 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority pre 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Represent_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority pre 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority pre 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Partition_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority pre 3",
+      "rule": "ccss",
+      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority pre 3",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Number_line_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority post 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority post 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Represent_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority post 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority post 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Partition_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority post 3",
+      "rule": "ccss",
+      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority post 3",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Number_line_to_1000 as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-place-value/priority-pre.pdf",
+     "key": "g3-place-value/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G3_NBT_1-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Count the sweets.",
+       "form_prompt": "Count the sweets. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "243",
+       "accept": [
+        "243"
+       ],
+       "paper_answer": "243",
+       "answer_full": "243",
+       "points": 1,
+       "help": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "objects_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Partition 364.",
+       "form_prompt": "Partition 364.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "364 = 300 + 60 + 4",
+       "accept": [
+        "364 = 300 + 60 + 4"
+       ],
+       "paper_answer": "364 = 300 + 60 + 4",
+       "answer_full": "364 = 300 + 60 + 4",
+       "points": 1,
+       "help": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the number at the arrow.",
+       "form_prompt": "Write the number at the arrow.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "800",
+       "accept": [
+        "800"
+       ],
+       "paper_answer": "800",
+       "answer_full": "800 (each interval is 100)",
+       "points": 1,
+       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g3-number-line-to-1000/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "nline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round each number to the nearest 10.",
+       "form_prompt": "Round each number to the nearest 10. 812 rounds to (a) ___ 145 rounds to (b) ___ 797 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "810; 150; 800",
+       "accept": [
+        "810; 150; 800",
+        "810, 150, 800"
+       ],
+       "paper_answer": "810",
+       "answer_full": "810 · 150 · 800",
+       "points": 1,
+       "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "week": "W13",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "125": "145",
+        "697": "797",
+        "712": "812",
+        "130": "150",
+        "700": "800",
+        "710": "810"
+       }
+      },
+      {
+       "id": "G3_NBT_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 613 to the nearest 100.",
+       "form_prompt": "Round 613 to the nearest 100. 613 is between (a) ___ and (b) ___ . 613 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "600; 700; 600",
+       "accept": [
+        "600; 700; 600",
+        "600, 700, 600"
+       ],
+       "paper_answer": "613 is between 600 and 700",
+       "answer_full": "613 is between 600 and 700. It rounds to 600.",
+       "points": 1,
+       "help": "Say: \"Round 613 to the nearest 100.\" Read the answer line: \"613 is between blank and blank . 613 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 613 to the nearest 100.\" Read the answer line: \"613 is between blank and blank . 613 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "713": "613",
+        "700": "600",
+        "800": "700"
+       }
+      },
+      {
+       "id": "G3_NBT_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 3,152 to the nearest 10.",
+       "form_prompt": "Round 3,152 to the nearest 10. 3,152 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,150",
+       "accept": [
+        "3,150",
+        "3150"
+       ],
+       "paper_answer": "3,150",
+       "answer_full": "3,150",
+       "points": 1,
+       "help": "Say: \"Round 3,152 to the nearest 10.\" Point to the picture. Read the answer line: \"3,152 → blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3,152 to the nearest 10.\" Point to the picture. Read the answer line: \"3,152 → blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "week": "W14",
+        "problem": "You Do 1",
+        "helper": "half"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3452": "3152",
+        "3450": "3150",
+        "3460": "3160"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-place-value/priority-post.pdf",
+     "key": "g3-place-value/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G3_NBT_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the number shown.",
+       "form_prompt": "Write the number shown. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "236",
+       "accept": [
+        "236"
+       ],
+       "paper_answer": "2 hundreds, 3 tens, 6 ones",
+       "answer_full": "2 hundreds, 3 tens, 6 ones. 236.",
+       "points": 1,
+       "help": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-1.png",
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "week": "W11",
+        "problem": "You Do 2",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "491 = 400 + 90 + 1",
+       "answer_full": "491 = 400 + 90 + 1",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-2.png",
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "week": "W11",
+        "problem": "You Do 2",
+        "helper": "part_whole"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "200",
+       "accept": [
+        "200"
+       ],
+       "paper_answer": "200",
+       "answer_full": "200 · 300",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-3.png",
+       "source_lesson": {
+        "id": "G3_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g3-number-line-to-1000/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "nline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round each number to the nearest 10.",
+       "form_prompt": "Round each number to the nearest 10. 612 rounds to (a) ___ 135 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "610; 140; 600",
+       "accept": [
+        "610; 140; 600",
+        "610, 140, 600"
+       ],
+       "paper_answer": "610",
+       "answer_full": "610 · 140 · 600",
+       "points": 1,
+       "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 135 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 135 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "week": "W13",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "125": "135",
+        "697": "597",
+        "712": "612",
+        "130": "140",
+        "700": "600",
+        "710": "610"
+       }
+      },
+      {
+       "id": "G3_NBT_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 733 to the nearest 100.",
+       "form_prompt": "Round 733 to the nearest 100. 733 is between (a) ___ and (b) ___ . 733 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "700; 800; 700",
+       "accept": [
+        "700; 800; 700",
+        "700, 800, 700"
+       ],
+       "paper_answer": "733 is between 700 and 800",
+       "answer_full": "733 is between 700 and 800. It rounds to 700.",
+       "points": 1,
+       "help": "Say: \"Round 733 to the nearest 100.\" Read the answer line: \"733 is between blank and blank . 733 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 733 to the nearest 100.\" Read the answer line: \"733 is between blank and blank . 733 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "713": "733"
+       }
+      },
+      {
+       "id": "G3_NBT_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 3,252 to the nearest 10.",
+       "form_prompt": "Round 3,252 to the nearest 10. 3,252 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,250",
+       "accept": [
+        "3,250",
+        "3250"
+       ],
+       "paper_answer": "3,250",
+       "answer_full": "3,250",
+       "points": 1,
+       "help": "Say: \"Round 3,252 to the nearest 10.\" Point to the picture. Read the answer line: \"3,252 → blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3,252 to the nearest 10.\" Point to the picture. Read the answer line: \"3,252 → blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-6.png",
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "week": "W14",
+        "problem": "You Do 1",
+        "helper": "half"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3452": "3252",
+        "3450": "3250",
+        "3460": "3260"
+       }
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W14",
+   "lessons": [
+    {
+     "id": "G3_Represent_numbers_to_1000",
+     "title": "Represent numbers to 1,000",
+     "week": "W11",
+     "codes": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Partition_numbers_to_1000",
+     "title": "Partition numbers to 1,000",
+     "week": "W11",
+     "codes": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Round_to_the_nearest_10",
+     "title": "Round to the nearest 10",
+     "week": "W13",
+     "codes": [
+      "3.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Round_to_the_nearest_100",
+     "title": "Round to the nearest 100",
+     "week": "W13",
+     "codes": [
+      "3.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Round_to_nearest_10_100_or_1000",
+     "title": "Round to the nearest 10, 100 or 1,000",
+     "week": "W13",
+     "codes": [
+      "3.NBT.A.1",
+      "4.NBT.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Essential pre 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Essential pre 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Represent_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Essential pre 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Essential pre 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Partition_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Essential post 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Essential post 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Represent_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Essential post 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Essential post 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Partition_numbers_to_1000 as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-place-value/essential-pre.pdf",
+     "key": "g3-place-value/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G3_NBT_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Count the sweets.",
+       "form_prompt": "Count the sweets. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "243",
+       "accept": [
+        "243"
+       ],
+       "paper_answer": "243",
+       "answer_full": "243",
+       "points": 1,
+       "help": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "objects_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Partition 364.",
+       "form_prompt": "Partition 364.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "364 = 300 + 60 + 4",
+       "accept": [
+        "364 = 300 + 60 + 4"
+       ],
+       "paper_answer": "364 = 300 + 60 + 4",
+       "answer_full": "364 = 300 + 60 + 4",
+       "points": 1,
+       "help": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round each number to the nearest 10.",
+       "form_prompt": "Round each number to the nearest 10. 812 rounds to (a) ___ 145 rounds to (b) ___ 797 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "810; 150; 800",
+       "accept": [
+        "810; 150; 800",
+        "810, 150, 800"
+       ],
+       "paper_answer": "810",
+       "answer_full": "810 · 150 · 800",
+       "points": 1,
+       "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 145 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "week": "W13",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "125": "145",
+        "697": "797",
+        "712": "812",
+        "130": "150",
+        "700": "800",
+        "710": "810"
+       }
+      },
+      {
+       "id": "G3_NBT_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 613 to the nearest 100.",
+       "form_prompt": "Round 613 to the nearest 100. 613 is between (a) ___ and (b) ___ . 613 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "600; 700; 600",
+       "accept": [
+        "600; 700; 600",
+        "600, 700, 600"
+       ],
+       "paper_answer": "613 is between 600 and 700",
+       "answer_full": "613 is between 600 and 700. It rounds to 600.",
+       "points": 1,
+       "help": "Say: \"Round 613 to the nearest 100.\" Read the answer line: \"613 is between blank and blank . 613 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 613 to the nearest 100.\" Read the answer line: \"613 is between blank and blank . 613 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "713": "613",
+        "700": "600",
+        "800": "700"
+       }
+      },
+      {
+       "id": "G3_NBT_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 3,152 to the nearest 10.",
+       "form_prompt": "Round 3,152 to the nearest 10. 3,152 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,150",
+       "accept": [
+        "3,150",
+        "3150"
+       ],
+       "paper_answer": "3,150",
+       "answer_full": "3,150",
+       "points": 1,
+       "help": "Say: \"Round 3,152 to the nearest 10.\" Point to the picture. Read the answer line: \"3,152 → blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3,152 to the nearest 10.\" Point to the picture. Read the answer line: \"3,152 → blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "week": "W13",
+        "problem": "You Do 1",
+        "helper": "half"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3452": "3152",
+        "3450": "3150",
+        "3460": "3160"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-place-value/essential-post.pdf",
+     "key": "g3-place-value/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G3_NBT_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the number shown.",
+       "form_prompt": "Write the number shown. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "236",
+       "accept": [
+        "236"
+       ],
+       "paper_answer": "2 hundreds, 3 tens, 6 ones",
+       "answer_full": "2 hundreds, 3 tens, 6 ones. 236.",
+       "points": 1,
+       "help": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "week": "W11",
+        "problem": "You Do 2",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "491 = 400 + 90 + 1",
+       "answer_full": "491 = 400 + 90 + 1",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "week": "W11",
+        "problem": "You Do 2",
+        "helper": "part_whole"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round each number to the nearest 10.",
+       "form_prompt": "Round each number to the nearest 10. 612 rounds to (a) ___ 135 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "610; 140; 600",
+       "accept": [
+        "610; 140; 600",
+        "610, 140, 600"
+       ],
+       "paper_answer": "610",
+       "answer_full": "610 · 140 · 600",
+       "points": 1,
+       "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 135 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 135 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "week": "W13",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "125": "135",
+        "697": "597",
+        "712": "612",
+        "130": "140",
+        "700": "600",
+        "710": "610"
+       }
+      },
+      {
+       "id": "G3_NBT_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 733 to the nearest 100.",
+       "form_prompt": "Round 733 to the nearest 100. 733 is between (a) ___ and (b) ___ . 733 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "700; 800; 700",
+       "accept": [
+        "700; 800; 700",
+        "700, 800, 700"
+       ],
+       "paper_answer": "733 is between 700 and 800",
+       "answer_full": "733 is between 700 and 800. It rounds to 700.",
+       "points": 1,
+       "help": "Say: \"Round 733 to the nearest 100.\" Read the answer line: \"733 is between blank and blank . 733 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 733 to the nearest 100.\" Read the answer line: \"733 is between blank and blank . 733 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "713": "733"
+       }
+      },
+      {
+       "id": "G3_NBT_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 3,252 to the nearest 10.",
+       "form_prompt": "Round 3,252 to the nearest 10. 3,252 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,250",
+       "accept": [
+        "3,250",
+        "3250"
+       ],
+       "paper_answer": "3,250",
+       "answer_full": "3,250",
+       "points": 1,
+       "help": "Say: \"Round 3,252 to the nearest 10.\" Point to the picture. Read the answer line: \"3,252 → blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3,252 to the nearest 10.\" Point to the picture. Read the answer line: \"3,252 → blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-5.png",
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "week": "W13",
+        "problem": "You Do 1",
+        "helper": "half"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3452": "3252",
+        "3450": "3250",
+        "3460": "3260"
+       }
+      }
+     ]
+    }
+   }
+  }
+ }
+}

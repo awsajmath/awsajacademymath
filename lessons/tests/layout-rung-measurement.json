@@ -1,0 +1,72 @@
+{
+ "RUNG.measurement.PK rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 0
+ },
+ "RUNG.measurement.PK rung-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 5
+ },
+ "RUNG.measurement.K rung-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 2
+ },
+ "RUNG.measurement.K rung-post": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 2
+ },
+ "RUNG.measurement.G1 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 2
+ },
+ "RUNG.measurement.G1 rung-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 2
+ },
+ "RUNG.measurement.G2 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.measurement.G2 rung-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 0
+ },
+ "RUNG.measurement.G3 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 2
+ },
+ "RUNG.measurement.G3 rung-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 2
+ },
+ "RUNG.measurement.G4 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 6
+ },
+ "RUNG.measurement.G4 rung-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.measurement.G5 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.measurement.G5 rung-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 1
+ }
+}

@@ -1,0 +1,1747 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "PK.CC.2",
+ "name": "Numbers 1, 2 & 3",
+ "grade": "PK",
+ "strand": "Counting and Place Value",
+ "slug": "pk-numbers-1-2-3",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W06",
+   "lessons": [
+    {
+     "id": "PK_Find_1_2_and_3",
+     "title": "Find 1, 2 and 3",
+     "week": "W04",
+     "codes": [
+      "K.CC.B.4",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Subitise_1_2_and_3",
+     "title": "Subitise 1, 2 and 3",
+     "week": "W04",
+     "codes": [
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Represent_1_2_and_3",
+     "title": "Represent 1, 2 and 3",
+     "week": "W05",
+     "codes": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_1_more",
+     "title": "1 more",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_1_less",
+     "title": "1 less",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Composition_of_1_2_and_3",
+     "title": "Composition of 1, 2 and 3",
+     "week": "W06",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Find_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Subitise_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Represent_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_1_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Composition_of_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Find_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Subitise_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Represent_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_1_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Composition_of_1_2_and_3 as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-numbers-1-2-3/standard-pre.pdf",
+     "key": "pk-numbers-1-2-3/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_2-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the cards that show 2.",
+       "form_prompt": "Circle the cards that show 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
+       "answer_full": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
+       "points": 1,
+       "help": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Find_1_2_and_3",
+        "title": "Find 1, 2 and 3",
+        "url": "/lessons/pk-find-1-2-and-3/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Look at the dots. Show how many on your fingers.",
+       "form_prompt": "Look at the dots. Show how many on your fingers.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3, shows 3 fingers without counting each dot",
+       "accept": [
+        "3, shows 3 fingers without counting each dot"
+       ],
+       "paper_answer": "3, shows 3 fingers without counting each dot",
+       "answer_full": "3, shows 3 fingers without counting each dot",
+       "points": 1,
+       "help": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Subitise_1_2_and_3",
+        "title": "Subitise 1, 2 and 3",
+        "url": "/lessons/pk-subitise-1-2-and-3/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "P"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Put 3 counters on the five frame.",
+       "form_prompt": "Put 3 counters on the five frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 counters; touch-counts: “There are 3 altogether.”",
+       "answer_full": "3 counters; touch-counts: “There are 3 altogether.”",
+       "points": 1,
+       "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Represent_1_2_and_3",
+        "title": "Represent 1, 2 and 3",
+        "url": "/lessons/pk-represent-1-2-and-3/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "ff"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Put 1 more counter. Point to how many now on the track.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5",
+       "points": 1,
+       "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-4.png",
+       "source_lesson": {
+        "id": "PK_1_more",
+        "title": "1 more",
+        "url": "/lessons/pk-1-more/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (“1 less than 5 is 4”); 2 is before 3, so 1 less than 3 is 2",
+       "points": 1,
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-5.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Put 3 cubes in the 2 hoops.",
+       "form_prompt": "Put 3 cubes in the 2 hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any split, e.g. “3 is made up of 1 and 2.”",
+       "answer_full": "any split, e.g. “3 is made up of 1 and 2.”",
+       "points": 1,
+       "help": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Composition_of_1_2_and_3",
+        "title": "Composition of 1, 2 and 3",
+        "url": "/lessons/pk-composition-of-1-2-and-3/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-numbers-1-2-3/standard-post.pdf",
+     "key": "pk-numbers-1-2-3/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_2-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the cards that show 3.",
+       "form_prompt": "Circle the cards that show 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the 3 apples and the 3 ducks",
+       "answer_full": "the 3 apples and the 3 ducks",
+       "points": 1,
+       "help": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-1.png",
+       "source_lesson": {
+        "id": "PK_Find_1_2_and_3",
+        "title": "Find 1, 2 and 3",
+        "url": "/lessons/pk-find-1-2-and-3/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the plates with 2 dots.",
+       "form_prompt": "Circle the plates with 2 dots. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "first",
+       "accept": [
+        "first"
+       ],
+       "paper_answer": "the first and third plates",
+       "answer_full": "the first and third plates (2 dots)",
+       "points": 1,
+       "help": "Say: \"Circle the plates with 2 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the plates with 2 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-2.png",
+       "source_lesson": {
+        "id": "PK_Subitise_1_2_and_3",
+        "title": "Subitise 1, 2 and 3",
+        "url": "/lessons/pk-subitise-1-2-and-3/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the apples. Circle the number.",
+       "form_prompt": "Count the apples. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-3.png",
+       "source_lesson": {
+        "id": "PK_Represent_1_2_and_3",
+        "title": "Represent 1, 2 and 3",
+        "url": "/lessons/pk-represent-1-2-and-3/",
+        "week": "W05",
+        "problem": "You Do 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "2 balls, 1 more. Circle how many.",
+       "form_prompt": "2 balls, 1 more. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-4.png",
+       "source_lesson": {
+        "id": "PK_1_more",
+        "title": "1 more",
+        "url": "/lessons/pk-1-more/",
+        "week": "W05",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
+       "points": 1,
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-5.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W05",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Draw 3 sheep in the 2 fields.",
+       "form_prompt": "Draw 3 sheep in the 2 fields. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3",
+       "answer_full": "any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3",
+       "points": 1,
+       "help": "Say: \"Draw 3 sheep in the 2 fields.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 3 sheep in the 2 fields.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-6.png",
+       "source_lesson": {
+        "id": "PK_Composition_of_1_2_and_3",
+        "title": "Composition of 1, 2 and 3",
+        "url": "/lessons/pk-composition-of-1-2-and-3/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "fields"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W06",
+   "lessons": [
+    {
+     "id": "PK_Find_1_2_and_3",
+     "title": "Find 1, 2 and 3",
+     "week": "W04",
+     "codes": [
+      "K.CC.B.4",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Subitise_1_2_and_3",
+     "title": "Subitise 1, 2 and 3",
+     "week": "W04",
+     "codes": [
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Represent_1_2_and_3",
+     "title": "Represent 1, 2 and 3",
+     "week": "W05",
+     "codes": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_1_more",
+     "title": "1 more",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_1_less",
+     "title": "1 less",
+     "week": "W06",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Composition_of_1_2_and_3",
+     "title": "Composition of 1, 2 and 3",
+     "week": "W06",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Find_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Subitise_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Represent_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_1_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Composition_of_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Find_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Subitise_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Represent_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_1_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Composition_of_1_2_and_3 as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-numbers-1-2-3/priority-pre.pdf",
+     "key": "pk-numbers-1-2-3/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_2-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the cards that show 2.",
+       "form_prompt": "Circle the cards that show 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
+       "answer_full": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
+       "points": 1,
+       "help": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Find_1_2_and_3",
+        "title": "Find 1, 2 and 3",
+        "url": "/lessons/pk-find-1-2-and-3/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Look at the dots. Show how many on your fingers.",
+       "form_prompt": "Look at the dots. Show how many on your fingers.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3, shows 3 fingers without counting each dot",
+       "accept": [
+        "3, shows 3 fingers without counting each dot"
+       ],
+       "paper_answer": "3, shows 3 fingers without counting each dot",
+       "answer_full": "3, shows 3 fingers without counting each dot",
+       "points": 1,
+       "help": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Subitise_1_2_and_3",
+        "title": "Subitise 1, 2 and 3",
+        "url": "/lessons/pk-subitise-1-2-and-3/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "P"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Put 3 counters on the five frame.",
+       "form_prompt": "Put 3 counters on the five frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 counters; touch-counts: “There are 3 altogether.”",
+       "answer_full": "3 counters; touch-counts: “There are 3 altogether.”",
+       "points": 1,
+       "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Represent_1_2_and_3",
+        "title": "Represent 1, 2 and 3",
+        "url": "/lessons/pk-represent-1-2-and-3/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "ff"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Put 1 more counter. Point to how many now on the track.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5",
+       "points": 1,
+       "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-4.png",
+       "source_lesson": {
+        "id": "PK_1_more",
+        "title": "1 more",
+        "url": "/lessons/pk-1-more/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (“1 less than 5 is 4”); 2 is before 3, so 1 less than 3 is 2",
+       "points": 1,
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-5.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Put 3 cubes in the 2 hoops.",
+       "form_prompt": "Put 3 cubes in the 2 hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any split, e.g. “3 is made up of 1 and 2.”",
+       "answer_full": "any split, e.g. “3 is made up of 1 and 2.”",
+       "points": 1,
+       "help": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Composition_of_1_2_and_3",
+        "title": "Composition of 1, 2 and 3",
+        "url": "/lessons/pk-composition-of-1-2-and-3/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-numbers-1-2-3/priority-post.pdf",
+     "key": "pk-numbers-1-2-3/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_2-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the cards that show 3.",
+       "form_prompt": "Circle the cards that show 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the 3 apples and the 3 ducks",
+       "answer_full": "the 3 apples and the 3 ducks",
+       "points": 1,
+       "help": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-1.png",
+       "source_lesson": {
+        "id": "PK_Find_1_2_and_3",
+        "title": "Find 1, 2 and 3",
+        "url": "/lessons/pk-find-1-2-and-3/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the plates with 2 dots.",
+       "form_prompt": "Circle the plates with 2 dots. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "first",
+       "accept": [
+        "first"
+       ],
+       "paper_answer": "the first and third plates",
+       "answer_full": "the first and third plates (2 dots)",
+       "points": 1,
+       "help": "Say: \"Circle the plates with 2 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the plates with 2 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-2.png",
+       "source_lesson": {
+        "id": "PK_Subitise_1_2_and_3",
+        "title": "Subitise 1, 2 and 3",
+        "url": "/lessons/pk-subitise-1-2-and-3/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the apples. Circle the number.",
+       "form_prompt": "Count the apples. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-3.png",
+       "source_lesson": {
+        "id": "PK_Represent_1_2_and_3",
+        "title": "Represent 1, 2 and 3",
+        "url": "/lessons/pk-represent-1-2-and-3/",
+        "week": "W05",
+        "problem": "You Do 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "2 balls, 1 more. Circle how many.",
+       "form_prompt": "2 balls, 1 more. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-4.png",
+       "source_lesson": {
+        "id": "PK_1_more",
+        "title": "1 more",
+        "url": "/lessons/pk-1-more/",
+        "week": "W05",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
+       "points": 1,
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-5.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Draw 3 sheep in the 2 fields.",
+       "form_prompt": "Draw 3 sheep in the 2 fields. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3",
+       "answer_full": "any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3",
+       "points": 1,
+       "help": "Say: \"Draw 3 sheep in the 2 fields.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 3 sheep in the 2 fields.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-6.png",
+       "source_lesson": {
+        "id": "PK_Composition_of_1_2_and_3",
+        "title": "Composition of 1, 2 and 3",
+        "url": "/lessons/pk-composition-of-1-2-and-3/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "fields"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W06",
+   "lessons": [
+    {
+     "id": "PK_Find_1_2_and_3",
+     "title": "Find 1, 2 and 3",
+     "week": "W04",
+     "codes": [
+      "K.CC.B.4",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Subitise_1_2_and_3",
+     "title": "Subitise 1, 2 and 3",
+     "week": "W04",
+     "codes": [
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Represent_1_2_and_3",
+     "title": "Represent 1, 2 and 3",
+     "week": "W05",
+     "codes": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_1_more",
+     "title": "1 more",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_1_less",
+     "title": "1 less",
+     "week": "W06",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Composition_of_1_2_and_3",
+     "title": "Composition of 1, 2 and 3",
+     "week": "W06",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Find_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Subitise_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Represent_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_1_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Composition_of_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Find_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Subitise_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Represent_1_2_and_3 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_1_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.2 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Composition_of_1_2_and_3 as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-numbers-1-2-3/essential-pre.pdf",
+     "key": "pk-numbers-1-2-3/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_2-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the cards that show 2.",
+       "form_prompt": "Circle the cards that show 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
+       "answer_full": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
+       "points": 1,
+       "help": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Find_1_2_and_3",
+        "title": "Find 1, 2 and 3",
+        "url": "/lessons/pk-find-1-2-and-3/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Look at the dots. Show how many on your fingers.",
+       "form_prompt": "Look at the dots. Show how many on your fingers.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3, shows 3 fingers without counting each dot",
+       "accept": [
+        "3, shows 3 fingers without counting each dot"
+       ],
+       "paper_answer": "3, shows 3 fingers without counting each dot",
+       "answer_full": "3, shows 3 fingers without counting each dot",
+       "points": 1,
+       "help": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Subitise_1_2_and_3",
+        "title": "Subitise 1, 2 and 3",
+        "url": "/lessons/pk-subitise-1-2-and-3/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "P"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Put 3 counters on the five frame.",
+       "form_prompt": "Put 3 counters on the five frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 counters; touch-counts: “There are 3 altogether.”",
+       "answer_full": "3 counters; touch-counts: “There are 3 altogether.”",
+       "points": 1,
+       "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Represent_1_2_and_3",
+        "title": "Represent 1, 2 and 3",
+        "url": "/lessons/pk-represent-1-2-and-3/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "ff"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Put 1 more counter. Point to how many now on the track.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5",
+       "points": 1,
+       "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-4.png",
+       "source_lesson": {
+        "id": "PK_1_more",
+        "title": "1 more",
+        "url": "/lessons/pk-1-more/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (“1 less than 5 is 4”); 2 is before 3, so 1 less than 3 is 2",
+       "points": 1,
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-5.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Put 3 cubes in the 2 hoops.",
+       "form_prompt": "Put 3 cubes in the 2 hoops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any split, e.g. “3 is made up of 1 and 2.”",
+       "answer_full": "any split, e.g. “3 is made up of 1 and 2.”",
+       "points": 1,
+       "help": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 3 cubes in the 2 hoops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Composition_of_1_2_and_3",
+        "title": "Composition of 1, 2 and 3",
+        "url": "/lessons/pk-composition-of-1-2-and-3/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-numbers-1-2-3/essential-post.pdf",
+     "key": "pk-numbers-1-2-3/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_2-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the cards that show 3.",
+       "form_prompt": "Circle the cards that show 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the 3 apples and the 3 ducks",
+       "answer_full": "the 3 apples and the 3 ducks",
+       "points": 1,
+       "help": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-1.png",
+       "source_lesson": {
+        "id": "PK_Find_1_2_and_3",
+        "title": "Find 1, 2 and 3",
+        "url": "/lessons/pk-find-1-2-and-3/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the plates with 2 dots.",
+       "form_prompt": "Circle the plates with 2 dots. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "first",
+       "accept": [
+        "first"
+       ],
+       "paper_answer": "the first and third plates",
+       "answer_full": "the first and third plates (2 dots)",
+       "points": 1,
+       "help": "Say: \"Circle the plates with 2 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the plates with 2 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-2.png",
+       "source_lesson": {
+        "id": "PK_Subitise_1_2_and_3",
+        "title": "Subitise 1, 2 and 3",
+        "url": "/lessons/pk-subitise-1-2-and-3/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the apples. Circle the number.",
+       "form_prompt": "Count the apples. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-3.png",
+       "source_lesson": {
+        "id": "PK_Represent_1_2_and_3",
+        "title": "Represent 1, 2 and 3",
+        "url": "/lessons/pk-represent-1-2-and-3/",
+        "week": "W05",
+        "problem": "You Do 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "2 balls, 1 more. Circle how many.",
+       "form_prompt": "2 balls, 1 more. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls, 1 more. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-4.png",
+       "source_lesson": {
+        "id": "PK_1_more",
+        "title": "1 more",
+        "url": "/lessons/pk-1-more/",
+        "week": "W05",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
+       "points": 1,
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-5.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_2-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Draw 3 sheep in the 2 fields.",
+       "form_prompt": "Draw 3 sheep in the 2 fields. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3",
+       "answer_full": "any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3",
+       "points": 1,
+       "help": "Say: \"Draw 3 sheep in the 2 fields.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 3 sheep in the 2 fields.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-6.png",
+       "source_lesson": {
+        "id": "PK_Composition_of_1_2_and_3",
+        "title": "Composition of 1, 2 and 3",
+        "url": "/lessons/pk-composition-of-1-2-and-3/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "fields"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

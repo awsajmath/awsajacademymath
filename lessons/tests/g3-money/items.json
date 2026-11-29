@@ -1,0 +1,350 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G3.MD.3",
+ "name": "Money",
+ "grade": "G3",
+ "strand": "Measurement",
+ "slug": "g3-money",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W23",
+   "lessons": [
+    {
+     "id": "G3_Compare_amounts_of_money",
+     "title": "Compare amounts of money",
+     "week": "W22",
+     "codes": [
+      "2.MD.C.8"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.MD.3 Standard pre 1",
+      "rule": "ccss",
+      "msg": "2.MD.C.8 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.3 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Compare_amounts_of_money as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.3 Standard pre 2",
+      "rule": "ccss",
+      "msg": "2.MD.C.8 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.3 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Compare_amounts_of_money as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.3 Standard pre 3",
+      "rule": "ccss",
+      "msg": "2.MD.C.8 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.3 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Compare_amounts_of_money as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.3 Standard post 1",
+      "rule": "ccss",
+      "msg": "2.MD.C.8 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.3 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G3_Compare_amounts_of_money as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.3 Standard post 2",
+      "rule": "ccss",
+      "msg": "2.MD.C.8 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.3 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Compare_amounts_of_money as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.3 Standard post 3",
+      "rule": "ccss",
+      "msg": "2.MD.C.8 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.3 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Compare_amounts_of_money as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-money/standard-pre.pdf",
+     "key": "g3-money/standard-pre-key.pdf",
+     "pages": 1,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G3_MD_3-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Order from smallest to greatest. Write the letters.",
+       "form_prompt": "Order from smallest to greatest. Write the letters. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "B; A; D; C",
+       "accept": [
+        "B; A; D; C",
+        "B, A, D, C",
+        "b; a; d; c"
+       ],
+       "paper_answer": "B, A, D, C",
+       "answer_full": "B, A, D, C (QR 2 and 70 dh, QR 7 and 20 dh, QR 20 and 7 dh, QR 27)",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Compare_amounts_of_money",
+        "title": "Compare amounts of money",
+        "url": "/lessons/g3-compare-amounts-of-money/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "lcards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_3-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Write or =.",
+       "form_prompt": "Write or =. A ___ B",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "55",
+       "accept": [
+        "55"
+       ],
+       "paper_answer": "=",
+       "answer_full": "= (both QR 10 and 55 dh)",
+       "points": 1,
+       "help": "Say: \"Write or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Compare_amounts_of_money",
+        "title": "Compare amounts of money",
+        "url": "/lessons/g3-compare-amounts-of-money/",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": "mbox"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_3-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Write or =.",
+       "form_prompt": "Write or =. QR 40 and 7 dh ___ QR 40 and 3 dh",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
+       "points": 1,
+       "help": "Say: \"Write or =.\" Read the answer line: \"QR 40 and 7 dh blank QR 40 and 3 dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write or =.\" Read the answer line: \"QR 40 and 7 dh blank QR 40 and 3 dh\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Compare_amounts_of_money",
+        "title": "Compare amounts of money",
+        "url": "/lessons/g3-compare-amounts-of-money/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-money/standard-post.pdf",
+     "key": "g3-money/standard-post-key.pdf",
+     "pages": 1,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G3_MD_3-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Order from greatest to smallest. Write the letters.",
+       "form_prompt": "Order from greatest to smallest. Write the letters. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "D; B; C; A",
+       "accept": [
+        "D; B; C; A",
+        "D, B, C, A",
+        "d; b; c; a"
+       ],
+       "paper_answer": "D, B, C, A",
+       "answer_full": "D, B, C, A (QR 55 and 5 dh, QR 50 and 50 dh, QR 5 and 50 dh, QR 5 and 5 dh)",
+       "points": 1,
+       "help": "Say: \"Order from greatest to smallest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from greatest to smallest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-post-1.png",
+       "source_lesson": {
+        "id": "G3_Compare_amounts_of_money",
+        "title": "Compare amounts of money",
+        "url": "/lessons/g3-compare-amounts-of-money/",
+        "week": "W22",
+        "problem": "You Do 5",
+        "helper": "lcards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_3-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Write or =.",
+       "form_prompt": "Write or =. QR 7 and 43 dh ___ QR 7 and 34 dh",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
+       "points": 1,
+       "help": "Say: \"Write or =.\" Read the answer line: \"QR 7 and 43 dh blank QR 7 and 34 dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write or =.\" Read the answer line: \"QR 7 and 43 dh blank QR 7 and 34 dh\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Compare_amounts_of_money",
+        "title": "Compare amounts of money",
+        "url": "/lessons/g3-compare-amounts-of-money/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_3-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Write or =.",
+       "form_prompt": "Write or =. QR 4 and 7 dh ___ QR 4 and 70 dh",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "<",
+       "answer_full": "<",
+       "points": 1,
+       "help": "Say: \"Write or =.\" Read the answer line: \"QR 4 and 7 dh blank QR 4 and 70 dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write or =.\" Read the answer line: \"QR 4 and 7 dh blank QR 4 and 70 dh\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Compare_amounts_of_money",
+        "title": "Compare amounts of money",
+        "url": "/lessons/g3-compare-amounts-of-money/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

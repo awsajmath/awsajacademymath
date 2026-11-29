@@ -1,0 +1,1612 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "PK.G.3",
+ "name": "Shapes with 4 Sides; Day & Night",
+ "grade": "PK",
+ "strand": "Geometry",
+ "slug": "pk-shapes-with-4-sides-day-night",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W10",
+   "lessons": [
+    {
+     "id": "PK_Shapes_in_the_environment",
+     "title": "Shapes in the environment",
+     "week": "W07",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Identify_and_name_shapes_with_4_sides",
+     "title": "Identify and name shapes with 4 sides",
+     "week": "W09",
+     "codes": [
+      "K.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Combine_shapes_with_4_sides",
+     "title": "Combine shapes with 4 sides",
+     "week": "W09",
+     "codes": [
+      "K.G.B.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_My_day_and_night",
+     "title": "My day and night",
+     "week": "W10",
+     "codes": [],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Shapes_in_the_environment as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Shapes_in_the_environment as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Identify_and_name_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Identify_and_name_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Combine_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard pre 6",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard pre 6",
+      "rule": "ccss",
+      "msg": "K.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_My_day_and_night as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Shapes_in_the_environment as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Shapes_in_the_environment as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Identify_and_name_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Identify_and_name_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Combine_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard post 6",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard post 6",
+      "rule": "ccss",
+      "msg": "K.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_My_day_and_night as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-shapes-with-4-sides-day-night/standard-pre.pdf",
+     "key": "pk-shapes-with-4-sides-day-night/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_G_3-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
+       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "points to a flag",
+       "accept": [
+        "points to a flag"
+       ],
+       "paper_answer": "points to a flag",
+       "answer_full": "points to a flag (triangle) and the sign (circle); says “I can see a triangle / circle.”",
+       "points": 1,
+       "help": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Shapes_in_the_environment",
+        "title": "Shapes in the environment",
+        "url": "/lessons/pk-shapes-in-the-environment/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "_bunting"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the things that are circles.",
+       "form_prompt": "Circle the things that are circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the wheel and the button",
+       "answer_full": "the wheel and the button",
+       "points": 1,
+       "help": "Say: \"Circle the things that are circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the things that are circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Shapes_in_the_environment",
+        "title": "Shapes in the environment",
+        "url": "/lessons/pk-shapes-in-the-environment/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the shapes with 4 sides.",
+       "form_prompt": "Circle the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the square and the rectangle; the child counts 4 sides on the rectangle",
+       "answer_full": "the square and the rectangle; the child counts 4 sides on the rectangle",
+       "points": 1,
+       "help": "Say: \"Circle the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the square.",
+       "form_prompt": "Circle the square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the square",
+       "answer_full": "the square (in the middle)",
+       "points": 1,
+       "help": "Say: \"Circle the square.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the square.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "You Do 1",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Fold the square. Circle the shape you make.",
+       "form_prompt": "Fold the square. Circle the shape you make.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the rectangle",
+       "accept": [
+        "the rectangle"
+       ],
+       "paper_answer": "the rectangle",
+       "answer_full": "the rectangle (on the left)",
+       "points": 1,
+       "help": "Say: \"Fold the square. Circle the shape you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Fold the square. Circle the shape you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Combine_shapes_with_4_sides",
+        "title": "Combine shapes with 4 sides",
+        "url": "/lessons/pk-combine-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.A.2"
+       ],
+       "prompt": "Circle what we do at night.",
+       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "first",
+       "accept": [
+        "first"
+       ],
+       "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
+       "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
+       "points": 1,
+       "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-pre-6.png",
+       "source_lesson": {
+        "id": "PK_My_day_and_night",
+        "title": "My day and night",
+        "url": "/lessons/pk-my-day-and-night/",
+        "week": "W10",
+        "problem": "Exit ticket 1",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-shapes-with-4-sides-day-night/standard-post.pdf",
+     "key": "pk-shapes-with-4-sides-day-night/standard-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_G_3-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Trace the triangles.",
+       "form_prompt": "Trace the triangles.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the hat and the sail traced along the dots",
+       "accept": [
+        "the hat and the sail traced along the dots"
+       ],
+       "paper_answer": "the hat and the sail traced along the dots",
+       "answer_full": "the hat and the sail traced along the dots",
+       "points": 1,
+       "help": "Say: \"Trace the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Trace the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-post-1.png",
+       "source_lesson": {
+        "id": "PK_Shapes_in_the_environment",
+        "title": "Shapes in the environment",
+        "url": "/lessons/pk-shapes-in-the-environment/",
+        "week": "W07",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Match each one to its shape.",
+       "form_prompt": "Match each one to its shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "orange to the circle, tent to the triangle",
+       "answer_full": "orange to the circle, tent to the triangle",
+       "points": 1,
+       "help": "Say: \"Match each one to its shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each one to its shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-post-2.png",
+       "source_lesson": {
+        "id": "PK_Shapes_in_the_environment",
+        "title": "Shapes in the environment",
+        "url": "/lessons/pk-shapes-in-the-environment/",
+        "week": "W07",
+        "problem": "You Do 3",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Color the shapes with 4 sides.",
+       "form_prompt": "Color the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the rectangle and the square",
+       "answer_full": "the rectangle and the square",
+       "points": 1,
+       "help": "Say: \"Color the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-post-3.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "You Do 2",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the rectangle.",
+       "form_prompt": "Circle the rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the tall rectangle",
+       "answer_full": "the tall rectangle (on the right)",
+       "points": 1,
+       "help": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-post-4.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "You Do 3",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Circle the shape they make.",
+       "form_prompt": "Circle the shape they make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the square",
+       "answer_full": "the square",
+       "points": 1,
+       "help": "Say: \"Circle the shape they make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shape they make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-post-5.png",
+       "source_lesson": {
+        "id": "PK_Combine_shapes_with_4_sides",
+        "title": "Combine shapes with 4 sides",
+        "url": "/lessons/pk-combine-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.A.2"
+       ],
+       "prompt": "Circle what we do at night.",
+       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the pajamas",
+       "answer_full": "the pajamas (on the right)",
+       "points": 1,
+       "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-standard-post-6.png",
+       "source_lesson": {
+        "id": "PK_My_day_and_night",
+        "title": "My day and night",
+        "url": "/lessons/pk-my-day-and-night/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W10",
+   "lessons": [
+    {
+     "id": "PK_Shapes_in_the_environment",
+     "title": "Shapes in the environment",
+     "week": "W07",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Identify_and_name_shapes_with_4_sides",
+     "title": "Identify and name shapes with 4 sides",
+     "week": "W09",
+     "codes": [
+      "K.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_My_day_and_night",
+     "title": "My day and night",
+     "week": "W10",
+     "codes": [],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 20,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Shapes_in_the_environment as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Shapes_in_the_environment as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Identify_and_name_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Identify_and_name_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority pre 5",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority pre 5",
+      "rule": "ccss",
+      "msg": "K.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_My_day_and_night as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority pre 6",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority pre 6",
+      "rule": "ccss",
+      "msg": "K.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_My_day_and_night as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Shapes_in_the_environment as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Shapes_in_the_environment as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Identify_and_name_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Identify_and_name_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority post 5",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority post 5",
+      "rule": "ccss",
+      "msg": "K.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_My_day_and_night as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority post 6",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority post 6",
+      "rule": "ccss",
+      "msg": "K.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_My_day_and_night as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-shapes-with-4-sides-day-night/priority-pre.pdf",
+     "key": "pk-shapes-with-4-sides-day-night/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_G_3-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
+       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "points to a flag",
+       "accept": [
+        "points to a flag"
+       ],
+       "paper_answer": "points to a flag",
+       "answer_full": "points to a flag (triangle) and the sign (circle); says “I can see a triangle / circle.”",
+       "points": 1,
+       "help": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Point to a triangle. Point to a circle. Say: I can see a ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Shapes_in_the_environment",
+        "title": "Shapes in the environment",
+        "url": "/lessons/pk-shapes-in-the-environment/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "_bunting"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Circle the things that are circles.",
+       "form_prompt": "Circle the things that are circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the wheel and the button",
+       "answer_full": "the wheel and the button",
+       "points": 1,
+       "help": "Say: \"Circle the things that are circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the things that are circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Shapes_in_the_environment",
+        "title": "Shapes in the environment",
+        "url": "/lessons/pk-shapes-in-the-environment/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the shapes with 4 sides.",
+       "form_prompt": "Circle the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the square and the rectangle; the child counts 4 sides on the rectangle",
+       "answer_full": "the square and the rectangle; the child counts 4 sides on the rectangle",
+       "points": 1,
+       "help": "Say: \"Circle the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the square.",
+       "form_prompt": "Circle the square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the square",
+       "answer_full": "the square (in the middle)",
+       "points": 1,
+       "help": "Say: \"Circle the square.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the square.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "You Do 1",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.A.2"
+       ],
+       "prompt": "Circle what we do at night.",
+       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "first",
+       "accept": [
+        "first"
+       ],
+       "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
+       "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
+       "points": 1,
+       "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-pre-5.png",
+       "source_lesson": {
+        "id": "PK_My_day_and_night",
+        "title": "My day and night",
+        "url": "/lessons/pk-my-day-and-night/",
+        "week": "W10",
+        "problem": "Exit ticket 1",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.A.2"
+       ],
+       "prompt": "Circle what we do at night.",
+       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the pajamas",
+       "answer_full": "the pajamas (on the right)",
+       "points": 1,
+       "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-pre-6.png",
+       "source_lesson": {
+        "id": "PK_My_day_and_night",
+        "title": "My day and night",
+        "url": "/lessons/pk-my-day-and-night/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-shapes-with-4-sides-day-night/priority-post.pdf",
+     "key": "pk-shapes-with-4-sides-day-night/priority-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_G_3-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Trace the triangles.",
+       "form_prompt": "Trace the triangles.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the hat and the sail traced along the dots",
+       "accept": [
+        "the hat and the sail traced along the dots"
+       ],
+       "paper_answer": "the hat and the sail traced along the dots",
+       "answer_full": "the hat and the sail traced along the dots",
+       "points": 1,
+       "help": "Say: \"Trace the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Trace the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-post-1.png",
+       "source_lesson": {
+        "id": "PK_Shapes_in_the_environment",
+        "title": "Shapes in the environment",
+        "url": "/lessons/pk-shapes-in-the-environment/",
+        "week": "W07",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "Match each one to its shape.",
+       "form_prompt": "Match each one to its shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "orange to the circle, tent to the triangle",
+       "answer_full": "orange to the circle, tent to the triangle",
+       "points": 1,
+       "help": "Say: \"Match each one to its shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each one to its shape.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-post-2.png",
+       "source_lesson": {
+        "id": "PK_Shapes_in_the_environment",
+        "title": "Shapes in the environment",
+        "url": "/lessons/pk-shapes-in-the-environment/",
+        "week": "W07",
+        "problem": "You Do 3",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Color the shapes with 4 sides.",
+       "form_prompt": "Color the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the rectangle and the square",
+       "answer_full": "the rectangle and the square",
+       "points": 1,
+       "help": "Say: \"Color the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-post-3.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "You Do 2",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the rectangle.",
+       "form_prompt": "Circle the rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the tall rectangle",
+       "answer_full": "the tall rectangle (on the right)",
+       "points": 1,
+       "help": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-post-4.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "You Do 3",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.A.2"
+       ],
+       "prompt": "Circle what we do in the day.",
+       "form_prompt": "Circle what we do in the day. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the breakfast bowl",
+       "answer_full": "the breakfast bowl (on the right)",
+       "points": 1,
+       "help": "Say: \"Circle what we do in the day.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what we do in the day.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-post-5.png",
+       "source_lesson": {
+        "id": "PK_My_day_and_night",
+        "title": "My day and night",
+        "url": "/lessons/pk-my-day-and-night/",
+        "week": "W10",
+        "problem": "You Do 2",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.A.2"
+       ],
+       "prompt": "Match each picture to day or night.",
+       "form_prompt": "Match each picture to day or night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the bed to night",
+       "answer_full": "the bed to night (moon); the school to day (sun)",
+       "points": 1,
+       "help": "Say: \"Match each picture to day or night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each picture to day or night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-priority-post-6.png",
+       "source_lesson": {
+        "id": "PK_My_day_and_night",
+        "title": "My day and night",
+        "url": "/lessons/pk-my-day-and-night/",
+        "week": "W10",
+        "problem": "You Do 3",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W10",
+   "lessons": [
+    {
+     "id": "PK_Identify_and_name_shapes_with_4_sides",
+     "title": "Identify and name shapes with 4 sides",
+     "week": "W09",
+     "codes": [
+      "K.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_My_day_and_night",
+     "title": "My day and night",
+     "week": "W10",
+     "codes": [],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Identify_and_name_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Identify_and_name_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential pre 3",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential pre 3",
+      "rule": "ccss",
+      "msg": "K.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_My_day_and_night as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential pre 4",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential pre 4",
+      "rule": "ccss",
+      "msg": "K.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_My_day_and_night as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Identify_and_name_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Identify_and_name_shapes_with_4_sides as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential post 3",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential post 3",
+      "rule": "ccss",
+      "msg": "K.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_My_day_and_night as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential post 4",
+      "rule": "ccss",
+      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential post 4",
+      "rule": "ccss",
+      "msg": "K.G.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.G.3 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_My_day_and_night as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-shapes-with-4-sides-day-night/essential-pre.pdf",
+     "key": "pk-shapes-with-4-sides-day-night/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "PK_G_3-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the shapes with 4 sides.",
+       "form_prompt": "Circle the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the square and the rectangle; the child counts 4 sides on the rectangle",
+       "answer_full": "the square and the rectangle; the child counts 4 sides on the rectangle",
+       "points": 1,
+       "help": "Say: \"Circle the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the square.",
+       "form_prompt": "Circle the square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the square",
+       "answer_full": "the square (in the middle)",
+       "points": 1,
+       "help": "Say: \"Circle the square.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the square.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "You Do 1",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.A.2"
+       ],
+       "prompt": "Circle what we do at night.",
+       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "first",
+       "accept": [
+        "first"
+       ],
+       "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
+       "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
+       "points": 1,
+       "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-pre-3.png",
+       "source_lesson": {
+        "id": "PK_My_day_and_night",
+        "title": "My day and night",
+        "url": "/lessons/pk-my-day-and-night/",
+        "week": "W10",
+        "problem": "Exit ticket 1",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.A.2"
+       ],
+       "prompt": "Circle what we do at night.",
+       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the pajamas",
+       "answer_full": "the pajamas (on the right)",
+       "points": 1,
+       "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-pre-4.png",
+       "source_lesson": {
+        "id": "PK_My_day_and_night",
+        "title": "My day and night",
+        "url": "/lessons/pk-my-day-and-night/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-shapes-with-4-sides-day-night/essential-post.pdf",
+     "key": "pk-shapes-with-4-sides-day-night/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "PK_G_3-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Color the shapes with 4 sides.",
+       "form_prompt": "Color the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the rectangle and the square",
+       "answer_full": "the rectangle and the square",
+       "points": 1,
+       "help": "Say: \"Color the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the shapes with 4 sides.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-post-1.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "You Do 2",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Circle the rectangle.",
+       "form_prompt": "Circle the rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the tall rectangle",
+       "answer_full": "the tall rectangle (on the right)",
+       "points": 1,
+       "help": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the rectangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-post-2.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_shapes_with_4_sides",
+        "title": "Identify and name shapes with 4 sides",
+        "url": "/lessons/pk-identify-and-name-shapes-with-4-sides/",
+        "week": "W09",
+        "problem": "You Do 3",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.A.2"
+       ],
+       "prompt": "Circle what we do in the day.",
+       "form_prompt": "Circle what we do in the day. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the breakfast bowl",
+       "answer_full": "the breakfast bowl (on the right)",
+       "points": 1,
+       "help": "Say: \"Circle what we do in the day.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what we do in the day.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-post-3.png",
+       "source_lesson": {
+        "id": "PK_My_day_and_night",
+        "title": "My day and night",
+        "url": "/lessons/pk-my-day-and-night/",
+        "week": "W10",
+        "problem": "You Do 2",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_G_3-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1",
+        "K.G.A.2"
+       ],
+       "prompt": "Match each picture to day or night.",
+       "form_prompt": "Match each picture to day or night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the bed to night",
+       "answer_full": "the bed to night (moon); the school to day (sun)",
+       "points": 1,
+       "help": "Say: \"Match each picture to day or night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each picture to day or night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-shapes-with-4-sides-day-night/img/PK_G_3-essential-post-4.png",
+       "source_lesson": {
+        "id": "PK_My_day_and_night",
+        "title": "My day and night",
+        "url": "/lessons/pk-my-day-and-night/",
+        "week": "W10",
+        "problem": "You Do 3",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

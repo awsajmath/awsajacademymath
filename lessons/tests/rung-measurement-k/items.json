@@ -1,0 +1,939 @@
+{
+ "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.measurement.K",
+ "name": "Measurement, Kindergarten",
+ "grade": "K",
+ "strand": "Measurement",
+ "slug": "rung-measurement-k",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "K_Sort_count_find_total",
+     "title": "Sort into categories, count each group and find the total",
+     "week": "W21",
+     "codes": [
+      "K.MD.B.3",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Compare_lengths_and_heights",
+     "title": "Compare lengths and heights",
+     "week": "W21",
+     "codes": [
+      "K.MD.A.1",
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Heavier_and_lighter",
+     "title": "Heavier and lighter",
+     "week": "W22",
+     "codes": [
+      "K.MD.A.1",
+      "K.MD.A.2 (readiness)",
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Measure_mass",
+     "title": "Measure mass",
+     "week": "W22",
+     "codes": [
+      "K.MD.A.1",
+      "K.MD.A.2 (readiness)",
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Compare_mass",
+     "title": "Compare mass",
+     "week": "W23",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": false
+    },
+    {
+     "id": "K_Full_and_empty",
+     "title": "Full and empty",
+     "week": "W23",
+     "codes": [
+      "K.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Compare_volume",
+     "title": "Compare volume",
+     "week": "W23",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Measure_capacity",
+     "title": "Measure capacity",
+     "week": "W24",
+     "codes": [
+      "K.MD.A.1",
+      "K.MD.A.2 (readiness)",
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Months_of_the_year",
+     "title": "Months of the year",
+     "week": "W38",
+     "codes": [
+      "K.CC.A.1 (readiness)",
+      "K.CC.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Heavier_and_lighter as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Measure_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Full_and_empty as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Compare_volume as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Measure_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Months_of_the_year as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Compare_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Heavier_and_lighter as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Measure_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Full_and_empty as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Compare_volume as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung post 7",
+      "rule": "language",
+      "msg": "prompt has 17 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Measure_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung post 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Months_of_the_year as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.K Rung",
+      "rule": "sampled",
+      "msg": "\"Compare mass\" (K_Compare_mass, W23) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "rung-measurement-k/rung-pre.pdf",
+     "key": "rung-measurement-k/rung-pre-key.pdf",
+     "pages": 4,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_measurement_K-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count each group. Circle the group with more.",
+       "form_prompt": "Count each group. Circle the group with more.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "balloons",
+        "bananas"
+       ],
+       "answer": "bananas",
+       "accept": [
+        "bananas"
+       ],
+       "paper_answer": "bananas",
+       "answer_full": "bananas (6 is more than 3)",
+       "points": 1,
+       "help": "Say: \"Count each group. Circle the group with more.\" Point to the picture. Read the choices: \"balloons\", \"bananas\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count each group. Circle the group with more.\" Point to the picture. Read the choices: \"balloons\", \"bananas\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-1.png",
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "week": "W21",
+        "problem": "You Do 6",
+        "helper": "hoops"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "7": "6"
+       }
+      },
+      {
+       "id": "RUNG_measurement_K-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle all the words for the butterfly.",
+       "form_prompt": "Circle all the words for the butterfly. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "light, small, short",
+       "answer_full": "light, small, short",
+       "points": 1,
+       "help": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-2.png",
+       "source_lesson": {
+        "id": "K_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/k-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "butterfly"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_K-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "The bucket side went down. Circle the word.",
+       "form_prompt": "The bucket side went down. Circle the word.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "heavier",
+       "accept": [
+        "heavier"
+       ],
+       "paper_answer": "heavier",
+       "answer_full": "heavier",
+       "points": 1,
+       "help": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-3.png",
+       "source_lesson": {
+        "id": "K_Heavier_and_lighter",
+        "title": "Heavier and lighter",
+        "url": "/lessons/k-heavier-and-lighter/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "balance"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_K-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "The scale is level. Count the cubes.",
+       "form_prompt": "The scale is level. Count the cubes. ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-4.png",
+       "source_lesson": {
+        "id": "K_Measure_mass",
+        "title": "Measure mass",
+        "url": "/lessons/k-measure-mass/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "lv"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_K-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Which can hold the most water? Circle.",
+       "form_prompt": "Which can hold the most water? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B (the bucket)",
+       "points": 1,
+       "help": "Say: \"Which can hold the most water? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Which can hold the most water? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-5.png",
+       "source_lesson": {
+        "id": "K_Full_and_empty",
+        "title": "Full and empty",
+        "url": "/lessons/k-full-and-empty/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "glasses_ab"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_K-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Draw the water. Make the glass half full.",
+       "form_prompt": "Draw the water. Make the glass half full. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "water halfway up",
+       "answer_full": "water halfway up",
+       "points": 1,
+       "help": "Say: \"Draw the water. Make the glass half full.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the water. Make the glass half full.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-6.png",
+       "source_lesson": {
+        "id": "K_Compare_volume",
+        "title": "Compare volume",
+        "url": "/lessons/k-compare-volume/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "eglass"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_K-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "2 cups fill 1 glass. How many cups fill 2 glasses?",
+       "form_prompt": "2 cups fill 1 glass. How many cups fill 2 glasses? ___ cups",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"2 cups fill 1 glass. How many cups fill 2 glasses?\" Point to the picture. Read the answer line: \"blank cups\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 cups fill 1 glass. How many cups fill 2 glasses?\" Point to the picture. Read the answer line: \"blank cups\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-7.png",
+       "source_lesson": {
+        "id": "K_Measure_capacity",
+        "title": "Measure capacity",
+        "url": "/lessons/k-measure-capacity/",
+        "week": "W24",
+        "problem": "Exit ticket 1",
+        "helper": "cups_fill"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_K-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Circle the month after May.",
+       "form_prompt": "Circle the month after May.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "March",
+        "June"
+       ],
+       "answer": "June",
+       "accept": [
+        "June",
+        "june"
+       ],
+       "paper_answer": "June",
+       "answer_full": "June",
+       "points": 1,
+       "help": "Say: \"Circle the month after May.\" Point to the picture. Read the choices: \"March\", \"June\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the month after May.\" Point to the picture. Read the choices: \"March\", \"June\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-8.png",
+       "source_lesson": {
+        "id": "K_Months_of_the_year",
+        "title": "Months of the year",
+        "url": "/lessons/k-months-of-the-year/",
+        "week": "W38",
+        "problem": "Exit ticket 1",
+        "helper": "CARDS"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "rung-measurement-k/rung-post.pdf",
+     "key": "rung-measurement-k/rung-post-key.pdf",
+     "pages": 4,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_measurement_K-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count each group. Circle the group with more.",
+       "form_prompt": "Count each group. Circle the group with more.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "balloons",
+        "bananas"
+       ],
+       "answer": "bananas",
+       "accept": [
+        "bananas"
+       ],
+       "paper_answer": "bananas",
+       "answer_full": "bananas (5 is more than 3)",
+       "points": 1,
+       "help": "Say: \"Count each group. Circle the group with more.\" Point to the picture. Read the choices: \"balloons\", \"bananas\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count each group. Circle the group with more.\" Point to the picture. Read the choices: \"balloons\", \"bananas\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-1.png",
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "week": "W21",
+        "problem": "You Do 6",
+        "helper": "hoops"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "7": "5"
+       }
+      },
+      {
+       "id": "RUNG_measurement_K-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "The crayon is ___ than the pencil. Circle the word.",
+       "form_prompt": "The crayon is ___ than the pencil. Circle the word.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "shorter",
+        "longer"
+       ],
+       "answer": "shorter",
+       "accept": [
+        "shorter"
+       ],
+       "paper_answer": "shorter",
+       "answer_full": "shorter",
+       "points": 1,
+       "help": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-2.png",
+       "source_lesson": {
+        "id": "K_Compare_lengths_and_heights",
+        "title": "Compare lengths and heights",
+        "url": "/lessons/k-compare-lengths-and-heights/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "lens"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_K-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle all the words for the melon.",
+       "form_prompt": "Circle all the words for the melon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "heavy, large",
+       "answer_full": "heavy, large",
+       "points": 1,
+       "help": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-3.png",
+       "source_lesson": {
+        "id": "K_Heavier_and_lighter",
+        "title": "Heavier and lighter",
+        "url": "/lessons/k-heavier-and-lighter/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "one"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_K-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "The ball side is down. Is the mass of the ball 4 cubes?",
+       "form_prompt": "The ball side is down. Is the mass of the ball 4 cubes?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. The ball is heavier than 4 cubes.",
+       "points": 1,
+       "help": "Say: \"The ball side is down. Is the mass of the ball 4 cubes?\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The ball side is down. Is the mass of the ball 4 cubes?\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-4.png",
+       "source_lesson": {
+        "id": "K_Measure_mass",
+        "title": "Measure mass",
+        "url": "/lessons/k-measure-mass/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "balance"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_K-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Circle the glass that is nearly full.",
+       "form_prompt": "Circle the glass that is nearly full.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the glass that is nearly full.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the glass that is nearly full.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-5.png",
+       "source_lesson": {
+        "id": "K_Full_and_empty",
+        "title": "Full and empty",
+        "url": "/lessons/k-full-and-empty/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "glasses_ab"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_K-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Glass A has ___ water than glass B. Circle the word.",
+       "form_prompt": "Glass A has ___ water than glass B. Circle the word.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "more",
+        "less"
+       ],
+       "answer": "more",
+       "accept": [
+        "more"
+       ],
+       "paper_answer": "more",
+       "answer_full": "more",
+       "points": 1,
+       "help": "Say: \"Glass A has ___ water than glass B. Circle the word.\" Point to the picture. Read the choices: \"more\", \"less\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Glass A has ___ water than glass B. Circle the word.\" Point to the picture. Read the choices: \"more\", \"less\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-6.png",
+       "source_lesson": {
+        "id": "K_Compare_volume",
+        "title": "Compare volume",
+        "url": "/lessons/k-compare-volume/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "glasses_ab"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_K-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?",
+       "form_prompt": "Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. Each cup must be full.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-7.png",
+       "source_lesson": {
+        "id": "K_Measure_capacity",
+        "title": "Measure capacity",
+        "url": "/lessons/k-measure-capacity/",
+        "week": "W24",
+        "problem": "Exit ticket 2",
+        "helper": "cups_fill"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_K-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Circle the missing month.",
+       "form_prompt": "Circle the missing month.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "September",
+        "November"
+       ],
+       "answer": "November",
+       "accept": [
+        "November",
+        "november"
+       ],
+       "paper_answer": "November",
+       "answer_full": "November",
+       "points": 1,
+       "help": "Say: \"Circle the missing month.\" Point to the picture. Read the choices: \"September\", \"November\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the missing month.\" Point to the picture. Read the choices: \"September\", \"November\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-8.png",
+       "source_lesson": {
+        "id": "K_Months_of_the_year",
+        "title": "Months of the year",
+        "url": "/lessons/k-months-of-the-year/",
+        "week": "W38",
+        "problem": "Exit ticket 2",
+        "helper": "CARDS"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "measurement",
+ "rung": "K",
+ "critical_steps": [
+  {
+   "step": "k-sort-into-categories-count-each-group-and-find-the-total",
+   "title": "Sort into categories, count each group and find the total",
+   "ccss": "K.MD.B.3, K.CC.B.5",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "K_Sort_count_find_total"
+   ]
+  },
+  {
+   "step": "k-compare-lengths-and-heights",
+   "title": "Compare lengths and heights",
+   "ccss": "K.MD.A.1, K.MD.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "K_Compare_lengths_and_heights"
+   ]
+  },
+  {
+   "step": "k-heavier-and-lighter",
+   "title": "Heavier and lighter",
+   "ccss": "K.MD.A.1, K.MD.A.2",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "K_Heavier_and_lighter"
+   ]
+  },
+  {
+   "step": "k-measure-mass",
+   "title": "Measure mass",
+   "ccss": "K.MD.A.1, K.MD.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "K_Measure_mass"
+   ]
+  },
+  {
+   "step": "k-compare-mass",
+   "title": "Compare mass",
+   "ccss": "K.MD.A.2",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "K_Compare_mass"
+   ]
+  },
+  {
+   "step": "k-full-and-empty",
+   "title": "Full and empty",
+   "ccss": "K.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "K_Full_and_empty"
+   ]
+  },
+  {
+   "step": "k-compare-volume",
+   "title": "Compare volume",
+   "ccss": "K.MD.A.2",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "K_Compare_volume"
+   ]
+  },
+  {
+   "step": "k-measure-capacity",
+   "title": "Measure capacity",
+   "ccss": "K.MD.A.1, K.MD.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "K_Measure_capacity"
+   ]
+  },
+  {
+   "step": "k-months-of-the-year",
+   "title": "Months of the year",
+   "ccss": "K.CC.A.1",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "K_Months_of_the_year"
+   ]
+  }
+ ],
+ "left_out": []
+}

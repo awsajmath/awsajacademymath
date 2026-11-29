@@ -1,0 +1,1611 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "PK.MD.2",
+ "name": "Length, Height & Time",
+ "grade": "PK",
+ "strand": "Measurement",
+ "slug": "pk-length-height-time",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W19",
+   "lessons": [
+    {
+     "id": "PK_Explore_length",
+     "title": "Explore length",
+     "week": "W18",
+     "codes": [
+      "K.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Compare_length",
+     "title": "Compare length",
+     "week": "W18",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Explore_height",
+     "title": "Explore height",
+     "week": "W19",
+     "codes": [
+      "K.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Compare_height",
+     "title": "Compare height",
+     "week": "W19",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Talk_about_time",
+     "title": "Talk about time",
+     "week": "W19",
+     "codes": [],
+     "tested": true
+    },
+    {
+     "id": "PK_Order_and_sequence_time",
+     "title": "Order and sequence time",
+     "week": "W19",
+     "codes": [],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 20,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard pre 5",
+      "rule": "ccss",
+      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard pre 5",
+      "rule": "ccss",
+      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Talk_about_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard pre 6",
+      "rule": "ccss",
+      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard pre 6",
+      "rule": "ccss",
+      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Order_and_sequence_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Explore_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compare_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Explore_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Compare_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard post 5",
+      "rule": "ccss",
+      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard post 5",
+      "rule": "ccss",
+      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Talk_about_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard post 6",
+      "rule": "ccss",
+      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard post 6",
+      "rule": "ccss",
+      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Order_and_sequence_time as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-length-height-time/standard-pre.pdf",
+     "key": "pk-length-height-time/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_MD_2-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Point to the long one. Point to the short one.",
+       "form_prompt": "Point to the long one. Point to the short one.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“The scarf is long",
+       "accept": [
+        "“The scarf is long",
+        "“the scarf is long"
+       ],
+       "paper_answer": "“The scarf is long",
+       "answer_full": "“The scarf is long. The clip is short.” Then makes a dough worm long.",
+       "points": 1,
+       "help": "Say: \"Point to the long one. Point to the short one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Point to the long one. Point to the short one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Explore_length",
+        "title": "Explore length",
+        "url": "/lessons/pk-explore-length/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "_left"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Compare the ends. Circle the longer one.",
+       "form_prompt": "Compare the ends. Circle the longer one.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "accept": [
+        "the purple ribbon. “The ribbon is longer than the pencil.”",
+        "the purple ribbon. “the ribbon is longer than the pencil.”"
+       ],
+       "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "points": 1,
+       "help": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_length",
+        "title": "Compare length",
+        "url": "/lessons/pk-compare-length/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "lengths"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "1. Show the tall tower. 2. Show the short tower.",
+       "form_prompt": "1. Show the tall tower. 2. Show the short tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "tall: green tower; short: yellow tower. “The green tower is tall.” Then builds a tower taller than the teacher's",
+       "answer_full": "tall: green tower; short: yellow tower. “The green tower is tall.” Then builds a tower taller than the teacher's.",
+       "points": 1,
+       "help": "Say: \"1. Show the tall tower. 2. Show the short tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Show the tall tower. 2. Show the short tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Explore_height",
+        "title": "Explore height",
+        "url": "/lessons/pk-explore-height/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "heights"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the taller one.",
+       "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the tree",
+       "answer_full": "the tree",
+       "points": 1,
+       "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the timer that has finished.",
+       "form_prompt": "Circle the timer that has finished. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "the right timer",
+       "answer_full": "the right timer (all the sand at the bottom)",
+       "points": 1,
+       "help": "Say: \"Circle the timer that has finished.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the timer that has finished.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Talk_about_time",
+        "title": "Talk about time",
+        "url": "/lessons/pk-talk-about-time/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle what comes first.",
+       "form_prompt": "Circle what comes first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the bread",
+       "answer_full": "the bread (right)",
+       "points": 1,
+       "help": "Say: \"Circle what comes first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what comes first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Order_and_sequence_time",
+        "title": "Order and sequence time",
+        "url": "/lessons/pk-order-and-sequence-time/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-length-height-time/standard-post.pdf",
+     "key": "pk-length-height-time/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_MD_2-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Circle the long one.",
+       "form_prompt": "Circle the long one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the snake",
+       "answer_full": "the snake (the bottom one)",
+       "points": 1,
+       "help": "Say: \"Circle the long one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the long one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-1.png",
+       "source_lesson": {
+        "id": "PK_Explore_length",
+        "title": "Explore length",
+        "url": "/lessons/pk-explore-length/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the longer worm.",
+       "form_prompt": "Circle the longer worm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the pink worm",
+       "answer_full": "the pink worm (top)",
+       "points": 1,
+       "help": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_length",
+        "title": "Compare length",
+        "url": "/lessons/pk-compare-length/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Circle the tall tree.",
+       "form_prompt": "Circle the tall tree. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the big tree",
+       "answer_full": "the big tree (left)",
+       "points": 1,
+       "help": "Say: \"Circle the tall tree.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the tall tree.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-3.png",
+       "source_lesson": {
+        "id": "PK_Explore_height",
+        "title": "Explore height",
+        "url": "/lessons/pk-explore-height/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the shorter tower.",
+       "form_prompt": "Circle the shorter tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the blue tower",
+       "answer_full": "the blue tower",
+       "points": 1,
+       "help": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-4.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Count Huda's marbles. Circle the number.",
+       "form_prompt": "Count Huda's marbles. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Count Huda's marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count Huda's marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-5.png",
+       "source_lesson": {
+        "id": "PK_Talk_about_time",
+        "title": "Talk about time",
+        "url": "/lessons/pk-talk-about-time/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle what happens next.",
+       "form_prompt": "Circle what happens next. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the flower",
+       "answer_full": "the flower (bottom right)",
+       "points": 1,
+       "help": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-6.png",
+       "source_lesson": {
+        "id": "PK_Order_and_sequence_time",
+        "title": "Order and sequence time",
+        "url": "/lessons/pk-order-and-sequence-time/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W19",
+   "lessons": [
+    {
+     "id": "PK_Compare_length",
+     "title": "Compare length",
+     "week": "W18",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Compare_height",
+     "title": "Compare height",
+     "week": "W18",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Order_and_sequence_time",
+     "title": "Order and sequence time",
+     "week": "W19",
+     "codes": [],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 20,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compare_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Compare_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority pre 5",
+      "rule": "ccss",
+      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority pre 5",
+      "rule": "ccss",
+      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Order_and_sequence_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority pre 6",
+      "rule": "ccss",
+      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority pre 6",
+      "rule": "ccss",
+      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Order_and_sequence_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Compare_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Compare_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Compare_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority post 5",
+      "rule": "ccss",
+      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority post 5",
+      "rule": "ccss",
+      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Order_and_sequence_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority post 6",
+      "rule": "ccss",
+      "msg": "K.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority post 6",
+      "rule": "ccss",
+      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Order_and_sequence_time as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-length-height-time/priority-pre.pdf",
+     "key": "pk-length-height-time/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_MD_2-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Compare the ends. Circle the longer one.",
+       "form_prompt": "Compare the ends. Circle the longer one.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "accept": [
+        "the purple ribbon. “The ribbon is longer than the pencil.”",
+        "the purple ribbon. “the ribbon is longer than the pencil.”"
+       ],
+       "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "points": 1,
+       "help": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_length",
+        "title": "Compare length",
+        "url": "/lessons/pk-compare-length/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "lengths"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the longer worm.",
+       "form_prompt": "Circle the longer worm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the pink worm",
+       "answer_full": "the pink worm (top)",
+       "points": 1,
+       "help": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_length",
+        "title": "Compare length",
+        "url": "/lessons/pk-compare-length/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the taller one.",
+       "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the tree",
+       "answer_full": "the tree",
+       "points": 1,
+       "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the shorter tower.",
+       "form_prompt": "Circle the shorter tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the blue tower",
+       "answer_full": "the blue tower",
+       "points": 1,
+       "help": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W18",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle what comes first.",
+       "form_prompt": "Circle what comes first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the bread",
+       "answer_full": "the bread (right)",
+       "points": 1,
+       "help": "Say: \"Circle what comes first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what comes first.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Order_and_sequence_time",
+        "title": "Order and sequence time",
+        "url": "/lessons/pk-order-and-sequence-time/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle what happens next.",
+       "form_prompt": "Circle what happens next. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the flower",
+       "answer_full": "the flower (bottom right)",
+       "points": 1,
+       "help": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what happens next.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Order_and_sequence_time",
+        "title": "Order and sequence time",
+        "url": "/lessons/pk-order-and-sequence-time/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-length-height-time/priority-post.pdf",
+     "key": "pk-length-height-time/priority-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_MD_2-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the shorter pencil.",
+       "form_prompt": "Circle the shorter pencil. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the purple pencil",
+       "answer_full": "the purple pencil (bottom)",
+       "points": 1,
+       "help": "Say: \"Circle the shorter pencil.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shorter pencil.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_length",
+        "title": "Compare length",
+        "url": "/lessons/pk-compare-length/",
+        "week": "W18",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the 2 ribbons that are the same length.",
+       "form_prompt": "Circle the 2 ribbons that are the same length. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the red ribbon and the green ribbon",
+       "answer_full": "the red ribbon and the green ribbon (top and bottom)",
+       "points": 1,
+       "help": "Say: \"Circle the 2 ribbons that are the same length.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the 2 ribbons that are the same length.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_length",
+        "title": "Compare length",
+        "url": "/lessons/pk-compare-length/",
+        "week": "W18",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the tallest flower.",
+       "form_prompt": "Circle the tallest flower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the yellow flower",
+       "answer_full": "the yellow flower (middle)",
+       "points": 1,
+       "help": "Say: \"Circle the tallest flower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the tallest flower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-3.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W18",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Find the taller one. Explain: “The ___ is taller.”",
+       "form_prompt": "Find the taller one. Explain: “The ___ is taller.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the child in green. “The girl is taller than the boy.”",
+       "accept": [
+        "the child in green. “The girl is taller than the boy.”",
+        "the child in green. “the girl is taller than the boy.”"
+       ],
+       "paper_answer": "the child in green. “The girl is taller than the boy.”",
+       "answer_full": "the child in green. “The girl is taller than the boy.”",
+       "points": 1,
+       "help": "Say: \"Find the taller one. Explain: “The ___ is taller.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the taller one. Explain: “The ___ is taller.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-4.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "heights"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Order the towers from short to tall. Write 1, 2, 3.",
+       "form_prompt": "Order the towers from short to tall. Write 1, 2, 3.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3, 1, 2",
+       "accept": [
+        "3, 1, 2"
+       ],
+       "paper_answer": "3, 1, 2",
+       "answer_full": "3, 1, 2 (the tower of 1 is first, then 3, then 5)",
+       "points": 1,
+       "help": "Say: \"Order the towers from short to tall. Write 1, 2, 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Order the towers from short to tall. Write 1, 2, 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-5.png",
+       "source_lesson": {
+        "id": "PK_Order_and_sequence_time",
+        "title": "Order and sequence time",
+        "url": "/lessons/pk-order-and-sequence-time/",
+        "week": "W19",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Order the pictures. Explain: “First ___, then ___, finally ___.”",
+       "form_prompt": "Order the pictures. Explain: “First ___, then ___, finally ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "First the bread, then the cheese, finally the sandwich",
+       "accept": [
+        "First the bread, then the cheese, finally the sandwich",
+        "first the bread, then the cheese, finally the sandwich"
+       ],
+       "paper_answer": "First the bread, then the cheese, finally the sandwich",
+       "answer_full": "First the bread, then the cheese, finally the sandwich. Then: “Which day comes after Tuesday?” (Wednesday)",
+       "points": 1,
+       "help": "Say: \"Order the pictures. Explain: “First ___, then ___, finally ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Order the pictures. Explain: “First ___, then ___, finally ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-6.png",
+       "source_lesson": {
+        "id": "PK_Order_and_sequence_time",
+        "title": "Order and sequence time",
+        "url": "/lessons/pk-order-and-sequence-time/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W19",
+   "lessons": [
+    {
+     "id": "PK_Compare_length",
+     "title": "Compare length",
+     "week": "W18",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Compare_height",
+     "title": "Compare height",
+     "week": "W19",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compare_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Compare_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Compare_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Compare_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Compare_height as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.MD.2 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_height as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-length-height-time/essential-pre.pdf",
+     "key": "pk-length-height-time/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "PK_MD_2-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Compare the ends. Circle the longer one.",
+       "form_prompt": "Compare the ends. Circle the longer one.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "accept": [
+        "the purple ribbon. “The ribbon is longer than the pencil.”",
+        "the purple ribbon. “the ribbon is longer than the pencil.”"
+       ],
+       "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",
+       "points": 1,
+       "help": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_length",
+        "title": "Compare length",
+        "url": "/lessons/pk-compare-length/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "lengths"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the longer worm.",
+       "form_prompt": "Circle the longer worm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the pink worm",
+       "answer_full": "the pink worm (top)",
+       "points": 1,
+       "help": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the longer worm.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_length",
+        "title": "Compare length",
+        "url": "/lessons/pk-compare-length/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the taller one.",
+       "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the tree",
+       "answer_full": "the tree",
+       "points": 1,
+       "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the shorter tower.",
+       "form_prompt": "Circle the shorter tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the blue tower",
+       "answer_full": "the blue tower",
+       "points": 1,
+       "help": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-length-height-time/essential-post.pdf",
+     "key": "pk-length-height-time/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "PK_MD_2-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the shorter pencil.",
+       "form_prompt": "Circle the shorter pencil. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the purple pencil",
+       "answer_full": "the purple pencil (bottom)",
+       "points": 1,
+       "help": "Say: \"Circle the shorter pencil.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shorter pencil.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-post-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_length",
+        "title": "Compare length",
+        "url": "/lessons/pk-compare-length/",
+        "week": "W18",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the 2 ribbons that are the same length.",
+       "form_prompt": "Circle the 2 ribbons that are the same length. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the red ribbon and the green ribbon",
+       "answer_full": "the red ribbon and the green ribbon (top and bottom)",
+       "points": 1,
+       "help": "Say: \"Circle the 2 ribbons that are the same length.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the 2 ribbons that are the same length.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-post-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_length",
+        "title": "Compare length",
+        "url": "/lessons/pk-compare-length/",
+        "week": "W18",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the tallest flower.",
+       "form_prompt": "Circle the tallest flower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the yellow flower",
+       "answer_full": "the yellow flower (middle)",
+       "points": 1,
+       "help": "Say: \"Circle the tallest flower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the tallest flower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-post-3.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W19",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_MD_2-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Find the taller one. Explain: “The ___ is taller.”",
+       "form_prompt": "Find the taller one. Explain: “The ___ is taller.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the child in green. “The girl is taller than the boy.”",
+       "accept": [
+        "the child in green. “The girl is taller than the boy.”",
+        "the child in green. “the girl is taller than the boy.”"
+       ],
+       "paper_answer": "the child in green. “The girl is taller than the boy.”",
+       "answer_full": "the child in green. “The girl is taller than the boy.”",
+       "points": 1,
+       "help": "Say: \"Find the taller one. Explain: “The ___ is taller.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the taller one. Explain: “The ___ is taller.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-post-4.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "heights"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

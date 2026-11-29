@@ -1,0 +1,559 @@
+{
+ "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.addition-subtraction.G3",
+ "name": "Addition and Subtraction, Grade 3",
+ "grade": "G3",
+ "strand": "Addition and Subtraction",
+ "slug": "rung-addition-subtraction-g3",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "G3_Add_two_4digit_numbers_one_exchange",
+     "title": "Add two 3-digit numbers - one exchange",
+     "week": "W15",
+     "codes": [
+      "3.NBT.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+     "title": "Add two 3-digit numbers - more than one exchange",
+     "week": "W15",
+     "codes": [
+      "3.NBT.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+     "title": "Subtract two 3-digit numbers - one exchange",
+     "week": "W16",
+     "codes": [
+      "3.NBT.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+     "title": "Subtract two 3-digit numbers - more than one exchange",
+     "week": "W16",
+     "codes": [
+      "3.NBT.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+     "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+     "week": "W17",
+     "codes": [
+      "3.NBT.A.2",
+      "3.OA.D.8"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G3 Rung pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G3 Rung pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G3 Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G3 Rung pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G3 Rung post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G3 Rung post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G3 Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.G3 Rung post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "rung-addition-subtraction-g3/rung-pre.pdf",
+     "key": "rung-addition-subtraction-g3/rung-pre-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "RUNG_addition-subtraction_G3-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "782",
+       "accept": [
+        "782"
+       ],
+       "paper_answer": "782",
+       "answer_full": "782",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_one_exchange",
+        "title": "Add two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_G3-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "822",
+       "accept": [
+        "822"
+       ],
+       "paper_answer": "822",
+       "answer_full": "822",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_G3-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "318",
+       "accept": [
+        "318"
+       ],
+       "paper_answer": "318",
+       "answer_full": "318",
+       "points": 1,
+       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+        "title": "Subtract two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_G3-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 634 − 275.",
+       "form_prompt": "Subtract 634 − 275.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "359",
+       "accept": [
+        "359"
+       ],
+       "paper_answer": "359",
+       "answer_full": "359",
+       "points": 1,
+       "help": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_G3-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "prompt": "A school has 415 books. It buys 228 more. Find how many books it has now.",
+       "form_prompt": "A school has 415 books. It buys 228 more. Find how many books it has now. ___ books",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "415 + 228 = 643",
+       "accept": [
+        "415 + 228 = 643"
+       ],
+       "paper_answer": "415 + 228 = 643 books",
+       "answer_full": "415 + 228 = 643 books",
+       "points": 1,
+       "help": "Say: \"A school has 415 books. It buys 228 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A school has 415 books. It buys 228 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "238": "228",
+        "425": "415",
+        "663": "643"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "rung-addition-subtraction-g3/rung-post.pdf",
+     "key": "rung-addition-subtraction-g3/rung-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "RUNG_addition-subtraction_G3-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "437",
+       "accept": [
+        "437"
+       ],
+       "paper_answer": "437",
+       "answer_full": "437",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-1.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_one_exchange",
+        "title": "Add two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_G3-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "927",
+       "accept": [
+        "927"
+       ],
+       "paper_answer": "927",
+       "answer_full": "927",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-2.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_G3-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "157",
+       "accept": [
+        "157"
+       ],
+       "paper_answer": "157",
+       "answer_full": "157",
+       "points": 1,
+       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-3.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+        "title": "Subtract two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
+        "week": "W16",
+        "problem": "You Do 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_G3-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 702 − 128.",
+       "form_prompt": "Subtract 702 − 128.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "574",
+       "accept": [
+        "574"
+       ],
+       "paper_answer": "574",
+       "answer_full": "574",
+       "points": 1,
+       "help": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-4.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_G3-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "prompt": "A school has 525 books. It buys 138 more. Find how many books it has now.",
+       "form_prompt": "A school has 525 books. It buys 138 more. Find how many books it has now. ___ books",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "525 + 138 = 663",
+       "accept": [
+        "525 + 138 = 663"
+       ],
+       "paper_answer": "525 + 138 = 663 books",
+       "answer_full": "525 + 138 = 663 books",
+       "points": 1,
+       "help": "Say: \"A school has 525 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A school has 525 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-5.png",
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "238": "138",
+        "425": "525"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "addition-subtraction",
+ "rung": "G3",
+ "critical_steps": [
+  {
+   "step": "g3-add-two-4-digit-numbers-one-exchange",
+   "title": "Add two 4-digit numbers - one exchange",
+   "ccss": "3.NBT.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Add_two_4digit_numbers_one_exchange"
+   ]
+  },
+  {
+   "step": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+   "title": "Add two 4-digit numbers - more than one exchange",
+   "ccss": "3.NBT.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Add_two_4digit_numbers_more_than_one_exchange"
+   ]
+  },
+  {
+   "step": "g3-subtract-two-4-digit-numbers-one-exchange",
+   "title": "Subtract two 4-digit numbers - one exchange",
+   "ccss": "3.NBT.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Subtract_two_4digit_numbers_one_exchange"
+   ]
+  },
+  {
+   "step": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+   "title": "Subtract two 3-digit numbers - more than one exchange",
+   "ccss": "3.NBT.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Subtract_two_4_digit_numbers_more_than_one_exchange"
+   ]
+  },
+  {
+   "step": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+   "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+   "ccss": "3.NBT.A.2, 3.OA.D.8",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models"
+   ]
+  }
+ ],
+ "left_out": []
+}
