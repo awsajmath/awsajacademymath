@@ -2143,13 +2143,13 @@
         "1.G.A.1"
        ],
        "prompt": "Sort: 4 sides or not 4 sides.",
-       "form_prompt": "Sort: 4 sides or not 4 sides. How many do you sort? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Sort: 4 sides or not 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "4 sides: A, C, E",
        "answer_full": "4 sides: A, C, E · not 4 sides: B, D, F",

@@ -172,13 +172,13 @@
         "1.MD.C.4"
        ],
        "prompt": "Shade 3 blocks for red.",
-       "form_prompt": "Shade 3 blocks for red. How many parts do you shade? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Shade 3 blocks for red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "3 blocks shaded",
        "answer_full": "3 blocks shaded",
@@ -366,13 +366,13 @@
         "1.MD.C.4"
        ],
        "prompt": "Shade 5 blocks for red.",
-       "form_prompt": "Shade 5 blocks for red. How many parts do you shade? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Shade 5 blocks for red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
        "paper_answer": "5 blocks shaded",
        "answer_full": "5 blocks shaded",

@@ -120,6 +120,31 @@ def run_rung(s, r, check_only, fc, report):
     return dict(rung=rid, test=True, fail=0)
 
 
+def items_only(want):
+    """rewrite the Form fields of built rung items.json from the rung plans made again (same seeds; checked item by item)."""
+    bad = 0
+    for s in pathways()['strands']:
+        if want and s['id'] != want: continue
+        for r in s['rungs']:
+            rid, steps, ls, left = rung_unit(s, r)
+            RU.SALT = f'rung|{rid}|'
+            p = os.path.join(OUT, RU.slug(rid), 'items.json')
+            if not ls or not os.path.isfile(p): continue
+            forms, untested = RU.build_items(rid, 'rung', {'rung': ls}, {'rung': 99})
+            new = {it['id']: it for f in ('pre', 'post') for it in forms[f]}
+            data = json.load(open(p, encoding='utf-8'))
+            for x in data['versions']['rung']['forms'].values():
+                for it in x['items']:
+                    m = new.get(it['id'])
+                    if not m or m['answer'] != it['paper_answer']: bad += 1; continue
+                    it.update(form_prompt=m['form_prompt'], form=m['form_how'] or 'as on paper', kind=m['form_kind'], answer=m['form_answer'],
+                              accept=m['form_accept'], help=m['read_aloud'], read_aloud=m['read_aloud'], prompt=RU.plain(m['prompt']))
+            json.dump(data, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            print(rid, 'rewritten', flush=True)
+    print('mismatches:', bad)
+    return 1 if bad else 0
+
+
 def built_rungs():
     out = []
     for p in sorted(glob.glob(os.path.join(OUT, 'rung-*', 'items.json'))):
@@ -167,6 +192,9 @@ def write_page():
 def main(argv):
     if '--page' in argv: print(write_page()); return 0
     check_only = '--check-only' in argv
+    if '--items-only' in argv:
+        RU.load_lessons()
+        r = items_only(argv[argv.index('--strand') + 1] if '--strand' in argv else None); RU.write_form_list(); return r
     want = argv[argv.index('--strand') + 1] if '--strand' in argv else None
     RU.load_lessons()
     fc = None

@@ -313,20 +313,20 @@
        "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Round 4.63 to the nearest tenth.",
-       "form_prompt": "Round 4.63 to the nearest tenth.",
+       "prompt": "Round 8.63 to the nearest tenth.",
+       "form_prompt": "Round 8.63 to the nearest tenth.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2.6",
+       "answer": "8.6",
        "accept": [
-        "2.6"
+        "8.6"
        ],
-       "paper_answer": "2.6",
-       "answer_full": "2.6",
+       "paper_answer": "8.6",
+       "answer_full": "8.6",
        "points": 1,
-       "help": "Say: \"Round 4.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 4.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 8.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 8.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-2.png",
@@ -340,9 +340,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5.63": "4.63",
-        "5.6": "2.6",
-        "5.7": "7.7"
+        "5.63": "8.63",
+        "5.6": "8.6",
+        "5.7": "8.7"
        }
       },
       {
@@ -613,20 +613,20 @@
        "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Round 8.63 to the nearest tenth.",
-       "form_prompt": "Round 8.63 to the nearest tenth.",
+       "prompt": "Round 6.63 to the nearest tenth.",
+       "form_prompt": "Round 6.63 to the nearest tenth.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2.6",
+       "answer": "6.6",
        "accept": [
-        "2.6"
+        "6.6"
        ],
-       "paper_answer": "2.6",
-       "answer_full": "2.6",
+       "paper_answer": "6.6",
+       "answer_full": "6.6",
        "points": 1,
-       "help": "Say: \"Round 8.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 8.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 6.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 6.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-2.png",
@@ -640,9 +640,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5.63": "8.63",
-        "5.6": "2.6",
-        "5.7": "8.7"
+        "5.63": "6.63",
+        "5.6": "6.6",
+        "5.7": "6.7"
        }
       },
       {

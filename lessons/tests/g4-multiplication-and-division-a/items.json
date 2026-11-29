@@ -418,13 +418,13 @@
         "4.OA.A.1"
        ],
        "prompt": "12 = 3 × 4. Finish the sentence.",
-       "form_prompt": "12 = 3 × 4. Finish the sentence. 12 is ___ times as many as 4.",
-       "form": "as on paper",
+       "form_prompt": "12 = 3 × 4. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "12 is 3 times as many as 4",
        "answer_full": "12 is 3 times as many as 4.",
@@ -717,13 +717,13 @@
         "4.OA.A.1"
        ],
        "prompt": "42 = 6 × 7. Finish the sentence.",
-       "form_prompt": "42 = 6 × 7. Finish the sentence. 42 is ___ times as many as 7.",
-       "form": "as on paper",
+       "form_prompt": "42 = 6 × 7. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
        "paper_answer": "42 is 6 times as many as 7",
        "answer_full": "42 is 6 times as many as 7.",
@@ -1219,13 +1219,13 @@
         "4.OA.A.1"
        ],
        "prompt": "12 = 3 × 4. Finish the sentence.",
-       "form_prompt": "12 = 3 × 4. Finish the sentence. 12 is ___ times as many as 4.",
-       "form": "as on paper",
+       "form_prompt": "12 = 3 × 4. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "12 is 3 times as many as 4",
        "answer_full": "12 is 3 times as many as 4.",
@@ -1518,13 +1518,13 @@
         "4.OA.A.1"
        ],
        "prompt": "42 = 6 × 7. Finish the sentence.",
-       "form_prompt": "42 = 6 × 7. Finish the sentence. 42 is ___ times as many as 7.",
-       "form": "as on paper",
+       "form_prompt": "42 = 6 × 7. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
        "paper_answer": "42 is 6 times as many as 7",
        "answer_full": "42 is 6 times as many as 7.",
@@ -1997,13 +1997,13 @@
         "4.OA.A.1"
        ],
        "prompt": "12 = 3 × 4. Finish the sentence.",
-       "form_prompt": "12 = 3 × 4. Finish the sentence. 12 is ___ times as many as 4.",
-       "form": "as on paper",
+       "form_prompt": "12 = 3 × 4. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "12 is 3 times as many as 4",
        "answer_full": "12 is 3 times as many as 4.",
@@ -2300,13 +2300,13 @@
         "4.OA.A.1"
        ],
        "prompt": "42 = 6 × 7. Finish the sentence.",
-       "form_prompt": "42 = 6 × 7. Finish the sentence. 42 is ___ times as many as 7.",
-       "form": "as on paper",
+       "form_prompt": "42 = 6 × 7. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
        "paper_answer": "42 is 6 times as many as 7",
        "answer_full": "42 is 6 times as many as 7.",

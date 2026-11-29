@@ -249,13 +249,13 @@
         "K.G.A.2"
        ],
        "prompt": "Circle the shapes with 4 sides.",
-       "form_prompt": "Circle the shapes with 4 sides. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Circle the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "the square and the rectangle; the child counts 4 sides on the rectangle",
        "answer_full": "the square and the rectangle; the child counts 4 sides on the rectangle",
@@ -837,13 +837,13 @@
         "K.G.A.2"
        ],
        "prompt": "Circle the shapes with 4 sides.",
-       "form_prompt": "Circle the shapes with 4 sides. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Circle the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "the square and the rectangle; the child counts 4 sides on the rectangle",
        "answer_full": "the square and the rectangle; the child counts 4 sides on the rectangle",
@@ -1326,13 +1326,13 @@
         "K.G.A.2"
        ],
        "prompt": "Circle the shapes with 4 sides.",
-       "form_prompt": "Circle the shapes with 4 sides. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Circle the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "the square and the rectangle; the child counts 4 sides on the rectangle",
        "answer_full": "the square and the rectangle; the child counts 4 sides on the rectangle",

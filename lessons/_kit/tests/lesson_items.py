@@ -558,7 +558,7 @@ class Plan:
         content = (linked & allv) - fixed - (opt_only - tied_opts)
         self.content = content
         self.present_fixed = allv - content
-        okv = content | (self.present_fixed & (T | A)) | steps | {F(0), F(1)} | POW10
+        okv = content | (self.present_fixed & (T | A)) | steps | {F(0), F(1), Fraction(1, 10), Fraction(1, 100)} | POW10
         good = lambda r: {r[1], r[2], r[3]} & content and all(x in okv or x in allv for x in (r[1], r[2], r[3]))   # a picture number pins a changed one
         self.struct = [r for r in struct if {r[1], r[2], r[3]} & content and all(x in allv or x in okv for x in (r[1], r[2], r[3]))]
         svgish = (S - T) | ans_only
@@ -893,6 +893,16 @@ def model_boxes(node, orig):
             if not isinstance(c, ast.Call): continue
             keep = []
             for kw in c.keywords:
+                if kw.arg in ('arrows', 'jumps') and isinstance(kw.value, (ast.List, ast.Tuple)):
+                    for e in kw.value.elts:          # (value, None) = a box to write in: the arrow only / the jump's size
+                        if isinstance(e, ast.Tuple) and e.elts and isinstance(e.elts[-1], ast.Constant) and e.elts[-1].value is None:
+                            if kw.arg == 'arrows': e.elts[-1] = ast.Constant(''); hit = True
+                            elif len(e.elts) == 3 and all(isinstance(x, ast.Constant) and isinstance(x.value, (int, float)) for x in e.elts[:2]):
+                                d_ = e.elts[1].value - e.elts[0].value
+                                e.elts[-1] = ast.Constant(('+' if d_ >= 0 else '−') + f'{abs(d_):g}'); hit = True
+                    keep.append(kw); continue
+                if kw.arg == 'boxes' and isinstance(kw.value, (ast.List, ast.Tuple)) and kw.value.elts:
+                    kw.value = ast.Tuple(elts=[], ctx=ast.Load()); hit = True; keep.append(kw); continue
                 if kw.arg in MODEL_BOX_KW and isinstance(kw.value, ast.Constant) and kw.value.value is True:
                     kw.value = ast.Constant(False); hit = True
                 elif kw.arg == 'ans' and isinstance(kw.value, ast.Constant) and kw.value.value == 'blank':

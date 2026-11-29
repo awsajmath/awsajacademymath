@@ -200,14 +200,13 @@
         "1.OA.B.4"
        ],
        "prompt": "Complete the facts.",
-       "form_prompt": "Complete the facts. 3 + 8 = (a) ___ 11 − 8 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "11; 3",
+       "answer": "1",
        "accept": [
-        "11; 3",
-        "11, 3"
+        "1"
        ],
        "paper_answer": "11",
        "answer_full": "11 · 3",
@@ -513,14 +512,13 @@
         "1.OA.B.4"
        ],
        "prompt": "Complete the facts.",
-       "form_prompt": "Complete the facts. 3 + 7 = (a) ___ 10 − 7 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "10; 3",
+       "answer": "1",
        "accept": [
-        "10; 3",
-        "10, 3"
+        "1"
        ],
        "paper_answer": "10",
        "answer_full": "10 · 3",
@@ -992,14 +990,13 @@
         "1.OA.B.4"
        ],
        "prompt": "Complete the facts.",
-       "form_prompt": "Complete the facts. 3 + 8 = (a) ___ 11 − 8 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "11; 3",
+       "answer": "1",
        "accept": [
-        "11; 3",
-        "11, 3"
+        "1"
        ],
        "paper_answer": "11",
        "answer_full": "11 · 3",
@@ -1305,14 +1302,13 @@
         "1.OA.B.4"
        ],
        "prompt": "Complete the facts.",
-       "form_prompt": "Complete the facts. 3 + 7 = (a) ___ 10 − 7 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "10; 3",
+       "answer": "1",
        "accept": [
-        "10; 3",
-        "10, 3"
+        "1"
        ],
        "paper_answer": "10",
        "answer_full": "10 · 3",
@@ -1767,14 +1763,13 @@
         "1.OA.B.4"
        ],
        "prompt": "Complete the facts.",
-       "form_prompt": "Complete the facts. 3 + 8 = (a) ___ 11 − 8 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "11; 3",
+       "answer": "1",
        "accept": [
-        "11; 3",
-        "11, 3"
+        "1"
        ],
        "paper_answer": "11",
        "answer_full": "11 · 3",
@@ -1993,14 +1988,13 @@
         "1.OA.B.4"
        ],
        "prompt": "Complete the facts.",
-       "form_prompt": "Complete the facts. 3 + 7 = (a) ___ 10 − 7 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "10; 3",
+       "answer": "1",
        "accept": [
-        "10; 3",
-        "10, 3"
+        "1"
        ],
        "paper_answer": "10",
        "answer_full": "10 · 3",

@@ -705,14 +705,13 @@
         "2.MD.A.4"
        ],
        "prompt": "Order the lengths. Start with the longest.",
-       "form_prompt": "Order the lengths. Start with the longest. 60 mm · 8 cm · 7 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Order the lengths. Start with the longest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 7; 60",
+       "answer": "1",
        "accept": [
-        "8; 7; 60",
-        "8, 7, 60"
+        "1"
        ],
        "paper_answer": "8 cm, 7 cm, 60 mm",
        "answer_full": "8 cm, 7 cm, 60 mm",
@@ -1544,14 +1543,13 @@
         "2.MD.A.4"
        ],
        "prompt": "Order the lengths. Start with the longest.",
-       "form_prompt": "Order the lengths. Start with the longest. 60 mm · 8 cm · 7 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Order the lengths. Start with the longest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 7; 60",
+       "answer": "1",
        "accept": [
-        "8; 7; 60",
-        "8, 7, 60"
+        "1"
        ],
        "paper_answer": "8 cm, 7 cm, 60 mm",
        "answer_full": "8 cm, 7 cm, 60 mm",
@@ -2383,14 +2381,13 @@
         "2.MD.A.4"
        ],
        "prompt": "Order the lengths. Start with the longest.",
-       "form_prompt": "Order the lengths. Start with the longest. 60 mm · 8 cm · 7 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Order the lengths. Start with the longest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 7; 60",
+       "answer": "1",
        "accept": [
-        "8; 7; 60",
-        "8, 7, 60"
+        "1"
        ],
        "paper_answer": "8 cm, 7 cm, 60 mm",
        "answer_full": "8 cm, 7 cm, 60 mm",

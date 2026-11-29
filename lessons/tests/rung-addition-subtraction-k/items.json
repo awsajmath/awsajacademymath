@@ -274,14 +274,13 @@
         "K.OA.A.1"
        ],
        "prompt": "The whole is 7. The parts are 2 and 5. Finish the subtract facts.",
-       "form_prompt": "The whole is 7. The parts are 2 and 5. Finish the subtract facts. 7 − 2 = (a) ___ 7 − 5 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "The whole is 7. The parts are 2 and 5. Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5,; 2",
+       "answer": "1",
        "accept": [
-        "5,; 2",
-        "5,, 2"
+        "1"
        ],
        "paper_answer": "7 − 2 = 5, 7 − 5 = 2",
        "answer_full": "7 − 2 = 5, 7 − 5 = 2",

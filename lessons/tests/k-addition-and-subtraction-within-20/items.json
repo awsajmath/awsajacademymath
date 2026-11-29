@@ -174,13 +174,13 @@
         "K.OA.A.1"
        ],
        "prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now?",
-       "form_prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now? 3 5 3 + 5 = ___",
-       "form": "as on paper",
+       "form_prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
        "paper_answer": "5",
        "answer_full": "5. 3 + 5 = 8.",
@@ -246,13 +246,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Count the jumps from 8 to 4. Complete.",
-       "form_prompt": "Count the jumps from 8 to 4. Complete. 8 − ___ = 4",
-       "form": "as on paper",
+       "form_prompt": "Count the jumps from 8 to 4. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "4",
        "answer_full": "4",
@@ -402,13 +402,13 @@
         "K.OA.A.1"
        ],
        "prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now?",
-       "form_prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now? 3 4 3 + 4 = ___",
-       "form": "as on paper",
+       "form_prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "4",
        "answer_full": "4. 3 + 4 = 7.",
@@ -722,13 +722,13 @@
         "K.OA.A.1"
        ],
        "prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now?",
-       "form_prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now? 3 5 3 + 5 = ___",
-       "form": "as on paper",
+       "form_prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
        "paper_answer": "5",
        "answer_full": "5. 3 + 5 = 8.",
@@ -794,13 +794,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Count the jumps from 8 to 4. Complete.",
-       "form_prompt": "Count the jumps from 8 to 4. Complete. 8 − ___ = 4",
-       "form": "as on paper",
+       "form_prompt": "Count the jumps from 8 to 4. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "4",
        "answer_full": "4",
@@ -912,13 +912,13 @@
         "K.OA.A.1"
        ],
        "prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now?",
-       "form_prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now? 3 4 3 + 4 = ___",
-       "form": "as on paper",
+       "form_prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "4",
        "answer_full": "4. 3 + 4 = 7.",
@@ -1194,13 +1194,13 @@
         "K.OA.A.1"
        ],
        "prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now?",
-       "form_prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now? 3 5 3 + 5 = ___",
-       "form": "as on paper",
+       "form_prompt": "First 3 birds. Then 5 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
        "paper_answer": "5",
        "answer_full": "5. 3 + 5 = 8.",
@@ -1266,13 +1266,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Count the jumps from 8 to 4. Complete.",
-       "form_prompt": "Count the jumps from 8 to 4. Complete. 8 − ___ = 4",
-       "form": "as on paper",
+       "form_prompt": "Count the jumps from 8 to 4. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "4",
        "answer_full": "4",
@@ -1384,13 +1384,13 @@
         "K.OA.A.1"
        ],
        "prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now?",
-       "form_prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now? 3 4 3 + 4 = ___",
-       "form": "as on paper",
+       "form_prompt": "First 3 birds. Then 4 more come. Circle the number you count on from. How many now? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "4",
        "answer_full": "4. 3 + 4 = 7.",

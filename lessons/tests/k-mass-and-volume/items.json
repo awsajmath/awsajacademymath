@@ -228,13 +228,13 @@
         "K.MD.A.2"
        ],
        "prompt": "How much heavier is the book?",
-       "form_prompt": "How much heavier is the book? 4 − 2 = ___ cubes",
-       "form": "as on paper",
+       "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "2",
        "answer_full": "2",
@@ -491,13 +491,13 @@
         "K.MD.A.2"
        ],
        "prompt": "How much heavier is the book?",
-       "form_prompt": "How much heavier is the book? 6 − 3 = ___ cubes",
-       "form": "as on paper",
+       "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "3",
        "answer_full": "3",
@@ -836,13 +836,13 @@
         "K.MD.A.2"
        ],
        "prompt": "How much heavier is the book?",
-       "form_prompt": "How much heavier is the book? 4 − 2 = ___ cubes",
-       "form": "as on paper",
+       "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "2",
        "answer_full": "2",
@@ -1027,13 +1027,13 @@
         "K.MD.A.2"
        ],
        "prompt": "How much heavier is the book?",
-       "form_prompt": "How much heavier is the book? 6 − 3 = ___ cubes",
-       "form": "as on paper",
+       "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "3",
        "answer_full": "3",
@@ -1296,13 +1296,13 @@
         "K.MD.A.2"
        ],
        "prompt": "How much heavier is the book?",
-       "form_prompt": "How much heavier is the book? 4 − 2 = ___ cubes",
-       "form": "as on paper",
+       "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "2",
        "answer_full": "2",
@@ -1528,13 +1528,13 @@
         "K.MD.A.2"
        ],
        "prompt": "How much heavier is the book?",
-       "form_prompt": "How much heavier is the book? 6 − 3 = ___ cubes",
-       "form": "as on paper",
+       "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "3",
        "answer_full": "3",

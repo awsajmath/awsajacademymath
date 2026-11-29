@@ -397,6 +397,11 @@ def make_item(uid, tr, form, n, l, P, d, info, g, tw):
            'as in the lesson, no number to change' + (', choices in a new order' if 'new order' in info['how'] else ''))
     mp = {LI._fmt(k): LI._fmt(v) for k, v in (info.get('mapping') or {}).items() if k != v}
     fp, fa, fk, fhow = form_version(d, ans, ch, g)
+    if not ch and fhow != 'paper':                 # a Form question must not print its own answer ("Shade 3 blocks" -> 3)
+        parts = [x.strip() for x in re.split(r'[;,]', str(fa)) if x.strip()]
+        toks = set(re.findall(r'(?<![\d.,/])\d[\d,]*(?:\.\d+)?(?:/\d+)?(?![\d.,/])', fp))
+        if parts and all(re.fullmatch(r'\d[\d,]*(?:\.\d+)?(?:/\d+)?', x) and x in toks for x in parts):
+            fp, fa, fk, fhow = f'{plain(d.get("prompt"))} (Teacher: check the paper copy. Type 1 if right, 0 if not.)', '1', 'number', 'paper'
     fk = fk or kind_of(fa, ch)
     return dict(form_prompt=fp, form_answer=fa, form_kind=fk, form_how=fhow, form_accept=accept_of(fa, fk), model_boxes=bool(d.get('model_boxes')),
         id=f'{uid.replace(".", "_")}-{tr}-{form}-{n}', n=n, unit=uid, version=tr, form=form,

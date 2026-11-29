@@ -232,14 +232,13 @@
         "1.MD.A.1"
        ],
        "prompt": "Order the heights. Start with the shortest.",
-       "form_prompt": "Order the heights. Start with the shortest. 4 cm · 7 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 4; 7",
+       "answer": "1",
        "accept": [
-        "2; 4; 7",
-        "2, 4, 7"
+        "1"
        ],
        "paper_answer": "2 cm, 4 cm, 7 cm",
        "answer_full": "2 cm, 4 cm, 7 cm",
@@ -456,14 +455,13 @@
         "1.MD.A.1"
        ],
        "prompt": "Order the heights. Start with the shortest.",
-       "form_prompt": "Order the heights. Start with the shortest. 7 cm · 8 cm · 3 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 7; 8",
+       "answer": "1",
        "accept": [
-        "3; 7; 8",
-        "3, 7, 8"
+        "1"
        ],
        "paper_answer": "3 cm, 7 cm, 8 cm",
        "answer_full": "3 cm, 7 cm, 8 cm",

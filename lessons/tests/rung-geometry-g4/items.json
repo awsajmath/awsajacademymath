@@ -329,13 +329,13 @@
         "4.MD.C.6"
        ],
        "prompt": "Draw a 80° angle. The vertex is the red dot.",
-       "form_prompt": "Draw a 80° angle. The vertex is the red dot. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw a 80° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "80",
+       "answer": "1",
        "accept": [
-        "80"
+        "1"
        ],
        "paper_answer": "An acute angle of 80°",
        "answer_full": "An acute angle of 80°",
@@ -626,13 +626,13 @@
         "4.MD.C.6"
        ],
        "prompt": "Draw a 50° angle. The vertex is the red dot.",
-       "form_prompt": "Draw a 50° angle. The vertex is the red dot. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw a 50° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "50",
+       "answer": "1",
        "accept": [
-        "50"
+        "1"
        ],
        "paper_answer": "An acute angle of 50°",
        "answer_full": "An acute angle of 50°",

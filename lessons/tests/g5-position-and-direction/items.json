@@ -100,14 +100,13 @@
         "5.G.A.2"
        ],
        "prompt": "Write the coordinates of a point 4 across and 7 up.",
-       "form_prompt": "Write the coordinates of a point 4 across and 7 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write the coordinates of a point 4 across and 7 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 7",
+       "answer": "1",
        "accept": [
-        "4; 7",
-        "4, 7"
+        "1"
        ],
        "paper_answer": "(4, 7)",
        "answer_full": "(4, 7)",
@@ -225,14 +224,13 @@
         "5.G.A.2"
        ],
        "prompt": "Write the coordinates of a point 4 across and 6 up.",
-       "form_prompt": "Write the coordinates of a point 4 across and 6 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write the coordinates of a point 4 across and 6 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 6",
+       "answer": "1",
        "accept": [
-        "4; 6",
-        "4, 6"
+        "1"
        ],
        "paper_answer": "(4, 6)",
        "answer_full": "(4, 6)",
@@ -374,14 +372,13 @@
         "5.G.A.2"
        ],
        "prompt": "Write the coordinates of a point 4 across and 7 up.",
-       "form_prompt": "Write the coordinates of a point 4 across and 7 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write the coordinates of a point 4 across and 7 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 7",
+       "answer": "1",
        "accept": [
-        "4; 7",
-        "4, 7"
+        "1"
        ],
        "paper_answer": "(4, 7)",
        "answer_full": "(4, 7)",
@@ -499,14 +496,13 @@
         "5.G.A.2"
        ],
        "prompt": "Write the coordinates of a point 4 across and 6 up.",
-       "form_prompt": "Write the coordinates of a point 4 across and 6 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write the coordinates of a point 4 across and 6 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 6",
+       "answer": "1",
        "accept": [
-        "4; 6",
-        "4, 6"
+        "1"
        ],
        "paper_answer": "(4, 6)",
        "answer_full": "(4, 6)",
@@ -648,14 +644,13 @@
         "5.G.A.2"
        ],
        "prompt": "Write the coordinates of a point 4 across and 7 up.",
-       "form_prompt": "Write the coordinates of a point 4 across and 7 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write the coordinates of a point 4 across and 7 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 7",
+       "answer": "1",
        "accept": [
-        "4; 7",
-        "4, 7"
+        "1"
        ],
        "paper_answer": "(4, 7)",
        "answer_full": "(4, 7)",
@@ -773,14 +768,13 @@
         "5.G.A.2"
        ],
        "prompt": "Write the coordinates of a point 4 across and 6 up.",
-       "form_prompt": "Write the coordinates of a point 4 across and 6 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write the coordinates of a point 4 across and 6 up. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 6",
+       "answer": "1",
        "accept": [
-        "4; 6",
-        "4, 6"
+        "1"
        ],
        "paper_answer": "(4, 6)",
        "answer_full": "(4, 6)",

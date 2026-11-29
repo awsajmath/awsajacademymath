@@ -428,7 +428,7 @@
        "points": 1,
        "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
+       "model_boxes": true,
        "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-pre-5.png",
        "source_lesson": {
@@ -490,14 +490,13 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "72; 79",
+       "answer": "1",
        "accept": [
-        "72; 79",
-        "72, 79"
+        "1"
        ],
        "paper_answer": "83 > 29",
        "answer_full": "83 > 29 · 72 < 79",
@@ -743,7 +742,7 @@
        "points": 1,
        "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
+       "model_boxes": true,
        "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-post-5.png",
        "source_lesson": {
@@ -805,14 +804,13 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 73 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "52; 59",
+       "answer": "1",
        "accept": [
-        "52; 59",
-        "52, 59"
+        "1"
        ],
        "paper_answer": "73 > 49",
        "answer_full": "73 > 49 · 52 < 59",
@@ -1273,7 +1271,7 @@
        "points": 1,
        "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
+       "model_boxes": true,
        "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-pre-5.png",
        "source_lesson": {
@@ -1298,14 +1296,13 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "72; 79",
+       "answer": "1",
        "accept": [
-        "72; 79",
-        "72, 79"
+        "1"
        ],
        "paper_answer": "83 > 29",
        "answer_full": "83 > 29 · 72 < 79",
@@ -1590,7 +1587,7 @@
        "points": 1,
        "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
+       "model_boxes": true,
        "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-post-5.png",
        "source_lesson": {
@@ -1615,14 +1612,13 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 73 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "52; 59",
+       "answer": "1",
        "accept": [
-        "52; 59",
-        "52, 59"
+        "1"
        ],
        "paper_answer": "73 > 49",
        "answer_full": "73 > 49 · 52 < 59",
@@ -2062,7 +2058,7 @@
        "points": 1,
        "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is pointing to blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is pointing to blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
+       "model_boxes": true,
        "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-5.png",
        "source_lesson": {
@@ -2085,14 +2081,13 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "72; 79",
+       "answer": "1",
        "accept": [
-        "72; 79",
-        "72, 79"
+        "1"
        ],
        "paper_answer": "83 > 29",
        "answer_full": "83 > 29 · 72 < 79",
@@ -2380,7 +2375,7 @@
        "points": 1,
        "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is pointing to blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is pointing to blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
+       "model_boxes": true,
        "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-5.png",
        "source_lesson": {
@@ -2403,14 +2398,13 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 73 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "52; 59",
+       "answer": "1",
        "accept": [
-        "52; 59",
-        "52, 59"
+        "1"
        ],
        "paper_answer": "73 > 49",
        "answer_full": "73 > 49 · 52 < 59",

@@ -322,13 +322,13 @@
         "3.MD.C.6"
        ],
        "prompt": "Draw a shape with an area of 5 square units.",
-       "form_prompt": "Draw a shape with an area of 5 square units. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw a shape with an area of 5 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
        "paper_answer": "Any 5 whole squares joined side to side",
        "answer_full": "Any 5 whole squares joined side to side.",
@@ -357,13 +357,13 @@
         "3.MD.C.6"
        ],
        "prompt": "Draw a shape with an area of 6 square units.",
-       "form_prompt": "Draw a shape with an area of 6 square units. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw a shape with an area of 6 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
        "paper_answer": "Any 6 whole squares joined side to side",
        "answer_full": "Any 6 whole squares joined side to side.",
@@ -1038,13 +1038,13 @@
         "3.MD.C.6"
        ],
        "prompt": "Draw a shape with an area of 5 square units.",
-       "form_prompt": "Draw a shape with an area of 5 square units. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw a shape with an area of 5 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
        "paper_answer": "Any 5 whole squares joined side to side",
        "answer_full": "Any 5 whole squares joined side to side.",
@@ -1073,13 +1073,13 @@
         "3.MD.C.6"
        ],
        "prompt": "Draw a shape with an area of 6 square units.",
-       "form_prompt": "Draw a shape with an area of 6 square units. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw a shape with an area of 6 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
        "paper_answer": "Any 6 whole squares joined side to side",
        "answer_full": "Any 6 whole squares joined side to side.",

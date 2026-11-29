@@ -594,13 +594,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Color a pattern. Use 2 colors.",
-       "form_prompt": "Color a pattern. Use 2 colors. How many do you color? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Color a pattern. Use 2 colors. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue",
        "answer_full": "any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue",

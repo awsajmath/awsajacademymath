@@ -490,7 +490,7 @@
        "points": 1,
        "help": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Read the answer line: \"Each interval is worth blank It counts up in blank s.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Read the answer line: \"Each interval is worth blank It counts up in blank s.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
+       "model_boxes": true,
        "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-7.png",
        "source_lesson": {
@@ -512,13 +512,13 @@
         "2.NBT.A.1"
        ],
        "prompt": "Is 934 closer to 900 or 1,000?",
-       "form_prompt": "Is 934 closer to 900 or 1,000?",
-       "form": "as on paper",
+       "form_prompt": "Is 934 closer to 900 or 1,000? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "900",
+       "answer": "1",
        "accept": [
-        "900"
+        "1"
        ],
        "paper_answer": "900",
        "answer_full": "900 (halfway is 950; 934 is less than halfway)",

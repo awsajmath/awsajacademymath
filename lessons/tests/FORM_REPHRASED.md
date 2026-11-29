@@ -2,59 +2,41 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (908)
+## Rephrased (823)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
-| g1-addition-and-subtraction | standard-pre 1 | Complete the facts. | Complete the facts. 3 + 8 = (a) ___ 11 − 8 = (b) ___ Type the answers in order, with a ; between them. | 11; 3 |
 | g1-addition-and-subtraction | standard-pre 4 | Find 9 + 3. Fill the ten frame first. | Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 2; 12 |
-| g1-addition-and-subtraction | standard-post 1 | Complete the facts. | Complete the facts. 3 + 7 = (a) ___ 10 − 7 = (b) ___ Type the answers in order, with a ; between them. | 10; 3 |
 | g1-addition-and-subtraction | standard-post 4 | Find 6 + 5. Fill the ten frame first. | Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 4; 1; 11 |
-| g1-addition-and-subtraction | priority-pre 1 | Complete the facts. | Complete the facts. 3 + 8 = (a) ___ 11 − 8 = (b) ___ Type the answers in order, with a ; between them. | 11; 3 |
 | g1-addition-and-subtraction | priority-pre 4 | Find 9 + 3. Fill the ten frame first. | Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 2; 12 |
-| g1-addition-and-subtraction | priority-post 1 | Complete the facts. | Complete the facts. 3 + 7 = (a) ___ 10 − 7 = (b) ___ Type the answers in order, with a ; between them. | 10; 3 |
 | g1-addition-and-subtraction | priority-post 4 | Find 6 + 5. Fill the ten frame first. | Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 4; 1; 11 |
-| g1-addition-and-subtraction | essential-pre 2 | Complete the facts. | Complete the facts. 3 + 8 = (a) ___ 11 − 8 = (b) ___ Type the answers in order, with a ; between them. | 11; 3 |
 | g1-addition-and-subtraction | essential-pre 3 | Find 9 + 3. Fill the ten frame first. | Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 2; 12 |
-| g1-addition-and-subtraction | essential-post 2 | Complete the facts. | Complete the facts. 3 + 7 = (a) ___ 10 − 7 = (b) ___ Type the answers in order, with a ; between them. | 10; 3 |
 | g1-addition-and-subtraction | essential-post 3 | Find 6 + 5. Fill the ten frame first. | Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 4; 1; 11 |
 | g1-addition-and-subtraction | essential-post 4 | Find 15 − 7. Get to 10 first. | Find 15 − 7. Get to 10 first. 15 − 5 = (a) ___ 10 − 2 = (b) ___ Type the answers in order, with a ; between them. | 10; 8 |
 | g1-fractions | standard-pre 8 | 1. Color three quarters of the circle. 2. Write the fraction. | 1. Color three quarters of the circle. 2. Write the fraction. (a) ___ / Type the answers in order, with a ; between them. | any 3 parts colored; 3/4 |
 | g1-fractions | priority-pre 8 | 1. Color three quarters of the circle. 2. Write the fraction. | 1. Color three quarters of the circle. 2. Write the fraction. (a) ___ / Type the answers in order, with a ; between them. | any 3 parts colored; 3/4 |
 | g1-fractions | essential-pre 8 | 1. Color three quarters of the circle. 2. Write the fraction. | 1. Color three quarters of the circle. 2. Write the fraction. (a) ___ / Type the answers in order, with a ; between them. | any 3 parts colored; 3/4 |
 | g1-length-and-height | standard-pre 4 | Order the lengths. Start with the shortest. | Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them. | C; ,; A |
-| g1-length-and-height | standard-pre 5 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 5 cm · 8 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 2; 5; 8 |
 | g1-length-and-height | standard-pre 6 | Order the lines from longest to shortest. Write the letters. | Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | B; A; C |
-| g1-length-and-height | standard-post 5 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 7 cm · 8 cm · 6 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 6; 7; 8 |
 | g1-length-and-height | standard-post 6 | Order the lines from shortest to longest. Write the letters. | Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; B |
 | g1-length-and-height | priority-pre 4 | Order the lengths. Start with the shortest. | Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them. | C; ,; A |
-| g1-length-and-height | priority-pre 5 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 5 cm · 8 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 2; 5; 8 |
 | g1-length-and-height | priority-pre 6 | Order the lines from longest to shortest. Write the letters. | Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | B; A; C |
-| g1-length-and-height | priority-post 5 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 7 cm · 8 cm · 6 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 6; 7; 8 |
 | g1-length-and-height | priority-post 6 | Order the lines from shortest to longest. Write the letters. | Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; B |
 | g1-length-and-height | essential-pre 4 | Order the lengths. Start with the shortest. | Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them. | C; ,; A |
-| g1-length-and-height | essential-pre 5 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 5 cm · 8 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 2; 5; 8 |
 | g1-length-and-height | essential-pre 6 | Order the lines from longest to shortest. Write the letters. | Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | B; A; C |
-| g1-length-and-height | essential-post 5 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 7 cm · 8 cm · 6 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 6; 7; 8 |
 | g1-length-and-height | essential-post 6 | Order the lines from shortest to longest. Write the letters. | Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; B |
 | g1-place-value | standard-pre 2 | Complete the sentences. | Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them. | 0; 7; 7 |
-| g1-place-value | standard-pre 7 | Write <, > or =. | Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them. | 72; 79 |
 | g1-place-value | standard-pre 8 | Count in 5s. Fill in the missing numbers. | Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them. | 85; 90 |
 | g1-place-value | standard-post 2 | Complete the sentences. | Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them. | 0; 8; 8 |
-| g1-place-value | standard-post 7 | Write <, > or =. | Write <, > or =. 73 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them. | 52; 59 |
 | g1-place-value | standard-post 8 | Count in 5s. Fill in the missing numbers. | Count in 5s. Fill in the missing numbers. 50, 55, 60, (a) ___ , (b) ___ , 75 Type the answers in order, with a ; between them. | 65; 70 |
 | g1-place-value | priority-pre 2 | Complete the sentences. | Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them. | 0; 7; 7 |
-| g1-place-value | priority-pre 6 | Write <, > or =. | Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them. | 72; 79 |
 | g1-place-value | priority-pre 7 | Write from greatest to smallest: 93, 67, 90 | Write from greatest to smallest: 93, 67, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 93; 90; 67 |
 | g1-place-value | priority-pre 8 | Count in 3s. Fill in the missing numbers. | Count in 3s. Fill in the missing numbers. 73, 76, 79, (a) ___ , (b) ___ , 88 Type the answers in order, with a ; between them. | 82; 85 |
 | g1-place-value | priority-post 2 | Complete the sentences. | Complete the sentences. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them. | 0; 8; 8 |
-| g1-place-value | priority-post 6 | Write <, > or =. | Write <, > or =. 73 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them. | 52; 59 |
 | g1-place-value | priority-post 7 | Write from greatest to smallest: 93, 27, 90 | Write from greatest to smallest: 93, 27, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 93; 90; 27 |
 | g1-place-value | priority-post 8 | Count in 3s. Fill in the missing numbers. | Count in 3s. Fill in the missing numbers. 83, 86, 89, (a) ___ , (b) ___ , 98 Type the answers in order, with a ; between them. | 92; 95 |
-| g1-place-value | essential-pre 6 | Write <, > or =. | Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them. | 72; 79 |
 | g1-place-value | essential-pre 7 | Write from greatest to smallest: 93, 67, 90 | Write from greatest to smallest: 93, 67, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 93; 90; 67 |
 | g1-place-value | essential-pre 8 | Count in 5s. Fill in the missing numbers. | Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them. | 85; 90 |
-| g1-place-value | essential-post 6 | Write <, > or =. | Write <, > or =. 73 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them. | 52; 59 |
 | g1-place-value | essential-post 7 | Write from greatest to smallest: 93, 27, 90 | Write from greatest to smallest: 93, 27, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 93; 90; 27 |
 | g1-place-value | essential-post 8 | Count in 5s. Fill in the missing numbers. | Count in 5s. Fill in the missing numbers. 50, 55, 60, (a) ___ , (b) ___ , 75 Type the answers in order, with a ; between them. | 65; 70 |
 | g1-position-and-direction | priority-pre 6 | The counter moves to the star. Complete the moves. | The counter moves to the star. Complete the moves. (a) ___ squares up (b) ___ squares right Type the answers in order, with a ; between them. | 5; ; 3 |
@@ -66,9 +48,6 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g1-shape | essential-pre 3 | Count the vertices. | Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them. | 5; 6 |
 | g1-shape | essential-post 1 | Count the sides of each shape. | Count the sides of each shape. A pentagon has (a) ___ sides. A triangle has (b) ___ sides. Type the answers in order, with a ; between them. | 5; 3 |
 | g1-shape | essential-post 3 | Count the vertices. | Count the vertices. A pentagon has (a) ___ vertices. A triangle has (b) ___ vertices. Type the answers in order, with a ; between them. | 5; 3 |
-| g1-shape | essential-post 6 | Sort: 4 sides or not 4 sides. | Sort: 4 sides or not 4 sides. How many do you sort? Type the number. | 4 |
-| g1-statistics | standard-pre 3 | Shade 3 blocks for red. | Shade 3 blocks for red. How many parts do you shade? Type the number. | 3 |
-| g1-statistics | standard-post 3 | Shade 5 blocks for red. | Shade 5 blocks for red. How many parts do you shade? Type the number. | 5 |
 | g1-time | standard-pre 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 6; 6:30 |
 | g1-time | standard-pre 6 | Complete. | Complete. 1 hour: (a) ___ minutes A quarter of an hour: (b) ___ minutes Type the answers in order, with a ; between them. | 60; 15 |
 | g1-time | standard-post 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 9; 9:30 |
@@ -78,17 +57,13 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g1-time | essential-pre 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 6; 6:30 |
 | g1-time | essential-post 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 9; 9:30 |
 | g1-time | essential-post 3 | Write the time. | Write the time. (a) ___ : (b) ___ Type the answers in order, with a ; between them. | 2; 00 |
-| g2-addition-and-subtraction | standard-pre 3 | Use the bar model. Write 2 subtraction facts. | Use the bar model. Write 2 subtraction facts. 90 − 70 = (a) ___ 90 − 20 = (b) ___ Type the answers in order, with a ; between them. | 20; 70 |
 | g2-addition-and-subtraction | standard-pre 4 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 497 |
 | g2-addition-and-subtraction | standard-pre 5 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 707 |
 | g2-addition-and-subtraction | standard-pre 7 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
-| g2-addition-and-subtraction | standard-post 3 | Use the bar model. Write 2 subtraction facts. | Use the bar model. Write 2 subtraction facts. 80 − 60 = (a) ___ 80 − 20 = (b) ___ Type the answers in order, with a ; between them. | 20; 60 |
 | g2-addition-and-subtraction | standard-post 4 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 367 |
 | g2-addition-and-subtraction | standard-post 5 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 707 |
-| g2-addition-and-subtraction | priority-pre 3 | Use the bar model. Write 2 subtraction facts. | Use the bar model. Write 2 subtraction facts. 90 − 70 = (a) ___ 90 − 20 = (b) ___ Type the answers in order, with a ; between them. | 20; 70 |
 | g2-addition-and-subtraction | priority-pre 4 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 497 |
 | g2-addition-and-subtraction | priority-pre 7 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
-| g2-addition-and-subtraction | priority-post 3 | Use the bar model. Write 2 subtraction facts. | Use the bar model. Write 2 subtraction facts. 80 − 60 = (a) ___ 80 − 20 = (b) ___ Type the answers in order, with a ; between them. | 20; 60 |
 | g2-addition-and-subtraction | priority-post 4 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 367 |
 | g2-addition-and-subtraction | essential-pre 3 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 497 |
 | g2-addition-and-subtraction | essential-pre 6 | Mo scores 75 points, then 22 points. Find Mo's total. | Mo scores 75 points, then 22 points. Find Mo's total. I need to add / subtract 75 (a) ___ 22 = (b) ___ Type the answers in order, with a ; between them. | Add: 97 |
@@ -102,17 +77,14 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g2-fractions-a | essential-pre 1 | Count the rows. Count the squares in one row. Count all the squares. | Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them. | 2; 5; 10 |
 | g2-fractions-a | essential-post 1 | Count the rows. Count the squares in one row. Count all the squares. | Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them. | 3; 2; 6 |
 | g2-length-and-perimeter | standard-pre 6 | Find the length of the eraser in inches and in centimeters. | Find the length of the eraser in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 2; · about 5 |
-| g2-length-and-perimeter | standard-post 4 | Order the lengths. Start with the longest. | Order the lengths. Start with the longest. 60 mm · 8 cm · 7 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 8; 7; 60 |
 | g2-length-and-perimeter | standard-post 6 | Find the length of the glue stick in inches and in centimeters. | Find the length of the glue stick in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 3; · about 8 |
 | g2-length-and-perimeter | priority-pre 3 | Find the length of the straw. | Find the length of the straw. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them. | 3; 5 |
 | g2-length-and-perimeter | priority-pre 6 | Find the length of the eraser in inches and in centimeters. | Find the length of the eraser in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 2; · about 5 |
 | g2-length-and-perimeter | priority-post 3 | Find the length of the pencil. | Find the length of the pencil. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them. | 8; 5 |
-| g2-length-and-perimeter | priority-post 4 | Order the lengths. Start with the longest. | Order the lengths. Start with the longest. 60 mm · 8 cm · 7 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 8; 7; 60 |
 | g2-length-and-perimeter | priority-post 6 | Find the length of the glue stick in inches and in centimeters. | Find the length of the glue stick in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 3; · about 8 |
 | g2-length-and-perimeter | essential-pre 3 | Find the length of the straw. | Find the length of the straw. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them. | 3; 5 |
 | g2-length-and-perimeter | essential-pre 6 | Find the length of the eraser in inches and in centimeters. | Find the length of the eraser in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 2; · about 5 |
 | g2-length-and-perimeter | essential-post 3 | Find the length of the pencil. | Find the length of the pencil. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them. | 8; 5 |
-| g2-length-and-perimeter | essential-post 4 | Order the lengths. Start with the longest. | Order the lengths. Start with the longest. 60 mm · 8 cm · 7 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 8; 7; 60 |
 | g2-length-and-perimeter | essential-post 6 | Find the length of the glue stick in inches and in centimeters. | Find the length of the glue stick in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them. | 3; · about 8 |
 | g2-money | standard-pre 1 | Count the money. | Count the money. (a) ___ riyals and (b) ___ dirhams Type the answers in order, with a ; between them. | 7; 65 |
 | g2-money | standard-pre 3 | How much money? Write it 2 ways. | How much money? Write it 2 ways. (a) ___ dh QR (b) ___ and (c) ___ dh Type the answers in order, with a ; between them. | 160; 1; 60 |
@@ -202,14 +174,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g2-shape | essential-pre 1 | Name the shape. How do you know? | Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them. | hexagon, 6 |
 | g2-shape | essential-pre 2 | Count the faces, edges and vertices. | Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them. | 6; , 12; , 8 |
 | g2-statistics | standard-post 3 | Find how many more points Sam got than Teddy. | Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 70; 40; 30 |
-| g2-statistics | standard-post 4 | Draw the bar for Fish. 4 children chose fish. | Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number. | 4 |
 | g2-statistics | priority-pre 6 | Find how many more points Sam got than Teddy. | Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 70; 40; 30 |
-| g2-statistics | priority-pre 8 | Draw the bar for Fish. 4 children chose fish. | Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number. | 4 |
 | g2-statistics | priority-post 4 | Draw 12 cars. 1 circle = 2 cars. | Draw 12 cars. 1 circle = 2 cars. How many do you draw? Type the number. | 6 |
-| g2-statistics | priority-post 7 | Draw the bar for Blue. 2 children chose blue. | Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number. | 2 |
 | g2-statistics | essential-pre 4 | Find how many more points Sam got than Teddy. | Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 70; 40; 30 |
-| g2-statistics | essential-pre 6 | Draw the bar for Fish. 4 children chose fish. | Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number. | 4 |
-| g2-statistics | essential-post 5 | Draw the bar for Blue. 2 children chose blue. | Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number. | 2 |
 | g2-time | standard-pre 1 | What time is it? | What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them. | 10; 5 |
 | g2-time | standard-pre 2 | Write the time on the digital clock. | Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them. | 8; 45 |
 | g2-time | standard-pre 5 | Complete. | Complete. 1 day = (a) ___ hours 1 week = (b) ___ days Type the answers in order, with a ; between them. | 24; 7 |
@@ -252,12 +219,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g3-addition-and-subtraction | essential-post 1 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 437 |
 | g3-addition-and-subtraction | essential-post 2 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 927 |
 | g3-addition-and-subtraction | essential-post 3 | Complete the column subtraction. | Complete the column subtraction. How many do you complete? Type the number. | 157 |
-| g3-area | standard-pre 5 | Draw a shape with an area of 5 square units. | Draw a shape with an area of 5 square units. How many do you draw? Type the number. | 5 |
-| g3-area | standard-pre 6 | Draw a shape with an area of 6 square units. | Draw a shape with an area of 6 square units. How many do you draw? Type the number. | 6 |
 | g3-area | standard-pre 7 | Find each area. Then write <, > or =. | Find each area. Then write <, > or =. A = (a) ___ B = (b) ___ A (c) ___ B Type the answers in order, with a ; between them. | 9 and 7 |
 | g3-area | standard-post 4 | Count the rows. Find the area. | Count the rows. Find the area. (a) ___ rows of (b) ___ squares. The area is (c) ___ squares. Type the answers in order, with a ; between them. | 2; 6; 12 |
-| g3-area | priority-pre 5 | Draw a shape with an area of 5 square units. | Draw a shape with an area of 5 square units. How many do you draw? Type the number. | 5 |
-| g3-area | priority-pre 6 | Draw a shape with an area of 6 square units. | Draw a shape with an area of 6 square units. How many do you draw? Type the number. | 6 |
 | g3-area | priority-pre 7 | Find each area. Then write <, > or =. | Find each area. Then write <, > or =. A = (a) ___ B = (b) ___ A (c) ___ B Type the answers in order, with a ; between them. | 9 and 7 |
 | g3-area | priority-post 4 | Count the rows. Find the area. | Count the rows. Find the area. (a) ___ rows of (b) ___ squares. The area is (c) ___ squares. Type the answers in order, with a ; between them. | 2; 6; 12 |
 | g3-area | essential-pre 5 | Find each area. Then write <, > or =. | Find each area. Then write <, > or =. A = (a) ___ B = (b) ___ A (c) ___ B Type the answers in order, with a ; between them. | 9 and 7 |
@@ -268,34 +231,26 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g3-money | standard-pre 1 | Order from smallest to greatest. Write the letters. | Order from smallest to greatest. Write the letters. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | B; A; D; C |
 | g3-money | standard-post 1 | Order from greatest to smallest. Write the letters. | Order from greatest to smallest. Write the letters. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | D; B; C; A |
 | g3-multiplication-and-division-a | standard-pre 4 | Complete the table. | Complete the table. 10 × 6 = (a) ___ 10 × 9 = (b) ___ Type the answers in order, with a ; between them. | 60; 90 |
-| g3-multiplication-and-division-a | standard-pre 6 | Write the fact family. | Write the fact family. 5 × 7 = (a) ___ 7 × (b) ___ = 35 35 ÷ 7 = (c) ___ 35 ÷ (d) ___ = 7 Type the answers in order, with a ; between them. | 35; 5; 5; 5 |
 | g3-multiplication-and-division-a | standard-pre 7 | Find 4 × 12. Use the counters. | Find 4 × 12. Use the counters. 4 × 10 = (a) ___ 4 × 2 = (b) ___ 4 × 12 = (c) ___ Type the answers in order, with a ; between them. | 40; 8; 48 |
 | g3-multiplication-and-division-a | standard-post 2 | Find the missing number. | Find the missing number. 6 × (a) ___ = 36 (b) ___ ÷ 7 = 10 Type the answers in order, with a ; between them. | 6; 70 |
 | g3-multiplication-and-division-a | standard-post 3 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 72; 4 |
 | g3-multiplication-and-division-a | standard-post 4 | Use 9 × 3 = 27. | Use 9 × 3 = 27. 9 × 6 = (a) ___ 9 × 9 = (b) ___ Type the answers in order, with a ; between them. | 54; 81 |
 | g3-multiplication-and-division-a | standard-post 5 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 35; 14; 49 |
-| g3-multiplication-and-division-a | standard-post 6 | Write the fact family. | Write the fact family. 6 × 7 = (a) ___ 7 × 6 = (b) ___ 42 ÷ 7 = (c) ___ 42 ÷ 6 = (d) ___ Type the answers in order, with a ; between them. | 42; 42; 6; 7 |
 | g3-multiplication-and-division-a | priority-pre 4 | Complete the table. | Complete the table. 10 × 6 = (a) ___ 10 × 9 = (b) ___ Type the answers in order, with a ; between them. | 60; 90 |
-| g3-multiplication-and-division-a | priority-pre 6 | Write the fact family. | Write the fact family. 5 × 7 = (a) ___ 7 × (b) ___ = 35 35 ÷ 7 = (c) ___ 35 ÷ (d) ___ = 7 Type the answers in order, with a ; between them. | 35; 5; 5; 5 |
 | g3-multiplication-and-division-a | priority-post 2 | Find the missing number. | Find the missing number. 6 × (a) ___ = 36 (b) ___ ÷ 7 = 10 Type the answers in order, with a ; between them. | 6; 70 |
 | g3-multiplication-and-division-a | priority-post 3 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 72; 4 |
 | g3-multiplication-and-division-a | priority-post 4 | Use 9 × 3 = 27. | Use 9 × 3 = 27. 9 × 6 = (a) ___ 9 × 9 = (b) ___ Type the answers in order, with a ; between them. | 54; 81 |
 | g3-multiplication-and-division-a | priority-post 5 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 35; 14; 49 |
-| g3-multiplication-and-division-a | priority-post 6 | Write the fact family. | Write the fact family. 6 × 7 = (a) ___ 7 × 6 = (b) ___ 42 ÷ 7 = (c) ___ 42 ÷ 6 = (d) ___ Type the answers in order, with a ; between them. | 42; 42; 6; 7 |
 | g3-multiplication-and-division-a | priority-post 7 | Use 10 and 1. | Use 10 and 1. 10 × 9 = (a) ___ 11 × 9 = (b) ___ Type the answers in order, with a ; between them. | 90; 99 |
-| g3-multiplication-and-division-a | essential-pre 6 | Write the fact family. | Write the fact family. 5 × 7 = (a) ___ 7 × (b) ___ = 35 35 ÷ 7 = (c) ___ 35 ÷ (d) ___ = 7 Type the answers in order, with a ; between them. | 35; 5; 5; 5 |
 | g3-multiplication-and-division-a | essential-pre 7 | Find 4 × 12. Use the counters. | Find 4 × 12. Use the counters. 4 × 10 = (a) ___ 4 × 2 = (b) ___ 4 × 12 = (c) ___ Type the answers in order, with a ; between them. | 40; 8; 48 |
 | g3-multiplication-and-division-a | essential-post 2 | Find the missing number. | Find the missing number. 6 × (a) ___ = 36 (b) ___ ÷ 7 = 10 Type the answers in order, with a ; between them. | 6; 70 |
 | g3-multiplication-and-division-a | essential-post 4 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 72; 4 |
 | g3-multiplication-and-division-a | essential-post 5 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 35; 14; 49 |
-| g3-multiplication-and-division-a | essential-post 6 | Write the fact family. | Write the fact family. 6 × 7 = (a) ___ 7 × 6 = (b) ___ 42 ÷ 7 = (c) ___ 42 ÷ 6 = (d) ___ Type the answers in order, with a ; between them. | 42; 42; 6; 7 |
 | g3-multiplication-and-division-b | standard-pre 1 | Write a multiplication for the strawberries. | Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 6; 1; 6 |
-| g3-multiplication-and-division-b | standard-pre 2 | Complete. | Complete. 40 ÷ 1 = (a) ___ 8 ÷ 8 = (b) ___ Type the answers in order, with a ; between them. | 40; 1 |
 | g3-multiplication-and-division-b | standard-pre 6 | Use the array. Complete. | Use the array. Complete. 7 × 9 = 7 × 3 × (a) ___ = 21 × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 3; 63 |
 | g3-multiplication-and-division-b | standard-pre 7 | A menu has 3 breads and 7 fillings. How many sandwiches? | A menu has 3 breads and 7 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 7; 21 |
 | g3-multiplication-and-division-b | standard-pre 8 | Work out 18 × 4. Partition 18 into 10 and 8. | Work out 18 × 4. Partition 18 into 10 and 8. 10 × 4 = (a) ___ 8 × 4 = (b) ___ (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them. | 40 + 32 = 72 |
 | g3-multiplication-and-division-b | standard-post 1 | Write a multiplication for the strawberries. | Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 1; 7 |
-| g3-multiplication-and-division-b | standard-post 2 | Complete. | Complete. 50 ÷ 1 = (a) ___ 7 ÷ 7 = (b) ___ Type the answers in order, with a ; between them. | 50; 1 |
 | g3-multiplication-and-division-b | standard-post 5 | Find the missing numbers. | Find the missing numbers. 5 × (a) ___ = 35 (b) ___ ÷ 4 = 8 Type the answers in order, with a ; between them. | 7; 32 |
 | g3-multiplication-and-division-b | standard-post 6 | Split 12 into 2 × 6. Complete. | Split 12 into 2 × 6. Complete. 12 × 7 = 2 × 6 × 7 = 2 × (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 42; 84 |
 | g3-multiplication-and-division-b | standard-post 7 | A menu has 5 breads and 6 fillings. How many sandwiches? | A menu has 5 breads and 6 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 5; 6; 30 |
@@ -464,15 +419,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-position-and-direction | standard-pre 3 | Draw the line of symmetry. | Draw the line of symmetry. How many do you draw? Type the number. | 1 |
 | g4-position-and-direction | priority-pre 3 | Draw the line of symmetry. | Draw the line of symmetry. How many do you draw? Type the number. | 1 |
 | g4-position-and-direction | essential-pre 3 | Draw the line of symmetry. | Draw the line of symmetry. How many do you draw? Type the number. | 1 |
-| g4-shape | standard-pre 5 | Draw a 30° angle. The vertex is the red dot. | Draw a 30° angle. The vertex is the red dot. How many do you draw? Type the number. | 30 |
-| g4-shape | standard-post 5 | Draw a 40° angle. The vertex is the red dot. | Draw a 40° angle. The vertex is the red dot. How many do you draw? Type the number. | 40 |
 | g4-shape | standard-post 6 | Count the faces, edges and vertices of the triangular-based pyramid. | Count the faces, edges and vertices of the triangular-based pyramid. faces (a) ___ edges (b) ___ vertices (c) ___ Type the answers in order, with a ; between them. | 4; 6; 4 |
 | g4-shape | standard-post 7 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; ; 32 |
-| g4-shape | priority-pre 5 | Draw a 30° angle. The vertex is the red dot. | Draw a 30° angle. The vertex is the red dot. How many do you draw? Type the number. | 30 |
-| g4-shape | priority-post 5 | Draw a 40° angle. The vertex is the red dot. | Draw a 40° angle. The vertex is the red dot. How many do you draw? Type the number. | 40 |
 | g4-shape | priority-post 6 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; ; 32 |
-| g4-shape | essential-pre 5 | Draw a 30° angle. The vertex is the red dot. | Draw a 30° angle. The vertex is the red dot. How many do you draw? Type the number. | 30 |
-| g4-shape | essential-post 5 | Draw a 40° angle. The vertex is the red dot. | Draw a 40° angle. The vertex is the red dot. How many do you draw? Type the number. | 40 |
 | g4-shape | essential-post 6 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; ; 32 |
 | g4-statistics | standard-pre 3 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
 | g4-statistics | standard-pre 6 | Find a and b. | Find a and b. a = (a) ___ b = (b) ___ Type the answers in order, with a ; between them. | 13; 20 |
@@ -563,22 +512,16 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g5-fractions-b | essential-pre 5 | Find the answer. | Find the answer. 8/41 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them. | 2/41 |
 | g5-fractions-b | essential-post 5 | Find the answer. | Find the answer. 8/31 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them. | 2/31 |
 | g5-position-and-direction | standard-pre 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 6; 3; 0 |
-| g5-position-and-direction | standard-pre 2 | Write the coordinates of a point 4 across and 7 up. | Write the coordinates of a point 4 across and 7 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 4; 7 |
 | g5-position-and-direction | standard-pre 3 | A point is on the y-axis, 7 up. Write its coordinates. | A point is on the y-axis, 7 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 7 |
 | g5-position-and-direction | standard-post 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 9; 6; 0 |
-| g5-position-and-direction | standard-post 2 | Write the coordinates of a point 4 across and 6 up. | Write the coordinates of a point 4 across and 6 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 4; 6 |
 | g5-position-and-direction | standard-post 3 | A point is on the y-axis, 4 up. Write its coordinates. | A point is on the y-axis, 4 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 4 |
 | g5-position-and-direction | priority-pre 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 6; 3; 0 |
-| g5-position-and-direction | priority-pre 2 | Write the coordinates of a point 4 across and 7 up. | Write the coordinates of a point 4 across and 7 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 4; 7 |
 | g5-position-and-direction | priority-pre 3 | A point is on the y-axis, 7 up. Write its coordinates. | A point is on the y-axis, 7 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 7 |
 | g5-position-and-direction | priority-post 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 9; 6; 0 |
-| g5-position-and-direction | priority-post 2 | Write the coordinates of a point 4 across and 6 up. | Write the coordinates of a point 4 across and 6 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 4; 6 |
 | g5-position-and-direction | priority-post 3 | A point is on the y-axis, 4 up. Write its coordinates. | A point is on the y-axis, 4 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 4 |
 | g5-position-and-direction | essential-pre 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 6; 3; 0 |
-| g5-position-and-direction | essential-pre 2 | Write the coordinates of a point 4 across and 7 up. | Write the coordinates of a point 4 across and 7 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 4; 7 |
 | g5-position-and-direction | essential-pre 3 | A point is on the y-axis, 7 up. Write its coordinates. | A point is on the y-axis, 7 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 7 |
 | g5-position-and-direction | essential-post 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 9; 6; 0 |
-| g5-position-and-direction | essential-post 2 | Write the coordinates of a point 4 across and 6 up. | Write the coordinates of a point 4 across and 6 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 4; 6 |
 | g5-position-and-direction | essential-post 3 | A point is on the y-axis, 4 up. Write its coordinates. | A point is on the y-axis, 4 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 4 |
 | g5-ratio | standard-pre 2 | Link 3 and 9 in 2 ways. | Link 3 and 9 in 2 ways. 9 is (a) ___ more than 3. 9 is (b) ___ times the size of 3. Type the answers in order, with a ; between them. | 6; 3 |
 | g5-ratio | standard-post 3 | Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. | Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them. | 35; 63 |
@@ -592,18 +535,14 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g5-statistics | essential-post 3 | Find how much the plant grew from week 1 to week 3. | Find how much the plant grew from week 1 to week 3. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them. | 7; 3; 4 |
 | g5-statistics | essential-post 4 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 22; 8; 14 |
 | k-addition-and-subtraction-within-10 | standard-pre 1 | The parts are 2 and 5. Write the number sentence. | The parts are 2 and 5. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 5; 7 |
-| k-addition-and-subtraction-within-10 | standard-pre 6 | Finish the subtract facts. | Finish the subtract facts. 7 − 4 = (a) ___ 7 − 3 = (b) ___ Type the answers in order, with a ; between them. | 3,; 4 |
 | k-addition-and-subtraction-within-10 | standard-pre 7 | 7 counters. 3 are taken away. Write the subtraction. | 7 counters. 3 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 3; 4 |
 | k-addition-and-subtraction-within-10 | standard-post 1 | The parts are 2 and 3. Write the number sentence. | The parts are 2 and 3. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 3; 5 |
 | k-addition-and-subtraction-within-10 | standard-post 2 | Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts. | Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts. (a) ___ = (b) ___ + (c) ___ (d) ___ = (e) ___ + (f) ___ Type the answers in order, with a ; between them. | 7; 6; 1; and 7; 1; 6 |
-| k-addition-and-subtraction-within-10 | standard-post 6 | Finish the subtract facts. | Finish the subtract facts. 8 − 5 = (a) ___ 8 − 3 = (b) ___ Type the answers in order, with a ; between them. | 3,; 5 |
 | k-addition-and-subtraction-within-10 | standard-post 7 | 7 counters. 2 are taken away. Write the subtraction. | 7 counters. 2 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 2; 5 |
 | k-addition-and-subtraction-within-10 | priority-pre 1 | The parts are 2 and 5. Write the number sentence. | The parts are 2 and 5. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 5; 7 |
-| k-addition-and-subtraction-within-10 | priority-pre 6 | Finish the subtract facts. | Finish the subtract facts. 7 − 4 = (a) ___ 7 − 3 = (b) ___ Type the answers in order, with a ; between them. | 3,; 4 |
 | k-addition-and-subtraction-within-10 | priority-pre 7 | 7 counters. 3 are taken away. Write the subtraction. | 7 counters. 3 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 3; 4 |
 | k-addition-and-subtraction-within-10 | priority-post 1 | The parts are 2 and 3. Write the number sentence. | The parts are 2 and 3. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 3; 5 |
 | k-addition-and-subtraction-within-10 | priority-post 2 | Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts. | Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts. (a) ___ = (b) ___ + (c) ___ (d) ___ = (e) ___ + (f) ___ Type the answers in order, with a ; between them. | 7; 6; 1; and 7; 1; 6 |
-| k-addition-and-subtraction-within-10 | priority-post 6 | Finish the subtract facts. | Finish the subtract facts. 8 − 5 = (a) ___ 8 − 3 = (b) ___ Type the answers in order, with a ; between them. | 3,; 5 |
 | k-addition-and-subtraction-within-10 | priority-post 7 | 7 counters. 2 are taken away. Write the subtraction. | 7 counters. 2 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 2; 5 |
 | k-addition-and-subtraction-within-10 | essential-pre 1 | The parts are 2 and 5. Write the number sentence. | The parts are 2 and 5. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 5; 7 |
 | k-addition-and-subtraction-within-10 | essential-pre 3 | Write the bond. All are yellow. | Write the bond. All are yellow. (a) ___ + (b) ___ = 5 Type the answers in order, with a ; between them. | 0; 5 |
@@ -674,7 +613,6 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-circles-triangles-position | essential-post 2 | Color the circles. | Color the circles. How many do you color? Type the number. | 3 |
 | pk-circles-triangles-position | essential-post 4 | Draw a ball on the table. | Draw a ball on the table. Which one? Type top or bottom. | top |
 | pk-compare-size-mass-capacity-patterns | standard-pre 1 | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right. | left |
-| pk-compare-size-mass-capacity-patterns | standard-post 6 | Color a pattern. Use 2 colors. | Color a pattern. Use 2 colors. How many do you color? Type the number. | 2 |
 | pk-compare-size-mass-capacity-patterns | priority-pre 1 | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right. | left |
 | pk-compare-size-mass-capacity-patterns | essential-pre 1 | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” | Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right. | left |
 | pk-compose-decompose-shapes | standard-pre 5 | Show the triangle with shapes. Count the pieces. | Show the triangle with shapes. Count the pieces. How many do you show? Type the number. | 2 |
@@ -717,11 +655,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-numbers-1-2-3 | essential-post 2 | Circle the plates with 2 dots. | Circle the plates with 2 dots. Which one? Type first, second or third. | first |
 | pk-numbers-1-2-3 | essential-post 5 | Cross out 1 balloon. | Cross out 1 balloon. Which one? Type left, middle or right. | left |
 | pk-numbers-4-5 | standard-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many do you put? Type the number. | 4 |
-| pk-numbers-4-5 | standard-post 4 | Draw 5 candles on the cake. | Draw 5 candles on the cake. How many do you draw? Type the number. | 5 |
 | pk-numbers-4-5 | priority-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many do you put? Type the number. | 4 |
-| pk-numbers-4-5 | priority-post 4 | Draw 5 candles on the cake. | Draw 5 candles on the cake. How many do you draw? Type the number. | 5 |
 | pk-numbers-4-5 | essential-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many do you put? Type the number. | 4 |
-| pk-numbers-4-5 | essential-post 4 | Draw 5 candles on the cake. | Draw 5 candles on the cake. How many do you draw? Type the number. | 5 |
 | pk-numbers-6-7-8-doubles | standard-pre 1 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number. | 4 |
 | pk-numbers-6-7-8-doubles | standard-pre 2 | 1. Build 7 on the ten frame. 2. Find how many in the top row. | 1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom. | top |
 | pk-numbers-6-7-8-doubles | standard-pre 3 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number. | 6 |
@@ -737,18 +672,15 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-numbers-6-7-8-doubles | essential-pre 4 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number. | 6 |
 | pk-numbers-6-7-8-doubles | essential-post 1 | Cross out 1 balloon. | Cross out 1 balloon. Which one? Type left, middle or right. | left |
 | pk-numbers-6-7-8-doubles | essential-post 5 | Circle the double. | Circle the double. Which one? Type top or bottom. | top |
-| pk-numbers-9-10-bonds-to-10 | standard-pre 3 | Draw 9 counters on the ten frame. | Draw 9 counters on the ten frame. How many do you draw? Type the number. | 9 |
 | pk-numbers-9-10-bonds-to-10 | standard-pre 4 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number. | 10 |
 | pk-numbers-9-10-bonds-to-10 | standard-post 1 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
 | pk-numbers-9-10-bonds-to-10 | standard-post 3 | Circle the bead string that shows 9. | Circle the bead string that shows 9. Which one? Type top or bottom. | bottom |
 | pk-numbers-9-10-bonds-to-10 | standard-post 4 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
-| pk-numbers-9-10-bonds-to-10 | priority-pre 3 | Draw 9 counters on the ten frame. | Draw 9 counters on the ten frame. How many do you draw? Type the number. | 9 |
 | pk-numbers-9-10-bonds-to-10 | priority-pre 4 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number. | 10 |
 | pk-numbers-9-10-bonds-to-10 | priority-post 1 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
 | pk-numbers-9-10-bonds-to-10 | priority-post 3 | Circle the bead string that shows 9. | Circle the bead string that shows 9. Which one? Type top or bottom. | bottom |
 | pk-numbers-9-10-bonds-to-10 | priority-post 4 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
 | pk-numbers-9-10-bonds-to-10 | essential-pre 1 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number. | 4 |
-| pk-numbers-9-10-bonds-to-10 | essential-pre 4 | Draw 9 counters on the ten frame. | Draw 9 counters on the ten frame. How many do you draw? Type the number. | 9 |
 | pk-numbers-9-10-bonds-to-10 | essential-pre 6 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number. | 10 |
 | pk-numbers-9-10-bonds-to-10 | essential-post 1 | Cross out 1 balloon. | Cross out 1 balloon. Which one? Type left, middle or right. | left |
 | pk-numbers-9-10-bonds-to-10 | essential-post 2 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
@@ -765,14 +697,10 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-patterns-position-maps | priority-pre 4 | Circle the dog under the bench. | Circle the dog under the bench. Which one? Type left, middle or right. | right |
 | pk-patterns-position-maps | priority-post 3 | Color the tower the same. | Color the tower the same. Which one? Type top or bottom. | bottom |
 | pk-patterns-position-maps | essential-pre 3 | Circle the dog under the bench. | Circle the dog under the bench. Which one? Type left, middle or right. | right |
-| pk-shapes-with-4-sides-day-night | standard-pre 3 | Circle the shapes with 4 sides. | Circle the shapes with 4 sides. How many do you circle? Type the number. | 4 |
 | pk-shapes-with-4-sides-day-night | standard-pre 6 | Circle what we do at night. | Circle what we do at night. Which one? Type first, second or third. | first |
-| pk-shapes-with-4-sides-day-night | priority-pre 3 | Circle the shapes with 4 sides. | Circle the shapes with 4 sides. How many do you circle? Type the number. | 4 |
 | pk-shapes-with-4-sides-day-night | priority-pre 5 | Circle what we do at night. | Circle what we do at night. Which one? Type first, second or third. | first |
-| pk-shapes-with-4-sides-day-night | essential-pre 1 | Circle the shapes with 4 sides. | Circle the shapes with 4 sides. How many do you circle? Type the number. | 4 |
 | pk-shapes-with-4-sides-day-night | essential-pre 3 | Circle what we do at night. | Circle what we do at night. Which one? Type first, second or third. | first |
 | pk-sharing-grouping-doubles | standard-pre 3 | Draw 2 sheep in each field. Count the fields you use. | Draw 2 sheep in each field. Count the fields you use. How many do you draw? Type the number. | 3 |
-| pk-sharing-grouping-doubles | standard-pre 5 | Draw the 4 counters on the 2 plates. | Draw the 4 counters on the 2 plates. How many do you draw? Type the number. | 2 |
 | pk-sharing-grouping-doubles | priority-pre 5 | Draw 2 sheep in each field. Count the fields you use. | Draw 2 sheep in each field. Count the fields you use. How many do you draw? Type the number. | 3 |
 | pk-sharing-grouping-doubles | priority-post 2 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 | pk-sharing-grouping-doubles | essential-post 3 | 1. Circle groups of 3. 2. Color the one left over. | 1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right. | left |
@@ -789,7 +717,6 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-addition-subtraction-g3 | rung-post 2 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 927 |
 | rung-addition-subtraction-g3 | rung-post 3 | Complete the column subtraction. | Complete the column subtraction. How many do you complete? Type the number. | 157 |
 | rung-addition-subtraction-g4 | rung-pre 6 | Ali has 250 stickers. Ben has 75 more stickers than Ali. Find the stickers altogether. | Ali has 250 stickers. Ben has 75 more stickers than Ali. Find the stickers altogether. Ben = (a) ___ Altogether = (b) ___ Type the answers in order, with a ; between them. | 325; 575 |
-| rung-addition-subtraction-k | rung-pre 2 | The whole is 7. The parts are 2 and 5. Finish the subtract facts. | The whole is 7. The parts are 2 and 5. Finish the subtract facts. 7 − 2 = (a) ___ 7 − 5 = (b) ___ Type the answers in order, with a ; between them. | 5,; 2 |
 | rung-addition-subtraction-k | rung-pre 6 | Complete the sentences. | Complete the sentences. Double 3 is (a) ___ . 3 + 3 = (b) ___ Type the answers in order, with a ; between them. | 6; 6 |
 | rung-addition-subtraction-k | rung-post 1 | Find the bond to 10. | Find the bond to 10. (a) ___ + (b) ___ = 10 Type the answers in order, with a ; between them. | 9; 1 |
 | rung-addition-subtraction-pk | rung-post 5 | Draw an X on 1 apple. Circle how many are left. | Draw an X on 1 apple. Circle how many are left. Which one? Type left, middle or right. | left |
@@ -840,23 +767,17 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-geometry-g2 | rung-post 5 | Count the straws and the clay balls. | Count the straws and the clay balls. (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them. | 6; ; 4 |
 | rung-geometry-g3 | rung-pre 3 | Circle all the triangles. | Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; E |
 | rung-geometry-g3 | rung-post 3 | Circle all the isosceles triangles. | Circle all the isosceles triangles. (a) ___ , (b) ___ Type the answers in order, with a ; between them. | A and C |
-| rung-geometry-g4 | rung-pre 5 | Draw a 80° angle. The vertex is the red dot. | Draw a 80° angle. The vertex is the red dot. How many do you draw? Type the number. | 80 |
 | rung-geometry-g4 | rung-pre 8 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 42; 4 |
-| rung-geometry-g4 | rung-post 5 | Draw a 50° angle. The vertex is the red dot. | Draw a 50° angle. The vertex is the red dot. How many do you draw? Type the number. | 50 |
 | rung-geometry-g4 | rung-post 6 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; ; 32 |
 | rung-geometry-g4 | rung-post 8 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 22; 7 |
 | rung-geometry-g5 | rung-pre 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 9; 7; 0 |
-| rung-geometry-g5 | rung-pre 2 | Write the coordinates of a point 5 across and 7 up. | Write the coordinates of a point 5 across and 7 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 5; 7 |
 | rung-geometry-g5 | rung-post 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 9; 4; 0 |
-| rung-geometry-g5 | rung-post 2 | Write the coordinates of a point 5 across and 6 up. | Write the coordinates of a point 5 across and 6 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 5; 6 |
 | rung-geometry-k | rung-post 2 | Draw a square to the right of the star. | Draw a square to the right of the star. Which one? Type left, middle or right. | right |
 | rung-geometry-pk | rung-pre 1 | Circle what we do at night. | Circle what we do at night. Which one? Type first, second or third. | first |
 | rung-geometry-pk | rung-pre 4 | 1. Show the same pattern. 2. Show the next 2. | 1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number. | 2 |
 | rung-geometry-pk | rung-pre 6 | Circle the copy that is the same. | Circle the copy that is the same. Which one? Type left, middle or right. | right |
 | rung-geometry-pk | rung-post 6 | Color the tower the same. | Color the tower the same. Which one? Type top or bottom. | bottom |
-| rung-measurement-g1 | rung-pre 3 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 4 cm · 7 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 2; 4; 7 |
 | rung-measurement-g1 | rung-post 2 | Order the lengths. Start with the shortest. | Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them. | C; ,; A |
-| rung-measurement-g1 | rung-post 3 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 7 cm · 8 cm · 3 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 3; 7; 8 |
 | rung-measurement-g1 | rung-post 6 | Complete. | Complete. 1 hour: (a) ___ minutes A quarter of an hour: (b) ___ minutes Type the answers in order, with a ; between them. | 60; 15 |
 | rung-measurement-g2 | rung-pre 2 | Find the lengths that the arrows point to. | Find the lengths that the arrows point to. A = (a) ___ mm B = (b) ___ mm Type the answers in order, with a ; between them. | 9; 33 |
 | rung-measurement-g2 | rung-pre 3 | Find the length of the straw. | Find the length of the straw. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them. | 3; 5 |
@@ -864,10 +785,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-measurement-g2 | rung-pre 8 | Write the time on the digital clock. | Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them. | 1; 07 |
 | rung-measurement-g2 | rung-post 2 | Find the lengths that the arrows point to. | Find the lengths that the arrows point to. A = (a) ___ mm B = (b) ___ mm Type the answers in order, with a ; between them. | 7; 23 |
 | rung-measurement-g2 | rung-post 3 | Find the length of the pencil. | Find the length of the pencil. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them. | 8; 5 |
-| rung-measurement-g2 | rung-post 4 | Order the lengths. Start with the longest. | Order the lengths. Start with the longest. 60 mm · 8 cm · 7 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 8; 7; 60 |
 | rung-measurement-g2 | rung-post 8 | Write the time on the digital clock. | Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them. | 1; 06 |
-| rung-measurement-g3 | rung-pre 3 | Draw a shape with an area of 5 square units. | Draw a shape with an area of 5 square units. How many do you draw? Type the number. | 5 |
-| rung-measurement-g3 | rung-post 3 | Draw a shape with an area of 6 square units. | Draw a shape with an area of 6 square units. How many do you draw? Type the number. | 6 |
 | rung-measurement-g4 | rung-pre 1 | Show the data on the line plot. | Show the data on the line plot. How many do you show? Type the number. | 1 |
 | rung-measurement-g4 | rung-pre 4 | Write the length of the pencil. | Write the length of the pencil. (a) ___ cm = (b) ___ mm Type the answers in order, with a ; between them. | 6; 60 |
 | rung-measurement-g4 | rung-pre 5 | Complete the table. | Complete the table. How many do you complete? Type the number. | 24 |
@@ -906,24 +824,42 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-k | rung-pre 3 | How many muffins? | How many muffins? There are (a) ___ trays of 10. There are (b) ___ muffins. Type the answers in order, with a ; between them. | 3; 30 |
 | rung-multiplication-division-operations-k | rung-post 1 | How many apples? | How many apples? There are (a) ___ groups of 10. There are (b) ___ altogether. Type the answers in order, with a ; between them. | 2; 20 |
 | rung-multiplication-division-operations-k | rung-post 2 | How many counters? | How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them. | 2; 20 |
-| rung-multiplication-division-operations-pk | rung-pre 3 | Show 3 raisins on each biscuit. Count the biscuits. | Show 3 raisins on each biscuit. Count the biscuits. How many do you show? Type the number. | 3 |
-| rung-multiplication-division-operations-pk | rung-pre 4 | Draw the 4 counters on the 2 plates. | Draw the 4 counters on the 2 plates. How many do you draw? Type the number. | 2 |
 | rung-multiplication-division-operations-pk | rung-post 1 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
-| rung-statistics-data-g2 | rung-pre 4 | Draw the bar for Pear. 5 children chose pear. | Draw the bar for Pear. 5 children chose pear. How many do you draw? Type the number. | 5 |
 | rung-statistics-data-g2 | rung-post 3 | Find how many more points Sam got than Teddy. | Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 70; 40; 30 |
 | rung-statistics-data-g4 | rung-pre 3 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
 | rung-statistics-data-g4 | rung-pre 8 | Find a and b. | Find a and b. a = (a) ___ b = (b) ___ Type the answers in order, with a ; between them. | 13; 20 |
 | rung-statistics-data-g5 | rung-pre 4 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 22; 8; 14 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (497)
+## Paper only: the teacher marks the paper copy and enters right / wrong (630)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
+| g1-addition-and-subtraction | standard-pre 1 | Complete the facts. | 11 |
+| g1-addition-and-subtraction | standard-post 1 | Complete the facts. | 10 |
+| g1-addition-and-subtraction | priority-pre 1 | Complete the facts. | 11 |
+| g1-addition-and-subtraction | priority-post 1 | Complete the facts. | 10 |
+| g1-addition-and-subtraction | essential-pre 2 | Complete the facts. | 11 |
+| g1-addition-and-subtraction | essential-post 2 | Complete the facts. | 10 |
+| g1-fractions | standard-pre 5 | Share 16 into 4 equal groups. Find a quarter of 16. | 4 |
 | g1-fractions | standard-post 7 | Circle the unit fractions. | 1/2 and 1/4 |
+| g1-fractions | priority-pre 5 | Share 16 into 4 equal groups. Find a quarter of 16. | 4 |
 | g1-fractions | priority-post 7 | Circle the unit fractions. | 1/2 and 1/4 |
+| g1-fractions | essential-pre 6 | Share 16 into 4 equal groups. Find a quarter of 16. | 4 |
+| g1-length-and-height | standard-pre 5 | Order the heights. Start with the shortest. | 2 cm, 5 cm, 8 cm |
 | g1-length-and-height | standard-post 3 | Circle the word. | shorter |
+| g1-length-and-height | standard-post 5 | Order the heights. Start with the shortest. | 6 cm, 7 cm, 8 cm |
+| g1-length-and-height | priority-pre 5 | Order the heights. Start with the shortest. | 2 cm, 5 cm, 8 cm |
 | g1-length-and-height | priority-post 3 | Circle the word. | shorter |
+| g1-length-and-height | priority-post 5 | Order the heights. Start with the shortest. | 6 cm, 7 cm, 8 cm |
+| g1-length-and-height | essential-pre 5 | Order the heights. Start with the shortest. | 2 cm, 5 cm, 8 cm |
 | g1-length-and-height | essential-post 3 | Circle the word. | shorter |
+| g1-length-and-height | essential-post 5 | Order the heights. Start with the shortest. | 6 cm, 7 cm, 8 cm |
+| g1-place-value | standard-pre 7 | Write <, > or =. | 83 > 29 |
+| g1-place-value | standard-post 7 | Write <, > or =. | 73 > 49 |
+| g1-place-value | priority-pre 6 | Write <, > or =. | 83 > 29 |
+| g1-place-value | priority-post 6 | Write <, > or =. | 73 > 49 |
+| g1-place-value | essential-pre 6 | Write <, > or =. | 83 > 29 |
+| g1-place-value | essential-post 6 | Write <, > or =. | 73 > 49 |
 | g1-position-and-direction | standard-pre 2 | Circle 2 words. | book and can |
 | g1-position-and-direction | standard-post 6 | Draw the next shape. | an arrow pointing up |
 | g1-position-and-direction | priority-pre 3 | Circle 2 words. | book and can |
@@ -934,7 +870,10 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g1-position-and-direction | essential-post 4 | Circle the animal between the cat and the frog. | the bird |
 | g1-shape | standard-pre 3 | Draw a shape with 5 straight sides. Name it. | pentagon |
 | g1-shape | essential-post 5 | Sort: triangles and pentagons. | triangles: A, D, F |
+| g1-shape | essential-post 6 | Sort: 4 sides or not 4 sides. | 4 sides: A, C, E |
+| g1-statistics | standard-pre 3 | Shade 3 blocks for red. | 3 blocks shaded |
 | g1-statistics | standard-pre 4 | Complete the pictogram. Use the numbers. | blue 6, red 5 circles |
+| g1-statistics | standard-post 3 | Shade 5 blocks for red. | 5 blocks shaded |
 | g1-statistics | standard-post 4 | Complete the pictogram. Use the numbers. | blue 3, red 2 circles |
 | g1-statistics | priority-pre 2 | Draw tally marks for 14. | 2 gates and 4 marks |
 | g1-statistics | priority-pre 5 | Complete the pictogram. Use the numbers. | blue 6, red 5 circles |
@@ -945,9 +884,22 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g1-time | standard-pre 2 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
 | g1-time | priority-pre 2 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
 | g1-time | essential-pre 2 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
+| g2-addition-and-subtraction | standard-pre 3 | Use the bar model. Write 2 subtraction facts. | 20 |
+| g2-addition-and-subtraction | standard-post 3 | Use the bar model. Write 2 subtraction facts. | 20 |
 | g2-addition-and-subtraction | standard-post 7 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
+| g2-addition-and-subtraction | priority-pre 3 | Use the bar model. Write 2 subtraction facts. | 20 |
+| g2-addition-and-subtraction | priority-post 3 | Use the bar model. Write 2 subtraction facts. | 20 |
 | g2-addition-and-subtraction | priority-post 7 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
 | g2-addition-and-subtraction | essential-post 7 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
+| g2-fractions-a | standard-pre 3 | All 3 parts are shaded. Complete. | 3 thirds = 1 whole |
+| g2-fractions-a | standard-post 4 | Shade more parts to make 1 whole. | Shade 2 more |
+| g2-fractions-a | priority-pre 3 | All 3 parts are shaded. Complete. | 3 thirds = 1 whole |
+| g2-fractions-a | priority-post 4 | Shade more parts to make 1 whole. | Shade 2 more |
+| g2-fractions-a | essential-pre 3 | All 3 parts are shaded. Complete. | 3 thirds = 1 whole |
+| g2-fractions-a | essential-post 4 | Shade more parts to make 1 whole. | Shade 2 more |
+| g2-length-and-perimeter | standard-post 4 | Order the lengths. Start with the longest. | 8 cm, 7 cm, 60 mm |
+| g2-length-and-perimeter | priority-post 4 | Order the lengths. Start with the longest. | 8 cm, 7 cm, 60 mm |
+| g2-length-and-perimeter | essential-post 4 | Order the lengths. Start with the longest. | 8 cm, 7 cm, 60 mm |
 | g2-money | standard-post 2 | Circle the coins that make 60 dirhams. | 50 dh and 10 dh |
 | g2-money | priority-post 2 | Circle the coins that make 60 dirhams. | 50 dh and 10 dh |
 | g2-money | essential-post 2 | Circle the coins that make 60 dirhams. | 50 dh and 10 dh |
@@ -957,13 +909,22 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g2-shape | standard-pre 7 | Draw a rectangle that is not a square. | Any rectangle with 2 long and 2 short sides |
 | g2-shape | priority-pre 5 | Draw a rectangle that is not a square. | Any rectangle with 2 long and 2 short sides |
 | g2-shape | essential-pre 5 | Draw a rectangle that is not a square. | Any rectangle with 2 long and 2 short sides |
+| g2-statistics | standard-post 4 | Draw the bar for Fish. 4 children chose fish. | a bar up to 4 |
 | g2-statistics | priority-pre 4 | Complete the pictogram. 1 circle = 2 pets. | cats 2, dogs 5, fish 3 and a half circles |
+| g2-statistics | priority-pre 8 | Draw the bar for Fish. 4 children chose fish. | a bar up to 4 |
+| g2-statistics | priority-post 7 | Draw the bar for Blue. 2 children chose blue. | a bar up to 2 |
+| g2-statistics | essential-pre 6 | Draw the bar for Fish. 4 children chose fish. | a bar up to 4 |
+| g2-statistics | essential-post 5 | Draw the bar for Blue. 2 children chose blue. | a bar up to 2 |
 | g3-area | standard-pre 2 | Circle the shape with the greater area. | A |
+| g3-area | standard-pre 5 | Draw a shape with an area of 5 square units. | Any 5 whole squares joined side to side |
+| g3-area | standard-pre 6 | Draw a shape with an area of 6 square units. | Any 6 whole squares joined side to side |
 | g3-area | standard-pre 8 | Circle the shape with the greater area. | B |
 | g3-area | standard-post 6 | Draw 2 different rectangles. Each has an area of 12 square units. | Two of: 2 rows of 6, 3 rows of 4, 1 row of 12 |
 | g3-area | standard-post 7 | Circle the shape with the greater area. | B |
 | g3-area | standard-post 8 | Circle the shape with the smaller area. | B |
 | g3-area | priority-pre 2 | Circle the shape with the greater area. | A |
+| g3-area | priority-pre 5 | Draw a shape with an area of 5 square units. | Any 5 whole squares joined side to side |
+| g3-area | priority-pre 6 | Draw a shape with an area of 6 square units. | Any 6 whole squares joined side to side |
 | g3-area | priority-pre 8 | Circle the shape with the greater area. | B |
 | g3-area | priority-post 6 | Draw 2 different rectangles. Each has an area of 12 square units. | Two of: 2 rows of 6, 3 rows of 4, 1 row of 12 |
 | g3-area | priority-post 7 | Circle the shape with the greater area. | B |
@@ -993,9 +954,23 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g3-fractions | essential-post 5 | Complete the equivalent fractions. | 1 4/6 = 1 2/3 and 1 2/6 = 1 1/3 |
 | g3-fractions | essential-post 7 | Shade the bottom bar to show the same amount. | 3/6 |
 | g3-fractions | essential-post 8 | Shade the bottom bar to show the same amount. | 4/8 |
+| g3-multiplication-and-division-a | standard-pre 6 | Write the fact family. | 35; 5; 5; 5 |
+| g3-multiplication-and-division-a | standard-post 6 | Write the fact family. | 42; 42; 6; 7 |
+| g3-multiplication-and-division-a | priority-pre 6 | Write the fact family. | 35; 5; 5; 5 |
+| g3-multiplication-and-division-a | priority-post 6 | Write the fact family. | 42; 42; 6; 7 |
+| g3-multiplication-and-division-a | essential-pre 6 | Write the fact family. | 35; 5; 5; 5 |
+| g3-multiplication-and-division-a | essential-post 6 | Write the fact family. | 42; 42; 6; 7 |
+| g3-multiplication-and-division-b | standard-pre 2 | Complete. | 40 |
+| g3-multiplication-and-division-b | standard-pre 3 | Complete. | 55 |
 | g3-multiplication-and-division-b | standard-pre 5 | Complete the factor rainbow for 20. | 1, 2, 4, 5, 10, 20 |
+| g3-multiplication-and-division-b | standard-post 2 | Complete. | 50 |
+| g3-multiplication-and-division-b | standard-post 3 | Complete. | 95 |
+| g3-multiplication-and-division-b | priority-pre 2 | Complete. | 55 |
 | g3-multiplication-and-division-b | priority-pre 5 | Complete the factor rainbow for 20. | 1, 2, 4, 5, 10, 20 |
+| g3-multiplication-and-division-b | priority-post 2 | Complete. | 95 |
+| g3-multiplication-and-division-b | essential-pre 1 | Complete. | 55 |
 | g3-multiplication-and-division-b | essential-pre 7 | Complete the factor rainbow for 20. | 1, 2, 4, 5, 10, 20 |
+| g3-multiplication-and-division-b | essential-post 1 | Complete. | 95 |
 | g3-place-value | standard-post 2 | Complete the part-whole model. | 491 = 400 + 90 + 1 |
 | g3-place-value | priority-post 2 | Complete the part-whole model. | 491 = 400 + 90 + 1 |
 | g3-place-value | essential-post 2 | Complete the part-whole model. | 491 = 400 + 90 + 1 |
@@ -1015,56 +990,99 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-fractions-a | priority-pre 1 | Complete the equivalent fractions. | 3/4 = 6/8 and 4/9 = 20/45 |
 | g4-fractions-a | essential-pre 1 | Complete the equivalent fractions. | 3/4 = 6/8 and 4/9 = 20/45 |
 | g4-multiplication-and-division-a | standard-pre 3 | Show the 2 steps for 13 × 300. | 1,300, then 3,900 |
+| g4-multiplication-and-division-a | standard-pre 6 | 12 = 3 × 4. Finish the sentence. | 12 is 3 times as many as 4 |
 | g4-multiplication-and-division-a | standard-post 2 | Fill the factor bug for 26. | 1 × 26, 2 × 13 |
 | g4-multiplication-and-division-a | standard-post 3 | Show the 2 steps for 4,200 ÷ 70. | 420, then 60 |
+| g4-multiplication-and-division-a | standard-post 6 | 42 = 6 × 7. Finish the sentence. | 42 is 6 times as many as 7 |
 | g4-multiplication-and-division-a | priority-pre 3 | Show the 2 steps for 13 × 300. | 1,300, then 3,900 |
+| g4-multiplication-and-division-a | priority-pre 6 | 12 = 3 × 4. Finish the sentence. | 12 is 3 times as many as 4 |
 | g4-multiplication-and-division-a | priority-post 2 | Fill the factor bug for 26. | 1 × 26, 2 × 13 |
 | g4-multiplication-and-division-a | priority-post 3 | Show the 2 steps for 4,200 ÷ 70. | 420, then 60 |
+| g4-multiplication-and-division-a | priority-post 6 | 42 = 6 × 7. Finish the sentence. | 42 is 6 times as many as 7 |
+| g4-multiplication-and-division-a | essential-pre 6 | 12 = 3 × 4. Finish the sentence. | 12 is 3 times as many as 4 |
+| g4-multiplication-and-division-a | essential-post 6 | 42 = 6 × 7. Finish the sentence. | 42 is 6 times as many as 7 |
 | g4-position-and-direction | standard-post 2 | Shade squares to make the shape symmetrical. | The mirror image below the line: each square has a partner the same number of rows below the line |
 | g4-position-and-direction | priority-post 2 | Shade squares to make the shape symmetrical. | The mirror image below the line: each square has a partner the same number of rows below the line |
 | g4-position-and-direction | essential-post 2 | Shade squares to make the shape symmetrical. | The mirror image below the line: each square has a partner the same number of rows below the line |
 | g4-shape | standard-pre 4 | Circle the name of each angle. | 45° acute, 110° obtuse, 200° reflex |
+| g4-shape | standard-pre 5 | Draw a 30° angle. The vertex is the red dot. | An acute angle of 30° |
 | g4-shape | standard-pre 7 | Circle regular or irregular for this hexagon. | regular |
 | g4-shape | standard-post 1 | Draw a line segment from R to S. | A straight segment from R to S, no arrows |
 | g4-shape | standard-post 4 | Circle the name of each angle. | 45° acute, 130° obtuse, 200° reflex |
+| g4-shape | standard-post 5 | Draw a 40° angle. The vertex is the red dot. | An acute angle of 40° |
 | g4-shape | priority-pre 4 | Circle the name of each angle. | 45° acute, 110° obtuse, 200° reflex |
+| g4-shape | priority-pre 5 | Draw a 30° angle. The vertex is the red dot. | An acute angle of 30° |
 | g4-shape | priority-pre 6 | Circle regular or irregular for this hexagon. | regular |
 | g4-shape | priority-post 1 | Draw a line segment from R to S. | A straight segment from R to S, no arrows |
 | g4-shape | priority-post 4 | Circle the name of each angle. | 45° acute, 130° obtuse, 200° reflex |
+| g4-shape | priority-post 5 | Draw a 40° angle. The vertex is the red dot. | An acute angle of 40° |
 | g4-shape | essential-pre 4 | Circle the name of each angle. | 45° acute, 110° obtuse, 200° reflex |
+| g4-shape | essential-pre 5 | Draw a 30° angle. The vertex is the red dot. | An acute angle of 30° |
 | g4-shape | essential-pre 6 | Circle regular or irregular for this hexagon. | regular |
 | g4-shape | essential-post 1 | Draw a line segment from R to S. | A straight segment from R to S, no arrows |
 | g4-shape | essential-post 4 | Circle the name of each angle. | 45° acute, 130° obtuse, 200° reflex |
+| g4-shape | essential-post 5 | Draw a 40° angle. The vertex is the red dot. | An acute angle of 40° |
 | g5-decimals | standard-pre 1 | Circle True or False. | False |
 | g5-decimals | standard-post 1 | Circle True or False. | False |
 | g5-decimals | priority-pre 1 | Circle True or False. | False |
 | g5-decimals | priority-post 1 | Circle True or False. | False |
 | g5-decimals | essential-pre 1 | Circle True or False. | False |
 | g5-decimals | essential-post 1 | Circle True or False. | False |
+| g5-position-and-direction | standard-pre 2 | Write the coordinates of a point 4 across and 7 up. | (4, 7) |
+| g5-position-and-direction | standard-post 2 | Write the coordinates of a point 4 across and 6 up. | (4, 6) |
+| g5-position-and-direction | priority-pre 2 | Write the coordinates of a point 4 across and 7 up. | (4, 7) |
+| g5-position-and-direction | priority-post 2 | Write the coordinates of a point 4 across and 6 up. | (4, 6) |
+| g5-position-and-direction | essential-pre 2 | Write the coordinates of a point 4 across and 7 up. | (4, 7) |
+| g5-position-and-direction | essential-post 2 | Write the coordinates of a point 4 across and 6 up. | (4, 6) |
 | g5-shape | standard-pre 5 | Draw a line 6 cm long. Draw an angle of 60° at one end. | A 6 cm line with a 60° angle at one end |
 | g5-shape | standard-post 5 | Draw a line 8 cm long. Draw an angle of 80° at one end. | A 8 cm line with a 80° angle at one end |
+| k-addition-and-subtraction-within-10 | standard-pre 6 | Finish the subtract facts. | 7 − 4 = 3, 7 − 3 = 4 |
+| k-addition-and-subtraction-within-10 | standard-post 6 | Finish the subtract facts. | 8 − 5 = 3, 8 − 3 = 5 |
+| k-addition-and-subtraction-within-10 | priority-pre 6 | Finish the subtract facts. | 7 − 4 = 3, 7 − 3 = 4 |
+| k-addition-and-subtraction-within-10 | priority-post 6 | Finish the subtract facts. | 8 − 5 = 3, 8 − 3 = 5 |
+| k-addition-and-subtraction-within-20 | standard-pre 2 | First 3 birds. Then 5 more come. Circle the number you count on from. How many now? | 5 |
+| k-addition-and-subtraction-within-20 | standard-pre 4 | Count the jumps from 8 to 4. Complete. | 4 |
+| k-addition-and-subtraction-within-20 | standard-post 2 | First 3 birds. Then 4 more come. Circle the number you count on from. How many now? | 4 |
+| k-addition-and-subtraction-within-20 | priority-pre 2 | First 3 birds. Then 5 more come. Circle the number you count on from. How many now? | 5 |
+| k-addition-and-subtraction-within-20 | priority-pre 4 | Count the jumps from 8 to 4. Complete. | 4 |
+| k-addition-and-subtraction-within-20 | priority-post 2 | First 3 birds. Then 4 more come. Circle the number you count on from. How many now? | 4 |
+| k-addition-and-subtraction-within-20 | essential-pre 2 | First 3 birds. Then 5 more come. Circle the number you count on from. How many now? | 5 |
+| k-addition-and-subtraction-within-20 | essential-pre 4 | Count the jumps from 8 to 4. Complete. | 4 |
+| k-addition-and-subtraction-within-20 | essential-post 2 | First 3 birds. Then 4 more come. Circle the number you count on from. How many now? | 4 |
 | k-length-and-height | standard-pre 3 | Circle all the words for the butterfly. | light, small, short |
 | k-length-and-height | priority-pre 3 | Circle all the words for the butterfly. | light, small, short |
 | k-length-and-height | essential-pre 3 | Circle all the words for the butterfly. | light, small, short |
+| k-mass-and-volume | standard-pre 3 | How much heavier is the book? | 2 |
 | k-mass-and-volume | standard-pre 5 | Draw the water. Make the glass half full. | water halfway up |
 | k-mass-and-volume | standard-post 1 | Circle all the words for the melon. | heavy, large |
+| k-mass-and-volume | standard-post 3 | How much heavier is the book? | 3 |
+| k-mass-and-volume | priority-pre 3 | How much heavier is the book? | 2 |
 | k-mass-and-volume | priority-post 1 | Circle all the words for the melon. | heavy, large |
+| k-mass-and-volume | priority-post 3 | How much heavier is the book? | 3 |
 | k-mass-and-volume | essential-pre 2 | Circle all the words for the melon. | heavy, large |
+| k-mass-and-volume | essential-pre 3 | How much heavier is the book? | 2 |
+| k-mass-and-volume | essential-post 3 | How much heavier is the book? | 3 |
 | k-multiplication-and-division | standard-pre 1 | Fill the track. Count back in 10s. | 30, 20 |
 | k-multiplication-and-division | priority-pre 1 | Fill the track. Count back in 10s. | 30, 20 |
 | k-multiplication-and-division | priority-post 2 | Complete the number track. | 30, 40, 50 |
 | k-multiplication-and-division | essential-pre 1 | Fill the track. Count back in 10s. | 30, 20 |
 | k-multiplication-and-division | essential-post 2 | Complete the number track. | 30, 40, 50 |
+| k-place-value-within-10 | standard-pre 1 | Circle 6 apples. | 6 apples circled; 6 |
 | k-place-value-within-10 | standard-pre 6 | Circle the box with fewer balls. | A |
 | k-place-value-within-10 | standard-pre 7 | Circle the words. | 1 is less than 3 |
+| k-place-value-within-10 | standard-post 1 | Circle 3 apples. | 3 apples circled; 3 |
 | k-place-value-within-10 | standard-post 6 | Circle the box with fewer balls. | A |
 | k-place-value-within-10 | standard-post 7 | Circle the words. | 1 is less than 2 |
+| k-place-value-within-10 | priority-pre 1 | Circle 6 apples. | 6 apples circled; 6 |
 | k-place-value-within-10 | priority-pre 6 | Circle the box with fewer balls. | A |
 | k-place-value-within-10 | priority-pre 7 | Circle the words. | 1 is less than 3 |
+| k-place-value-within-10 | priority-post 1 | Circle 3 apples. | 3 apples circled; 3 |
 | k-place-value-within-10 | priority-post 6 | Circle the box with fewer balls. | A |
 | k-place-value-within-10 | priority-post 7 | Circle the words. | 1 is less than 2 |
+| k-place-value-within-10 | essential-pre 1 | Circle 6 apples. | 6 apples circled; 6 |
 | k-place-value-within-10 | essential-pre 6 | Draw 1 worm for each bird. | 3 worms, 1 under each bird |
 | k-place-value-within-10 | essential-pre 7 | Circle the words. | 1 is less than 3 |
+| k-place-value-within-10 | essential-post 1 | Circle 3 apples. | 3 apples circled; 3 |
 | k-place-value-within-10 | essential-post 6 | Draw 1 worm for each bird. | 2 worms, 1 under each bird |
 | k-place-value-within-10 | essential-post 7 | Circle the words. | 1 is less than 2 |
 | k-place-value-within-100 | standard-pre 3 | Complete the number track. | 71, 72, 73, 75 |
@@ -1151,6 +1169,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-compare-size-mass-capacity-patterns | standard-post 3 | Circle the one that holds more. | the bucket |
 | pk-compare-size-mass-capacity-patterns | standard-post 4 | Circle the spotty T-shirt. | the spotty T-shirt |
 | pk-compare-size-mass-capacity-patterns | standard-post 5 | Color the next cube. | red |
+| pk-compare-size-mass-capacity-patterns | standard-post 6 | Color a pattern. Use 2 colors. | any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue |
 | pk-compare-size-mass-capacity-patterns | priority-pre 2 | Circle the big ball. | the big ball |
 | pk-compare-size-mass-capacity-patterns | priority-pre 4 | Circle the heavier one. | the melon |
 | pk-compare-size-mass-capacity-patterns | priority-pre 5 | Show a pattern. Say: “This is a ___ pattern.” | any shirt named: stripy, spotty or flower pattern |
@@ -1280,18 +1299,24 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-numbers-1-2-3 | essential-post 6 | Draw 3 sheep in the 2 fields. | any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3 |
 | pk-numbers-4-5 | standard-pre 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 4 to 4 fingers |
 | pk-numbers-4-5 | standard-post 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 2 to 2 fingers |
+| pk-numbers-4-5 | standard-post 4 | Draw 5 candles on the cake. | 5 candles drawn on the cake |
 | pk-numbers-4-5 | priority-pre 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 4 to 4 fingers |
 | pk-numbers-4-5 | priority-post 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 2 to 2 fingers |
+| pk-numbers-4-5 | priority-post 4 | Draw 5 candles on the cake. | 5 candles drawn on the cake |
 | pk-numbers-4-5 | essential-pre 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 4 to 4 fingers |
 | pk-numbers-4-5 | essential-post 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 2 to 2 fingers |
+| pk-numbers-4-5 | essential-post 4 | Draw 5 candles on the cake. | 5 candles drawn on the cake |
 | pk-numbers-6-7-8-doubles | standard-post 3 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
 | pk-numbers-6-7-8-doubles | priority-post 3 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
 | pk-numbers-6-7-8-doubles | essential-post 4 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
 | pk-numbers-9-10-bonds-to-10 | standard-pre 2 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | standard-pre 3 | Draw 9 counters on the ten frame. | 9 counters drawn, one box empty |
 | pk-numbers-9-10-bonds-to-10 | standard-post 2 | Circle the group with more. | the balls |
 | pk-numbers-9-10-bonds-to-10 | priority-pre 2 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | priority-pre 3 | Draw 9 counters on the ten frame. | 9 counters drawn, one box empty |
 | pk-numbers-9-10-bonds-to-10 | priority-post 2 | Circle the group with more. | the balls |
 | pk-numbers-9-10-bonds-to-10 | essential-pre 3 | Circle the group with more. | the balls |
+| pk-numbers-9-10-bonds-to-10 | essential-pre 4 | Draw 9 counters on the ten frame. | 9 counters drawn, one box empty |
 | pk-numbers-9-10-bonds-to-10 | essential-post 3 | Circle the group with more. | the balls |
 | pk-numbers-9-10-bonds-to-10 | essential-post 5 | Circle 2 plates that make 5. | 3 and 2 |
 | pk-numbers-beyond-10-to-20-beyond | standard-pre 1 | Build 13. Say: “13 has 10 and ___.” | 10 and 3: “13 has 10 and 3.” |
@@ -1321,6 +1346,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-patterns-position-maps | essential-post 2 | Color the repeat. Then color it again. | green, red, blue; green, red, blue |
 | pk-patterns-position-maps | essential-post 3 | Draw a ball in front of the school. | a ball drawn at the front of the school |
 | pk-shapes-with-4-sides-day-night | standard-pre 2 | Circle the things that are circles. | the wheel and the button |
+| pk-shapes-with-4-sides-day-night | standard-pre 3 | Circle the shapes with 4 sides. | the square and the rectangle; the child counts 4 sides on the rectangle |
 | pk-shapes-with-4-sides-day-night | standard-pre 4 | Circle the square. | the square |
 | pk-shapes-with-4-sides-day-night | standard-post 2 | Match each one to its shape. | orange to the circle, tent to the triangle |
 | pk-shapes-with-4-sides-day-night | standard-post 3 | Color the shapes with 4 sides. | the rectangle and the square |
@@ -1328,6 +1354,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-shapes-with-4-sides-day-night | standard-post 5 | Circle the shape they make. | the square |
 | pk-shapes-with-4-sides-day-night | standard-post 6 | Circle what we do at night. | the pajamas |
 | pk-shapes-with-4-sides-day-night | priority-pre 2 | Circle the things that are circles. | the wheel and the button |
+| pk-shapes-with-4-sides-day-night | priority-pre 3 | Circle the shapes with 4 sides. | the square and the rectangle; the child counts 4 sides on the rectangle |
 | pk-shapes-with-4-sides-day-night | priority-pre 4 | Circle the square. | the square |
 | pk-shapes-with-4-sides-day-night | priority-pre 6 | Circle what we do at night. | the pajamas |
 | pk-shapes-with-4-sides-day-night | priority-post 2 | Match each one to its shape. | orange to the circle, tent to the triangle |
@@ -1335,6 +1362,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-shapes-with-4-sides-day-night | priority-post 4 | Circle the rectangle. | the tall rectangle |
 | pk-shapes-with-4-sides-day-night | priority-post 5 | Circle what we do in the day. | the breakfast bowl |
 | pk-shapes-with-4-sides-day-night | priority-post 6 | Match each picture to day or night. | the bed to night |
+| pk-shapes-with-4-sides-day-night | essential-pre 1 | Circle the shapes with 4 sides. | the square and the rectangle; the child counts 4 sides on the rectangle |
 | pk-shapes-with-4-sides-day-night | essential-pre 2 | Circle the square. | the square |
 | pk-shapes-with-4-sides-day-night | essential-pre 4 | Circle what we do at night. | the pajamas |
 | pk-shapes-with-4-sides-day-night | essential-post 1 | Color the shapes with 4 sides. | the rectangle and the square |
@@ -1342,6 +1370,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-shapes-with-4-sides-day-night | essential-post 3 | Circle what we do in the day. | the breakfast bowl |
 | pk-shapes-with-4-sides-day-night | essential-post 4 | Match each picture to day or night. | the bed to night |
 | pk-sharing-grouping-doubles | standard-pre 4 | Draw 2 raisins on each biscuit. | 2 raisins on each of the 3 biscuits |
+| pk-sharing-grouping-doubles | standard-pre 5 | Draw the 4 counters on the 2 plates. | 2 counters on each plate |
 | pk-sharing-grouping-doubles | standard-pre 6 | Show double 4. Count it. | 4 and 4 make 8: “Double 4 is 8.” |
 | pk-sharing-grouping-doubles | standard-post 4 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |
 | pk-sharing-grouping-doubles | standard-post 6 | Draw the same spots on the other wing. | 2 spots drawn; double 2 is 4 |
@@ -1353,6 +1382,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-addition-subtraction-g1 | rung-pre 8 | Complete the table. | 14, 34 |
 | rung-addition-subtraction-g1 | rung-post 8 | Complete the table. | 38, 48, 58 |
 | rung-addition-subtraction-g2 | rung-post 7 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
+| rung-addition-subtraction-k | rung-pre 2 | The whole is 7. The parts are 2 and 5. Finish the subtract facts. | 7 − 2 = 5, 7 − 5 = 2 |
+| rung-counting-place-value-g2 | rung-pre 8 | Is 934 closer to 900 or 1,000? | 900 |
 | rung-counting-place-value-g2 | rung-post 4 | Complete the part-whole model. | 50 and 7 |
 | rung-counting-place-value-g3 | rung-post 1 | Complete the part-whole model. | 491 = 400 + 90 + 1 |
 | rung-counting-place-value-k | rung-pre 2 | Circle the box with fewer balls. | A |
@@ -1367,7 +1398,10 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-counting-place-value-pk | rung-post 1 | Circle the bowl with zero fish. | the empty bowl |
 | rung-counting-place-value-pk | rung-post 3 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
 | rung-counting-place-value-pk | rung-post 5 | Circle the group with more. | the balls |
+| rung-fractions-decimals-percentages-g1 | rung-pre 5 | Share 16 into 4 equal groups. Find a quarter of 16. | 4 |
 | rung-fractions-decimals-percentages-g1 | rung-post 7 | Circle the unit fractions. | 1/2 and 1/4 |
+| rung-fractions-decimals-percentages-g2 | rung-pre 3 | All 3 parts are shaded. Complete. | 3 thirds = 1 whole |
+| rung-fractions-decimals-percentages-g2 | rung-post 4 | Shade more parts to make 1 whole. | Shade 2 more |
 | rung-fractions-decimals-percentages-g3 | rung-pre 3 | Complete the equivalent fractions. | 1/3 = 2/6 and 2/3 = 4/6 |
 | rung-fractions-decimals-percentages-g3 | rung-post 2 | Circle the improper fractions. | 5/5 and 7/4 |
 | rung-fractions-decimals-percentages-g3 | rung-post 3 | Complete the equivalent fractions. | 4/5 = 8/10 and 2/5 = 4/10 |
@@ -1380,9 +1414,13 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-geometry-g3 | rung-pre 6 | Circle the name of the shape. | square |
 | rung-geometry-g3 | rung-post 5 | Circle the name of the shape. | parallelogram |
 | rung-geometry-g4 | rung-pre 3 | Circle all the shapes with an obtuse angle. | B, D, F and H |
+| rung-geometry-g4 | rung-pre 5 | Draw a 80° angle. The vertex is the red dot. | An acute angle of 80° |
 | rung-geometry-g4 | rung-pre 6 | Circle regular or irregular for this hexagon. | regular |
 | rung-geometry-g4 | rung-post 1 | Draw a line segment from R to S. | A straight segment from R to S, no arrows |
 | rung-geometry-g4 | rung-post 3 | Circle all the acute angles. | A and C |
+| rung-geometry-g4 | rung-post 5 | Draw a 50° angle. The vertex is the red dot. | An acute angle of 50° |
+| rung-geometry-g5 | rung-pre 2 | Write the coordinates of a point 5 across and 7 up. | (5, 7) |
+| rung-geometry-g5 | rung-post 2 | Write the coordinates of a point 5 across and 6 up. | (5, 6) |
 | rung-geometry-k | rung-pre 6 | Sort the shapes. Write the letters. | triangles: A, D |
 | rung-geometry-k | rung-pre 7 | Draw the next 2 shapes. | circle, circle |
 | rung-geometry-k | rung-post 1 | Complete the sentence. Circle the turn. | quarter turn |
@@ -1396,7 +1434,12 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-geometry-pk | rung-post 3 | Circle the best shape for a ball game. | the sphere |
 | rung-geometry-pk | rung-post 4 | Color the next bead. | blue |
 | rung-geometry-pk | rung-post 5 | Circle the shape that fits the space. | the triangle |
+| rung-measurement-g1 | rung-pre 3 | Order the heights. Start with the shortest. | 2 cm, 4 cm, 7 cm |
 | rung-measurement-g1 | rung-pre 4 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
+| rung-measurement-g1 | rung-post 3 | Order the heights. Start with the shortest. | 3 cm, 7 cm, 8 cm |
+| rung-measurement-g2 | rung-post 4 | Order the lengths. Start with the longest. | 8 cm, 7 cm, 60 mm |
+| rung-measurement-g3 | rung-pre 3 | Draw a shape with an area of 5 square units. | Any 5 whole squares joined side to side |
+| rung-measurement-g3 | rung-post 3 | Draw a shape with an area of 6 square units. | Any 6 whole squares joined side to side |
 | rung-measurement-g4 | rung-post 3 | Complete the table. | 2 gallons = 8 quarts; 3 gallons = 12 quarts |
 | rung-measurement-k | rung-pre 2 | Circle all the words for the butterfly. | light, small, short |
 | rung-measurement-k | rung-pre 6 | Draw the water. Make the glass half full. | water halfway up |
@@ -1408,11 +1451,16 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-measurement-pk | rung-post 3 | Color the next cube. | red |
 | rung-measurement-pk | rung-post 5 | Circle the long one. | the snake |
 | rung-measurement-pk | rung-post 6 | Circle the shorter tower. | the blue tower |
+| rung-multiplication-division-operations-g4 | rung-pre 6 | 30 = 5 × 6. Finish the sentence. | 30 is 5 times as many as 6 |
 | rung-multiplication-division-operations-g4 | rung-post 4 | Fill the factor bug for 26. | 1 × 26, 2 × 13 |
+| rung-multiplication-division-operations-g4 | rung-post 6 | 21 = 3 × 7. Finish the sentence. | 21 is 3 times as many as 7 |
 | rung-multiplication-division-operations-k | rung-pre 1 | Fill the track. Count back in 10s. | 30, 20 |
 | rung-multiplication-division-operations-k | rung-post 3 | Complete the number track. | 30, 40, 50 |
+| rung-multiplication-division-operations-pk | rung-pre 3 | Show 3 raisins on each biscuit. Count the biscuits. | 3 biscuits |
+| rung-multiplication-division-operations-pk | rung-pre 4 | Draw the 4 counters on the 2 plates. | 2 counters on each plate |
 | rung-multiplication-division-operations-pk | rung-post 3 | Draw 2 raisins on each biscuit. | 2 raisins on each of the 3 biscuits |
 | rung-statistics-data-g1 | rung-pre 1 | Draw tally marks for 14. | 2 gates and 4 marks |
 | rung-statistics-data-g1 | rung-pre 5 | Complete the pictogram. Use the numbers. | blue 4, red 2 circles |
 | rung-statistics-data-g1 | rung-post 2 | Draw tally marks for 7. | 1 gate and 2 marks |
 | rung-statistics-data-g1 | rung-post 5 | Complete the pictogram. Use the numbers. | blue 7, red 5 circles |
+| rung-statistics-data-g2 | rung-pre 4 | Draw the bar for Pear. 5 children chose pear. | a bar up to 5 |

@@ -228,14 +228,13 @@
         "3.OA.B.6"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 40 ÷ 1 = (a) ___ 8 ÷ 8 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "40; 1",
+       "answer": "1",
        "accept": [
-        "40; 1",
-        "40, 1"
+        "1"
        ],
        "paper_answer": "40",
        "answer_full": "40 · 1",
@@ -266,13 +265,13 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 55 × 1 = ___",
-       "form": "as on paper",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "55",
+       "answer": "1",
        "accept": [
-        "55"
+        "1"
        ],
        "paper_answer": "55",
        "answer_full": "55",
@@ -526,14 +525,13 @@
         "3.OA.B.6"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 50 ÷ 1 = (a) ___ 7 ÷ 7 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "50; 1",
+       "answer": "1",
        "accept": [
-        "50; 1",
-        "50, 1"
+        "1"
        ],
        "paper_answer": "50",
        "answer_full": "50 · 1",
@@ -564,13 +562,13 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 95 × 1 = ___",
-       "form": "as on paper",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "95",
+       "answer": "1",
        "accept": [
-        "95"
+        "1"
        ],
        "paper_answer": "95",
        "answer_full": "95",
@@ -954,13 +952,13 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 55 × 1 = ___",
-       "form": "as on paper",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "55",
+       "answer": "1",
        "accept": [
-        "55"
+        "1"
        ],
        "paper_answer": "55",
        "answer_full": "55",
@@ -1214,13 +1212,13 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 95 × 1 = ___",
-       "form": "as on paper",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "95",
+       "answer": "1",
        "accept": [
-        "95"
+        "1"
        ],
        "paper_answer": "95",
        "answer_full": "95",
@@ -1574,13 +1572,13 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 55 × 1 = ___",
-       "form": "as on paper",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "55",
+       "answer": "1",
        "accept": [
-        "55"
+        "1"
        ],
        "paper_answer": "55",
        "answer_full": "55",
@@ -1860,13 +1858,13 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 95 × 1 = ___",
-       "form": "as on paper",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "95",
+       "answer": "1",
        "accept": [
-        "95"
+        "1"
        ],
        "paper_answer": "95",
        "answer_full": "95",

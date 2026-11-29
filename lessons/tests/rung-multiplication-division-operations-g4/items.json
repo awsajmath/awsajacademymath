@@ -492,13 +492,13 @@
         "4.OA.A.1"
        ],
        "prompt": "30 = 5 × 6. Finish the sentence.",
-       "form_prompt": "30 = 5 × 6. Finish the sentence. 30 is ___ times as many as 6.",
-       "form": "as on paper",
+       "form_prompt": "30 = 5 × 6. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
        "paper_answer": "30 is 5 times as many as 6",
        "answer_full": "30 is 5 times as many as 6.",
@@ -789,13 +789,13 @@
         "4.OA.A.1"
        ],
        "prompt": "21 = 3 × 7. Finish the sentence.",
-       "form_prompt": "21 = 3 × 7. Finish the sentence. 21 is ___ times as many as 7.",
-       "form": "as on paper",
+       "form_prompt": "21 = 3 × 7. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "21 is 3 times as many as 7",
        "answer_full": "21 is 3 times as many as 7.",

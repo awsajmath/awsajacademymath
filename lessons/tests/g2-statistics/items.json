@@ -479,13 +479,13 @@
         "2.MD.D.10"
        ],
        "prompt": "Draw the bar for Fish. 4 children chose fish.",
-       "form_prompt": "Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "a bar up to 4",
        "answer_full": "a bar up to 4",
@@ -971,13 +971,13 @@
         "2.MD.D.10"
        ],
        "prompt": "Draw the bar for Fish. 4 children chose fish.",
-       "form_prompt": "Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "a bar up to 4",
        "answer_full": "a bar up to 4",
@@ -1232,13 +1232,13 @@
         "2.MD.D.10"
        ],
        "prompt": "Draw the bar for Blue. 2 children chose blue.",
-       "form_prompt": "Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the bar for Blue. 2 children chose blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "a bar up to 2",
        "answer_full": "a bar up to 2",
@@ -1594,13 +1594,13 @@
         "2.MD.D.10"
        ],
        "prompt": "Draw the bar for Fish. 4 children chose fish.",
-       "form_prompt": "Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "a bar up to 4",
        "answer_full": "a bar up to 4",
@@ -1784,13 +1784,13 @@
         "2.MD.D.10"
        ],
        "prompt": "Draw the bar for Blue. 2 children chose blue.",
-       "form_prompt": "Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the bar for Blue. 2 children chose blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "a bar up to 2",
        "answer_full": "a bar up to 2",

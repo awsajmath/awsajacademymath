@@ -505,13 +505,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Draw 5 candles on the cake.",
-       "form_prompt": "Draw 5 candles on the cake. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw 5 candles on the cake. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
        "paper_answer": "5 candles drawn on the cake",
        "answer_full": "5 candles drawn on the cake",
@@ -1085,13 +1085,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Draw 5 candles on the cake.",
-       "form_prompt": "Draw 5 candles on the cake. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw 5 candles on the cake. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
        "paper_answer": "5 candles drawn on the cake",
        "answer_full": "5 candles drawn on the cake",
@@ -1665,13 +1665,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Draw 5 candles on the cake.",
-       "form_prompt": "Draw 5 candles on the cake. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw 5 candles on the cake. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
        "paper_answer": "5 candles drawn on the cake",
        "answer_full": "5 candles drawn on the cake",

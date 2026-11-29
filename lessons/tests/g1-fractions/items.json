@@ -361,13 +361,13 @@
         "1.G.A.3"
        ],
        "prompt": "Share 16 into 4 equal groups. Find a quarter of 16.",
-       "form_prompt": "Share 16 into 4 equal groups. Find a quarter of 16. 1/4 of 16 = ___",
-       "form": "as on paper",
+       "form_prompt": "Share 16 into 4 equal groups. Find a quarter of 16. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "4",
        "answer_full": "4",
@@ -1130,13 +1130,13 @@
         "1.G.A.3"
        ],
        "prompt": "Share 16 into 4 equal groups. Find a quarter of 16.",
-       "form_prompt": "Share 16 into 4 equal groups. Find a quarter of 16. 1/4 of 16 = ___",
-       "form": "as on paper",
+       "form_prompt": "Share 16 into 4 equal groups. Find a quarter of 16. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "4",
        "answer_full": "4",
@@ -1917,13 +1917,13 @@
         "1.G.A.3"
        ],
        "prompt": "Share 16 into 4 equal groups. Find a quarter of 16.",
-       "form_prompt": "Share 16 into 4 equal groups. Find a quarter of 16. 1/4 of 16 = ___",
-       "form": "as on paper",
+       "form_prompt": "Share 16 into 4 equal groups. Find a quarter of 16. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
        "paper_answer": "4",
        "answer_full": "4",

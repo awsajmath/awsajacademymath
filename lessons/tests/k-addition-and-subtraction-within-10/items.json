@@ -459,14 +459,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Finish the subtract facts.",
-       "form_prompt": "Finish the subtract facts. 7 − 4 = (a) ___ 7 − 3 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3,; 4",
+       "answer": "1",
        "accept": [
-        "3,; 4",
-        "3,, 4"
+        "1"
        ],
        "paper_answer": "7 − 4 = 3, 7 − 3 = 4",
        "answer_full": "7 − 4 = 3, 7 − 3 = 4",
@@ -771,14 +770,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Finish the subtract facts.",
-       "form_prompt": "Finish the subtract facts. 8 − 5 = (a) ___ 8 − 3 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3,; 5",
+       "answer": "1",
        "accept": [
-        "3,; 5",
-        "3,, 5"
+        "1"
        ],
        "paper_answer": "8 − 5 = 3, 8 − 3 = 5",
        "answer_full": "8 − 5 = 3, 8 − 3 = 5",
@@ -1316,14 +1314,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Finish the subtract facts.",
-       "form_prompt": "Finish the subtract facts. 7 − 4 = (a) ___ 7 − 3 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3,; 4",
+       "answer": "1",
        "accept": [
-        "3,; 4",
-        "3,, 4"
+        "1"
        ],
        "paper_answer": "7 − 4 = 3, 7 − 3 = 4",
        "answer_full": "7 − 4 = 3, 7 − 3 = 4",
@@ -1628,14 +1625,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Finish the subtract facts.",
-       "form_prompt": "Finish the subtract facts. 8 − 5 = (a) ___ 8 − 3 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3,; 5",
+       "answer": "1",
        "accept": [
-        "3,; 5",
-        "3,, 5"
+        "1"
        ],
        "paper_answer": "8 − 5 = 3, 8 − 3 = 5",
        "answer_full": "8 − 5 = 3, 8 − 3 = 5",

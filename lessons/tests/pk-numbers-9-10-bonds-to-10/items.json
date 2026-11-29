@@ -349,13 +349,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Draw 9 counters on the ten frame.",
-       "form_prompt": "Draw 9 counters on the ten frame. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw 9 counters on the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "9",
+       "answer": "1",
        "accept": [
-        "9"
+        "1"
        ],
        "paper_answer": "9 counters drawn, one box empty",
        "answer_full": "9 counters drawn, one box empty",
@@ -1032,13 +1032,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Draw 9 counters on the ten frame.",
-       "form_prompt": "Draw 9 counters on the ten frame. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw 9 counters on the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "9",
+       "answer": "1",
        "accept": [
-        "9"
+        "1"
        ],
        "paper_answer": "9 counters drawn, one box empty",
        "answer_full": "9 counters drawn, one box empty",
@@ -1690,13 +1690,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Draw 9 counters on the ten frame.",
-       "form_prompt": "Draw 9 counters on the ten frame. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw 9 counters on the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "9",
+       "answer": "1",
        "accept": [
-        "9"
+        "1"
        ],
        "paper_answer": "9 counters drawn, one box empty",
        "answer_full": "9 counters drawn, one box empty",

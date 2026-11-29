@@ -248,13 +248,13 @@
         "2.MD.D.10"
        ],
        "prompt": "Draw the bar for Pear. 5 children chose pear.",
-       "form_prompt": "Draw the bar for Pear. 5 children chose pear. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the bar for Pear. 5 children chose pear. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "1",
        "accept": [
-        "5"
+        "1"
        ],
        "paper_answer": "a bar up to 5",
        "answer_full": "a bar up to 5",

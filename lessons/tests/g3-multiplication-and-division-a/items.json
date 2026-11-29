@@ -468,14 +468,13 @@
         "3.OA.C.7"
        ],
        "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family. 5 × 7 = (a) ___ 7 × (b) ___ = 35 35 ÷ 7 = (c) ___ 35 ÷ (d) ___ = 7 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write the fact family. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "35; 5; 5; 5",
+       "answer": "1",
        "accept": [
-        "35; 5; 5; 5",
-        "35, 5, 5, 5"
+        "1"
        ],
        "paper_answer": "35; 5; 5; 5",
        "answer_full": "35; 5; 5; 5",
@@ -762,14 +761,13 @@
         "3.OA.C.7"
        ],
        "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family. 6 × 7 = (a) ___ 7 × 6 = (b) ___ 42 ÷ 7 = (c) ___ 42 ÷ 6 = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write the fact family. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "42; 42; 6; 7",
+       "answer": "1",
        "accept": [
-        "42; 42; 6; 7",
-        "42, 42, 6, 7"
+        "1"
        ],
        "paper_answer": "42; 42; 6; 7",
        "answer_full": "42; 42; 6; 7",
@@ -1293,14 +1291,13 @@
         "3.OA.C.7"
        ],
        "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family. 5 × 7 = (a) ___ 7 × (b) ___ = 35 35 ÷ 7 = (c) ___ 35 ÷ (d) ___ = 7 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write the fact family. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "35; 5; 5; 5",
+       "answer": "1",
        "accept": [
-        "35; 5; 5; 5",
-        "35, 5, 5, 5"
+        "1"
        ],
        "paper_answer": "35; 5; 5; 5",
        "answer_full": "35; 5; 5; 5",
@@ -1587,14 +1584,13 @@
         "3.OA.C.7"
        ],
        "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family. 6 × 7 = (a) ___ 7 × 6 = (b) ___ 42 ÷ 7 = (c) ___ 42 ÷ 6 = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write the fact family. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "42; 42; 6; 7",
+       "answer": "1",
        "accept": [
-        "42; 42; 6; 7",
-        "42, 42, 6, 7"
+        "1"
        ],
        "paper_answer": "42; 42; 6; 7",
        "answer_full": "42; 42; 6; 7",
@@ -2093,14 +2089,13 @@
         "3.OA.C.7"
        ],
        "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family. 5 × 7 = (a) ___ 7 × (b) ___ = 35 35 ÷ 7 = (c) ___ 35 ÷ (d) ___ = 7 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write the fact family. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "35; 5; 5; 5",
+       "answer": "1",
        "accept": [
-        "35; 5; 5; 5",
-        "35, 5, 5, 5"
+        "1"
        ],
        "paper_answer": "35; 5; 5; 5",
        "answer_full": "35; 5; 5; 5",
@@ -2389,14 +2384,13 @@
         "3.OA.C.7"
        ],
        "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family. 6 × 7 = (a) ___ 7 × 6 = (b) ___ 42 ÷ 7 = (c) ___ 42 ÷ 6 = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Write the fact family. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "42; 42; 6; 7",
+       "answer": "1",
        "accept": [
-        "42; 42; 6; 7",
-        "42, 42, 6, 7"
+        "1"
        ],
        "paper_answer": "42; 42; 6; 7",
        "answer_full": "42; 42; 6; 7",

@@ -306,13 +306,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Show 3 raisins on each biscuit. Count the biscuits.",
-       "form_prompt": "Show 3 raisins on each biscuit. Count the biscuits. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show 3 raisins on each biscuit. Count the biscuits. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "3 biscuits",
        "answer_full": "3 biscuits (3 groups of 3); 1 biscuit has none",
@@ -340,13 +340,13 @@
         "K.OA.A.3"
        ],
        "prompt": "Draw the 4 counters on the 2 plates.",
-       "form_prompt": "Draw the 4 counters on the 2 plates. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the 4 counters on the 2 plates. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "2 counters on each plate",
        "answer_full": "2 counters on each plate (4 is even)",

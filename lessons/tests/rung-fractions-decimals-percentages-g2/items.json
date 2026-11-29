@@ -185,13 +185,13 @@
         "2.G.A.3"
        ],
        "prompt": "All 3 parts are shaded. Complete.",
-       "form_prompt": "All 3 parts are shaded. Complete. ___ thirds = 1 whole",
-       "form": "as on paper",
+       "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "3 thirds = 1 whole",
        "answer_full": "3 thirds = 1 whole",
@@ -369,8 +369,8 @@
         "2.G.A.3"
        ],
        "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
-       "form": "as on paper",
+       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",

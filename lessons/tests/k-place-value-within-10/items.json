@@ -231,13 +231,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Circle 6 apples.",
-       "form_prompt": "Circle 6 apples. The last number I said was ___ .",
-       "form": "as on paper",
+       "form_prompt": "Circle 6 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
        "paper_answer": "6 apples circled; 6",
        "answer_full": "6 apples circled; 6",
@@ -533,13 +533,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Circle 3 apples.",
-       "form_prompt": "Circle 3 apples. The last number I said was ___ .",
-       "form": "as on paper",
+       "form_prompt": "Circle 3 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "3 apples circled; 3",
        "answer_full": "3 apples circled; 3",
@@ -1030,13 +1030,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Circle 6 apples.",
-       "form_prompt": "Circle 6 apples. The last number I said was ___ .",
-       "form": "as on paper",
+       "form_prompt": "Circle 6 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
        "paper_answer": "6 apples circled; 6",
        "answer_full": "6 apples circled; 6",
@@ -1332,13 +1332,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Circle 3 apples.",
-       "form_prompt": "Circle 3 apples. The last number I said was ___ .",
-       "form": "as on paper",
+       "form_prompt": "Circle 3 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "3 apples circled; 3",
        "answer_full": "3 apples circled; 3",
@@ -1782,13 +1782,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Circle 6 apples.",
-       "form_prompt": "Circle 6 apples. The last number I said was ___ .",
-       "form": "as on paper",
+       "form_prompt": "Circle 6 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
        "paper_answer": "6 apples circled; 6",
        "answer_full": "6 apples circled; 6",
@@ -2082,13 +2082,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Circle 3 apples.",
-       "form_prompt": "Circle 3 apples. The last number I said was ___ .",
-       "form": "as on paper",
+       "form_prompt": "Circle 3 apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
        "paper_answer": "3 apples circled; 3",
        "answer_full": "3 apples circled; 3",

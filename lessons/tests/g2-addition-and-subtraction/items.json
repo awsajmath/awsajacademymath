@@ -454,14 +454,13 @@
         "2.NBT.B.9"
        ],
        "prompt": "Use the bar model. Write 2 subtraction facts.",
-       "form_prompt": "Use the bar model. Write 2 subtraction facts. 90 − 70 = (a) ___ 90 − 20 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "20; 70",
+       "answer": "1",
        "accept": [
-        "20; 70",
-        "20, 70"
+        "1"
        ],
        "paper_answer": "20",
        "answer_full": "20. 70.",
@@ -767,14 +766,13 @@
         "2.NBT.B.9"
        ],
        "prompt": "Use the bar model. Write 2 subtraction facts.",
-       "form_prompt": "Use the bar model. Write 2 subtraction facts. 80 − 60 = (a) ___ 80 − 20 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "20; 60",
+       "answer": "1",
        "accept": [
-        "20; 60",
-        "20, 60"
+        "1"
        ],
        "paper_answer": "20",
        "answer_full": "20. 60.",
@@ -1362,14 +1360,13 @@
         "2.NBT.B.9"
        ],
        "prompt": "Use the bar model. Write 2 subtraction facts.",
-       "form_prompt": "Use the bar model. Write 2 subtraction facts. 90 − 70 = (a) ___ 90 − 20 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "20; 70",
+       "answer": "1",
        "accept": [
-        "20; 70",
-        "20, 70"
+        "1"
        ],
        "paper_answer": "20",
        "answer_full": "20. 70.",
@@ -1675,14 +1672,13 @@
         "2.NBT.B.9"
        ],
        "prompt": "Use the bar model. Write 2 subtraction facts.",
-       "form_prompt": "Use the bar model. Write 2 subtraction facts. 80 − 60 = (a) ___ 80 − 20 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "20; 60",
+       "answer": "1",
        "accept": [
-        "20; 60",
-        "20, 60"
+        "1"
        ],
        "paper_answer": "20",
        "answer_full": "20. 60.",
