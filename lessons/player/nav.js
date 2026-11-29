@@ -162,7 +162,7 @@
   const PPARTS = [['warm', 'flame', 'Warm-up / prerequisites', 'The warm-up and the "what do I already know?" check'],
     ['lesson', 'file-text', 'Lesson (student sheet)', 'I Do, We Do, You Do and the exit ticket'],
     ['extra', 'plus', 'Extra Practice', 'More problems for early finishers or another day'],
-    ['twl', 'speech', 'Teacher wording: Lesson', 'Every problem, with the Visual / concrete support cards'],
+    ['twl', 'speech', 'Teacher wording: Lesson', 'Every problem, with the Concrete/visual access cards'],
     ['twx', 'speech', 'Teacher wording: Extra Practice', 'The Extra Practice problems']];
   const hasStudent = !!(L.sheet || L.sheetHtml);
   const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : true;
@@ -337,9 +337,9 @@ ${main}${tw}</body></html>`;
     ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
     ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
     ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],
-    ['acc', /^(ell|tier 2|sped)/i, 'ELL / Tier 2']];
+    ['acc', /^(ell|tier 2|sped)/i, 'ELL / Tier 2-3 access']];
   const GMAIN = /^(introduce|teaching point|how to do it|teacher words|watch for)$/i;
-  const GSUB = { 'ell access': 'ELL', 'tier 2 access': 'Tier 2', 'sped access': 'SPED' };
+  const GSUB = { 'ell access': 'ELL access', 'tier 2 access': 'Tier 2-3 access', 'tier 2-3 access': 'Tier 2-3 access', 'sped access': 'SPED' };
   const STU_RE = /^\s*(“|")?\s*in this (lesson|problem|part)\b/i;
   const ORDER_K = ['stu', 'pt', 'do', 'say', 'watch', 'acc', 'oth'];
   const noteKind = t => { const k = GKIND.find(g => g[1].test(t.trim())); return k ? k : ['oth', null, t.trim()]; };
@@ -472,10 +472,10 @@ ${main}${tw}</body></html>`;
       d.innerHTML = `<div class="gsih">${label}</div>` + (html || ''); return d; };
     const np = [...host.querySelectorAll('.gnopencil')].concat(teach ? [...teach.querySelectorAll('.gnopencil')] : []);
     const npo = P.other.filter(isNP);
-    if (np.length || npo.length) { const d = item('np', '✋ No-pencil way'); np.forEach(n => d.appendChild(n)); npo.forEach(o => d.insertAdjacentHTML('beforeend', `<div class="gsit">${o.html}</div>`)); out.push(d); }
-    if (P.ell.length) out.push(item('ell', 'ELL', P.ell.map(x => `<div class="gsit">${x}</div>`).join('')));
-    if (P.tier2.length) out.push(item('tier2', 'SPED / Tier 2', P.tier2.map(x => `<div class="gsit">${/^<b>SPED:/.test(x) ? x : '<b>Tier 2:</b> ' + x}</div>`).join('')));
-    if (P.support) { const d = item('cv', '🧩 Visual / concrete'); P.support.open = true; d.appendChild(P.support); out.push(d); }
+    if (np.length || npo.length) { const d = item('np', '✋ No writing access'); np.forEach(n => d.appendChild(n)); npo.forEach(o => d.insertAdjacentHTML('beforeend', `<div class="gsit">${o.html}</div>`)); out.push(d); }
+    if (P.ell.length) out.push(item('ell', 'ELL access', P.ell.map(x => `<div class="gsit">${x}</div>`).join('')));
+    if (P.tier2.length) out.push(item('tier2', 'Tier 2-3 access', P.tier2.map(x => `<div class="gsit">${/^<b>SPED:/.test(x) ? x : '<b>Tier 2-3 access:</b> ' + x}</div>`).join('')));
+    if (P.support) { const d = item('cv', '🧩 Concrete/visual access'); P.support.open = true; d.appendChild(P.support); out.push(d); }
     const st = P.other.filter(isStuck);
     if (st.length) out.push(item('stuck', 'If stuck', st.map(o => `<div class="gsit">${o.html}</div>`).join('')));
     return out;
@@ -485,12 +485,12 @@ ${main}${tw}</body></html>`;
     const c = [];
     items.forEach(d => {
       const k = d.dataset.si;
-      if (k === 'np') c.push(['np', '✋ No-pencil']); else if (k === 'ell') c.push(['ell', 'ELL']); else if (k === 'tier2') c.push(['tier2', 'SPED / Tier 2']);
+      if (k === 'np') c.push(['np', '✋ No writing access']); else if (k === 'ell') c.push(['ell', 'ELL access']); else if (k === 'tier2') c.push(['tier2', 'Tier 2-3 access']);
       else if (k === 'stuck') c.push(['stuck', 'If stuck']);
       else if (k === 'cv') { const h5 = [...d.querySelectorAll('h5')].map(x => x.textContent);
         if (h5.some(t => /concrete|hands/i.test(t))) c.push(['concrete', 'Concrete']);
         if (h5.some(t => /visual|picture|draw/i.test(t))) c.push(['visual', 'Visual']);
-        if (!h5.some(t => /concrete|hands|visual|picture|draw/i.test(t))) c.push(['cv', 'Visual / concrete']); }
+        if (!h5.some(t => /concrete|hands|visual|picture|draw/i.test(t))) c.push(['cv', 'Concrete/visual access']); }
     });
     return c;
   }
@@ -629,10 +629,10 @@ ${main}${tw}</body></html>`;
     P.other.forEach(o => { h += `<h5 class="do">${esc(o.label)}</h5><p>${o.html}</p>`; });
     if (P.say.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
     if (P.watch.length) h += `<h5 class="watch">Watch for</h5><p>${P.watch.map(watchHtml).join('<br>')}</p>`;
-    if (P.ell.length || P.tier2.length) h += `<h5 class="ell">Additional supports: ELL / Tier 2</h5><p>${P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>')}</p>`;
+    if (P.ell.length || P.tier2.length) h += `<h5 class="ell">Additional supports: ELL access / Tier 2-3 access</h5><p>${P.ell.map(x => '<b>ELL access:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2-3 access:</b> ' + x)).join('<br>')}</p>`;
     const bt = bestText(P); if (bt) h += `<div class="tl bt"><b>Best tools:</b> ${bt}</div>`;
     const t = toolsText(P); if (t) h += `<div class="tl"><b>Tools:</b> ${t}</div>`;
-    const s = supportHtml(P); if (s) h += `<div class="sup"><h5>🧩 Additional supports: visual / concrete</h5>${s}</div>`;
+    const s = supportHtml(P); if (s) h += `<div class="sup"><h5>🧩 Concrete/visual access</h5>${s}</div>`;
     return h + '</div>';
   }
   function row(e) {
@@ -644,9 +644,9 @@ ${main}${tw}</body></html>`;
     const c2 = li(P.steps) + P.other.map(o => `<p><b>${esc(o.label)}:</b> ${o.html}</p>`).join('') + (bestText(P) ? `<p class="tl bt"><b>Best tools:</b> ${bestText(P)}</p>` : '') + (toolsText(P) ? `<p class="tl"><b>Tools:</b> ${toolsText(P)}</p>` : '');
     const c3 = P.say.map(s => `<b>${unq(s)}</b>`).join('<br>') + (P.student.length ? `<br>Students: ${P.student.map(unq).join(' ')}` : '');
     const c4 = P.watch.map(watchHtml).join('<br>');
-    const c5 = P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>');
+    const c5 = P.ell.map(x => '<b>ELL access:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2-3 access:</b> ' + x)).join('<br>');
     const s = supportHtml(P);
-    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>` + (s ? `<tr class="suprow"><td class="suph">🧩 Additional supports: visual / concrete</td><td colspan="4" class="sup">${s}</td></tr>` : '');
+    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>` + (s ? `<tr class="suprow"><td class="suph">🧩 Concrete/visual access</td><td colspan="4" class="sup">${s}</td></tr>` : '');
   }
   function teacherDoc(which, layout, opt) { const T = teacherParts(which, layout, opt); return T.doc; }
   // the teacher wording as parts: { css, body, doc (a whole A4 document), portrait }; opt.warm === false leaves out the
@@ -656,7 +656,7 @@ ${main}${tw}</body></html>`;
     const parts_ = TOC.filter(p => (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')));
     const what = which === 'xp' ? 'Extra Practice' : which === 'both' ? 'Lesson and Extra Practice' : 'Lesson';
     let body = '';
-    const THEAD = '<thead><tr><th>Problem</th><th class="do">Do</th><th class="say">Say</th><th class="watch">Watch for</th><th class="ell">ELL / Tier 2</th></tr></thead>';
+    const THEAD = '<thead><tr><th>Problem</th><th class="do">Do</th><th class="say">Say</th><th class="watch">Watch for</th><th class="ell">ELL access / Tier 2-3 access</th></tr></thead>';
     [parts_.filter(p => !p.xp), parts_.filter(p => p.xp)].forEach((grp, gi) => {
       let rows = '';
       grp.forEach(p => {

@@ -120,7 +120,7 @@ def page(L):
         t = clip(text(src.get(key, '')), n)
         return f'<p><b>{label}</b> {html.escape(t)}</p>' if t else ''
     script = (line('Say:', 'Introduce', lg, 160) + line('Teach:', 'Teaching point', lg, 260) + line('They say:', 'Students say', lg, 140)
-              + line('If stuck:', 'Tier 2 access', lg, 170) + line('Language:', 'ELL access', lg, 150))
+              + line('If stuck:', 'Tier 2-3 access', lg, 170) + line('Language:', 'ELL access', lg, 150))
     watch_t = clip(text(lg.get('Watch for', '')), 200)
     intro = L.get('intro') or {}
     vocab = intro.get('vocab') or []

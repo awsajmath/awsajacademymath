@@ -1403,9 +1403,9 @@
     ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
     ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
     ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],
-    ['acc', /^(ell|tier 2|sped)/i, 'ELL / Tier 2']];
+    ['acc', /^(ell|tier 2|sped)/i, 'ELL / Tier 2-3 access']];
   const GMAIN = /^(introduce|teaching point|how to do it|teacher words|watch for)$/i;   // these need no small label
-  const GSUB = { 'ell access': 'ELL', 'tier 2 access': 'Tier 2', 'sped access': 'SPED' };
+  const GSUB = { 'ell access': 'ELL access', 'tier 2 access': 'Tier 2-3 access', 'tier 2-3 access': 'Tier 2-3 access', 'sped access': 'SPED' };
   const STU_RE = /^\s*(“|")?\s*in this (lesson|problem|part)\b/i;
   function noteKind(t) { const k = GKIND.find(g => g[1].test(t.trim())); return k ? k : ['oth', null, t.trim()]; }
   function shapeHost(el) {
@@ -1557,7 +1557,7 @@
     const np = host && (host.querySelector('.gnopencil, .gsi-np') || [...host.querySelectorAll('.gbh, .gsub, h4')].some(x => /no.?pencil/i.test(x.textContent)));
     if (!np) return;
     const b = document.createElement('button'); b.type = 'button'; b.className = 'gbnp'; b.dataset.si = 'np';
-    b.textContent = '✋ No-pencil'; b.title = 'Open the No-pencil way in Additional supports';
+    b.textContent = '✋ No writing access'; b.title = 'Open the No writing access in Additional supports';
     b.onclick = e => { e.stopPropagation(); const N = window.AwsajNav; if (N && N.openSupport) N.openSupport(host, 'np'); };
     (el.querySelector('.gbrow') || el).appendChild(b);
   }
