@@ -499,7 +499,8 @@
       l.push({ k: kind });
       return piecePanel('m' + grp, PIECE_NAME[kind] || 'Pieces', l);
     }
-    (pieces[cur] = pieces[cur] || []).push({ k: kind, x: 700 + Math.random() * 200, y: 250 + Math.random() * 150 });
+    const np = { k: kind, x: 700 + Math.random() * 200, y: 250 + Math.random() * 150 }; np.o = JSON.stringify(np);
+    (pieces[cur] = pieces[cur] || []).push(np);
     store('pieces', pieces); renderPieces(); setTool('point');
   }
   const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
@@ -765,7 +766,7 @@
   // set-up pieces: on the slides they sit under the pen (and replace this tool's last set-up pieces on the slide);
   // in the student sheet view they open in a panel, so the sheet stays in view
   function showPieces(k, list, title, per) {
-    list.forEach(pc => { pc.src = k; });
+    list.forEach(pc => { pc.src = k; pc.o = JSON.stringify(pc); });          // pc.o: how it first appeared (Start again)
     if (mode === 'sheet') return piecePanel(k, title, list, per);
     const rest = (pieces[cur] || []).filter(pc => pc.src !== k);
     pieces[cur] = k === 'pvchart' ? list.concat(rest) : rest.concat(list);
@@ -1749,9 +1750,12 @@
   // the small 💬 ✕ chip on a piece: feedback on its tool, or take the whole set off the slide
   function pieceChip(pc) {
     const c = document.createElement('span'); c.className = 'pcchip';
-    c.innerHTML = `<button type="button" class="pcfb" title="Feedback on this tool">${LU('message-square')}</button><button type="button" class="pcx" title="Take this tool off the slide">${LU('x')}</button>`;
+    c.innerHTML = `<button type="button" class="pcfb" title="Feedback on this tool">${LU('message-square')}</button><button type="button" class="pcr" title="Start again: put these back as they first appeared">${LU('rotate-ccw')}</button><button type="button" class="pcx" title="Take this tool off the slide">${LU('x')}</button>`;
     ['pointerdown', 'pointerup', 'dblclick'].forEach(t => c.addEventListener(t, e => e.stopPropagation()));
     c.querySelector('.pcfb').onclick = e => { e.stopPropagation(); const t = pieceTool(pc); openFb({ type: 'tool', tool: t, title: toolName(t.k) }); };
+    c.querySelector('.pcr').onclick = e => { e.stopPropagation();
+      pieces[cur] = (pieces[cur] || []).map(x => ((pc.src ? x.src === pc.src : x === pc) && x.o) ? Object.assign(JSON.parse(x.o), { o: x.o }) : x);
+      store('pieces', pieces); renderPieces(); };
     c.querySelector('.pcx').onclick = e => { e.stopPropagation();
       pieces[cur] = (pieces[cur] || []).filter(x => pc.src ? x.src !== pc.src : x !== pc); store('pieces', pieces); renderPieces(); };
     return c;
