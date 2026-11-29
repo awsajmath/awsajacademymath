@@ -110,12 +110,22 @@
 
     /* ================================================================ chrome */
     const hdr = h('header', 'ap-ui'); hdr.id = 'aphdr';
-    hdr.innerHTML = `<div class="ttl"><b>${esc(L.title || document.title)}</b><span>${esc([L.gradeName || L.grade, L.ccss].filter(Boolean).join(' · '))}</span></div>
+    hdr.innerHTML = `<button class="ap-btn" id="apBack" title="Back to where you were on the website">${ic('prev')}<span class="bl">Back</span></button><div class="ttl"><b>${esc(L.title || document.title)}</b><span>${esc([L.gradeName || L.grade, L.ccss].filter(Boolean).join(' · '))}</span></div>
       <button class="ap-btn" id="apHdrAns" title="Show the answer on this slide (A)" hidden>${ic('eye')}<span class="bl">Answer</span></button>
       <button class="ap-btn" id="apHdrXp" title="Extra Practice (X)" hidden>${ic('plus')}<span class="bl">Extra</span></button>
       <button class="ap-btn" id="apLesson" aria-haspopup="menu" aria-expanded="false" title="Lesson menu: this slide, the side deck, tools, print, full screen">${ic('menu')}<span class="bl">Lesson</span>${ic('down')}</button>
       <button class="ap-btn" id="apSetB" title="Settings: screen, pen, tools, layout">${ic('gear')}<span class="bl">Settings</span></button>`;
     body.appendChild(hdr);
+    // Back (Tim, 29 Nov): to the exact place on the website the teacher opened this lesson from (index.html saves it in
+    // localStorage awsajReturn: the page, its grade / tab / unit are remembered by the site itself, plus the scroll)
+    function goBack() {
+      let href = new URL('../../index.html', location.href).href;
+      try { const r = JSON.parse(localStorage.getItem('awsajReturn') || 'null'); if (r && r.href && new URL(r.href).origin === location.origin && Date.now() - (r.t || 0) < 864e5) href = r.href; } catch (x) { }
+      try { sessionStorage.setItem('awsajBack', '1'); } catch (x) { }
+      location.href = href;
+    }
+    A.goBack = goBack;
+    $('#apBack').onclick = goBack;
 
     const bar = h('footer', 'ap-ui'); bar.id = 'apbar';
     // every bar button: a line icon and its word (the menus mockup, option A)
@@ -1129,7 +1139,7 @@
           const on = t.id === S.active && !folded();
           return `<button class="ap-mm${on ? ' sel' : ''}" role="menuitemradio" aria-checked="${on}" data-cmd="go:${esc(t.id)}">${ic(icon)}<span>${esc(PINNED.includes(t.id) ? mm.name : mm.full)}${st ? `<small>${esc(st)}</small>` : ''}</span>${on ? ic('check') : t.id === 'contents' ? '<kbd>C</kbd>' : t.id === 'guide' ? '<kbd>G</kbd>' : ''}</button>`; };
         const slides = view === 'slides', ans = $('#stage section.on .answer');
-        let back = 'Lesson list (all grades)';
+        let back = 'Back to where you were on the website';
         try { if (localStorage.getItem('awsaj_pathway') === 'intervention') back = 'Back to the Intervention pathway'; } catch (e) { }
         m.innerHTML = `<div class="lm-c"><h6>This slide</h6>` +
           row('answer', ans && !ans.hidden ? 'hide' : 'eye', ans && !ans.hidden ? 'Hide the answer' : 'Answer on this slide', 'A', slides && ans ? '' : ' disabled') +
@@ -1174,7 +1184,7 @@
       if (c === 'group') window.open(new URL('group.html', location.href).href, '_blank', 'noopener');
       if (c === 'pdf') { if (pdfUrl) window.open(pdfUrl, '_blank', 'noopener'); }
       if (c === 'fs') $('#fs').click();
-      if (c === 'home') location.href = new URL('../../index.html', location.href).href;
+      if (c === 'home') goBack();
       if (c === 'settings') settings(true);
       if (c === 'feedback') $('#fbBtn').click();
     });

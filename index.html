@@ -849,6 +849,22 @@ Object.assign(window,{App});const __root=ReactDOM.createRoot(document.getElement
 })();
 </script>
 <script src="lessons/player/sitefb.js" defer></script>
+<script>/* Lessons open in this tab, and the lesson's Back returns here (Tim, 29 Nov): before a lesson opens, the site notes
+   where the teacher is (this page; the grade, tab and unit are already remembered by the site) and how far down they scrolled. */
+(function(){
+  function lessonLink(a){ try { var u = new URL(a.getAttribute('href'), location.href); return u.origin === location.origin && /\/lessons\/[^/]+\/(index\.html|group\.html)?$/.test(u.pathname) ? u : null; } catch (e) { return null; } }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+    var u = lessonLink(a); if (!u) return;
+    try { localStorage.setItem('awsajReturn', JSON.stringify({ href: location.href, y: window.scrollY, t: Date.now() })); } catch (x) {}
+    if (a.target === '_blank' && !e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) { e.preventDefault(); location.href = u.href; }
+  }, true);
+  var back = false; try { back = sessionStorage.getItem('awsajBack') === '1'; sessionStorage.removeItem('awsajBack'); } catch (x) {}
+  if (!back) return;
+  var r = null; try { r = JSON.parse(localStorage.getItem('awsajReturn') || 'null'); } catch (x) {}
+  if (!r || !r.y) return;
+  var n = 0, t = setInterval(function () { n++; if (document.documentElement.scrollHeight > r.y + 200 || n > 30) { window.scrollTo(0, r.y); clearInterval(t); } }, 100);
+})();</script>
 <script>/* PD mode button (Tim, 29 Nov): the PD slides and the site, each keeping its place (pd-mode.html). Hidden inside PD mode itself. */
 (function(){try{if(window.top!==window)return;}catch(e){return;}var a=document.createElement('a');a.href='pd-mode.html';a.id='pdModeBtn';a.title='PD mode: the PD slides and the site side by side, each keeping its place';
 a.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg><span>PD slides</span>';
