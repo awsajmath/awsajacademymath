@@ -96,6 +96,10 @@ body.navprint #printBtn{display:none}
 .pp-row input{width:24px;height:24px;flex:none;margin:0;accent-color:#1F4E8C}
 .pp-row .ic{font-size:24px;width:30px;text-align:center;flex:none}
 .pp-row b{display:block;font:700 16px Lexend,sans-serif}.pp-row small{display:block;font:12.5px Lexend,sans-serif;color:#555}
+.st-opts{display:flex;flex-direction:column;gap:6px;margin:10px 0 4px;padding:8px;border:2px dashed #9fb3d1;border-radius:12px;background:#fbfcfe;color:#1b1b1b}
+.st-opts .st-h{font:700 14px Lexend,sans-serif;color:#1F4E8C;padding:0 2px}
+.st-opts .pp-row{min-height:56px;box-sizing:border-box;background:#fff;color:#1b1b1b}
+.st-opts .pp-row:has(input:checked){background:#e6f4ea;border-color:#2E7D32}
 .pp-go{display:block;width:100%;margin:10px 0 6px;background:#1F4E8C;color:#fff;border:0;border-radius:12px;padding:12px;font:700 19px Lexend,sans-serif;cursor:pointer}
 .pp-go small{display:block;font:400 12.5px Lexend,sans-serif;color:#dbe7f7;margin-top:2px}
 .pp-go:disabled{background:#9aa7b8;cursor:default}

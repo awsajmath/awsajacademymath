@@ -168,6 +168,24 @@
   const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : true;
   let pick = (() => { try { const v = JSON.parse(lsGet('printPick', 'null')); if (v && typeof v === 'object') return v; } catch (e) { } return { warm: true, lesson: true, extra: false, twl: false, twx: false }; })();
   const savePick = () => lsSet('printPick', JSON.stringify(pick));
+  /* ---------- student pages switches (printSt): which sections and support pages go in the document ---------- */
+  const ST_SEC = [['warm', 'flame', 'Warm-up', 'The warm-up and the check'], ['ido', 'eye', 'I Do', 'The teacher shows'],
+    ['wedo', 'group', 'We Do', 'We solve together'], ['youdo', 'pen-line', 'You Do', 'Students work alone'], ['exit', 'circle-check', 'Exit ticket', 'The last check']];
+  const stHas = (() => { const s = new Set(TOC.map(p => p.pfx === 'pre' ? 'warm' : p.pfx));
+    return k => k === 'warm' || !TOC.length || s.has(k); })();
+  // support versions: No-pencil answer cards (L.cards, cards.pdf), Concrete / visual pages (L.visual / L.visualHtml, when a lesson has them)
+  const ST_SUP = [['nowrite', 'scissors', 'No writing access: answer cards', 'Cut-out cards to hold up instead of writing', () => !!L.cards],
+    ['visual', 'shapes', 'Concrete/visual access: pages', 'Picture and hands-on versions of the problems', () => !!(L.visual || L.visualHtml)]];
+  let st = (() => { try { const v = JSON.parse(lsGet('printSt', 'null')); if (v && typeof v === 'object') return v; } catch (e) { } return {}; })();
+  const stOn = k => k === 'nowrite' || k === 'visual' ? st[k] === true : st[k] !== false;
+  function stOptsHtml() {
+    const rows = [], row = (k, ic, tt, sub) => `<label class="pp-row st-row"><input type="checkbox" data-st="${k}" ${stOn(k) ? 'checked' : ''}><span class="ic">${LU(ic)}</span><span><b>${tt}</b><small>${sub}</small></span></label>`;
+    if (pick.warm && canPart('warm')) rows.push(row(...ST_SEC[0]));
+    if (pick.lesson && canPart('lesson')) ST_SEC.slice(1).filter(([k]) => stHas(k)).forEach(r => rows.push(row(...r)));
+    if (pick.extra && canPart('extra')) rows.push(row('extra', 'plus', 'Extra Practice', 'The Extra Practice pages'));
+    if (rows.length) ST_SUP.filter(r => r[4]()).forEach(r => rows.push(row(...r.slice(0, 4))));
+    return rows.length ? `<div class="st-opts" role="group" aria-label="Student pages"><div class="st-h">Student pages: switch parts on or off</div>${rows.join('')}</div>` : '';
+  }
   function renderPrint() {
     const sheetMode = mode() === 'sheet';
     const open = (url, t) => url ? `<a class="npo" href="${esc(url)}" target="_blank" rel="noopener">${t} ${LU('external-link', 'lu-s')}</a>` : '';
@@ -175,6 +193,7 @@
     h += `<div class="pp-pre" role="group" aria-label="Presets"><button data-pre="lesson">Lesson only</button><button data-pre="all">Everything</button><button data-pre="none">Clear</button></div>`;
     h += '<div class="pp-list">' + PPARTS.map(([k, ic, tt, sub]) => { const ok = canPart(k);
       return `<label class="pp-row${ok ? '' : ' off'}"><input type="checkbox" data-k="${k}" ${pick[k] && ok ? 'checked' : ''} ${ok ? '' : 'disabled'}><span class="ic">${LU(ic)}</span><span><b>${tt}</b><small>${ok ? sub : 'Not in this lesson'}</small></span></label>`; }).join('') + '</div>';
+    h += stOptsHtml();
     h += `<div class="twlay" role="group" aria-label="Teacher wording layout"><button data-l="cards" class="${twLayout === 'cards' ? 'on' : ''}"><b>${LU('layout-grid')} Cards</b><small>2 per row · portrait</small></button>` +
       `<button data-l="table" class="${twLayout === 'table' ? 'on' : ''}"><b>${LU('table-2')} Table</b><small>a row per problem · landscape</small></button></div>`;
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
@@ -183,7 +202,10 @@
     if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">${LU('pen-line')}</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
     printBox.innerHTML = h + '</div>';
   }
-  printBox.addEventListener('change', e => { const c = e.target.closest('input[data-k]'); if (!c) return; pick[c.dataset.k] = c.checked; savePick(); renderPrint(); });
+  printBox.addEventListener('change', e => {
+    /* student pages switches (printSt) */
+    const sc = e.target.closest('input[data-st]'); if (sc) { st[sc.dataset.st] = sc.checked; lsSet('printSt', JSON.stringify(st)); return; }
+    const c = e.target.closest('input[data-k]'); if (!c) return; pick[c.dataset.k] = c.checked; savePick(); renderPrint(); });
   printBox.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.x) return closeAll();
@@ -224,12 +246,14 @@
   function splitPage(pg, want) {
     let any = false;
     pg.querySelectorAll('.blk').forEach(blk => {
-      let part = null;
+      let part = null, sk = null;
       [...blk.children].forEach(el => {
-        if (el.matches('.bar')) part = /sec-(warm|check|pre)/.test(el.className) ? 'warm' : 'lesson';
+        if (el.matches('.bar')) { part = /sec-(warm|check|pre)/.test(el.className) ? 'warm' : 'lesson';
+          const m = el.className.match(/sec-([a-z]+)/); sk = part === 'warm' ? 'warm' : m ? m[1] : null; }
         const p = el.matches('.ican') ? 'always' : el.matches('[data-q^="warm-"], [data-q^="pre-"]') || el.querySelector('[data-q^="warm-"], [data-q^="pre-"]') ? 'warm' : (part || 'lesson');
         if (p === 'always') return;
-        if (!want[p]) el.style.display = 'none'; else any = true;
+        const k = p === 'warm' ? 'warm' : sk;                     // student pages switches: a section switched off is dropped
+        if (!want[p] || (k && !stOn(k))) el.style.display = 'none'; else { any = true; if (k) el.dataset.st = k; }
       });
       if (![...blk.children].some(el => el.style.display !== 'none' && !el.matches('.ican'))) blk.style.display = 'none';
     });
@@ -262,7 +286,7 @@
     if (!w) { toast('Allow pop-ups for this site to open the print document.'); return; }
     w.document.write('<!doctype html><title>Preparing…</title><body style="font:20px Lexend,sans-serif;padding:40px;color:#333">Preparing the document to print…</body>');
     try { w.document.title = 'Preparing…'; } catch (e) { }
-    const want = { warm: !!sel.warm, lesson: !!sel.lesson };
+    const want = { warm: !!sel.warm && stOn('warm'), lesson: !!sel.lesson };
     let css = '', bodyClass = '', main = '', notes = [];
     const sheetSrc = L.sheetHtml || (/\.html?$/i.test(L.sheet || '') ? L.sheet : '');
     try {
@@ -279,10 +303,17 @@
           if (want.warm !== want.lesson) notes.push('This sheet is a PDF: pages are kept whole.');
         }
       }
-      if (sel.extra && (L.extraHtml || extraUrl)) {
+      if (sel.extra && stOn('extra') && (L.extraHtml || extraUrl)) {
         if (L.extraHtml) { const X = await loadSheetPages(L.extraHtml); if (!css.includes(X.css)) css += '\n' + X.css; bodyClass = bodyClass || X.bodyClass;
-          main += `<div id="xpages" data-level="${esc(X.level)}">${X.pages.map(x => x.outerHTML).join('')}</div>`; }
-        else (await pdfPages(extraUrl)).forEach(src => { main += `<div class="imgpage"><img src="${src}" alt=""></div>`; });
+          main += `<div id="xpages" data-st="extra" data-level="${esc(X.level)}">${X.pages.map(x => x.outerHTML).join('')}</div>`; }
+        else (await pdfPages(extraUrl)).forEach(src => { main += `<div class="imgpage" data-st="extra"><img src="${src}" alt=""></div>`; });
+      }
+      /* student pages switches: support versions appended at the end (only with student pages in the document) */
+      if ((sel.warm || sel.lesson || sel.extra) && (hasStudent || L.extraHtml || extraUrl)) {
+        if (stOn('nowrite') && L.cards) (await pdfPages(L.cards)).forEach(src => { main += `<div class="imgpage st-nowrite"><img src="${src}" alt="No writing answer cards"></div>`; });
+        if (stOn('visual') && L.visualHtml) { const V = await loadSheetPages(L.visualHtml); if (!css.includes(V.css)) css += '\n' + V.css;
+          main += `<div id="vpages" class="st-visual">${V.pages.map(x => x.outerHTML).join('')}</div>`; }
+        else if (stOn('visual') && L.visual) (await pdfPages(L.visual)).forEach(src => { main += `<div class="imgpage st-visual"><img src="${src}" alt="Concrete and visual pages"></div>`; });
       }
     } catch (e) { notes.push('Some student pages could not be loaded (' + e.message + ').'); }
     let tw = '';
@@ -300,12 +331,12 @@
 @font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-400.woff) format('woff');font-weight:400}
 @font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-700.woff) format('woff');font-weight:700}
 .imgpage{width:210mm;height:297mm;break-after:page;page-break-after:always;overflow:hidden}.imgpage img{width:100%;height:100%;object-fit:contain;display:block}
-#pages .page,#xpages .page{break-after:page;page-break-after:always}
+#pages .page,#xpages .page,#vpages .page{break-after:page;page-break-after:always}
 .twdoc{break-before:page;page-break-before:always}
 #ppbar{position:sticky;top:0;z-index:9;display:flex;gap:14px;align-items:center;background:#1d1d1d;color:#fff;padding:10px 16px;font:15px Lexend,sans-serif}
 #ppbar button{font:700 17px Lexend,sans-serif;background:#ffd23f;border:0;border-radius:10px;padding:9px 18px;cursor:pointer}
 #ppbar small{color:#ccc}
-@media screen{body{background:#666}#pages .page,#xpages .page,.imgpage{margin:14px auto;box-shadow:0 4px 18px rgba(0,0,0,.4);background:#fff}.twdoc{background:#fff;margin:14px auto;padding:12mm;max-width:${which && layout === 'table' ? '297mm' : '210mm'}}}
+@media screen{body{background:#666}#pages .page,#xpages .page,#vpages .page,.imgpage{margin:14px auto;box-shadow:0 4px 18px rgba(0,0,0,.4);background:#fff}.twdoc{background:#fff;margin:14px auto;padding:12mm;max-width:${which && layout === 'table' ? '297mm' : '210mm'}}}
 @media print{#ppbar{display:none}body{background:#fff}}
 </style></head><body class="${esc(bodyClass)}"><div id="ppbar"><button onclick="print()">${LU('printer').replace('class="lu"', 'class="lu" width="20" height="20" style="vertical-align:-4px;margin-right:6px"')}Print / Save as PDF</button><span><b>${esc(head)}</b> · ${esc(parts)}</span>${notes.length ? '<small>' + esc(notes.join(' ')) + '</small>' : ''}</div>
 ${main}${tw}</body></html>`;
