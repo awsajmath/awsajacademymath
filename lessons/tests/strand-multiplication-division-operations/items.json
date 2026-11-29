@@ -286,7 +286,7 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "Use the ten frames to find 13 × 10.",
+       "prompt": "Use the ten frames to find how many 13 tens are.",
        "kind": "number",
        "choices": [],
        "answer": "130",
@@ -297,7 +297,7 @@
         "13 × 10 = 130",
         "13 x 10 = 130"
        ],
-       "read_aloud": "Each counter is 10. Use the ten frames. 13 times 10 equals what?",
+       "read_aloud": "Each counter is 10. There are 13 tens. How many is that?",
        "picture": "tf10(13, cell=34): yellow tens counters (each labeled 10), 1 full ten frame and 3 more",
        "image": "lessons/tests/strand-multiplication-division-operations/img/MDO-G2-A3.png",
        "source_lesson": "g2-multiples-of-10"
@@ -382,7 +382,7 @@
        "id": "MDO-G4-A1",
        "n": 1,
        "ccss": [
-        "4.OA.B.4"
+        "4.NBT.B.5"
        ],
        "prompt": "Find 4 × 30 in 2 steps.",
        "kind": "number",
@@ -773,7 +773,7 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "Use the ten frames to find 21 × 10.",
+       "prompt": "Use the ten frames to find how many 21 tens are.",
        "kind": "number",
        "choices": [],
        "answer": "210",
@@ -784,7 +784,7 @@
         "21 × 10 = 210",
         "21 x 10 = 210"
        ],
-       "read_aloud": "Each counter is 10. Use the ten frames. 21 times 10 equals what?",
+       "read_aloud": "Each counter is 10. There are 21 tens. How many is that?",
        "picture": "tf10(21, cell=30): yellow tens counters (each labeled 10), 2 full ten frames and 1 more",
        "image": "lessons/tests/strand-multiplication-division-operations/img/MDO-G2-B3.png",
        "source_lesson": "g2-multiples-of-10"
@@ -868,7 +868,7 @@
        "id": "MDO-G4-B1",
        "n": 1,
        "ccss": [
-        "4.OA.B.4"
+        "4.NBT.B.5"
        ],
        "prompt": "Find 6 × 50 in 2 steps.",
        "kind": "number",

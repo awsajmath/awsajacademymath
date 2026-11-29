@@ -72,6 +72,7 @@
        "points": 1,
        "read_aloud": "Say: \"Plot and label P (5, 9), Q (7, 4) and R (6, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-pre-1.png",
        "source_lesson": {
@@ -109,6 +110,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -143,6 +145,7 @@
        "points": 1,
        "read_aloud": "Say: \"A point is on the y-axis, 7 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -186,6 +189,7 @@
        "points": 1,
        "read_aloud": "Say: \"Plot and label P (5, 9), Q (8, 3) and R (6, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-post-1.png",
        "source_lesson": {
@@ -223,6 +227,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -257,6 +262,7 @@
        "points": 1,
        "read_aloud": "Say: \"A point is on the y-axis, 4 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -324,6 +330,7 @@
        "points": 1,
        "read_aloud": "Say: \"Plot and label P (5, 9), Q (7, 4) and R (6, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-pre-1.png",
        "source_lesson": {
@@ -361,6 +368,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -395,6 +403,7 @@
        "points": 1,
        "read_aloud": "Say: \"A point is on the y-axis, 7 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -438,6 +447,7 @@
        "points": 1,
        "read_aloud": "Say: \"Plot and label P (5, 9), Q (8, 3) and R (6, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-post-1.png",
        "source_lesson": {
@@ -475,6 +485,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -509,6 +520,7 @@
        "points": 1,
        "read_aloud": "Say: \"A point is on the y-axis, 4 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -576,6 +588,7 @@
        "points": 1,
        "read_aloud": "Say: \"Plot and label P (5, 9), Q (7, 4) and R (6, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-pre-1.png",
        "source_lesson": {
@@ -613,6 +626,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -647,6 +661,7 @@
        "points": 1,
        "read_aloud": "Say: \"A point is on the y-axis, 7 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -690,6 +705,7 @@
        "points": 1,
        "read_aloud": "Say: \"Plot and label P (5, 9), Q (8, 3) and R (6, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-post-1.png",
        "source_lesson": {
@@ -727,6 +743,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the coordinates of a point 4 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -761,6 +778,7 @@
        "points": 1,
        "read_aloud": "Say: \"A point is on the y-axis, 4 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {

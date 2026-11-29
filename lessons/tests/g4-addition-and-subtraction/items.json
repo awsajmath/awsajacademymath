@@ -136,6 +136,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 3,395 + 2,516. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-1.png",
        "source_lesson": {
@@ -171,6 +172,7 @@
        "points": 1,
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-2.png",
        "source_lesson": {
@@ -206,6 +208,7 @@
        "points": 1,
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-3.png",
        "source_lesson": {
@@ -242,8 +245,9 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. Round to the nearest 1,000.\" Do not read out numbers that are only in the picture.",
        "answer_line": "3,821 + 3,089 is about 7,000 True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -279,6 +283,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"2,800 + 1,300 = blank 4,100 − 1,300 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2,800 + 1,300 = ___ 4,100 − 1,300 = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-5.png",
        "source_lesson": {
@@ -315,6 +320,7 @@
        "points": 1,
        "read_aloud": "Say: \"Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Ben = ___ Altogether = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-6.png",
        "source_lesson": {
@@ -350,8 +356,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"2,560 − 907 blank 2,560 − 1,410\". Do not read out numbers that are only in the picture.",
        "answer_line": "2,560 − 907 ___ 2,560 − 1,410",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -384,6 +391,7 @@
        "points": 1,
        "read_aloud": "Say: \"83 + 58 = 80 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "The missing number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-8.png",
        "source_lesson": {
@@ -429,6 +437,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 6,425 + 2,336. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-1.png",
        "source_lesson": {
@@ -464,6 +473,7 @@
        "points": 1,
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-2.png",
        "source_lesson": {
@@ -499,6 +509,7 @@
        "points": 1,
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-3.png",
        "source_lesson": {
@@ -535,8 +546,9 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. Round to the nearest 1,000.\" Do not read out numbers that are only in the picture.",
        "answer_line": "4,851 + 3,099 is about 8,000 True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -570,6 +582,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"4,800 + 1,300 = blank 6,100 − 1,300 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "4,800 + 1,300 = ___ 6,100 − 1,300 = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-5.png",
        "source_lesson": {
@@ -606,6 +619,7 @@
        "points": 1,
        "read_aloud": "Say: \"Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Ben = ___ Altogether = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-6.png",
        "source_lesson": {
@@ -641,8 +655,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
        "answer_line": "5,560 − 717 ___ 5,560 − 2,380",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -675,6 +690,7 @@
        "points": 1,
        "read_aloud": "Say: \"73 + 58 = 70 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "The missing number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-8.png",
        "source_lesson": {
@@ -800,6 +816,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 3,395 + 2,516. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-1.png",
        "source_lesson": {
@@ -835,6 +852,7 @@
        "points": 1,
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-2.png",
        "source_lesson": {
@@ -870,6 +888,7 @@
        "points": 1,
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-3.png",
        "source_lesson": {
@@ -906,8 +925,9 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. Round to the nearest 1,000.\" Do not read out numbers that are only in the picture.",
        "answer_line": "3,821 + 3,089 is about 7,000 True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -943,6 +963,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"2,800 + 1,300 = blank 4,100 − 1,300 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2,800 + 1,300 = ___ 4,100 − 1,300 = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-5.png",
        "source_lesson": {
@@ -979,6 +1000,7 @@
        "points": 1,
        "read_aloud": "Say: \"Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Ben = ___ Altogether = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-6.png",
        "source_lesson": {
@@ -1014,8 +1036,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"2,560 − 907 blank 2,560 − 1,410\". Do not read out numbers that are only in the picture.",
        "answer_line": "2,560 − 907 ___ 2,560 − 1,410",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -1058,6 +1081,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 6,425 + 2,336. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-1.png",
        "source_lesson": {
@@ -1093,6 +1117,7 @@
        "points": 1,
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-2.png",
        "source_lesson": {
@@ -1128,6 +1153,7 @@
        "points": 1,
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-3.png",
        "source_lesson": {
@@ -1164,8 +1190,9 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. Round to the nearest 1,000.\" Do not read out numbers that are only in the picture.",
        "answer_line": "4,851 + 3,099 is about 8,000 True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -1199,6 +1226,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"4,800 + 1,300 = blank 6,100 − 1,300 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "4,800 + 1,300 = ___ 6,100 − 1,300 = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-5.png",
        "source_lesson": {
@@ -1235,6 +1263,7 @@
        "points": 1,
        "read_aloud": "Say: \"Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Ben = ___ Altogether = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-6.png",
        "source_lesson": {
@@ -1270,8 +1299,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
        "answer_line": "5,560 − 717 ___ 5,560 − 2,380",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -1376,6 +1406,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 3,395 + 2,516. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-1.png",
        "source_lesson": {
@@ -1411,6 +1442,7 @@
        "points": 1,
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-2.png",
        "source_lesson": {
@@ -1446,6 +1478,7 @@
        "points": 1,
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-3.png",
        "source_lesson": {
@@ -1482,8 +1515,9 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. Round to the nearest 1,000.\" Do not read out numbers that are only in the picture.",
        "answer_line": "3,821 + 3,089 is about 7,000 True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -1520,6 +1554,7 @@
        "points": 1,
        "read_aloud": "Say: \"Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Ben = ___ Altogether = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-5.png",
        "source_lesson": {
@@ -1565,6 +1600,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 6,425 + 2,336. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-1.png",
        "source_lesson": {
@@ -1600,6 +1636,7 @@
        "points": 1,
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-2.png",
        "source_lesson": {
@@ -1635,6 +1672,7 @@
        "points": 1,
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-3.png",
        "source_lesson": {
@@ -1671,8 +1709,9 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. Round to the nearest 1,000.\" Do not read out numbers that are only in the picture.",
        "answer_line": "4,851 + 3,099 is about 8,000 True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -1707,6 +1746,7 @@
        "points": 1,
        "read_aloud": "Say: \"Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Ben = ___ Altogether = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-5.png",
        "source_lesson": {

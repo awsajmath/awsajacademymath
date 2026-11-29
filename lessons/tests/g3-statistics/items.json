@@ -103,6 +103,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 circle = 3 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-pre-1.png",
        "source_lesson": {
@@ -136,6 +137,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many books did Sara read?\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ books",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-pre-2.png",
        "source_lesson": {
@@ -169,6 +171,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ more hours",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-pre-3.png",
        "source_lesson": {
@@ -199,6 +202,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ hours",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-pre-4.png",
        "source_lesson": {
@@ -238,6 +242,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 circle = 4 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-post-1.png",
        "source_lesson": {
@@ -271,6 +276,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many books did Sara read?\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ books",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-post-2.png",
        "source_lesson": {
@@ -304,6 +310,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ hours",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-post-3.png",
        "source_lesson": {
@@ -334,6 +341,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ more hours",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-post-4.png",
        "source_lesson": {
@@ -430,6 +438,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 circle = 3 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-pre-1.png",
        "source_lesson": {
@@ -463,6 +472,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many books did Sara read?\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ books",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-pre-2.png",
        "source_lesson": {
@@ -496,6 +506,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ more hours",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-pre-3.png",
        "source_lesson": {
@@ -526,6 +537,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ hours",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-pre-4.png",
        "source_lesson": {
@@ -565,6 +577,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 circle = 4 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-post-1.png",
        "source_lesson": {
@@ -598,6 +611,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many books did Sara read?\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ books",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-post-2.png",
        "source_lesson": {
@@ -631,6 +645,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ hours",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-post-3.png",
        "source_lesson": {
@@ -661,6 +676,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ more hours",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-post-4.png",
        "source_lesson": {
@@ -736,6 +752,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 circle = 3 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-1.png",
        "source_lesson": {
@@ -769,6 +786,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many books did Sara read?\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ books",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-2.png",
        "source_lesson": {
@@ -803,6 +821,7 @@
        "points": 1,
        "read_aloud": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": "True False",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-3.png",
        "source_lesson": {
@@ -842,6 +861,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 circle = 4 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-1.png",
        "source_lesson": {
@@ -875,6 +895,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many books did Sara read?\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ books",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-2.png",
        "source_lesson": {
@@ -908,6 +929,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-3.png",
        "source_lesson": {

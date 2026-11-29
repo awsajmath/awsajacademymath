@@ -199,7 +199,7 @@
  },
  "unit_tests": {
   "about": "Lesson-focused unit tests, every unit PK4-G5, three versions (Standard, Priority, Essential pacing), pre and post. Built by lessons/_kit/render_unit_test.py; items from real lesson problems (tests/lesson_items.py).",
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "units": [
    {
     "unit": "G2.NBT.1",
@@ -4364,7 +4364,7 @@
    "statistics-data": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
   },
   "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.",
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "strands": [
    {
     "slug": "counting-place-value",

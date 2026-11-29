@@ -385,7 +385,7 @@
        "id": "STA-G4-A1",
        "n": 1,
        "ccss": [
-        "4.OA.A.3"
+        "3.MD.B.3"
        ],
        "prompt": "Find how many blue pencils there are.",
        "kind": "number",
@@ -885,7 +885,7 @@
        "id": "STA-G4-B1",
        "n": 1,
        "ccss": [
-        "4.OA.A.3"
+        "3.MD.B.3"
        ],
        "prompt": "Find how many red pencils there are.",
        "kind": "number",

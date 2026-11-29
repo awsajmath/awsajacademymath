@@ -38,7 +38,14 @@ FIX = {
                                 '1.OA.C.6 (add and subtract within 20, doubles): decided by the curriculum lead')
        for f in 'AB' for n in (1, 2, 3)},
     'MDOG2A2': dict(ccss='2.OA.C.4', why=ABOVE + ' (3.OA.A.1, 3.OA.C.7)'), 'MDOG2B2': dict(ccss='2.OA.C.4', why=ABOVE + ' (3.OA.A.1, 3.OA.C.7)'),
-    'MDOG2A3': dict(ccss='2.NBT.A.2', why=ABOVE + ' (3.NBT.A.3)'), 'MDOG2B3': dict(ccss='2.NBT.A.2', why=ABOVE + ' (3.NBT.A.3)'),
+    **{f'MDOG2{f}3': dict(ccss='2.NBT.A.2', prompt=f'Use the ten frames to find how many {n} tens are.',
+                          read_aloud=f'Each counter is 10. There are {n} tens. How many is that?',
+                          why=ABOVE + ' (3.NBT.A.3); "x 10" is not G2 work: the item asks to count tens (2.NBT.A.2, count by 10s; curriculum lead, 29 Nov)')
+       for f, n in (('A', 13), ('B', 21))},
+    'MDOG4A1': dict(ccss='4.NBT.B.5', why='multiplying by a multiple of 10 is 4.NBT.B.5, not 4.OA.B.4 (curriculum lead, 29 Nov)'),
+    'MDOG4B1': dict(ccss='4.NBT.B.5', why='multiplying by a multiple of 10 is 4.NBT.B.5, not 4.OA.B.4 (curriculum lead, 29 Nov)'),
+    'STAG4A1': dict(ccss='3.MD.B.3', why='reading a table is 3.MD.B.3 (the prerequisite step), not 4.OA.A.3 (curriculum lead, 29 Nov)'),
+    'STAG4B1': dict(ccss='3.MD.B.3', why='reading a table is 3.MD.B.3 (the prerequisite step), not 4.OA.A.3 (curriculum lead, 29 Nov)'),
     'MDOG3A1': dict(ccss='3.OA.C.7', why=ABOVE + ' (4.OA.B.4)'), 'MDOG3B1': dict(ccss='3.OA.C.7', why=ABOVE + ' (4.OA.B.4)'),
     'STAG1B3': dict(prompt='Find how many more children like yellow than red.', why='"how many more like yellow" had no subject; parallel to Form A'),
     'MDOG3A3': dict(prompt='Find how many eggs are left from 4 boxes of 7 after 5 are used.',

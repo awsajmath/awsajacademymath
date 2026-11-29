@@ -169,6 +169,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "The number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-1.png",
        "source_lesson": {
@@ -199,6 +200,7 @@
        "points": 1,
        "read_aloud": "Say: \"Each small square is 1 hundredth. Write the shaded part as a decimal.\" Point to the picture. Read the answer line: \"blank hundredths The decimal is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ hundredths The decimal is ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-2.png",
        "source_lesson": {
@@ -229,8 +231,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"5 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "5 10 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
@@ -267,8 +270,9 @@
        "points": 1,
        "read_aloud": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
        "answer_line": "6 10 6 tenths 0.06 6 100",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
@@ -301,6 +305,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-5.png",
        "source_lesson": {
@@ -331,6 +336,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-6.png",
        "source_lesson": {
@@ -362,6 +368,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-7.png",
        "source_lesson": {
@@ -392,8 +399,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/4 = ___ 3/5 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
@@ -431,6 +439,7 @@
        "points": 1,
        "read_aloud": "Say: \"Each small square is 1 hundredth. Write the shaded part as a decimal.\" Point to the picture. Read the answer line: \"blank hundredths The decimal is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ hundredths The decimal is ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-1.png",
        "source_lesson": {
@@ -461,6 +470,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "The number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-2.png",
        "source_lesson": {
@@ -491,8 +501,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"2 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2 10 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
@@ -529,8 +540,9 @@
        "points": 1,
        "read_aloud": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
        "answer_line": "9 10 9 tenths 0.09 9 100",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
@@ -563,6 +575,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-5.png",
        "source_lesson": {
@@ -593,6 +606,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-6.png",
        "source_lesson": {
@@ -623,8 +637,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/4 = ___ 3/5 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
@@ -654,6 +669,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-8.png",
        "source_lesson": {
@@ -816,6 +832,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "The number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-1.png",
        "source_lesson": {
@@ -846,6 +863,7 @@
        "points": 1,
        "read_aloud": "Say: \"Each small square is 1 hundredth. Write the shaded part as a decimal.\" Point to the picture. Read the answer line: \"blank hundredths The decimal is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ hundredths The decimal is ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-2.png",
        "source_lesson": {
@@ -876,8 +894,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"5 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "5 10 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
@@ -914,8 +933,9 @@
        "points": 1,
        "read_aloud": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
        "answer_line": "6 10 6 tenths 0.06 6 100",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
@@ -948,6 +968,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-5.png",
        "source_lesson": {
@@ -978,6 +999,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-6.png",
        "source_lesson": {
@@ -1009,6 +1031,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-7.png",
        "source_lesson": {
@@ -1039,8 +1062,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/4 = ___ 3/5 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-8.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
@@ -1078,6 +1102,7 @@
        "points": 1,
        "read_aloud": "Say: \"Each small square is 1 hundredth. Write the shaded part as a decimal.\" Point to the picture. Read the answer line: \"blank hundredths The decimal is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ hundredths The decimal is ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-1.png",
        "source_lesson": {
@@ -1108,6 +1133,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "The number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-2.png",
        "source_lesson": {
@@ -1138,8 +1164,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"2 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2 10 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
@@ -1176,8 +1203,9 @@
        "points": 1,
        "read_aloud": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
        "answer_line": "9 10 9 tenths 0.09 9 100",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
@@ -1210,6 +1238,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-5.png",
        "source_lesson": {
@@ -1240,6 +1269,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-6.png",
        "source_lesson": {
@@ -1270,8 +1300,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/4 = ___ 3/5 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
@@ -1301,6 +1332,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-8.png",
        "source_lesson": {
@@ -1463,6 +1495,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "The number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-1.png",
        "source_lesson": {
@@ -1493,6 +1526,7 @@
        "points": 1,
        "read_aloud": "Say: \"Each small square is 1 hundredth. Write the shaded part as a decimal.\" Point to the picture. Read the answer line: \"blank hundredths The decimal is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ hundredths The decimal is ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-2.png",
        "source_lesson": {
@@ -1523,8 +1557,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"5 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "5 10 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
@@ -1561,8 +1596,9 @@
        "points": 1,
        "read_aloud": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
        "answer_line": "6 10 6 tenths 0.06 6 100",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
@@ -1595,6 +1631,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-5.png",
        "source_lesson": {
@@ -1625,6 +1662,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-6.png",
        "source_lesson": {
@@ -1656,6 +1694,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-7.png",
        "source_lesson": {
@@ -1686,8 +1725,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/4 = ___ 3/5 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-8.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
@@ -1725,6 +1765,7 @@
        "points": 1,
        "read_aloud": "Say: \"Each small square is 1 hundredth. Write the shaded part as a decimal.\" Point to the picture. Read the answer line: \"blank hundredths The decimal is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ hundredths The decimal is ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-1.png",
        "source_lesson": {
@@ -1755,6 +1796,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "The number is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-2.png",
        "source_lesson": {
@@ -1785,8 +1827,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"2 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2 10 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
@@ -1823,8 +1866,9 @@
        "points": 1,
        "read_aloud": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
        "answer_line": "9 10 9 tenths 0.09 9 100",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
@@ -1857,6 +1901,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-5.png",
        "source_lesson": {
@@ -1887,6 +1932,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the fraction and the decimal.\" Point to the picture. Read the answer line: \"blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-6.png",
        "source_lesson": {
@@ -1917,8 +1963,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/4 = ___ 3/5 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-7.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
@@ -1948,6 +1995,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-8.png",
        "source_lesson": {

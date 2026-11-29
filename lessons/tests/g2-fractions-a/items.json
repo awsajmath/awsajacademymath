@@ -128,6 +128,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ rows ___ in each row ___ squares",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-1.png",
        "source_lesson": {
@@ -158,6 +159,7 @@
        "points": 1,
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ squares",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-2.png",
        "source_lesson": {
@@ -188,6 +190,7 @@
        "points": 1,
        "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ thirds = 1 whole",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-3.png",
        "source_lesson": {
@@ -222,6 +225,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 third 1 half 2 halves",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-4.png",
        "source_lesson": {
@@ -261,6 +265,7 @@
        "points": 1,
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ squares",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-1.png",
        "source_lesson": {
@@ -291,6 +296,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ rows ___ in each row ___ squares",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-2.png",
        "source_lesson": {
@@ -325,6 +331,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 third 1 half 2 halves",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-3.png",
        "source_lesson": {
@@ -355,6 +362,7 @@
        "points": 1,
        "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ thirds = 1 whole",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-4.png",
        "source_lesson": {
@@ -476,6 +484,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ rows ___ in each row ___ squares",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-1.png",
        "source_lesson": {
@@ -506,6 +515,7 @@
        "points": 1,
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ squares",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-2.png",
        "source_lesson": {
@@ -536,6 +546,7 @@
        "points": 1,
        "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ thirds = 1 whole",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-3.png",
        "source_lesson": {
@@ -570,6 +581,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 third 1 half 2 halves",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-4.png",
        "source_lesson": {
@@ -609,6 +621,7 @@
        "points": 1,
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ squares",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-1.png",
        "source_lesson": {
@@ -639,6 +652,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ rows ___ in each row ___ squares",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-2.png",
        "source_lesson": {
@@ -673,6 +687,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 third 1 half 2 halves",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-3.png",
        "source_lesson": {
@@ -703,6 +718,7 @@
        "points": 1,
        "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ thirds = 1 whole",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-4.png",
        "source_lesson": {
@@ -824,6 +840,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ rows ___ in each row ___ squares",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-1.png",
        "source_lesson": {
@@ -854,6 +871,7 @@
        "points": 1,
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ squares",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-2.png",
        "source_lesson": {
@@ -884,6 +902,7 @@
        "points": 1,
        "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ thirds = 1 whole",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-3.png",
        "source_lesson": {
@@ -918,6 +937,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 third 1 half 2 halves",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-4.png",
        "source_lesson": {
@@ -957,6 +977,7 @@
        "points": 1,
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ squares",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-1.png",
        "source_lesson": {
@@ -987,6 +1008,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ rows ___ in each row ___ squares",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-2.png",
        "source_lesson": {
@@ -1021,6 +1043,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 third 1 half 2 halves",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-3.png",
        "source_lesson": {
@@ -1051,6 +1074,7 @@
        "points": 1,
        "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ thirds = 1 whole",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-4.png",
        "source_lesson": {

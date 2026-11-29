@@ -282,6 +282,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture. Read the answer line: \"43 + 25 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "43 + 25 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-1.png",
        "source_lesson": {
@@ -313,6 +314,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-2.png",
        "source_lesson": {
@@ -347,8 +349,9 @@
        "points": 1,
        "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"5 m 4 cm 88 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "5 m 4 cm 88 cm ___ , ___ , ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Metres_centimetres_and_millimetres",
         "title": "Meters, centimeters and millimeters",
@@ -382,8 +385,9 @@
        "points": 1,
        "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"1 m 4 cm · 120 cm · 1 m blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 m 4 cm · 120 cm · 1 m ___ , ___ , ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -416,6 +420,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the column subtraction. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-5.png",
        "source_lesson": {
@@ -452,6 +457,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the eraser in inches and in centimeters.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches ___ cm",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-6.png",
        "source_lesson": {
@@ -482,6 +488,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the ribbon to the nearest inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-7.png",
        "source_lesson": {
@@ -512,6 +519,7 @@
        "points": 1,
        "read_aloud": "Say: \"The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"60 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
        "answer_line": "60 + / − 16 = ? ? = ___ in",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-pre-8.png",
        "source_lesson": {
@@ -556,6 +564,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture. Read the answer line: \"86 − 34 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "86 − 34 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-1.png",
        "source_lesson": {
@@ -587,6 +596,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-2.png",
        "source_lesson": {
@@ -621,8 +631,9 @@
        "points": 1,
        "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"5 m 3 cm 88 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "5 m 3 cm 88 cm ___ , ___ , ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Metres_centimetres_and_millimetres",
         "title": "Meters, centimeters and millimeters",
@@ -656,8 +667,9 @@
        "points": 1,
        "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"1 m 4 cm · 160 cm · 1 m blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 m 4 cm · 160 cm · 1 m ___ , ___ , ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -690,6 +702,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the column subtraction. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-5.png",
        "source_lesson": {
@@ -726,6 +739,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the glue stick in inches and in centimeters.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches ___ cm",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-6.png",
        "source_lesson": {
@@ -756,6 +770,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the crayon to the nearest centimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-7.png",
        "source_lesson": {
@@ -786,6 +801,7 @@
        "points": 1,
        "read_aloud": "Say: \"The mat is 30 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"30 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
        "answer_line": "30 + / − 16 = ? ? = ___ in",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-standard-post-8.png",
        "source_lesson": {
@@ -1061,6 +1077,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture. Read the answer line: \"43 + 25 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "43 + 25 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-1.png",
        "source_lesson": {
@@ -1092,6 +1109,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-2.png",
        "source_lesson": {
@@ -1127,6 +1145,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the straw.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm and ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-3.png",
        "source_lesson": {
@@ -1158,8 +1177,9 @@
        "points": 1,
        "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"1 m 4 cm · 120 cm · 1 m blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 m 4 cm · 120 cm · 1 m ___ , ___ , ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -1192,6 +1212,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the column subtraction. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-5.png",
        "source_lesson": {
@@ -1228,6 +1249,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the eraser in inches and in centimeters.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches ___ cm",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-6.png",
        "source_lesson": {
@@ -1258,6 +1280,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the ribbon to the nearest inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-7.png",
        "source_lesson": {
@@ -1288,6 +1311,7 @@
        "points": 1,
        "read_aloud": "Say: \"The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"60 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
        "answer_line": "60 + / − 16 = ? ? = ___ in",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-pre-8.png",
        "source_lesson": {
@@ -1332,6 +1356,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture. Read the answer line: \"86 − 34 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "86 − 34 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-1.png",
        "source_lesson": {
@@ -1363,6 +1388,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-2.png",
        "source_lesson": {
@@ -1398,6 +1424,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm and ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-3.png",
        "source_lesson": {
@@ -1429,8 +1456,9 @@
        "points": 1,
        "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"1 m 4 cm · 160 cm · 1 m blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 m 4 cm · 160 cm · 1 m ___ , ___ , ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -1463,6 +1491,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the column subtraction. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-5.png",
        "source_lesson": {
@@ -1499,6 +1528,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the glue stick in inches and in centimeters.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches ___ cm",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-6.png",
        "source_lesson": {
@@ -1529,6 +1559,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the crayon to the nearest centimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-7.png",
        "source_lesson": {
@@ -1559,6 +1590,7 @@
        "points": 1,
        "read_aloud": "Say: \"The mat is 30 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"30 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
        "answer_line": "30 + / − 16 = ? ? = ___ in",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-priority-post-8.png",
        "source_lesson": {
@@ -1834,6 +1866,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture. Read the answer line: \"43 + 25 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "43 + 25 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-1.png",
        "source_lesson": {
@@ -1865,6 +1898,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-2.png",
        "source_lesson": {
@@ -1900,6 +1934,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the straw.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm and ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-3.png",
        "source_lesson": {
@@ -1931,8 +1966,9 @@
        "points": 1,
        "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"1 m 4 cm · 120 cm · 1 m blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 m 4 cm · 120 cm · 1 m ___ , ___ , ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -1965,6 +2001,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the column subtraction. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-5.png",
        "source_lesson": {
@@ -2001,6 +2038,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the eraser in inches and in centimeters.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches ___ cm",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-6.png",
        "source_lesson": {
@@ -2031,6 +2069,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the ribbon to the nearest inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-7.png",
        "source_lesson": {
@@ -2061,6 +2100,7 @@
        "points": 1,
        "read_aloud": "Say: \"The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"60 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
        "answer_line": "60 + / − 16 = ? ? = ___ in",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-pre-8.png",
        "source_lesson": {
@@ -2105,6 +2145,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture. Read the answer line: \"86 − 34 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "86 − 34 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-1.png",
        "source_lesson": {
@@ -2136,6 +2177,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the line in millimeters.\" Point to the picture. Read the answer line: \"blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-2.png",
        "source_lesson": {
@@ -2171,6 +2213,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm and ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-3.png",
        "source_lesson": {
@@ -2202,8 +2245,9 @@
        "points": 1,
        "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"1 m 4 cm · 160 cm · 1 m blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 m 4 cm · 160 cm · 1 m ___ , ___ , ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -2236,6 +2280,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the column subtraction. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-5.png",
        "source_lesson": {
@@ -2272,6 +2317,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the glue stick in inches and in centimeters.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches ___ cm",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-6.png",
        "source_lesson": {
@@ -2302,6 +2348,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the length of the crayon to the nearest centimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-7.png",
        "source_lesson": {
@@ -2332,6 +2379,7 @@
        "points": 1,
        "read_aloud": "Say: \"The mat is 30 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"30 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
        "answer_line": "30 + / − 16 = ? ? = ___ in",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-length-and-perimeter/img/G2_MD_1-essential-post-8.png",
        "source_lesson": {

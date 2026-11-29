@@ -248,6 +248,7 @@
        "points": 1,
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-1.png",
        "source_lesson": {
@@ -280,6 +281,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area of each part. Add.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-2.png",
        "source_lesson": {
@@ -310,6 +312,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the perimeter of the rectangle.\" Point to the picture. Read the answer line: \"blank + blank + blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ + ___ + ___ + ___ = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-3.png",
        "source_lesson": {
@@ -345,6 +348,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the missing side.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ m",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-4.png",
        "source_lesson": {
@@ -378,8 +382,9 @@
        "points": 1,
        "read_aloud": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
@@ -412,6 +417,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the perimeter of the triangle.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-6.png",
        "source_lesson": {
@@ -447,6 +453,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ g",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-7.png",
        "source_lesson": {
@@ -480,6 +487,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-8.png",
        "source_lesson": {
@@ -519,6 +527,7 @@
        "points": 1,
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-1.png",
        "source_lesson": {
@@ -551,6 +560,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area of the L shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-2.png",
        "source_lesson": {
@@ -581,6 +591,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the perimeter of the rectangle.\" Point to the picture. Read the answer line: \"blank + blank + blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ + ___ + ___ + ___ = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-3.png",
        "source_lesson": {
@@ -616,6 +627,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the missing side.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ m",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-4.png",
        "source_lesson": {
@@ -649,8 +661,9 @@
        "points": 1,
        "read_aloud": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
@@ -683,6 +696,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the perimeter of the triangle.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-6.png",
        "source_lesson": {
@@ -717,6 +731,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ g",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-7.png",
        "source_lesson": {
@@ -750,6 +765,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the crayon to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-8.png",
        "source_lesson": {
@@ -931,6 +947,7 @@
        "points": 1,
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-1.png",
        "source_lesson": {
@@ -963,6 +980,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
        "answer_line": "Area = ___ square units",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-2.png",
        "source_lesson": {
@@ -999,6 +1017,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area of each part. Add.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-3.png",
        "source_lesson": {
@@ -1029,6 +1048,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the perimeter of the rectangle.\" Point to the picture. Read the answer line: \"blank + blank + blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ + ___ + ___ + ___ = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-4.png",
        "source_lesson": {
@@ -1064,6 +1084,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "answer_line": "The perimeter is ___ cm.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-5.png",
        "source_lesson": {
@@ -1099,8 +1120,9 @@
        "points": 1,
        "read_aloud": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
@@ -1134,6 +1156,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ g",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-7.png",
        "source_lesson": {
@@ -1167,6 +1190,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-8.png",
        "source_lesson": {
@@ -1206,6 +1230,7 @@
        "points": 1,
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-1.png",
        "source_lesson": {
@@ -1238,6 +1263,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
        "answer_line": "Area = ___ square units",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-2.png",
        "source_lesson": {
@@ -1274,6 +1300,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area of the L shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-3.png",
        "source_lesson": {
@@ -1304,6 +1331,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the perimeter of the rectangle.\" Point to the picture. Read the answer line: \"blank + blank + blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ + ___ + ___ + ___ = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-4.png",
        "source_lesson": {
@@ -1339,6 +1367,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "answer_line": "The perimeter is ___ cm.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-5.png",
        "source_lesson": {
@@ -1374,8 +1403,9 @@
        "points": 1,
        "read_aloud": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
@@ -1409,6 +1439,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ g",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-7.png",
        "source_lesson": {
@@ -1442,6 +1473,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the crayon to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-8.png",
        "source_lesson": {
@@ -1623,6 +1655,7 @@
        "points": 1,
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-1.png",
        "source_lesson": {
@@ -1655,6 +1688,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
        "answer_line": "Area = ___ square units",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-2.png",
        "source_lesson": {
@@ -1691,6 +1725,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area of each part. Add.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-3.png",
        "source_lesson": {
@@ -1721,6 +1756,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the perimeter of the rectangle.\" Point to the picture. Read the answer line: \"blank + blank + blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ + ___ + ___ + ___ = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-4.png",
        "source_lesson": {
@@ -1756,6 +1792,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "answer_line": "The perimeter is ___ cm.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-5.png",
        "source_lesson": {
@@ -1791,8 +1828,9 @@
        "points": 1,
        "read_aloud": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
@@ -1826,6 +1864,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ g",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-7.png",
        "source_lesson": {
@@ -1859,6 +1898,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-8.png",
        "source_lesson": {
@@ -1898,6 +1938,7 @@
        "points": 1,
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-1.png",
        "source_lesson": {
@@ -1930,6 +1971,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
        "answer_line": "Area = ___ square units",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-2.png",
        "source_lesson": {
@@ -1966,6 +2008,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the area of the L shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-3.png",
        "source_lesson": {
@@ -1996,6 +2039,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the perimeter of the rectangle.\" Point to the picture. Read the answer line: \"blank + blank + blank + blank = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ + ___ + ___ + ___ = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-4.png",
        "source_lesson": {
@@ -2031,6 +2075,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "answer_line": "The perimeter is ___ cm.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-5.png",
        "source_lesson": {
@@ -2066,8 +2111,9 @@
        "points": 1,
        "read_aloud": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-6.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
@@ -2101,6 +2147,7 @@
        "points": 1,
        "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ g",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-7.png",
        "source_lesson": {
@@ -2134,6 +2181,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the crayon to the nearest quarter inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-8.png",
        "source_lesson": {

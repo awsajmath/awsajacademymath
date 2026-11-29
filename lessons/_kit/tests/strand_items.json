@@ -2,7 +2,7 @@
  "about": "Strand-test items (Phase 3, HANDOFF_STREAMS 5.1-5.2): 7 strands x PK..G5 x Forms A (pre) and B (post) x 3 items. Imported from the Google Sheet \"Strand test items (draft)\" (Claude Duet, 28 Nov; verbatim export in strand_items_sheet.json) with the fixes in strand_items_build.py FIX (listed in STRAND_ITEMS_REVIEW.md). Every item is a real lesson problem with that lesson's picture (render: the helper call, evaluated in the source def module). Blank items and keys only: no student data.",
  "generated": "2026-11-28",
  "count": 294,
- "gate": "0 FAIL, 131 WARN",
+ "gate": "0 FAIL, 135 WARN",
  "normalize": [
   "strip",
   "lowercase",
@@ -847,7 +847,7 @@
    "ccss": [
     "2.NBT.A.2"
    ],
-   "prompt": "Use the ten frames to find 13 × 10.",
+   "prompt": "Use the ten frames to find how many 13 tens are.",
    "answer": "130",
    "accept": [
     "130",
@@ -859,7 +859,7 @@
    "kind": "number",
    "choices": [],
    "picture": "tf10(13, cell=34): yellow tens counters (each labeled 10), 1 full ten frame and 3 more",
-   "read_aloud": "Each counter is 10. Use the ten frames. 13 times 10 equals what?",
+   "read_aloud": "Each counter is 10. There are 13 tens. How many is that?",
    "role": "Core of the grade's units: multiples of 10 (× 10)",
    "source_lesson": "g2-multiples-of-10",
    "source_title": "Multiples of 10",
@@ -874,7 +874,7 @@
    },
    "review": [
     {
-     "change": "dropped the code(s) above the grade (3.NBT.A.3)",
+     "change": "dropped the code(s) above the grade (3.NBT.A.3); \"x 10\" is not G2 work: the item asks to count tens (2.NBT.A.2, count by 10s; curriculum lead, 29 Nov)",
      "flag": false
     }
    ]
@@ -975,7 +975,7 @@
    "ccss": [
     "2.NBT.A.2"
    ],
-   "prompt": "Use the ten frames to find 21 × 10.",
+   "prompt": "Use the ten frames to find how many 21 tens are.",
    "answer": "210",
    "accept": [
     "210",
@@ -987,7 +987,7 @@
    "kind": "number",
    "choices": [],
    "picture": "tf10(21, cell=30): yellow tens counters (each labeled 10), 2 full ten frames and 1 more",
-   "read_aloud": "Each counter is 10. Use the ten frames. 21 times 10 equals what?",
+   "read_aloud": "Each counter is 10. There are 21 tens. How many is that?",
    "role": "Core of the grade's units: multiples of 10 (× 10)",
    "source_lesson": "g2-multiples-of-10",
    "source_title": "Multiples of 10",
@@ -1002,7 +1002,7 @@
    },
    "review": [
     {
-     "change": "dropped the code(s) above the grade (3.NBT.A.3)",
+     "change": "dropped the code(s) above the grade (3.NBT.A.3); \"x 10\" is not G2 work: the item asks to count tens (2.NBT.A.2, count by 10s; curriculum lead, 29 Nov)",
      "flag": false
     }
    ]
@@ -1266,7 +1266,7 @@
    "item": 1,
    "unit": "G4.OA.1",
    "ccss": [
-    "4.OA.B.4"
+    "4.NBT.B.5"
    ],
    "prompt": "Find 4 × 30 in 2 steps.",
    "answer": "120",
@@ -1292,7 +1292,13 @@
    "changed_in_rework": "Base ten picture had no lesson source; now the lesson's 2-step chain; CCSS from the lesson; Visual matched to lesson",
    "render": {
     "svg": "C(['4', None, None], ['× 3', '× 10'])"
-   }
+   },
+   "review": [
+    {
+     "change": "multiplying by a multiple of 10 is 4.NBT.B.5, not 4.OA.B.4 (curriculum lead, 29 Nov)",
+     "flag": false
+    }
+   ]
   },
   {
    "id": "MDO-G4-A2",
@@ -1393,7 +1399,7 @@
    "item": 1,
    "unit": "G4.OA.1",
    "ccss": [
-    "4.OA.B.4"
+    "4.NBT.B.5"
    ],
    "prompt": "Find 6 × 50 in 2 steps.",
    "answer": "300",
@@ -1418,7 +1424,13 @@
    "changed_in_rework": "Base ten picture had no lesson source; now the lesson's 2-step chain; CCSS from the lesson; Visual matched to lesson",
    "render": {
     "svg": "C(['6', None, None], ['× 5', '× 10'])"
-   }
+   },
+   "review": [
+    {
+     "change": "multiplying by a multiple of 10 is 4.NBT.B.5, not 4.OA.B.4 (curriculum lead, 29 Nov)",
+     "flag": false
+    }
+   ]
   },
   {
    "id": "MDO-G4-B2",
@@ -11378,7 +11390,7 @@
    "item": 1,
    "unit": "G4.MD.2",
    "ccss": [
-    "4.OA.A.3"
+    "3.MD.B.3"
    ],
    "prompt": "Find how many blue pencils there are.",
    "answer": "13",
@@ -11403,7 +11415,13 @@
    "changed_in_rework": "New item: old one (read a line graph) had no G4 lesson in this strand; line graphs are taught in G5",
    "render": {
     "svg": "ttable(['', 'Red', 'Blue'], [['Pens', 10, 7], ['Pencils', 6, 13]], cw=[150, 100, 100])"
-   }
+   },
+   "review": [
+    {
+     "change": "reading a table is 3.MD.B.3 (the prerequisite step), not 4.OA.A.3 (curriculum lead, 29 Nov)",
+     "flag": false
+    }
+   ]
   },
   {
    "id": "STA-G4-A2",
@@ -11504,7 +11522,7 @@
    "item": 1,
    "unit": "G4.MD.2",
    "ccss": [
-    "4.OA.A.3"
+    "3.MD.B.3"
    ],
    "prompt": "Find how many red pencils there are.",
    "answer": "8",
@@ -11529,7 +11547,13 @@
    "changed_in_rework": "New item: old one (read a line graph) had no G4 lesson in this strand; line graphs are taught in G5",
    "render": {
     "svg": "ttable(['', 'Red', 'Blue'], [['Pens', 15, 4], ['Pencils', 8, 11]], cw=[150, 100, 100])"
-   }
+   },
+   "review": [
+    {
+     "change": "reading a table is 3.MD.B.3 (the prerequisite step), not 4.OA.A.3 (curriculum lead, 29 Nov)",
+     "flag": false
+    }
+   ]
   },
   {
    "id": "STA-G4-B2",

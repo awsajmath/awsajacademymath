@@ -154,6 +154,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-pre-1.png",
        "source_lesson": {
@@ -185,8 +186,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"2360325 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2360325 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -217,6 +219,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write 2,615,307 in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-pre-3.png",
        "source_lesson": {
@@ -248,6 +251,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 57 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-pre-4.png",
        "source_lesson": {
@@ -283,6 +287,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
        "answer_line": "The arrow points to ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-pre-5.png",
        "source_lesson": {
@@ -316,6 +321,7 @@
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-pre-6.png",
        "source_lesson": {
@@ -352,6 +358,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 283,815 to the nearest 10,000.\" Point to the picture. Read the answer line: \"Rounded to the nearest 10,000: blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Rounded to the nearest 10,000: ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-pre-7.png",
        "source_lesson": {
@@ -396,6 +403,7 @@
        "points": 1,
        "read_aloud": "Say: \"Partition 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-post-1.png",
        "source_lesson": {
@@ -427,8 +435,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"1360305 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1360305 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -460,6 +469,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-post-3.png",
        "source_lesson": {
@@ -491,6 +501,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 77 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-post-4.png",
        "source_lesson": {
@@ -526,6 +537,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
        "answer_line": "The arrow points to ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-post-5.png",
        "source_lesson": {
@@ -559,6 +571,7 @@
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-post-6.png",
        "source_lesson": {
@@ -595,6 +608,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 293,815 to the nearest 10,000.\" Point to the picture. Read the answer line: \"Rounded to the nearest 10,000: blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Rounded to the nearest 10,000: ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-post-7.png",
        "source_lesson": {
@@ -746,6 +760,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-pre-1.png",
        "source_lesson": {
@@ -777,8 +792,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"2360325 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2360325 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -809,6 +825,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write 2,615,307 in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-pre-3.png",
        "source_lesson": {
@@ -840,6 +857,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 57 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-pre-4.png",
        "source_lesson": {
@@ -875,6 +893,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
        "answer_line": "The arrow points to ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-pre-5.png",
        "source_lesson": {
@@ -908,6 +927,7 @@
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-pre-6.png",
        "source_lesson": {
@@ -944,6 +964,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 283,815 to the nearest 10,000.\" Point to the picture. Read the answer line: \"Rounded to the nearest 10,000: blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Rounded to the nearest 10,000: ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-pre-7.png",
        "source_lesson": {
@@ -988,6 +1009,7 @@
        "points": 1,
        "read_aloud": "Say: \"Partition 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-post-1.png",
        "source_lesson": {
@@ -1019,8 +1041,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"1360305 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1360305 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -1052,6 +1075,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-post-3.png",
        "source_lesson": {
@@ -1083,6 +1107,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 77 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-post-4.png",
        "source_lesson": {
@@ -1118,6 +1143,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
        "answer_line": "The arrow points to ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-post-5.png",
        "source_lesson": {
@@ -1151,6 +1177,7 @@
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-post-6.png",
        "source_lesson": {
@@ -1187,6 +1214,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 293,815 to the nearest 10,000.\" Point to the picture. Read the answer line: \"Rounded to the nearest 10,000: blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Rounded to the nearest 10,000: ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-post-7.png",
        "source_lesson": {
@@ -1338,6 +1366,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-1.png",
        "source_lesson": {
@@ -1369,8 +1398,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"2360325 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2360325 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -1401,6 +1431,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write 2,615,307 in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-3.png",
        "source_lesson": {
@@ -1432,6 +1463,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 57 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-4.png",
        "source_lesson": {
@@ -1467,6 +1499,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
        "answer_line": "The arrow points to ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-5.png",
        "source_lesson": {
@@ -1500,6 +1533,7 @@
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-6.png",
        "source_lesson": {
@@ -1536,6 +1570,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 283,815 to the nearest 10,000.\" Point to the picture. Read the answer line: \"Rounded to the nearest 10,000: blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Rounded to the nearest 10,000: ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-7.png",
        "source_lesson": {
@@ -1580,6 +1615,7 @@
        "points": 1,
        "read_aloud": "Say: \"Partition 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-1.png",
        "source_lesson": {
@@ -1611,8 +1647,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"1360305 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1360305 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -1644,6 +1681,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-3.png",
        "source_lesson": {
@@ -1675,6 +1713,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 77 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-4.png",
        "source_lesson": {
@@ -1710,6 +1749,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
        "answer_line": "The arrow points to ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-5.png",
        "source_lesson": {
@@ -1743,6 +1783,7 @@
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-6.png",
        "source_lesson": {
@@ -1779,6 +1820,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 293,815 to the nearest 10,000.\" Point to the picture. Read the answer line: \"Rounded to the nearest 10,000: blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Rounded to the nearest 10,000: ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-7.png",
        "source_lesson": {

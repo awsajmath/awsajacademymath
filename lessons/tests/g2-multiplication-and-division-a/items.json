@@ -259,6 +259,7 @@
        "points": 1,
        "read_aloud": "Say: \"There are 64 cats and 35 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"64 + 35 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "64 + 35 = ? ? = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-1.png",
        "source_lesson": {
@@ -283,18 +284,19 @@
         "2.OA.A.1"
        ],
        "prompt": "76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "−, +",
+       "answer": "83",
        "answer_full": "−, + · 76 − 28 = 48 · 48 + 35 = 83",
        "accept": [
-        "−, +"
+        "83"
        ],
        "points": 1,
        "read_aloud": "Say: \"76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -319,16 +321,17 @@
         "2.OA.C.4"
        ],
        "prompt": "Write the multiplication for the columns.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "5 columns of 2",
+       "answer": "10",
        "answer_full": "5 columns of 2. 5 × 2 = 10",
        "accept": [
-        "5 columns of 2"
+        "10"
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-3.png",
        "source_lesson": {
@@ -364,6 +367,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-4.png",
        "source_lesson": {
@@ -395,6 +399,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-5.png",
        "source_lesson": {
@@ -425,6 +430,7 @@
        "points": 1,
        "read_aloud": "Say: \"An array has 6 groups of 3. Write one × fact and one ÷ fact.\" Point to the picture. Read the answer line: \"blank × blank = blank blank ÷ blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-6.png",
        "source_lesson": {
@@ -455,6 +461,7 @@
        "points": 1,
        "read_aloud": "Say: \"An array has 4 rows of 5. Write two × facts.\" Point to the picture. Read the answer line: \"blank × blank = blank blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-7.png",
        "source_lesson": {
@@ -477,14 +484,15 @@
        "prompt": "Circle the pairs. Is 15 odd or even?",
        "kind": "text",
        "choices": [],
-       "answer": "7 pairs",
+       "answer": "15 is odd",
        "answer_full": "7 pairs. 1 left over. 15 is odd.",
        "accept": [
-        "7 pairs"
+        "15 is odd"
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the pairs. Is 15 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 15 is odd even\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ pairs. ___ left over. 15 is odd even",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-8.png",
        "source_lesson": {
@@ -524,6 +532,7 @@
        "points": 1,
        "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "24 + 15 = ? ? = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-1.png",
        "source_lesson": {
@@ -548,18 +557,19 @@
         "2.OA.A.1"
        ],
        "prompt": "76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "−, +",
+       "answer": "93",
        "answer_full": "−, + · 76 − 28 = 48 · 48 + 45 = 93",
        "accept": [
-        "−, +"
+        "93"
        ],
        "points": 1,
        "read_aloud": "Say: \"76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -584,16 +594,17 @@
         "2.OA.C.4"
        ],
        "prompt": "Write the multiplication for the columns.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "6 columns of 5",
+       "answer": "30",
        "answer_full": "6 columns of 5. 6 × 5 = 30",
        "accept": [
-        "6 columns of 5"
+        "30"
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-3.png",
        "source_lesson": {
@@ -629,6 +640,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count back in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-4.png",
        "source_lesson": {
@@ -660,6 +672,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 10s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-5.png",
        "source_lesson": {
@@ -690,6 +703,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use 12 × 3 = 36 to find 14 × 3.\" Point to the picture. Read the answer line: \"14 × 3 = 36 + blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "14 × 3 = 36 + ___ = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-6.png",
        "source_lesson": {
@@ -720,6 +734,7 @@
        "points": 1,
        "read_aloud": "Say: \"Double it twice to find 6 × 4.\" Point to the picture. Read the answer line: \"6 × 4 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "6 × 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-7.png",
        "source_lesson": {
@@ -742,14 +757,15 @@
        "prompt": "Circle the pairs. Is 7 odd or even?",
        "kind": "text",
        "choices": [],
-       "answer": "3 pairs",
+       "answer": "7 is odd",
        "answer_full": "3 pairs. 1 left over. 7 is odd.",
        "accept": [
-        "3 pairs"
+        "7 is odd"
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the pairs. Is 7 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 7 is odd even\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ pairs. ___ left over. 7 is odd even",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-8.png",
        "source_lesson": {
@@ -1002,6 +1018,7 @@
        "points": 1,
        "read_aloud": "Say: \"There are 64 cats and 35 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"64 + 35 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "64 + 35 = ? ? = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-1.png",
        "source_lesson": {
@@ -1026,18 +1043,19 @@
         "2.OA.A.1"
        ],
        "prompt": "76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "−, +",
+       "answer": "83",
        "answer_full": "−, + · 76 − 28 = 48 · 48 + 35 = 83",
        "accept": [
-        "−, +"
+        "83"
        ],
        "points": 1,
        "read_aloud": "Say: \"76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -1062,16 +1080,17 @@
         "2.OA.C.4"
        ],
        "prompt": "Write the multiplication for the columns.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "5 columns of 2",
+       "answer": "10",
        "answer_full": "5 columns of 2. 5 × 2 = 10",
        "accept": [
-        "5 columns of 2"
+        "10"
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-3.png",
        "source_lesson": {
@@ -1107,6 +1126,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-4.png",
        "source_lesson": {
@@ -1138,6 +1158,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-5.png",
        "source_lesson": {
@@ -1168,6 +1189,7 @@
        "points": 1,
        "read_aloud": "Say: \"An array has 6 groups of 3. Write one × fact and one ÷ fact.\" Point to the picture. Read the answer line: \"blank × blank = blank blank ÷ blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-6.png",
        "source_lesson": {
@@ -1198,6 +1220,7 @@
        "points": 1,
        "read_aloud": "Say: \"An array has 4 rows of 5. Write two × facts.\" Point to the picture. Read the answer line: \"blank × blank = blank blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-7.png",
        "source_lesson": {
@@ -1220,14 +1243,15 @@
        "prompt": "Circle the pairs. Is 15 odd or even?",
        "kind": "text",
        "choices": [],
-       "answer": "7 pairs",
+       "answer": "15 is odd",
        "answer_full": "7 pairs. 1 left over. 15 is odd.",
        "accept": [
-        "7 pairs"
+        "15 is odd"
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the pairs. Is 15 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 15 is odd even\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ pairs. ___ left over. 15 is odd even",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-8.png",
        "source_lesson": {
@@ -1267,6 +1291,7 @@
        "points": 1,
        "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "24 + 15 = ? ? = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-1.png",
        "source_lesson": {
@@ -1291,18 +1316,19 @@
         "2.OA.A.1"
        ],
        "prompt": "76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "−, +",
+       "answer": "93",
        "answer_full": "−, + · 76 − 28 = 48 · 48 + 45 = 93",
        "accept": [
-        "−, +"
+        "93"
        ],
        "points": 1,
        "read_aloud": "Say: \"76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -1327,16 +1353,17 @@
         "2.OA.C.4"
        ],
        "prompt": "Write the multiplication for the columns.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "6 columns of 5",
+       "answer": "30",
        "answer_full": "6 columns of 5. 6 × 5 = 30",
        "accept": [
-        "6 columns of 5"
+        "30"
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-3.png",
        "source_lesson": {
@@ -1372,6 +1399,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count back in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-4.png",
        "source_lesson": {
@@ -1403,6 +1431,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 10s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-5.png",
        "source_lesson": {
@@ -1433,6 +1462,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use 12 × 3 = 36 to find 14 × 3.\" Point to the picture. Read the answer line: \"14 × 3 = 36 + blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "14 × 3 = 36 + ___ = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-6.png",
        "source_lesson": {
@@ -1463,6 +1493,7 @@
        "points": 1,
        "read_aloud": "Say: \"Double it twice to find 6 × 4.\" Point to the picture. Read the answer line: \"6 × 4 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "6 × 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-7.png",
        "source_lesson": {
@@ -1485,14 +1516,15 @@
        "prompt": "Circle the pairs. Is 7 odd or even?",
        "kind": "text",
        "choices": [],
-       "answer": "3 pairs",
+       "answer": "7 is odd",
        "answer_full": "3 pairs. 1 left over. 7 is odd.",
        "accept": [
-        "3 pairs"
+        "7 is odd"
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the pairs. Is 7 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 7 is odd even\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ pairs. ___ left over. 7 is odd even",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-8.png",
        "source_lesson": {
@@ -1745,6 +1777,7 @@
        "points": 1,
        "read_aloud": "Say: \"There are 64 cats and 35 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"64 + 35 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "64 + 35 = ? ? = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-1.png",
        "source_lesson": {
@@ -1769,18 +1802,19 @@
         "2.OA.A.1"
        ],
        "prompt": "76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "−, +",
+       "answer": "83",
        "answer_full": "−, + · 76 − 28 = 48 · 48 + 35 = 83",
        "accept": [
-        "−, +"
+        "83"
        ],
        "points": 1,
        "read_aloud": "Say: \"76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -1805,16 +1839,17 @@
         "2.OA.C.4"
        ],
        "prompt": "Write the multiplication for the columns.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "5 columns of 2",
+       "answer": "10",
        "answer_full": "5 columns of 2. 5 × 2 = 10",
        "accept": [
-        "5 columns of 2"
+        "10"
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-3.png",
        "source_lesson": {
@@ -1850,6 +1885,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-4.png",
        "source_lesson": {
@@ -1881,6 +1917,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-5.png",
        "source_lesson": {
@@ -1911,6 +1948,7 @@
        "points": 1,
        "read_aloud": "Say: \"An array has 6 groups of 3. Write one × fact and one ÷ fact.\" Point to the picture. Read the answer line: \"blank × blank = blank blank ÷ blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-6.png",
        "source_lesson": {
@@ -1941,6 +1979,7 @@
        "points": 1,
        "read_aloud": "Say: \"An array has 4 rows of 5. Write two × facts.\" Point to the picture. Read the answer line: \"blank × blank = blank blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-7.png",
        "source_lesson": {
@@ -1963,14 +2002,15 @@
        "prompt": "Circle the pairs. Is 15 odd or even?",
        "kind": "text",
        "choices": [],
-       "answer": "7 pairs",
+       "answer": "15 is odd",
        "answer_full": "7 pairs. 1 left over. 15 is odd.",
        "accept": [
-        "7 pairs"
+        "15 is odd"
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the pairs. Is 15 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 15 is odd even\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ pairs. ___ left over. 15 is odd even",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-8.png",
        "source_lesson": {
@@ -2010,6 +2050,7 @@
        "points": 1,
        "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "24 + 15 = ? ? = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-1.png",
        "source_lesson": {
@@ -2034,18 +2075,19 @@
         "2.OA.A.1"
        ],
        "prompt": "76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "−, +",
+       "answer": "93",
        "answer_full": "−, + · 76 − 28 = 48 · 48 + 45 = 93",
        "accept": [
-        "−, +"
+        "93"
        ],
        "points": 1,
        "read_aloud": "Say: \"76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -2070,16 +2112,17 @@
         "2.OA.C.4"
        ],
        "prompt": "Write the multiplication for the columns.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "6 columns of 5",
+       "answer": "30",
        "answer_full": "6 columns of 5. 6 × 5 = 30",
        "accept": [
-        "6 columns of 5"
+        "30"
        ],
        "points": 1,
        "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-3.png",
        "source_lesson": {
@@ -2115,6 +2158,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count back in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-4.png",
        "source_lesson": {
@@ -2146,6 +2190,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count in 10s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-5.png",
        "source_lesson": {
@@ -2176,6 +2221,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use 12 × 3 = 36 to find 14 × 3.\" Point to the picture. Read the answer line: \"14 × 3 = 36 + blank = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "14 × 3 = 36 + ___ = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-6.png",
        "source_lesson": {
@@ -2206,6 +2252,7 @@
        "points": 1,
        "read_aloud": "Say: \"Double it twice to find 6 × 4.\" Point to the picture. Read the answer line: \"6 × 4 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "6 × 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-7.png",
        "source_lesson": {
@@ -2228,14 +2275,15 @@
        "prompt": "Circle the pairs. Is 7 odd or even?",
        "kind": "text",
        "choices": [],
-       "answer": "3 pairs",
+       "answer": "7 is odd",
        "answer_full": "3 pairs. 1 left over. 7 is odd.",
        "accept": [
-        "3 pairs"
+        "7 is odd"
        ],
        "points": 1,
        "read_aloud": "Say: \"Circle the pairs. Is 7 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 7 is odd even\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ pairs. ___ left over. 7 is odd even",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-8.png",
        "source_lesson": {

@@ -211,6 +211,7 @@
        "points": 1,
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-1.png",
        "source_lesson": {
@@ -243,8 +244,9 @@
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -274,6 +276,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-3.png",
        "source_lesson": {
@@ -307,8 +310,9 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 5 hours to minutes.\" Read the answer line: \"5 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "answer_line": "5 hours = ___ minutes",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -340,6 +344,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-5.png",
        "source_lesson": {
@@ -372,6 +377,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "2 inches is about ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-6.png",
        "source_lesson": {
@@ -403,6 +409,7 @@
        "points": 1,
        "read_aloud": "Say: \"A bus goes 35 km to the museum. Then it goes 35 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ km",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-7.png",
        "source_lesson": {
@@ -436,6 +443,7 @@
        "points": 1,
        "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-8.png",
        "source_lesson": {
@@ -475,6 +483,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-1.png",
        "source_lesson": {
@@ -506,8 +515,9 @@
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -537,6 +547,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-3.png",
        "source_lesson": {
@@ -570,8 +581,9 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 4 hours to minutes.\" Read the answer line: \"4 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "answer_line": "4 hours = ___ minutes",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -603,6 +615,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-5.png",
        "source_lesson": {
@@ -635,6 +648,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
        "answer_line": "20 cm is about ___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-6.png",
        "source_lesson": {
@@ -666,6 +680,7 @@
        "points": 1,
        "read_aloud": "Say: \"A bus goes 45 km to the museum. Then it goes 45 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ km",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-7.png",
        "source_lesson": {
@@ -699,6 +714,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-8.png",
        "source_lesson": {
@@ -903,6 +919,7 @@
        "points": 1,
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-1.png",
        "source_lesson": {
@@ -935,8 +952,9 @@
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -966,6 +984,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-3.png",
        "source_lesson": {
@@ -999,8 +1018,9 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 5 hours to minutes.\" Read the answer line: \"5 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "answer_line": "5 hours = ___ minutes",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1032,6 +1052,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-5.png",
        "source_lesson": {
@@ -1064,6 +1085,7 @@
        "points": 1,
        "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "answer_line": "2 inches is about ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-6.png",
        "source_lesson": {
@@ -1095,6 +1117,7 @@
        "points": 1,
        "read_aloud": "Say: \"A bus goes 35 km to the museum. Then it goes 35 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ km",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-7.png",
        "source_lesson": {
@@ -1128,6 +1151,7 @@
        "points": 1,
        "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-8.png",
        "source_lesson": {
@@ -1167,6 +1191,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-1.png",
        "source_lesson": {
@@ -1198,8 +1223,9 @@
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1229,6 +1255,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-3.png",
        "source_lesson": {
@@ -1262,8 +1289,9 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 4 hours to minutes.\" Read the answer line: \"4 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "answer_line": "4 hours = ___ minutes",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1295,6 +1323,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-5.png",
        "source_lesson": {
@@ -1327,6 +1356,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
        "answer_line": "20 cm is about ___ inches",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-6.png",
        "source_lesson": {
@@ -1358,6 +1388,7 @@
        "points": 1,
        "read_aloud": "Say: \"A bus goes 45 km to the museum. Then it goes 45 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ km",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-7.png",
        "source_lesson": {
@@ -1391,6 +1422,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-8.png",
        "source_lesson": {
@@ -1579,6 +1611,7 @@
        "points": 1,
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-1.png",
        "source_lesson": {
@@ -1611,8 +1644,9 @@
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1642,6 +1676,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-3.png",
        "source_lesson": {
@@ -1675,8 +1710,9 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 5 hours to minutes.\" Read the answer line: \"5 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "answer_line": "5 hours = ___ minutes",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1708,6 +1744,7 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-5.png",
        "source_lesson": {
@@ -1738,6 +1775,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-6.png",
        "source_lesson": {
@@ -1769,6 +1807,7 @@
        "points": 1,
        "read_aloud": "Say: \"A bus goes 35 km to the museum. Then it goes 35 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ km",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-7.png",
        "source_lesson": {
@@ -1802,6 +1841,7 @@
        "points": 1,
        "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-8.png",
        "source_lesson": {
@@ -1841,6 +1881,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-1.png",
        "source_lesson": {
@@ -1872,8 +1913,9 @@
        "points": 1,
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1903,6 +1945,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-3.png",
        "source_lesson": {
@@ -1936,8 +1979,9 @@
        "points": 1,
        "read_aloud": "Say: \"Convert 4 hours to minutes.\" Read the answer line: \"4 hours = blank minutes\". Do not read out numbers that are only in the picture.",
        "answer_line": "4 hours = ___ minutes",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1970,6 +2014,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-5.png",
        "source_lesson": {
@@ -2000,6 +2045,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-6.png",
        "source_lesson": {
@@ -2031,6 +2077,7 @@
        "points": 1,
        "read_aloud": "Say: \"A bus goes 45 km to the museum. Then it goes 45 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ km",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-7.png",
        "source_lesson": {
@@ -2064,6 +2111,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-8.png",
        "source_lesson": {

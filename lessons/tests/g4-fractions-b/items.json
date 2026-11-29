@@ -196,6 +196,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the multiplication.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-pre-1.png",
        "source_lesson": {
@@ -226,6 +227,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use the bar. Complete.\" Point to the picture. Read the answer line: \"2/7 × 3 = blank blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2/7 × 3 = ___ ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-pre-2.png",
        "source_lesson": {
@@ -256,8 +258,9 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply 1 1/7 × 2. Partition first.\" Read the answer line: \"1 1/7 × 2 = blank blank blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 1/7 × 2 = ___ ___ ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiply_a_mixed_number_by_an_integer",
         "title": "Multiply a mixed number by an integer",
@@ -288,6 +291,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 1/3 of 18.\" Point to the picture. Read the answer line: \"1/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/3 of 18 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-pre-4.png",
        "source_lesson": {
@@ -318,6 +322,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 2/3 of 18. Use the bar model.\" Point to the picture. Read the answer line: \"2/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2/3 of 18 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-pre-5.png",
        "source_lesson": {
@@ -348,6 +353,7 @@
        "points": 1,
        "read_aloud": "Say: \"1/6 of a number is 5. Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "The whole is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-pre-6.png",
        "source_lesson": {
@@ -378,8 +384,9 @@
        "points": 1,
        "read_aloud": "Say: \"Find 4/5 of 25.\" Read the answer line: \"4/5 of 25 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "4/5 of 25 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Use_fractions_as_operators",
         "title": "Use fractions as operators",
@@ -417,6 +424,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the answer as an improper fraction and as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-post-1.png",
        "source_lesson": {
@@ -447,8 +455,9 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply.\" Read the answer line: \"2/9 × 4 = blank blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2/9 × 4 = ___ ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
         "title": "Multiply a non-unit fraction by an integer",
@@ -477,8 +486,9 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply 1 1/7 × 5. Partition first.\" Read the answer line: \"1 1/7 × 5 = blank blank blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 1/7 × 5 = ___ ___ ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Multiply_a_mixed_number_by_an_integer",
         "title": "Multiply a mixed number by an integer",
@@ -501,14 +511,15 @@
        "prompt": "Find 3/4 of 24.",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "18",
        "answer_full": "6. 18.",
        "accept": [
-        "6"
+        "18"
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 3/4 of 24.\" Point to the picture. Read the answer line: \"1/4 of 24 = blank 3/4 of 24 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/4 of 24 = ___ 3/4 of 24 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-post-4.png",
        "source_lesson": {
@@ -531,16 +542,17 @@
        "prompt": "Find 4/5 of 40.",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "32",
        "answer_full": "8. 32.",
        "accept": [
-        "8"
+        "32"
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 4/5 of 40.\" Read the answer line: \"40 ÷ 5 = blank 4/5 of 40 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "40 ÷ 5 = ___ 4/5 of 40 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -561,14 +573,15 @@
        "prompt": "2/3 of a number is 30. Find the whole.",
        "kind": "number",
        "choices": [],
-       "answer": "15",
+       "answer": "45",
        "answer_full": "15. 45.",
        "accept": [
-        "15"
+        "45"
        ],
        "points": 1,
        "read_aloud": "Say: \"2/3 of a number is 30. Find the whole.\" Point to the picture. Read the answer line: \"1 part = blank The whole is blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1 part = ___ The whole is ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-post-6.png",
        "source_lesson": {
@@ -599,8 +612,9 @@
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"5/6 × 12 = blank 5/6 of 12 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "5/6 × 12 = ___ 5/6 of 12 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Use_fractions_as_operators",
         "title": "Use fractions as operators",
@@ -785,6 +799,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the multiplication.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-1.png",
        "source_lesson": {
@@ -815,6 +830,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the answer as an improper fraction and as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-2.png",
        "source_lesson": {
@@ -845,6 +861,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use the bar. Complete.\" Point to the picture. Read the answer line: \"2/7 × 3 = blank blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2/7 × 3 = ___ ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-3.png",
        "source_lesson": {
@@ -875,8 +892,9 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply.\" Read the answer line: \"2/9 × 4 = blank blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2/9 × 4 = ___ ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
         "title": "Multiply a non-unit fraction by an integer",
@@ -905,6 +923,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 1/3 of 18.\" Point to the picture. Read the answer line: \"1/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/3 of 18 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-5.png",
        "source_lesson": {
@@ -927,14 +946,15 @@
        "prompt": "Find 3/4 of 24.",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "18",
        "answer_full": "6. 18.",
        "accept": [
-        "6"
+        "18"
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 3/4 of 24.\" Point to the picture. Read the answer line: \"1/4 of 24 = blank 3/4 of 24 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/4 of 24 = ___ 3/4 of 24 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-6.png",
        "source_lesson": {
@@ -965,6 +985,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 2/3 of 18. Use the bar model.\" Point to the picture. Read the answer line: \"2/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2/3 of 18 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-7.png",
        "source_lesson": {
@@ -987,16 +1008,17 @@
        "prompt": "Find 4/5 of 40.",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "32",
        "answer_full": "8. 32.",
        "accept": [
-        "8"
+        "32"
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 4/5 of 40.\" Read the answer line: \"40 ÷ 5 = blank 4/5 of 40 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "40 ÷ 5 = ___ 4/5 of 40 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-8.png",
        "source_lesson": {
         "id": "G4_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -1034,6 +1056,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the answer as an improper fraction and as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-1.png",
        "source_lesson": {
@@ -1064,6 +1087,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-2.png",
        "source_lesson": {
@@ -1094,8 +1118,9 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply.\" Read the answer line: \"2/9 × 4 = blank blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2/9 × 4 = ___ ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
         "title": "Multiply a non-unit fraction by an integer",
@@ -1124,8 +1149,9 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply. Write a mixed number.\" Read the answer line: \"4/5 × 3 = blank blank = blank blank blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "4/5 × 3 = ___ ___ = ___ ___ ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
         "title": "Multiply a non-unit fraction by an integer",
@@ -1146,14 +1172,15 @@
        "prompt": "Find 3/4 of 24.",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "18",
        "answer_full": "6. 18.",
        "accept": [
-        "6"
+        "18"
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 3/4 of 24.\" Point to the picture. Read the answer line: \"1/4 of 24 = blank 3/4 of 24 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/4 of 24 = ___ 3/4 of 24 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-5.png",
        "source_lesson": {
@@ -1184,6 +1211,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 1/3 of 18.\" Point to the picture. Read the answer line: \"1/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/3 of 18 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-6.png",
        "source_lesson": {
@@ -1206,16 +1234,17 @@
        "prompt": "Find 4/5 of 40.",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "32",
        "answer_full": "8. 32.",
        "accept": [
-        "8"
+        "32"
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 4/5 of 40.\" Read the answer line: \"40 ÷ 5 = blank 4/5 of 40 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "40 ÷ 5 = ___ 4/5 of 40 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -1245,8 +1274,9 @@
        "points": 1,
        "read_aloud": "Say: \"True or false? 2/3 of 60 = 1/3 of 120. Circle. Explain.\" Do not read out numbers that are only in the picture.",
        "answer_line": "True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-8.png",
        "source_lesson": {
         "id": "G4_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -1431,6 +1461,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the multiplication.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-1.png",
        "source_lesson": {
@@ -1461,6 +1492,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the answer as an improper fraction and as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-2.png",
        "source_lesson": {
@@ -1491,6 +1523,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use the bar. Complete.\" Point to the picture. Read the answer line: \"2/7 × 3 = blank blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2/7 × 3 = ___ ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-3.png",
        "source_lesson": {
@@ -1521,8 +1554,9 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply.\" Read the answer line: \"2/9 × 4 = blank blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2/9 × 4 = ___ ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
         "title": "Multiply a non-unit fraction by an integer",
@@ -1551,6 +1585,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 1/3 of 18.\" Point to the picture. Read the answer line: \"1/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/3 of 18 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-5.png",
        "source_lesson": {
@@ -1573,14 +1608,15 @@
        "prompt": "Find 3/4 of 24.",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "18",
        "answer_full": "6. 18.",
        "accept": [
-        "6"
+        "18"
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 3/4 of 24.\" Point to the picture. Read the answer line: \"1/4 of 24 = blank 3/4 of 24 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/4 of 24 = ___ 3/4 of 24 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-6.png",
        "source_lesson": {
@@ -1611,6 +1647,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 2/3 of 18. Use the bar model.\" Point to the picture. Read the answer line: \"2/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2/3 of 18 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-7.png",
        "source_lesson": {
@@ -1633,16 +1670,17 @@
        "prompt": "Find 4/5 of 40.",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "32",
        "answer_full": "8. 32.",
        "accept": [
-        "8"
+        "32"
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 4/5 of 40.\" Read the answer line: \"40 ÷ 5 = blank 4/5 of 40 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "40 ÷ 5 = ___ 4/5 of 40 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-8.png",
        "source_lesson": {
         "id": "G4_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -1680,6 +1718,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the answer as an improper fraction and as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-1.png",
        "source_lesson": {
@@ -1710,6 +1749,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-2.png",
        "source_lesson": {
@@ -1740,8 +1780,9 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply.\" Read the answer line: \"2/9 × 4 = blank blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "2/9 × 4 = ___ ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
         "title": "Multiply a non-unit fraction by an integer",
@@ -1770,8 +1811,9 @@
        "points": 1,
        "read_aloud": "Say: \"Multiply. Write a mixed number.\" Read the answer line: \"4/5 × 3 = blank blank = blank blank blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "4/5 × 3 = ___ ___ = ___ ___ ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
         "title": "Multiply a non-unit fraction by an integer",
@@ -1792,14 +1834,15 @@
        "prompt": "Find 3/4 of 24.",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "18",
        "answer_full": "6. 18.",
        "accept": [
-        "6"
+        "18"
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 3/4 of 24.\" Point to the picture. Read the answer line: \"1/4 of 24 = blank 3/4 of 24 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/4 of 24 = ___ 3/4 of 24 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-5.png",
        "source_lesson": {
@@ -1830,6 +1873,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find 1/3 of 18.\" Point to the picture. Read the answer line: \"1/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "1/3 of 18 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-6.png",
        "source_lesson": {
@@ -1852,16 +1896,17 @@
        "prompt": "Find 4/5 of 40.",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "32",
        "answer_full": "8. 32.",
        "accept": [
-        "8"
+        "32"
        ],
        "points": 1,
        "read_aloud": "Say: \"Find 4/5 of 40.\" Read the answer line: \"40 ÷ 5 = blank 4/5 of 40 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "40 ÷ 5 = ___ 4/5 of 40 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-7.png",
        "source_lesson": {
         "id": "G4_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -1891,8 +1936,9 @@
        "points": 1,
        "read_aloud": "Say: \"True or false? 2/3 of 60 = 1/3 of 120. Circle. Explain.\" Do not read out numbers that are only in the picture.",
        "answer_line": "True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-8.png",
        "source_lesson": {
         "id": "G4_Fraction_of_an_amount",
         "title": "Fraction of an amount",

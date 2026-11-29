@@ -210,6 +210,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "60 + 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-1.png",
        "source_lesson": {
@@ -243,6 +244,7 @@
        "points": 1,
        "read_aloud": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Read the answer line: \"blank balloons\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ balloons",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-2.png",
        "source_lesson": {
@@ -277,6 +279,7 @@
        "points": 1,
        "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "518 = ___ + ___ + ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-3.png",
        "source_lesson": {
@@ -307,6 +310,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the numeral for 10 + 8 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -346,8 +350,9 @@
        "points": 1,
        "read_aloud": "Say: \"1. Complete. 2. Circle the digit that changes.\" Read the choices: \"ones\", \"tens\", \"hundreds\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ is 1 less than 669 ones tens hundreds",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -379,6 +384,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle all the numbers greater than 650.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-6.png",
        "source_lesson": {
@@ -414,6 +420,7 @@
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-7.png",
        "source_lesson": {
@@ -448,6 +455,7 @@
        "points": 1,
        "read_aloud": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cards",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-8.png",
        "source_lesson": {
@@ -491,6 +499,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"40 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "40 + 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-1.png",
        "source_lesson": {
@@ -524,6 +533,7 @@
        "points": 1,
        "read_aloud": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Read the answer line: \"blank balloons\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ balloons",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-2.png",
        "source_lesson": {
@@ -558,6 +568,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-3.png",
        "source_lesson": {
@@ -588,6 +599,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the numeral for 20 + 8 + 600.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -627,8 +639,9 @@
        "points": 1,
        "read_aloud": "Say: \"1. Complete. 2. Circle the digit that changes.\" Read the choices: \"ones\", \"tens\", \"hundreds\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ is 1 less than 899 ones tens hundreds",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -660,6 +673,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle all the numbers greater than 470.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-6.png",
        "source_lesson": {
@@ -695,6 +709,7 @@
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-7.png",
        "source_lesson": {
@@ -729,6 +744,7 @@
        "points": 1,
        "read_aloud": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cards",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-8.png",
        "source_lesson": {
@@ -935,6 +951,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "60 + 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-1.png",
        "source_lesson": {
@@ -968,6 +985,7 @@
        "points": 1,
        "read_aloud": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Read the answer line: \"blank balloons\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ balloons",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-2.png",
        "source_lesson": {
@@ -1002,6 +1020,7 @@
        "points": 1,
        "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "518 = ___ + ___ + ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-3.png",
        "source_lesson": {
@@ -1032,6 +1051,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the numeral for 10 + 8 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1071,8 +1091,9 @@
        "points": 1,
        "read_aloud": "Say: \"1. Complete. 2. Circle the digit that changes.\" Read the choices: \"ones\", \"tens\", \"hundreds\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ is 1 less than 669 ones tens hundreds",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -1104,6 +1125,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle all the numbers greater than 650.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-6.png",
        "source_lesson": {
@@ -1139,6 +1161,7 @@
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-7.png",
        "source_lesson": {
@@ -1173,6 +1196,7 @@
        "points": 1,
        "read_aloud": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cards",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-8.png",
        "source_lesson": {
@@ -1216,6 +1240,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"40 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "40 + 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-1.png",
        "source_lesson": {
@@ -1249,6 +1274,7 @@
        "points": 1,
        "read_aloud": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Read the answer line: \"blank balloons\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ balloons",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-2.png",
        "source_lesson": {
@@ -1283,6 +1309,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-3.png",
        "source_lesson": {
@@ -1313,6 +1340,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the numeral for 20 + 8 + 600.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1352,8 +1380,9 @@
        "points": 1,
        "read_aloud": "Say: \"1. Complete. 2. Circle the digit that changes.\" Read the choices: \"ones\", \"tens\", \"hundreds\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ is 1 less than 899 ones tens hundreds",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -1385,6 +1414,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle all the numbers greater than 470.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-6.png",
        "source_lesson": {
@@ -1420,6 +1450,7 @@
        "points": 1,
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-7.png",
        "source_lesson": {
@@ -1454,6 +1485,7 @@
        "points": 1,
        "read_aloud": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ cards",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-8.png",
        "source_lesson": {
@@ -1638,6 +1670,7 @@
        "points": 1,
        "read_aloud": "Say: \"Draw 52 with lines and dots.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ tens and ___ ones",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-1.png",
        "source_lesson": {
@@ -1669,6 +1702,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "60 + 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-2.png",
        "source_lesson": {
@@ -1703,6 +1737,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-3.png",
        "source_lesson": {
@@ -1739,6 +1774,7 @@
        "points": 1,
        "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "518 = ___ + ___ + ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-4.png",
        "source_lesson": {
@@ -1769,6 +1805,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the numeral for 10 + 8 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1804,6 +1841,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"blank hundreds blank tens blank ones The number is blank .\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ hundreds ___ tens ___ ones The number is ___ .",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-6.png",
        "source_lesson": {
@@ -1838,8 +1876,9 @@
        "points": 1,
        "read_aloud": "Say: \"1. Complete. 2. Circle the digit that changes.\" Read the choices: \"ones\", \"tens\", \"hundreds\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ is 1 less than 669 ones tens hundreds",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -1871,6 +1910,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle all the numbers greater than 650.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-8.png",
        "source_lesson": {
@@ -1915,6 +1955,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the tens and ones.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
        "answer_line": "The number is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-1.png",
        "source_lesson": {
@@ -1946,6 +1987,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"40 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "40 + 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-2.png",
        "source_lesson": {
@@ -1980,6 +2022,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-3.png",
        "source_lesson": {
@@ -2016,6 +2059,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-4.png",
        "source_lesson": {
@@ -2046,6 +2090,7 @@
        "points": 1,
        "read_aloud": "Say: \"Write the numeral for 20 + 8 + 600.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -2082,6 +2127,7 @@
        "points": 1,
        "read_aloud": "Say: \"Tiny says, “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny correct?\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
        "answer_line": "Yes No The number is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-6.png",
        "source_lesson": {
@@ -2116,8 +2162,9 @@
        "points": 1,
        "read_aloud": "Say: \"1. Complete. 2. Circle the digit that changes.\" Read the choices: \"ones\", \"tens\", \"hundreds\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ is 1 less than 899 ones tens hundreds",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-7.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -2149,6 +2196,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle all the numbers greater than 470.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-8.png",
        "source_lesson": {

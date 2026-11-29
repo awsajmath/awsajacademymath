@@ -172,6 +172,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many children had school lunch on Thursday?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-1.png",
        "source_lesson": {
@@ -202,6 +203,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the difference between adults and children in April.\" Point to the picture. Read the answer line: \"blank visitors\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ visitors",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-2.png",
        "source_lesson": {
@@ -232,8 +234,9 @@
        "points": 1,
        "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Total = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -266,6 +269,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Mean = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-4.png",
        "source_lesson": {
@@ -296,6 +300,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ km",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-5.png",
        "source_lesson": {
@@ -326,6 +331,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-6.png",
        "source_lesson": {
@@ -365,6 +371,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the difference between adults and children in April.\" Point to the picture. Read the answer line: \"blank visitors\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ visitors",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-1.png",
        "source_lesson": {
@@ -395,6 +402,7 @@
        "points": 1,
        "read_aloud": "Say: \"How many children had school lunch on Thursday?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-2.png",
        "source_lesson": {
@@ -425,8 +433,9 @@
        "points": 1,
        "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Total = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-3.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -465,8 +474,9 @@
        "points": 1,
        "read_aloud": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
        "answer_line": "a) 16 b) 4 c) 5",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-4.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -495,6 +505,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-5.png",
        "source_lesson": {
@@ -525,6 +536,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ km",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-6.png",
        "source_lesson": {
@@ -633,8 +645,9 @@
        "points": 1,
        "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Total = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -667,6 +680,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Mean = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-2.png",
        "source_lesson": {
@@ -697,6 +711,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ km",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-3.png",
        "source_lesson": {
@@ -727,6 +742,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-4.png",
        "source_lesson": {
@@ -766,8 +782,9 @@
        "points": 1,
        "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Total = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-1.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -806,8 +823,9 @@
        "points": 1,
        "read_aloud": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
        "answer_line": "a) 16 b) 4 c) 5",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-2.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -836,6 +854,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-3.png",
        "source_lesson": {
@@ -866,6 +885,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ km",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-4.png",
        "source_lesson": {
@@ -974,8 +994,9 @@
        "points": 1,
        "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Total = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -1008,6 +1029,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Mean = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-2.png",
        "source_lesson": {
@@ -1038,6 +1060,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ km",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-3.png",
        "source_lesson": {
@@ -1068,6 +1091,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-4.png",
        "source_lesson": {
@@ -1107,8 +1131,9 @@
        "points": 1,
        "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "Total = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-1.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -1147,8 +1172,9 @@
        "points": 1,
        "read_aloud": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
        "answer_line": "a) 16 b) 4 c) 5",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-2.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -1177,6 +1203,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-3.png",
        "source_lesson": {
@@ -1207,6 +1234,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ km",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-4.png",
        "source_lesson": {

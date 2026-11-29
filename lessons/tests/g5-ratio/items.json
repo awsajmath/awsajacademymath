@@ -95,6 +95,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
        "answer_line": "B is ___ times the size of A.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-1.png",
        "source_lesson": {
@@ -129,6 +130,7 @@
        "points": 1,
        "read_aloud": "Say: \"Link 3 and 9 in 2 ways.\" Point to the picture. Read the answer line: \"9 is blank more than 3. 9 is blank times the size of 3.\". Do not read out numbers that are only in the picture.",
        "answer_line": "9 is ___ more than 3. 9 is ___ times the size of 3.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-2.png",
        "source_lesson": {
@@ -159,6 +161,7 @@
        "points": 1,
        "read_aloud": "Say: \"Link 5 and 15 by adding. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-3.png",
        "source_lesson": {
@@ -198,6 +201,7 @@
        "points": 1,
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
        "answer_line": "B is ___ times the size of A.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-1.png",
        "source_lesson": {
@@ -232,6 +236,7 @@
        "points": 1,
        "read_aloud": "Say: \"Link 5 and 15 by adding. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-2.png",
        "source_lesson": {
@@ -262,6 +267,7 @@
        "points": 1,
        "read_aloud": "Say: \"Link 5 and 15 by multiplying. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-3.png",
        "source_lesson": {

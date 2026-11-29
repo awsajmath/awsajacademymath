@@ -252,8 +252,9 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
        "answer_line": "0.08 = 8 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
@@ -276,16 +277,17 @@
         "5.NBT.A.3"
        ],
        "prompt": "Complete the sentences.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "1, 4, 0, 6, 2",
+       "answer": "14.062",
        "answer_full": "1, 4, 0, 6, 2. 14.062.",
        "accept": [
-        "1, 4, 0, 6, 2"
+        "14.062"
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank tens, blank ones, blank tenths, blank hundredths, blank thousandths The number is blank .\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ tens, ___ ones, ___ tenths, ___ hundredths, ___ thousandths The number is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-2.png",
        "source_lesson": {
@@ -319,6 +321,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the word form of 0.8.\" Point to the picture. Read the choices: \"8 tenths\", \"8 hundredths\". Do not read out numbers that are only in the picture.",
        "answer_line": "8 tenths 8 hundredths",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-3.png",
        "source_lesson": {
@@ -352,6 +355,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 3.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-4.png",
        "source_lesson": {
@@ -382,6 +386,7 @@
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "6.7 × 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-5.png",
        "source_lesson": {
@@ -416,6 +421,7 @@
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 94 ÷ 10 = ?\" Point to the picture. Read the answer line: \"94 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "94 ÷ 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-6.png",
        "source_lesson": {
@@ -449,6 +455,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use the column method. Work out 5.3 × 2.\" Point to the picture. Read the answer line: \"5.3 × 2 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "5.3 × 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-7.png",
        "source_lesson": {
@@ -484,6 +491,7 @@
        "points": 1,
        "read_aloud": "Say: \"A cake has a mass of 0.5 kg. What is the mass of 5 cakes?\" Point to the picture. Read the answer line: \"0.5 × 5 = blank kg\". Do not read out numbers that are only in the picture.",
        "answer_line": "0.5 × 5 = ___ kg",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-8.png",
        "source_lesson": {
@@ -529,8 +537,9 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
        "answer_line": "0.06 = 6 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
@@ -564,8 +573,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "3.041: ___ 70.36: ___ 0.003: ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -597,6 +607,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the word form of 0.6.\" Point to the picture. Read the choices: \"6 tenths\", \"6 hundredths\". Do not read out numbers that are only in the picture.",
        "answer_line": "6 tenths 6 hundredths",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-3.png",
        "source_lesson": {
@@ -630,6 +641,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 5.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-4.png",
        "source_lesson": {
@@ -660,6 +672,7 @@
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "8.7 × 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-5.png",
        "source_lesson": {
@@ -694,6 +707,7 @@
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "74 ÷ 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-6.png",
        "source_lesson": {
@@ -727,6 +741,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use the column method. Work out 6.3 × 5.\" Point to the picture. Read the answer line: \"6.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "6.3 × 5 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-7.png",
        "source_lesson": {
@@ -762,6 +777,7 @@
        "points": 1,
        "read_aloud": "Say: \"A cake has a mass of 0.2 kg. What is the mass of 7 cakes?\" Point to the picture. Read the answer line: \"0.2 × 7 = blank kg\". Do not read out numbers that are only in the picture.",
        "answer_line": "0.2 × 7 = ___ kg",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-8.png",
        "source_lesson": {
@@ -1011,8 +1027,9 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
        "answer_line": "0.08 = 8 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
@@ -1035,16 +1052,17 @@
         "5.NBT.A.3"
        ],
        "prompt": "Complete the sentences.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "1, 4, 0, 6, 2",
+       "answer": "14.062",
        "answer_full": "1, 4, 0, 6, 2. 14.062.",
        "accept": [
-        "1, 4, 0, 6, 2"
+        "14.062"
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank tens, blank ones, blank tenths, blank hundredths, blank thousandths The number is blank .\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ tens, ___ ones, ___ tenths, ___ hundredths, ___ thousandths The number is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-2.png",
        "source_lesson": {
@@ -1078,6 +1096,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the word form of 0.8.\" Point to the picture. Read the choices: \"8 tenths\", \"8 hundredths\". Do not read out numbers that are only in the picture.",
        "answer_line": "8 tenths 8 hundredths",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-3.png",
        "source_lesson": {
@@ -1111,6 +1130,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 3.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-4.png",
        "source_lesson": {
@@ -1141,6 +1161,7 @@
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "6.7 × 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-5.png",
        "source_lesson": {
@@ -1175,6 +1196,7 @@
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 94 ÷ 10 = ?\" Point to the picture. Read the answer line: \"94 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "94 ÷ 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-6.png",
        "source_lesson": {
@@ -1208,6 +1230,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use the column method. Work out 5.3 × 2.\" Point to the picture. Read the answer line: \"5.3 × 2 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "5.3 × 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-7.png",
        "source_lesson": {
@@ -1243,6 +1266,7 @@
        "points": 1,
        "read_aloud": "Say: \"A cake has a mass of 0.5 kg. What is the mass of 5 cakes?\" Point to the picture. Read the answer line: \"0.5 × 5 = blank kg\". Do not read out numbers that are only in the picture.",
        "answer_line": "0.5 × 5 = ___ kg",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-8.png",
        "source_lesson": {
@@ -1288,8 +1312,9 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
        "answer_line": "0.06 = 6 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
@@ -1323,8 +1348,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "3.041: ___ 70.36: ___ 0.003: ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -1356,6 +1382,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the word form of 0.6.\" Point to the picture. Read the choices: \"6 tenths\", \"6 hundredths\". Do not read out numbers that are only in the picture.",
        "answer_line": "6 tenths 6 hundredths",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-3.png",
        "source_lesson": {
@@ -1389,6 +1416,7 @@
        "points": 1,
        "read_aloud": "Say: \"Round 5.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-4.png",
        "source_lesson": {
@@ -1419,6 +1447,7 @@
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "8.7 × 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-5.png",
        "source_lesson": {
@@ -1453,6 +1482,7 @@
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "74 ÷ 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-6.png",
        "source_lesson": {
@@ -1486,6 +1516,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use the column method. Work out 6.3 × 5.\" Point to the picture. Read the answer line: \"6.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "6.3 × 5 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-7.png",
        "source_lesson": {
@@ -1521,6 +1552,7 @@
        "points": 1,
        "read_aloud": "Say: \"A cake has a mass of 0.2 kg. What is the mass of 7 cakes?\" Point to the picture. Read the answer line: \"0.2 × 7 = blank kg\". Do not read out numbers that are only in the picture.",
        "answer_line": "0.2 × 7 = ___ kg",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-8.png",
        "source_lesson": {
@@ -1728,8 +1760,9 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
        "answer_line": "0.08 = 8 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
@@ -1752,16 +1785,17 @@
         "5.NBT.A.3"
        ],
        "prompt": "Complete the sentences.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "1, 4, 0, 6, 2",
+       "answer": "14.062",
        "answer_full": "1, 4, 0, 6, 2. 14.062.",
        "accept": [
-        "1, 4, 0, 6, 2"
+        "14.062"
        ],
        "points": 1,
        "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank tens, blank ones, blank tenths, blank hundredths, blank thousandths The number is blank .\". Do not read out numbers that are only in the picture.",
        "answer_line": "___ tens, ___ ones, ___ tenths, ___ hundredths, ___ thousandths The number is ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-2.png",
        "source_lesson": {
@@ -1792,6 +1826,7 @@
        "points": 1,
        "read_aloud": "Say: \"Compare the 3 in the ones place and the 3 in the tenths place.\" Point to the picture. Read the answer line: \"3 = blank × 0.3\". Do not read out numbers that are only in the picture.",
        "answer_line": "3 = ___ × 0.3",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-3.png",
        "source_lesson": {
@@ -1828,6 +1863,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the word form of 0.8.\" Point to the picture. Read the choices: \"8 tenths\", \"8 hundredths\". Do not read out numbers that are only in the picture.",
        "answer_line": "8 tenths 8 hundredths",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-4.png",
        "source_lesson": {
@@ -1861,6 +1897,7 @@
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "6.7 × 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-5.png",
        "source_lesson": {
@@ -1895,6 +1932,7 @@
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 94 ÷ 10 = ?\" Point to the picture. Read the answer line: \"94 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "94 ÷ 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-6.png",
        "source_lesson": {
@@ -1928,6 +1966,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use the column method. Work out 5.3 × 2.\" Point to the picture. Read the answer line: \"5.3 × 2 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "5.3 × 2 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-7.png",
        "source_lesson": {
@@ -1962,6 +2001,7 @@
        "points": 1,
        "read_aloud": "Say: \"Work out 6.32 ÷ 4 using short division.\" Point to the picture. Read the answer line: \"6.32 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "6.32 ÷ 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-8.png",
        "source_lesson": {
@@ -2007,8 +2047,9 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
        "answer_line": "0.06 = 6 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
@@ -2042,8 +2083,9 @@
        "points": 1,
        "read_aloud": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "3.041: ___ 70.36: ___ 0.003: ___",
+       "scoring": "teacher",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -2072,6 +2114,7 @@
        "points": 1,
        "read_aloud": "Say: \"Compare the 6 in the ones place and the 6 in the tenths place.\" Point to the picture. Read the answer line: \"6 = blank × 0.6\". Do not read out numbers that are only in the picture.",
        "answer_line": "6 = ___ × 0.6",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-3.png",
        "source_lesson": {
@@ -2108,6 +2151,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle the word form of 0.6.\" Point to the picture. Read the choices: \"6 tenths\", \"6 hundredths\". Do not read out numbers that are only in the picture.",
        "answer_line": "6 tenths 6 hundredths",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-4.png",
        "source_lesson": {
@@ -2141,6 +2185,7 @@
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "8.7 × 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-5.png",
        "source_lesson": {
@@ -2175,6 +2220,7 @@
        "points": 1,
        "read_aloud": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "74 ÷ 10 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-6.png",
        "source_lesson": {
@@ -2208,6 +2254,7 @@
        "points": 1,
        "read_aloud": "Say: \"Use the column method. Work out 6.3 × 5.\" Point to the picture. Read the answer line: \"6.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "6.3 × 5 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-7.png",
        "source_lesson": {
@@ -2242,6 +2289,7 @@
        "points": 1,
        "read_aloud": "Say: \"Work out 8.32 ÷ 4 using short division.\" Point to the picture. Read the answer line: \"8.32 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
        "answer_line": "8.32 ÷ 4 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-8.png",
        "source_lesson": {

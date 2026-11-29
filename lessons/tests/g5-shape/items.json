@@ -257,6 +257,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-1.png",
        "source_lesson": {
@@ -291,6 +292,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-2.png",
        "source_lesson": {
@@ -323,6 +325,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": "a = ___ °",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-3.png",
        "source_lesson": {
@@ -357,6 +360,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": "a = ___ °",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-4.png",
        "source_lesson": {
@@ -394,6 +398,7 @@
        "points": 1,
        "read_aloud": "Say: \"Draw a line 9 cm long. Draw an angle of 90° at one end.\" Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -428,8 +433,9 @@
        "points": 1,
        "read_aloud": "Say: \"Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.\" Read the answer line: \"The 3rd angle is blank °.\". Do not read out numbers that are only in the picture.",
        "answer_line": "The 3rd angle is ___ °.",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
         "title": "Draw shapes accurately",
@@ -463,6 +469,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "answer_line": "True False",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-7.png",
        "source_lesson": {
@@ -500,6 +507,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "answer_line": "quadrilateral parallelogram rectangle rhombus square",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-pre-8.png",
        "source_lesson": {
@@ -540,6 +548,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-1.png",
        "source_lesson": {
@@ -574,6 +583,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-2.png",
        "source_lesson": {
@@ -606,6 +616,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": "a = ___ °",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-3.png",
        "source_lesson": {
@@ -640,6 +651,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": "a = ___ °",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-4.png",
        "source_lesson": {
@@ -677,6 +689,7 @@
        "points": 1,
        "read_aloud": "Say: \"Draw a line 8 cm long. Draw an angle of 80° at one end.\" Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -717,8 +730,9 @@
        "points": 1,
        "read_aloud": "Say: \"Which tool do you use to draw a 45° angle? Circle.\" Read the choices: \"a) a ruler\", \"b) a protractor\", \"c) squared paper\". Do not read out numbers that are only in the picture.",
        "answer_line": "a) a ruler b) a protractor c) squared paper",
+       "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
         "title": "Draw shapes accurately",
@@ -754,6 +768,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "answer_line": "quadrilateral parallelogram rectangle rhombus square",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-7.png",
        "source_lesson": {
@@ -785,6 +800,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-standard-post-8.png",
        "source_lesson": {
@@ -965,6 +981,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-1.png",
        "source_lesson": {
@@ -999,6 +1016,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-2.png",
        "source_lesson": {
@@ -1031,6 +1049,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": "a = ___ °",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-3.png",
        "source_lesson": {
@@ -1065,6 +1084,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": "a = ___ °",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-4.png",
        "source_lesson": {
@@ -1105,6 +1125,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "answer_line": "True False",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-5.png",
        "source_lesson": {
@@ -1142,6 +1163,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "answer_line": "quadrilateral parallelogram rectangle rhombus square",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-pre-6.png",
        "source_lesson": {
@@ -1182,6 +1204,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-1.png",
        "source_lesson": {
@@ -1216,6 +1239,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-2.png",
        "source_lesson": {
@@ -1248,6 +1272,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": "a = ___ °",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-3.png",
        "source_lesson": {
@@ -1282,6 +1307,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": "a = ___ °",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-4.png",
        "source_lesson": {
@@ -1324,6 +1350,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "answer_line": "quadrilateral parallelogram rectangle rhombus square",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-5.png",
        "source_lesson": {
@@ -1355,6 +1382,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-priority-post-6.png",
        "source_lesson": {
@@ -1535,6 +1563,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-1.png",
        "source_lesson": {
@@ -1569,6 +1598,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-2.png",
        "source_lesson": {
@@ -1601,6 +1631,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": "a = ___ °",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-3.png",
        "source_lesson": {
@@ -1635,6 +1666,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": "a = ___ °",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-4.png",
        "source_lesson": {
@@ -1675,6 +1707,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "answer_line": "True False",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-5.png",
        "source_lesson": {
@@ -1712,6 +1745,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "answer_line": "quadrilateral parallelogram rectangle rhombus square",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-pre-6.png",
        "source_lesson": {
@@ -1752,6 +1786,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-1.png",
        "source_lesson": {
@@ -1786,6 +1821,7 @@
        "points": 1,
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-2.png",
        "source_lesson": {
@@ -1818,6 +1854,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": "a = ___ °",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-3.png",
        "source_lesson": {
@@ -1852,6 +1889,7 @@
        "points": 1,
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
        "answer_line": "a = ___ °",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-4.png",
        "source_lesson": {
@@ -1894,6 +1932,7 @@
        "points": 1,
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "answer_line": "quadrilateral parallelogram rectangle rhombus square",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-5.png",
        "source_lesson": {
@@ -1925,6 +1964,7 @@
        "points": 1,
        "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/img/G5_G_1-essential-post-6.png",
        "source_lesson": {
