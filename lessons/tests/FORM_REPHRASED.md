@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (846)
+## Rephrased (858)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -821,6 +821,18 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-counting-place-value-pk | rung-post 2 | Circle how many altogether. | Circle how many altogether. How many do you circle? Type the number. | 3 |
 | rung-counting-place-value-pk | rung-post 6 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
 | rung-counting-place-value-pk | rung-post 8 | Circle the number that comes after 39. | Circle the number that comes after 39. How many do you circle? Type the number. | 40 |
+| rung-fractions-decimals-percentages-g1 | rung-pre 8 | 1. Color three quarters of the circle. 2. Write the fraction. | 1. Color three quarters of the circle. 2. Write the fraction. (a) ___ / Type the answers in order, with a ; between them. | any 3 parts colored; 3/4 |
+| rung-fractions-decimals-percentages-g2 | rung-pre 1 | Count the rows. Count the squares in one row. Count all the squares. | Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them. | 2; 5; 10 |
+| rung-fractions-decimals-percentages-g2 | rung-post 1 | Count the rows. Count the squares in one row. Count all the squares. | Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them. | 3; 2; 6 |
+| rung-fractions-decimals-percentages-g3 | rung-post 1 | Shade more parts to make 1 whole. | Shade more parts to make 1 whole. 5/8 + (a) ___ / = 1 Type the answers in order, with a ; between them. | Shade 3 more |
+| rung-fractions-decimals-percentages-g4 | rung-post 7 | Write 1/4 and 3/5 as decimals. | Write 1/4 and 3/5 as decimals. 1/4 = (a) ___ 3/5 = (b) ___ Type the answers in order, with a ; between them. | 0.25; 0.6 |
+| rung-fractions-decimals-percentages-g5 | rung-pre 1 | Complete the sentences. | Complete the sentences. (a) ___ tens, (b) ___ ones, (c) ___ tenths, (d) ___ hundredths, (e) ___ thousandths The number is (f) ___ . Type the answers in order, with a ; between them. | 1; 4; 0; 6; 2; 14.062 |
+| rung-fractions-decimals-percentages-g5 | rung-pre 6 | Find the answer. | Find the answer. 4/6 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them. | 4/30 |
+| rung-fractions-decimals-percentages-g5 | rung-pre 8 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.9 = (a) ___ / 0.09 = (b) ___ / Type the answers in order, with a ; between them. | 9/10 |
+| rung-fractions-decimals-percentages-g5 | rung-post 1 | Write the value of the 3 in each number. | Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them. | 3; 0.3; 0.003 |
+| rung-fractions-decimals-percentages-g5 | rung-post 4 | Work out 1.4 × 0.2. | Work out 1.4 × 0.2. 14 × 2 = (a) ___ 1.4 × 0.2 = (b) ___ Type the answers in order, with a ; between them. | 28; 0.28 |
+| rung-fractions-decimals-percentages-g5 | rung-post 6 | Find the answer. | Find the answer. 4/8 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them. | 4/40 |
+| rung-fractions-decimals-percentages-g5 | rung-post 8 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.5 = (a) ___ / 0.05 = (b) ___ / Type the answers in order, with a ; between them. | 5/10 |
 | rung-multiplication-division-operations-g2 | rung-pre 2 | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them. | 35 |
 | rung-multiplication-division-operations-g2 | rung-pre 4 | Write two multiplications for the array: 3 rows of 10. | Write two multiplications for the array: 3 rows of 10. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them. | 3; 10; 3; 0 and 10; 3; 30 |
 | rung-multiplication-division-operations-g2 | rung-pre 6 | An array has 4 rows of 5. Write two × facts. | An array has 4 rows of 5. Write two × facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them. | 4; 5; 2; 0, 5; 4; 20 |
@@ -853,7 +865,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-pk | rung-pre 4 | Draw the 4 counters on the 2 plates. | Draw the 4 counters on the 2 plates. How many do you draw? Type the number. | 2 |
 | rung-multiplication-division-operations-pk | rung-post 1 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (452)
+## Paper only: the teacher marks the paper copy and enters right / wrong (458)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -1305,6 +1317,12 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-counting-place-value-pk | rung-post 1 | Circle the bowl with zero fish. | the empty bowl |
 | rung-counting-place-value-pk | rung-post 3 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
 | rung-counting-place-value-pk | rung-post 5 | Circle the group with more. | the balls |
+| rung-fractions-decimals-percentages-g1 | rung-post 7 | Circle the unit fractions. | 1/2 and 1/4 |
+| rung-fractions-decimals-percentages-g3 | rung-pre 3 | Complete the equivalent fractions. | 1/3 = 2/6 and 2/3 = 4/6 |
+| rung-fractions-decimals-percentages-g3 | rung-post 2 | Circle the improper fractions. | 5/5 and 7/4 |
+| rung-fractions-decimals-percentages-g3 | rung-post 3 | Complete the equivalent fractions. | 4/5 = 8/10 and 2/5 = 4/10 |
+| rung-fractions-decimals-percentages-g4 | rung-pre 1 | Complete the equivalent fractions. | 3/4 = 6/8 and 4/9 = 20/45 |
+| rung-fractions-decimals-percentages-g4 | rung-pre 7 | Complete the number line. | 2/4; 0.5 and 0.75 |
 | rung-multiplication-division-operations-g4 | rung-post 4 | Fill the factor bug for 26. | 1 × 26, 2 × 13 |
 | rung-multiplication-division-operations-k | rung-pre 1 | Fill the track. Count back in 10s. | 30, 20 |
 | rung-multiplication-division-operations-k | rung-post 3 | Complete the number track. | 30, 40, 50 |

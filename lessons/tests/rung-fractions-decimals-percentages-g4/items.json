@@ -1,0 +1,1246 @@
+{
+ "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.fractions-decimals-percentages.G4",
+ "name": "Fractions, Decimals and Percentages, Grade 4",
+ "grade": "G4",
+ "strand": "Fractions, Decimals and Percentages",
+ "slug": "rung-fractions-decimals-percentages-g4",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "G4_Equivalent_to_a_unit_fraction",
+     "title": "Find fractions equivalent to a unit fraction",
+     "week": "W11",
+     "codes": [
+      "4.NF.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Equivalent_to_a_non_unit_fraction",
+     "title": "Find fractions equivalent to a non-unit fraction",
+     "week": "W11",
+     "codes": [
+      "4.NF.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Recognise_equivalent_fractions",
+     "title": "Recognize equivalent fractions",
+     "week": "W12",
+     "codes": [
+      "4.NF.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Convert_improper_fractions_to_mixed_numbers",
+     "title": "Convert improper fractions to mixed numbers",
+     "week": "W12",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Convert_mixed_numbers_to_improper_fractions",
+     "title": "Convert mixed numbers to improper fractions",
+     "week": "W12",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Compare_fractions_less_than_1",
+     "title": "Compare fractions less than 1",
+     "week": "W13",
+     "codes": [
+      "4.NF.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Decompose_a_fraction",
+     "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
+     "week": "W13",
+     "codes": [
+      "4.NF.B.3.b",
+      "4.NF.B.3.B"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Order_fractions_less_than_1",
+     "title": "Order fractions less than 1",
+     "week": "W13",
+     "codes": [
+      "4.NF.A.2"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Compare_and_order_fractions_greater_than_1",
+     "title": "Compare and order fractions greater than 1",
+     "week": "W13",
+     "codes": [
+      "4.NF.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Add_subtract_fractions_same_denominator",
+     "title": "Add and subtract fractions with the same denominator",
+     "week": "W13",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Add_fractions_within_1",
+     "title": "Add fractions within 1",
+     "week": "W14",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Add_fractions_with_total_greater_than_1",
+     "title": "Add fractions with total greater than 1",
+     "week": "W14",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Add_to_a_mixed_number",
+     "title": "Add to a mixed number",
+     "week": "W14",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Add_two_mixed_numbers",
+     "title": "Add two mixed numbers",
+     "week": "W14",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Subtract_fractions",
+     "title": "Subtract fractions",
+     "week": "W15",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Subtract_from_a_mixed_number",
+     "title": "Subtract from a mixed number",
+     "week": "W15",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
+     "title": "Subtract from a mixed number - breaking the whole",
+     "week": "W15",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Subtract_two_mixed_numbers",
+     "title": "Subtract two mixed numbers",
+     "week": "W15",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals",
+     "title": "Equivalent fractions and decimals",
+     "week": "W19",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Thousandths_as_decimals",
+     "title": "Thousandths as decimals",
+     "week": "W00",
+     "codes": [
+      "4.NBT.A.1",
+      "5.NBT.A.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Thousandths_on_a_place_value_chart",
+     "title": "Thousandths on a place value chart",
+     "week": "W00",
+     "codes": [
+      "4.NBT.A.1",
+      "5.NBT.A.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Round_to_1_decimal_place",
+     "title": "Round to 1 decimal place",
+     "week": "W00",
+     "codes": [
+      "5.NBT.A.4"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 33,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Equivalent_to_a_non_unit_fraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Compare_fractions_less_than_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Compare_and_order_fractions_greater_than_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Add_subtract_fractions_same_denominator as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 8 of G4_Add_to_a_mixed_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Subtract_from_a_mixed_number_breaking_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung pre 8",
+      "rule": "ccss",
+      "msg": "4.NF.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung pre 8",
+      "rule": "ccss",
+      "msg": "4.NF.B.3: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "coverage",
+      "msg": "4.NBT.A.1: its lessons have no problem that makes a test item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Equivalent_to_a_non_unit_fraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Compare_fractions_less_than_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Compare_and_order_fractions_greater_than_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Add_subtract_fractions_same_denominator as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 8 of G4_Add_to_a_mixed_number as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Subtract_from_a_mixed_number_breaking_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Equivalent_fractions_and_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung post 8",
+      "rule": "ccss",
+      "msg": "4.NF.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung post 8",
+      "rule": "ccss",
+      "msg": "4.NF.B.3: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Find fractions equivalent to a unit fraction\" (G4_Equivalent_to_a_unit_fraction, W11) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Recognize equivalent fractions\" (G4_Recognise_equivalent_fractions, W12) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Convert improper fractions to mixed numbers\" (G4_Convert_improper_fractions_to_mixed_numbers, W12) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Convert mixed numbers to improper fractions\" (G4_Convert_mixed_numbers_to_improper_fractions, W12) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Decompose a fraction into a sum of fractions (equations and drawings)\" (G4_Decompose_a_fraction, W13) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Order fractions less than 1\" (G4_Order_fractions_less_than_1, W13) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Add fractions within 1\" (G4_Add_fractions_within_1, W14) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Add fractions with total greater than 1\" (G4_Add_fractions_with_total_greater_than_1, W14) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Add two mixed numbers\" (G4_Add_two_mixed_numbers, W14) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Subtract fractions\" (G4_Subtract_fractions, W15) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Subtract from a mixed number\" (G4_Subtract_from_a_mixed_number, W15) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Subtract two mixed numbers\" (G4_Subtract_two_mixed_numbers, W15) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Thousandths as decimals\" (G4_Thousandths_as_decimals, W00) has no problem that makes a test item"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G4 Rung",
+      "rule": "sampled",
+      "msg": "\"Thousandths on a place value chart\" (G4_Thousandths_on_a_place_value_chart, W00) has no problem that makes a test item"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "rung-fractions-decimals-percentages-g4/rung-pre.pdf",
+     "key": "rung-fractions-decimals-percentages-g4/rung-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "prompt": "Complete the equivalent fractions.",
+       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3/4 = 6/8 and 4/9 = 20/45",
+       "answer_full": "3/4 = 6/8 and 4/9 = 20/45",
+       "points": 1,
+       "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_to_a_non_unit_fraction",
+        "title": "Find fractions equivalent to a non-unit fraction",
+        "url": "/lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "replace"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.A.2"
+       ],
+       "prompt": "Compare 3/4 and 5/8. Write <, > or =.",
+       "form_prompt": "Compare 3/4 and 5/8. Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3/4 = 6/8, so 3/4 > 5/8",
+       "accept": [
+        "3/4 = 6/8, so 3/4 > 5/8"
+       ],
+       "paper_answer": "3/4 = 6/8, so 3/4 > 5/8",
+       "answer_full": "3/4 = 6/8, so 3/4 > 5/8",
+       "points": 1,
+       "help": "Say: \"Compare 3/4 and 5/8. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare 3/4 and 5/8. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Compare_fractions_less_than_1",
+        "title": "Compare fractions less than 1",
+        "url": "/lessons/g4-compare-fractions-less-than-1/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.NF.A.2"
+       ],
+       "prompt": "Which is greater: 5/2 or 9/4? Write <, > or =.",
+       "form_prompt": "Which is greater: 5/2 or 9/4? Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "5/2 = 10/4, so 5/2 > 9/4",
+       "accept": [
+        "5/2 = 10/4, so 5/2 > 9/4"
+       ],
+       "paper_answer": "5/2 = 10/4, so 5/2 > 9/4",
+       "answer_full": "5/2 = 10/4, so 5/2 > 9/4",
+       "points": 1,
+       "help": "Say: \"Which is greater: 5/2 or 9/4? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is greater: 5/2 or 9/4? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Compare_and_order_fractions_greater_than_1",
+        "title": "Compare and order fractions greater than 1",
+        "url": "/lessons/g4-compare-and-order-fractions-greater-than-1/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.B.3"
+       ],
+       "prompt": "Find 7/9 + 8/9. Write the answer as a mixed number.",
+       "form_prompt": "Find 7/9 + 8/9. Write the answer as a mixed number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "15/9 = 1 6/9",
+       "accept": [
+        "15/9 = 1 6/9"
+       ],
+       "paper_answer": "15/9 = 1 6/9",
+       "answer_full": "15/9 = 1 6/9",
+       "points": 1,
+       "help": "Say: \"Find 7/9 + 8/9. Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 7/9 + 8/9. Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Add_subtract_fractions_same_denominator",
+        "title": "Add and subtract fractions with the same denominator",
+        "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "xeq"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.NF.B.3"
+       ],
+       "prompt": "Find the missing fraction.",
+       "form_prompt": "Find the missing fraction.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "5/8",
+       "accept": [
+        "5/8"
+       ],
+       "paper_answer": "5/8",
+       "answer_full": "5/8 (3 1/4 = 3 2/8; 3 2/8 + 5/8 = 3 7/8)",
+       "points": 1,
+       "help": "Say: \"Find the missing fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Add_to_a_mixed_number",
+        "title": "Add to a mixed number",
+        "url": "/lessons/g4-add-to-a-mixed-number/",
+        "week": "W14",
+        "problem": "You Do 8",
+        "helper": "E"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.NF.B.3"
+       ],
+       "prompt": "Find 4 2/5 − 3/5. Circle the answer.",
+       "form_prompt": "Find 4 2/5 − 3/5. Circle the answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "3 4/5",
+        "3 1/5",
+        "4 1/5"
+       ],
+       "answer": "3 4/5",
+       "accept": [
+        "3 4/5"
+       ],
+       "paper_answer": "3 4/5",
+       "answer_full": "3 4/5",
+       "points": 1,
+       "help": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"3 1/5\", \"4 1/5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"3 1/5\", \"4 1/5\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
+        "title": "Subtract from a mixed number - breaking the whole",
+        "url": "/lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "E"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2/4; 0.5 and 0.75",
+       "answer_full": "2/4; 0.5 and 0.75",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "fline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.NF.A.1",
+        "4.NF.B.3"
+       ],
+       "prompt": "Round 4.31 to 1 decimal place.",
+       "form_prompt": "Round 4.31 to 1 decimal place.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3.3",
+       "accept": [
+        "3.3"
+       ],
+       "paper_answer": "3.3",
+       "answer_full": "3.3",
+       "points": 1,
+       "help": "Say: \"Round 4.31 to 1 decimal place.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 4.31 to 1 decimal place.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Round_to_1_decimal_place",
+        "title": "Round to 1 decimal place",
+        "url": "/lessons/g4-round-to-1-decimal-place/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "rl"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.31": "4.31",
+        "2.3": "3.3"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "rung-fractions-decimals-percentages-g4/rung-post.pdf",
+     "key": "rung-fractions-decimals-percentages-g4/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "prompt": "Use the bars. Complete 2/3 = ?/9.",
+       "form_prompt": "Use the bars. Complete 2/3 = ?/9.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2/3 = 6/9",
+       "accept": [
+        "2/3 = 6/9"
+       ],
+       "paper_answer": "2/3 = 6/9",
+       "answer_full": "2/3 = 6/9",
+       "points": 1,
+       "help": "Say: \"Use the bars. Complete 2/3 = ?/9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bars. Complete 2/3 = ?/9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-1.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_to_a_non_unit_fraction",
+        "title": "Find fractions equivalent to a non-unit fraction",
+        "url": "/lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.A.2"
+       ],
+       "prompt": "Compare 3/10 and 3/23. Write <, > or =.",
+       "form_prompt": "Compare 3/10 and 3/23. Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3/10 > 3/23",
+       "accept": [
+        "3/10 > 3/23"
+       ],
+       "paper_answer": "3/10 > 3/23",
+       "answer_full": "3/10 > 3/23",
+       "points": 1,
+       "help": "Say: \"Compare 3/10 and 3/23. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare 3/10 and 3/23. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-2.png",
+       "source_lesson": {
+        "id": "G4_Compare_fractions_less_than_1",
+        "title": "Compare fractions less than 1",
+        "url": "/lessons/g4-compare-fractions-less-than-1/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "4.NF.A.2"
+       ],
+       "prompt": "Which is greater: 2 3/7 or 2 9/14? Write <, > or =.",
+       "form_prompt": "Which is greater: 2 3/7 or 2 9/14? Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3/7 = 6/14, so 2 3/7 < 2 9/14",
+       "accept": [
+        "3/7 = 6/14, so 2 3/7 < 2 9/14"
+       ],
+       "paper_answer": "3/7 = 6/14, so 2 3/7 < 2 9/14",
+       "answer_full": "3/7 = 6/14, so 2 3/7 < 2 9/14",
+       "points": 1,
+       "help": "Say: \"Which is greater: 2 3/7 or 2 9/14? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is greater: 2 3/7 or 2 9/14? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-3.png",
+       "source_lesson": {
+        "id": "G4_Compare_and_order_fractions_greater_than_1",
+        "title": "Compare and order fractions greater than 1",
+        "url": "/lessons/g4-compare-and-order-fractions-greater-than-1/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.B.3"
+       ],
+       "prompt": "Find 3 − 5/7. Use the bars.",
+       "form_prompt": "Find 3 − 5/7. Use the bars.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 − 5/7 = 2 2/7",
+       "accept": [
+        "3 − 5/7 = 2 2/7"
+       ],
+       "paper_answer": "3 − 5/7 = 2 2/7",
+       "answer_full": "3 − 5/7 = 2 2/7",
+       "points": 1,
+       "help": "Say: \"Find 3 − 5/7. Use the bars.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 3 − 5/7. Use the bars.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-4.png",
+       "source_lesson": {
+        "id": "G4_Add_subtract_fractions_same_denominator",
+        "title": "Add and subtract fractions with the same denominator",
+        "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "4.NF.B.3"
+       ],
+       "prompt": "Find the missing fraction.",
+       "form_prompt": "Find the missing fraction.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "5/8",
+       "accept": [
+        "5/8"
+       ],
+       "paper_answer": "5/8",
+       "answer_full": "5/8 (3 1/4 = 3 2/8; 3 2/8 + 5/8 = 3 7/8)",
+       "points": 1,
+       "help": "Say: \"Find the missing fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-5.png",
+       "source_lesson": {
+        "id": "G4_Add_to_a_mixed_number",
+        "title": "Add to a mixed number",
+        "url": "/lessons/g4-add-to-a-mixed-number/",
+        "week": "W14",
+        "problem": "You Do 8",
+        "helper": "E"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "4.NF.B.3"
+       ],
+       "prompt": "Find 4 2/5 − 3/5. Circle the answer.",
+       "form_prompt": "Find 4 2/5 − 3/5. Circle the answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "3 4/5",
+        "4 1/5",
+        "3 1/5"
+       ],
+       "answer": "3 4/5",
+       "accept": [
+        "3 4/5"
+       ],
+       "paper_answer": "3 4/5",
+       "answer_full": "3 4/5",
+       "points": 1,
+       "help": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"4 1/5\", \"3 1/5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"4 1/5\", \"3 1/5\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-6.png",
+       "source_lesson": {
+        "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
+        "title": "Subtract from a mixed number - breaking the whole",
+        "url": "/lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "E"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "prompt": "Write 1/4 and 3/5 as decimals.",
+       "form_prompt": "Write 1/4 and 3/5 as decimals. 1/4 = (a) ___ 3/5 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.25; 0.6",
+       "accept": [
+        "0.25; 0.6",
+        "0.25, 0.6"
+       ],
+       "paper_answer": "0.25 and 0.6",
+       "answer_full": "0.25 and 0.6",
+       "points": 1,
+       "help": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G4-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "4.NF.A.1",
+        "4.NF.B.3"
+       ],
+       "prompt": "Round 3.31 to 1 decimal place.",
+       "form_prompt": "Round 3.31 to 1 decimal place.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1.3",
+       "accept": [
+        "1.3"
+       ],
+       "paper_answer": "1.3",
+       "answer_full": "1.3",
+       "points": 1,
+       "help": "Say: \"Round 3.31 to 1 decimal place.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3.31 to 1 decimal place.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-8.png",
+       "source_lesson": {
+        "id": "G4_Round_to_1_decimal_place",
+        "title": "Round to 1 decimal place",
+        "url": "/lessons/g4-round-to-1-decimal-place/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "rl"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2.31": "3.31",
+        "2.3": "1.3"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "fractions-decimals-percentages",
+ "rung": "G4",
+ "critical_steps": [
+  {
+   "step": "g4-find-fractions-equivalent-to-a-unit-fraction",
+   "title": "Find fractions equivalent to a unit fraction",
+   "ccss": "4.NF.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Equivalent_to_a_unit_fraction"
+   ]
+  },
+  {
+   "step": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+   "title": "Find fractions equivalent to a non-unit fraction",
+   "ccss": "4.NF.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Equivalent_to_a_non_unit_fraction"
+   ]
+  },
+  {
+   "step": "g4-recognise-equivalent-fractions",
+   "title": "Recognize equivalent fractions",
+   "ccss": "4.NF.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Recognise_equivalent_fractions"
+   ]
+  },
+  {
+   "step": "g4-convert-improper-fractions-to-mixed-numbers",
+   "title": "Convert improper fractions to mixed numbers",
+   "ccss": "4.NF.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Convert_improper_fractions_to_mixed_numbers"
+   ]
+  },
+  {
+   "step": "g4-convert-mixed-numbers-to-improper-fractions",
+   "title": "Convert mixed numbers to improper fractions",
+   "ccss": "4.NF.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Convert_mixed_numbers_to_improper_fractions"
+   ]
+  },
+  {
+   "step": "g4-compare-fractions-less-than-1",
+   "title": "Compare fractions less than 1",
+   "ccss": "4.NF.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Compare_fractions_less_than_1"
+   ]
+  },
+  {
+   "step": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+   "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
+   "ccss": "4.NF.B.3.B",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Decompose_a_fraction"
+   ]
+  },
+  {
+   "step": "g4-order-fractions-less-than-1",
+   "title": "Order fractions less than 1",
+   "ccss": "4.NF.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Order_fractions_less_than_1"
+   ]
+  },
+  {
+   "step": "g4-compare-and-order-fractions-greater-than-1",
+   "title": "Compare and order fractions greater than 1",
+   "ccss": "4.NF.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Compare_and_order_fractions_greater_than_1"
+   ]
+  },
+  {
+   "step": "g4-add-and-subtract-fractions-with-the-same-denominator",
+   "title": "Add and subtract fractions with the same denominator",
+   "ccss": "4.NF.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Add_subtract_fractions_same_denominator"
+   ]
+  },
+  {
+   "step": "g4-add-fractions-within-1",
+   "title": "Add fractions within 1",
+   "ccss": "4.NF.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Add_fractions_within_1"
+   ]
+  },
+  {
+   "step": "g4-add-fractions-with-total-greater-than-1",
+   "title": "Add fractions with total greater than 1",
+   "ccss": "4.NF.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Add_fractions_with_total_greater_than_1"
+   ]
+  },
+  {
+   "step": "g4-add-to-a-mixed-number",
+   "title": "Add to a mixed number",
+   "ccss": "4.NF.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Add_to_a_mixed_number"
+   ]
+  },
+  {
+   "step": "g4-add-two-mixed-numbers",
+   "title": "Add two mixed numbers",
+   "ccss": "4.NF.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Add_two_mixed_numbers"
+   ]
+  },
+  {
+   "step": "g4-subtract-fractions",
+   "title": "Subtract fractions",
+   "ccss": "4.NF.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Subtract_fractions"
+   ]
+  },
+  {
+   "step": "g4-subtract-from-a-mixed-number",
+   "title": "Subtract from a mixed number",
+   "ccss": "4.NF.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Subtract_from_a_mixed_number"
+   ]
+  },
+  {
+   "step": "g4-subtract-from-a-mixed-number-breaking-the-whole",
+   "title": "Subtract from a mixed number - breaking the whole",
+   "ccss": "4.NF.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Subtract_from_a_mixed_number_breaking_the_whole"
+   ]
+  },
+  {
+   "step": "g4-subtract-two-mixed-numbers",
+   "title": "Subtract two mixed numbers",
+   "ccss": "4.NF.B.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Subtract_two_mixed_numbers"
+   ]
+  },
+  {
+   "step": "g4-equivalent-fractions-and-decimals",
+   "title": "Equivalent fractions and decimals",
+   "ccss": "4.NF.C.6",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G4_Equivalent_fractions_and_decimals"
+   ]
+  },
+  {
+   "step": "g4-thousandths-as-decimals",
+   "title": "Thousandths as decimals",
+   "ccss": "4.NBT.A.1, 5.NBT.A.3",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G4_Thousandths_as_decimals"
+   ]
+  },
+  {
+   "step": "g4-thousandths-on-a-place-value-chart",
+   "title": "Thousandths on a place value chart",
+   "ccss": "4.NBT.A.1, 5.NBT.A.3",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G4_Thousandths_on_a_place_value_chart"
+   ]
+  },
+  {
+   "step": "g4-round-to-1-decimal-place",
+   "title": "Round to 1 decimal place",
+   "ccss": "5.NBT.A.4",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G4_Round_to_1_decimal_place"
+   ]
+  }
+ ],
+ "left_out": []
+}

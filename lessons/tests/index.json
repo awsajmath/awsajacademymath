@@ -8273,15 +8273,241 @@
       "pages": 3
      }
     }
+   },
+   {
+    "kind": "rung",
+    "strand": "fractions-decimals-percentages",
+    "strand_name": "Fractions, Decimals and Percentages",
+    "grade": "G1",
+    "items": "rung-fractions-decimals-percentages-g1/items.json",
+    "critical_steps": [
+     "g1-introduction-to-parts-and-whole",
+     "g1-equal-and-unequal-parts",
+     "g1-recognise-a-half",
+     "g1-find-a-half",
+     "g1-recognise-a-quarter",
+     "g1-find-a-quarter",
+     "g1-find-the-whole",
+     "g1-unit-fractions",
+     "g1-recognise-three-quarters"
+    ],
+    "lessons": [
+     "G1_Introduction_to_parts_and_whole",
+     "G1_Equal_and_unequal_parts",
+     "G1_Recognise_a_half",
+     "G1_Find_a_half",
+     "G1_Recognise_a_quarter",
+     "G1_Find_a_quarter",
+     "G1_Find_the_whole",
+     "G1_Unit_fractions",
+     "G1_Recognise_three_quarters"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-fractions-decimals-percentages-g1/rung-pre.pdf",
+      "key": "rung-fractions-decimals-percentages-g1/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 4
+     },
+     "post": {
+      "paper": "rung-fractions-decimals-percentages-g1/rung-post.pdf",
+      "key": "rung-fractions-decimals-percentages-g1/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "fractions-decimals-percentages",
+    "strand_name": "Fractions, Decimals and Percentages",
+    "grade": "G2",
+    "items": "rung-fractions-decimals-percentages-g2/items.json",
+    "critical_steps": [
+     "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+     "g2-understand-the-whole"
+    ],
+    "lessons": [
+     "G2_Partition_rectangle_rows_columns_squares",
+     "G2_Understand_the_whole"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-fractions-decimals-percentages-g2/rung-pre.pdf",
+      "key": "rung-fractions-decimals-percentages-g2/rung-pre-key.pdf",
+      "items": 4,
+      "pages": 2
+     },
+     "post": {
+      "paper": "rung-fractions-decimals-percentages-g2/rung-post.pdf",
+      "key": "rung-fractions-decimals-percentages-g2/rung-post-key.pdf",
+      "items": 4,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "fractions-decimals-percentages",
+    "strand_name": "Fractions, Decimals and Percentages",
+    "grade": "G3",
+    "items": "rung-fractions-decimals-percentages-g3/items.json",
+    "critical_steps": [
+     "g3-understand-the-whole",
+     "g3-understand-improper-fractions",
+     "g3-equivalent-fractions-on-a-number-line",
+     "g3-equivalent-fraction-families",
+     "g3-fractions-on-a-number-line"
+    ],
+    "lessons": [
+     "G3_Understand_the_whole",
+     "G3_Understand_improper_fractions",
+     "G3_Equivalent_fractions_on_a_number_line",
+     "G3_Equivalent_fraction_families",
+     "G3_Fractions_on_a_number_line"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-fractions-decimals-percentages-g3/rung-pre.pdf",
+      "key": "rung-fractions-decimals-percentages-g3/rung-pre-key.pdf",
+      "items": 5,
+      "pages": 2
+     },
+     "post": {
+      "paper": "rung-fractions-decimals-percentages-g3/rung-post.pdf",
+      "key": "rung-fractions-decimals-percentages-g3/rung-post-key.pdf",
+      "items": 5,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "fractions-decimals-percentages",
+    "strand_name": "Fractions, Decimals and Percentages",
+    "grade": "G4",
+    "items": "rung-fractions-decimals-percentages-g4/items.json",
+    "critical_steps": [
+     "g4-find-fractions-equivalent-to-a-unit-fraction",
+     "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+     "g4-recognise-equivalent-fractions",
+     "g4-convert-improper-fractions-to-mixed-numbers",
+     "g4-convert-mixed-numbers-to-improper-fractions",
+     "g4-compare-fractions-less-than-1",
+     "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+     "g4-order-fractions-less-than-1",
+     "g4-compare-and-order-fractions-greater-than-1",
+     "g4-add-and-subtract-fractions-with-the-same-denominator",
+     "g4-add-fractions-within-1",
+     "g4-add-fractions-with-total-greater-than-1",
+     "g4-add-to-a-mixed-number",
+     "g4-add-two-mixed-numbers",
+     "g4-subtract-fractions",
+     "g4-subtract-from-a-mixed-number",
+     "g4-subtract-from-a-mixed-number-breaking-the-whole",
+     "g4-subtract-two-mixed-numbers",
+     "g4-equivalent-fractions-and-decimals",
+     "g4-thousandths-as-decimals",
+     "g4-thousandths-on-a-place-value-chart",
+     "g4-round-to-1-decimal-place"
+    ],
+    "lessons": [
+     "G4_Equivalent_to_a_unit_fraction",
+     "G4_Equivalent_to_a_non_unit_fraction",
+     "G4_Recognise_equivalent_fractions",
+     "G4_Convert_improper_fractions_to_mixed_numbers",
+     "G4_Convert_mixed_numbers_to_improper_fractions",
+     "G4_Compare_fractions_less_than_1",
+     "G4_Decompose_a_fraction",
+     "G4_Order_fractions_less_than_1",
+     "G4_Compare_and_order_fractions_greater_than_1",
+     "G4_Add_subtract_fractions_same_denominator",
+     "G4_Add_fractions_within_1",
+     "G4_Add_fractions_with_total_greater_than_1",
+     "G4_Add_to_a_mixed_number",
+     "G4_Add_two_mixed_numbers",
+     "G4_Subtract_fractions",
+     "G4_Subtract_from_a_mixed_number",
+     "G4_Subtract_from_a_mixed_number_breaking_the_whole",
+     "G4_Subtract_two_mixed_numbers",
+     "G4_Equivalent_fractions_and_decimals",
+     "G4_Thousandths_as_decimals",
+     "G4_Thousandths_on_a_place_value_chart",
+     "G4_Round_to_1_decimal_place"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-fractions-decimals-percentages-g4/rung-pre.pdf",
+      "key": "rung-fractions-decimals-percentages-g4/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-fractions-decimals-percentages-g4/rung-post.pdf",
+      "key": "rung-fractions-decimals-percentages-g4/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "fractions-decimals-percentages",
+    "strand_name": "Fractions, Decimals and Percentages",
+    "grade": "G5",
+    "items": "rung-fractions-decimals-percentages-g5/items.json",
+    "critical_steps": [
+     "g5-place-value-within-1",
+     "g5-place-value-integers-and-decimals",
+     "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
+     "g5-round-decimals",
+     "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
+     "g5-add-and-subtract-decimals",
+     "g5-divide-by-a-decimal",
+     "g5-multiply-decimals-by-decimals",
+     "g5-multiply-decimals-by-integers",
+     "g5-divide-decimals-by-integers",
+     "g5-multiply-and-divide-decimals-in-context",
+     "g5-divide-any-fraction-by-an-integer",
+     "g5-mixed-questions-with-fractions",
+     "g5-decimal-and-fraction-equivalents",
+     "g5-fractions-as-division"
+    ],
+    "lessons": [
+     "G5_Place_value_within_1",
+     "G5_Place_value_integers_and_decimals",
+     "G5_Compare_digit_values",
+     "G5_Round_decimals",
+     "G5_Powers_of_10_with_exponents",
+     "G5_Add_and_subtract_decimals",
+     "G5_Divide_by_a_decimal",
+     "G5_Multiply_decimals_by_decimals",
+     "G5_Multiply_decimals_by_integers",
+     "G5_Divide_decimals_by_integers",
+     "G5_Multiply_and_divide_decimals_in_context",
+     "G5_Divide_any_fraction_by_an_integer",
+     "G5_Mixed_questions_with_fractions",
+     "G5_Decimal_and_fraction_equivalents",
+     "G5_Fractions_as_division"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-fractions-decimals-percentages-g5/rung-pre.pdf",
+      "key": "rung-fractions-decimals-percentages-g5/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-fractions-decimals-percentages-g5/rung-post.pdf",
+      "key": "rung-fractions-decimals-percentages-g5/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
    }
   ],
   "no_test": [
    "Multiplication, Division, Operations G1",
-   "Fractions, Decimals and Percentages G1",
-   "Fractions, Decimals and Percentages G2",
-   "Fractions, Decimals and Percentages G3",
-   "Fractions, Decimals and Percentages G4",
-   "Fractions, Decimals and Percentages G5",
    "Measurement PK",
    "Measurement K",
    "Measurement G1",
