@@ -26,7 +26,7 @@ const shotsDone = new Set();
 function cardWords(NP) {
   const w = new Set();
   Object.values(NP).forEach(e => {
-    if (e.card === 'number' || e.card === 'fingers') (e.choices || []).forEach(c => w.add(typeof c === 'number' && c > 20 ? '9' : String(c)));  // above 20: digit cards 0-9 (G2)
+    if (e.card === 'number' || e.card === 'fingers') (e.choices || []).forEach(c => w.add(typeof c === 'number' && c > 20 ? String(c) + '/9' : String(c)));  // above 20: its own card (PK, K) or digit cards 0-9 (G1, G2)
     if (e.card === 'yesno') { w.add('yes'); w.add('no'); }
     if (e.card === 'samediff') { w.add('same'); w.add('different'); }
     if (e.card === 'morefewer') { w.add('more'); w.add('fewer'); }
@@ -62,7 +62,7 @@ function pdfText(file) {
       if (w === 1366) {          // cards.pdf holds every needed card (checked once per lesson)
         if (layout === 'aplus') {
           const t = pdfText(path.join(ROOT, 'lessons', slug, 'cards.pdf')).toLowerCase();
-          const miss = cardWords(NP).filter(x => !new RegExp('(^|\\s)' + x.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(\\s|$)').test(t));
+          const miss = cardWords(NP).filter(x => !x.split('/').some(y => new RegExp('(^|\\s)' + y.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(\\s|$)').test(t)));
           ok(!miss.length, `${slug}: cards.pdf has every needed card (missing: ${miss.join(', ')})`);
         }
       }

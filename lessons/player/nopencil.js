@@ -225,17 +225,29 @@
     const axis = e.at === 'top' || e.at === 'bottom' ? 'y' : 'x';
     let { list, len } = clusters(v, axis);
     const want = c => e.at === 'left' || e.at === 'top' ? 0 : e.at === 'right' || e.at === 'bottom' ? c - 1 : e.at === 'middle' ? (c % 2 ? (c - 1) / 2 : -1) : (typeof e.at === 'number' && e.at <= c ? e.at - 1 : -1);
+    // "left" / "right" / "top" / "bottom" over a picture of two groups of objects: one zone per group, split at the widest gap
+    if (/^(left|right|top|bottom)$/.test(e.at) && list.length > 2) {
+      const gaps = list.slice(1).map((c, i) => c[0] - list[i][1]), g = Math.max(...gaps), gi = gaps.indexOf(g), med = gaps.slice().sort((p, q) => p - q)[gaps.length >> 1];
+      if (g >= 2 * med && g > 8) list = [[list[0][0], list[gi][1]], [list[gi + 1][0], list[list.length - 1][1]]];
+    }
     let t = want(list.length);
     if (list.length < 2 || t < 0) {                 // equal parts when the picture's own pieces cannot be found
       const n = e.at === 'middle' ? 3 : typeof e.at === 'number' ? Math.max(e.at, 3) : 2;
       list = Array.from({ length: n }, (_, i) => [i * len / n, (i + 1) * len / n]); t = want(n);
     }
+    // zones may not overlap: each one stops halfway to its neighbour; too close for a 90 px tap each, the adult checks instead
+    const mids = list.map(c => (c[0] + c[1]) / 2);
+    if (mids.some((m, i) => i && m - mids[i - 1] < 90)) return adultCheck(wrap.parentNode, 'points to the answer');
     const W = wrap.getBoundingClientRect(), R = v.getBoundingClientRect();
     const off = axis === 'x' ? R.left - W.left : R.top - W.top;
     list.forEach((c, i) => {
       const z = document.createElement('button'); z.type = 'button'; z.className = 'np-zone'; z.dataset.i = i; z.dataset.ok = i === t ? '1' : '0';
       z.setAttribute('aria-label', 'Picture ' + (i + 1));
-      const mid = (c[0] + c[1]) / 2, w = Math.max(96, c[1] - c[0] + 16);
+      let lo = c[0] - 8, hi = c[1] + 8;
+      if (hi - lo < 96) { lo = (c[0] + c[1]) / 2 - 48; hi = lo + 96; }
+      if (i) lo = Math.max(lo, (list[i - 1][1] + c[0]) / 2);
+      if (i < list.length - 1) hi = Math.min(hi, (c[1] + list[i + 1][0]) / 2);
+      const mid = (lo + hi) / 2, w = hi - lo;
       if (axis === 'x') Object.assign(z.style, { left: (off + mid - w / 2) + 'px', width: w + 'px', top: (R.top - W.top) + 'px', height: Math.max(96, R.height) + 'px' });
       else Object.assign(z.style, { top: (off + mid - w / 2) + 'px', height: w + 'px', left: (R.left - W.left) + 'px', width: Math.max(96, R.width) + 'px' });
       z.onclick = () => i === t ? good(z) : nope(z);
