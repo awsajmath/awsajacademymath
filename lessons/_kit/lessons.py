@@ -473,6 +473,19 @@ def nopencil_check(e, where=''):
         assert '—' not in v and not _re.search(r'\bTA\b', v), f'{where}: no-pencil {k}: no em dashes, say instructional assistant'
         e[k] = v
     assert not _re.search(r'[.!?]\s+[A-Z]', e['prompt'].replace('...', '')), f'{where}: no-pencil prompt must be one sentence: {e["prompt"]}'
+    if e.get('steps') is not None:                   # several blanks, one at a time (G1, 29 Nov)
+        st = []
+        for j, t in enumerate(e['steps']):
+            t = dict(t)
+            assert str(t.get('prompt') or '').strip() and t.get('choices') and t.get('answer') in t['choices'], f'{where}: no-pencil step {j}: prompt, choices and an answer in them'
+            t.setdefault('card', e.get('card') or 'number'); assert t['card'] in NOPENCIL_CARDS, f'{where}: no-pencil step {j} card {t["card"]!r}'
+            assert '—' not in t['prompt'], f'{where}: no-pencil step {j}: no em dashes'
+            st.append(t)
+        assert len(st) >= 2 and m in ('tap', 'hold_up'), f'{where}: no-pencil steps: 2 or more, mode tap or hold_up'
+        e['steps'] = st; e['card'] = st[0]['card']; e['choices'] = st[0]['choices']; e['answer'] = st[0]['answer']
+    if e.get('answers') is not None:                 # several right tiles, all to find (G1, 29 Nov)
+        assert len(e['answers']) >= 2 and e.get('choices') and all(a in e['choices'] for a in e['answers']), f'{where}: no-pencil answers must be 2+ of the choices'
+        e['answer'] = e['answers'][0]
     if m in ('point', 'tap', 'hold_up') and e.get('choices') is not None:
         assert e.get('answer') in e['choices'] or isinstance(e.get('answer'), int) and m == 'point', f'{where}: no-pencil answer {e.get("answer")!r} not in {e["choices"]}'
     if m in ('tap', 'hold_up'):
@@ -492,12 +505,14 @@ def _np_pics(e):
     e["pics"] = {name: svg}. The board's tap cards and cards.pdf draw them; names with no picture show as words."""
     names = []
     if e.get('card') in ('picture', 'word'): names += [str(x) for x in e.get('choices') or []]
+    for t in e.get('steps') or []:
+        if t.get('card') in ('picture', 'word'): names += [str(x) for x in t['choices']]
     for x, y in e.get('pairs') or []: names += [str(x), str(y)]
     for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
     pics = {}
     if e.get('card') in ('word', 'picture'):           # G2: clocks, fraction bars, coins, tick / cross (nopencil_pics.py)
         import nopencil_pics as _npp
-        for w in [str(x) for x in e.get('choices') or []]:
+        for w in [str(x) for x in e.get('choices') or []] + [str(x) for t in e.get('steps') or [] for x in t['choices']]:
             svg = _npp.pic(w)
             if svg: pics[w] = svg
         names = [w for w in names if w not in pics]

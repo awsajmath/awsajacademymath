@@ -63,7 +63,7 @@ const AREAS = `(ap) => {
   const th = document.querySelector('#guideBody .gthis'); if (!th) return null;
   const host = th.querySelector('.gq.gpick') || (th.querySelectorAll('.gq').length > 1 ? null : (th.querySelector('.gq') || th));
   if (!host) return null;
-  const c = host.cloneNode(true); c.querySelectorAll('.gsplit').forEach(x => x.remove());
+  const c = host.cloneNode(true); c.querySelectorAll('.gsplit, .tws-ic').forEach(x => x.remove());   // step numbers would split a step list's text
   const sec = host.querySelector('.gsplit');
   const sup = ap ? (document.querySelector('#apSupport .ap-sups') || {}).textContent || '' : sec ? sec.textContent : '';
   const tab = document.querySelector('.ap-tab[data-id="support"]'), bd = tab && tab.querySelector('.tbadge');

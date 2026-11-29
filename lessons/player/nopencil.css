@@ -88,3 +88,13 @@ html.aplus[data-theme=dark] .np-strip .np-sb .np-board{background:#7a5cc4;color:
 /* the Lesson menu row "No-pencil answer cards" lines up with the other rows: the hand is the icon, the words are not a link style */
 html.aplus #apLessonMenu a.ap-mm.np-mm{text-decoration:none;color:var(--c-ink)}
 html.aplus #apLessonMenu .ap-mm.np-mm>.np-hand{flex:0 0 24px;width:24px;font-size:20px;line-height:1;text-align:center;display:block}
+.np-cnt{text-align:center;font-size:22px;font-weight:700;margin-top:10px;color:#4a3a86}
+.np-steps{display:flex;gap:12px;justify-content:center;margin:4px 0 8px}
+.np-sbtn{min-width:56px;min-height:56px;border-radius:50%;border:3px solid #7a5cc4;background:#fff;color:#4a3a86;font-size:24px;font-weight:700;cursor:pointer}
+.np-sbtn.on{background:#7a5cc4;color:#fff}
+.np-sbtn.ok{border-color:#2e9a4a;background:#effaf1;color:#1d6b33}
+.np-sbtn.on.ok{background:#2e9a4a;color:#fff}
+.np-stepq{text-align:center;font-size:26px;font-weight:700;margin:4px 0 14px}
+.np-ch i.np-a{font-weight:700;text-decoration:underline}
+.np-ref.np-small svg,.np-ref.np-small img{max-height:24vh;width:auto;max-width:100%}
+.np-stepq{font-size:24px;margin:2px 0 10px}
