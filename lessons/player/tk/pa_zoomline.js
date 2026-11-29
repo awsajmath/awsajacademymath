@@ -235,7 +235,7 @@
       { demo: 'tap', say: 'Tap a part of the line. It zooms into a new line of 10 parts.', show: ctx => ({ tap: true, pts: [def.ivC(ctx, 0, 3)] }) },
       { demo: 'drag', say: 'Drag the red marker to move the number.', show: ctx => { const a = def.pinC(ctx); return { pts: [a, [a[0] + 70, a[1]], [a[0] + 120, a[1]]] }; } },
       { demo: 'tap', say: 'Tap ◀ on a line to zoom back out.', show: ctx => ({ tap: true, pts: [ctx.s.lines.length > 1 ? P2S(ctx, X0 - 64, ytop(1)) : def.ivC(ctx, 0, 0)] }) },
-      { demo: 'field', say: 'Tap Round to at the top. The two neighbours show in green.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="r"]') || elC(ctx, '.wy-f button')] }) },
+      { demo: 'field', say: 'Tap Round to at the top. The two neighbors show in green.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="r"]') || elC(ctx, '.wy-f button')] }) },
       { demo: 'field', say: 'Tap the ? under Rounds to. Is the number before or after halfway?', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="ans"]') || elC(ctx, '.wy-f button')] }) },
     ],
     tips: ['Rounding: show halfway first and ask "is it before or after halfway?" before revealing Rounds to.',

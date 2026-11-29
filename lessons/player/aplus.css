@@ -120,8 +120,8 @@ html.aplus .ap-tab.on{background:var(--c-panel);color:var(--c-ink);border-color:
 html.aplus .ap-tab.on::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:4px;background:var(--c-panel)}
 html.aplus .ap-tab.on.pinned{padding-right:12px}
 html.aplus .ap-tab .ti{font-size:22px;line-height:1}
-html.aplus .ap-tab .tn{display:block;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:min(84px,100%);font-size:12px}
-html.aplus .ap-tab.on .tn{font-size:15px;max-width:120px}
+html.aplus .ap-tab .tn{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;min-width:0;white-space:normal;overflow:hidden;overflow-wrap:anywhere;line-height:1.1;max-width:min(96px,100%);font-size:14px}  /* 14 px, two lines (tool audit A6) */
+html.aplus .ap-tab.on .tn{font-size:15px;max-width:140px}
 html.aplus #apPins .ap-tab:not(.on){min-width:58px;padding:0 3px}
 html.aplus #apTabbar [data-tidy][disabled]{display:none}
 html.aplus .ap-tab:not(.on) .tx,html.aplus .ap-tab:not(.on) .tpl{display:none}
@@ -391,8 +391,8 @@ html.aplus body .panel.wyp .ph button.x:hover{background:var(--bad);color:#fff}
 html.aplus .panel.wyp .ph .pbtns,html.aplus .panel.wyp .ph .wybtns{gap:0}
 html.aplus .panel.wyp .ph .wyico{margin-right:4px}
 html.aplus .panel.wyp .wyt{border-radius:0 0 13px 13px}
-@container (max-width:560px){html.aplus .panel.wyp .ph .pt{font-size:0!important}html.aplus .panel.wyp .ph{padding-left:6px}}
-@container (max-width:470px){html.aplus body .panel.wyp .ph button.zm,html.aplus body .panel.wyp .ph button.zp{display:none}}
+@container (max-width:560px){html.aplus .panel.wyp .ph .pt{font-size:14px!important}html.aplus .panel.wyp .ph{padding-left:6px}}  /* the tool name stays (tool audit A5) */
+/* A− / A+ stay in a tab too (tool audit A4) */
 /* an overlay tool (ruler, protractor, angle) turns: the round handle at its bottom-left corner (double-tap: straight again) */
 html.aplus .panel .ap-rot{display:none}
 html.aplus .panel.ap-ovl .ap-rot .ap-ic{width:24px;height:24px}

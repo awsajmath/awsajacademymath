@@ -352,7 +352,7 @@ async function diceB(pg, W, theme) {
   eq((await st(pg, k)).v, [3, 4], `${L}: opens with 3 and 4`);
   eq((await hdr(pg, k)).t, '?', `${L}: the total is ? until shown`); await pg.click(`${P} .wy-f [data-k="t"]`); eq((await hdr(pg, k)).t, '7', `${L}: tap the ? shows 7`);
   ok(await minPx(pg, k, '.w4-die') >= 40, `${L}: the dice are at least 40 px (${await minPx(pg, k, '.w4-die')})`);
-  await bub(pg, L, await die(0), /First dice: 3/); await shot(pg, `B-bubble-${L.replace(/ /g, '-')}`);
+  await bub(pg, L, await die(0), /First die: 3/); await shot(pg, `B-bubble-${L.replace(/ /g, '-')}`);
   await act(pg, 'more'); eq((await st(pg, k)).v, [4, 4], `${L}: bubble: one more`);
   await act(pg, 'num'); ok((await st(pg, k)).numer, `${L}: bubble: show numbers`); await act(pg, 'num');
   await act(pg, 'roll'); eq((await st(pg, k)).rolls, 1, `${L}: bubble: roll it`);

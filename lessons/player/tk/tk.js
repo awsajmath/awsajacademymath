@@ -325,8 +325,8 @@
         `<button type="button" data-k="${esc(it.k)}" class="${on ? 'on' : 'q'}" aria-label="${esc(it.label)}${on ? ': ' + esc(it.val) + (ed ? ', tap to change' : '') : ', hidden, tap to show'}">${on ? (it.html || esc(it.val)) : '?'}</button></label>`;
     }).join('') + '</div><div class="wy-right">' + (def.extras ? def.extras(ctx) : '') +
       `<button type="button" class="wy-tb" data-t="undo" title="Undo" aria-label="Undo"${ctx.hist.length ? '' : ' disabled'}>${icon('undo')}<span>Undo</span></button>` +
-      `<button type="button" class="wy-tb" data-t="reset" title="Start again: back to how it opened" aria-label="Start again">${icon('reset')}<span>Start again</span></button>` +
-      `<button type="button" class="wy-eye" data-t="eye" aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span>${all ? 'Hide answer' : 'Show answer'}</span></button></div>`;
+      `<button type="button" class="wy-tb" data-t="reset" title="Start again: back to how it opened" aria-label="Start again">${icon('reset')}<span class="wl">Start again</span><span class="ws">Again</span></button>` +
+      `<button type="button" class="wy-eye" data-t="eye" aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button></div>`;
     v.note.innerHTML = def.note ? def.note(ctx) || '' : '';
   }
   function headClick(ctx, e) {

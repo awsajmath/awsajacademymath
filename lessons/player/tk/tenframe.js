@@ -183,7 +183,7 @@
     tips: ['Ask "How many more to make 10?" before showing it; the empty boxes are the answer.',
       'Two colors show two numbers: 8 red + 7 yellow, then move yellow counters to fill the first frame (make 10).',
       'The frame label (under each frame) opens Fill it / Empty it / Add a frame / Five or ten frame.',
-      'Keep "How many?" hidden and let students subitise the rows of 5 first.'],
+      'Keep "How many?" hidden and let students subitize the rows of 5 first.'],
     coach: [
       { at: ctx => { const G = geo(ctx.s), [x, y] = G.box(Math.max(0, ctx.s.f.indexOf(0))); return R2S(ctx, x, y, B, B); }, say: 'Tap an empty box to put a counter in it.', side: 'right' },
       { at: ctx => { const G = geo(ctx.s), [x, y] = G.F(0); return R2S(ctx, x, y, G.fw, G.fh); }, say: 'Tap a counter to flip its color or take it away.', side: 'below' },

@@ -26,19 +26,19 @@
     read(ctx) {
       const s = ctx.s;
       if (s.n === 1) return [{ k: 'd0', label: 'How many dots?', val: String(s.v[0]), big: true }];
-      return [{ k: 'd0', label: 'First dice', val: String(s.v[0]), small: true }, { k: 'd1', label: 'Second dice', val: String(s.v[1]), small: true }, { k: 't', label: 'Total', val: String(total(s)), big: true }];
+      return [{ k: 'd0', label: 'First die', val: String(s.v[0]), small: true }, { k: 'd1', label: 'Second die', val: String(s.v[1]), small: true }, { k: 't', label: 'Total', val: String(total(s)), big: true }];
     },
     edit: {
       d0: ctx => def.valEd(ctx, 0), d1: ctx => def.valEd(ctx, 1),
     },
     valEd(ctx, i) {
       const s = ctx.s, opts = []; for (let v = lo(s); v <= hi(s); v++) opts.push([String(v), String(v)]);
-      return { title: `Set the ${s.n === 1 ? 'dice' : i ? 'second dice' : 'first dice'} (${lo(s)} to ${hi(s)})`, value: String(s.v[i]), choice: opts, ok: v => { s.v[i] = +v; if (s.dbl) s.v[1 - i] = +v; } };
+      return { title: `Set the ${s.n === 1 ? 'die' : i ? 'second die' : 'first die'} (${lo(s)} to ${hi(s)})`, value: String(s.v[i]), choice: opts, ok: v => { s.v[i] = +v; if (s.dbl) s.v[1 - i] = +v; } };
     },
     settings: { sides: ctx => ({ title: 'Which dice?', value: String(ctx.s.sides), choice: [['6', '1 to 6'], ['9', '1 to 9'], ['10', '0 to 9'], ['12', '1 to 12']], ok: v => { const s = ctx.s; s.sides = +v; s.v = s.v.map(x => clamp(x, lo(s), hi(s))); s.rev.t = false; if (s.n === 1) s.rev.d0 = false; } }) },
     extras(ctx) {
       const s = ctx.s;
-      return `<div class="wy-seg" role="group" aria-label="How many dice">` + [1, 2].map(n => `<button type="button" data-n="${n}" aria-pressed="${s.n === n}" title="${n} dice" aria-label="${n} dice">${n} dice</button>`).join('') + '</div>' +
+      return `<div class="wy-seg" role="group" aria-label="How many dice">` + [1, 2].map(n => `<button type="button" data-n="${n}" aria-pressed="${s.n === n}" title="${n === 1 ? '1 die' : n + ' dice'}" aria-label="${n === 1 ? '1 die' : n + ' dice'}">${n === 1 ? '1 die' : n + ' dice'}</button>`).join('') + '</div>' +
         `<span class="wy-set small">Sides <button type="button" data-f="sides" aria-label="Sides: ${s.sides}">${s.sides === 10 ? '0-9' : '1-' + s.sides}</button></span>`;
     },
     headClick(ctx, b) { if (b.dataset.n) ctx.act(() => { const n = +b.dataset.n; if (ctx.s.n === n) return false; ctx.s.n = n; if (n === 1) ctx.s.dbl = false; ctx.s.rev.t = false; ctx.s.rev.d0 = n === 2; }); },
@@ -55,7 +55,7 @@
         g += '</g>';
       }
       if (s.n === 2) g += `<text class="w4-t" x="${W / 2}" y="${Y + S / 2 + 4}" font-size="64" text-anchor="middle" dominant-baseline="middle" pointer-events="none">+</text>`;
-      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="${s.n} dice">${g}</svg>`;
+      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="${s.n === 1 ? '1 die' : s.n + ' dice'}">${g}</svg>`;
       size(ctx, W, H);
     },
     roll(ctx, which) {
@@ -63,24 +63,24 @@
       s.rolls++; s.rev.t = false; if (s.n === 1) s.rev.d0 = false; ctx._roll = which.slice(); clearTimeout(ctx._rollT); ctx._rollT = setTimeout(() => { ctx._roll = []; }, 700);
     },
     parts: '[data-die], [data-bg]',
-    partLabel: (ctx, el) => el.dataset.die != null ? (ctx.s.n === 1 ? 'The dice' : el.dataset.die === '0' ? 'The first dice' : 'The second dice') : 'The mat',
+    partLabel: (ctx, el) => el.dataset.die != null ? (ctx.s.n === 1 ? 'The die' : el.dataset.die === '0' ? 'The first die' : 'The second die') : 'The mat',
     part(ctx, el) { const d = el.closest && el.closest('.wyt [data-die]'); return d ? 'd' + d.dataset.die : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (!/^d[01]$/.test(id)) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
     dieActs(ctx, i) {
       const s = ctx.s; ctx.sel = { die: i };
-      return { title: (s.n === 1 ? 'The dice' : i ? 'Second dice' : 'First dice') + ': ' + s.v[i], acts: [
-        { id: 'roll', ic: 'reset', label: 'Roll it', hint: 'Or flick the dice', pri: true, run: () => this.roll(ctx, s.dbl ? [0] : [i]) },
+      return { title: (s.n === 1 ? 'The die' : i ? 'Second die' : 'First die') + ': ' + s.v[i], acts: [
+        { id: 'roll', ic: 'reset', label: 'Roll it', hint: 'Or flick the die', pri: true, run: () => this.roll(ctx, s.dbl ? [0] : [i]) },
         { id: 'more', ic: 'plus', label: 'One more', hint: s.v[i] >= hi(s) ? `Back to ${lo(s)}` : `Make it ${s.v[i] + 1}`, run: () => { s.v[i] = s.v[i] >= hi(s) ? lo(s) : s.v[i] + 1; if (s.dbl) s.v[1 - i] = s.v[i]; s.rev.t = false; } },
         { id: 'num', ic: 'mark', label: s.numer ? 'Show dots' : 'Show numbers', hint: s.sides > 6 ? 'Dice above 6 show numbers' : 'Dots or a number', dis: s.sides > 6, why: 'Dice above 6 show numbers', run: () => { s.numer = !s.numer; } },
-        W2.colAct(() => s.col['d' + i] || null, c => this.setCol(ctx, 'd' + i, c), 'Color this dice')] };
+        W2.colAct(() => s.col['d' + i] || null, c => this.setCol(ctx, 'd' + i, c), 'Color this die')] };
     },
     matActs(ctx) {
       const s = ctx.s; ctx.sel = { bg: true };
-      return { title: s.n === 1 ? '1 dice' : '2 dice', acts: [
+      return { title: s.n === 1 ? '1 die' : '2 dice', acts: [
         { id: 'all', ic: 'reset', label: s.n === 1 ? 'Roll' : 'Roll both', hint: 'New numbers to count', pri: true, run: () => this.roll(ctx, s.n === 1 ? [0] : [0, 1]) },
         { id: 'dbl', ic: 'split', label: s.dbl ? 'Doubles off' : 'Doubles on', hint: 'Both dice show the same', run: () => { s.dbl = !s.dbl; if (s.dbl) { s.n = 2; s.v[1] = s.v[0]; s.rev.d0 = true; } s.rev.t = false; } },
-        { id: 'n', ic: s.n === 1 ? 'plus' : 'minus', label: s.n === 1 ? 'Add a dice' : 'Take a dice', hint: 'Or tap 1 dice / 2 dice at the top', run: () => { s.n = 3 - s.n; if (s.n === 1) s.dbl = false; s.rev.t = false; s.rev.d0 = s.n === 2; } }] };
+        { id: 'n', ic: s.n === 1 ? 'plus' : 'minus', label: s.n === 1 ? 'Add a die' : 'Take away a die', hint: 'Or tap 1 die / 2 dice at the top', run: () => { s.n = 3 - s.n; if (s.n === 1) s.dbl = false; s.rev.t = false; s.rev.d0 = s.n === 2; } }] };
     },
     tap(ctx, el, at) {
       TK.closePops();
@@ -98,18 +98,18 @@
     },
     dieC(ctx, i) { const s = ctx.s; return P2S(ctx, x0(s) + Math.min(i, s.n - 1) * (S + GAP) + S / 2, Y + S / 2); },
     help: [
-      { demo: 'drag', say: 'Flick a dice to roll it.', show: ctx => { const p = def.dieC(ctx, 0); return { pts: [p, [p[0] + 70, p[1] - 40]] }; } },
-      { demo: 'tap', say: 'Tap a dice to roll it, add one more or show numbers.', show: ctx => ({ tap: true, pts: [def.dieC(ctx, 0)] }) },
+      { demo: 'drag', say: 'Flick a die to roll it.', show: ctx => { const p = def.dieC(ctx, 0); return { pts: [p, [p[0] + 70, p[1] - 40]] }; } },
+      { demo: 'tap', say: 'Tap a die to roll it, add one more or show numbers.', show: ctx => ({ tap: true, pts: [def.dieC(ctx, 0)] }) },
       { demo: 'tap', say: 'Tap the mat to roll both or turn doubles on.', show: ctx => ({ tap: true, pts: [P2S(ctx, 30, H - 30)] }) },
       { demo: 'field', say: 'Count the dots. Then tap the ? to check.', show: ctx => ({ tap: true, pts: [elC(ctx, ctx.s.n === 1 ? '.wy-f [data-k="d0"]' : '.wy-f [data-k="t"]')] }) },
     ],
-    tips: ['Roll and ask "How many? How do you know without counting?" (subitising the dice patterns).',
-      'With 2 dice, ask for the total before showing it: count on from the bigger dice.',
+    tips: ['Roll and ask "How many? How do you know without counting?" (subitizing the dice patterns).',
+      'With 2 dice, ask for the total before showing it: count on from the bigger number.',
       'Doubles on: both dice match, for doubles facts (4 + 4).',
       'Sides 1-9, 0-9 or 1-12 show numbers for bigger facts.'],
     coach: [
-      { at: ctx => { const p = def.dieC(ctx, 0); return p && { left: p[0] - 50, top: p[1] - 50, right: p[0] + 50, bottom: p[1] + 50, width: 100, height: 100 }; }, say: 'Tap a dice to see what you can do.', side: 'right' },
-      { at: ctx => { const s = ctx.s, a = P2S(ctx, x0(s), Y), b = P2S(ctx, x0(s) + S, Y + S); return { left: a[0], top: a[1], right: b[0], bottom: b[1], width: b[0] - a[0], height: b[1] - a[1] }; }, say: 'Flick a dice to roll it.', side: 'right' },
+      { at: ctx => { const p = def.dieC(ctx, 0); return p && { left: p[0] - 50, top: p[1] - 50, right: p[0] + 50, bottom: p[1] + 50, width: 100, height: 100 }; }, say: 'Tap a die to see what you can do.', side: 'right' },
+      { at: ctx => { const s = ctx.s, a = P2S(ctx, x0(s), Y), b = P2S(ctx, x0(s) + S, Y + S); return { left: a[0], top: a[1], right: b[0], bottom: b[1], width: b[0] - a[0], height: b[1] - a[1] }; }, say: 'Flick a die to roll it.', side: 'right' },
       HELPBTN],
     total, R2S,
   };

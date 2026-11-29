@@ -1245,11 +1245,16 @@
         // a tool this problem has a set-up for opens with it (tk.js setupFor: best tools, support card, the old .gtools row)
         const TK = window.AwsajTK, su = k => { try { return (TK && TK.setupFor && TK.wants(k) && (!TK.loadProblem || TK.loadProblem()) && TK.setupFor(k)) || { k }; } catch (e) { return { k }; } };
         const btn = c => toolBtn(Object.keys(c).length > 1 ? c : su(c.k), 0, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`);
+        // a support tool already in Best is not listed twice (tool audit C12)
+        const bestK = new Set(best.slice(0, 3).map(c => c.k)); sup.splice(0, sup.length, ...sup.filter(c => !bestK.has(c.k)));
         const used = new Set(best.concat(sup).map(c => c.k));
+        // All tools lists each tool once (tool audit C11, B9, B10): second names of one tool, the place value pieces and the old
+        // whole-slide grid / dot paper / rod / flat stay out of the list; lessons' Best tools and support cards still open them
+        const NOT_ALL = new Set(['bar', 'money', 'bargraph', 'picturegraph', 'pv1', 'pv10', 'pv100', 'grid', 'dots', 'rod', 'flat']);
         toolsPop.innerHTML = `<h6>★ Best for ${esc(curLabel())}</h6>${best.length ? best.slice(0, 3).map((c, i) => toolBtn(c, i + 1, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`)).join('') : '<p class="ap-none">No best tools for this problem yet.</p>'}` +
           (sup.length ? `<h6>Support card</h6>${sup.map(btn).join('')}` : '') +
           (mine.filter(k => !used.has(k)).length ? `<h6>This lesson</h6>${mine.filter(k => !used.has(k)).map(k => btn({ k })).join('')}` : '') +
-          `<h6>All tools</h6>${Object.keys(TOOLS).filter(k => !used.has(k) && !mine.includes(k)).map(k => btn({ k })).join('')}`;
+          `<h6>All tools</h6>${Object.keys(TOOLS).filter(k => !used.has(k) && !mine.includes(k) && !NOT_ALL.has(k)).map(k => btn({ k })).join('')}`;
         toolsPop.scrollTop = 0;
       }
       toolsPop.classList.toggle('on', !!show);

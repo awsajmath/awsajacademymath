@@ -22,7 +22,7 @@
   color: var(--ink);
 }
 html[data-tk-theme="dark"] .wy {
-  --bg: #0f1318; --win: #1a2029; --win2: #212833; --ink: #e9eef4; --muted: #9eabba; --line: #313b48;
+  --bg: #0f1318; --win: #1a2029; --win2: #212833; --ink: #e9eef4; --muted: #9eabba; --line: #4a5a6c;
   --accent: #5b9be6; --accent-ink: #0d1520; --accent-soft: #1f3550; --good: #4cc38a; --bad: #ef6f5e;
   --q: #f29a45; --q-soft: #3a2a1a;
   /* AA fix: white on the dark green was 2.2:1, so the green buttons carry dark ink */
@@ -74,7 +74,11 @@ body.dock-on .panel.wyp[data-docked="1"] .ph .pbtns { flex: 0 1 auto; gap: 0; ju
 body.dock-on .panel.wyp[data-docked="1"] .ph .wybtns { margin-left: auto; gap: 0; }
 body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 /* narrow window (docked tab, < 600 px): heading words and button labels hide */
-.wyt.compact .wy-tb span, .wyt.narrow .wy-tb span, .wyt.narrow .wy-colh span, .wyt.narrow .wy-inkbar button span, .wyt.narrow .wy-inkhint, .wyt.narrow .wy-eye span { display: none; }
+.wyt.narrow .wy-colh span, .wyt.narrow .wy-inkbar button span, .wyt.narrow .wy-inkhint { display: none; }
+/* Undo, Start again and Show answer always show words (tool audit A3): the long words, or short ones in a smaller window */
+.wy-tb .ws, .wy-eye .ws { display: none; }
+.wyt.compact .wy-tb .wl, .wyt.compact .wy-eye .wl { display: none; }
+.wyt.compact .wy-tb .ws, .wyt.compact .wy-eye .ws { display: inline; }
 
 /* ---------- the tool body ---------- */
 .wyt { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; background: var(--win); font: 16px/1.35 var(--ui); --z: 1; border-radius: 0 0 21px 21px; }
@@ -131,7 +135,8 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 /* readable drawings (tool_read): a picture kept at its readable size scrolls in its panel rather than shrinking */
 .wyt.wy-tall .wy-main { overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }
 /* A+: a slim tool (< 760 px, a band beside the deck): the Show answer button keeps its eye only, so the header fits one row */
-html.aplus .wyt.slim .wy-eye span { display: none; }
+html.aplus .wyt.slim .wy-eye .wl { display: none; }
+html.aplus .wyt.slim .wy-eye .ws { display: inline; }
 html.aplus .wyt.slim .wy-eye { padding: 0 16px; }
 .wy-pic { position: relative; flex: none; display: flex; flex-direction: column; }
 .wy-head { flex: none; position: relative; }
@@ -329,3 +334,7 @@ html.aplus .wyt.narrow .wy-top { padding: 4px 8px 4px 10px; }
 html.aplus .wyt .wy-head.tight .wy-step { width: 44px; height: 44px; }
 /* a first-time tip never blocks the tool: taps go through it to the parts below, except on its own buttons */
 .wy-coach { pointer-events: none; } .wy-coach button, .wy-coach a { pointer-events: auto; }
+
+/* A+ sets button color to inherit for its own chrome; the kit's accent buttons keep their readable ink (tool audit A7) */
+html.aplus .wyt .wy-eye, html.aplus .wyt .wy-seg button[aria-pressed="true"], html.aplus body .panel.wyp .ph button.wyink[aria-pressed="true"],
+html.aplus body .panel.wyp .ph button.wyhelp:hover, html.aplus .wy-mbar button.wyink[aria-pressed="true"], html.aplus .wy-mbar button.wyhelp:hover { color: var(--accent-ink); }

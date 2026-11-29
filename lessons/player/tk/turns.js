@@ -112,7 +112,7 @@
       { demo: 'field', say: 'Say the turn. Tap the ? to check.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="t"]')] }) },
     ],
     tips: ['Ask "Which way will it face after a quarter turn clockwise?" before turning.',
-      'The grey picture shows where it started; the blue arrow shows the turn (purple the other way).',
+      'The gray picture shows where it started; the blue arrow shows the turn (purple the other way).',
       'Put things around the circle (around) to say "It faces the door".',
       'Hide the turn name so students name the turn from the start and end.'],
     coach: [

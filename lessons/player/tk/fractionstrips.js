@@ -284,9 +284,9 @@
       { demo: 'tap', say: 'Tap the name of a strip (at the left) to shade it all, join parts or take it away. Drag the name to move the strip.', show: ctx => { const G = geo(ctx.s); return { tap: true, pts: [P2S(ctx, X0 / 2, G.ry[0] + RH / 2)] }; } },
       { demo: 'field', say: 'Tap a ? to show the shaded fraction or the equal fractions.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button') || def.partC(ctx, 0, 0)] }) },
     ],
-    tips: ['Name the whole first: "This strip is 1 whole. How many quarters make 1 whole?"',
-      '"Which is bigger, 1 third or 1 quarter?" Put one of each in the tray: more parts means smaller parts.',
-      'Shade 3 quarters, then drag the ruler line to the end of the shading: "Which other strips end here?"',
+    tips: ['Name the whole first: "This strip is 1 whole. How many fourths make 1 whole?"',
+      '"Which is bigger, 1 third or 1 fourth?" Put one of each in the tray: more parts means smaller parts.',
+      'Shade 3 fourths, then drag the ruler line to the end of the shading: "Which other strips end here?"',
       'Adding: drag 3 eighths and 2 eighths into the tray. "The pieces are still eighths: the bottom number stays 8."'],
     coach: [
       { at: ctx => { const p = def.partC(ctx, Math.min(1, ctx.s.rows.length - 1), 0); return p ? { left: p[0] - 40, top: p[1] - 40, right: p[0] + 40, bottom: p[1] + 40, width: 80, height: 80 } : null; }, say: 'Tap a part to shade it or cut it.', side: 'below' },
