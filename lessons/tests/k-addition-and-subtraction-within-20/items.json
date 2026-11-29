@@ -178,12 +178,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "5",
        "accept": [
-        "6"
+        "5"
        ],
-       "paper_answer": "6",
-       "answer_full": "6. 3 + 5 = 8.",
+       "paper_answer": "5",
+       "answer_full": "5. 3 + 5 = 8.",
        "points": 1,
        "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
@@ -317,20 +317,20 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "8 birds. Some fly away. Now there are 5. Find how many flew away.",
-       "form_prompt": "8 birds. Some fly away. Now there are 5. Find how many flew away. 8 − ___ = 5",
+       "prompt": "Use the number line. Find the missing number.",
+       "form_prompt": "Use the number line. Find the missing number. 3 + ___ = 7",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "4",
        "accept": [
-        "2"
+        "4"
        ],
-       "paper_answer": "2",
-       "answer_full": "2. 8 − 3 = 5",
+       "paper_answer": "4",
+       "answer_full": "4. 3 + 4 = 7",
        "points": 1,
-       "help": "Say: \"8 birds. Some fly away. Now there are 5. Find how many flew away.\" Point to the picture. Read the answer line: \"8 − blank = 5\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"8 birds. Some fly away. Now there are 5. Find how many flew away.\" Point to the picture. Read the answer line: \"8 − blank = 5\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"3 + blank = 7\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"3 + blank = 7\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-pre-6.png",
@@ -339,14 +339,14 @@
         "title": "Missing number problems",
         "url": "/lessons/k-missing-number-problems/",
         "week": "W17",
-        "problem": "Exit ticket 2",
-        "helper": "plain_row"
+        "problem": "Exit ticket 1",
+        "helper": "nl10"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "9": "8",
-        "7": "5",
-        "2": "3"
+        "2": "3",
+        "9": "7",
+        "7": "4"
        }
       }
      ]
@@ -406,12 +406,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "4",
        "accept": [
-        "6"
+        "4"
        ],
-       "paper_answer": "6",
-       "answer_full": "6. 3 + 4 = 7.",
+       "paper_answer": "4",
+       "answer_full": "4. 3 + 4 = 7.",
        "points": 1,
        "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
@@ -546,20 +546,20 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "8 birds. Some fly away. Now there are 6. Find how many flew away.",
-       "form_prompt": "8 birds. Some fly away. Now there are 6. Find how many flew away. 8 − ___ = 6",
+       "prompt": "Use the number line. Find the missing number.",
+       "form_prompt": "Use the number line. Find the missing number. 3 + ___ = 8",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "5",
        "accept": [
-        "2"
+        "5"
        ],
-       "paper_answer": "2",
-       "answer_full": "2. 8 − 2 = 6",
+       "paper_answer": "5",
+       "answer_full": "5. 3 + 5 = 8",
        "points": 1,
-       "help": "Say: \"8 birds. Some fly away. Now there are 6. Find how many flew away.\" Point to the picture. Read the answer line: \"8 − blank = 6\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"8 birds. Some fly away. Now there are 6. Find how many flew away.\" Point to the picture. Read the answer line: \"8 − blank = 6\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"3 + blank = 8\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"3 + blank = 8\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-standard-post-6.png",
@@ -568,13 +568,14 @@
         "title": "Missing number problems",
         "url": "/lessons/k-missing-number-problems/",
         "week": "W17",
-        "problem": "Exit ticket 2",
-        "helper": "plain_row"
+        "problem": "Exit ticket 1",
+        "helper": "nl10"
        },
        "how": "numbers changed",
        "numbers_changed": {
+        "2": "3",
         "9": "8",
-        "7": "6"
+        "7": "5"
        }
       }
      ]
@@ -725,12 +726,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "5",
        "accept": [
-        "6"
+        "5"
        ],
-       "paper_answer": "6",
-       "answer_full": "6. 3 + 5 = 8.",
+       "paper_answer": "5",
+       "answer_full": "5. 3 + 5 = 8.",
        "points": 1,
        "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
@@ -915,12 +916,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "4",
        "accept": [
-        "6"
+        "4"
        ],
-       "paper_answer": "6",
-       "answer_full": "6. 3 + 4 = 7.",
+       "paper_answer": "4",
+       "answer_full": "4. 3 + 4 = 7.",
        "points": 1,
        "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
@@ -1197,12 +1198,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "5",
        "accept": [
-        "6"
+        "5"
        ],
-       "paper_answer": "6",
-       "answer_full": "6. 3 + 5 = 8.",
+       "paper_answer": "5",
+       "answer_full": "5. 3 + 5 = 8.",
        "points": 1,
        "help": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 birds. Then 5 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 5 3 + 5 = blank\". The child may point, say or write the answer. Record what they show.",
@@ -1387,12 +1388,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "4",
        "accept": [
-        "6"
+        "4"
        ],
-       "paper_answer": "6",
-       "answer_full": "6. 3 + 4 = 7.",
+       "paper_answer": "4",
+       "answer_full": "4. 3 + 4 = 7.",
        "points": 1,
        "help": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First 3 birds. Then 4 more come. Circle the number you count on from. How many now?\" Read the answer line: \"3 4 3 + 4 = blank\". The child may point, say or write the answer. Record what they show.",

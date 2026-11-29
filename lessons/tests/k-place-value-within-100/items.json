@@ -215,8 +215,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "37, 38",
-       "answer_full": "37, 38",
+       "paper_answer": "71, 72, 73, 75",
+       "answer_full": "71, 72, 73, 75",
        "points": 1,
        "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -228,17 +228,18 @@
         "title": "Count from 50 to 100",
         "url": "/lessons/k-count-from-50-to-100/",
         "week": "W09",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "trk"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "65": "35",
-        "69": "39",
-        "66": "36",
-        "67": "37",
-        "68": "38",
-        "70": "40"
+        "80": "70",
+        "84": "74",
+        "86": "76",
+        "82": "72",
+        "83": "73",
+        "81": "71",
+        "85": "75"
        }
       },
       {
@@ -449,8 +450,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "57, 58",
-       "answer_full": "57, 58",
+       "paper_answer": "51, 52, 53, 55",
+       "answer_full": "51, 52, 53, 55",
        "points": 1,
        "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -462,17 +463,18 @@
         "title": "Count from 50 to 100",
         "url": "/lessons/k-count-from-50-to-100/",
         "week": "W09",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "trk"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "65": "55",
-        "69": "59",
-        "66": "56",
-        "67": "57",
-        "68": "58",
-        "70": "60"
+        "80": "50",
+        "84": "54",
+        "86": "56",
+        "82": "52",
+        "83": "53",
+        "81": "51",
+        "85": "55"
        }
       },
       {
@@ -786,8 +788,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "37, 38",
-       "answer_full": "37, 38",
+       "paper_answer": "71, 72, 73, 75",
+       "answer_full": "71, 72, 73, 75",
        "points": 1,
        "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -799,17 +801,18 @@
         "title": "Count from 50 to 100",
         "url": "/lessons/k-count-from-50-to-100/",
         "week": "W09",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "trk"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "65": "35",
-        "69": "39",
-        "66": "36",
-        "67": "37",
-        "68": "38",
-        "70": "40"
+        "80": "70",
+        "84": "74",
+        "86": "76",
+        "82": "72",
+        "83": "73",
+        "81": "71",
+        "85": "75"
        }
       },
       {
@@ -1020,8 +1023,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "57, 58",
-       "answer_full": "57, 58",
+       "paper_answer": "51, 52, 53, 55",
+       "answer_full": "51, 52, 53, 55",
        "points": 1,
        "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1033,17 +1036,18 @@
         "title": "Count from 50 to 100",
         "url": "/lessons/k-count-from-50-to-100/",
         "week": "W09",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "trk"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "65": "55",
-        "69": "59",
-        "66": "56",
-        "67": "57",
-        "68": "58",
-        "70": "60"
+        "80": "50",
+        "84": "54",
+        "86": "56",
+        "82": "52",
+        "83": "53",
+        "81": "51",
+        "85": "55"
        }
       },
       {
@@ -1347,8 +1351,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "37, 38",
-       "answer_full": "37, 38",
+       "paper_answer": "71, 72, 73, 75",
+       "answer_full": "71, 72, 73, 75",
        "points": 1,
        "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1360,17 +1364,18 @@
         "title": "Count from 50 to 100",
         "url": "/lessons/k-count-from-50-to-100/",
         "week": "W09",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "trk"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "65": "35",
-        "69": "39",
-        "66": "36",
-        "67": "37",
-        "68": "38",
-        "70": "40"
+        "80": "70",
+        "84": "74",
+        "86": "76",
+        "82": "72",
+        "83": "73",
+        "81": "71",
+        "85": "75"
        }
       },
       {
@@ -1543,8 +1548,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "57, 58",
-       "answer_full": "57, 58",
+       "paper_answer": "51, 52, 53, 55",
+       "answer_full": "51, 52, 53, 55",
        "points": 1,
        "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1556,17 +1561,18 @@
         "title": "Count from 50 to 100",
         "url": "/lessons/k-count-from-50-to-100/",
         "week": "W09",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "trk"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "65": "55",
-        "69": "59",
-        "66": "56",
-        "67": "57",
-        "68": "58",
-        "70": "60"
+        "80": "50",
+        "84": "54",
+        "86": "56",
+        "82": "52",
+        "83": "53",
+        "81": "51",
+        "85": "55"
        }
       },
       {

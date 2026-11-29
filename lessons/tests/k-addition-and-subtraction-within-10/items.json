@@ -351,12 +351,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "8",
        "accept": [
-        "7"
+        "8"
        ],
-       "paper_answer": "7",
-       "answer_full": "7. 2 + 8 = 10",
+       "paper_answer": "8",
+       "answer_full": "8. 2 + 8 = 10",
        "points": 1,
        "help": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
@@ -388,12 +388,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "6",
        "accept": [
-        "8"
+        "6"
        ],
-       "paper_answer": "8",
-       "answer_full": "8. 4 + 2 = 6",
+       "paper_answer": "6",
+       "answer_full": "6. 4 + 2 = 6",
        "points": 1,
        "help": "Say: \"4 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"4 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"4 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"4 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
@@ -662,12 +662,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "6",
        "accept": [
-        "7"
+        "6"
        ],
-       "paper_answer": "7",
-       "answer_full": "7. 4 + 6 = 10",
+       "paper_answer": "6",
+       "answer_full": "6. 4 + 6 = 10",
        "points": 1,
        "help": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
@@ -699,12 +699,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "5",
        "accept": [
-        "8"
+        "5"
        ],
-       "paper_answer": "8",
-       "answer_full": "8. 3 + 2 = 5",
+       "paper_answer": "5",
+       "answer_full": "5. 3 + 2 = 5",
        "points": 1,
        "help": "Say: \"3 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"3 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
@@ -737,12 +737,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "7",
        "accept": [
-        "8"
+        "7"
        ],
-       "paper_answer": "8",
-       "answer_full": "8. 4 + 3 = 7",
+       "paper_answer": "7",
+       "answer_full": "7. 4 + 3 = 7",
        "points": 1,
        "help": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
@@ -1208,12 +1208,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "8",
        "accept": [
-        "7"
+        "8"
        ],
-       "paper_answer": "7",
-       "answer_full": "7. 2 + 8 = 10",
+       "paper_answer": "8",
+       "answer_full": "8. 2 + 8 = 10",
        "points": 1,
        "help": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
@@ -1245,12 +1245,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "6",
        "accept": [
-        "8"
+        "6"
        ],
-       "paper_answer": "8",
-       "answer_full": "8. 4 + 2 = 6",
+       "paper_answer": "6",
+       "answer_full": "6. 4 + 2 = 6",
        "points": 1,
        "help": "Say: \"4 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"4 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"4 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"4 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
@@ -1519,12 +1519,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "6",
        "accept": [
-        "7"
+        "6"
        ],
-       "paper_answer": "7",
-       "answer_full": "7. 4 + 6 = 10",
+       "paper_answer": "6",
+       "answer_full": "6. 4 + 6 = 10",
        "points": 1,
        "help": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
@@ -1556,12 +1556,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "5",
        "accept": [
-        "8"
+        "5"
        ],
-       "paper_answer": "8",
-       "answer_full": "8. 3 + 2 = 5",
+       "paper_answer": "5",
+       "answer_full": "5. 3 + 2 = 5",
        "points": 1,
        "help": "Say: \"3 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"3 red. 2 yellow. Find the whole.\" Point to the picture. Read the answer line: \"3 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
@@ -1594,12 +1594,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "7",
        "accept": [
-        "8"
+        "7"
        ],
-       "paper_answer": "8",
-       "answer_full": "8. 4 + 3 = 7",
+       "paper_answer": "7",
+       "answer_full": "7. 4 + 3 = 7",
        "points": 1,
        "help": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
@@ -2025,12 +2025,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "8",
        "accept": [
-        "7"
+        "8"
        ],
-       "paper_answer": "7",
-       "answer_full": "7. 2 + 8 = 10",
+       "paper_answer": "8",
+       "answer_full": "8. 2 + 8 = 10",
        "points": 1,
        "help": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
@@ -2333,12 +2333,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "6",
        "accept": [
-        "7"
+        "6"
        ],
-       "paper_answer": "7",
-       "answer_full": "7. 4 + 6 = 10",
+       "paper_answer": "6",
+       "answer_full": "6. 4 + 6 = 10",
        "points": 1,
        "help": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"The whole is 10. One part is 4. Find the other part.\" Point to the picture. Read the answer line: \"4 + blank = 10\". The child may point, say or write the answer. Record what they show.",
@@ -2370,12 +2370,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "7",
        "accept": [
-        "8"
+        "7"
        ],
-       "paper_answer": "8",
-       "answer_full": "8. 4 + 3 = 7",
+       "paper_answer": "7",
+       "answer_full": "7. 4 + 3 = 7",
        "points": 1,
        "help": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"First there were 4. Then 3 more. How many now?\" Point to the picture. Read the answer line: \"4 + 3 = blank\". The child may point, say or write the answer. Record what they show.",

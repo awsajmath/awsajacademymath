@@ -1101,7 +1101,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Doubles | `K_Doubles` | W16 | K.OA.A.1, 1.OA.C.6 | 3 (K.OA.A.1; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
 | Subtraction - counting back | `K_Subtraction_counting_back` | W16 | K.OA.A.2, K.OA.A.1, 1.OA.C.5 | 4 (K.OA.A.2, K.OA.A.1; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 5) |
 | Subtraction - finding the difference | `K_Subtraction_finding_the_difference` | W17 | K.OA.A.1, 1.OA.C.5 | 5 (K.OA.A.1; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Missing number problems | `K_Missing_number_problems` | W17 | K.OA.A.1, 1.OA.D.8 | 6 (K.OA.A.1; Exit ticket 2; numbers changed) | 6 (Exit ticket 2) |
+| Missing number problems | `K_Missing_number_problems` | W17 | K.OA.A.1, 1.OA.D.8 | 6 (K.OA.A.1; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
 
 ### Priority pacing
 
@@ -1185,7 +1185,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 |---|---|---|---|---|---|
 | 1 more and 1 less | `K_1_more_and_1_less` | W05 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | 1 more, 1 less | `K_1_more_1_less` | W08 | K.CC.B.4 | 2 (K.CC.B.4; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| Count from 50 to 100 | `K_Count_from_50_to_100` | W09 | K.CC.A.1, 1.NBT.A.1 | 3 (K.CC.A.1; You Do 3; numbers changed) | 3 (You Do 3) |
+| Count from 50 to 100 | `K_Count_from_50_to_100` | W09 | K.CC.A.1, 1.NBT.A.1 | 3 (K.CC.A.1; You Do 4; numbers changed) | 3 (You Do 4) |
 | Tens to 100 | `K_Tens_to_100` | W09 | K.CC.A.1, 1.NBT.B.2 | 4 (K.CC.A.1; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
 | The number line to 100 | `K_The_number_line_to_100` | W09 | K.CC.A.2, 1.NBT.A.1 | 5 (K.CC.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
 | Partition into tens and ones | `K_Partition_into_tens_and_ones` | W20 | K.NBT.A.1, 1.NBT.B.2 | 6 (K.NBT.A.1; You Do 2; as in the lesson, no number to change) | 6 (You Do 5) |
@@ -1196,7 +1196,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 |---|---|---|---|---|---|
 | 1 more and 1 less | `K_1_more_and_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | 1 more, 1 less | `K_1_more_1_less` | W09 | K.CC.B.4 | 2 (K.CC.B.4; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| Count from 50 to 100 | `K_Count_from_50_to_100` | W09 | K.CC.A.1, 1.NBT.A.1 | 3 (K.CC.A.1; You Do 3; numbers changed) | 3 (You Do 3) |
+| Count from 50 to 100 | `K_Count_from_50_to_100` | W09 | K.CC.A.1, 1.NBT.A.1 | 3 (K.CC.A.1; You Do 4; numbers changed) | 3 (You Do 4) |
 | Tens to 100 | `K_Tens_to_100` | W10 | K.CC.A.1, 1.NBT.B.2 | 4 (K.CC.A.1; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
 | The number line to 100 | `K_The_number_line_to_100` | W10 | K.CC.A.2, 1.NBT.A.1 | 5 (K.CC.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
 | Partition into tens and ones | `K_Partition_into_tens_and_ones` | W21 | K.NBT.A.1, 1.NBT.B.2 | 6 (K.NBT.A.1; You Do 2; as in the lesson, no number to change) | 6 (You Do 5) |
@@ -1207,7 +1207,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 |---|---|---|---|---|---|
 | 1 more and 1 less | `K_1_more_and_1_less` | W06 | K.CC.B.4 | 1 (K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | 1 more, 1 less | `K_1_more_1_less` | W09 | K.CC.B.4 | 2 (K.CC.B.4; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| Count from 50 to 100 | `K_Count_from_50_to_100` | W09 | K.CC.A.1, 1.NBT.A.1 | 3 (K.CC.A.1; You Do 3; numbers changed) | 3 (You Do 3) |
+| Count from 50 to 100 | `K_Count_from_50_to_100` | W09 | K.CC.A.1, 1.NBT.A.1 | 3 (K.CC.A.1; You Do 4; numbers changed) | 3 (You Do 4) |
 | Tens to 100 | `K_Tens_to_100` | W10 | K.CC.A.1, 1.NBT.B.2 | 4 (K.CC.A.1; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
 | Partition into tens and ones | `K_Partition_into_tens_and_ones` | W21 | K.NBT.A.1, 1.NBT.B.2 | 5 (K.NBT.A.1; You Do 2; as in the lesson, no number to change) | 5 (You Do 5) |
 

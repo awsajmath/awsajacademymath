@@ -932,12 +932,12 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | k-place-value-within-10 | essential-pre 7 | Circle the words. | 1 is less than 3 |
 | k-place-value-within-10 | essential-post 6 | Draw 1 worm for each bird. | 2 worms, 1 under each bird |
 | k-place-value-within-10 | essential-post 7 | Circle the words. | 1 is less than 2 |
-| k-place-value-within-100 | standard-pre 3 | Complete the number track. | 37, 38 |
-| k-place-value-within-100 | standard-post 3 | Complete the number track. | 57, 58 |
-| k-place-value-within-100 | priority-pre 3 | Complete the number track. | 37, 38 |
-| k-place-value-within-100 | priority-post 3 | Complete the number track. | 57, 58 |
-| k-place-value-within-100 | essential-pre 3 | Complete the number track. | 37, 38 |
-| k-place-value-within-100 | essential-post 3 | Complete the number track. | 57, 58 |
+| k-place-value-within-100 | standard-pre 3 | Complete the number track. | 71, 72, 73, 75 |
+| k-place-value-within-100 | standard-post 3 | Complete the number track. | 51, 52, 53, 55 |
+| k-place-value-within-100 | priority-pre 3 | Complete the number track. | 71, 72, 73, 75 |
+| k-place-value-within-100 | priority-post 3 | Complete the number track. | 51, 52, 53, 55 |
+| k-place-value-within-100 | essential-pre 3 | Complete the number track. | 71, 72, 73, 75 |
+| k-place-value-within-100 | essential-post 3 | Complete the number track. | 51, 52, 53, 55 |
 | k-place-value-within-20 | standard-pre 1 | Fill in the track. | 18 and 19 |
 | k-place-value-within-20 | standard-pre 3 | Complete the number line. | 9, 10, 12 |
 | k-place-value-within-20 | standard-post 5 | Draw an arrow to estimate 18. | after 15, close to 20 |

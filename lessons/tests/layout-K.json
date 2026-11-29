@@ -146,13 +146,13 @@
  "K.OA.2 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 0,
   "findings": []
  },
  "K.OA.2 standard-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 2,
   "findings": []
  },
  "K.OA.2 priority-pre": {
