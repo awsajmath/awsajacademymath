@@ -559,7 +559,7 @@ class Plan:
         self.content = content
         self.present_fixed = allv - content
         okv = content | (self.present_fixed & (T | A)) | steps | {F(0), F(1)} | POW10
-        good = lambda r: {r[1], r[2], r[3]} & content and all(x in okv for x in (r[1], r[2], r[3]))
+        good = lambda r: {r[1], r[2], r[3]} & content and all(x in okv or x in allv for x in (r[1], r[2], r[3]))   # a picture number pins a changed one
         self.struct = [r for r in struct if {r[1], r[2], r[3]} & content and all(x in allv or x in okv for x in (r[1], r[2], r[3]))]
         svgish = (S - T) | ans_only
         self.plain = [r for r in plain if good(r) and (True or {r[1], r[2], r[3]} & svgish & content
