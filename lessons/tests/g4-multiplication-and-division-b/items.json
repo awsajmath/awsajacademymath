@@ -104,8 +104,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 14,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Multiply_up_to_4digit_by_1digit as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G4.NBT.3 Standard pre 2",
@@ -141,6 +147,12 @@
       "where": "G4.NBT.3 Standard pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Efficient_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Multiply_up_to_4digit_by_1digit as the lesson has it"
      },
      {
       "level": "WARN",
@@ -195,16 +207,21 @@
         "4.NBT.B.5"
        ],
        "prompt": "Multiply. Use the column method.",
+       "form_prompt": "Multiply. Use the column method.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,150",
-       "answer_full": "8,150",
+       "answer": "8,580",
        "accept": [
-        "8,150",
-        "8150"
+        "8,580",
+        "8580"
        ],
+       "paper_answer": "8,580",
+       "answer_full": "8,580",
        "points": 1,
+       "help": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-1.png",
        "source_lesson": {
@@ -215,12 +232,8 @@
         "problem": "Exit ticket 1",
         "helper": "shortmult"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "5",
-        "1430": "1630",
-        "8580": "8150"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_3-standard-pre-2",
@@ -229,15 +242,20 @@
         "4.NBT.B.5"
        ],
        "prompt": "Find 26 × 31. Complete the area model.",
-       "kind": "text",
+       "form_prompt": "Find 26 × 31. Complete the area model. Total: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "600 + 180 + 20 + 6 = 806",
-       "answer_full": "600 + 180 + 20 + 6 = 806",
+       "answer": "806",
        "accept": [
-        "600 + 180 + 20 + 6 = 806"
+        "806"
        ],
+       "paper_answer": "600 + 180 + 20 + 6 = 806",
+       "answer_full": "600 + 180 + 20 + 6 = 806",
        "points": 1,
+       "help": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-2.png",
        "source_lesson": {
@@ -258,15 +276,20 @@
         "4.NBT.B.5"
        ],
        "prompt": "Work out 23 × 14. Use the column method.",
+       "form_prompt": "Work out 23 × 14. Use the column method.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
-       "answer_full": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
        "accept": [
         "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322"
        ],
+       "paper_answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
+       "answer_full": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
        "points": 1,
+       "help": "Say: \"Work out 23 × 14. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 23 × 14. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-3.png",
        "source_lesson": {
@@ -287,15 +310,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Find 552 ÷ 6. Write the digit in the hundreds place.",
-       "kind": "number",
+       "form_prompt": "Find 552 ÷ 6. Write the digit in the hundreds place. In the hundreds place I write (a) ___ 552 ÷ 6 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
        "answer": "0",
-       "answer_full": "0 (no 6s in 5 hundreds: exchange them for 50 tens). 55 ÷ 6 = 9 r 1, 12 ÷ 6 = 2. 552 ÷ 6 = 92",
        "accept": [
         "0"
        ],
+       "paper_answer": "0",
+       "answer_full": "0 (no 6s in 5 hundreds: exchange them for 50 tens). 55 ÷ 6 = 9 r 1, 12 ÷ 6 = 2. 552 ÷ 6 = 92",
        "points": 1,
+       "help": "Say: \"Find 552 ÷ 6. Write the digit in the hundreds place.\" Point to the picture. Read the answer line: \"In the hundreds place I write blank 552 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 552 ÷ 6. Write the digit in the hundreds place.\" Point to the picture. Read the answer line: \"In the hundreds place I write blank 552 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-4.png",
        "source_lesson": {
@@ -316,15 +344,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Work out 6,115 ÷ 5. Use short division.",
+       "form_prompt": "Work out 6,115 ÷ 5. Use short division.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
-       "answer_full": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3. 6,115 ÷ 5 = 1,223",
        "accept": [
         "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3"
        ],
+       "paper_answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
+       "answer_full": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3. 6,115 ÷ 5 = 1,223",
        "points": 1,
+       "help": "Say: \"Work out 6,115 ÷ 5. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 6,115 ÷ 5. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-5.png",
        "source_lesson": {
@@ -345,15 +378,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Work out 8,407 ÷ 4. Use short division.",
+       "form_prompt": "Work out 8,407 ÷ 4. Use short division.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
-       "answer_full": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3",
        "accept": [
         "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3"
        ],
+       "paper_answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
+       "answer_full": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3",
        "points": 1,
+       "help": "Say: \"Work out 8,407 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 8,407 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-6.png",
        "source_lesson": {
@@ -374,15 +412,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3.",
-       "kind": "text",
+       "form_prompt": "Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3. 396 ÷ 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "396 ÷ 2 = 198, 198 ÷ 3 = 66",
-       "answer_full": "396 ÷ 2 = 198, 198 ÷ 3 = 66. 396 ÷ 6 = 66",
+       "answer": "66",
        "accept": [
-        "396 ÷ 2 = 198, 198 ÷ 3 = 66"
+        "66"
        ],
+       "paper_answer": "396 ÷ 2 = 198, 198 ÷ 3 = 66",
+       "answer_full": "396 ÷ 2 = 198, 198 ÷ 3 = 66. 396 ÷ 6 = 66",
        "points": 1,
+       "help": "Say: \"Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3.\" Point to the picture. Read the answer line: \"396 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3.\" Point to the picture. Read the answer line: \"396 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-7.png",
        "source_lesson": {
@@ -403,16 +446,22 @@
         "4.OA.A.3"
        ],
        "prompt": "Find 21 × 99. Use 21 × 100 first.",
+       "form_prompt": "Find 21 × 99. Use 21 × 100 first. 21 × 100 = (a) ___ (b) ___ − 21 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2,100 and 2,100 − 21 = 2,079",
-       "answer_full": "2,100 and 2,100 − 21 = 2,079",
+       "answer": "2,100; 2,100; 2,079",
        "accept": [
-        "2,100 and 2,100 − 21 = 2,079",
-        "2100 and 2100 − 21 = 2079"
+        "2,100; 2,100; 2,079",
+        "2100; 2100; 2079",
+        "2,100, 2,100, 2,079"
        ],
+       "paper_answer": "2,100 and 2,100 − 21 = 2,079",
+       "answer_full": "2,100 and 2,100 − 21 = 2,079",
        "points": 1,
+       "help": "Say: \"Find 21 × 99. Use 21 × 100 first.\" Point to the picture. Read the answer line: \"21 × 100 = blank blank − 21 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 21 × 99. Use 21 × 100 first.\" Point to the picture. Read the answer line: \"21 × 100 = blank blank − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-8.png",
        "source_lesson": {
@@ -445,17 +494,22 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Multiply. Use the column method.",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7,650",
-       "answer_full": "7,650",
+       "answer": "9,378",
        "accept": [
-        "7,650",
-        "7650"
+        "9,378",
+        "9378"
        ],
+       "paper_answer": "9,378",
+       "answer_full": "9,378",
        "points": 1,
-       "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-1.png",
        "source_lesson": {
@@ -463,15 +517,11 @@
         "title": "Multiply up to a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
         "week": "W06",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "shortmult"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "5",
-        "1430": "1530",
-        "8580": "7650"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_3-standard-post-2",
@@ -480,15 +530,20 @@
         "4.NBT.B.5"
        ],
        "prompt": "Find 21 × 12. Complete the area model.",
-       "kind": "text",
+       "form_prompt": "Find 21 × 12. Complete the area model. Total: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "200 + 10 + 40 + 2 = 252",
-       "answer_full": "200 + 10 + 40 + 2 = 252",
+       "answer": "252",
        "accept": [
-        "200 + 10 + 40 + 2 = 252"
+        "252"
        ],
+       "paper_answer": "200 + 10 + 40 + 2 = 252",
+       "answer_full": "200 + 10 + 40 + 2 = 252",
        "points": 1,
+       "help": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-2.png",
        "source_lesson": {
@@ -509,15 +564,21 @@
         "4.NBT.B.5"
        ],
        "prompt": "Use the area model: 31 × 12.",
+       "form_prompt": "Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "300 + 10 + 60 + 2 = 372",
-       "answer_full": "300 + 10 + 60 + 2 = 372",
+       "answer": "300; 10; 60; 2; 372",
        "accept": [
-        "300 + 10 + 60 + 2 = 372"
+        "300; 10; 60; 2; 372",
+        "300, 10, 60, 2, 372"
        ],
+       "paper_answer": "300 + 10 + 60 + 2 = 372",
+       "answer_full": "300 + 10 + 60 + 2 = 372",
        "points": 1,
+       "help": "Say: \"Use the area model: 31 × 12.\" Point to the picture. Read the answer line: \"31 × 12 = blank + blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the area model: 31 × 12.\" Point to the picture. Read the answer line: \"31 × 12 = blank + blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-3.png",
        "source_lesson": {
@@ -538,15 +599,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "78 ÷ 3. Use the counters to help.",
+       "form_prompt": "78 ÷ 3. Use the counters to help.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6",
-       "answer_full": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6. 78 ÷ 3 = 26",
        "accept": [
         "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6"
        ],
+       "paper_answer": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6",
+       "answer_full": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6. 78 ÷ 3 = 26",
        "points": 1,
+       "help": "Say: \"78 ÷ 3. Use the counters to help.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"78 ÷ 3. Use the counters to help.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-4.png",
        "source_lesson": {
@@ -567,15 +633,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Work out 9,306 ÷ 3. What goes in the tens place?",
-       "kind": "number",
+       "form_prompt": "Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
        "answer": "0",
-       "answer_full": "0 (no 3s in 0 tens). 9 ÷ 3 = 3, 3 ÷ 3 = 1, 0 ÷ 3 = 0, 6 ÷ 3 = 2. 9,306 ÷ 3 = 3,102",
        "accept": [
         "0"
        ],
+       "paper_answer": "0",
+       "answer_full": "0 (no 3s in 0 tens). 9 ÷ 3 = 3, 3 ÷ 3 = 1, 0 ÷ 3 = 0, 6 ÷ 3 = 2. 9,306 ÷ 3 = 3,102",
        "points": 1,
+       "help": "Say: \"Work out 9,306 ÷ 3. What goes in the tens place?\" Point to the picture. Read the answer line: \"In the tens place I write blank 9,306 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 9,306 ÷ 3. What goes in the tens place?\" Point to the picture. Read the answer line: \"In the tens place I write blank 9,306 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-5.png",
        "source_lesson": {
@@ -596,15 +667,21 @@
         "4.NBT.B.6"
        ],
        "prompt": "Ring groups of 4. Then complete.",
+       "form_prompt": "Ring groups of 4. Then complete. 27 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "27 ÷ 4 = 6 r 3",
-       "answer_full": "27 ÷ 4 = 6 r 3",
+       "answer": "6; 3",
        "accept": [
-        "27 ÷ 4 = 6 r 3"
+        "6; 3",
+        "6, 3"
        ],
+       "paper_answer": "27 ÷ 4 = 6 r 3",
+       "answer_full": "27 ÷ 4 = 6 r 3",
        "points": 1,
+       "help": "Say: \"Ring groups of 4. Then complete.\" Point to the picture. Read the answer line: \"27 ÷ 4 = blank r blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Ring groups of 4. Then complete.\" Point to the picture. Read the answer line: \"27 ÷ 4 = blank r blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-6.png",
        "source_lesson": {
@@ -625,15 +702,21 @@
         "4.NBT.B.6"
        ],
        "prompt": "24 ÷ 6. Split the array in half, then into 3 rows.",
-       "kind": "number",
+       "form_prompt": "24 ÷ 6. Split the array in half, then into 3 rows. 24 ÷ 2 = (a) ___ (b) ___ ÷ 3 = (c) ___ 24 ÷ 6 = (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "12",
-       "answer_full": "12 · 12 ÷ 3 = 4 · 4",
+       "answer": "12; 12; 4; 4",
        "accept": [
-        "12"
+        "12; 12; 4; 4",
+        "12, 12, 4, 4"
        ],
+       "paper_answer": "12",
+       "answer_full": "12 · 12 ÷ 3 = 4 · 4",
        "points": 1,
+       "help": "Say: \"24 ÷ 6. Split the array in half, then into 3 rows.\" Point to the picture. Read the answer line: \"24 ÷ 2 = blank blank ÷ 3 = blank 24 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"24 ÷ 6. Split the array in half, then into 3 rows.\" Point to the picture. Read the answer line: \"24 ÷ 2 = blank blank ÷ 3 = blank 24 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-7.png",
        "source_lesson": {
@@ -654,16 +737,22 @@
         "4.OA.A.3"
        ],
        "prompt": "Find 11 × 99. Use 11 × 100 first.",
+       "form_prompt": "Find 11 × 99. Use 11 × 100 first. 11 × 100 = (a) ___ (b) ___ − 11 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1,100 and 1,100 − 11 = 1,089",
-       "answer_full": "1,100 and 1,100 − 11 = 1,089",
+       "answer": "1,100; 1,100; 1,089",
        "accept": [
-        "1,100 and 1,100 − 11 = 1,089",
-        "1100 and 1100 − 11 = 1089"
+        "1,100; 1,100; 1,089",
+        "1100; 1100; 1089",
+        "1,100, 1,100, 1,089"
        ],
+       "paper_answer": "1,100 and 1,100 − 11 = 1,089",
+       "answer_full": "1,100 and 1,100 − 11 = 1,089",
        "points": 1,
+       "help": "Say: \"Find 11 × 99. Use 11 × 100 first.\" Point to the picture. Read the answer line: \"11 × 100 = blank blank − 11 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 11 × 99. Use 11 × 100 first.\" Point to the picture. Read the answer line: \"11 × 100 = blank blank − 11 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-8.png",
        "source_lesson": {
@@ -747,8 +836,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 12,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Multiply_up_to_4digit_by_1digit as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G4.NBT.3 Priority pre 2",
@@ -778,6 +873,12 @@
       "where": "G4.NBT.3 Priority pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Divide_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Multiply_up_to_4digit_by_1digit as the lesson has it"
      },
      {
       "level": "WARN",
@@ -826,16 +927,21 @@
         "4.NBT.B.5"
        ],
        "prompt": "Multiply. Use the column method.",
+       "form_prompt": "Multiply. Use the column method.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,150",
-       "answer_full": "8,150",
+       "answer": "8,580",
        "accept": [
-        "8,150",
-        "8150"
+        "8,580",
+        "8580"
        ],
+       "paper_answer": "8,580",
+       "answer_full": "8,580",
        "points": 1,
+       "help": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-1.png",
        "source_lesson": {
@@ -846,12 +952,8 @@
         "problem": "Exit ticket 1",
         "helper": "shortmult"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "5",
-        "1430": "1630",
-        "8580": "8150"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_3-priority-pre-2",
@@ -860,15 +962,20 @@
         "4.NBT.B.5"
        ],
        "prompt": "Find 26 × 31. Complete the area model.",
-       "kind": "text",
+       "form_prompt": "Find 26 × 31. Complete the area model. Total: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "600 + 180 + 20 + 6 = 806",
-       "answer_full": "600 + 180 + 20 + 6 = 806",
+       "answer": "806",
        "accept": [
-        "600 + 180 + 20 + 6 = 806"
+        "806"
        ],
+       "paper_answer": "600 + 180 + 20 + 6 = 806",
+       "answer_full": "600 + 180 + 20 + 6 = 806",
        "points": 1,
+       "help": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-2.png",
        "source_lesson": {
@@ -889,15 +996,20 @@
         "4.NBT.B.5"
        ],
        "prompt": "Work out 23 × 14. Use the column method.",
+       "form_prompt": "Work out 23 × 14. Use the column method.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
-       "answer_full": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
        "accept": [
         "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322"
        ],
+       "paper_answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
+       "answer_full": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
        "points": 1,
+       "help": "Say: \"Work out 23 × 14. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 23 × 14. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-3.png",
        "source_lesson": {
@@ -918,15 +1030,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Find 552 ÷ 6. Write the digit in the hundreds place.",
-       "kind": "number",
+       "form_prompt": "Find 552 ÷ 6. Write the digit in the hundreds place. In the hundreds place I write (a) ___ 552 ÷ 6 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
        "answer": "0",
-       "answer_full": "0 (no 6s in 5 hundreds: exchange them for 50 tens). 55 ÷ 6 = 9 r 1, 12 ÷ 6 = 2. 552 ÷ 6 = 92",
        "accept": [
         "0"
        ],
+       "paper_answer": "0",
+       "answer_full": "0 (no 6s in 5 hundreds: exchange them for 50 tens). 55 ÷ 6 = 9 r 1, 12 ÷ 6 = 2. 552 ÷ 6 = 92",
        "points": 1,
+       "help": "Say: \"Find 552 ÷ 6. Write the digit in the hundreds place.\" Point to the picture. Read the answer line: \"In the hundreds place I write blank 552 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 552 ÷ 6. Write the digit in the hundreds place.\" Point to the picture. Read the answer line: \"In the hundreds place I write blank 552 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-4.png",
        "source_lesson": {
@@ -947,15 +1064,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Work out 6,115 ÷ 5. Use short division.",
+       "form_prompt": "Work out 6,115 ÷ 5. Use short division.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
-       "answer_full": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3. 6,115 ÷ 5 = 1,223",
        "accept": [
         "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3"
        ],
+       "paper_answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
+       "answer_full": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3. 6,115 ÷ 5 = 1,223",
        "points": 1,
+       "help": "Say: \"Work out 6,115 ÷ 5. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 6,115 ÷ 5. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-5.png",
        "source_lesson": {
@@ -976,15 +1098,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Work out 8,407 ÷ 4. Use short division.",
+       "form_prompt": "Work out 8,407 ÷ 4. Use short division.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
-       "answer_full": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3",
        "accept": [
         "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3"
        ],
+       "paper_answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
+       "answer_full": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3",
        "points": 1,
+       "help": "Say: \"Work out 8,407 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 8,407 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-6.png",
        "source_lesson": {
@@ -1013,17 +1140,22 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Multiply. Use the column method.",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7,650",
-       "answer_full": "7,650",
+       "answer": "9,378",
        "accept": [
-        "7,650",
-        "7650"
+        "9,378",
+        "9378"
        ],
+       "paper_answer": "9,378",
+       "answer_full": "9,378",
        "points": 1,
-       "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-1.png",
        "source_lesson": {
@@ -1031,15 +1163,11 @@
         "title": "Multiply up to a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
         "week": "W07",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "shortmult"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "5",
-        "1430": "1530",
-        "8580": "7650"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_3-priority-post-2",
@@ -1048,15 +1176,20 @@
         "4.NBT.B.5"
        ],
        "prompt": "Find 21 × 12. Complete the area model.",
-       "kind": "text",
+       "form_prompt": "Find 21 × 12. Complete the area model. Total: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "200 + 10 + 40 + 2 = 252",
-       "answer_full": "200 + 10 + 40 + 2 = 252",
+       "answer": "252",
        "accept": [
-        "200 + 10 + 40 + 2 = 252"
+        "252"
        ],
+       "paper_answer": "200 + 10 + 40 + 2 = 252",
+       "answer_full": "200 + 10 + 40 + 2 = 252",
        "points": 1,
+       "help": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-2.png",
        "source_lesson": {
@@ -1077,15 +1210,21 @@
         "4.NBT.B.5"
        ],
        "prompt": "Use the area model: 31 × 12.",
+       "form_prompt": "Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "300 + 10 + 60 + 2 = 372",
-       "answer_full": "300 + 10 + 60 + 2 = 372",
+       "answer": "300; 10; 60; 2; 372",
        "accept": [
-        "300 + 10 + 60 + 2 = 372"
+        "300; 10; 60; 2; 372",
+        "300, 10, 60, 2, 372"
        ],
+       "paper_answer": "300 + 10 + 60 + 2 = 372",
+       "answer_full": "300 + 10 + 60 + 2 = 372",
        "points": 1,
+       "help": "Say: \"Use the area model: 31 × 12.\" Point to the picture. Read the answer line: \"31 × 12 = blank + blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the area model: 31 × 12.\" Point to the picture. Read the answer line: \"31 × 12 = blank + blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-3.png",
        "source_lesson": {
@@ -1106,15 +1245,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "78 ÷ 3. Use the counters to help.",
+       "form_prompt": "78 ÷ 3. Use the counters to help.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6",
-       "answer_full": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6. 78 ÷ 3 = 26",
        "accept": [
         "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6"
        ],
+       "paper_answer": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6",
+       "answer_full": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6. 78 ÷ 3 = 26",
        "points": 1,
+       "help": "Say: \"78 ÷ 3. Use the counters to help.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"78 ÷ 3. Use the counters to help.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-4.png",
        "source_lesson": {
@@ -1135,15 +1279,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Work out 9,306 ÷ 3. What goes in the tens place?",
-       "kind": "number",
+       "form_prompt": "Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
        "answer": "0",
-       "answer_full": "0 (no 3s in 0 tens). 9 ÷ 3 = 3, 3 ÷ 3 = 1, 0 ÷ 3 = 0, 6 ÷ 3 = 2. 9,306 ÷ 3 = 3,102",
        "accept": [
         "0"
        ],
+       "paper_answer": "0",
+       "answer_full": "0 (no 3s in 0 tens). 9 ÷ 3 = 3, 3 ÷ 3 = 1, 0 ÷ 3 = 0, 6 ÷ 3 = 2. 9,306 ÷ 3 = 3,102",
        "points": 1,
+       "help": "Say: \"Work out 9,306 ÷ 3. What goes in the tens place?\" Point to the picture. Read the answer line: \"In the tens place I write blank 9,306 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 9,306 ÷ 3. What goes in the tens place?\" Point to the picture. Read the answer line: \"In the tens place I write blank 9,306 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-5.png",
        "source_lesson": {
@@ -1164,15 +1313,21 @@
         "4.NBT.B.6"
        ],
        "prompt": "Ring groups of 4. Then complete.",
+       "form_prompt": "Ring groups of 4. Then complete. 27 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "27 ÷ 4 = 6 r 3",
-       "answer_full": "27 ÷ 4 = 6 r 3",
+       "answer": "6; 3",
        "accept": [
-        "27 ÷ 4 = 6 r 3"
+        "6; 3",
+        "6, 3"
        ],
+       "paper_answer": "27 ÷ 4 = 6 r 3",
+       "answer_full": "27 ÷ 4 = 6 r 3",
        "points": 1,
+       "help": "Say: \"Ring groups of 4. Then complete.\" Point to the picture. Read the answer line: \"27 ÷ 4 = blank r blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Ring groups of 4. Then complete.\" Point to the picture. Read the answer line: \"27 ÷ 4 = blank r blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-6.png",
        "source_lesson": {
@@ -1252,8 +1407,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 12,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Multiply_up_to_4digit_by_1digit as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G4.NBT.3 Essential pre 2",
@@ -1283,6 +1444,12 @@
       "where": "G4.NBT.3 Essential pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Divide_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Multiply_up_to_4digit_by_1digit as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1331,16 +1498,21 @@
         "4.NBT.B.5"
        ],
        "prompt": "Multiply. Use the column method.",
+       "form_prompt": "Multiply. Use the column method.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,150",
-       "answer_full": "8,150",
+       "answer": "8,580",
        "accept": [
-        "8,150",
-        "8150"
+        "8,580",
+        "8580"
        ],
+       "paper_answer": "8,580",
+       "answer_full": "8,580",
        "points": 1,
+       "help": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-1.png",
        "source_lesson": {
@@ -1351,12 +1523,8 @@
         "problem": "Exit ticket 1",
         "helper": "shortmult"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "5",
-        "1430": "1630",
-        "8580": "8150"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_3-essential-pre-2",
@@ -1365,15 +1533,20 @@
         "4.NBT.B.5"
        ],
        "prompt": "Find 26 × 31. Complete the area model.",
-       "kind": "text",
+       "form_prompt": "Find 26 × 31. Complete the area model. Total: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "600 + 180 + 20 + 6 = 806",
-       "answer_full": "600 + 180 + 20 + 6 = 806",
+       "answer": "806",
        "accept": [
-        "600 + 180 + 20 + 6 = 806"
+        "806"
        ],
+       "paper_answer": "600 + 180 + 20 + 6 = 806",
+       "answer_full": "600 + 180 + 20 + 6 = 806",
        "points": 1,
+       "help": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-2.png",
        "source_lesson": {
@@ -1394,15 +1567,20 @@
         "4.NBT.B.5"
        ],
        "prompt": "Work out 23 × 14. Use the column method.",
+       "form_prompt": "Work out 23 × 14. Use the column method.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
-       "answer_full": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
        "accept": [
         "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322"
        ],
+       "paper_answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
+       "answer_full": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
        "points": 1,
+       "help": "Say: \"Work out 23 × 14. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 23 × 14. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-3.png",
        "source_lesson": {
@@ -1423,15 +1601,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Find 552 ÷ 6. Write the digit in the hundreds place.",
-       "kind": "number",
+       "form_prompt": "Find 552 ÷ 6. Write the digit in the hundreds place. In the hundreds place I write (a) ___ 552 ÷ 6 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
        "answer": "0",
-       "answer_full": "0 (no 6s in 5 hundreds: exchange them for 50 tens). 55 ÷ 6 = 9 r 1, 12 ÷ 6 = 2. 552 ÷ 6 = 92",
        "accept": [
         "0"
        ],
+       "paper_answer": "0",
+       "answer_full": "0 (no 6s in 5 hundreds: exchange them for 50 tens). 55 ÷ 6 = 9 r 1, 12 ÷ 6 = 2. 552 ÷ 6 = 92",
        "points": 1,
+       "help": "Say: \"Find 552 ÷ 6. Write the digit in the hundreds place.\" Point to the picture. Read the answer line: \"In the hundreds place I write blank 552 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 552 ÷ 6. Write the digit in the hundreds place.\" Point to the picture. Read the answer line: \"In the hundreds place I write blank 552 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-4.png",
        "source_lesson": {
@@ -1452,15 +1635,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Work out 6,115 ÷ 5. Use short division.",
+       "form_prompt": "Work out 6,115 ÷ 5. Use short division.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
-       "answer_full": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3. 6,115 ÷ 5 = 1,223",
        "accept": [
         "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3"
        ],
+       "paper_answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
+       "answer_full": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3. 6,115 ÷ 5 = 1,223",
        "points": 1,
+       "help": "Say: \"Work out 6,115 ÷ 5. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 6,115 ÷ 5. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-5.png",
        "source_lesson": {
@@ -1481,15 +1669,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Work out 8,407 ÷ 4. Use short division.",
+       "form_prompt": "Work out 8,407 ÷ 4. Use short division.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
-       "answer_full": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3",
        "accept": [
         "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3"
        ],
+       "paper_answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
+       "answer_full": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3",
        "points": 1,
+       "help": "Say: \"Work out 8,407 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 8,407 ÷ 4. Use short division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-6.png",
        "source_lesson": {
@@ -1518,17 +1711,22 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Multiply. Use the column method.",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7,650",
-       "answer_full": "7,650",
+       "answer": "9,378",
        "accept": [
-        "7,650",
-        "7650"
+        "9,378",
+        "9378"
        ],
+       "paper_answer": "9,378",
+       "answer_full": "9,378",
        "points": 1,
-       "read_aloud": "Say: \"Multiply. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-1.png",
        "source_lesson": {
@@ -1536,15 +1734,11 @@
         "title": "Multiply up to a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
         "week": "W07",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "shortmult"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "5",
-        "1430": "1530",
-        "8580": "7650"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_3-essential-post-2",
@@ -1553,15 +1747,20 @@
         "4.NBT.B.5"
        ],
        "prompt": "Find 21 × 12. Complete the area model.",
-       "kind": "text",
+       "form_prompt": "Find 21 × 12. Complete the area model. Total: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "200 + 10 + 40 + 2 = 252",
-       "answer_full": "200 + 10 + 40 + 2 = 252",
+       "answer": "252",
        "accept": [
-        "200 + 10 + 40 + 2 = 252"
+        "252"
        ],
+       "paper_answer": "200 + 10 + 40 + 2 = 252",
+       "answer_full": "200 + 10 + 40 + 2 = 252",
        "points": 1,
+       "help": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-2.png",
        "source_lesson": {
@@ -1582,15 +1781,21 @@
         "4.NBT.B.5"
        ],
        "prompt": "Use the area model: 31 × 12.",
+       "form_prompt": "Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "300 + 10 + 60 + 2 = 372",
-       "answer_full": "300 + 10 + 60 + 2 = 372",
+       "answer": "300; 10; 60; 2; 372",
        "accept": [
-        "300 + 10 + 60 + 2 = 372"
+        "300; 10; 60; 2; 372",
+        "300, 10, 60, 2, 372"
        ],
+       "paper_answer": "300 + 10 + 60 + 2 = 372",
+       "answer_full": "300 + 10 + 60 + 2 = 372",
        "points": 1,
+       "help": "Say: \"Use the area model: 31 × 12.\" Point to the picture. Read the answer line: \"31 × 12 = blank + blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the area model: 31 × 12.\" Point to the picture. Read the answer line: \"31 × 12 = blank + blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-3.png",
        "source_lesson": {
@@ -1611,15 +1816,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "78 ÷ 3. Use the counters to help.",
+       "form_prompt": "78 ÷ 3. Use the counters to help.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6",
-       "answer_full": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6. 78 ÷ 3 = 26",
        "accept": [
         "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6"
        ],
+       "paper_answer": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6",
+       "answer_full": "7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6. 78 ÷ 3 = 26",
        "points": 1,
+       "help": "Say: \"78 ÷ 3. Use the counters to help.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"78 ÷ 3. Use the counters to help.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-4.png",
        "source_lesson": {
@@ -1640,15 +1850,20 @@
         "4.NBT.B.6"
        ],
        "prompt": "Work out 9,306 ÷ 3. What goes in the tens place?",
-       "kind": "number",
+       "form_prompt": "Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
        "answer": "0",
-       "answer_full": "0 (no 3s in 0 tens). 9 ÷ 3 = 3, 3 ÷ 3 = 1, 0 ÷ 3 = 0, 6 ÷ 3 = 2. 9,306 ÷ 3 = 3,102",
        "accept": [
         "0"
        ],
+       "paper_answer": "0",
+       "answer_full": "0 (no 3s in 0 tens). 9 ÷ 3 = 3, 3 ÷ 3 = 1, 0 ÷ 3 = 0, 6 ÷ 3 = 2. 9,306 ÷ 3 = 3,102",
        "points": 1,
+       "help": "Say: \"Work out 9,306 ÷ 3. What goes in the tens place?\" Point to the picture. Read the answer line: \"In the tens place I write blank 9,306 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Work out 9,306 ÷ 3. What goes in the tens place?\" Point to the picture. Read the answer line: \"In the tens place I write blank 9,306 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-5.png",
        "source_lesson": {
@@ -1669,15 +1884,21 @@
         "4.NBT.B.6"
        ],
        "prompt": "Ring groups of 4. Then complete.",
+       "form_prompt": "Ring groups of 4. Then complete. 27 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "27 ÷ 4 = 6 r 3",
-       "answer_full": "27 ÷ 4 = 6 r 3",
+       "answer": "6; 3",
        "accept": [
-        "27 ÷ 4 = 6 r 3"
+        "6; 3",
+        "6, 3"
        ],
+       "paper_answer": "27 ÷ 4 = 6 r 3",
+       "answer_full": "27 ÷ 4 = 6 r 3",
        "points": 1,
+       "help": "Say: \"Ring groups of 4. Then complete.\" Point to the picture. Read the answer line: \"27 ÷ 4 = blank r blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Ring groups of 4. Then complete.\" Point to the picture. Read the answer line: \"27 ÷ 4 = blank r blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-6.png",
        "source_lesson": {

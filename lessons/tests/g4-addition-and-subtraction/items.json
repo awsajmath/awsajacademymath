@@ -107,8 +107,51 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 0,
-    "findings": []
+    "warn": 7,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Subtract_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Subtract_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Standard post 6",
+      "rule": "language",
+      "msg": "prompt has 17 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
+     }
+    ]
    },
    "forms": {
     "pre": {
@@ -124,17 +167,22 @@
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Find 3,395 + 2,516. Use the column method.",
+       "prompt": "Find 3,435 + 1,316. Use the column method.",
+       "form_prompt": "Find 3,435 + 1,316. Use the column method.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5,911",
-       "answer_full": "5,911",
+       "answer": "4,751",
        "accept": [
-        "5,911",
-        "5911"
+        "4,751",
+        "4751"
        ],
+       "paper_answer": "4,751",
+       "answer_full": "4,751",
        "points": 1,
-       "read_aloud": "Say: \"Find 3,395 + 2,516. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 3,435 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 3,435 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-1.png",
        "source_lesson": {
@@ -147,9 +195,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2316": "2516",
-        "3425": "3395",
-        "5741": "5911"
+        "2316": "1316",
+        "3425": "3435",
+        "5741": "4751"
        }
       },
       {
@@ -159,16 +207,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Add. Use the columns.",
+       "form_prompt": "Add. Use the columns.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "35,813",
-       "answer_full": "35,813",
+       "answer": "36,813",
        "accept": [
-        "35,813",
-        "35813"
+        "36,813",
+        "36813"
        ],
+       "paper_answer": "36,813",
+       "answer_full": "36,813",
        "points": 1,
+       "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-2.png",
        "source_lesson": {
@@ -179,12 +232,8 @@
         "problem": "Exit ticket 1",
         "helper": "colpic"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4352": "5352",
-        "32461": "30461",
-        "36813": "35813"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-standard-pre-3",
@@ -193,16 +242,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "30,148",
-       "answer_full": "30,148",
+       "answer": "34,148",
        "accept": [
-        "30,148",
-        "30148"
+        "34,148",
+        "34148"
        ],
+       "paper_answer": "34,148",
+       "answer_full": "34,148",
        "points": 1,
+       "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-3.png",
        "source_lesson": {
@@ -213,12 +267,8 @@
         "problem": "Exit ticket 1",
         "helper": "S"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "18265": "20265",
-        "52413": "50413",
-        "34148": "30148"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-standard-pre-4",
@@ -227,17 +277,22 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
-       "prompt": "Estimate 6,889 + 2,970. Round to the nearest 1,000. The actual answer is 9,669. Is it reasonable?",
+       "prompt": "Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?",
+       "form_prompt": "Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7,000 + 3,000 = 10,000",
-       "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,669 is close to 10,000.",
        "accept": [
         "7,000 + 3,000 = 10,000",
         "7000 + 3000 = 10000"
        ],
+       "paper_answer": "7,000 + 3,000 = 10,000",
+       "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,679 is close to 10,000.",
        "points": 1,
-       "read_aloud": "Say: \"Estimate 6,889 + 2,970. Round to the nearest 1,000. The actual answer is 9,669. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -250,9 +305,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2870": "2970",
-        "6789": "6889",
-        "9659": "9669"
+        "2870": "2880",
+        "6789": "6799",
+        "9659": "9679"
        }
       },
       {
@@ -262,16 +317,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "40,535",
-       "answer_full": "40,535",
        "accept": [
         "40,535",
         "40535"
        ],
+       "paper_answer": "40,535",
+       "answer_full": "40,535",
        "points": 1,
+       "help": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-5.png",
        "source_lesson": {
@@ -296,17 +356,21 @@
         "4.NBT.B.4",
         "4.OA.A.3"
        ],
-       "prompt": "Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.",
-       "kind": "text",
+       "prompt": "Find the missing part. Then find the difference between the parts.",
+       "form_prompt": "Find the missing part. Then find the difference between the parts. Difference = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Ben 365",
-       "answer_full": "Ben 365. Altogether 635.",
+       "answer": "550",
        "accept": [
-        "Ben 365",
-        "ben 365"
+        "550"
        ],
+       "paper_answer": "550",
+       "answer_full": "550. Difference 200.",
        "points": 1,
-       "read_aloud": "Say: \"Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-6.png",
        "source_lesson": {
@@ -314,16 +378,11 @@
         "title": "Multi-step addition and subtraction problems",
         "url": "/lessons/g4-multi-step-addition-and-subtraction-problems/",
         "week": "W05",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "bars"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "75": "95",
-        "250": "270",
-        "325": "365",
-        "575": "635"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-standard-pre-7",
@@ -332,15 +391,20 @@
         "4.NBT.B.4"
        ],
        "prompt": "Write or =.",
+       "form_prompt": "Write or =. 5,560 − 927 ___ 5,560 − 1,370",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": ">",
-       "answer_full": ">",
        "accept": [
         ">"
        ],
+       "paper_answer": ">",
+       "answer_full": ">",
        "points": 1,
-       "read_aloud": "Say: \"Write or =.\" Read the answer line: \"2,560 − 907 blank 2,560 − 1,410\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write or =.\" Read the answer line: \"5,560 − 927 blank 5,560 − 1,370\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write or =.\" Read the answer line: \"5,560 − 927 blank 5,560 − 1,370\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -353,9 +417,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "917": "907",
-        "1380": "1410",
-        "4560": "2560"
+        "917": "927",
+        "1380": "1370",
+        "4560": "5560"
        }
       },
       {
@@ -364,16 +428,21 @@
        "ccss": [
         "4.OA.A.3"
        ],
-       "prompt": "56 + 65 = 55 + □",
+       "prompt": "26 + 35 = 25 + □",
+       "form_prompt": "26 + 35 = 25 + □ The missing number is ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "66",
-       "answer_full": "66",
+       "answer": "36",
        "accept": [
-        "66"
+        "36"
        ],
+       "paper_answer": "36",
+       "answer_full": "36",
        "points": 1,
-       "read_aloud": "Say: \"56 + 65 = 55 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"26 + 35 = 25 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"26 + 35 = 25 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-8.png",
        "source_lesson": {
@@ -386,10 +455,10 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "35": "55",
-        "36": "56",
-        "45": "65",
-        "46": "66"
+        "35": "25",
+        "45": "35",
+        "36": "26",
+        "46": "36"
        }
       }
      ]
@@ -407,17 +476,22 @@
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Find 6,425 + 2,336. Use the column method.",
+       "prompt": "Find 3,625 + 2,306. Use the column method.",
+       "form_prompt": "Find 3,625 + 2,306. Use the column method.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,761",
-       "answer_full": "8,761",
+       "answer": "5,931",
        "accept": [
-        "8,761",
-        "8761"
+        "5,931",
+        "5931"
        ],
+       "paper_answer": "5,931",
+       "answer_full": "5,931",
        "points": 1,
-       "read_aloud": "Say: \"Find 6,425 + 2,336. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 3,625 + 2,306. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 3,625 + 2,306. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-1.png",
        "source_lesson": {
@@ -430,9 +504,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2316": "2336",
-        "3425": "6425",
-        "5741": "8761"
+        "2316": "2306",
+        "3425": "3625",
+        "5741": "5931"
        }
       },
       {
@@ -442,16 +516,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Add. Use the columns.",
+       "form_prompt": "Add. Use the columns.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "37,513",
-       "answer_full": "37,513",
+       "answer": "68,647",
        "accept": [
-        "37,513",
-        "37513"
+        "68,647",
+        "68647"
        ],
+       "paper_answer": "68,647",
+       "answer_full": "68,647",
        "points": 1,
+       "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-2.png",
        "source_lesson": {
@@ -459,15 +538,11 @@
         "title": "Add whole numbers with more than four digits",
         "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
         "week": "W04",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "colpic"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4352": "4052",
-        "32461": "33461",
-        "36813": "37513"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-standard-post-3",
@@ -476,16 +551,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "41,148",
-       "answer_full": "41,148",
+       "answer": "35,211",
        "accept": [
-        "41,148",
-        "41148"
+        "35,211",
+        "35211"
        ],
+       "paper_answer": "35,211",
+       "answer_full": "35,211",
        "points": 1,
+       "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-3.png",
        "source_lesson": {
@@ -493,15 +573,11 @@
         "title": "Subtract whole numbers with more than four digits",
         "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
         "week": "W04",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "S"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "18265": "21265",
-        "52413": "62413",
-        "34148": "41148"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-standard-post-4",
@@ -510,17 +586,22 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
-       "prompt": "Estimate 6,769 + 2,890. Round to the nearest 1,000. The actual answer is 9,649. Is it reasonable?",
+       "prompt": "Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?",
+       "form_prompt": "Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7,000 + 3,000 = 10,000",
-       "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,649 is close to 10,000.",
        "accept": [
         "7,000 + 3,000 = 10,000",
         "7000 + 3000 = 10000"
        ],
+       "paper_answer": "7,000 + 3,000 = 10,000",
+       "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,549 is close to 10,000.",
        "points": 1,
-       "read_aloud": "Say: \"Estimate 6,769 + 2,890. Round to the nearest 1,000. The actual answer is 9,649. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -533,9 +614,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2870": "2890",
-        "6789": "6769",
-        "9659": "9649"
+        "2870": "2860",
+        "6789": "6689",
+        "9659": "9549"
        }
       },
       {
@@ -545,16 +626,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "29,735",
-       "answer_full": "29,735",
+       "answer": "20,725",
        "accept": [
-        "29,735",
-        "29735"
+        "20,725",
+        "20725"
        ],
+       "paper_answer": "20,725",
+       "answer_full": "20,725",
        "points": 1,
+       "help": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-5.png",
        "source_lesson": {
@@ -567,9 +653,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4265": "5265",
-        "15000": "35000",
-        "10735": "29735"
+        "4265": "4275",
+        "15000": "25000",
+        "10735": "20725"
        }
       },
       {
@@ -579,17 +665,22 @@
         "4.NBT.B.4",
         "4.OA.A.3"
        ],
-       "prompt": "Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.",
+       "prompt": "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.",
+       "form_prompt": "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. Pages read = (a) ___ Pages left = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Ben 195",
-       "answer_full": "Ben 195. Altogether 345.",
+       "answer": "82; 41",
        "accept": [
-        "Ben 195",
-        "ben 195"
+        "82; 41",
+        "82, 41"
        ],
+       "paper_answer": "82 pages read",
+       "answer_full": "82 pages read. 41 pages left.",
        "points": 1,
-       "read_aloud": "Say: \"Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.\" Point to the picture. Read the answer line: \"Pages read = blank Pages left = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.\" Point to the picture. Read the answer line: \"Pages read = blank Pages left = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-6.png",
        "source_lesson": {
@@ -597,16 +688,11 @@
         "title": "Multi-step addition and subtraction problems",
         "url": "/lessons/g4-multi-step-addition-and-subtraction-problems/",
         "week": "W05",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "bars"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "75": "45",
-        "250": "150",
-        "325": "195",
-        "575": "345"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-standard-post-7",
@@ -615,15 +701,20 @@
         "4.NBT.B.4"
        ],
        "prompt": "Write or =.",
+       "form_prompt": "Write or =. 5,560 − 717 ___ 5,560 − 2,380",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": ">",
-       "answer_full": ">",
        "accept": [
         ">"
        ],
+       "paper_answer": ">",
+       "answer_full": ">",
        "points": 1,
+       "help": "Say: \"Write or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -647,16 +738,21 @@
        "ccss": [
         "4.OA.A.3"
        ],
-       "prompt": "56 + 75 = 45 + □",
+       "prompt": "16 + 25 = 15 + □",
+       "form_prompt": "16 + 25 = 15 + □ The missing number is ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "76",
-       "answer_full": "76",
+       "answer": "26",
        "accept": [
-        "76"
+        "26"
        ],
+       "paper_answer": "26",
+       "answer_full": "26",
        "points": 1,
-       "read_aloud": "Say: \"56 + 75 = 45 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"16 + 25 = 15 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"16 + 25 = 15 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-8.png",
        "source_lesson": {
@@ -669,10 +765,10 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "35": "45",
-        "36": "56",
-        "45": "75",
-        "46": "76"
+        "35": "15",
+        "45": "25",
+        "36": "16",
+        "46": "26"
        }
       }
      ]
@@ -753,8 +849,51 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 0,
-    "findings": []
+    "warn": 7,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Subtract_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Subtract_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Priority post 6",
+      "rule": "language",
+      "msg": "prompt has 17 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
+     }
+    ]
    },
    "forms": {
     "pre": {
@@ -770,17 +909,22 @@
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Find 3,395 + 2,516. Use the column method.",
+       "prompt": "Find 3,435 + 1,316. Use the column method.",
+       "form_prompt": "Find 3,435 + 1,316. Use the column method.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5,911",
-       "answer_full": "5,911",
+       "answer": "4,751",
        "accept": [
-        "5,911",
-        "5911"
+        "4,751",
+        "4751"
        ],
+       "paper_answer": "4,751",
+       "answer_full": "4,751",
        "points": 1,
-       "read_aloud": "Say: \"Find 3,395 + 2,516. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 3,435 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 3,435 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-1.png",
        "source_lesson": {
@@ -793,9 +937,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2316": "2516",
-        "3425": "3395",
-        "5741": "5911"
+        "2316": "1316",
+        "3425": "3435",
+        "5741": "4751"
        }
       },
       {
@@ -805,16 +949,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Add. Use the columns.",
+       "form_prompt": "Add. Use the columns.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "35,813",
-       "answer_full": "35,813",
+       "answer": "36,813",
        "accept": [
-        "35,813",
-        "35813"
+        "36,813",
+        "36813"
        ],
+       "paper_answer": "36,813",
+       "answer_full": "36,813",
        "points": 1,
+       "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-2.png",
        "source_lesson": {
@@ -825,12 +974,8 @@
         "problem": "Exit ticket 1",
         "helper": "colpic"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4352": "5352",
-        "32461": "30461",
-        "36813": "35813"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-priority-pre-3",
@@ -839,16 +984,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "30,148",
-       "answer_full": "30,148",
+       "answer": "34,148",
        "accept": [
-        "30,148",
-        "30148"
+        "34,148",
+        "34148"
        ],
+       "paper_answer": "34,148",
+       "answer_full": "34,148",
        "points": 1,
+       "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-3.png",
        "source_lesson": {
@@ -859,12 +1009,8 @@
         "problem": "Exit ticket 1",
         "helper": "S"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "18265": "20265",
-        "52413": "50413",
-        "34148": "30148"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-priority-pre-4",
@@ -873,17 +1019,22 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
-       "prompt": "Estimate 6,889 + 2,970. Round to the nearest 1,000. The actual answer is 9,669. Is it reasonable?",
+       "prompt": "Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?",
+       "form_prompt": "Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7,000 + 3,000 = 10,000",
-       "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,669 is close to 10,000.",
        "accept": [
         "7,000 + 3,000 = 10,000",
         "7000 + 3000 = 10000"
        ],
+       "paper_answer": "7,000 + 3,000 = 10,000",
+       "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,679 is close to 10,000.",
        "points": 1,
-       "read_aloud": "Say: \"Estimate 6,889 + 2,970. Round to the nearest 1,000. The actual answer is 9,669. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -896,9 +1047,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2870": "2970",
-        "6789": "6889",
-        "9659": "9669"
+        "2870": "2880",
+        "6789": "6799",
+        "9659": "9679"
        }
       },
       {
@@ -908,16 +1059,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "40,535",
-       "answer_full": "40,535",
        "accept": [
         "40,535",
         "40535"
        ],
+       "paper_answer": "40,535",
+       "answer_full": "40,535",
        "points": 1,
+       "help": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-5.png",
        "source_lesson": {
@@ -942,17 +1098,21 @@
         "4.NBT.B.4",
         "4.OA.A.3"
        ],
-       "prompt": "Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.",
-       "kind": "text",
+       "prompt": "Find the missing part. Then find the difference between the parts.",
+       "form_prompt": "Find the missing part. Then find the difference between the parts. Difference = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Ben 365",
-       "answer_full": "Ben 365. Altogether 635.",
+       "answer": "550",
        "accept": [
-        "Ben 365",
-        "ben 365"
+        "550"
        ],
+       "paper_answer": "550",
+       "answer_full": "550. Difference 200.",
        "points": 1,
-       "read_aloud": "Say: \"Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-6.png",
        "source_lesson": {
@@ -960,16 +1120,11 @@
         "title": "Multi-step addition and subtraction problems",
         "url": "/lessons/g4-multi-step-addition-and-subtraction-problems/",
         "week": "W06",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "bars"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "75": "95",
-        "250": "270",
-        "325": "365",
-        "575": "635"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-priority-pre-7",
@@ -978,15 +1133,20 @@
         "4.NBT.B.4"
        ],
        "prompt": "Write or =.",
+       "form_prompt": "Write or =. 5,560 − 927 ___ 5,560 − 1,370",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": ">",
-       "answer_full": ">",
        "accept": [
         ">"
        ],
+       "paper_answer": ">",
+       "answer_full": ">",
        "points": 1,
-       "read_aloud": "Say: \"Write or =.\" Read the answer line: \"2,560 − 907 blank 2,560 − 1,410\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write or =.\" Read the answer line: \"5,560 − 927 blank 5,560 − 1,370\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write or =.\" Read the answer line: \"5,560 − 927 blank 5,560 − 1,370\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -999,9 +1159,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "917": "907",
-        "1380": "1410",
-        "4560": "2560"
+        "917": "927",
+        "1380": "1370",
+        "4560": "5560"
        }
       }
      ]
@@ -1010,7 +1170,7 @@
      "name": "Post-test",
      "paper": "g4-addition-and-subtraction/priority-post.pdf",
      "key": "g4-addition-and-subtraction/priority-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -1019,17 +1179,22 @@
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Find 6,425 + 2,336. Use the column method.",
+       "prompt": "Find 3,625 + 2,306. Use the column method.",
+       "form_prompt": "Find 3,625 + 2,306. Use the column method.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,761",
-       "answer_full": "8,761",
+       "answer": "5,931",
        "accept": [
-        "8,761",
-        "8761"
+        "5,931",
+        "5931"
        ],
+       "paper_answer": "5,931",
+       "answer_full": "5,931",
        "points": 1,
-       "read_aloud": "Say: \"Find 6,425 + 2,336. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 3,625 + 2,306. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 3,625 + 2,306. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-1.png",
        "source_lesson": {
@@ -1042,9 +1207,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2316": "2336",
-        "3425": "6425",
-        "5741": "8761"
+        "2316": "2306",
+        "3425": "3625",
+        "5741": "5931"
        }
       },
       {
@@ -1054,16 +1219,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Add. Use the columns.",
+       "form_prompt": "Add. Use the columns.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "37,513",
-       "answer_full": "37,513",
+       "answer": "68,647",
        "accept": [
-        "37,513",
-        "37513"
+        "68,647",
+        "68647"
        ],
+       "paper_answer": "68,647",
+       "answer_full": "68,647",
        "points": 1,
+       "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-2.png",
        "source_lesson": {
@@ -1071,15 +1241,11 @@
         "title": "Add whole numbers with more than four digits",
         "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
         "week": "W04",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "colpic"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4352": "4052",
-        "32461": "33461",
-        "36813": "37513"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-priority-post-3",
@@ -1088,16 +1254,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "41,148",
-       "answer_full": "41,148",
+       "answer": "35,211",
        "accept": [
-        "41,148",
-        "41148"
+        "35,211",
+        "35211"
        ],
+       "paper_answer": "35,211",
+       "answer_full": "35,211",
        "points": 1,
+       "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-3.png",
        "source_lesson": {
@@ -1105,15 +1276,11 @@
         "title": "Subtract whole numbers with more than four digits",
         "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
         "week": "W05",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "S"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "18265": "21265",
-        "52413": "62413",
-        "34148": "41148"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-priority-post-4",
@@ -1122,17 +1289,22 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
-       "prompt": "Estimate 6,769 + 2,890. Round to the nearest 1,000. The actual answer is 9,649. Is it reasonable?",
+       "prompt": "Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?",
+       "form_prompt": "Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7,000 + 3,000 = 10,000",
-       "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,649 is close to 10,000.",
        "accept": [
         "7,000 + 3,000 = 10,000",
         "7000 + 3000 = 10000"
        ],
+       "paper_answer": "7,000 + 3,000 = 10,000",
+       "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,549 is close to 10,000.",
        "points": 1,
-       "read_aloud": "Say: \"Estimate 6,769 + 2,890. Round to the nearest 1,000. The actual answer is 9,649. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1145,9 +1317,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2870": "2890",
-        "6789": "6769",
-        "9659": "9649"
+        "2870": "2860",
+        "6789": "6689",
+        "9659": "9549"
        }
       },
       {
@@ -1157,16 +1329,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "29,735",
-       "answer_full": "29,735",
+       "answer": "20,725",
        "accept": [
-        "29,735",
-        "29735"
+        "20,725",
+        "20725"
        ],
+       "paper_answer": "20,725",
+       "answer_full": "20,725",
        "points": 1,
+       "help": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-5.png",
        "source_lesson": {
@@ -1179,9 +1356,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4265": "5265",
-        "15000": "35000",
-        "10735": "29735"
+        "4265": "4275",
+        "15000": "25000",
+        "10735": "20725"
        }
       },
       {
@@ -1191,17 +1368,22 @@
         "4.NBT.B.4",
         "4.OA.A.3"
        ],
-       "prompt": "Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.",
+       "prompt": "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.",
+       "form_prompt": "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. Pages read = (a) ___ Pages left = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Ben 195",
-       "answer_full": "Ben 195. Altogether 345.",
+       "answer": "82; 41",
        "accept": [
-        "Ben 195",
-        "ben 195"
+        "82; 41",
+        "82, 41"
        ],
+       "paper_answer": "82 pages read",
+       "answer_full": "82 pages read. 41 pages left.",
        "points": 1,
-       "read_aloud": "Say: \"Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.\" Point to the picture. Read the answer line: \"Pages read = blank Pages left = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.\" Point to the picture. Read the answer line: \"Pages read = blank Pages left = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-6.png",
        "source_lesson": {
@@ -1209,16 +1391,11 @@
         "title": "Multi-step addition and subtraction problems",
         "url": "/lessons/g4-multi-step-addition-and-subtraction-problems/",
         "week": "W06",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "bars"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "75": "45",
-        "250": "150",
-        "325": "195",
-        "575": "345"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-priority-post-7",
@@ -1227,15 +1404,20 @@
         "4.NBT.B.4"
        ],
        "prompt": "Write or =.",
+       "form_prompt": "Write or =. 5,560 − 717 ___ 5,560 − 2,380",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": ">",
-       "answer_full": ">",
        "accept": [
         ">"
        ],
+       "paper_answer": ">",
+       "answer_full": ">",
        "points": 1,
+       "help": "Say: \"Write or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1313,8 +1495,51 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 0,
-    "findings": []
+    "warn": 7,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Subtract_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Subtract_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Essential post 5",
+      "rule": "language",
+      "msg": "prompt has 17 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.2 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
+     }
+    ]
    },
    "forms": {
     "pre": {
@@ -1330,17 +1555,22 @@
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Find 3,395 + 2,516. Use the column method.",
+       "prompt": "Find 3,435 + 1,316. Use the column method.",
+       "form_prompt": "Find 3,435 + 1,316. Use the column method.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5,911",
-       "answer_full": "5,911",
+       "answer": "4,751",
        "accept": [
-        "5,911",
-        "5911"
+        "4,751",
+        "4751"
        ],
+       "paper_answer": "4,751",
+       "answer_full": "4,751",
        "points": 1,
-       "read_aloud": "Say: \"Find 3,395 + 2,516. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 3,435 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 3,435 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-1.png",
        "source_lesson": {
@@ -1353,9 +1583,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2316": "2516",
-        "3425": "3395",
-        "5741": "5911"
+        "2316": "1316",
+        "3425": "3435",
+        "5741": "4751"
        }
       },
       {
@@ -1365,16 +1595,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Add. Use the columns.",
+       "form_prompt": "Add. Use the columns.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "35,813",
-       "answer_full": "35,813",
+       "answer": "36,813",
        "accept": [
-        "35,813",
-        "35813"
+        "36,813",
+        "36813"
        ],
+       "paper_answer": "36,813",
+       "answer_full": "36,813",
        "points": 1,
+       "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-2.png",
        "source_lesson": {
@@ -1385,12 +1620,8 @@
         "problem": "Exit ticket 1",
         "helper": "colpic"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4352": "5352",
-        "32461": "30461",
-        "36813": "35813"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-essential-pre-3",
@@ -1399,16 +1630,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "30,148",
-       "answer_full": "30,148",
+       "answer": "34,148",
        "accept": [
-        "30,148",
-        "30148"
+        "34,148",
+        "34148"
        ],
+       "paper_answer": "34,148",
+       "answer_full": "34,148",
        "points": 1,
+       "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-3.png",
        "source_lesson": {
@@ -1419,12 +1655,8 @@
         "problem": "Exit ticket 1",
         "helper": "S"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "18265": "20265",
-        "52413": "50413",
-        "34148": "30148"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-essential-pre-4",
@@ -1433,17 +1665,22 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
-       "prompt": "Estimate 6,889 + 2,970. Round to the nearest 1,000. The actual answer is 9,669. Is it reasonable?",
+       "prompt": "Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?",
+       "form_prompt": "Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7,000 + 3,000 = 10,000",
-       "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,669 is close to 10,000.",
        "accept": [
         "7,000 + 3,000 = 10,000",
         "7000 + 3000 = 10000"
        ],
+       "paper_answer": "7,000 + 3,000 = 10,000",
+       "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,679 is close to 10,000.",
        "points": 1,
-       "read_aloud": "Say: \"Estimate 6,889 + 2,970. Round to the nearest 1,000. The actual answer is 9,669. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1456,9 +1693,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2870": "2970",
-        "6789": "6889",
-        "9659": "9669"
+        "2870": "2880",
+        "6789": "6799",
+        "9659": "9679"
        }
       },
       {
@@ -1468,17 +1705,21 @@
         "4.NBT.B.4",
         "4.OA.A.3"
        ],
-       "prompt": "Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.",
-       "kind": "text",
+       "prompt": "Find the missing part. Then find the difference between the parts.",
+       "form_prompt": "Find the missing part. Then find the difference between the parts. Difference = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Ben 365",
-       "answer_full": "Ben 365. Altogether 635.",
+       "answer": "550",
        "accept": [
-        "Ben 365",
-        "ben 365"
+        "550"
        ],
+       "paper_answer": "550",
+       "answer_full": "550. Difference 200.",
        "points": 1,
-       "read_aloud": "Say: \"Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-5.png",
        "source_lesson": {
@@ -1486,16 +1727,11 @@
         "title": "Multi-step addition and subtraction problems",
         "url": "/lessons/g4-multi-step-addition-and-subtraction-problems/",
         "week": "W05",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "bars"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "75": "95",
-        "250": "270",
-        "325": "365",
-        "575": "635"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     },
@@ -1512,17 +1748,22 @@
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Find 6,425 + 2,336. Use the column method.",
+       "prompt": "Find 3,625 + 2,306. Use the column method.",
+       "form_prompt": "Find 3,625 + 2,306. Use the column method.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,761",
-       "answer_full": "8,761",
+       "answer": "5,931",
        "accept": [
-        "8,761",
-        "8761"
+        "5,931",
+        "5931"
        ],
+       "paper_answer": "5,931",
+       "answer_full": "5,931",
        "points": 1,
-       "read_aloud": "Say: \"Find 6,425 + 2,336. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 3,625 + 2,306. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 3,625 + 2,306. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-1.png",
        "source_lesson": {
@@ -1535,9 +1776,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2316": "2336",
-        "3425": "6425",
-        "5741": "8761"
+        "2316": "2306",
+        "3425": "3625",
+        "5741": "5931"
        }
       },
       {
@@ -1547,16 +1788,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Add. Use the columns.",
+       "form_prompt": "Add. Use the columns.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "37,513",
-       "answer_full": "37,513",
+       "answer": "68,647",
        "accept": [
-        "37,513",
-        "37513"
+        "68,647",
+        "68647"
        ],
+       "paper_answer": "68,647",
+       "answer_full": "68,647",
        "points": 1,
+       "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-2.png",
        "source_lesson": {
@@ -1564,15 +1810,11 @@
         "title": "Add whole numbers with more than four digits",
         "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
         "week": "W04",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "colpic"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4352": "4052",
-        "32461": "33461",
-        "36813": "37513"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-essential-post-3",
@@ -1581,16 +1823,21 @@
         "4.NBT.B.4"
        ],
        "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "41,148",
-       "answer_full": "41,148",
+       "answer": "35,211",
        "accept": [
-        "41,148",
-        "41148"
+        "35,211",
+        "35211"
        ],
+       "paper_answer": "35,211",
+       "answer_full": "35,211",
        "points": 1,
+       "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-3.png",
        "source_lesson": {
@@ -1598,15 +1845,11 @@
         "title": "Subtract whole numbers with more than four digits",
         "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
         "week": "W04",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "S"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "18265": "21265",
-        "52413": "62413",
-        "34148": "41148"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G4_NBT_2-essential-post-4",
@@ -1615,17 +1858,22 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
-       "prompt": "Estimate 6,769 + 2,890. Round to the nearest 1,000. The actual answer is 9,649. Is it reasonable?",
+       "prompt": "Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?",
+       "form_prompt": "Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7,000 + 3,000 = 10,000",
-       "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,649 is close to 10,000.",
        "accept": [
         "7,000 + 3,000 = 10,000",
         "7000 + 3000 = 10000"
        ],
+       "paper_answer": "7,000 + 3,000 = 10,000",
+       "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,549 is close to 10,000.",
        "points": 1,
-       "read_aloud": "Say: \"Estimate 6,769 + 2,890. Round to the nearest 1,000. The actual answer is 9,649. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1638,9 +1886,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2870": "2890",
-        "6789": "6769",
-        "9659": "9649"
+        "2870": "2860",
+        "6789": "6689",
+        "9659": "9549"
        }
       },
       {
@@ -1650,17 +1898,22 @@
         "4.NBT.B.4",
         "4.OA.A.3"
        ],
-       "prompt": "Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.",
+       "prompt": "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.",
+       "form_prompt": "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. Pages read = (a) ___ Pages left = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Ben 195",
-       "answer_full": "Ben 195. Altogether 345.",
+       "answer": "82; 41",
        "accept": [
-        "Ben 195",
-        "ben 195"
+        "82; 41",
+        "82, 41"
        ],
+       "paper_answer": "82 pages read",
+       "answer_full": "82 pages read. 41 pages left.",
        "points": 1,
-       "read_aloud": "Say: \"Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.\" Point to the picture. Read the answer line: \"Pages read = blank Pages left = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.\" Point to the picture. Read the answer line: \"Pages read = blank Pages left = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-5.png",
        "source_lesson": {
@@ -1668,16 +1921,11 @@
         "title": "Multi-step addition and subtraction problems",
         "url": "/lessons/g4-multi-step-addition-and-subtraction-problems/",
         "week": "W05",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "bars"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "75": "45",
-        "250": "150",
-        "325": "195",
-        "575": "345"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }

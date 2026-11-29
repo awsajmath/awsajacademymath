@@ -110,37 +110,37 @@
       "level": "WARN",
       "where": "G4.MD.2 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_tables as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Read_and_interpret_tables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Read_and_interpret_tables as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_tables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Standard post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Read_and_interpret_timetables as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_timetables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_timetables as the lesson has it"
+      "msg": "no number to change: You Do 3 of G4_Read_and_interpret_timetables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Two_way_tables as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Two_way_tables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Standard post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Two_way_tables as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Two_way_tables as the lesson has it"
      }
     ]
    },
@@ -159,15 +159,20 @@
         "4.OA.A.3"
        ],
        "prompt": "Find how many more children chose blue than red.",
+       "form_prompt": "Find how many more children chose blue than red. ___ more children",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "14",
-       "answer_full": "14 (17 − 3)",
        "accept": [
         "14"
        ],
+       "paper_answer": "14",
+       "answer_full": "14 (17 − 3)",
        "points": 1,
+       "help": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-1.png",
        "source_lesson": {
@@ -188,6 +193,8 @@
         "4.OA.A.3"
        ],
        "prompt": "Circle the winner of the 50 m run.",
+       "form_prompt": "Circle the winner of the 50 m run.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
         "Amir",
@@ -196,13 +203,16 @@
         "Omar"
        ],
        "answer": "Rami",
-       "answer_full": "Rami (8 seconds: the smallest time)",
        "accept": [
         "Rami",
         "rami"
        ],
+       "paper_answer": "Rami",
+       "answer_full": "Rami (8 seconds: the smallest time)",
        "points": 1,
+       "help": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-2.png",
        "source_lesson": {
@@ -223,16 +233,21 @@
         "4.MD.A.2"
        ],
        "prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.",
-       "kind": "measure",
+       "form_prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2 hours 16 minutes",
-       "answer_full": "2 hours 16 minutes",
+       "answer": "2; 16",
        "accept": [
-        "2 hours 16 minutes",
-        "2"
+        "2; 16",
+        "2, 16"
        ],
+       "paper_answer": "2 hours 16 minutes",
+       "answer_full": "2 hours 16 minutes",
        "points": 1,
+       "help": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-3.png",
        "source_lesson": {
@@ -253,15 +268,20 @@
         "4.MD.A.2"
        ],
        "prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
+       "form_prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
+       "form": "as on paper",
        "kind": "time",
        "choices": [],
        "answer": "07:35",
-       "answer_full": "07:35",
        "accept": [
         "07:35"
        ],
+       "paper_answer": "07:35",
+       "answer_full": "07:35",
        "points": 1,
+       "help": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-4.png",
        "source_lesson": {
@@ -282,15 +302,20 @@
         "4.OA.A.3"
        ],
        "prompt": "How many boys go by bus?",
+       "form_prompt": "How many boys go by bus? ___ boys",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "18",
-       "answer_full": "18",
        "accept": [
         "18"
        ],
+       "paper_answer": "18",
+       "answer_full": "18",
        "points": 1,
+       "help": "Say: \"How many boys go by bus?\" Point to the picture. Read the answer line: \"blank boys\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many boys go by bus?\" Point to the picture. Read the answer line: \"blank boys\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-5.png",
        "source_lesson": {
@@ -311,16 +336,21 @@
         "4.OA.A.3"
        ],
        "prompt": "Find a and b.",
+       "form_prompt": "Find a and b. a = (a) ___ b = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "13; 20",
-       "answer_full": "13; 20",
        "accept": [
         "13; 20",
         "13, 20"
        ],
+       "paper_answer": "13; 20",
+       "answer_full": "13; 20",
        "points": 1,
+       "help": "Say: \"Find a and b.\" Point to the picture. Read the answer line: \"a = blank b = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find a and b.\" Point to the picture. Read the answer line: \"a = blank b = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-6.png",
        "source_lesson": {
@@ -340,16 +370,21 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 90 − 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "90°",
-       "answer_full": "90°",
+       "answer": "80",
        "accept": [
-        "90°"
+        "80"
        ],
+       "paper_answer": "80°",
+       "answer_full": "80°",
        "points": 1,
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"45 + 45 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-7.png",
        "source_lesson": {
@@ -357,13 +392,13 @@
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W28",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "A"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "25": "45",
-        "70": "90"
+        "40": "10",
+        "50": "80"
        }
       },
       {
@@ -372,16 +407,21 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 170 − 90 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "50°",
-       "answer_full": "50°",
+       "answer": "80",
        "accept": [
-        "50°"
+        "80"
        ],
+       "paper_answer": "80°",
+       "answer_full": "80°",
        "points": 1,
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"10 + 40 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-8.png",
        "source_lesson": {
@@ -389,14 +429,13 @@
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W28",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "A"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "20": "10",
-        "60": "40",
-        "80": "50"
+        "60": "80",
+        "150": "170"
        }
       }
      ]
@@ -405,7 +444,7 @@
      "name": "Post-test",
      "paper": "g4-statistics/standard-post.pdf",
      "key": "g4-statistics/standard-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 8,
      "items": [
       {
@@ -414,22 +453,21 @@
        "ccss": [
         "4.OA.A.3"
        ],
-       "prompt": "Circle the winner of the 50 m run.",
-       "kind": "choice",
-       "choices": [
-        "Amir",
-        "Dana",
-        "Rami",
-        "Omar"
-       ],
-       "answer": "Rami",
-       "answer_full": "Rami (8 seconds: the smallest time)",
+       "prompt": "Find the books on Tuesday.",
+       "form_prompt": "Find the books on Tuesday. ___ books",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "17",
        "accept": [
-        "Rami",
-        "rami"
+        "17"
        ],
+       "paper_answer": "17",
+       "answer_full": "17",
        "points": 1,
-       "read_aloud": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the books on Tuesday.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the books on Tuesday.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-1.png",
        "source_lesson": {
@@ -437,8 +475,8 @@
         "title": "Read and interpret tables",
         "url": "/lessons/g4-read-and-interpret-tables/",
         "week": "W27",
-        "problem": "Exit ticket 2",
-        "helper": "run_table"
+        "problem": "You Do 1",
+        "helper": "books"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -449,16 +487,29 @@
        "ccss": [
         "4.OA.A.3"
        ],
-       "prompt": "Find how many more children chose blue than red.",
-       "kind": "number",
-       "choices": [],
-       "answer": "14",
-       "answer_full": "14 (17 − 3)",
-       "accept": [
-        "14"
+       "prompt": "Circle the day with the most books.",
+       "form_prompt": "Circle the day with the most books.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) Sunday",
+        "b) Monday",
+        "c) Wednesday",
+        "d) Thursday"
        ],
+       "answer": "d) Thursday",
+       "accept": [
+        "d) Thursday",
+        "d",
+        "Thursday",
+        "d) thursday"
+       ],
+       "paper_answer": "d) Thursday",
+       "answer_full": "d) Thursday",
        "points": 1,
-       "read_aloud": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the day with the most books.\" Point to the picture. Read the choices: \"a) Sunday\", \"b) Monday\", \"c) Wednesday\", \"d) Thursday\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the day with the most books.\" Point to the picture. Read the choices: \"a) Sunday\", \"b) Monday\", \"c) Wednesday\", \"d) Thursday\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-2.png",
        "source_lesson": {
@@ -466,8 +517,8 @@
         "title": "Read and interpret tables",
         "url": "/lessons/g4-read-and-interpret-tables/",
         "week": "W27",
-        "problem": "Exit ticket 1",
-        "helper": "colors"
+        "problem": "You Do 2",
+        "helper": "books"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -478,36 +529,9 @@
        "ccss": [
         "4.MD.A.2"
        ],
-       "prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
-       "kind": "time",
-       "choices": [],
-       "answer": "07:35",
-       "answer_full": "07:35",
-       "accept": [
-        "07:35"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-3.png",
-       "source_lesson": {
-        "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
-        "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W28",
-        "problem": "You Do 1",
-        "helper": "sbus"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_MD_2-standard-post-4",
-       "n": 4,
-       "ccss": [
-        "4.MD.A.2"
-       ],
        "prompt": "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.",
+       "form_prompt": "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
         "a) 06:52",
@@ -516,16 +540,19 @@
         "d) 07:25"
        ],
        "answer": "b) 07:05",
-       "answer_full": "b) 07:05",
        "accept": [
         "b) 07:05",
         "b",
         "07:05"
        ],
+       "paper_answer": "b) 07:05",
+       "answer_full": "b) 07:05",
        "points": 1,
+       "help": "Say: \"The 06:40 bus leaves Palm Street. Circle the time it is at the Market.\" Point to the picture. Read the choices: \"a) 06:52\", \"b) 07:05\", \"c) 07:15\", \"d) 07:25\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The 06:40 bus leaves Palm Street. Circle the time it is at the Market.\" Point to the picture. Read the choices: \"a) 06:52\", \"b) 07:05\", \"c) 07:15\", \"d) 07:25\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-4.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -538,22 +565,60 @@
        "numbers_changed": {}
       },
       {
+       "id": "G4_MD_2-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "Find how long the 07:20 bus takes from Palm Street to School.",
+       "form_prompt": "Find how long the 07:20 bus takes from Palm Street to School. ___ minutes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "35",
+       "accept": [
+        "35"
+       ],
+       "paper_answer": "35",
+       "answer_full": "35 (07:20 to 07:55)",
+       "points": 1,
+       "help": "Say: \"Find how long the 07:20 bus takes from Palm Street to School.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how long the 07:20 bus takes from Palm Street to School.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-4.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_timetables",
+        "title": "Read and interpret timetables",
+        "url": "/lessons/g4-read-and-interpret-timetables/",
+        "week": "W28",
+        "problem": "You Do 3",
+        "helper": "sbus"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_MD_2-standard-post-5",
        "n": 5,
        "ccss": [
         "4.OA.A.3"
        ],
-       "prompt": "Find a and b.",
-       "kind": "text",
+       "prompt": "How many children in Grade 4 like bananas?",
+       "form_prompt": "How many children in Grade 4 like bananas?",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "13; 20",
-       "answer_full": "13; 20",
+       "answer": "29",
        "accept": [
-        "13; 20",
-        "13, 20"
+        "29"
        ],
+       "paper_answer": "29",
+       "answer_full": "29",
        "points": 1,
-       "read_aloud": "Say: \"Find a and b.\" Point to the picture. Read the answer line: \"a = blank b = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many children in Grade 4 like bananas?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many children in Grade 4 like bananas?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-5.png",
        "source_lesson": {
@@ -561,7 +626,7 @@
         "title": "Two-way tables",
         "url": "/lessons/g4-two-way-tables/",
         "week": "W28",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 1",
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
@@ -573,16 +638,21 @@
        "ccss": [
         "4.OA.A.3"
        ],
-       "prompt": "How many boys go by bus?",
+       "prompt": "How many children like apples altogether?",
+       "form_prompt": "How many children like apples altogether?",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "18",
-       "answer_full": "18",
+       "answer": "38",
        "accept": [
-        "18"
+        "38"
        ],
+       "paper_answer": "38",
+       "answer_full": "38",
        "points": 1,
-       "read_aloud": "Say: \"How many boys go by bus?\" Point to the picture. Read the answer line: \"blank boys\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many children like apples altogether?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many children like apples altogether?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-6.png",
        "source_lesson": {
@@ -590,7 +660,7 @@
         "title": "Two-way tables",
         "url": "/lessons/g4-two-way-tables/",
         "week": "W28",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
@@ -602,16 +672,21 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 90 − 20 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "80°",
-       "answer_full": "80°",
+       "answer": "70",
        "accept": [
-        "80°"
+        "70"
        ],
+       "paper_answer": "70°",
+       "answer_full": "70°",
        "points": 1,
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"45 + 35 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-7.png",
        "source_lesson": {
@@ -619,13 +694,13 @@
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W28",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "A"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "25": "35",
-        "70": "80"
+        "40": "20",
+        "50": "70"
        }
       },
       {
@@ -634,16 +709,21 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 160 − 90 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "60°",
-       "answer_full": "60°",
+       "answer": "70",
        "accept": [
-        "60°"
+        "70"
        ],
+       "paper_answer": "70°",
+       "answer_full": "70°",
        "points": 1,
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"10 + 50 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-8.png",
        "source_lesson": {
@@ -651,14 +731,13 @@
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W28",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "A"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "20": "10",
-        "60": "50",
-        "80": "60"
+        "60": "70",
+        "150": "160"
        }
       }
      ]
@@ -709,13 +788,13 @@
       "level": "WARN",
       "where": "G4.MD.2 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Read_and_interpret_timetables as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_timetables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_timetables as the lesson has it"
+      "msg": "no number to change: You Do 3 of G4_Read_and_interpret_timetables as the lesson has it"
      }
     ]
    },
@@ -734,16 +813,21 @@
         "4.MD.A.2"
        ],
        "prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.",
-       "kind": "measure",
+       "form_prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2 hours 16 minutes",
-       "answer_full": "2 hours 16 minutes",
+       "answer": "2; 16",
        "accept": [
-        "2 hours 16 minutes",
-        "2"
+        "2; 16",
+        "2, 16"
        ],
+       "paper_answer": "2 hours 16 minutes",
+       "answer_full": "2 hours 16 minutes",
        "points": 1,
+       "help": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-1.png",
        "source_lesson": {
@@ -764,15 +848,20 @@
         "4.MD.A.2"
        ],
        "prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
+       "form_prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
+       "form": "as on paper",
        "kind": "time",
        "choices": [],
        "answer": "07:35",
-       "answer_full": "07:35",
        "accept": [
         "07:35"
        ],
+       "paper_answer": "07:35",
+       "answer_full": "07:35",
        "points": 1,
+       "help": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-2.png",
        "source_lesson": {
@@ -792,16 +881,21 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 90 − 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "90°",
-       "answer_full": "90°",
+       "answer": "80",
        "accept": [
-        "90°"
+        "80"
        ],
+       "paper_answer": "80°",
+       "answer_full": "80°",
        "points": 1,
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"45 + 45 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-3.png",
        "source_lesson": {
@@ -809,13 +903,13 @@
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W28",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "A"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "25": "45",
-        "70": "90"
+        "40": "10",
+        "50": "80"
        }
       },
       {
@@ -824,16 +918,21 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 170 − 90 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "50°",
-       "answer_full": "50°",
+       "answer": "80",
        "accept": [
-        "50°"
+        "80"
        ],
+       "paper_answer": "80°",
+       "answer_full": "80°",
        "points": 1,
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"10 + 40 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-4.png",
        "source_lesson": {
@@ -841,14 +940,13 @@
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W28",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "A"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "20": "10",
-        "60": "40",
-        "80": "50"
+        "60": "80",
+        "150": "170"
        }
       }
      ]
@@ -866,36 +964,9 @@
        "ccss": [
         "4.MD.A.2"
        ],
-       "prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
-       "kind": "time",
-       "choices": [],
-       "answer": "07:35",
-       "answer_full": "07:35",
-       "accept": [
-        "07:35"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-1.png",
-       "source_lesson": {
-        "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
-        "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "sbus"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_MD_2-priority-post-2",
-       "n": 2,
-       "ccss": [
-        "4.MD.A.2"
-       ],
        "prompt": "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.",
+       "form_prompt": "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
         "a) 06:52",
@@ -904,16 +975,19 @@
         "d) 07:25"
        ],
        "answer": "b) 07:05",
-       "answer_full": "b) 07:05",
        "accept": [
         "b) 07:05",
         "b",
         "07:05"
        ],
+       "paper_answer": "b) 07:05",
+       "answer_full": "b) 07:05",
        "points": 1,
+       "help": "Say: \"The 06:40 bus leaves Palm Street. Circle the time it is at the Market.\" Point to the picture. Read the choices: \"a) 06:52\", \"b) 07:05\", \"c) 07:15\", \"d) 07:25\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The 06:40 bus leaves Palm Street. Circle the time it is at the Market.\" Point to the picture. Read the choices: \"a) 06:52\", \"b) 07:05\", \"c) 07:15\", \"d) 07:25\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-2.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -926,21 +1000,60 @@
        "numbers_changed": {}
       },
       {
+       "id": "G4_MD_2-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "Find how long the 07:20 bus takes from Palm Street to School.",
+       "form_prompt": "Find how long the 07:20 bus takes from Palm Street to School. ___ minutes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "35",
+       "accept": [
+        "35"
+       ],
+       "paper_answer": "35",
+       "answer_full": "35 (07:20 to 07:55)",
+       "points": 1,
+       "help": "Say: \"Find how long the 07:20 bus takes from Palm Street to School.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how long the 07:20 bus takes from Palm Street to School.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-2.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_timetables",
+        "title": "Read and interpret timetables",
+        "url": "/lessons/g4-read-and-interpret-timetables/",
+        "week": "W27",
+        "problem": "You Do 3",
+        "helper": "sbus"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_MD_2-priority-post-3",
        "n": 3,
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 90 − 20 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "80°",
-       "answer_full": "80°",
+       "answer": "70",
        "accept": [
-        "80°"
+        "70"
        ],
+       "paper_answer": "70°",
+       "answer_full": "70°",
        "points": 1,
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"45 + 35 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-3.png",
        "source_lesson": {
@@ -948,13 +1061,13 @@
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W28",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "A"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "25": "35",
-        "70": "80"
+        "40": "20",
+        "50": "70"
        }
       },
       {
@@ -963,16 +1076,21 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 160 − 90 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "60°",
-       "answer_full": "60°",
+       "answer": "70",
        "accept": [
-        "60°"
+        "70"
        ],
+       "paper_answer": "70°",
+       "answer_full": "70°",
        "points": 1,
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"10 + 50 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-4.png",
        "source_lesson": {
@@ -980,14 +1098,13 @@
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W28",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "A"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "20": "10",
-        "60": "50",
-        "80": "60"
+        "60": "70",
+        "150": "160"
        }
       }
      ]
@@ -1038,13 +1155,13 @@
       "level": "WARN",
       "where": "G4.MD.2 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Read_and_interpret_timetables as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_timetables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_timetables as the lesson has it"
+      "msg": "no number to change: You Do 3 of G4_Read_and_interpret_timetables as the lesson has it"
      }
     ]
    },
@@ -1063,16 +1180,21 @@
         "4.MD.A.2"
        ],
        "prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.",
-       "kind": "measure",
+       "form_prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "2 hours 16 minutes",
-       "answer_full": "2 hours 16 minutes",
+       "answer": "2; 16",
        "accept": [
-        "2 hours 16 minutes",
-        "2"
+        "2; 16",
+        "2, 16"
        ],
+       "paper_answer": "2 hours 16 minutes",
+       "answer_full": "2 hours 16 minutes",
        "points": 1,
+       "help": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-1.png",
        "source_lesson": {
@@ -1093,15 +1215,20 @@
         "4.MD.A.2"
        ],
        "prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
+       "form_prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
+       "form": "as on paper",
        "kind": "time",
        "choices": [],
        "answer": "07:35",
-       "answer_full": "07:35",
        "accept": [
         "07:35"
        ],
+       "paper_answer": "07:35",
+       "answer_full": "07:35",
        "points": 1,
+       "help": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-2.png",
        "source_lesson": {
@@ -1121,16 +1248,21 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 90 − 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "90°",
-       "answer_full": "90°",
+       "answer": "80",
        "accept": [
-        "90°"
+        "80"
        ],
+       "paper_answer": "80°",
+       "answer_full": "80°",
        "points": 1,
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"45 + 45 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-3.png",
        "source_lesson": {
@@ -1138,13 +1270,13 @@
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W28",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "A"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "25": "45",
-        "70": "90"
+        "40": "10",
+        "50": "80"
        }
       },
       {
@@ -1153,16 +1285,21 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 170 − 90 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "50°",
-       "answer_full": "50°",
+       "answer": "80",
        "accept": [
-        "50°"
+        "80"
        ],
+       "paper_answer": "80°",
+       "answer_full": "80°",
        "points": 1,
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"10 + 40 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-4.png",
        "source_lesson": {
@@ -1170,14 +1307,13 @@
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W28",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "A"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "20": "10",
-        "60": "40",
-        "80": "50"
+        "60": "80",
+        "150": "170"
        }
       }
      ]
@@ -1195,36 +1331,9 @@
        "ccss": [
         "4.MD.A.2"
        ],
-       "prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
-       "kind": "time",
-       "choices": [],
-       "answer": "07:35",
-       "answer_full": "07:35",
-       "accept": [
-        "07:35"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-1.png",
-       "source_lesson": {
-        "id": "G4_Read_and_interpret_timetables",
-        "title": "Read and interpret timetables",
-        "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "sbus"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_MD_2-essential-post-2",
-       "n": 2,
-       "ccss": [
-        "4.MD.A.2"
-       ],
        "prompt": "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.",
+       "form_prompt": "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
         "a) 06:52",
@@ -1233,16 +1342,19 @@
         "d) 07:25"
        ],
        "answer": "b) 07:05",
-       "answer_full": "b) 07:05",
        "accept": [
         "b) 07:05",
         "b",
         "07:05"
        ],
+       "paper_answer": "b) 07:05",
+       "answer_full": "b) 07:05",
        "points": 1,
+       "help": "Say: \"The 06:40 bus leaves Palm Street. Circle the time it is at the Market.\" Point to the picture. Read the choices: \"a) 06:52\", \"b) 07:05\", \"c) 07:15\", \"d) 07:25\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The 06:40 bus leaves Palm Street. Circle the time it is at the Market.\" Point to the picture. Read the choices: \"a) 06:52\", \"b) 07:05\", \"c) 07:15\", \"d) 07:25\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-2.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -1255,21 +1367,60 @@
        "numbers_changed": {}
       },
       {
+       "id": "G4_MD_2-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "Find how long the 07:20 bus takes from Palm Street to School.",
+       "form_prompt": "Find how long the 07:20 bus takes from Palm Street to School. ___ minutes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "35",
+       "accept": [
+        "35"
+       ],
+       "paper_answer": "35",
+       "answer_full": "35 (07:20 to 07:55)",
+       "points": 1,
+       "help": "Say: \"Find how long the 07:20 bus takes from Palm Street to School.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how long the 07:20 bus takes from Palm Street to School.\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-2.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_timetables",
+        "title": "Read and interpret timetables",
+        "url": "/lessons/g4-read-and-interpret-timetables/",
+        "week": "W27",
+        "problem": "You Do 3",
+        "helper": "sbus"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_MD_2-essential-post-3",
        "n": 3,
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 90 − 20 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "80°",
-       "answer_full": "80°",
+       "answer": "70",
        "accept": [
-        "80°"
+        "70"
        ],
+       "paper_answer": "70°",
+       "answer_full": "70°",
        "points": 1,
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"45 + 35 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"90 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-3.png",
        "source_lesson": {
@@ -1277,13 +1428,13 @@
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W28",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "A"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "25": "35",
-        "70": "80"
+        "40": "20",
+        "50": "70"
        }
       },
       {
@@ -1292,16 +1443,21 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "kind": "text",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 160 − 90 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "60°",
-       "answer_full": "60°",
+       "answer": "70",
        "accept": [
-        "60°"
+        "70"
        ],
+       "paper_answer": "70°",
+       "answer_full": "70°",
        "points": 1,
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"10 + 50 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-4.png",
        "source_lesson": {
@@ -1309,14 +1465,13 @@
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W28",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "A"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "20": "10",
-        "60": "50",
-        "80": "60"
+        "60": "70",
+        "150": "160"
        }
       }
      ]

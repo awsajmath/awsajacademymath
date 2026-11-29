@@ -5213,7 +5213,7 @@
         "paper": "g4-addition-and-subtraction/priority-post.pdf",
         "key": "g4-addition-and-subtraction/priority-post-key.pdf",
         "items": 7,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -5569,7 +5569,7 @@
         "paper": "g4-fractions-b/standard-pre.pdf",
         "key": "g4-fractions-b/standard-pre-key.pdf",
         "items": 7,
-        "pages": 3
+        "pages": 4
        },
        "post": {
         "paper": "g4-fractions-b/standard-post.pdf",
@@ -5653,7 +5653,7 @@
         "paper": "g4-decimals-tenths-and-hundredths/standard-post.pdf",
         "key": "g4-decimals-tenths-and-hundredths/standard-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -5676,7 +5676,7 @@
         "paper": "g4-decimals-tenths-and-hundredths/priority-post.pdf",
         "key": "g4-decimals-tenths-and-hundredths/priority-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -5699,7 +5699,7 @@
         "paper": "g4-decimals-tenths-and-hundredths/essential-post.pdf",
         "key": "g4-decimals-tenths-and-hundredths/essential-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      }
@@ -5813,7 +5813,7 @@
         "paper": "g4-position-and-direction/standard-post.pdf",
         "key": "g4-position-and-direction/standard-post-key.pdf",
         "items": 3,
-        "pages": 2
+        "pages": 1
        }
       }
      },
@@ -5833,7 +5833,7 @@
         "paper": "g4-position-and-direction/priority-post.pdf",
         "key": "g4-position-and-direction/priority-post-key.pdf",
         "items": 3,
-        "pages": 2
+        "pages": 1
        }
       }
      },
@@ -5853,7 +5853,7 @@
         "paper": "g4-position-and-direction/essential-post.pdf",
         "key": "g4-position-and-direction/essential-post-key.pdf",
         "items": 3,
-        "pages": 2
+        "pages": 1
        }
       }
      }
@@ -5963,7 +5963,7 @@
         "paper": "g4-statistics/standard-post.pdf",
         "key": "g4-statistics/standard-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      },
