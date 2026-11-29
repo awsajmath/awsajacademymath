@@ -58,7 +58,7 @@
 </div></div>
 <div id="toast"></div>
 <div id="bar">
-  <button id="fs" title="Full screen (F)">${LU('maximize')}</button>
+  <button id="fs" title="Full screen (F)">${LUW('maximize', 'Full screen')}</button>
   <span class="sep"></span>
   <button id="prev" title="Previous (←)">${LU('chevron-left')}</button><span id="count"></span><button id="next" title="Next (→)">${LU('chevron-right')}</button>
   <span class="pick" title="Pick a problem, even with the pen on (arrow keys)"><button id="pkUp" title="Previous problem (↑)">${LU('chevron-up')}</button><button id="pkDn" title="Next problem (↓)">${LU('chevron-down')}</button><button id="pkBig" title="Show the picked You Do problem big (Enter)">${LU('maximize-2')}</button></span>
@@ -80,7 +80,7 @@
   <span id="lessonTools" hidden></span>
   <button id="moreBtn" class="toolsbtn" title="Math tools for this lesson and the tool library">${LUW('toolbox', 'Tools')}${LU('chevron-down', 'lu-s')}</button>
   <span class="sep"></span>
-  <span class="grp" id="slideBtns"><button id="ansBtn">${LUW('eye', 'Answer')}</button><button id="notesBtn" title="Teacher notes (N)">${LU('notepad-text')}</button></span>
+  <span class="grp" id="slideBtns"><button id="prtBtn" title="Print: the student sheet, the guide, the checklist">${LUW('printer', 'Print')}</button><button id="ansBtn">${LUW('eye', 'Answer')}</button><button id="notesBtn" title="Teacher notes (N)">${LU('notepad-text')}</button></span>
   <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">${LUW('printer', 'Print')}</button><a id="pdfLink" target="_blank" rel="noopener" title="Open the PDF: the blank student sheet, in a new tab"><button>${LUW('file-down', 'Open the PDF')}</button></a></span>
   <button id="xpBtn" hidden title="Extra Practice: the problems that did not fit on the sheet (X)">${LU('plus')}<span class="xl"> Extra</span></button>
   <button id="guideBtn" title="Guide D teaching notes (G)">${LUW('notebook-text', 'Guide')}</button>
@@ -485,7 +485,24 @@
   };
   const notesEl = $('notes');
   $('notesBtn').onclick = () => notesEl.style.display = notesEl.style.display === 'block' ? 'none' : 'block';
-  $('fs').onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+  // full screen; inside an embed (Google Sites) the browser can refuse it, so the lesson then opens in its own tab
+  const ownTab = () => { const w = window.open(location.href, '_blank', 'noopener'); if (!w) toast('Open the lesson in its own tab, then press F.'); };
+  window.AwsajFullscreen = () => {
+    if (document.fullscreenElement) return document.exitFullscreen();
+    const el = document.documentElement;
+    if (!document.fullscreenEnabled || !el.requestFullscreen) return ownTab();
+    el.requestFullscreen().catch(ownTab);
+  };
+  $('fs').onclick = () => window.AwsajFullscreen();
+  $('prtBtn').onclick = () => { const N = window.AwsajNav; if (N && N.openPrint) N.openPrint(); else window.print(); };
+  // the classic bar is full at 1366 px: the words "Full screen" and "Print" show when they fit, else the buttons are icon only
+  const fitBar = () => {
+    const bar = $('bar'); if (!bar) return;
+    const ws = ['fs', 'prtBtn'].map(id => $(id) && $(id).querySelector('.luw')).filter(Boolean);
+    ws.forEach(w => w.style.display = '');
+    for (const w of ws) if (bar.scrollWidth > bar.clientWidth + 1) w.style.display = 'none';
+  };
+  addEventListener('resize', fitBar); setTimeout(fitBar, 0); setTimeout(fitBar, 1500);
 
   /* ---------- draggable pieces (per slide) ---------- */
   // in the student sheet view a piece opens in a tool window over the sheet (each click adds one more), so the sheet stays

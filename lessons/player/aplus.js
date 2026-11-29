@@ -113,6 +113,8 @@
     hdr.innerHTML = `<button class="ap-btn" id="apBack" title="Back to where you were on the website">${ic('prev')}<span class="bl">Back</span></button><div class="ttl"><b>${esc(L.title || document.title)}</b><span>${esc([L.gradeName || L.grade, L.ccss].filter(Boolean).join(' · '))}</span></div>
       <button class="ap-btn" id="apHdrAns" title="Show the answer on this slide (A)" hidden>${ic('eye')}<span class="bl">Answer</span></button>
       <button class="ap-btn" id="apHdrXp" title="Extra Practice (X)" hidden>${ic('plus')}<span class="bl">Extra</span></button>
+      <button class="ap-btn" id="apHdrPrint" title="Print: the student sheet, the guide, the checklist (Shift P)">${ic('print')}<span class="bl">Print</span></button>
+      <button class="ap-btn" id="apHdrFs" title="Full screen (F)">${ic('fs')}<span class="bl">Full screen</span></button>
       <button class="ap-btn" id="apLesson" aria-haspopup="menu" aria-expanded="false" title="Lesson menu: this slide, the side deck, tools, print, full screen">${ic('menu')}<span class="bl">Lesson</span>${ic('down')}</button>
       <button class="ap-btn" id="apSetB" title="Settings: screen, pen, tools, layout">${ic('gear')}<span class="bl">Settings</span></button>`;
     body.appendChild(hdr);
@@ -1165,6 +1167,10 @@
     }
     A.lessonMenu = lessonMenu;
     $('#apLesson').onclick = e => { e.stopPropagation(); lessonMenu(!lmenu.classList.contains('on')); };
+    // Print and Full screen in the header itself (Tim, 29 Nov: "it should be on all lesson viewer menus"), not only in the Lesson menu
+    $('#apHdrPrint').onclick = () => { const N2 = window.AwsajNav || {}; if (N2.openPrint) N2.openPrint(); else window.print(); };
+    $('#apHdrFs').onclick = () => (window.AwsajFullscreen ? window.AwsajFullscreen() : $('#fs').click());
+    document.addEventListener('fullscreenchange', () => { const b = $('#apHdrFs .bl'); if (b) b.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen'; });
     lmenu.addEventListener('click', e => {
       const b = e.target.closest('[data-cmd]'); if (!b || b.disabled) return;
       const [c, ...rest] = b.dataset.cmd.split(':'), v = rest.join(':'); lessonMenu(false);
