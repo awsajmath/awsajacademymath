@@ -29,6 +29,7 @@
   <b>PD mode</b>
   <div class="seg" role="group" aria-label="Show">
     <button type="button" id="bSite" aria-pressed="false" title="Show the site (Alt+S switches)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Site</button>
+    <button type="button" id="bTest" aria-pressed="false" title="A sample test as students take it online (Google Form)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m9 15 2 2 4-4"/></svg>Sample Form</button>
     <button type="button" id="bDeck" aria-pressed="true" title="Show the PD slides (Alt+S switches)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg>Slides</button>
   </div>
   <small>Each keeps its place · Alt+S switches</small>
@@ -37,6 +38,7 @@
 <div id="frames">
   <iframe id="fSite" title="Awsaj Math site" allow="fullscreen; clipboard-write" hidden></iframe>
   <iframe id="fDeck" title="PD presentation" allow="fullscreen" allowfullscreen></iframe>
+  <iframe id="fTest" title="Sample test" hidden></iframe>
 </div>
 <script>
 (function () {
@@ -46,18 +48,23 @@
   var start = q.get('u') || 'index.html';
   try { var u = new URL(start, location.href); start = u.origin === location.origin ? u.pathname + u.search + u.hash : 'index.html'; } catch (e) { start = 'index.html'; }
   var fSite = document.getElementById('fSite'), fDeck = document.getElementById('fDeck');
-  var bSite = document.getElementById('bSite'), bDeck = document.getElementById('bDeck');
+  var bSite = document.getElementById('bSite'), bDeck = document.getElementById('bDeck'), bTest = document.getElementById('bTest'), fTest = document.getElementById('fTest');
+  // a sample test as students take it online: the SAMPLE Google Form (Multiplication, Division, Operations strand test, pre).
+  // Its own frame, so the site and the slides keep their place. It opens for anyone signed in to the school's Google account.
+  var TEST = 'https://docs.google.com/forms/d/1W-kb4aY2_W-m82PJtme9i6wHqMEPW2oauokEsJ3cQz8/viewform?embedded=true';
   fSite.src = start; fDeck.src = DECK;
   var view = q.get('show') === 'site' ? 'site' : 'deck';
   function show(v) {
     view = v;
-    fSite.hidden = v !== 'site'; fDeck.hidden = v !== 'deck';
-    bSite.setAttribute('aria-pressed', v === 'site'); bDeck.setAttribute('aria-pressed', v === 'deck');
-    try { (v === 'site' ? fSite : fDeck).focus(); } catch (e) { }
+    if (v === 'test' && !fTest.src) fTest.src = TEST;
+    fSite.hidden = v !== 'site'; fDeck.hidden = v !== 'deck'; fTest.hidden = v !== 'test';
+    bSite.setAttribute('aria-pressed', v === 'site'); bDeck.setAttribute('aria-pressed', v === 'deck'); bTest.setAttribute('aria-pressed', v === 'test');
+    try { (v === 'site' ? fSite : v === 'test' ? fTest : fDeck).focus(); } catch (e) { }
   }
-  window.AwsajPD = { show: show, toggle: function () { show(view === 'site' ? 'deck' : 'site'); } };
+  window.AwsajPD = { show: show, toggle: function () { show(view === 'deck' ? 'site' : 'deck'); } };
   bSite.onclick = function () { show('site'); };
   bDeck.onclick = function () { show('deck'); };
+  bTest.onclick = function () { show('test'); };
   document.getElementById('bExit').onclick = function () {
     var href = 'index.html'; try { href = fSite.contentWindow.location.href; } catch (e) { }
     location.href = href;
