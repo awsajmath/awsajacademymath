@@ -7970,16 +7970,313 @@
       "pages": 3
      }
     }
+   },
+   {
+    "kind": "rung",
+    "strand": "multiplication-division-operations",
+    "strand_name": "Multiplication, Division, Operations",
+    "grade": "PK",
+    "items": "rung-multiplication-division-operations-pk/items.json",
+    "critical_steps": [
+     "pk-explore-sharing",
+     "pk-sharing",
+     "pk-explore-grouping",
+     "pk-grouping",
+     "pk-even-and-odd-sharing",
+     "pk-deepen-understanding",
+     "pk-patterns-and-relationships"
+    ],
+    "lessons": [
+     "PK_Explore_sharing",
+     "PK_Sharing",
+     "PK_Explore_grouping",
+     "PK_Grouping",
+     "PK_Even_and_odd_sharing",
+     "PK_Deepen_understanding",
+     "PK_Patterns_and_relationships"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-multiplication-division-operations-pk/rung-pre.pdf",
+      "key": "rung-multiplication-division-operations-pk/rung-pre-key.pdf",
+      "items": 6,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-multiplication-division-operations-pk/rung-post.pdf",
+      "key": "rung-multiplication-division-operations-pk/rung-post-key.pdf",
+      "items": 6,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "multiplication-division-operations",
+    "strand_name": "Multiplication, Division, Operations",
+    "grade": "K",
+    "items": "rung-multiplication-division-operations-k/items.json",
+    "critical_steps": [
+     "k-count-in-10s"
+    ],
+    "lessons": [
+     "K_Count_in_10s"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-multiplication-division-operations-k/rung-pre.pdf",
+      "key": "rung-multiplication-division-operations-k/rung-pre-key.pdf",
+      "items": 3,
+      "pages": 2
+     },
+     "post": {
+      "paper": "rung-multiplication-division-operations-k/rung-post.pdf",
+      "key": "rung-multiplication-division-operations-k/rung-post-key.pdf",
+      "items": 3,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "multiplication-division-operations",
+    "strand_name": "Multiplication, Division, Operations",
+    "grade": "G2",
+    "items": "rung-multiplication-division-operations-g2/items.json",
+    "critical_steps": [
+     "g2-solve-one-step-word-problems-using-bar-models",
+     "g2-solve-two-step-word-problems-identifying-both-operations",
+     "g2-multiples-of-10",
+     "g2-multiplication-equal-groups",
+     "g2-use-arrays",
+     "g2-multiples-of-2",
+     "g2-the-3-times-table",
+     "g2-multiply-by-4",
+     "g2-odd-and-even-numbers",
+     "g2-the-4-times-table",
+     "g2-reasoning-about-multiplication"
+    ],
+    "lessons": [
+     "G2_One_step_word_problems_bar_models",
+     "G2_Two_step_word_problems",
+     "G2_Multiples_of_10",
+     "G2_Multiplication_equal_groups",
+     "G2_Use_arrays",
+     "G2_Multiples_of_2",
+     "G2_The_3_times_table",
+     "G2_Multiply_by_4",
+     "G2_Odd_and_even_numbers",
+     "G2_The_4_times_table",
+     "G2_Reasoning_about_multiplication"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-multiplication-division-operations-g2/rung-pre.pdf",
+      "key": "rung-multiplication-division-operations-g2/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 4
+     },
+     "post": {
+      "paper": "rung-multiplication-division-operations-g2/rung-post.pdf",
+      "key": "rung-multiplication-division-operations-g2/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "multiplication-division-operations",
+    "strand_name": "Multiplication, Division, Operations",
+    "grade": "G3",
+    "items": "rung-multiplication-division-operations-g3/items.json",
+    "critical_steps": [
+     "g3-multiples-of-3",
+     "g3-multiply-and-divide-by-6",
+     "g3-6-times-table-and-division-facts",
+     "g3-multiply-and-divide-by-9",
+     "g3-9-times-table-and-division-facts",
+     "g3-the-3-6-and-9-times-tables",
+     "g3-multiply-and-divide-by-7",
+     "g3-7-times-table-and-division-facts",
+     "g3-11-times-table-and-division-facts",
+     "g3-12-times-table-and-division-facts",
+     "g3-patterns-on-the-multiplication-table",
+     "g3-properties-of-multiplication-commutative-identity-and-distributive",
+     "g3-two-step-word-problems-with-the-four-operations",
+     "g3-use-factor-pairs",
+     "g3-correspondence-problems",
+     "g3-multiply-by-10"
+    ],
+    "lessons": [
+     "G3_Multiples_of_3",
+     "G3_Multiply_and_divide_by_6",
+     "G3_6_times_table_and_division_facts",
+     "G3_Multiply_and_divide_by_9",
+     "G3_9_times_table_and_division_facts",
+     "G3_The_3_6_and_9_times_tables",
+     "G3_Multiply_and_divide_by_7",
+     "G3_7_times_table_and_division_facts",
+     "G3_11_times_table_and_division_facts",
+     "G3_12_times_table_and_division_facts",
+     "G3_Patterns_on_the_multiplication_table",
+     "G3_Properties_of_multiplication",
+     "G3_Two_step_word_problems_with_the_four_operations",
+     "G3_Use_factor_pairs",
+     "G3_Correspondence_problems",
+     "G3_Multiply_by_10"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-multiplication-division-operations-g3/rung-pre.pdf",
+      "key": "rung-multiplication-division-operations-g3/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-multiplication-division-operations-g3/rung-post.pdf",
+      "key": "rung-multiplication-division-operations-g3/rung-post-key.pdf",
+      "items": 8,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "multiplication-division-operations",
+    "strand_name": "Multiplication, Division, Operations",
+    "grade": "G4",
+    "items": "rung-multiplication-division-operations-g4/items.json",
+    "critical_steps": [
+     "g4-multiply-by-10-100-and-1000",
+     "g4-divide-by-10-100-and-1000",
+     "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+     "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+     "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+     "g4-short-division",
+     "g4-divide-a-4-digit-number-by-a-1-digit-number",
+     "g4-divide-with-remainders",
+     "g4-efficient-division",
+     "g4-factors",
+     "g4-follow-a-given-rule-to-extend-a-number-pattern",
+     "g4-multiples-of-10-100-and-1000",
+     "g4-multiplicative-comparison-times-as-many",
+     "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+     "g4-solve-problems-with-multiplication",
+     "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+     "g4-solve-problems-with-multiplication-and-division"
+    ],
+    "lessons": [
+     "G4_Multiply_by_10_100_and_1000",
+     "G4_Divide_by_10_100_and_1000",
+     "G4_Multiply_up_to_4digit_by_1digit",
+     "G4_Multiply_2digit_by_2digit_area_model",
+     "G4_Multiply_2digit_by_2digit",
+     "G4_Short_division",
+     "G4_Divide_4digit_by_1digit",
+     "G4_Divide_with_remainders",
+     "G4_Efficient_division",
+     "G4_Factors",
+     "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+     "G4_Multiples_of_10_100_and_1000",
+     "G4_Multiplicative_comparison_times_as_many",
+     "G4_Multiplicative_comparison_word_problems",
+     "G4_Solve_problems_with_multiplication",
+     "G4_Divide_and_interpret_the_remainder",
+     "G4_Solve_problems_mult_and_div"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-multiplication-division-operations-g4/rung-pre.pdf",
+      "key": "rung-multiplication-division-operations-g4/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-multiplication-division-operations-g4/rung-post.pdf",
+      "key": "rung-multiplication-division-operations-g4/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "multiplication-division-operations",
+    "strand_name": "Multiplication, Division, Operations",
+    "grade": "G5",
+    "items": "rung-multiplication-division-operations-g5/items.json",
+    "critical_steps": [
+     "g5-add-and-subtract-integers",
+     "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
+     "g5-solve-problems-with-multiplication",
+     "g5-short-division",
+     "g5-division-using-factors",
+     "g5-introduction-to-long-division",
+     "g5-long-division-with-remainders",
+     "g5-solve-problems-with-division",
+     "g5-reason-from-known-facts",
+     "g5-multiply-by-10-100-and-1000",
+     "g5-divide-by-10-100-and-1000",
+     "g5-common-multiples",
+     "g5-mental-calculations-and-estimation",
+     "g5-solve-multi-step-problems",
+     "g5-order-of-operations",
+     "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+     "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+     "g5-1-step-function-machines",
+     "g5-2-step-function-machines",
+     "g5-form-ordered-pairs-from-corresponding-terms",
+     "g5-generate-two-sequences-using-two-different-rules",
+     "g5-consolidation-of-arithmetic",
+     "g5-end-of-year-investigation-projects",
+     "g5-problem-solving-across-strands",
+     "g5-reasoning-tasks"
+    ],
+    "lessons": [
+     "G5_Add_and_subtract_integers",
+     "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+     "G5_Solve_problems_with_multiplication",
+     "G5_Short_division",
+     "G5_Division_using_factors",
+     "G5_Introduction_to_long_division",
+     "G5_Long_division_with_remainders",
+     "G5_Solve_problems_with_division",
+     "G5_Reason_from_known_facts",
+     "G5_Multiply_by_10_100_and_1000",
+     "G5_Divide_by_10_100_and_1000",
+     "G5_Mental_calculations_and_estimation",
+     "G5_Solve_multi_step_problems",
+     "G5_Order_of_operations",
+     "G5_Evaluate_expressions_with_brackets",
+     "G5_Write_and_interpret_numerical_expressions",
+     "G5_1_step_function_machines",
+     "G5_2_step_function_machines",
+     "G5_Form_ordered_pairs",
+     "G5_Generate_two_sequences",
+     "G5_Consolidation_of_arithmetic",
+     "G5_Endofyear_investigation_projects",
+     "G5_Problem_solving_across_strands",
+     "G5_Reasoning_tasks"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-multiplication-division-operations-g5/rung-pre.pdf",
+      "key": "rung-multiplication-division-operations-g5/rung-pre-key.pdf",
+      "items": 9,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-multiplication-division-operations-g5/rung-post.pdf",
+      "key": "rung-multiplication-division-operations-g5/rung-post-key.pdf",
+      "items": 9,
+      "pages": 3
+     }
+    }
    }
   ],
   "no_test": [
-   "Multiplication, Division, Operations PK",
-   "Multiplication, Division, Operations K",
    "Multiplication, Division, Operations G1",
-   "Multiplication, Division, Operations G2",
-   "Multiplication, Division, Operations G3",
-   "Multiplication, Division, Operations G4",
-   "Multiplication, Division, Operations G5",
    "Fractions, Decimals and Percentages G1",
    "Fractions, Decimals and Percentages G2",
    "Fractions, Decimals and Percentages G3",

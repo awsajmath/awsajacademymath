@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (815)
+## Rephrased (846)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -821,8 +821,39 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-counting-place-value-pk | rung-post 2 | Circle how many altogether. | Circle how many altogether. How many do you circle? Type the number. | 3 |
 | rung-counting-place-value-pk | rung-post 6 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
 | rung-counting-place-value-pk | rung-post 8 | Circle the number that comes after 39. | Circle the number that comes after 39. How many do you circle? Type the number. | 40 |
+| rung-multiplication-division-operations-g2 | rung-pre 2 | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them. | 35 |
+| rung-multiplication-division-operations-g2 | rung-pre 4 | Write two multiplications for the array: 3 rows of 10. | Write two multiplications for the array: 3 rows of 10. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them. | 3; 10; 3; 0 and 10; 3; 30 |
+| rung-multiplication-division-operations-g2 | rung-pre 6 | An array has 4 rows of 5. Write two × facts. | An array has 4 rows of 5. Write two × facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them. | 4; 5; 2; 0, 5; 4; 20 |
+| rung-multiplication-division-operations-g2 | rung-pre 7 | Circle the pairs. Is 15 odd or even? | Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them. | 7; 1 |
+| rung-multiplication-division-operations-g2 | rung-post 2 | Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? | Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them. | +, + |
+| rung-multiplication-division-operations-g2 | rung-post 4 | Write two multiplications for the array: 6 rows of 10. | Write two multiplications for the array: 6 rows of 10. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them. | 6; 10; 6; 0 and 10; 6; 60 |
+| rung-multiplication-division-operations-g2 | rung-post 7 | Circle the pairs. Is 7 odd or even? | Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them. | 3; 1 |
+| rung-multiplication-division-operations-g3 | rung-pre 2 | Complete the table. | Complete the table. 10 × 6 = (a) ___ 10 × 9 = (b) ___ Type the answers in order, with a ; between them. | 60; 90 |
+| rung-multiplication-division-operations-g3 | rung-pre 6 | 5 bags of 4 oranges. 6 are eaten. Find how many are left. | 5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them. | 2; 0. 20; 14 |
+| rung-multiplication-division-operations-g3 | rung-pre 7 | A menu has 3 breads and 4 fillings. How many sandwiches? | A menu has 3 breads and 4 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 4; 12 |
+| rung-multiplication-division-operations-g3 | rung-post 2 | Use 9 × 3 = 27. | Use 9 × 3 = 27. 9 × 6 = (a) ___ 9 × 9 = (b) ___ Type the answers in order, with a ; between them. | 54; 81 |
+| rung-multiplication-division-operations-g3 | rung-post 3 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 35; 14; 49 |
+| rung-multiplication-division-operations-g3 | rung-post 4 | Use 10 and 1. | Use 10 and 1. 10 × 9 = (a) ___ 11 × 9 = (b) ___ Type the answers in order, with a ; between them. | 90; 99 |
+| rung-multiplication-division-operations-g3 | rung-post 6 | 16 boys and 12 girls make teams of 4. Find how many teams there are. | 16 boys and 12 girls make teams of 4. Find how many teams there are. 16 + 12 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 2; 8. 28; 7 |
+| rung-multiplication-division-operations-g3 | rung-post 7 | A menu has 6 breads and 7 fillings. How many sandwiches? | A menu has 6 breads and 7 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 6; 7; 42 |
+| rung-multiplication-division-operations-g4 | rung-pre 4 | Look at the array. Complete. | Look at the array. Complete. (a) ___ × (b) ___ = 15, so (c) ___ and (d) ___ are factors of 15. Type the answers in order, with a ; between them. | 3; 5; 3; 5 |
+| rung-multiplication-division-operations-g4 | rung-pre 7 | How many times as many? | How many times as many? 42 ÷ 6 = (a) ___ 42 is (b) ___ times as many as 6. Type the answers in order, with a ; between them. | 7.; 7 |
+| rung-multiplication-division-operations-g4 | rung-pre 8 | 7 boxes of 24 eggs. How many eggs? | 7 boxes of 24 eggs. How many eggs? 24 × 7 = (a) ___ Answer: (b) ___ eggs Type the answers in order, with a ; between them. | 24; 168 |
+| rung-multiplication-division-operations-g4 | rung-post 2 | Use the area model: 31 × 12. | Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them. | 300; 10; 60; 2; 372 |
+| rung-multiplication-division-operations-g4 | rung-post 3 | 24 ÷ 6. Split the array in half, then into 3 rows. | 24 ÷ 6. Split the array in half, then into 3 rows. 24 ÷ 2 = (a) ___ (b) ___ ÷ 3 = (c) ___ 24 ÷ 6 = (d) ___ Type the answers in order, with a ; between them. | 12; 12; 4; 4 |
+| rung-multiplication-division-operations-g4 | rung-post 7 | How many times as many? | How many times as many? 12 ÷ 3 = (a) ___ 12 is (b) ___ times as many as 3. Type the answers in order, with a ; between them. | 4.; 4 |
+| rung-multiplication-division-operations-g4 | rung-post 8 | 4 children share 96 stickers. How many each? | 4 children share 96 stickers. How many each? 96 ÷ 4 = (a) ___ Answer: (b) ___ stickers Type the answers in order, with a ; between them. | 96; 24 |
+| rung-multiplication-division-operations-g5 | rung-pre 1 | Use a part-whole model: 868 ÷ 4. | Use a part-whole model: 868 ÷ 4. 800 ÷ 4 = (a) ___ 68 ÷ 4 = (b) ___ 868 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 200; 17; 217 |
+| rung-multiplication-division-operations-g5 | rung-post 1 | Use a part-whole model: 840 ÷ 4. | Use a part-whole model: 840 ÷ 4. 800 ÷ 4 = (a) ___ 40 ÷ 4 = (b) ___ 840 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 200; 10; 210 |
+| rung-multiplication-division-operations-g5 | rung-post 4 | Estimate 790 − 210. | Estimate 790 − 210. ≈ (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 800; 200; 600 |
+| rung-multiplication-division-operations-k | rung-pre 3 | How many muffins? | How many muffins? There are (a) ___ trays of 10. There are (b) ___ muffins. Type the answers in order, with a ; between them. | 3; 30 |
+| rung-multiplication-division-operations-k | rung-post 1 | How many apples? | How many apples? There are (a) ___ groups of 10. There are (b) ___ altogether. Type the answers in order, with a ; between them. | 2; 20 |
+| rung-multiplication-division-operations-k | rung-post 2 | How many counters? | How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them. | 2; 20 |
+| rung-multiplication-division-operations-pk | rung-pre 3 | Show 3 raisins on each biscuit. Count the biscuits. | Show 3 raisins on each biscuit. Count the biscuits. How many do you show? Type the number. | 3 |
+| rung-multiplication-division-operations-pk | rung-pre 4 | Draw the 4 counters on the 2 plates. | Draw the 4 counters on the 2 plates. How many do you draw? Type the number. | 2 |
+| rung-multiplication-division-operations-pk | rung-post 1 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (448)
+## Paper only: the teacher marks the paper copy and enters right / wrong (452)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -1274,3 +1305,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-counting-place-value-pk | rung-post 1 | Circle the bowl with zero fish. | the empty bowl |
 | rung-counting-place-value-pk | rung-post 3 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
 | rung-counting-place-value-pk | rung-post 5 | Circle the group with more. | the balls |
+| rung-multiplication-division-operations-g4 | rung-post 4 | Fill the factor bug for 26. | 1 × 26, 2 × 13 |
+| rung-multiplication-division-operations-k | rung-pre 1 | Fill the track. Count back in 10s. | 30, 20 |
+| rung-multiplication-division-operations-k | rung-post 3 | Complete the number track. | 30, 40, 50 |
+| rung-multiplication-division-operations-pk | rung-post 3 | Draw 2 raisins on each biscuit. | 2 raisins on each of the 3 biscuits |
