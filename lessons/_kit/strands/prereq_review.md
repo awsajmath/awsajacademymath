@@ -12,6 +12,12 @@ Strand Map cells with no published step yet. Chains show these as `to_build`:
 
 - Fractions, Decimals and Percentages K: K.G.2
 
+- Geometry G4: Position and direction: describe position on a grid with coordinates (no G4 step does this; G5 The first quadrant needs it) (hand entry, EXTRA_TO_BUILD)
+
+## D15 review
+
+118 steps have links set by the D15 review (`REVIEW_D15`; reasons in `handoff/PREREQ_REVIEW_D15.md`). The tables below list the inferred cross-grade edges before that review; links it dropped are not in prereq.json. Moved to their content strand (`STRAND_D15`): g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle, pk-copy-and-continue-simple-patterns, pk-create-simple-patterns, pk-explore-simple-patterns, pk-my-day-and-night.
+
 ## Chain bridges
 
 A chain whose edges leave the strand and skip a grade takes the best step of the strand's units in that grade (marked `"bridge": true` in prereq.json). Also inferred:
@@ -211,7 +217,7 @@ Steps 81; chain length (grades below) average 2.3; chains with a to-build rung 0
 | G4 | g4-round-to-check-answers | g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models | 2.0 |  |
 | G4 | g4-subtract-whole-numbers-with-more-than-four-digits | g3-subtract-two-4-digit-numbers-more-than-one-exchange | 3.3 |  |
 
-## Multiplication, Division, Operations (95 edges, 0 weak)
+## Multiplication, Division, Operations (91 edges, 0 weak)
 
 Hand check (pilot strand, every cross-grade edge read and set in `HAND`):
 - The rungs below G2 are thin. G1 has one step on its Strand Map unit (G1.OA.2: Doubling and halving) and K has two (K.OA.3: Count in 10s, Make doubles). The G1 equal-groups, sharing and grouping lessons exist but are enrichment, so they are not chain steps. G2 counting-in-steps edges go to G1 Count in 2s, 5s and 10s and Count in 3s (Counting and Place Value).
@@ -273,8 +279,6 @@ Steps 102; chain length (grades below) average 4.3; chains with a to-build rung 
 | G4 | g4-short-division | g3-divide-a-2-digit-number-by-a-1-digit-number-1 |  | hand-checked |
 | G4 | g4-solve-problems-with-multiplication | g3-two-step-word-problems-with-the-four-operations |  | hand-checked |
 | G4 | g4-solve-problems-with-multiplication-and-division | g3-two-step-word-problems-with-the-four-operations |  | hand-checked |
-| G4 | g4-common-factors | g3-use-factor-pairs |  | hand-checked |
-| G4 | g4-common-multiples | g3-multiples-of-3 |  | hand-checked |
 | G4 | g4-divide-by-10-100-and-1000 | g3-multiply-by-10 |  | hand-checked |
 | G4 | g4-extend-growing-shape-patterns | g3-find-the-rule-in-an-input-output-table |  | hand-checked |
 | G4 | g4-factors | g3-factor-pairs |  | hand-checked |
@@ -289,8 +293,6 @@ Steps 102; chain length (grades below) average 4.3; chains with a to-build rung 
 | G4 | g4-prime-numbers | g3-use-factor-pairs |  | hand-checked |
 | G5 | g5-add-and-subtract-integers | g4-add-whole-numbers-with-more-than-four-digits |  | hand-checked; other strand |
 | G5 | g5-add-and-subtract-integers | g4-subtract-whole-numbers-with-more-than-four-digits |  | hand-checked; other strand |
-| G5 | g5-common-factors | g4-common-factors |  | hand-checked |
-| G5 | g5-common-multiples | g4-common-multiples |  | hand-checked |
 | G5 | g5-divide-by-10-100-and-1000 | g4-divide-by-10-100-and-1000 |  | hand-checked |
 | G5 | g5-division-using-factors | g4-factors |  | hand-checked |
 | G5 | g5-factors | g4-factors |  | hand-checked |
@@ -319,7 +321,7 @@ Steps 102; chain length (grades below) average 4.3; chains with a to-build rung 
 | G5 | g5-problem-solving-across-strands | g4-multi-step-word-problems-divide-and-interpret-the-remainder |  | hand-checked |
 | G5 | g5-reasoning-tasks | g4-solve-problems-with-multiplication-and-division |  | hand-checked |
 
-## Fractions, Decimals and Percentages (127 edges, 23 weak)
+## Fractions, Decimals and Percentages (116 edges, 23 weak)
 
 Spot check (10 chains): fraction chains are good from G5 to G1. K has no published fraction step (K.G.2 Fractions: to build), so G1 fraction steps go straight to PK sharing (PK.CC.8, borrowed cell). The G3 and G4 decimals lessons that are on no pacing (coverage.md Leftovers) have weak edges: G3 has no decimals unit.
 
@@ -393,17 +395,13 @@ Steps 127; chain length (grades below) average 4.9; chains with a to-build rung 
 | G4 | g4-equivalent-fractions-and-decimals | g3-equivalent-fraction-families | 5.0 |  |
 | G4 | g4-equivalent-fractions-and-decimals-hundredths | g3-equivalent-fraction-families | 4.6 |  |
 | G4 | g4-equivalent-fractions-and-decimals-tenths | g3-equivalent-fraction-families | 4.6 |  |
-| G4 | g4-equivalent-fractions-decimals-and-percentages | g3-equivalent-fraction-families | 4.6 |  |
 | G4 | g4-order-and-compare-any-decimals-with-up-to-3-decimal-places | g3-compare-and-order-non-unit-fractions | 2.0 |  |
 | G4 | g4-order-and-compare-decimals-same-number-of-decimal-places | g3-compare-and-order-non-unit-fractions | 2.0 |  |
-| G4 | g4-percentages-as-decimals | g3-write-money-using-decimals | 5.8 | other strand |
-| G4 | g4-percentages-as-fractions | g3-fractions-on-a-number-line | 4.0 |  |
 | G4 | g4-round-to-1-decimal-place | g3-write-money-using-decimals | 1.2 | weak match |
 | G4 | g4-round-to-the-nearest-whole-number | g3-understand-the-whole | 3.0 |  |
 | G4 | g4-thousandths-as-decimals | g3-write-money-using-decimals | 1.3 | weak match |
 | G4 | g4-thousandths-as-fractions | g3-fractions-on-a-number-line | 4.0 |  |
 | G4 | g4-thousandths-on-a-place-value-chart | g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models | 1.5 | weak match |
-| G4 | g4-understand-percentages | g3-understand-the-whole | 2.3 |  |
 | G4 | g4-add-and-subtract-decimals-across-1 | g3-write-money-using-decimals | 1.1 | weak match |
 | G4 | g4-add-decimals-with-different-numbers-of-decimal-places | g3-write-money-using-decimals | 1.2 | weak match |
 | G4 | g4-add-decimals-with-the-same-number-of-decimal-places | g3-write-money-using-decimals | 1.2 | weak match |
@@ -442,24 +440,17 @@ Steps 127; chain length (grades below) average 4.9; chains with a to-build rung 
 | G5 | g5-fraction-of-an-amount | g4-fraction-of-an-amount | 8.5 |  |
 | G5 | g5-fraction-of-an-amount-find-the-whole | g4-fraction-of-an-amount | 7.2 |  |
 | G5 | g5-mixed-questions-with-fractions | g4-convert-mixed-numbers-to-improper-fractions | 4.6 |  |
-| G5 | g5-multiplication-as-scaling | g4-percentages-as-decimals | 1.8 | weak match |
+| G5 | g5-multiplication-as-scaling | g4-thousandths-as-fractions | 1.8 | weak match |
 | G5 | g5-multiply-fractions-by-fractions | g4-multiply-a-unit-fraction-by-an-integer | 6.5 |  |
 | G5 | g5-multiply-fractions-by-integers | g4-multiply-a-unit-fraction-by-an-integer | 7.5 |  |
 | G5 | g5-decimal-and-fraction-equivalents | g4-equivalent-fractions-and-decimals | 10.5 |  |
-| G5 | g5-equivalent-fractions-decimals-and-percentages | g4-equivalent-fractions-decimals-and-percentages | 12.5 |  |
 | G5 | g5-fractions-as-division | g4-subtract-fractions | 5.5 |  |
-| G5 | g5-fractions-to-percentages | g4-percentages-as-fractions | 9.2 |  |
-| G5 | g5-order-fractions-decimals-and-percentages | g4-equivalent-fractions-decimals-and-percentages | 8.9 |  |
-| G5 | g5-percentage-of-an-amount-multi-step | g4-understand-percentages | 7.3 |  |
-| G5 | g5-percentage-of-an-amount-one-step | g4-understand-percentages | 7.3 |  |
-| G5 | g5-percentages-missing-values | g4-understand-percentages | 7.5 |  |
-| G5 | g5-understand-percentages | g4-understand-percentages | 10.5 |  |
 
 ## Measurement (107 edges, 5 weak)
 
 Spot check (10 chains): length and perimeter chains are good. Weak where the grade below has no lesson of that kind: G3 has no mass or capacity lessons (Sheet unit G2.MD.2 Mass and Capacity has no published step either), so G4 capacity and conversion edges fall back to G3 money conversions. Some lessons carry next-grade codes (G3 money steps carry 4.MD.A.2), which pulls G4 steps toward them.
 
-Steps 123; chain length (grades below) average 3.2; chains with a to-build rung 0.
+Steps 121; chain length (grades below) average 3.2; chains with a to-build rung 0.
 
 | Grade | Step | Requires (grade below) | Score | Flag |
 |---|---|---|---|---|
@@ -571,11 +562,11 @@ Steps 123; chain length (grades below) average 3.2; chains with a to-build rung 
 | G5 | g5-volume-of-a-cuboid | g4-estimate-capacity | 4.0 |  |
 | G5 | g5-volume-of-composite-solids | g4-estimate-capacity | 4.0 |  |
 
-## Geometry (56 edges, 6 weak)
+## Geometry (57 edges, 6 weak)
 
 Spot check (10 chains): shape chains are good. G4 and G5 angle steps go back to G3 Quadrilaterals, because G3 has no angle lesson on its Strand Map unit.
 
-Steps 89; chain length (grades below) average 1.9; chains with a to-build rung 0.
+Steps 92; chain length (grades below) average 1.9; chains with a to-build rung 0.
 
 | Grade | Step | Requires (grade below) | Score | Flag |
 |---|---|---|---|---|
@@ -630,17 +621,18 @@ Steps 89; chain length (grades below) average 1.9; chains with a to-build rung 0
 | G4 | g4-regular-and-irregular-polygons | g3-polygons | 5.3 |  |
 | G4 | g4-understand-and-use-degrees | g3-quadrilaterals | 1.0 | weak match |
 | G4 | g4-lines-of-symmetry | g3-quadrilaterals | 3.0 |  |
+| G4 | g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle | g3-comparison-sum-and-difference | 2.0 |  |
 | G5 | g5-calculate-angles | g4-calculate-angles-on-a-straight-line | 9.5 |  |
 | G5 | g5-classify-two-dimensional-figures-in-a-hierarchy | g4-regular-and-irregular-polygons | 5.5 |  |
 | G5 | g5-draw-shapes-accurately | g4-draw-lines-and-angles-accurately | 9.1 |  |
 | G5 | g5-measure-and-classify-angles | g4-measure-angles-up-to-180 | 9.5 |  |
 | G5 | g5-the-first-quadrant | g4-lengths-and-angles-in-shapes | 2.5 |  |
 
-## Statistics and Data (20 edges, 1 weak)
+## Statistics and Data (19 edges, 1 weak)
 
 Spot check (10 chains): good. Note: "Angles are additive" (4.MD.C.7) sits in the site's G4 Statistics unit (G4.MD.2); it looks misfiled and probably belongs in G4 Shape (Geometry).
 
-Steps 20; chain length (grades below) average 3.7; chains with a to-build rung 0.
+Steps 19; chain length (grades below) average 3.6; chains with a to-build rung 0.
 
 | Grade | Step | Requires (grade below) | Score | Flag |
 |---|---|---|---|---|
@@ -657,7 +649,6 @@ Steps 20; chain length (grades below) average 3.7; chains with a to-build rung 0
 | G2 | g2-two-way-tables | g1-interpret-pictograms-1-1 | 7.5 |  |
 | G3 | g3-comparison-sum-and-difference | g2-two-way-tables | 2.0 |  |
 | G3 | g3-interpret-charts | g2-interpret-bar-charts | 6.7 |  |
-| G4 | g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle | g3-comparison-sum-and-difference | 2.0 |  |
 | G4 | g4-read-and-interpret-tables | g3-interpret-charts | 4.0 |  |
 | G4 | g4-read-and-interpret-timetables | g3-interpret-charts | 3.0 |  |
 | G4 | g4-two-way-tables | g3-interpret-charts | 3.0 |  |

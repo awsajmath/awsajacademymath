@@ -6,6 +6,12 @@
    "units": "K.G.2",
    "strand": "Fractions, Decimals and Percentages",
    "grade": "K"
+  },
+  {
+   "units": "G4.G.1",
+   "strand": "Geometry",
+   "grade": "G4",
+   "step": "Position and direction: describe position on a grid with coordinates (no G4 step does this; G5 The first quadrant needs it)"
   }
  ],
  "steps": [
@@ -185,10 +191,10 @@
     "K.CC.C.6"
    ],
    "requires": [
-    "pk-create-sorting-rules"
+    "pk-match-objects"
    ],
    "requires_kind": {
-    "pk-create-sorting-rules": "wrm-order"
+    "pk-match-objects": "review-d15"
    },
    "chain": []
   },
@@ -586,10 +592,10 @@
     "K.OA.A.2"
    ],
    "requires": [
-    "pk-double-to-8-make-a-double"
+    "pk-composition-of-6-7-and-8"
    ],
    "requires_kind": {
-    "pk-double-to-8-make-a-double": "wrm-order"
+    "pk-composition-of-6-7-and-8": "review-d15"
    },
    "chain": []
   },
@@ -903,6 +909,50 @@
    "chain": []
   },
   {
+   "step": "pk-explore-simple-patterns",
+   "title": "Explore simple patterns",
+   "unit": "PK.G.1",
+   "strand": "Geometry",
+   "grade": "PK",
+   "ccss": [
+    "PRE-KREADINESS(PATTERNS",
+    "LEADSTOK.OA)"
+   ],
+   "requires": [],
+   "requires_kind": {},
+   "chain": []
+  },
+  {
+   "step": "pk-copy-and-continue-simple-patterns",
+   "title": "Copy and continue simple patterns",
+   "unit": "PK.G.1",
+   "strand": "Geometry",
+   "grade": "PK",
+   "ccss": [],
+   "requires": [
+    "pk-explore-simple-patterns"
+   ],
+   "requires_kind": {
+    "pk-explore-simple-patterns": "wrm-order"
+   },
+   "chain": []
+  },
+  {
+   "step": "pk-create-simple-patterns",
+   "title": "Create simple patterns",
+   "unit": "PK.G.1",
+   "strand": "Geometry",
+   "grade": "PK",
+   "ccss": [],
+   "requires": [
+    "pk-copy-and-continue-simple-patterns"
+   ],
+   "requires_kind": {
+    "pk-copy-and-continue-simple-patterns": "wrm-order"
+   },
+   "chain": []
+  },
+  {
    "step": "pk-identify-and-name-circles-and-triangles",
    "title": "Identify and name circles and triangles",
    "unit": "PK.G.2",
@@ -958,12 +1008,8 @@
    "ccss": [
     "K.G.A.1"
    ],
-   "requires": [
-    "pk-shapes-in-the-environment"
-   ],
-   "requires_kind": {
-    "pk-shapes-in-the-environment": "wrm-order"
-   },
+   "requires": [],
+   "requires_kind": {},
    "chain": []
   },
   {
@@ -993,21 +1039,6 @@
    ],
    "requires_kind": {
     "pk-identify-and-name-shapes-with-4-sides": "wrm-order"
-   },
-   "chain": []
-  },
-  {
-   "step": "pk-my-day-and-night",
-   "title": "My day and night",
-   "unit": "PK.G.3",
-   "strand": "Geometry",
-   "grade": "PK",
-   "ccss": [],
-   "requires": [
-    "pk-combine-shapes-with-4-sides"
-   ],
-   "requires_kind": {
-    "pk-combine-shapes-with-4-sides": "wrm-order"
    },
    "chain": []
   },
@@ -1086,10 +1117,10 @@
    "grade": "PK",
    "ccss": [],
    "requires": [
-    "pk-use-3-d-shapes-for-tasks"
+    "pk-copy-and-continue-simple-patterns"
    ],
    "requires_kind": {
-    "pk-use-3-d-shapes-for-tasks": "wrm-order"
+    "pk-copy-and-continue-simple-patterns": "review-d15"
    },
    "chain": []
   },
@@ -1323,10 +1354,10 @@
     "K.G.A.1"
    ],
    "requires": [
-    "pk-replicate-and-build-scenes-and-constructions"
+    "pk-describe-position"
    ],
    "requires_kind": {
-    "pk-replicate-and-build-scenes-and-constructions": "wrm-order"
+    "pk-describe-position": "review-d15"
    },
    "chain": []
   },
@@ -1470,24 +1501,6 @@
    "chain": []
   },
   {
-   "step": "pk-explore-simple-patterns",
-   "title": "Explore simple patterns",
-   "unit": "PK.G.1",
-   "strand": "Measurement",
-   "grade": "PK",
-   "ccss": [
-    "PRE-KREADINESS(PATTERNS",
-    "LEADSTOK.OA)"
-   ],
-   "requires": [
-    "pk-compare-size"
-   ],
-   "requires_kind": {
-    "pk-compare-size": "wrm-order"
-   },
-   "chain": []
-  },
-  {
    "step": "pk-compare-mass-spring",
    "title": "Compare mass",
    "unit": "PK.MD.1",
@@ -1497,10 +1510,10 @@
     "K.MD.A.2"
    ],
    "requires": [
-    "pk-compare-capacity"
+    "pk-compare-mass"
    ],
    "requires_kind": {
-    "pk-compare-capacity": "wrm-order"
+    "pk-compare-mass": "review-d15"
    },
    "chain": []
   },
@@ -1522,33 +1535,14 @@
    "chain": []
   },
   {
-   "step": "pk-copy-and-continue-simple-patterns",
-   "title": "Copy and continue simple patterns",
-   "unit": "PK.G.1",
+   "step": "pk-my-day-and-night",
+   "title": "My day and night",
+   "unit": "PK.G.3",
    "strand": "Measurement",
    "grade": "PK",
    "ccss": [],
-   "requires": [
-    "pk-explore-simple-patterns"
-   ],
-   "requires_kind": {
-    "pk-explore-simple-patterns": "wrm-order"
-   },
-   "chain": []
-  },
-  {
-   "step": "pk-create-simple-patterns",
-   "title": "Create simple patterns",
-   "unit": "PK.G.1",
-   "strand": "Measurement",
-   "grade": "PK",
-   "ccss": [],
-   "requires": [
-    "pk-copy-and-continue-simple-patterns"
-   ],
-   "requires_kind": {
-    "pk-copy-and-continue-simple-patterns": "wrm-order"
-   },
+   "requires": [],
+   "requires_kind": {},
    "chain": []
   },
   {
@@ -1578,10 +1572,10 @@
     "K.MD.A.1"
    ],
    "requires": [
-    "pk-find-a-balance"
+    "pk-compare-capacity"
    ],
    "requires_kind": {
-    "pk-find-a-balance": "wrm-order"
+    "pk-compare-capacity": "review-d15"
    },
    "chain": []
   },
@@ -1657,10 +1651,12 @@
    "grade": "PK",
    "ccss": [],
    "requires": [
-    "pk-explore-height"
+    "pk-explore-height",
+    "pk-my-day-and-night"
    ],
    "requires_kind": {
-    "pk-explore-height": "wrm-order"
+    "pk-explore-height": "wrm-order",
+    "pk-my-day-and-night": "review-d15"
    },
    "chain": []
   },
@@ -2435,7 +2431,7 @@
   },
   {
    "step": "k-recognise-numbers-as-words",
-   "title": "Recognise numbers as words",
+   "title": "Recognize numbers as words",
    "unit": "K.CC.1",
    "strand": "Counting and Place Value",
    "grade": "K",
@@ -2493,16 +2489,16 @@
    ],
    "requires": [
     "k-count-on-from-any-number",
-    "pk-1-less"
+    "pk-1-more"
    ],
    "requires_kind": {
     "k-count-on-from-any-number": "wrm-order",
-    "pk-1-less": "cross-grade"
+    "pk-1-more": "review-d15"
    },
    "chain": [
     {
      "grade": "PK",
-     "step": "pk-1-less"
+     "step": "pk-1-more"
     }
    ]
   },
@@ -2515,16 +2511,16 @@
    "ccss": [],
    "requires": [
     "k-1-more",
-    "pk-build-numbers-beyond-10-10-13"
+    "pk-1-less"
    ],
    "requires_kind": {
     "k-1-more": "wrm-order",
-    "pk-build-numbers-beyond-10-10-13": "cross-grade"
+    "pk-1-less": "review-d15"
    },
    "chain": [
     {
      "grade": "PK",
-     "step": "pk-build-numbers-beyond-10-10-13"
+     "step": "pk-1-less"
     }
    ]
   },
@@ -2609,16 +2605,16 @@
    "ccss": [],
    "requires": [
     "k-fewer-more-same",
-    "pk-bonds-to-10-3-parts"
+    "pk-compare-numbers-to-10"
    ],
    "requires_kind": {
     "k-fewer-more-same": "wrm-order",
-    "pk-bonds-to-10-3-parts": "cross-grade"
+    "pk-compare-numbers-to-10": "review-d15"
    },
    "chain": [
     {
      "grade": "PK",
-     "step": "pk-bonds-to-10-3-parts"
+     "step": "pk-compare-numbers-to-10"
     }
    ]
   },
@@ -2655,16 +2651,16 @@
    "ccss": [],
    "requires": [
     "k-compare-numbers",
-    "pk-match-objects"
+    "pk-compare-numbers-to-10"
    ],
    "requires_kind": {
     "k-compare-numbers": "wrm-order",
-    "pk-match-objects": "cross-grade"
+    "pk-compare-numbers-to-10": "review-d15"
    },
    "chain": [
     {
      "grade": "PK",
-     "step": "pk-match-objects"
+     "step": "pk-compare-numbers-to-10"
     }
    ]
   },
@@ -2821,12 +2817,12 @@
     "1.NBT.B.3"
    ],
    "requires": [
-    "k-estimate-on-a-number-line-to-20",
-    "pk-compare-numbers-to-10"
+    "pk-compare-numbers-to-10",
+    "k-count-within-20"
    ],
    "requires_kind": {
-    "k-estimate-on-a-number-line-to-20": "wrm-order",
-    "pk-compare-numbers-to-10": "cross-grade"
+    "pk-compare-numbers-to-10": "cross-grade",
+    "k-count-within-20": "review-d15"
    },
    "chain": [
     {
@@ -2968,12 +2964,12 @@
     "K.CC.B.4"
    ],
    "requires": [
-    "k-estimate-on-a-number-line-to-50",
-    "pk-1-less"
+    "pk-1-less",
+    "k-count-from-20-to-50"
    ],
    "requires_kind": {
-    "k-estimate-on-a-number-line-to-50": "wrm-order",
-    "pk-1-less": "cross-grade"
+    "pk-1-less": "cross-grade",
+    "k-count-from-20-to-50": "review-d15"
    },
    "chain": [
     {
@@ -3395,7 +3391,7 @@
   },
   {
    "step": "k-recognise-and-name-3d-shapes",
-   "title": "Recognise and name 3D shapes",
+   "title": "Recognize and name 3D shapes",
    "unit": "K.G.1",
    "strand": "Geometry",
    "grade": "K",
@@ -3620,11 +3616,9 @@
     "K.MD.A.2"
    ],
    "requires": [
-    "k-sort-into-categories-count-each-group-and-find-the-total",
     "pk-compare-height"
    ],
    "requires_kind": {
-    "k-sort-into-categories-count-each-group-and-find-the-total": "wrm-order",
     "pk-compare-height": "cross-grade"
    },
    "chain": [
@@ -3716,11 +3710,9 @@
     "K.MD.A.1"
    ],
    "requires": [
-    "k-compare-mass",
     "pk-explore-capacity"
    ],
    "requires_kind": {
-    "k-compare-mass": "wrm-order",
     "pk-explore-capacity": "cross-grade"
    },
    "chain": [
@@ -4016,20 +4008,22 @@
    ],
    "requires": [
     "g1-related-facts",
-    "k-subtraction-finding-the-difference"
+    "k-add-by-counting-on-within-20",
+    "k-subtraction-counting-back"
    ],
    "requires_kind": {
     "g1-related-facts": "wrm-order",
-    "k-subtraction-finding-the-difference": "cross-grade"
+    "k-add-by-counting-on-within-20": "review-d15",
+    "k-subtraction-counting-back": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-subtraction-finding-the-difference"
+     "step": "k-add-by-counting-on-within-20"
     },
     {
      "grade": "PK",
-     "step": "pk-how-many-did-i-take-away"
+     "step": "pk-add-more"
     }
    ]
   },
@@ -4045,16 +4039,16 @@
    ],
    "requires": [
     "g1-add-and-subtract-1s",
-    "k-doubles"
+    "k-number-bonds-to-10"
    ],
    "requires_kind": {
     "g1-add-and-subtract-1s": "wrm-order",
-    "k-doubles": "cross-grade"
+    "k-number-bonds-to-10": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-doubles"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
@@ -4101,12 +4095,12 @@
     "1.OA.A.1"
    ],
    "requires": [
-    "g1-add-three-1-digit-numbers",
-    "k-missing-number-problems"
+    "k-missing-number-problems",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
    ],
    "requires_kind": {
-    "g1-add-three-1-digit-numbers": "wrm-order",
-    "k-missing-number-problems": "cross-grade"
+    "k-missing-number-problems": "cross-grade",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20": "review-d15"
    },
    "chain": [
     {
@@ -4130,16 +4124,16 @@
    ],
    "requires": [
     "g1-solve-one-step-word-problems-within-20-using-bar-models",
-    "k-doubles"
+    "k-number-bonds-to-10"
    ],
    "requires_kind": {
     "g1-solve-one-step-word-problems-within-20-using-bar-models": "wrm-order",
-    "k-doubles": "cross-grade"
+    "k-number-bonds-to-10": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-doubles"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
@@ -4215,12 +4209,12 @@
     "K.OA.A.4"
    ],
    "requires": [
-    "g1-missing-number-problems",
-    "k-number-bonds-to-10"
+    "k-number-bonds-to-10",
+    "k-tens-to-100"
    ],
    "requires_kind": {
-    "g1-missing-number-problems": "wrm-order",
-    "k-number-bonds-to-10": "cross-grade"
+    "k-number-bonds-to-10": "cross-grade",
+    "k-tens-to-100": "review-d15"
    },
    "chain": [
     {
@@ -4245,16 +4239,16 @@
    ],
    "requires": [
     "g1-bonds-to-100-tens",
-    "k-doubles"
+    "k-number-bonds-to-10"
    ],
    "requires_kind": {
     "g1-bonds-to-100-tens": "wrm-order",
-    "k-doubles": "cross-grade"
+    "k-number-bonds-to-10": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-doubles"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
@@ -4274,16 +4268,16 @@
    ],
    "requires": [
     "g1-add-to-the-next-10",
-    "k-doubles"
+    "k-number-bonds-to-10"
    ],
    "requires_kind": {
     "g1-add-to-the-next-10": "wrm-order",
-    "k-doubles": "cross-grade"
+    "k-number-bonds-to-10": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-doubles"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
@@ -4302,20 +4296,20 @@
    ],
    "requires": [
     "g1-add-across-a-10",
-    "k-add-by-counting-on-within-20"
+    "k-partition-into-tens-and-ones"
    ],
    "requires_kind": {
     "g1-add-across-a-10": "wrm-order",
-    "k-add-by-counting-on-within-20": "cross-grade"
+    "k-partition-into-tens-and-ones": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-add-by-counting-on-within-20"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -4331,20 +4325,20 @@
    ],
    "requires": [
     "g1-10-more-10-less",
-    "k-add-and-subtract-within-5-written-vertically-column-form"
+    "k-tens-to-100"
    ],
    "requires_kind": {
     "g1-10-more-10-less": "wrm-order",
-    "k-add-and-subtract-within-5-written-vertically-column-form": "cross-grade"
+    "k-tens-to-100": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-add-and-subtract-within-5-written-vertically-column-form"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -4359,20 +4353,20 @@
    ],
    "requires": [
     "g1-add-and-subtract-10s",
-    "k-add-or-subtract-1-or-2"
+    "k-partition-into-tens-and-ones"
    ],
    "requires_kind": {
     "g1-add-and-subtract-10s": "wrm-order",
-    "k-add-or-subtract-1-or-2": "cross-grade"
+    "k-partition-into-tens-and-ones": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-add-or-subtract-1-or-2"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -4387,20 +4381,20 @@
    ],
    "requires": [
     "g1-add-two-2-digit-numbers-not-across-a-10",
-    "k-add-or-subtract-1-or-2"
+    "k-partition-into-tens-and-ones"
    ],
    "requires_kind": {
     "g1-add-two-2-digit-numbers-not-across-a-10": "wrm-order",
-    "k-add-or-subtract-1-or-2": "cross-grade"
+    "k-partition-into-tens-and-ones": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-add-or-subtract-1-or-2"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -4756,12 +4750,12 @@
     "1.NBT.B.3"
    ],
    "requires": [
-    "g1-estimate-numbers-on-a-number-line",
-    "k-compare-numbers-to-20"
+    "k-compare-numbers-to-20",
+    "g1-recognise-tens-and-ones"
    ],
    "requires_kind": {
-    "g1-estimate-numbers-on-a-number-line": "wrm-order",
-    "k-compare-numbers-to-20": "cross-grade"
+    "k-compare-numbers-to-20": "cross-grade",
+    "g1-recognise-tens-and-ones": "review-d15"
    },
    "chain": [
     {
@@ -4925,10 +4919,10 @@
     "1.G.A.3"
    ],
    "requires": [
-    "pk-even-and-odd-sharing"
+    "pk-composition-to-10"
    ],
    "requires_kind": {
-    "pk-even-and-odd-sharing": "cross-grade"
+    "pk-composition-to-10": "review-d15"
    },
    "chain": [
     {
@@ -4938,7 +4932,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-composition-to-10"
     }
    ]
   },
@@ -4953,11 +4947,11 @@
    ],
    "requires": [
     "g1-introduction-to-parts-and-whole",
-    "pk-even-and-odd-sharing"
+    "pk-sharing"
    ],
    "requires_kind": {
     "g1-introduction-to-parts-and-whole": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "pk-sharing": "review-d15"
    },
    "chain": [
     {
@@ -4967,13 +4961,13 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
   {
    "step": "g1-recognise-a-half",
-   "title": "Recognise a half",
+   "title": "Recognize a half",
    "unit": "G1.G.2",
    "strand": "Fractions, Decimals and Percentages",
    "grade": "G1",
@@ -4981,12 +4975,10 @@
     "1.G.A.3"
    ],
    "requires": [
-    "g1-equal-and-unequal-parts",
-    "pk-even-and-odd-sharing"
+    "g1-equal-and-unequal-parts"
    ],
    "requires_kind": {
-    "g1-equal-and-unequal-parts": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "g1-equal-and-unequal-parts": "wrm-order"
    },
    "chain": [
     {
@@ -4996,7 +4988,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -5031,7 +5023,7 @@
   },
   {
    "step": "g1-recognise-a-quarter",
-   "title": "Recognise a quarter",
+   "title": "Recognize a quarter",
    "unit": "G1.G.2",
    "strand": "Fractions, Decimals and Percentages",
    "grade": "G1",
@@ -5039,12 +5031,10 @@
     "1.G.A.3"
    ],
    "requires": [
-    "g1-find-a-half",
-    "pk-even-and-odd-sharing"
+    "g1-find-a-half"
    ],
    "requires_kind": {
-    "g1-find-a-half": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "g1-find-a-half": "wrm-order"
    },
    "chain": [
     {
@@ -5069,11 +5059,11 @@
    ],
    "requires": [
     "g1-recognise-a-quarter",
-    "pk-even-and-odd-sharing"
+    "pk-sharing"
    ],
    "requires_kind": {
     "g1-recognise-a-quarter": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "pk-sharing": "review-d15"
    },
    "chain": [
     {
@@ -5083,7 +5073,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -5097,12 +5087,10 @@
     "1.G.A.3"
    ],
    "requires": [
-    "g1-find-a-quarter",
-    "pk-even-and-odd-sharing"
+    "g1-find-a-quarter"
    ],
    "requires_kind": {
-    "g1-find-a-quarter": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "g1-find-a-quarter": "wrm-order"
    },
    "chain": [
     {
@@ -5112,7 +5100,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -5126,12 +5114,10 @@
     "1.G.A.3"
    ],
    "requires": [
-    "g1-find-the-whole",
-    "pk-even-and-odd-sharing"
+    "g1-find-the-whole"
    ],
    "requires_kind": {
-    "g1-find-the-whole": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "g1-find-the-whole": "wrm-order"
    },
    "chain": [
     {
@@ -5141,13 +5127,13 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
   {
    "step": "g1-recognise-three-quarters",
-   "title": "Recognise three quarters",
+   "title": "Recognize three quarters",
    "unit": "G1.G.2",
    "strand": "Fractions, Decimals and Percentages",
    "grade": "G1",
@@ -5155,12 +5141,10 @@
     "1.G.A.3"
    ],
    "requires": [
-    "g1-unit-fractions",
-    "pk-even-and-odd-sharing"
+    "g1-unit-fractions"
    ],
    "requires_kind": {
-    "g1-unit-fractions": "wrm-order",
-    "pk-even-and-odd-sharing": "cross-grade"
+    "g1-unit-fractions": "wrm-order"
    },
    "chain": [
     {
@@ -5170,7 +5154,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -5299,26 +5283,26 @@
    ],
    "requires": [
     "g1-sort-2d-shapes",
-    "k-patterns-with-2d-and-3d-shapes"
+    "k-recognise-and-name-3d-shapes"
    ],
    "requires_kind": {
     "g1-sort-2d-shapes": "wrm-order",
-    "k-patterns-with-2d-and-3d-shapes": "cross-grade"
+    "k-recognise-and-name-3d-shapes": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-patterns-with-2d-and-3d-shapes"
+     "step": "k-recognise-and-name-3d-shapes"
     },
     {
      "grade": "PK",
-     "step": "pk-rotate-shapes"
+     "step": "pk-recognise-and-name-3-d-shapes"
     }
    ]
   },
   {
    "step": "g1-recognise-2d-and-3d-shapes",
-   "title": "Recognise 2D and 3D shapes",
+   "title": "Recognize 2D and 3D shapes",
    "unit": "G1.G.1",
    "strand": "Geometry",
    "grade": "G1",
@@ -5327,20 +5311,20 @@
    ],
    "requires": [
     "g1-count-faces-on-3d-shapes",
-    "k-patterns-with-2d-and-3d-shapes"
+    "k-recognise-and-name-2d-shapes"
    ],
    "requires_kind": {
     "g1-count-faces-on-3d-shapes": "wrm-order",
-    "k-patterns-with-2d-and-3d-shapes": "cross-grade"
+    "k-recognise-and-name-2d-shapes": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-patterns-with-2d-and-3d-shapes"
+     "step": "k-recognise-and-name-2d-shapes"
     },
     {
      "grade": "PK",
-     "step": "pk-rotate-shapes"
+     "step": "pk-recognise-and-name-3-d-shapes"
     }
    ]
   },
@@ -5356,20 +5340,20 @@
    ],
    "requires": [
     "g1-recognise-2d-and-3d-shapes",
-    "k-patterns-with-2d-and-3d-shapes"
+    "k-recognise-and-name-3d-shapes"
    ],
    "requires_kind": {
     "g1-recognise-2d-and-3d-shapes": "wrm-order",
-    "k-patterns-with-2d-and-3d-shapes": "cross-grade"
+    "k-recognise-and-name-3d-shapes": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-patterns-with-2d-and-3d-shapes"
+     "step": "k-recognise-and-name-3d-shapes"
     },
     {
      "grade": "PK",
-     "step": "pk-rotate-shapes"
+     "step": "pk-recognise-and-name-3-d-shapes"
     }
    ]
   },
@@ -5385,20 +5369,20 @@
    ],
    "requires": [
     "g1-count-edges-on-3d-shapes",
-    "k-patterns-with-2d-and-3d-shapes"
+    "k-recognise-and-name-3d-shapes"
    ],
    "requires_kind": {
     "g1-count-edges-on-3d-shapes": "wrm-order",
-    "k-patterns-with-2d-and-3d-shapes": "cross-grade"
+    "k-recognise-and-name-3d-shapes": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-patterns-with-2d-and-3d-shapes"
+     "step": "k-recognise-and-name-3d-shapes"
     },
     {
      "grade": "PK",
-     "step": "pk-rotate-shapes"
+     "step": "pk-recognise-and-name-3-d-shapes"
     }
    ]
   },
@@ -5414,20 +5398,20 @@
    ],
    "requires": [
     "g1-count-vertices-on-3d-shapes",
-    "k-sort-2d-shapes"
+    "k-sort-3-d-shapes"
    ],
    "requires_kind": {
     "g1-count-vertices-on-3d-shapes": "wrm-order",
-    "k-sort-2d-shapes": "cross-grade"
+    "k-sort-3-d-shapes": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-sort-2d-shapes"
+     "step": "k-sort-3-d-shapes"
     },
     {
      "grade": "PK",
-     "step": "pk-rotate-shapes"
+     "step": "pk-find-2-d-shapes-within-3-d-shapes-summer"
     }
    ]
   },
@@ -5469,19 +5453,19 @@
     "1.G.A.2"
    ],
    "requires": [
-    "k-sort-2d-shapes"
+    "k-compose-shapes-from-smaller-shapes"
    ],
    "requires_kind": {
-    "k-sort-2d-shapes": "cross-grade"
+    "k-compose-shapes-from-smaller-shapes": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-sort-2d-shapes"
+     "step": "k-compose-shapes-from-smaller-shapes"
     },
     {
      "grade": "PK",
-     "step": "pk-rotate-shapes"
+     "step": "pk-compose-shapes"
     }
    ]
   },
@@ -5774,19 +5758,19 @@
     "1.MD.B.3"
    ],
    "requires": [
-    "k-months-of-the-year"
+    "k-count-within-20"
    ],
    "requires_kind": {
-    "k-months-of-the-year": "cross-grade"
+    "k-count-within-20": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-within-20"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -5801,21 +5785,19 @@
     "2.MD.C.7"
    ],
    "requires": [
-    "g1-o-clock-and-half-past",
-    "k-months-of-the-year"
+    "g1-o-clock-and-half-past"
    ],
    "requires_kind": {
-    "g1-o-clock-and-half-past": "wrm-order",
-    "k-months-of-the-year": "cross-grade"
+    "g1-o-clock-and-half-past": "wrm-order"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-within-20"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -5831,20 +5813,20 @@
    ],
    "requires": [
     "g1-hours-in-a-day",
-    "k-months-of-the-year"
+    "g1-count-in-2s-5s-and-10s"
    ],
    "requires_kind": {
     "g1-hours-in-a-day": "wrm-order",
-    "k-months-of-the-year": "cross-grade"
+    "g1-count-in-2s-5s-and-10s": "review-d15"
    },
    "chain": [
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -5996,12 +5978,12 @@
     "2.MD.D.10"
    ],
    "requires": [
-    "g1-block-diagrams",
-    "k-sort-objects"
+    "k-sort-objects",
+    "g1-make-tally-charts"
    ],
    "requires_kind": {
-    "g1-block-diagrams": "wrm-order",
-    "k-sort-objects": "cross-grade"
+    "k-sort-objects": "cross-grade",
+    "g1-make-tally-charts": "review-d15"
    },
    "chain": [
     {
@@ -6065,11 +6047,11 @@
     },
     {
      "grade": "K",
-     "step": "k-subtraction-finding-the-difference"
+     "step": "k-add-by-counting-on-within-20"
     },
     {
      "grade": "PK",
-     "step": "pk-how-many-did-i-take-away"
+     "step": "pk-add-more"
     }
    ]
   },
@@ -6098,7 +6080,7 @@
     },
     {
      "grade": "K",
-     "step": "k-add-and-subtract-within-5-written-vertically-column-form"
+     "step": "k-add-by-counting-on-within-20"
     },
     {
      "grade": "PK",
@@ -6118,24 +6100,24 @@
    ],
    "requires": [
     "g2-add-and-subtract-10s",
-    "g1-mixed-addition-and-subtraction"
+    "g1-add-and-subtract-10s"
    ],
    "requires_kind": {
     "g2-add-and-subtract-10s": "wrm-order",
-    "g1-mixed-addition-and-subtraction": "cross-grade"
+    "g1-add-and-subtract-10s": "review-d15"
    },
    "chain": [
     {
      "grade": "G1",
-     "step": "g1-mixed-addition-and-subtraction"
+     "step": "g1-add-and-subtract-10s"
     },
     {
      "grade": "K",
-     "step": "k-subtraction-finding-the-difference"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-how-many-did-i-take-away"
+     "step": "pk-add-more"
     }
    ]
   },
@@ -6196,7 +6178,7 @@
     },
     {
      "grade": "K",
-     "step": "k-doubles"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
@@ -6228,11 +6210,11 @@
     },
     {
      "grade": "K",
-     "step": "k-add-and-subtract-within-5-written-vertically-column-form"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -6260,7 +6242,7 @@
     },
     {
      "grade": "K",
-     "step": "k-doubles"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
@@ -6292,11 +6274,11 @@
     },
     {
      "grade": "K",
-     "step": "k-add-and-subtract-within-5-written-vertically-column-form"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -6357,11 +6339,11 @@
     },
     {
      "grade": "K",
-     "step": "k-add-or-subtract-1-or-2"
+     "step": "k-subtraction-finding-the-difference"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -6421,7 +6403,7 @@
     },
     {
      "grade": "K",
-     "step": "k-doubles"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
@@ -6453,11 +6435,11 @@
     },
     {
      "grade": "K",
-     "step": "k-add-or-subtract-1-or-2"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -6485,7 +6467,7 @@
     },
     {
      "grade": "K",
-     "step": "k-doubles"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
@@ -6517,11 +6499,11 @@
     },
     {
      "grade": "K",
-     "step": "k-add-or-subtract-1-or-2"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -6549,11 +6531,11 @@
     },
     {
      "grade": "K",
-     "step": "k-add-or-subtract-1-or-2"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -6581,11 +6563,11 @@
     },
     {
      "grade": "K",
-     "step": "k-add-or-subtract-1-or-2"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -6744,11 +6726,11 @@
     },
     {
      "grade": "K",
-     "step": "k-add-or-subtract-1-or-2"
+     "step": "k-subtraction-finding-the-difference"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -6762,11 +6744,9 @@
     "2.OA.B.2"
    ],
    "requires": [
-    "g2-add-up-to-four-two-digit-numbers",
     "g1-bonds-to-10"
    ],
    "requires_kind": {
-    "g2-add-up-to-four-two-digit-numbers": "wrm-order",
     "g1-bonds-to-10": "cross-grade"
    },
    "chain": [
@@ -7178,11 +7158,9 @@
     "2.NBT.A.1"
    ],
    "requires": [
-    "g2-count-in-50s",
     "g1-10s-on-the-number-line-to-100"
    ],
    "requires_kind": {
-    "g2-count-in-50s": "wrm-order",
     "g1-10s-on-the-number-line-to-100": "cross-grade"
    },
    "chain": [
@@ -7276,15 +7254,17 @@
     "2.G.A.2"
    ],
    "requires": [
-    "g1-recognise-three-quarters"
+    "g1-compose-and-recompose-shapes",
+    "g1-equal-and-unequal-parts"
    ],
    "requires_kind": {
-    "g1-recognise-three-quarters": "cross-grade"
+    "g1-compose-and-recompose-shapes": "review-d15",
+    "g1-equal-and-unequal-parts": "review-d15"
    },
    "chain": [
     {
      "grade": "G1",
-     "step": "g1-recognise-three-quarters"
+     "step": "g1-equal-and-unequal-parts"
     },
     {
      "grade": "K",
@@ -7293,7 +7273,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -7326,7 +7306,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -7395,7 +7375,7 @@
   },
   {
    "step": "g2-recognise-and-describe-2d-shapes",
-   "title": "Recognise and describe 2D shapes",
+   "title": "Recognize and describe 2D shapes",
    "unit": "G2.G.2",
    "strand": "Geometry",
    "grade": "G2",
@@ -7415,17 +7395,17 @@
     },
     {
      "grade": "K",
-     "step": "k-patterns-with-2d-and-3d-shapes"
+     "step": "k-recognise-and-name-2d-shapes"
     },
     {
      "grade": "PK",
-     "step": "pk-rotate-shapes"
+     "step": "pk-recognise-and-name-3-d-shapes"
     }
    ]
   },
   {
    "step": "g2-recognise-and-describe-3d-shapes",
-   "title": "Recognise and describe 3D shapes",
+   "title": "Recognize and describe 3D shapes",
    "unit": "G2.G.2",
    "strand": "Geometry",
    "grade": "G2",
@@ -7445,11 +7425,11 @@
     },
     {
      "grade": "K",
-     "step": "k-patterns-with-2d-and-3d-shapes"
+     "step": "k-recognise-and-name-2d-shapes"
     },
     {
      "grade": "PK",
-     "step": "pk-rotate-shapes"
+     "step": "pk-recognise-and-name-3-d-shapes"
     }
    ]
   },
@@ -7477,11 +7457,11 @@
     },
     {
      "grade": "K",
-     "step": "k-patterns-with-2d-and-3d-shapes"
+     "step": "k-recognise-and-name-3d-shapes"
     },
     {
      "grade": "PK",
-     "step": "pk-rotate-shapes"
+     "step": "pk-recognise-and-name-3-d-shapes"
     }
    ]
   },
@@ -7496,24 +7476,24 @@
    ],
    "requires": [
     "g2-make-3d-shapes",
-    "g1-count-vertices-on-3d-shapes"
+    "g1-describe-turns"
    ],
    "requires_kind": {
     "g2-make-3d-shapes": "wrm-order",
-    "g1-count-vertices-on-3d-shapes": "cross-grade"
+    "g1-describe-turns": "review-d15"
    },
    "chain": [
     {
      "grade": "G1",
-     "step": "g1-count-vertices-on-3d-shapes"
+     "step": "g1-describe-turns"
     },
     {
      "grade": "K",
-     "step": "k-patterns-with-2d-and-3d-shapes"
+     "step": "k-describe-turns"
     },
     {
      "grade": "PK",
-     "step": "pk-rotate-shapes"
+     "step": "pk-describe-positions"
     }
    ]
   },
@@ -7560,23 +7540,23 @@
     "2.NBT.B.5"
    ],
    "requires": [
-    "g1-order-lengths-and-heights"
+    "g1-10s-and-1s-on-the-number-line-to-100"
    ],
    "requires_kind": {
-    "g1-order-lengths-and-heights": "cross-grade"
+    "g1-10s-and-1s-on-the-number-line-to-100": "review-d15"
    },
    "chain": [
     {
      "grade": "G1",
-     "step": "g1-order-lengths-and-heights"
+     "step": "g1-10s-and-1s-on-the-number-line-to-100"
     },
     {
      "grade": "K",
-     "step": "k-compare-lengths-and-heights"
+     "step": "k-the-number-line-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-compare-height"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -7755,12 +7735,12 @@
     "2.MD.B.5"
    ],
    "requires": [
-    "g2-compare-lengths",
-    "g1-order-lengths-and-heights"
+    "g1-order-lengths-and-heights",
+    "g2-measure-in-metres-and-centimetres"
    ],
    "requires_kind": {
-    "g2-compare-lengths": "wrm-order",
-    "g1-order-lengths-and-heights": "cross-grade"
+    "g1-order-lengths-and-heights": "cross-grade",
+    "g2-measure-in-metres-and-centimetres": "review-d15"
    },
    "chain": [
     {
@@ -7980,12 +7960,12 @@
     "2.MD.B.5"
    ],
    "requires": [
-    "g2-show-measurement-data-on-a-line-plot",
-    "g1-order-lengths-and-heights"
+    "g1-order-lengths-and-heights",
+    "g2-compare-lengths"
    ],
    "requires_kind": {
-    "g2-show-measurement-data-on-a-line-plot": "wrm-order",
-    "g1-order-lengths-and-heights": "cross-grade"
+    "g1-order-lengths-and-heights": "cross-grade",
+    "g2-compare-lengths": "review-d15"
    },
    "chain": [
     {
@@ -8044,23 +8024,23 @@
     "2.MD.C.8"
    ],
    "requires": [
-    "g1-minutes-in-an-hour"
+    "g1-count-in-2s-5s-and-10s"
    ],
    "requires_kind": {
-    "g1-minutes-in-an-hour": "cross-grade"
+    "g1-count-in-2s-5s-and-10s": "review-d15"
    },
    "chain": [
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-count-in-2s-5s-and-10s"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -8074,25 +8054,23 @@
     "2.MD.C.8"
    ],
    "requires": [
-    "g2-pounds-and-pence-us-dollars-cents",
-    "g1-minutes-in-an-hour"
+    "g2-pounds-and-pence-us-dollars-cents"
    ],
    "requires_kind": {
-    "g2-pounds-and-pence-us-dollars-cents": "wrm-order",
-    "g1-minutes-in-an-hour": "cross-grade"
+    "g2-pounds-and-pence-us-dollars-cents": "wrm-order"
    },
    "chain": [
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-count-in-2s-5s-and-10s"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -8107,24 +8085,24 @@
    ],
    "requires": [
     "g2-convert-pounds-and-pence-us-dollars-cents",
-    "g1-minutes-in-an-hour"
+    "g1-add-two-2-digit-numbers-across-a-10"
    ],
    "requires_kind": {
     "g2-convert-pounds-and-pence-us-dollars-cents": "wrm-order",
-    "g1-minutes-in-an-hour": "cross-grade"
+    "g1-add-two-2-digit-numbers-across-a-10": "review-d15"
    },
    "chain": [
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-partition-into-tens-and-ones"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -8138,25 +8116,23 @@
     "2.MD.C.8"
    ],
    "requires": [
-    "g2-add-money-us-dollars-cents",
-    "g1-minutes-in-an-hour"
+    "g2-add-money-us-dollars-cents"
    ],
    "requires_kind": {
-    "g2-add-money-us-dollars-cents": "wrm-order",
-    "g1-minutes-in-an-hour": "cross-grade"
+    "g2-add-money-us-dollars-cents": "wrm-order"
    },
    "chain": [
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-partition-into-tens-and-ones"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -8181,15 +8157,15 @@
    "chain": [
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-mixed-addition-and-subtraction"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-subtraction-finding-the-difference"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -8215,11 +8191,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -8247,11 +8223,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -8279,11 +8255,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -8311,11 +8287,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -8343,11 +8319,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -8375,11 +8351,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -8407,11 +8383,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -8584,12 +8560,12 @@
     "2.OA.C.4"
    ],
    "requires": [
-    "g2-use-arrays",
-    "g1-count-in-2s-5s-and-10s"
+    "g1-count-in-2s-5s-and-10s",
+    "g2-multiplication-equal-groups"
    ],
    "requires_kind": {
-    "g2-use-arrays": "wrm-order",
-    "g1-count-in-2s-5s-and-10s": "cross-grade"
+    "g1-count-in-2s-5s-and-10s": "cross-grade",
+    "g2-multiplication-equal-groups": "review-d15"
    },
    "chain": [
     {
@@ -8750,25 +8726,23 @@
     "2.OA.C.3"
    ],
    "requires": [
-    "g2-multiply-by-4",
     "g1-count-in-2s-5s-and-10s"
    ],
    "requires_kind": {
-    "g2-multiply-by-4": "wrm-order",
     "g1-count-in-2s-5s-and-10s": "cross-grade"
    },
    "chain": [
     {
      "grade": "G1",
-     "step": "g1-doubling-and-halving"
+     "step": "g1-count-in-2s-5s-and-10s"
     },
     {
      "grade": "K",
-     "step": "k-make-doubles"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-play-with-and-build-doubles"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -8942,17 +8916,17 @@
     "2.MD.D.10"
    ],
    "requires": [
-    "g2-draw-pictograms",
-    "g1-interpret-pictograms-1-1"
+    "g1-interpret-pictograms-1-1",
+    "g1-block-diagrams"
    ],
    "requires_kind": {
-    "g2-draw-pictograms": "wrm-order",
-    "g1-interpret-pictograms-1-1": "cross-grade"
+    "g1-interpret-pictograms-1-1": "cross-grade",
+    "g1-block-diagrams": "review-d15"
    },
    "chain": [
     {
      "grade": "G1",
-     "step": "g1-interpret-pictograms-1-1"
+     "step": "g1-block-diagrams"
     },
     {
      "grade": "K",
@@ -9086,11 +9060,11 @@
     },
     {
      "grade": "K",
-     "step": "k-add-or-subtract-1-or-2"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -9105,24 +9079,24 @@
    ],
    "requires": [
     "g3-add-two-4-digit-numbers-one-exchange",
-    "g2-inverse-operations"
+    "g2-add-two-numbers-across-a-100"
    ],
    "requires_kind": {
     "g3-add-two-4-digit-numbers-one-exchange": "wrm-order",
-    "g2-inverse-operations": "cross-grade"
+    "g2-add-two-numbers-across-a-100": "review-d15"
    },
    "chain": [
     {
      "grade": "G2",
-     "step": "g2-inverse-operations"
+     "step": "g2-add-two-numbers-across-a-100"
     },
     {
      "grade": "G1",
-     "step": "g1-mixed-addition-and-subtraction"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
-     "step": "k-subtraction-finding-the-difference"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
@@ -9158,11 +9132,11 @@
     },
     {
      "grade": "K",
-     "step": "k-add-or-subtract-1-or-2"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
-     "step": "pk-add-more"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -9177,24 +9151,24 @@
    ],
    "requires": [
     "g3-subtract-two-4-digit-numbers-one-exchange",
-    "g2-inverse-operations"
+    "g2-subtract-two-numbers-across-a-100"
    ],
    "requires_kind": {
     "g3-subtract-two-4-digit-numbers-one-exchange": "wrm-order",
-    "g2-inverse-operations": "cross-grade"
+    "g2-subtract-two-numbers-across-a-100": "review-d15"
    },
    "chain": [
     {
      "grade": "G2",
-     "step": "g2-inverse-operations"
+     "step": "g2-subtract-two-numbers-across-a-100"
     },
     {
      "grade": "G1",
-     "step": "g1-mixed-addition-and-subtraction"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
-     "step": "k-subtraction-finding-the-difference"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
@@ -9395,24 +9369,24 @@
    ],
    "requires": [
     "g3-round-to-the-nearest-10",
-    "g2-number-line-to-100"
+    "g2-number-line-to-1000"
    ],
    "requires_kind": {
     "g3-round-to-the-nearest-10": "wrm-order",
-    "g2-number-line-to-100": "cross-grade"
+    "g2-number-line-to-1000": "review-d15"
    },
    "chain": [
     {
      "grade": "G2",
-     "step": "g2-number-line-to-100"
+     "step": "g2-number-line-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-10s-on-the-number-line-to-100"
+     "step": "g1-estimate-numbers-on-a-number-line"
     },
     {
      "grade": "K",
-     "step": "k-the-number-line-to-100"
+     "step": "k-estimate-on-a-number-line-to-50"
     },
     {
      "grade": "PK",
@@ -9488,7 +9462,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9526,7 +9500,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9564,7 +9538,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9602,7 +9576,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9640,7 +9614,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9678,7 +9652,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9715,7 +9689,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9750,7 +9724,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9788,7 +9762,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9826,7 +9800,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9864,7 +9838,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9902,7 +9876,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9931,7 +9905,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-recognise-three-quarters"
+     "step": "g1-equal-and-unequal-parts"
     },
     {
      "grade": "K",
@@ -9940,7 +9914,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -9978,7 +9952,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10016,7 +9990,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10054,7 +10028,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10083,7 +10057,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-recognise-three-quarters"
+     "step": "g1-equal-and-unequal-parts"
     },
     {
      "grade": "K",
@@ -10092,7 +10066,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10128,7 +10102,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10166,7 +10140,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10204,7 +10178,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10242,7 +10216,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10279,7 +10253,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10316,7 +10290,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10351,7 +10325,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10389,7 +10363,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10509,27 +10483,29 @@
     "3.G.A.2"
    ],
    "requires": [
-    "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
+    "g2-understand-the-whole",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
    ],
    "requires_kind": {
-    "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit": "cross-grade"
+    "g2-understand-the-whole": "review-d15",
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares": "review-d15"
    },
    "chain": [
     {
      "grade": "G2",
-     "step": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
+     "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
     },
     {
      "grade": "G1",
-     "step": "g1-measure-in-centimetres"
+     "step": "g1-compose-and-recompose-shapes"
     },
     {
      "grade": "K",
-     "step": "k-compare-lengths-and-heights"
+     "step": "k-compose-shapes-from-smaller-shapes"
     },
     {
      "grade": "PK",
-     "step": "pk-compare-height"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10543,27 +10519,27 @@
     "3.MD.C.5"
    ],
    "requires": [
-    "g2-solve-shorter-by-problems-using-bar-models"
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
    ],
    "requires_kind": {
-    "g2-solve-shorter-by-problems-using-bar-models": "cross-grade"
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares": "review-d15"
    },
    "chain": [
     {
      "grade": "G2",
-     "step": "g2-solve-shorter-by-problems-using-bar-models"
+     "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
     },
     {
      "grade": "G1",
-     "step": "g1-order-lengths-and-heights"
+     "step": "g1-compose-and-recompose-shapes"
     },
     {
      "grade": "K",
-     "step": "k-compare-lengths-and-heights"
+     "step": "k-compose-shapes-from-smaller-shapes"
     },
     {
      "grade": "PK",
-     "step": "pk-compare-height"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10615,12 +10591,10 @@
     "3.MD.C.6"
    ],
    "requires": [
-    "g3-count-squares",
-    "g2-solve-shorter-by-problems-using-bar-models"
+    "g3-count-squares"
    ],
    "requires_kind": {
-    "g3-count-squares": "wrm-order",
-    "g2-solve-shorter-by-problems-using-bar-models": "cross-grade"
+    "g3-count-squares": "wrm-order"
    },
    "chain": [
     {
@@ -10707,11 +10681,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -10745,11 +10719,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -11063,15 +11037,15 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-partition-into-tens-and-ones"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -11101,11 +11075,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -11137,11 +11111,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -11173,11 +11147,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -11209,11 +11183,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -11245,11 +11219,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -11263,12 +11237,12 @@
     "3.MD.B.4"
    ],
    "requires": [
-    "g3-perimeter-of-polygons",
-    "g2-measure-in-metres-and-centimetres"
+    "g2-measure-in-metres-and-centimetres",
+    "g3-fractions-on-a-number-line"
    ],
    "requires_kind": {
-    "g3-perimeter-of-polygons": "wrm-order",
-    "g2-measure-in-metres-and-centimetres": "cross-grade"
+    "g2-measure-in-metres-and-centimetres": "cross-grade",
+    "g3-fractions-on-a-number-line": "review-d15"
    },
    "chain": [
     {
@@ -11349,15 +11323,15 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-mixed-addition-and-subtraction"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-subtraction-finding-the-difference"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-how-many-did-i-take-away"
     }
    ]
   },
@@ -11386,15 +11360,15 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-subtraction-finding-the-difference"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -11423,15 +11397,15 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-count-in-2s-5s-and-10s"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-verbal-counting-patterns"
     }
    ]
   },
@@ -11460,15 +11434,15 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-partition-into-tens-and-ones"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -11497,15 +11471,15 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-partition-into-tens-and-ones"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -11534,15 +11508,15 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-partition-into-tens-and-ones"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -11889,16 +11863,18 @@
    ],
    "requires": [
     "g3-11-times-table-and-division-facts",
-    "g2-the-4-times-table"
+    "g2-multiples-of-10",
+    "g2-multiples-of-2"
    ],
    "requires_kind": {
     "g3-11-times-table-and-division-facts": "wrm-order",
-    "g2-the-4-times-table": "cross-grade"
+    "g2-multiples-of-10": "review-d15",
+    "g2-multiples-of-2": "review-d15"
    },
    "chain": [
     {
      "grade": "G2",
-     "step": "g2-the-4-times-table"
+     "step": "g2-multiples-of-10"
     },
     {
      "grade": "G1",
@@ -12251,11 +12227,9 @@
     "3.OA.D.8"
    ],
    "requires": [
-    "g3-use-factor-pairs",
     "g2-multiplication-equal-groups"
    ],
    "requires_kind": {
-    "g3-use-factor-pairs": "wrm-order",
     "g2-multiplication-equal-groups": "cross-grade"
    },
    "chain": [
@@ -12445,7 +12419,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-interpret-pictograms-1-1"
+     "step": "g1-block-diagrams"
     },
     {
      "grade": "K",
@@ -12468,20 +12442,20 @@
    ],
    "requires": [
     "g3-interpret-charts",
-    "g2-two-way-tables"
+    "g2-interpret-bar-charts"
    ],
    "requires_kind": {
     "g3-interpret-charts": "wrm-order",
-    "g2-two-way-tables": "cross-grade"
+    "g2-interpret-bar-charts": "review-d15"
    },
    "chain": [
     {
      "grade": "G2",
-     "step": "g2-two-way-tables"
+     "step": "g2-interpret-bar-charts"
     },
     {
      "grade": "G1",
-     "step": "g1-interpret-pictograms-1-1"
+     "step": "g1-block-diagrams"
     },
     {
      "grade": "K",
@@ -12556,15 +12530,15 @@
     },
     {
      "grade": "G2",
-     "step": "g2-inverse-operations"
+     "step": "g2-add-two-numbers-across-a-100"
     },
     {
      "grade": "G1",
-     "step": "g1-mixed-addition-and-subtraction"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
-     "step": "k-subtraction-finding-the-difference"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
@@ -12596,15 +12570,15 @@
     },
     {
      "grade": "G2",
-     "step": "g2-inverse-operations"
+     "step": "g2-subtract-two-numbers-across-a-100"
     },
     {
      "grade": "G1",
-     "step": "g1-mixed-addition-and-subtraction"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
-     "step": "k-subtraction-finding-the-difference"
+     "step": "k-number-bonds-to-10"
     },
     {
      "grade": "PK",
@@ -12822,27 +12796,27 @@
     "4.NBT.A.2"
    ],
    "requires": [
-    "g3-round-to-the-nearest-10-100-or-1000"
+    "g3-represent-numbers-to-1000"
    ],
    "requires_kind": {
-    "g3-round-to-the-nearest-10-100-or-1000": "cross-grade"
+    "g3-represent-numbers-to-1000": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-round-to-the-nearest-10-100-or-1000"
+     "step": "g3-represent-numbers-to-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-number-line-to-1000"
+     "step": "g2-represent-numbers-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-estimate-numbers-on-a-number-line"
+     "step": "g1-write-numbers-to-100-in-expanded-form"
     },
     {
      "grade": "K",
-     "step": "k-estimate-on-a-number-line-to-50"
+     "step": "k-tens-to-100"
     },
     {
      "grade": "PK",
@@ -12861,28 +12835,28 @@
    ],
    "requires": [
     "g4-numbers-to-10000",
-    "g3-round-to-the-nearest-10-100-or-1000"
+    "g3-represent-numbers-to-1000"
    ],
    "requires_kind": {
     "g4-numbers-to-10000": "wrm-order",
-    "g3-round-to-the-nearest-10-100-or-1000": "cross-grade"
+    "g3-represent-numbers-to-1000": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-round-to-the-nearest-10-100-or-1000"
+     "step": "g3-represent-numbers-to-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-number-line-to-1000"
+     "step": "g2-represent-numbers-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-estimate-numbers-on-a-number-line"
+     "step": "g1-write-numbers-to-100-in-expanded-form"
     },
     {
      "grade": "K",
-     "step": "k-estimate-on-a-number-line-to-50"
+     "step": "k-tens-to-100"
     },
     {
      "grade": "PK",
@@ -12901,28 +12875,28 @@
    ],
    "requires": [
     "g4-numbers-to-100000",
-    "g3-number-line-to-1000"
+    "g3-represent-numbers-to-1000"
    ],
    "requires_kind": {
     "g4-numbers-to-100000": "wrm-order",
-    "g3-number-line-to-1000": "cross-grade"
+    "g3-represent-numbers-to-1000": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-number-line-to-1000"
+     "step": "g3-represent-numbers-to-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-number-line-to-1000"
+     "step": "g2-represent-numbers-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-estimate-numbers-on-a-number-line"
+     "step": "g1-write-numbers-to-100-in-expanded-form"
     },
     {
      "grade": "K",
-     "step": "k-estimate-on-a-number-line-to-50"
+     "step": "k-tens-to-100"
     },
     {
      "grade": "PK",
@@ -12941,28 +12915,28 @@
    ],
    "requires": [
     "g4-numbers-to-1000000",
-    "g3-number-line-to-1000"
+    "g3-represent-numbers-to-1000"
    ],
    "requires_kind": {
     "g4-numbers-to-1000000": "wrm-order",
-    "g3-number-line-to-1000": "cross-grade"
+    "g3-represent-numbers-to-1000": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-number-line-to-1000"
+     "step": "g3-represent-numbers-to-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-number-line-to-1000"
+     "step": "g2-represent-numbers-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-estimate-numbers-on-a-number-line"
+     "step": "g1-write-numbers-to-100-in-expanded-form"
     },
     {
      "grade": "K",
-     "step": "k-estimate-on-a-number-line-to-50"
+     "step": "k-tens-to-100"
     },
     {
      "grade": "PK",
@@ -12982,28 +12956,28 @@
    ],
    "requires": [
     "g4-read-and-write-numbers-to-1000000",
-    "g3-round-to-the-nearest-10"
+    "g3-multiply-by-10"
    ],
    "requires_kind": {
     "g4-read-and-write-numbers-to-1000000": "wrm-order",
-    "g3-round-to-the-nearest-10": "cross-grade"
+    "g3-multiply-by-10": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-round-to-the-nearest-10"
+     "step": "g3-represent-numbers-to-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-estimate-on-a-number-line-to-1000"
+     "step": "g2-represent-numbers-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-estimate-numbers-on-a-number-line"
+     "step": "g1-count-in-2s-5s-and-10s"
     },
     {
      "grade": "K",
-     "step": "k-estimate-on-a-number-line-to-50"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
@@ -13022,28 +12996,28 @@
    ],
    "requires": [
     "g4-powers-of-10",
-    "g3-round-to-the-nearest-10-100-or-1000"
+    "g3-partition-numbers-to-1000"
    ],
    "requires_kind": {
     "g4-powers-of-10": "wrm-order",
-    "g3-round-to-the-nearest-10-100-or-1000": "cross-grade"
+    "g3-partition-numbers-to-1000": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-round-to-the-nearest-10-100-or-1000"
+     "step": "g3-partition-numbers-to-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-number-line-to-1000"
+     "step": "g2-partition-numbers-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-estimate-numbers-on-a-number-line"
+     "step": "g1-flexibly-partition-numbers-to-100"
     },
     {
      "grade": "K",
-     "step": "k-estimate-on-a-number-line-to-50"
+     "step": "k-tens-to-100"
     },
     {
      "grade": "PK",
@@ -13142,16 +13116,16 @@
    ],
    "requires": [
     "g4-number-line-to-1000000",
-    "g3-round-to-the-nearest-10-100-or-1000"
+    "g3-number-line-to-1000"
    ],
    "requires_kind": {
     "g4-number-line-to-1000000": "wrm-order",
-    "g3-round-to-the-nearest-10-100-or-1000": "cross-grade"
+    "g3-number-line-to-1000": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-round-to-the-nearest-10-100-or-1000"
+     "step": "g3-number-line-to-1000"
     },
     {
      "grade": "G2",
@@ -13343,28 +13317,28 @@
    ],
    "requires": [
     "g4-round-within-1000000",
-    "g3-round-to-the-nearest-10"
+    "g3-multiply-by-10"
    ],
    "requires_kind": {
     "g4-round-within-1000000": "wrm-order",
-    "g3-round-to-the-nearest-10": "cross-grade"
+    "g3-multiply-by-10": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-round-to-the-nearest-10"
+     "step": "g3-round-to-the-nearest-10-100-or-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-estimate-on-a-number-line-to-1000"
+     "step": "g2-number-line-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-estimate-numbers-on-a-number-line"
+     "step": "g1-count-in-2s-5s-and-10s"
     },
     {
      "grade": "K",
-     "step": "k-estimate-on-a-number-line-to-50"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
@@ -13385,28 +13359,28 @@
    ],
    "requires": [
     "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
-    "g3-round-to-the-nearest-10"
+    "g3-multiply-by-10"
    ],
    "requires_kind": {
     "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value": "wrm-order",
-    "g3-round-to-the-nearest-10": "cross-grade"
+    "g3-multiply-by-10": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-round-to-the-nearest-10"
+     "step": "g3-round-to-the-nearest-10-100-or-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-estimate-on-a-number-line-to-1000"
+     "step": "g2-number-line-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-estimate-numbers-on-a-number-line"
+     "step": "g1-count-in-2s-5s-and-10s"
     },
     {
      "grade": "K",
-     "step": "k-estimate-on-a-number-line-to-50"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
@@ -13449,7 +13423,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13490,7 +13464,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13531,7 +13505,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13572,7 +13546,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13613,7 +13587,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13654,7 +13628,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13695,7 +13669,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13736,7 +13710,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13777,7 +13751,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13818,7 +13792,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13833,16 +13807,16 @@
    ],
    "requires": [
     "g4-add-and-subtract-fractions-with-the-same-denominator",
-    "g3-fractions-on-a-number-line"
+    "g3-equivalent-fraction-families"
    ],
    "requires_kind": {
     "g4-add-and-subtract-fractions-with-the-same-denominator": "wrm-order",
-    "g3-fractions-on-a-number-line": "cross-grade"
+    "g3-equivalent-fraction-families": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-fractions-on-a-number-line"
+     "step": "g3-equivalent-fraction-families"
     },
     {
      "grade": "G2",
@@ -13859,7 +13833,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13874,16 +13848,16 @@
    ],
    "requires": [
     "g4-add-fractions-within-1",
-    "g3-fractions-on-a-number-line"
+    "g3-understand-improper-fractions"
    ],
    "requires_kind": {
     "g4-add-fractions-within-1": "wrm-order",
-    "g3-fractions-on-a-number-line": "cross-grade"
+    "g3-understand-improper-fractions": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-fractions-on-a-number-line"
+     "step": "g3-understand-improper-fractions"
     },
     {
      "grade": "G2",
@@ -13900,7 +13874,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13915,16 +13889,16 @@
    ],
    "requires": [
     "g4-add-fractions-with-total-greater-than-1",
-    "g3-fractions-on-a-number-line"
+    "g3-understand-improper-fractions"
    ],
    "requires_kind": {
     "g4-add-fractions-with-total-greater-than-1": "wrm-order",
-    "g3-fractions-on-a-number-line": "cross-grade"
+    "g3-understand-improper-fractions": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-fractions-on-a-number-line"
+     "step": "g3-understand-improper-fractions"
     },
     {
      "grade": "G2",
@@ -13941,7 +13915,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13956,16 +13930,16 @@
    ],
    "requires": [
     "g4-add-to-a-mixed-number",
-    "g3-fractions-on-a-number-line"
+    "g3-understand-improper-fractions"
    ],
    "requires_kind": {
     "g4-add-to-a-mixed-number": "wrm-order",
-    "g3-fractions-on-a-number-line": "cross-grade"
+    "g3-understand-improper-fractions": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-fractions-on-a-number-line"
+     "step": "g3-understand-improper-fractions"
     },
     {
      "grade": "G2",
@@ -13982,7 +13956,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -13997,16 +13971,16 @@
    ],
    "requires": [
     "g4-add-two-mixed-numbers",
-    "g3-fractions-on-a-number-line"
+    "g3-equivalent-fraction-families"
    ],
    "requires_kind": {
     "g4-add-two-mixed-numbers": "wrm-order",
-    "g3-fractions-on-a-number-line": "cross-grade"
+    "g3-equivalent-fraction-families": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-fractions-on-a-number-line"
+     "step": "g3-equivalent-fraction-families"
     },
     {
      "grade": "G2",
@@ -14023,7 +13997,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14038,16 +14012,16 @@
    ],
    "requires": [
     "g4-subtract-fractions",
-    "g3-fractions-on-a-number-line"
+    "g3-understand-improper-fractions"
    ],
    "requires_kind": {
     "g4-subtract-fractions": "wrm-order",
-    "g3-fractions-on-a-number-line": "cross-grade"
+    "g3-understand-improper-fractions": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-fractions-on-a-number-line"
+     "step": "g3-understand-improper-fractions"
     },
     {
      "grade": "G2",
@@ -14064,7 +14038,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14105,7 +14079,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14120,16 +14094,16 @@
    ],
    "requires": [
     "g4-subtract-from-a-mixed-number-breaking-the-whole",
-    "g3-fractions-on-a-number-line"
+    "g3-understand-improper-fractions"
    ],
    "requires_kind": {
     "g4-subtract-from-a-mixed-number-breaking-the-whole": "wrm-order",
-    "g3-fractions-on-a-number-line": "cross-grade"
+    "g3-understand-improper-fractions": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-fractions-on-a-number-line"
+     "step": "g3-understand-improper-fractions"
     },
     {
      "grade": "G2",
@@ -14146,7 +14120,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14185,7 +14159,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14226,7 +14200,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14267,7 +14241,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14308,7 +14282,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14349,7 +14323,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14390,7 +14364,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14431,7 +14405,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14461,7 +14435,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
@@ -14470,7 +14444,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -14511,7 +14485,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14552,7 +14526,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14593,7 +14567,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14634,7 +14608,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14676,7 +14650,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14718,7 +14692,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14760,7 +14734,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14802,7 +14776,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14844,7 +14818,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14885,7 +14859,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -14926,7 +14900,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -15126,7 +15100,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
@@ -15135,7 +15109,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -15209,7 +15183,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-estimate-numbers-on-a-number-line"
     },
     {
      "grade": "K",
@@ -15218,7 +15192,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -15251,7 +15225,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
@@ -15260,7 +15234,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -15293,7 +15267,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
@@ -15302,7 +15276,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -15335,7 +15309,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
@@ -15344,7 +15318,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -15377,7 +15351,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
@@ -15386,7 +15360,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -15419,7 +15393,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
@@ -15428,7 +15402,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -15458,7 +15432,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
@@ -15467,7 +15441,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -15499,7 +15473,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
@@ -15508,7 +15482,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -15601,11 +15575,11 @@
    ],
    "requires": [
     "g4-understand-and-use-degrees",
-    "g3-quadrilaterals"
+    "g2-right-angles"
    ],
    "requires_kind": {
     "g4-understand-and-use-degrees": "wrm-order",
-    "g3-quadrilaterals": "cross-grade"
+    "g2-right-angles": "review-d15"
    },
    "chain": [
     {
@@ -15614,19 +15588,19 @@
     },
     {
      "grade": "G2",
-     "step": "g2-draw-polygons"
+     "step": "g2-right-angles"
     },
     {
      "grade": "G1",
-     "step": "g1-draw-2d-shapes"
+     "step": "g1-describe-turns"
     },
     {
      "grade": "K",
-     "step": "k-build-and-draw-shapes"
+     "step": "k-describe-turns"
     },
     {
      "grade": "PK",
-     "step": "pk-replicate-and-build-scenes-and-constructions"
+     "step": "pk-describe-positions"
     }
    ]
   },
@@ -15654,7 +15628,7 @@
     },
     {
      "grade": "G2",
-     "step": "g2-draw-polygons"
+     "step": "g2-right-angles"
     },
     {
      "grade": "G1",
@@ -15662,7 +15636,7 @@
     },
     {
      "grade": "K",
-     "step": "k-build-and-draw-shapes"
+     "step": "k-describe-turns"
     },
     {
      "grade": "PK",
@@ -15682,11 +15656,11 @@
    ],
    "requires": [
     "g4-measure-angles-up-to-180",
-    "g3-quadrilaterals"
+    "g3-measure-to-the-half-and-quarter-inch"
    ],
    "requires_kind": {
     "g4-measure-angles-up-to-180": "wrm-order",
-    "g3-quadrilaterals": "cross-grade"
+    "g3-measure-to-the-half-and-quarter-inch": "review-d15"
    },
    "chain": [
     {
@@ -15695,7 +15669,7 @@
     },
     {
      "grade": "G2",
-     "step": "g2-draw-polygons"
+     "step": "g2-right-angles"
     },
     {
      "grade": "G1",
@@ -15703,7 +15677,7 @@
     },
     {
      "grade": "K",
-     "step": "k-build-and-draw-shapes"
+     "step": "k-describe-turns"
     },
     {
      "grade": "PK",
@@ -15831,6 +15805,44 @@
    ]
   },
   {
+   "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+   "title": "Angles are additive: find an unknown angle in a decomposed angle",
+   "unit": "G4.MD.2",
+   "strand": "Geometry",
+   "grade": "G4",
+   "ccss": [
+    "4.MD.C.7"
+   ],
+   "requires": [
+    "g4-measure-angles-up-to-180"
+   ],
+   "requires_kind": {
+    "g4-measure-angles-up-to-180": "review-d15"
+   },
+   "chain": [
+    {
+     "grade": "G3",
+     "step": "g3-quadrilaterals"
+    },
+    {
+     "grade": "G2",
+     "step": "g2-right-angles"
+    },
+    {
+     "grade": "G1",
+     "step": "g1-draw-2d-shapes"
+    },
+    {
+     "grade": "K",
+     "step": "k-describe-turns"
+    },
+    {
+     "grade": "PK",
+     "step": "pk-replicate-and-build-scenes-and-constructions"
+    }
+   ]
+  },
+  {
    "step": "g4-estimate-angles",
    "title": "Estimate angles",
    "unit": "G4.G.1",
@@ -15882,11 +15894,15 @@
    ],
    "requires": [
     "g4-estimate-angles",
-    "g3-quadrilaterals"
+    "g3-quadrilaterals",
+    "g4-measure-angles-up-to-180",
+    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle"
    ],
    "requires_kind": {
     "g4-estimate-angles": "wrm-order",
-    "g3-quadrilaterals": "cross-grade"
+    "g3-quadrilaterals": "cross-grade",
+    "g4-measure-angles-up-to-180": "review-d15",
+    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle": "review-d15"
    },
    "chain": [
     {
@@ -16143,11 +16159,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -16273,7 +16289,7 @@
   },
   {
    "step": "g4-kilograms-and-kilometres",
-   "title": "Kilograms and kilometres",
+   "title": "Kilograms and kilometers",
    "unit": "G4.MD.3",
    "strand": "Measurement",
    "grade": "G4",
@@ -16281,39 +16297,39 @@
     "4.MD.A.1"
    ],
    "requires": [
-    "g4-line-plots-with-fractions",
-    "g3-convert-between-pounds-and-pence"
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+    "g4-multiply-by-10-100-and-1000"
    ],
    "requires_kind": {
-    "g4-line-plots-with-fractions": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l": "review-d15",
+    "g4-multiply-by-10-100-and-1000": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-measure-in-centimetres-and-millimetres"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-measure-in-centimetres"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
   {
    "step": "g4-millimetres-and-millilitres",
-   "title": "Millimetres and millilitres",
+   "title": "Millimeters and milliliters",
    "unit": "G4.MD.3",
    "strand": "Measurement",
    "grade": "G4",
@@ -16322,32 +16338,32 @@
    ],
    "requires": [
     "g4-kilograms-and-kilometres",
-    "g3-convert-between-pounds-and-pence"
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
    ],
    "requires_kind": {
     "g4-kilograms-and-kilometres": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-measure-in-centimetres-and-millimetres"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-measure-in-centimetres"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -16361,33 +16377,31 @@
     "4.MD.A.1"
    ],
    "requires": [
-    "g4-millimetres-and-millilitres",
-    "g3-convert-between-pounds-and-pence"
+    "g4-millimetres-and-millilitres"
    ],
    "requires_kind": {
-    "g4-millimetres-and-millilitres": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g4-millimetres-and-millilitres": "wrm-order"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-measure-in-centimetres-and-millimetres"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-measure-in-centimetres"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -16403,32 +16417,32 @@
    ],
    "requires": [
     "g4-customary-capacity-cups-pints-quarts-and-gallons",
-    "g3-convert-between-pounds-and-pence"
+    "g2-metres-centimetres-and-millimetres"
    ],
    "requires_kind": {
     "g4-customary-capacity-cups-pints-quarts-and-gallons": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g2-metres-centimetres-and-millimetres": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-metres-centimetres-and-millimetres"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-order-lengths-and-heights"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -16443,32 +16457,34 @@
    ],
    "requires": [
     "g4-convert-units-of-length",
-    "g3-convert-between-pounds-and-pence"
+    "g3-hours-minutes-and-seconds",
+    "g3-years-months-weeks-and-days"
    ],
    "requires_kind": {
     "g4-convert-units-of-length": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g3-hours-minutes-and-seconds": "review-d15",
+    "g3-years-months-weeks-and-days": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-years-months-weeks-and-days"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-metres-centimetres-and-millimetres"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-order-lengths-and-heights"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -16483,32 +16499,32 @@
    ],
    "requires": [
     "g4-convert-units-of-time",
-    "g3-convert-between-pounds-and-pence"
+    "g3-measure-to-the-half-and-quarter-inch"
    ],
    "requires_kind": {
     "g4-convert-units-of-time": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g3-measure-to-the-half-and-quarter-inch": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-measure-to-the-half-and-quarter-inch"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-measure-in-metres-and-centimetres"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-measure-in-centimetres"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -16540,15 +16556,15 @@
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-measure-in-centimetres"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -16563,33 +16579,31 @@
     "4.MD.A.2"
    ],
    "requires": [
-    "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
-    "g3-convert-between-pounds-and-pence"
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
    ],
    "requires_kind": {
-    "g4-measurement-word-problems-distance-time-mass-money-and-capacity": "wrm-order",
-    "g3-convert-between-pounds-and-pence": "cross-grade"
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity": "wrm-order"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-solve-problems-with-money-us-dollars-cents"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-subtract-money-us-dollars-cents"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-measure-in-centimetres"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -16604,20 +16618,22 @@
    ],
    "requires": [
     "g4-convert-between-metric-and-imperial-units",
-    "g3-calculate-with-money-us-dollars-cents"
+    "g3-convert-from-the-24-hour-clock",
+    "g4-read-and-interpret-timetables"
    ],
    "requires_kind": {
     "g4-convert-between-metric-and-imperial-units": "wrm-order",
-    "g3-calculate-with-money-us-dollars-cents": "cross-grade"
+    "g3-convert-from-the-24-hour-clock": "review-d15",
+    "g4-read-and-interpret-timetables": "review-d15"
    },
    "chain": [
     {
      "grade": "G3",
-     "step": "g3-calculate-with-money-us-dollars-cents"
+     "step": "g3-convert-from-the-24-hour-clock"
     },
     {
      "grade": "G2",
-     "step": "g2-subtract-money-us-dollars-cents"
+     "step": "g2-days-and-hours"
     },
     {
      "grade": "G1",
@@ -16625,11 +16641,11 @@
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -17118,11 +17134,11 @@
     "4.OA.B.4"
    ],
    "requires": [
-    "g4-common-multiples",
+    "g4-multiples",
     "g3-factor-pairs"
    ],
    "requires_kind": {
-    "g4-common-multiples": "wrm-order",
+    "g4-multiples": "wrm-order",
     "g3-factor-pairs": "cross-grade"
    },
    "chain": [
@@ -17199,11 +17215,11 @@
     "4.OA.B.4"
    ],
    "requires": [
-    "g4-common-factors",
+    "g4-factors",
     "g3-use-factor-pairs"
    ],
    "requires_kind": {
-    "g4-common-factors": "wrm-order",
+    "g4-factors": "wrm-order",
     "g3-use-factor-pairs": "cross-grade"
    },
    "chain": [
@@ -17399,11 +17415,9 @@
     "4.OA.A.1"
    ],
    "requires": [
-    "g4-multiples-of-10-100-and-1000",
     "g3-correspondence-problems"
    ],
    "requires_kind": {
-    "g4-multiples-of-10-100-and-1000": "wrm-order",
     "g3-correspondence-problems": "cross-grade"
    },
    "chain": [
@@ -17479,12 +17493,12 @@
     "4.OA.A.3"
    ],
    "requires": [
-    "g4-efficient-division",
-    "g3-two-step-word-problems-with-the-four-operations"
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
    ],
    "requires_kind": {
-    "g4-efficient-division": "wrm-order",
-    "g3-two-step-word-problems-with-the-four-operations": "cross-grade"
+    "g3-two-step-word-problems-with-the-four-operations": "cross-grade",
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number": "review-d15"
    },
    "chain": [
     {
@@ -17519,12 +17533,12 @@
     "4.OA.A.3"
    ],
    "requires": [
-    "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
-    "g3-two-step-word-problems-with-the-four-operations"
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-divide-with-remainders"
    ],
    "requires_kind": {
-    "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier": "wrm-order",
-    "g3-two-step-word-problems-with-the-four-operations": "cross-grade"
+    "g3-two-step-word-problems-with-the-four-operations": "cross-grade",
+    "g4-divide-with-remainders": "review-d15"
    },
    "chain": [
     {
@@ -17616,7 +17630,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-interpret-pictograms-1-1"
+     "step": "g1-block-diagrams"
     },
     {
      "grade": "K",
@@ -17639,11 +17653,13 @@
    ],
    "requires": [
     "g4-read-and-interpret-tables",
-    "g3-interpret-charts"
+    "g3-interpret-charts",
+    "g3-convert-from-the-24-hour-clock"
    ],
    "requires_kind": {
     "g4-read-and-interpret-tables": "wrm-order",
-    "g3-interpret-charts": "cross-grade"
+    "g3-interpret-charts": "cross-grade",
+    "g3-convert-from-the-24-hour-clock": "review-d15"
    },
    "chain": [
     {
@@ -17656,47 +17672,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-interpret-pictograms-1-1"
-    },
-    {
-     "grade": "K",
-     "step": "k-sort-objects"
-    },
-    {
-     "grade": "PK",
-     "step": "pk-sort-objects-to-a-type"
-    }
-   ]
-  },
-  {
-   "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
-   "title": "Angles are additive: find an unknown angle in a decomposed angle",
-   "unit": "G4.MD.2",
-   "strand": "Statistics and Data",
-   "grade": "G4",
-   "ccss": [
-    "4.MD.C.7"
-   ],
-   "requires": [
-    "g4-read-and-interpret-timetables",
-    "g3-comparison-sum-and-difference"
-   ],
-   "requires_kind": {
-    "g4-read-and-interpret-timetables": "wrm-order",
-    "g3-comparison-sum-and-difference": "cross-grade"
-   },
-   "chain": [
-    {
-     "grade": "G3",
-     "step": "g3-comparison-sum-and-difference"
-    },
-    {
-     "grade": "G2",
-     "step": "g2-two-way-tables"
-    },
-    {
-     "grade": "G1",
-     "step": "g1-interpret-pictograms-1-1"
+     "step": "g1-block-diagrams"
     },
     {
      "grade": "K",
@@ -17718,12 +17694,12 @@
     "4.OA.A.3"
    ],
    "requires": [
-    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
-    "g3-interpret-charts"
+    "g3-interpret-charts",
+    "g4-read-and-interpret-tables"
    ],
    "requires_kind": {
-    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle": "wrm-order",
-    "g3-interpret-charts": "cross-grade"
+    "g3-interpret-charts": "cross-grade",
+    "g4-read-and-interpret-tables": "review-d15"
    },
    "chain": [
     {
@@ -17736,7 +17712,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-interpret-pictograms-1-1"
+     "step": "g1-block-diagrams"
     },
     {
      "grade": "K",
@@ -17771,19 +17747,19 @@
     },
     {
      "grade": "G3",
-     "step": "g3-number-line-to-1000"
+     "step": "g3-represent-numbers-to-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-number-line-to-1000"
+     "step": "g2-represent-numbers-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-estimate-numbers-on-a-number-line"
+     "step": "g1-write-numbers-to-100-in-expanded-form"
     },
     {
      "grade": "K",
-     "step": "k-estimate-on-a-number-line-to-50"
+     "step": "k-tens-to-100"
     },
     {
      "grade": "PK",
@@ -17803,32 +17779,32 @@
    ],
    "requires": [
     "g5-numbers-to-1000000",
-    "g4-numbers-to-10000"
+    "g4-numbers-to-1000000"
    ],
    "requires_kind": {
     "g5-numbers-to-1000000": "wrm-order",
-    "g4-numbers-to-10000": "cross-grade"
+    "g4-numbers-to-1000000": "review-d15"
    },
    "chain": [
     {
      "grade": "G4",
-     "step": "g4-numbers-to-10000"
+     "step": "g4-numbers-to-1000000"
     },
     {
      "grade": "G3",
-     "step": "g3-round-to-the-nearest-10-100-or-1000"
+     "step": "g3-represent-numbers-to-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-number-line-to-1000"
+     "step": "g2-represent-numbers-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-estimate-numbers-on-a-number-line"
+     "step": "g1-write-numbers-to-100-in-expanded-form"
     },
     {
      "grade": "K",
-     "step": "k-estimate-on-a-number-line-to-50"
+     "step": "k-tens-to-100"
     },
     {
      "grade": "PK",
@@ -17861,19 +17837,19 @@
     },
     {
      "grade": "G3",
-     "step": "g3-number-line-to-1000"
+     "step": "g3-represent-numbers-to-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-number-line-to-1000"
+     "step": "g2-represent-numbers-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-estimate-numbers-on-a-number-line"
+     "step": "g1-write-numbers-to-100-in-expanded-form"
     },
     {
      "grade": "K",
-     "step": "k-estimate-on-a-number-line-to-50"
+     "step": "k-tens-to-100"
     },
     {
      "grade": "PK",
@@ -17905,19 +17881,19 @@
     },
     {
      "grade": "G3",
-     "step": "g3-round-to-the-nearest-10"
+     "step": "g3-represent-numbers-to-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-estimate-on-a-number-line-to-1000"
+     "step": "g2-represent-numbers-to-1000"
     },
     {
      "grade": "G1",
-     "step": "g1-estimate-numbers-on-a-number-line"
+     "step": "g1-count-in-2s-5s-and-10s"
     },
     {
      "grade": "K",
-     "step": "k-estimate-on-a-number-line-to-50"
+     "step": "k-count-from-50-to-100"
     },
     {
      "grade": "PK",
@@ -17936,24 +17912,24 @@
    ],
    "requires": [
     "g5-powers-of-10",
-    "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+    "g4-number-line-to-1000000"
    ],
    "requires_kind": {
     "g5-powers-of-10": "wrm-order",
-    "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value": "cross-grade"
+    "g4-number-line-to-1000000": "review-d15"
    },
    "chain": [
     {
      "grade": "G4",
-     "step": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+     "step": "g4-number-line-to-1000000"
     },
     {
      "grade": "G3",
-     "step": "g3-round-to-the-nearest-10"
+     "step": "g3-number-line-to-1000"
     },
     {
      "grade": "G2",
-     "step": "g2-estimate-on-a-number-line-to-1000"
+     "step": "g2-number-line-to-1000"
     },
     {
      "grade": "G1",
@@ -18099,7 +18075,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18145,7 +18121,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18190,7 +18166,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18235,7 +18211,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18280,7 +18256,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18294,21 +18270,23 @@
     "5.NBT.A.2"
    ],
    "requires": [
-    "g5-round-decimals",
-    "g4-round-to-1-decimal-place"
+    "g4-thousandths-on-a-place-value-chart",
+    "g5-powers-of-10",
+    "g5-divide-by-10-100-and-1000"
    ],
    "requires_kind": {
-    "g5-round-decimals": "wrm-order",
-    "g4-round-to-1-decimal-place": "cross-grade"
+    "g4-thousandths-on-a-place-value-chart": "review-d15",
+    "g5-powers-of-10": "review-d15",
+    "g5-divide-by-10-100-and-1000": "review-d15"
    },
    "chain": [
     {
      "grade": "G4",
-     "step": "g4-round-to-1-decimal-place"
+     "step": "g4-thousandths-on-a-place-value-chart"
     },
     {
      "grade": "G3",
-     "step": "g3-understand-the-whole"
+     "step": "g3-fractions-on-a-number-line"
     },
     {
      "grade": "G2",
@@ -18325,7 +18303,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18370,7 +18348,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18415,7 +18393,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18460,7 +18438,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18505,7 +18483,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18550,7 +18528,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18595,7 +18573,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18638,7 +18616,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18683,7 +18661,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18728,7 +18706,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18773,7 +18751,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18818,7 +18796,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18863,7 +18841,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18891,7 +18869,7 @@
     },
     {
      "grade": "G3",
-     "step": "g3-fractions-on-a-number-line"
+     "step": "g3-understand-improper-fractions"
     },
     {
      "grade": "G2",
@@ -18908,7 +18886,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18936,7 +18914,7 @@
     },
     {
      "grade": "G3",
-     "step": "g3-fractions-on-a-number-line"
+     "step": "g3-understand-improper-fractions"
     },
     {
      "grade": "G2",
@@ -18953,7 +18931,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -18969,15 +18947,15 @@
     "5.NF.B.5.B"
    ],
    "requires": [
-    "g4-percentages-as-decimals"
+    "g4-thousandths-as-fractions"
    ],
    "requires_kind": {
-    "g4-percentages-as-decimals": "cross-grade"
+    "g4-thousandths-as-fractions": "cross-grade"
    },
    "chain": [
     {
      "grade": "G4",
-     "step": "g4-percentages-as-decimals"
+     "step": "g4-thousandths-as-fractions"
     },
     {
      "grade": "G3",
@@ -18998,7 +18976,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19043,7 +19021,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19088,7 +19066,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19133,7 +19111,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19178,7 +19156,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19223,7 +19201,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19268,7 +19246,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19313,7 +19291,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19360,7 +19338,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19405,7 +19383,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19450,7 +19428,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19494,7 +19472,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19509,20 +19487,20 @@
    ],
    "requires": [
     "g5-decimal-and-fraction-equivalents",
-    "g4-subtract-fractions"
+    "g4-convert-improper-fractions-to-mixed-numbers"
    ],
    "requires_kind": {
     "g5-decimal-and-fraction-equivalents": "wrm-order",
-    "g4-subtract-fractions": "cross-grade"
+    "g4-convert-improper-fractions-to-mixed-numbers": "review-d15"
    },
    "chain": [
     {
      "grade": "G4",
-     "step": "g4-subtract-fractions"
+     "step": "g4-convert-improper-fractions-to-mixed-numbers"
     },
     {
      "grade": "G3",
-     "step": "g3-fractions-on-a-number-line"
+     "step": "g3-understand-improper-fractions"
     },
     {
      "grade": "G2",
@@ -19539,7 +19517,7 @@
     },
     {
      "grade": "PK",
-     "step": "pk-even-and-odd-sharing"
+     "step": "pk-sharing"
     }
    ]
   },
@@ -19930,7 +19908,7 @@
     },
     {
      "grade": "G2",
-     "step": "g2-draw-polygons"
+     "step": "g2-right-angles"
     },
     {
      "grade": "G1",
@@ -19938,7 +19916,7 @@
     },
     {
      "grade": "K",
-     "step": "k-build-and-draw-shapes"
+     "step": "k-describe-turns"
     },
     {
      "grade": "PK",
@@ -20019,7 +19997,7 @@
     },
     {
      "grade": "G2",
-     "step": "g2-draw-polygons"
+     "step": "g2-right-angles"
     },
     {
      "grade": "G1",
@@ -20027,7 +20005,7 @@
     },
     {
      "grade": "K",
-     "step": "k-build-and-draw-shapes"
+     "step": "k-describe-turns"
     },
     {
      "grade": "PK",
@@ -20046,11 +20024,9 @@
     "5.G.B.4"
    ],
    "requires": [
-    "g5-draw-shapes-accurately",
     "g4-regular-and-irregular-polygons"
    ],
    "requires_kind": {
-    "g5-draw-shapes-accurately": "wrm-order",
     "g4-regular-and-irregular-polygons": "cross-grade"
    },
    "chain": [
@@ -20102,23 +20078,23 @@
     },
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-metres-centimetres-and-millimetres"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-order-lengths-and-heights"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -20147,23 +20123,23 @@
     },
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-metres-centimetres-and-millimetres"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-order-lengths-and-heights"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -20191,23 +20167,23 @@
     },
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-metres-centimetres-and-millimetres"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-order-lengths-and-heights"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -20221,10 +20197,12 @@
     "5.MD.A.1"
    ],
    "requires": [
-    "g4-convert-units-of-length"
+    "g4-convert-units-of-length",
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
    ],
    "requires_kind": {
-    "g4-convert-units-of-length": "cross-grade"
+    "g4-convert-units-of-length": "cross-grade",
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds": "review-d15"
    },
    "chain": [
     {
@@ -20233,29 +20211,29 @@
     },
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-measure-to-the-half-and-quarter-inch"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-metres-centimetres-and-millimetres"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-order-lengths-and-heights"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
   {
    "step": "g5-miles-and-kilometres",
-   "title": "Miles and kilometres",
+   "title": "Miles and kilometers",
    "unit": "G5.MD.1",
    "strand": "Measurement",
    "grade": "G5",
@@ -20277,23 +20255,23 @@
     },
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-metres-centimetres-and-millimetres"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-order-lengths-and-heights"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -20308,11 +20286,13 @@
    ],
    "requires": [
     "g5-miles-and-kilometres",
-    "g4-convert-units-of-length"
+    "g4-convert-units-of-length",
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
    ],
    "requires_kind": {
     "g5-miles-and-kilometres": "wrm-order",
-    "g4-convert-units-of-length": "cross-grade"
+    "g4-convert-units-of-length": "cross-grade",
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds": "review-d15"
    },
    "chain": [
     {
@@ -20321,23 +20301,23 @@
     },
     {
      "grade": "G3",
-     "step": "g3-convert-between-pounds-and-pence"
+     "step": "g3-measure-to-the-half-and-quarter-inch"
     },
     {
      "grade": "G2",
-     "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+     "step": "g2-metres-centimetres-and-millimetres"
     },
     {
      "grade": "G1",
-     "step": "g1-minutes-in-an-hour"
+     "step": "g1-order-lengths-and-heights"
     },
     {
      "grade": "K",
-     "step": "k-months-of-the-year"
+     "step": "k-compare-lengths-and-heights"
     },
     {
      "grade": "PK",
-     "step": "pk-order-and-sequence-time"
+     "step": "pk-compare-height"
     }
    ]
   },
@@ -20369,7 +20349,7 @@
     },
     {
      "grade": "G2",
-     "step": "g2-solve-longer-by-problems-using-bar-models"
+     "step": "g2-metres-centimetres-and-millimetres"
     },
     {
      "grade": "G1",
@@ -20458,7 +20438,7 @@
     },
     {
      "grade": "G2",
-     "step": "g2-solve-shorter-by-problems-using-bar-models"
+     "step": "g2-solve-longer-by-problems-using-bar-models"
     },
     {
      "grade": "G1",
@@ -20532,28 +20512,28 @@
    ],
    "requires": [
     "g5-volume-counting-cubes",
-    "g4-estimate-capacity"
+    "g4-area-of-rectangles"
    ],
    "requires_kind": {
     "g5-volume-counting-cubes": "wrm-order",
-    "g4-estimate-capacity": "cross-grade"
+    "g4-area-of-rectangles": "review-d15"
    },
    "chain": [
     {
      "grade": "G4",
-     "step": "g4-estimate-capacity"
+     "step": "g4-area-of-rectangles"
     },
     {
      "grade": "G3",
-     "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+     "step": "g3-distributive-and-additive-area"
     },
     {
      "grade": "G2",
-     "step": "g2-measure-in-centimetres-and-millimetres"
+     "step": "g2-units-of-time"
     },
     {
      "grade": "G1",
-     "step": "g1-measure-in-centimetres"
+     "step": "g1-minutes-in-an-hour"
     },
     {
      "grade": "K",
@@ -20577,28 +20557,28 @@
    ],
    "requires": [
     "g5-volume-of-a-cuboid",
-    "g4-estimate-capacity"
+    "g4-area-of-compound-shapes"
    ],
    "requires_kind": {
     "g5-volume-of-a-cuboid": "wrm-order",
-    "g4-estimate-capacity": "cross-grade"
+    "g4-area-of-compound-shapes": "review-d15"
    },
    "chain": [
     {
      "grade": "G4",
-     "step": "g4-estimate-capacity"
+     "step": "g4-area-of-compound-shapes"
     },
     {
      "grade": "G3",
-     "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+     "step": "g3-make-shapes"
     },
     {
      "grade": "G2",
-     "step": "g2-measure-in-centimetres-and-millimetres"
+     "step": "g2-solve-shorter-by-problems-using-bar-models"
     },
     {
      "grade": "G1",
-     "step": "g1-measure-in-centimetres"
+     "step": "g1-order-lengths-and-heights"
     },
     {
      "grade": "K",
@@ -20682,19 +20662,19 @@
     },
     {
      "grade": "G2",
-     "step": "g2-inverse-operations"
+     "step": "g2-add-two-numbers-across-a-100"
     },
     {
      "grade": "G1",
-     "step": "g1-mixed-addition-and-subtraction"
+     "step": "g1-add-two-2-digit-numbers-across-a-10"
     },
     {
      "grade": "K",
-     "step": "k-subtraction-finding-the-difference"
+     "step": "k-partition-into-tens-and-ones"
     },
     {
      "grade": "PK",
-     "step": "pk-how-many-did-i-take-away"
+     "step": "pk-build-numbers-beyond-10-14-20"
     }
    ]
   },
@@ -20708,11 +20688,9 @@
     "5.NBT.B.5"
    ],
    "requires": [
-    "g5-add-and-subtract-integers",
     "g4-multiply-a-2-digit-number-by-a-2-digit-number"
    ],
    "requires_kind": {
-    "g5-add-and-subtract-integers": "wrm-order",
     "g4-multiply-a-2-digit-number-by-a-2-digit-number": "cross-grade"
    },
    "chain": [
@@ -21244,25 +21222,25 @@
     "4.NBT.A.3"
    ],
    "requires": [
-    "g5-common-multiples",
+    "g5-divide-by-10-100-and-1000",
     "g4-round-to-check-answers"
    ],
    "requires_kind": {
-    "g5-common-multiples": "wrm-order",
+    "g5-divide-by-10-100-and-1000": "wrm-order",
     "g4-round-to-check-answers": "cross-grade"
    },
    "chain": [
     {
      "grade": "G4",
-     "step": "g4-common-multiples"
+     "step": "g4-divide-by-10-100-and-1000"
     },
     {
      "grade": "G3",
-     "step": "g3-multiples-of-3"
+     "step": "g3-multiply-by-10"
     },
     {
      "grade": "G2",
-     "step": "g2-the-3-times-table"
+     "step": "g2-multiples-of-10"
     },
     {
      "grade": "G1",
@@ -22014,7 +21992,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-interpret-pictograms-1-1"
+     "step": "g1-block-diagrams"
     },
     {
      "grade": "K",
@@ -22058,7 +22036,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-interpret-pictograms-1-1"
+     "step": "g1-block-diagrams"
     },
     {
      "grade": "K",
@@ -22080,12 +22058,12 @@
     "5.G.A.2"
    ],
    "requires": [
-    "g5-the-mean",
-    "g4-two-way-tables"
+    "g4-two-way-tables",
+    "g5-the-first-quadrant"
    ],
    "requires_kind": {
-    "g5-the-mean": "wrm-order",
-    "g4-two-way-tables": "cross-grade"
+    "g4-two-way-tables": "cross-grade",
+    "g5-the-first-quadrant": "review-d15"
    },
    "chain": [
     {
@@ -22102,7 +22080,7 @@
     },
     {
      "grade": "G1",
-     "step": "g1-interpret-pictograms-1-1"
+     "step": "g1-block-diagrams"
     },
     {
      "grade": "K",

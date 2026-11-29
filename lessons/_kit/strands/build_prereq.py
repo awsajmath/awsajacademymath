@@ -155,6 +155,165 @@ HAND = {
 }
 
 
+# D15 prerequisite review (29 Nov): links checked against the CCSS progressions and the lessons; reasons in
+# lessons/_kit/handoff/PREREQ_REVIEW_D15.md. Applied after the wrm-order and cross-grade edges: step -> (drop, add).
+REVIEW_D15 = {
+    'pk-compare-amounts': (['pk-create-sorting-rules'], ['pk-match-objects']),
+    'pk-combine-2-groups': (['pk-double-to-8-make-a-double'], ['pk-composition-of-6-7-and-8']),
+    'k-less-than-greater-than-equal-to': (['pk-bonds-to-10-3-parts'], ['pk-compare-numbers-to-10']),
+    'k-1-more': (['pk-1-less'], ['pk-1-more']),
+    'k-count-backwards-within-10': (['pk-build-numbers-beyond-10-10-13'], ['pk-1-less']),
+    'k-order-objects-and-numbers': (['pk-match-objects'], ['pk-compare-numbers-to-10']),
+    'k-compare-numbers-to-20': (['k-estimate-on-a-number-line-to-20'], ['k-count-within-20']),
+    'k-1-more-1-less': (['k-estimate-on-a-number-line-to-50'], ['k-count-from-20-to-50']),
+    'g1-compare-objects': (['g1-estimate-numbers-on-a-number-line'], ['g1-recognise-tens-and-ones']),
+    'g2-number-line-to-100': (['g2-count-in-50s'], []),
+    'g3-round-to-the-nearest-100': (['g2-number-line-to-100'], ['g2-number-line-to-1000']),
+    'g4-numbers-to-10000': (['g3-round-to-the-nearest-10-100-or-1000'], ['g3-represent-numbers-to-1000']),
+    'g4-numbers-to-100000': (['g3-round-to-the-nearest-10-100-or-1000'], ['g3-represent-numbers-to-1000']),
+    'g4-numbers-to-1000000': (['g3-number-line-to-1000'], ['g3-represent-numbers-to-1000']),
+    'g4-read-and-write-numbers-to-1000000': (['g3-number-line-to-1000'], ['g3-represent-numbers-to-1000']),
+    'g4-compare-and-order-numbers-to-100000': (['g3-round-to-the-nearest-10-100-or-1000'], ['g3-number-line-to-1000']),
+    'g4-powers-of-10': (['g3-round-to-the-nearest-10'], ['g3-multiply-by-10']),
+    'g4-10-100-1000-10000-100000-more-or-less': (['g3-round-to-the-nearest-10-100-or-1000'], ['g3-partition-numbers-to-1000']),
+    'g4-place-value-10-times-and-one-tenth-of-a-digit-s-value': (['g3-round-to-the-nearest-10'], ['g3-multiply-by-10']),
+    'g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30': (['g3-round-to-the-nearest-10'], ['g3-multiply-by-10']),
+    'g5-numbers-to-10000000': (['g4-numbers-to-10000'], ['g4-numbers-to-1000000']),
+    'g5-number-line-to-10000000': (['g4-place-value-10-times-and-one-tenth-of-a-digit-s-value'], ['g4-number-line-to-1000000']),
+    'g1-add-by-making-10': (['k-doubles'], ['k-number-bonds-to-10']),
+    'g1-add-to-the-next-10': (['k-doubles'], ['k-number-bonds-to-10']),
+    'g1-add-across-a-10': (['k-doubles'], ['k-number-bonds-to-10']),
+    'g1-subtract-across-10': (['k-doubles'], ['k-number-bonds-to-10']),
+    'g1-add-and-subtract-1s': (['k-subtraction-finding-the-difference'], ['k-add-by-counting-on-within-20', 'k-subtraction-counting-back']),
+    'g1-10-more-10-less': (['k-add-by-counting-on-within-20'], ['k-partition-into-tens-and-ones']),
+    'g1-solve-one-step-word-problems-within-20-using-bar-models': (['g1-add-three-1-digit-numbers'], ['g1-fact-families-addition-and-subtraction-bonds-within-20']),
+    'g1-add-and-subtract-10s': (['k-add-and-subtract-within-5-written-vertically-column-form'], ['k-tens-to-100']),
+    'g1-add-two-2-digit-numbers-not-across-a-10': (['k-add-or-subtract-1-or-2'], ['k-partition-into-tens-and-ones']),
+    'g1-add-two-2-digit-numbers-across-a-10': (['k-add-or-subtract-1-or-2'], ['k-partition-into-tens-and-ones']),
+    'g2-add-and-subtract-100s': (['g1-mixed-addition-and-subtraction'], ['g1-add-and-subtract-10s']),
+    'g2-apply-number-bonds-within-10': (['g2-add-up-to-four-two-digit-numbers'], []),
+    'g3-add-two-4-digit-numbers-more-than-one-exchange': (['g2-inverse-operations'], ['g2-add-two-numbers-across-a-100']),
+    'g3-subtract-two-4-digit-numbers-more-than-one-exchange': (['g2-inverse-operations'], ['g2-subtract-two-numbers-across-a-100']),
+    'g2-multiples-of-2': (['g2-use-arrays'], ['g2-multiplication-equal-groups']),
+    'g2-odd-and-even-numbers': (['g2-multiply-by-4'], []),
+    'g3-correspondence-problems': (['g3-use-factor-pairs'], []),
+    'g4-multiplicative-comparison-times-as-many': (['g4-multiples-of-10-100-and-1000'], []),
+    'g4-solve-problems-with-multiplication': (['g4-efficient-division'], ['g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number']),
+    'g4-multi-step-word-problems-divide-and-interpret-the-remainder': (['g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier'], ['g4-divide-with-remainders']),
+    'g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number': (['g5-add-and-subtract-integers'], []),
+    'g5-mental-calculations-and-estimation': (['g5-common-multiples'], []),
+    'g1-introduction-to-parts-and-whole': (['pk-even-and-odd-sharing'], ['pk-composition-to-10']),
+    'g1-equal-and-unequal-parts': (['pk-even-and-odd-sharing'], ['pk-sharing']),
+    'g1-recognise-a-half': (['pk-even-and-odd-sharing'], []),
+    'g1-recognise-a-quarter': (['pk-even-and-odd-sharing'], []),
+    'g1-find-a-quarter': (['pk-even-and-odd-sharing'], ['pk-sharing']),
+    'g1-find-the-whole': (['pk-even-and-odd-sharing'], []),
+    'g1-unit-fractions': (['pk-even-and-odd-sharing'], []),
+    'g1-recognise-three-quarters': (['pk-even-and-odd-sharing'], []),
+    'g2-partition-a-rectangle-into-rows-and-columns-of-squares': (['g1-recognise-three-quarters'], ['g1-compose-and-recompose-shapes', 'g1-equal-and-unequal-parts']),
+    'g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern': (['g5-round-decimals', 'g4-round-to-1-decimal-place'], ['g4-thousandths-on-a-place-value-chart', 'g5-powers-of-10', 'g5-divide-by-10-100-and-1000']),
+    'g5-fractions-as-division': (['g4-subtract-fractions'], ['g4-convert-improper-fractions-to-mixed-numbers']),
+    'pk-compare-mass-spring': (['pk-compare-capacity'], ['pk-compare-mass']),
+    'pk-explore-capacity': (['pk-find-a-balance'], ['pk-compare-capacity']),
+    'k-compare-lengths-and-heights': (['k-sort-into-categories-count-each-group-and-find-the-total'], []),
+    'k-full-and-empty': (['k-compare-mass'], []),
+    'g1-o-clock-and-half-past': (['k-months-of-the-year'], ['k-count-within-20']),
+    'g1-hours-in-a-day': (['k-months-of-the-year'], []),
+    'g1-minutes-in-an-hour': (['k-months-of-the-year'], ['g1-count-in-2s-5s-and-10s']),
+    'g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones': (['g1-order-lengths-and-heights'], ['g1-10s-and-1s-on-the-number-line-to-100']),
+    'g2-add-lengths': (['g2-compare-lengths'], ['g2-measure-in-metres-and-centimetres']),
+    'g2-solve-longer-by-problems-using-bar-models': (['g2-show-measurement-data-on-a-line-plot'], ['g2-compare-lengths']),
+    'g2-pounds-and-pence-us-dollars-cents': (['g1-minutes-in-an-hour'], ['g1-count-in-2s-5s-and-10s']),
+    'g2-convert-pounds-and-pence-us-dollars-cents': (['g1-minutes-in-an-hour'], []),
+    'g2-add-money-us-dollars-cents': (['g1-minutes-in-an-hour'], ['g1-add-two-2-digit-numbers-across-a-10']),
+    'g2-subtract-money-us-dollars-cents': (['g1-minutes-in-an-hour'], []),
+    'g3-partition-shapes-into-equal-areas': (['g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit'], ['g2-understand-the-whole', 'g2-partition-a-rectangle-into-rows-and-columns-of-squares']),
+    'g3-what-is-area': (['g2-solve-shorter-by-problems-using-bar-models'], ['g2-partition-a-rectangle-into-rows-and-columns-of-squares']),
+    'g3-make-shapes': (['g2-solve-shorter-by-problems-using-bar-models'], []),
+    'g3-measure-to-the-half-and-quarter-inch': (['g3-perimeter-of-polygons'], ['g3-fractions-on-a-number-line']),
+    'g4-kilograms-and-kilometres': (['g4-line-plots-with-fractions', 'g3-convert-between-pounds-and-pence'], ['g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l', 'g4-multiply-by-10-100-and-1000']),
+    'g4-millimetres-and-millilitres': (['g3-convert-between-pounds-and-pence'], ['g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l']),
+    'g4-customary-capacity-cups-pints-quarts-and-gallons': (['g3-convert-between-pounds-and-pence'], []),
+    'g4-convert-units-of-length': (['g3-convert-between-pounds-and-pence'], ['g2-metres-centimetres-and-millimetres']),
+    'g4-convert-units-of-time': (['g3-convert-between-pounds-and-pence'], ['g3-hours-minutes-and-seconds', 'g3-years-months-weeks-and-days']),
+    'g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds': (['g3-convert-between-pounds-and-pence'], ['g3-measure-to-the-half-and-quarter-inch']),
+    'g4-convert-between-metric-and-imperial-units': (['g3-convert-between-pounds-and-pence'], []),
+    'g4-calculate-with-timetables': (['g3-calculate-with-money-us-dollars-cents'], ['g3-convert-from-the-24-hour-clock', 'g4-read-and-interpret-timetables']),
+    'g5-volume-of-a-cuboid': (['g4-estimate-capacity'], ['g4-area-of-rectangles']),
+    'g5-volume-of-composite-solids': (['g4-estimate-capacity'], ['g4-area-of-compound-shapes']),
+    'g5-convert-customary-units-of-length-inches-feet-yards-miles': ([], ['g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds']),
+    'g5-imperial-measures': ([], ['g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds']),
+    'pk-describe-position': (['pk-shapes-in-the-environment'], []),
+    'pk-my-day-and-night': (['pk-combine-shapes-with-4-sides'], []),
+    'pk-copy-and-continue-patterns': (['pk-use-3-d-shapes-for-tasks'], ['pk-copy-and-continue-simple-patterns']),
+    'pk-describe-positions': (['pk-replicate-and-build-scenes-and-constructions'], ['pk-describe-position']),
+    'g1-sort-3d-shapes': (['k-sort-2d-shapes'], ['k-sort-3-d-shapes']),
+    'g1-compose-and-recompose-shapes': (['k-sort-2d-shapes'], ['k-compose-shapes-from-smaller-shapes']),
+    'g1-count-faces-on-3d-shapes': (['k-patterns-with-2d-and-3d-shapes'], ['k-recognise-and-name-3d-shapes']),
+    'g1-recognise-2d-and-3d-shapes': (['k-patterns-with-2d-and-3d-shapes'], ['k-recognise-and-name-2d-shapes']),
+    'g1-count-edges-on-3d-shapes': (['k-patterns-with-2d-and-3d-shapes'], ['k-recognise-and-name-3d-shapes']),
+    'g1-count-vertices-on-3d-shapes': (['k-patterns-with-2d-and-3d-shapes'], ['k-recognise-and-name-3d-shapes']),
+    'g2-right-angles': (['g1-count-vertices-on-3d-shapes'], ['g1-describe-turns']),
+    'g4-classify-angles': (['g3-quadrilaterals'], ['g2-right-angles']),
+    'g4-lengths-and-angles-in-shapes': ([], ['g4-measure-angles-up-to-180', 'g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle']),
+    'g5-classify-two-dimensional-figures-in-a-hierarchy': (['g5-draw-shapes-accurately'], []),
+    'g1-draw-pictograms-1-1': (['g1-block-diagrams'], ['g1-make-tally-charts']),
+    'g2-interpret-bar-charts': (['g2-draw-pictograms'], ['g1-block-diagrams']),
+    'g3-comparison-sum-and-difference': (['g2-two-way-tables'], ['g2-interpret-bar-charts']),
+    'g4-two-way-tables': (['g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle'], ['g4-read-and-interpret-tables']),
+    'g4-read-and-interpret-timetables': ([], ['g3-convert-from-the-24-hour-clock']),
+    'g5-line-graphs': (['g5-the-mean'], ['g5-the-first-quadrant']),
+    'g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle': (['g4-read-and-interpret-timetables', 'g3-comparison-sum-and-difference'], ['g4-measure-angles-up-to-180']),
+    'pk-talk-about-time': ([], ['pk-my-day-and-night']),
+    'pk-explore-simple-patterns': (['pk-compare-size'], []),
+    'g3-12-times-table-and-division-facts': (['g2-the-4-times-table'], ['g2-multiples-of-10', 'g2-multiples-of-2']),
+    'g4-add-fractions-within-1': (['g3-fractions-on-a-number-line'], ['g3-equivalent-fraction-families']),
+    'g4-subtract-fractions': (['g3-fractions-on-a-number-line'], ['g3-equivalent-fraction-families']),
+    'g4-add-fractions-with-total-greater-than-1': (['g3-fractions-on-a-number-line'], ['g3-understand-improper-fractions']),
+    'g4-add-to-a-mixed-number': (['g3-fractions-on-a-number-line'], ['g3-understand-improper-fractions']),
+    'g4-add-two-mixed-numbers': (['g3-fractions-on-a-number-line'], ['g3-understand-improper-fractions']),
+    'g4-subtract-from-a-mixed-number': (['g3-fractions-on-a-number-line'], ['g3-understand-improper-fractions']),
+    'g4-subtract-two-mixed-numbers': (['g3-fractions-on-a-number-line'], ['g3-understand-improper-fractions']),
+    'g1-bonds-to-100-tens': (['g1-missing-number-problems'], ['k-tens-to-100']),
+    'g4-draw-lines-and-angles-accurately': (['g3-quadrilaterals'], ['g3-measure-to-the-half-and-quarter-inch']),
+}
+# D15: steps whose unit sits in another strand on the Sheet but whose content belongs here (applied after the edges).
+STRAND_D15 = {
+    'g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle': 'Geometry',
+    'pk-my-day-and-night': 'Measurement',
+    'pk-explore-simple-patterns': 'Geometry',
+    'pk-copy-and-continue-simple-patterns': 'Geometry',
+    'pk-create-simple-patterns': 'Geometry',
+}
+# D15: steps to build that no Strand Map cell shows (the cell has published steps, but not this one).
+EXTRA_TO_BUILD = [{'units': 'G4.G.1', 'strand': 'Geometry', 'grade': 'G4', 'step': 'Position and direction: describe position on a grid with coordinates (no G4 step does this; G5 The first quadrant needs it)'}]
+# D15 (Tim, 29 Nov): steps the builder no longer finds as published (off-grade codes: percent 6.RP, common multiples 6.NS)
+# stay in the FULL CHAIN only, never on the critical path. Kept from the previous prereq.json, at their old place.
+FULL_CHAIN_KEEP = [
+    'g4-common-factors', 'g4-common-multiples', 'g5-common-factors', 'g5-common-multiples',
+    'g4-understand-percentages', 'g4-percentages-as-fractions', 'g4-percentages-as-decimals',
+    'g4-equivalent-fractions-decimals-and-percentages', 'g5-understand-percentages', 'g5-fractions-to-percentages',
+    'g5-equivalent-fractions-decimals-and-percentages', 'g5-order-fractions-decimals-and-percentages',
+    'g5-percentage-of-an-amount-one-step', 'g5-percentage-of-an-amount-multi-step', 'g5-percentages-missing-values',
+]
+
+
+def keep_full_chain(out):
+    """Put FULL_CHAIN_KEEP steps that the builder did not produce back in, from the previous prereq.json, after the
+    step that came before them there."""
+    p = os.path.join(S.HERE, 'prereq.json')
+    if not os.path.exists(p): return out, []
+    prev = S.jload(p)['steps']
+    have = {e['step'] for e in out}
+    kept = []
+    for i, e in enumerate(prev):
+        if e['step'] in FULL_CHAIN_KEEP and e['step'] not in have:
+            after = next((prev[j]['step'] for j in range(i - 1, -1, -1) if prev[j]['step'] in have), None)
+            k = next((n for n, x in enumerate(out) if x['step'] == after), -1)
+            out.insert(k + 1, e); have.add(e['step']); kept.append(e['step'])
+    return out, kept
+
+
 def words(t):
     out = set()
     for w in re.findall(r'[a-z0-9]+', S.norm(t)):
@@ -238,6 +397,15 @@ def main():
             if alt and score(r, alt, cf) - 1.5 > sc: best, sc, flag = alt, score(r, alt, cf) - 1.5, 'other strand'
         req[r['slug']].append((best['slug'], 'cross-grade', f'score {sc:.1f}'))
         inferred.append((r, best, sc, ('weak match' if sc < 2 else flag)))
+    # D15 review: drop and add links, then move misfiled steps to their content strand
+    d15_miss = []
+    for s, (dr, ad) in REVIEW_D15.items():
+        if s not in steps: d15_miss.append(s); continue
+        have = [p for p, _, _ in req.get(s, [])]
+        d15_miss += [f'{s} does not require {p}' for p in dr if p not in have]
+        req[s] = [e for e in req.get(s, []) if e[0] not in dr] + [(a, 'review-d15', 'D15 review') for a in ad if a not in have]
+    for s, sn in STRAND_D15.items():
+        if s in steps: steps[s]['strand'] = sn
     # graph checks
     G = {s: [p for p, _, _ in req.get(s, [])] for s in steps}
     bad = [p for s in G for p in G[s] if p not in steps]
@@ -282,16 +450,19 @@ def main():
         out.append({'step': r['slug'], 'title': r['title'], 'unit': r['unit'], 'strand': r['strand'], 'grade': r['grade'],
                     'ccss': r['ccss'], 'requires': [p for p, _, _ in req.get(r['slug'], [])],
                     'requires_kind': {p: k for p, k, _ in req.get(r['slug'], [])}, 'chain': chain})
+    out, kept = keep_full_chain(out)
     json.dump({'about': 'Prerequisite chains, one entry per published small step (HANDOFF_STREAMS section 3). Built by build_prereq.py: '
                         'do not hand-edit chain. requires = direct prerequisites; requires_kind says where each edge came from. '
                         'A step with unit null is on no pacing (see coverage.md Leftovers); its strand is the proposed one.',
-               'count': len(out), 'to_build': [{'units': k, 'strand': v[0], 'grade': v[1]} for k, v in sorted(to_build.items())],
+               'count': len(out), 'to_build': [{'units': k, 'strand': v[0], 'grade': v[1]} for k, v in sorted(to_build.items())] + EXTRA_TO_BUILD,
                'steps': out}, open(os.path.join(S.HERE, 'prereq.json'), 'w'), indent=1, ensure_ascii=False)
     review(out, steps, inferred, to_build, cells, pool, bridges)
     print(f'prereq.json: {len(out)} steps; edges {sum(len(e["requires"]) for e in out)} '
           f'({sum(1 for e in out for k in e["requires_kind"].values() if k == "cross-grade")} cross-grade); '
           f'cycles {len(cyc)}; missing targets {len(bad)}; bad HAND entries {len(badhand)}; chains failing {len(fail)}; '
           f'bridges {len(bridges)}; to build {len(to_build)}')
+    if kept: print(f'  kept in the full chain only (FULL_CHAIN_KEEP): {len(kept)} steps')
+    for m in d15_miss: print('  D15 review entry not applied (step not published or link not there):', m)
     for b in badhand: print('  HAND entry not a published step:', b)
     for f in fail[:20]: print('  chain fails:', f)
     for c in cyc[:5]: print('  cycle:', ' -> '.join(c))
@@ -311,6 +482,11 @@ def review(out, steps, inferred, to_build, cells, pool, bridges):
     o += ['## To build', '', 'Strand Map cells with no published step yet. Chains show these as `to_build`:', '']
     o += [f'- {v[0]} {v[1]}: {k}' for k, v in sorted(to_build.items(), key=lambda kv: (kv[1][0], S.GN[kv[1][1]]))] or ['- none']
     o.append('')
+    o += [f'- {e["strand"]} {e["grade"]}: {e["step"]} (hand entry, EXTRA_TO_BUILD)' for e in EXTRA_TO_BUILD]
+    o.append('')
+    o += ['## D15 review', '', f'{len(REVIEW_D15)} steps have links set by the D15 review (`REVIEW_D15`; reasons in '
+          '`handoff/PREREQ_REVIEW_D15.md`). The tables below list the inferred cross-grade edges before that review; links it dropped '
+          f'are not in prereq.json. Moved to their content strand (`STRAND_D15`): {", ".join(sorted(STRAND_D15))}.', '']
     o += ['## Chain bridges', '', 'A chain whose edges leave the strand and skip a grade takes the best step of the strand\'s units in that grade '
           '(marked `"bridge": true` in prereq.json). Also inferred:', '']
     o += [f'- {a} ({steps[a]["strand"]}): {g} {b}' for a, g, b in bridges] or ['- none']
