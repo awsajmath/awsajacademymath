@@ -250,6 +250,42 @@ For Tim: 75 G1 points are adult-checked (mostly "Circle all ...", "Circle the sh
 "Fill in the number line" and number tracks are said with one blank per missing number (each number can also be held up);
 match ways for "Match the shape to its name" pair the name with the shape's letter.
 
+## Tim's decisions, 29 Nov (all grades PK to G2)
+- **Several answers become tappable.** A problem with several right answers ("Circle all the shapes with 4 sides",
+  "Circle the parts of the house") now shows tiles: the shape letters on its picture, the printed words or numbers, or the
+  printed options ("a) 9 + 4 ..."). Each right tile turns green ("2 of 3 found") and the ✓ comes when all are found.
+  Data: `answers=[...]` (2 or more of the choices) on a tap entry. 76 problems: PK 0, K 22, G1 34, G2 20.
+- **Several blanks, one number at a time.** A problem with several number blanks ("10 less: ___ 10 more: ___", "Complete
+  the table", "___ tens ___ ones", "1 kg ___ g") and letter orders ("Order the lengths: B, A, C") now goes step by step.
+  The board shows buttons 1, 2, 3 and a tile row for each blank, moves on after a right tile, and gives the ✓ when all
+  blanks are done. Data: `steps=[{prompt, choices, answer, card}, ...]` on a hold_up or tap entry; the strip shows
+  "· 3 steps" and each step's answer. 772 problems: PK 2, K 17, G1 525, G2 228.
+- **Master set + lesson extras.** `lessons/cards/master.pdf` (laminate once) now has number cards 0-20, yes / no,
+  same / different, more / less / fewer, true / false, the signs <, =, >, fraction cards (1 half, 1 third, 2 thirds,
+  1 quarter, 2 quarters, 3 quarters) and clocks (o'clock and half past, 1 to 12). `master_digits.pdf` has 2 sets of digit
+  cards 0-9 and the arrow cards. Each lesson's cards.pdf opens with "From the master set: 4 · 5 · 6 · yes · no" and then
+  prints only the cards the master set lacks (word cards, pictures, coins, other times and fractions). A lesson that needs
+  nothing else gets the one list page. nopencil_test.js looks for each card in the lesson sheet or the master set.
+- **More word-card pictures** (wordpics.py): 2D and 3D shape names, the signs (dots on each side), odd / even, equal /
+  unequal, clockwise / counterclockwise (a clock face with a curved arrow going the right way round), turn phrases (the
+  counterclockwise ones are mirrored), left of / right of, behind, add / subtract, part / whole, fraction words, acute /
+  obtuse, units (cm, m, kg, g, mL, L, minute, hour), noon / midnight, a.m. / p.m., 1st / 2nd / 3rd, hot / cold.
+- **Grade 1 enrichment** (53 lessons, 1223 problems) now has the No-pencil way too, made the same way. The money rules
+  are new: tap the printed amounts, solve the missing note ("QR 10 + QR ___ = QR 15"), and "Circle coins that make 30 dh"
+  means building it with the coins tool. All 128 Grade 1 lessons are done.
+- **The "How to do it" test fail** (guide_tabs, g1-10-more-10-less, 8 fails, also at rel2) was the test, not the guide:
+  the step numbers (1, 2, 3, 4) sat between the steps' words in its text match. The test now leaves them out.
+- Player: `nopencil.js` (answers, steps, the strip's step list) and `nopencil.css` (the counts, step buttons, a smaller
+  picture on the steps board). Data checks: `lessons.nopencil_check` and `_np_pics` handle answers and steps;
+  `nopencil_cards.needs` counts each step's cards.
+- Re-rendered (29 Nov): all 506 lessons with a No-pencil way (PK 110, K 119, G1 128, G2 149), render_group for each grade.
+- Tests (29 Nov): nopencil_test.js 287 / 0 on 16 lessons (PK, K, G1 incl. enrichment, G2; A+ and classic, 1366x768 and
+  1920x1080); guide_tabs_test.js 515 / 0 on 5 lessons (the 8 "How to do it" fails are gone); besttools_test.js 244 / 0.
+- Gate (29 Nov): audit + fractions + warnings for all 506: no new failures. Only G2_Fractions_and_scales and
+  G2_Partition_the_whole fail, and they fail the same way at rel2 (slash fractions in their slides). Full check
+  (with layout) is empty on 6 sample lessons (PK, K, G1, G2).
+- Still adult-checked: single-answer points whose answer gives no position on the picture (PK 362, K 213, G1 67, G2 174).
+
 ## For Tim to decide before K-G2
 - **Adult-checked points** (362 PK problems: "Find the cone", "Circle the heavier one" where the answer gives no position):
   the board shows the picture and an adult ✓. Add an explicit `at` by hand (about 2 minutes a lesson), or keep.
