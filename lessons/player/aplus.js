@@ -488,7 +488,7 @@
     /* ================================================================ the deck: tabs and panes */
     function meta(id) {
       if (id === 'guide') return { icon: '📘', name: 'Guide', full: 'Guide (teacher wording)' };
-      if (id === 'support') return { icon: '🧩', name: 'Additional supports', full: 'Additional supports (No-pencil, ELL, SPED / Tier 2, visual / concrete, if stuck)' };
+      if (id === 'support') return { icon: '🧩', name: 'Additional supports', full: 'Additional supports (No writing access, ELL access, Tier 2-3 access, Concrete/visual access, if stuck)' };
       if (id === 'contents') return { icon: '☰', name: 'Contents', full: 'Contents (parts and problems)' };
       const w = W[kOf(id)], t = w && TOOLS[w.k];
       const full = w ? ((w.el.querySelector('.ph .pt') || {}).textContent || (t ? t[0] : w.k)).trim() : id;
@@ -630,10 +630,10 @@
       const body = $('.gsplit .gsup-body', host);
       const items = body ? [...body.children].filter(x => x.matches('.gsi')) : [];
       const late = [...host.querySelectorAll('.gnopencil')].filter(x => !x.closest('.gsplit'));   // a No-pencil way added after the guide was drawn
-      if (late.length && !items.some(x => x.dataset.si === 'np')) { const d = h('div', 'gsi gsi-np', '<div class="gsih">✋ No-pencil way</div>'); d.dataset.si = 'np';
+      if (late.length && !items.some(x => x.dataset.si === 'np')) { const d = h('div', 'gsi gsi-np', '<div class="gsih">✋ No writing access</div>'); d.dataset.si = 'np';
         late.forEach(n => d.appendChild(n.cloneNode(true))); items.unshift(d); }
       if (!body) { const sup = [...host.querySelectorAll('details.gsupport')][0];
-        if (sup) { const d = h('div', 'gsi gsi-cv', '<div class="gsih">🧩 Visual / concrete</div>'); d.dataset.si = 'cv'; d.appendChild(sup.cloneNode(true)); items.push(d); } }
+        if (sup) { const d = h('div', 'gsi gsi-cv', '<div class="gsih">🧩 Concrete/visual access</div>'); d.dataset.si = 'cv'; d.appendChild(sup.cloneNode(true)); items.push(d); } }
       return items;
     }
     function supCount(host) { const n = host && +host.dataset.sups; return n || (host ? $$('.gss-c', host).length : 0) || (supItems(host).length); }
@@ -1134,7 +1134,7 @@
       const m = lmenu;
       if (show) {
         const row = (cmd, icon, label, key, extra = '') => `<button class="ap-mm" role="menuitem" data-cmd="${esc(cmd)}"${extra}>${ic(icon)}<span>${label}</span>${key ? `<kbd>${esc(key)}</kbd>` : ''}</button>`;
-        const tabRow = t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab, back out with a tap' : '') : ({ guide: 'teacher wording', support: 'ELL, SPED, visual / concrete', contents: 'parts and problems' })[t.id] || '';
+        const tabRow = t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab, back out with a tap' : '') : ({ guide: 'teacher wording', support: 'ELL access, Tier 2-3 access, Concrete/visual access', contents: 'parts and problems' })[t.id] || '';
           const icon = t.id === 'guide' ? 'guide' : t.id === 'support' ? 'support' : t.id === 'contents' ? 'list' : toolIc(w ? w.k : t.id, mm.full);
           const on = t.id === S.active && !folded();
           return `<button class="ap-mm${on ? ' sel' : ''}" role="menuitemradio" aria-checked="${on}" data-cmd="go:${esc(t.id)}">${ic(icon)}<span>${esc(PINNED.includes(t.id) ? mm.name : mm.full)}${st ? `<small>${esc(st)}</small>` : ''}</span>${on ? ic('check') : t.id === 'contents' ? '<kbd>C</kbd>' : t.id === 'guide' ? '<kbd>G</kbd>' : ''}</button>`; };
