@@ -94,7 +94,8 @@
     mount(ctx) {
       const A = p => Math.atan2(p[0] - CX, CY - p[1]) * 180 / Math.PI;
       W1.gestures(ctx, {
-        grab: el => el.closest && el.closest('[data-char]') ? { a0: ctx.s.ang, acc: 0 } : null,
+        // the picture, or anywhere on its ring (a big target on the board), turns it
+        grab: el => el.closest && (el.closest('[data-char]') || (el.classList && el.classList.contains('w4-ring'))) ? { a0: ctx.s.ang, acc: 0 } : null,
         over: (ref, p) => { const a = A(p); if (ref.prev == null) ref.prev = a; let da = a - ref.prev; if (da > 180) da -= 360; if (da < -180) da += 360; ref.prev = a; ref.acc += da;
           const c = ctx.v.box.querySelector('[data-char]'); if (c) c.setAttribute('transform', `translate(${CX} ${CY}) rotate(${ref.a0 + ref.acc})`);
           const q = Math.round(ref.acc / 90); return q ? { text: tName(Math.abs(q)) + ' ' + way(ctx.s, q > 0), go: true } : { text: 'Turn it round' }; },
