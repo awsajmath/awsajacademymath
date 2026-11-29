@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (772)
+## Rephrased (773)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -74,19 +74,21 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g1-time | standard-post 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 9; 9:30 |
 | g1-time | priority-pre 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 6; 6:30 |
 | g1-time | priority-post 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 9; 9:30 |
+| g1-time | priority-post 3 | Write the time. | Write the time. (a) ___ : (b) ___ Type the answers in order, with a ; between them. | 2; 00 |
 | g1-time | essential-pre 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 6; 6:30 |
 | g1-time | essential-post 1 | Write the time. | Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them. | half past 9; 9:30 |
-| g2-addition-and-subtraction | standard-pre 3 | Use the bar model. Write 2 subtraction facts. | Use the bar model. Write 2 subtraction facts. 70 − 40 = (a) ___ 70 − 30 = (b) ___ Type the answers in order, with a ; between them. | 30; 40 |
+| g1-time | essential-post 3 | Write the time. | Write the time. (a) ___ : (b) ___ Type the answers in order, with a ; between them. | 2; 00 |
+| g2-addition-and-subtraction | standard-pre 3 | Use the bar model. Write 2 subtraction facts. | Use the bar model. Write 2 subtraction facts. 90 − 70 = (a) ___ 90 − 20 = (b) ___ Type the answers in order, with a ; between them. | 20; 70 |
 | g2-addition-and-subtraction | standard-pre 4 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 497 |
 | g2-addition-and-subtraction | standard-pre 5 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 707 |
 | g2-addition-and-subtraction | standard-pre 7 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
-| g2-addition-and-subtraction | standard-post 3 | I know 6 + 4 = 10. Complete. | I know 6 + 4 = 10. Complete. 60 + 40 = (a) ___ 600 + 400 = (b) ___ Type the answers in order, with a ; between them. | 100; 1,000 |
+| g2-addition-and-subtraction | standard-post 3 | Use the bar model. Write 2 subtraction facts. | Use the bar model. Write 2 subtraction facts. 80 − 60 = (a) ___ 80 − 20 = (b) ___ Type the answers in order, with a ; between them. | 20; 60 |
 | g2-addition-and-subtraction | standard-post 4 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 367 |
 | g2-addition-and-subtraction | standard-post 5 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 707 |
-| g2-addition-and-subtraction | priority-pre 3 | Use the bar model. Write 2 subtraction facts. | Use the bar model. Write 2 subtraction facts. 70 − 40 = (a) ___ 70 − 30 = (b) ___ Type the answers in order, with a ; between them. | 30; 40 |
+| g2-addition-and-subtraction | priority-pre 3 | Use the bar model. Write 2 subtraction facts. | Use the bar model. Write 2 subtraction facts. 90 − 70 = (a) ___ 90 − 20 = (b) ___ Type the answers in order, with a ; between them. | 20; 70 |
 | g2-addition-and-subtraction | priority-pre 4 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 497 |
 | g2-addition-and-subtraction | priority-pre 7 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
-| g2-addition-and-subtraction | priority-post 3 | I know 6 + 4 = 10. Complete. | I know 6 + 4 = 10. Complete. 60 + 40 = (a) ___ 600 + 400 = (b) ___ Type the answers in order, with a ; between them. | 100; 1,000 |
+| g2-addition-and-subtraction | priority-post 3 | Use the bar model. Write 2 subtraction facts. | Use the bar model. Write 2 subtraction facts. 80 − 60 = (a) ___ 80 − 20 = (b) ___ Type the answers in order, with a ; between them. | 20; 60 |
 | g2-addition-and-subtraction | priority-post 4 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 367 |
 | g2-addition-and-subtraction | essential-pre 3 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 497 |
 | g2-addition-and-subtraction | essential-pre 6 | Mo scores 75 points, then 22 points. Find Mo's total. | Mo scores 75 points, then 22 points. Find Mo's total. I need to add / subtract 75 (a) ___ 22 = (b) ___ Type the answers in order, with a ; between them. | Add: 97 |
@@ -199,16 +201,15 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g2-shape | priority-pre 2 | Count the faces, edges and vertices. | Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them. | 6; , 12; , 8 |
 | g2-shape | essential-pre 1 | Name the shape. How do you know? | Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them. | hexagon, 6 |
 | g2-shape | essential-pre 2 | Count the faces, edges and vertices. | Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them. | 6; , 12; , 8 |
-| g2-statistics | standard-pre 4 | Draw the bar for Fish. 4 children chose fish. | Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number. | 4 |
 | g2-statistics | standard-post 3 | Find how many more points Sam got than Teddy. | Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 70; 40; 30 |
-| g2-statistics | standard-post 4 | Draw the bar for Blue. 2 children chose blue. | Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number. | 2 |
+| g2-statistics | standard-post 4 | Draw the bar for Fish. 4 children chose fish. | Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number. | 4 |
 | g2-statistics | priority-pre 6 | Find how many more points Sam got than Teddy. | Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 70; 40; 30 |
-| g2-statistics | priority-pre 7 | Draw the bar for Fish. 4 children chose fish. | Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number. | 4 |
-| g2-statistics | priority-pre 8 | Draw the bar for Blue. 2 children chose blue. | Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number. | 2 |
+| g2-statistics | priority-pre 8 | Draw the bar for Fish. 4 children chose fish. | Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number. | 4 |
 | g2-statistics | priority-post 4 | Draw 12 cars. 1 circle = 2 cars. | Draw 12 cars. 1 circle = 2 cars. How many do you draw? Type the number. | 6 |
+| g2-statistics | priority-post 7 | Draw the bar for Blue. 2 children chose blue. | Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number. | 2 |
 | g2-statistics | essential-pre 4 | Find how many more points Sam got than Teddy. | Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 70; 40; 30 |
-| g2-statistics | essential-pre 5 | Draw the bar for Fish. 4 children chose fish. | Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number. | 4 |
-| g2-statistics | essential-pre 6 | Draw the bar for Blue. 2 children chose blue. | Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number. | 2 |
+| g2-statistics | essential-pre 6 | Draw the bar for Fish. 4 children chose fish. | Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number. | 4 |
+| g2-statistics | essential-post 5 | Draw the bar for Blue. 2 children chose blue. | Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number. | 2 |
 | g2-time | standard-pre 1 | What time is it? | What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them. | 10; 5 |
 | g2-time | standard-pre 2 | Write the time on the digital clock. | Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them. | 8; 45 |
 | g2-time | standard-pre 5 | Complete. | Complete. 1 day = (a) ___ hours 1 week = (b) ___ days Type the answers in order, with a ; between them. | 24; 7 |
@@ -779,7 +780,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-sharing-grouping-doubles | priority-post 2 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 | pk-sharing-grouping-doubles | essential-post 3 | 1. Circle groups of 3. 2. Color the one left over. | 1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right. | left |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (435)
+## Paper only: the teacher marks the paper copy and enters right / wrong (431)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -806,8 +807,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g1-statistics | essential-pre 2 | Draw tally marks for 14. | 2 gates and 4 marks |
 | g1-statistics | essential-pre 3 | Complete the pictogram. Use the numbers. | blue 6, red 5 circles |
 | g1-statistics | essential-post 3 | Complete the pictogram. Use the numbers. | blue 3, red 2 circles |
-| g1-time | priority-pre 3 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
-| g1-time | essential-pre 3 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
+| g1-time | standard-pre 2 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
+| g1-time | priority-pre 2 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
+| g1-time | essential-pre 2 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
 | g2-addition-and-subtraction | standard-post 7 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
 | g2-addition-and-subtraction | priority-post 7 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
 | g2-addition-and-subtraction | essential-post 7 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
@@ -817,15 +819,10 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g2-place-value | standard-post 3 | Complete the part-whole model. | 50 and 7 |
 | g2-place-value | priority-post 3 | Complete the part-whole model. | 50 and 7 |
 | g2-place-value | essential-post 4 | Complete the part-whole model. | 50 and 7 |
-| g2-shape | standard-pre 7 | Draw a square. Each side is 3 squares long. | A 3 by 3 square |
-| g2-shape | standard-post 7 | Draw a square. Each side is 4 squares long. | A 4 by 4 square |
-| g2-shape | priority-pre 5 | Draw a square. Each side is 3 squares long. | A 3 by 3 square |
-| g2-shape | priority-post 5 | Draw a square. Each side is 4 squares long. | A 4 by 4 square |
-| g2-shape | essential-pre 5 | Draw a square. Each side is 3 squares long. | A 3 by 3 square |
-| g2-shape | essential-post 5 | Draw a square. Each side is 4 squares long. | A 4 by 4 square |
+| g2-shape | standard-pre 7 | Draw a rectangle that is not a square. | Any rectangle with 2 long and 2 short sides |
+| g2-shape | priority-pre 5 | Draw a rectangle that is not a square. | Any rectangle with 2 long and 2 short sides |
+| g2-shape | essential-pre 5 | Draw a rectangle that is not a square. | Any rectangle with 2 long and 2 short sides |
 | g2-statistics | priority-pre 4 | Complete the pictogram. 1 circle = 2 pets. | cats 2, dogs 5, fish 3 and a half circles |
-| g2-statistics | priority-post 7 | Draw the bars. Use the table. | bars to 3, 6, 4 and 1 |
-| g2-statistics | essential-post 5 | Draw the bars. Use the table. | bars to 3, 6, 4 and 1 |
 | g3-area | standard-pre 2 | Circle the shape with the greater area. | A |
 | g3-area | standard-pre 8 | Circle the shape with the greater area. | B |
 | g3-area | standard-post 6 | Draw 2 different rectangles. Each has an area of 12 square units. | Two of: 2 rows of 6, 3 rows of 4, 1 row of 12 |

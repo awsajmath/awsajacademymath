@@ -162,7 +162,7 @@
       "level": "WARN",
       "where": "G1.G.2 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Introduction_to_parts_and_whole as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Introduction_to_parts_and_whole as the lesson has it"
      },
      {
       "level": "WARN",
@@ -506,20 +506,24 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Look at the bar model. Complete.",
-       "form_prompt": "Look at the bar model. Complete. The whole is ___ .",
+       "prompt": "Circle the whole.",
+       "form_prompt": "Circle the whole.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "10",
-       "accept": [
-        "10"
+       "kind": "choice",
+       "choices": [
+        "4",
+        "9",
+        "5"
        ],
-       "paper_answer": "10",
-       "answer_full": "10",
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9",
        "points": 1,
-       "help": "Say: \"Look at the bar model. Complete.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Look at the bar model. Complete.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"4\", \"9\", \"5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"4\", \"9\", \"5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-1.png",
@@ -528,10 +532,10 @@
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
         "week": "W16",
-        "problem": "You Do 3",
-        "helper": "bar_model"
+        "problem": "You Do 2",
+        "helper": "part_whole"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       },
       {
@@ -927,7 +931,7 @@
       "level": "WARN",
       "where": "G1.G.2 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Introduction_to_parts_and_whole as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Introduction_to_parts_and_whole as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1271,20 +1275,24 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Look at the bar model. Complete.",
-       "form_prompt": "Look at the bar model. Complete. The whole is ___ .",
+       "prompt": "Circle the whole.",
+       "form_prompt": "Circle the whole.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "10",
-       "accept": [
-        "10"
+       "kind": "choice",
+       "choices": [
+        "4",
+        "9",
+        "5"
        ],
-       "paper_answer": "10",
-       "answer_full": "10",
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9",
        "points": 1,
-       "help": "Say: \"Look at the bar model. Complete.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Look at the bar model. Complete.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"4\", \"9\", \"5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"4\", \"9\", \"5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-1.png",
@@ -1293,10 +1301,10 @@
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
         "week": "W16",
-        "problem": "You Do 3",
-        "helper": "bar_model"
+        "problem": "You Do 2",
+        "helper": "part_whole"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       },
       {
@@ -1682,7 +1690,7 @@
       "level": "WARN",
       "where": "G1.G.2 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Introduction_to_parts_and_whole as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Introduction_to_parts_and_whole as the lesson has it"
      },
      {
       "level": "WARN",
@@ -2020,20 +2028,24 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Look at the bar model. Complete.",
-       "form_prompt": "Look at the bar model. Complete. The whole is ___ .",
+       "prompt": "Circle the whole.",
+       "form_prompt": "Circle the whole.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "10",
-       "accept": [
-        "10"
+       "kind": "choice",
+       "choices": [
+        "4",
+        "9",
+        "5"
        ],
-       "paper_answer": "10",
-       "answer_full": "10",
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9",
        "points": 1,
-       "help": "Say: \"Look at the bar model. Complete.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Look at the bar model. Complete.\" Point to the picture. Read the answer line: \"The whole is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"4\", \"9\", \"5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the whole.\" Point to the picture. Read the choices: \"4\", \"9\", \"5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-1.png",
@@ -2042,10 +2054,10 @@
         "title": "Introduction to parts and whole",
         "url": "/lessons/g1-introduction-to-parts-and-whole/",
         "week": "W15",
-        "problem": "You Do 3",
-        "helper": "bar_model"
+        "problem": "You Do 2",
+        "helper": "part_whole"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       },
       {

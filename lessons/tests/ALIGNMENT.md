@@ -8,8 +8,8 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 |---|---|---|---|---|---|
 | PK | 17 | 102 | 574 | 28 (4%) | 0 |
 | K | 11 | 66 | 406 | 182 (44%) | 0 |
-| G1 | 9 | 54 | 346 | 156 (45%) | 0 |
-| G2 | 10 | 60 | 398 | 160 (40%) | 0 |
+| G1 | 9 | 54 | 346 | 150 (43%) | 0 |
+| G2 | 10 | 60 | 398 | 158 (39%) | 0 |
 | G3 | 11 | 62 | 394 | 98 (24%) | 0 |
 | G4 | 13 | 74 | 496 | 182 (36%) | 0 |
 | G5 | 14 | 76 | 470 | 226 (48%) | 0 |
@@ -1546,7 +1546,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Introduction to parts and whole | `G1_Introduction_to_parts_and_whole` | W16 | 1.G.A.3 | 1 (1.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 3) |
+| Introduction to parts and whole | `G1_Introduction_to_parts_and_whole` | W16 | 1.G.A.3 | 1 (1.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | Equal and unequal parts | `G1_Equal_and_unequal_parts` | W16 | 1.G.A.3 | 2 (1.G.A.3; You Do 3; numbers changed) | 2 (You Do 3) |
 | Recognize a half | `G1_Recognise_a_half` | W16 | 1.G.A.3 | 3 (1.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
 | Find a half | `G1_Find_a_half` | W17 | 1.G.A.3 | sampled | sampled |
@@ -1560,7 +1560,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Introduction to parts and whole | `G1_Introduction_to_parts_and_whole` | W16 | 1.G.A.3 | 1 (1.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 3) |
+| Introduction to parts and whole | `G1_Introduction_to_parts_and_whole` | W16 | 1.G.A.3 | 1 (1.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | Equal and unequal parts | `G1_Equal_and_unequal_parts` | W16 | 1.G.A.3 | 2 (1.G.A.3; You Do 3; numbers changed) | 2 (You Do 3) |
 | Recognize a half | `G1_Recognise_a_half` | W16 | 1.G.A.3 | 3 (1.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
 | Find a half | `G1_Find_a_half` | W17 | 1.G.A.3 | sampled | sampled |
@@ -1574,7 +1574,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Introduction to parts and whole | `G1_Introduction_to_parts_and_whole` | W15 | 1.G.A.3 | 1 (1.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 3) |
+| Introduction to parts and whole | `G1_Introduction_to_parts_and_whole` | W15 | 1.G.A.3 | 1 (1.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | Equal and unequal parts | `G1_Equal_and_unequal_parts` | W16 | 1.G.A.3 | 2 (1.G.A.3; You Do 3; numbers changed) | 2 (You Do 3) |
 | Recognize a half | `G1_Recognise_a_half` | W16 | 1.G.A.3 | 3 (1.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
 | Find a half | `G1_Find_a_half` | W17 | 1.G.A.3 | 4 (1.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
@@ -1742,15 +1742,15 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 3 | 3 | 6 / 6 | 4 of 12 | W23 | 0 FAIL, 8 WARN |
-| Priority pacing | 1 | 1 | 3 / 3 | 4 of 6 | W23 | 0 FAIL, 2 WARN |
-| Essential pacing | 1 | 1 | 3 / 3 | 4 of 6 | W23 | 0 FAIL, 2 WARN |
+| Standard pacing | 3 | 3 | 6 / 6 | 2 of 12 | W23 | 0 FAIL, 10 WARN |
+| Priority pacing | 1 | 1 | 3 / 3 | 2 of 6 | W23 | 0 FAIL, 4 WARN |
+| Essential pacing | 1 | 1 | 3 / 3 | 2 of 6 | W23 | 0 FAIL, 4 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| O'clock and half past | `G1_Oclock_and_half_past` | W22 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; You Do 6; numbers changed) | 1 (Exit ticket 2); 2 (You Do 6) |
+| O'clock and half past | `G1_Oclock_and_half_past` | W22 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 1) |
 | Hours in a day | `G1_Hours_in_a_day` | W22 | 1.MD.B.3 (readiness), 2.MD.C.7 (readiness), 1.MD.B.3 | 3 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 4 (1.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 5); 4 (You Do 1) |
 | Minutes in an hour | `G1_Minutes_in_an_hour` | W23 | 1.MD.B.3 (readiness), 2.MD.C.7 (readiness), 1.MD.B.3, 4.MD.A.1 | 5 (1.MD.B.3; Exit ticket 2; as in the lesson, no number to change); 6 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 4); 6 (You Do 5) |
 
@@ -1758,13 +1758,13 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| O'clock and half past | `G1_Oclock_and_half_past` | W23 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; You Do 6; numbers changed); 3 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 6); 3 (You Do 1) |
+| O'clock and half past | `G1_Oclock_and_half_past` | W23 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 3 (1.MD.B.3; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 2); 3 (You Do 3) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| O'clock and half past | `G1_Oclock_and_half_past` | W23 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; You Do 6; numbers changed); 3 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 6); 3 (You Do 1) |
+| O'clock and half past | `G1_Oclock_and_half_past` | W23 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 3 (1.MD.B.3; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 2); 3 (You Do 3) |
 
 ## G1.MD.5 Statistics
 
@@ -1861,8 +1861,8 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 23 | 8 | 8 / 8 | 10 of 16 | W09 | 0 FAIL, 21 WARN |
-| Priority pacing | 19 | 8 | 8 / 8 | 10 of 16 | W09 | 0 FAIL, 17 WARN |
+| Standard pacing | 23 | 8 | 8 / 8 | 12 of 16 | W09 | 0 FAIL, 19 WARN |
+| Priority pacing | 19 | 8 | 8 / 8 | 12 of 16 | W09 | 0 FAIL, 15 WARN |
 | Essential pacing | 14 | 8 | 8 / 8 | 12 of 16 | W09 | 0 FAIL, 10 WARN |
 
 ### Standard pacing
@@ -1877,7 +1877,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Add 10s across a 100 | `G2_Add_10s_across_a_100` | W05 | 2.NBT.B.7 | sampled | sampled |
 | Subtract 1s across a 10 | `G2_Subtract_1s_across_a_10` | W05 | 2.NBT.B.5 | sampled | sampled |
 | Subtract 10s across a 100 | `G2_Subtract_10s_across_a_100` | W05 | 2.NBT.B.7 | sampled | sampled |
-| Make connections | `G2_Make_connections` | W06 | 2.NBT.B.5, 2.NBT.B.9 | 3 (2.NBT.B.5, 2.NBT.B.9; You Do 2; as in the lesson, no number to change) | 3 (Exit ticket 1) |
+| Make connections | `G2_Make_connections` | W06 | 2.NBT.B.5, 2.NBT.B.9 | 3 (2.NBT.B.5, 2.NBT.B.9; You Do 2; numbers changed) | 3 (You Do 2) |
 | Add two numbers (no exchange) | `G2_Add_two_numbers_no_exchange` | W06 | 2.NBT.B.7 | 4 (2.NBT.B.7; You Do 3; numbers changed) | 4 (You Do 3) |
 | Subtract two numbers (no exchange) | `G2_Subtract_two_numbers_no_exchange` | W06 | 2.NBT.B.7 | sampled | sampled |
 | Add two numbers (across a 10) | `G2_Add_two_numbers_across_a_10` | W06 | 2.NBT.B.7 | sampled | sampled |
@@ -1903,7 +1903,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Spot the pattern | `G2_Spot_the_pattern` | W05 | 2.NBT.B.5, 2.NBT.B.8 | 2 (2.NBT.B.5, 2.NBT.B.8; Exit ticket 2; numbers changed) | 2 (Exit ticket 2) |
 | Add 1s across a 10 | `G2_Add_1s_across_a_10` | W06 | 2.NBT.B.5 | sampled | sampled |
 | Subtract 1s across a 10 | `G2_Subtract_1s_across_a_10` | W06 | 2.NBT.B.5 | sampled | sampled |
-| Make connections | `G2_Make_connections` | W06 | 2.NBT.B.5, 2.NBT.B.9 | 3 (2.NBT.B.5, 2.NBT.B.9; You Do 2; as in the lesson, no number to change) | 3 (Exit ticket 1) |
+| Make connections | `G2_Make_connections` | W06 | 2.NBT.B.5, 2.NBT.B.9 | 3 (2.NBT.B.5, 2.NBT.B.9; You Do 2; numbers changed) | 3 (You Do 2) |
 | Add two numbers (no exchange) | `G2_Add_two_numbers_no_exchange` | W06 | 2.NBT.B.7 | 4 (2.NBT.B.7; You Do 3; numbers changed) | 4 (You Do 3) |
 | Subtract two numbers (no exchange) | `G2_Subtract_two_numbers_no_exchange` | W07 | 2.NBT.B.7 | sampled | sampled |
 | Add two numbers (across a 10) | `G2_Add_two_numbers_across_a_10` | W07 | 2.NBT.B.7 | sampled | sampled |
@@ -2098,7 +2098,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Riyals and dirhams | `G2_Pounds_and_pence` | W19 | 2.MD.C.8 | 1 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change); 2 (2.MD.C.8; You Do 1; as in the lesson, no number to change) | 1 (You Do 3); 2 (You Do 5) |
+| Riyals and dirhams | `G2_Pounds_and_pence` | W19 | 2.MD.C.8 | 1 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change); 2 (2.MD.C.8; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 5) |
 | Convert riyals and dirhams | `G2_Convert_pounds_and_pence` | W19 | 2.MD.C.8 | 3 (2.MD.C.8; You Do 3; as in the lesson, no number to change); 4 (2.MD.C.8; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 4) |
 | Add money (riyals and dirhams) | `G2_Add_money` | W19 | 2.MD.C.8 | 5 (2.MD.C.8; You Do 4; numbers changed); 6 (2.MD.C.8; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 4); 6 (You Do 2) |
 | Subtract money (riyals and dirhams) | `G2_Subtract_money` | W20 | 2.MD.C.8 | 7 (2.MD.C.8; You Do 1; numbers changed); 8 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 4) |
@@ -2108,7 +2108,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Riyals and dirhams | `G2_Pounds_and_pence` | W20 | 2.MD.C.8 | 1 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change); 2 (2.MD.C.8; You Do 1; as in the lesson, no number to change) | 1 (You Do 3); 2 (You Do 5) |
+| Riyals and dirhams | `G2_Pounds_and_pence` | W20 | 2.MD.C.8 | 1 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change); 2 (2.MD.C.8; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 5) |
 | Convert riyals and dirhams | `G2_Convert_pounds_and_pence` | W20 | 2.MD.C.8 | 3 (2.MD.C.8; You Do 3; as in the lesson, no number to change); 4 (2.MD.C.8; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 4) |
 | Add money (riyals and dirhams) | `G2_Add_money` | W20 | 2.MD.C.8 | 5 (2.MD.C.8; You Do 4; numbers changed); 6 (2.MD.C.8; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 4); 6 (You Do 2) |
 | Subtract money (riyals and dirhams) | `G2_Subtract_money` | W21 | 2.MD.C.8 | 7 (2.MD.C.8; You Do 1; numbers changed); 8 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 4) |
@@ -2118,7 +2118,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Riyals and dirhams | `G2_Pounds_and_pence` | W20 | 2.MD.C.8 | 1 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change); 2 (2.MD.C.8; You Do 1; as in the lesson, no number to change) | 1 (You Do 3); 2 (You Do 5) |
+| Riyals and dirhams | `G2_Pounds_and_pence` | W20 | 2.MD.C.8 | 1 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change); 2 (2.MD.C.8; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 5) |
 | Convert riyals and dirhams | `G2_Convert_pounds_and_pence` | W21 | 2.MD.C.8 | 3 (2.MD.C.8; You Do 3; as in the lesson, no number to change); 4 (2.MD.C.8; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 4) |
 | Add money (riyals and dirhams) | `G2_Add_money` | W21 | 2.MD.C.8 | 5 (2.MD.C.8; You Do 4; numbers changed); 6 (2.MD.C.8; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 4); 6 (You Do 2) |
 | Subtract money (riyals and dirhams) | `G2_Subtract_money` | W21 | 2.MD.C.8 | 7 (2.MD.C.8; You Do 1; numbers changed); 8 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 4) |
@@ -2175,7 +2175,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Interpret pictograms | `G2_Interpret_pictograms` | W23 | 2.MD.D.10 | 1 (2.MD.D.10; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 2) |
 | Draw pictograms | `G2_Draw_pictograms` | W23 | 2.MD.D.10 | 2 (2.MD.D.10; You Do 1; numbers changed) | 2 (You Do 1) |
 | Interpret bar charts | `G2_Interpret_bar_charts` | W24 | 2.MD.D.10 | 3 (2.MD.D.10; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
-| Draw bar charts | `G2_Draw_bar_charts` | W25 | 2.MD.D.10 | 4 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Draw bar charts | `G2_Draw_bar_charts` | W25 | 2.MD.D.10 | 4 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 1) |
 | Collect and represent data | `G2_Collect_and_represent_data` | W25 | 2.MD.D.10 | 5 (2.MD.D.10; You Do 2; numbers changed) | 5 (You Do 2) |
 | Two-way tables | `G2_Two_way_tables` | W25 | 2.MD.D.10 | 6 (2.MD.D.10; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
@@ -2186,7 +2186,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Interpret pictograms | `G2_Interpret_pictograms` | W23 | 2.MD.D.10 | 1 (2.MD.D.10; Exit ticket 1; as in the lesson, no number to change); 2 (2.MD.D.10; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (You Do 2) |
 | Draw pictograms | `G2_Draw_pictograms` | W24 | 2.MD.D.10 | 3 (2.MD.D.10; You Do 1; numbers changed); 4 (2.MD.D.10; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 3) |
 | Interpret bar charts | `G2_Interpret_bar_charts` | W25 | 2.MD.D.10 | 5 (2.MD.D.10; Exit ticket 1; as in the lesson, no number to change); 6 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1); 6 (You Do 2) |
-| Draw bar charts | `G2_Draw_bar_charts` | W25 | 2.MD.D.10 | 7 (2.MD.D.10; You Do 1; as in the lesson, no number to change); 8 (2.MD.D.10; You Do 2; as in the lesson, no number to change) | 7 (You Do 4); 8 (You Do 5) |
+| Draw bar charts | `G2_Draw_bar_charts` | W25 | 2.MD.D.10 | 7 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change); 8 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 7 (You Do 2); 8 (You Do 3) |
 
 ### Essential pacing
 
@@ -2194,7 +2194,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 |---|---|---|---|---|---|
 | Interpret pictograms | `G2_Interpret_pictograms` | W24 | 2.MD.D.10 | 1 (2.MD.D.10; Exit ticket 1; as in the lesson, no number to change); 2 (2.MD.D.10; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (You Do 2) |
 | Interpret bar charts | `G2_Interpret_bar_charts` | W25 | 2.MD.D.10 | 3 (2.MD.D.10; Exit ticket 1; as in the lesson, no number to change); 4 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
-| Draw bar charts | `G2_Draw_bar_charts` | W25 | 2.MD.D.10 | 5 (2.MD.D.10; You Do 1; as in the lesson, no number to change); 6 (2.MD.D.10; You Do 2; as in the lesson, no number to change) | 5 (You Do 4); 6 (You Do 5) |
+| Draw bar charts | `G2_Draw_bar_charts` | W25 | 2.MD.D.10 | 5 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change); 6 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
 
 ## G2.G.1 Fractions A
 
@@ -2209,29 +2209,29 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Partition a rectangle into rows and columns of squares | `G2_Partition_rectangle_rows_columns_squares` | W26 | 2.G.A.2 | 1 (2.G.A.2; You Do 1; as in the lesson, no number to change); 2 (2.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
-| Understand the whole | `G2_Understand_the_whole` | W27 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 6) |
+| Understand the whole | `G2_Understand_the_whole` | W27 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 3 (You Do 1); 4 (You Do 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Partition a rectangle into rows and columns of squares | `G2_Partition_rectangle_rows_columns_squares` | W26 | 2.G.A.2 | 1 (2.G.A.2; You Do 1; as in the lesson, no number to change); 2 (2.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
-| Understand the whole | `G2_Understand_the_whole` | W28 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 6) |
+| Understand the whole | `G2_Understand_the_whole` | W28 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 3 (You Do 1); 4 (You Do 2) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Partition a rectangle into rows and columns of squares | `G2_Partition_rectangle_rows_columns_squares` | W26 | 2.G.A.2 | 1 (2.G.A.2; You Do 1; as in the lesson, no number to change); 2 (2.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
-| Understand the whole | `G2_Understand_the_whole` | W28 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 6) |
+| Understand the whole | `G2_Understand_the_whole` | W28 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 3 (You Do 1); 4 (You Do 2) |
 
 ## G2.G.2 Shape
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 7 | 7 | 7 / 7 | 4 of 14 | W29 | 0 FAIL, 10 WARN |
-| Priority pacing | 5 | 5 | 5 / 5 | 2 of 10 | W30 | 0 FAIL, 8 WARN |
-| Essential pacing | 5 | 5 | 5 / 5 | 2 of 10 | W30 | 0 FAIL, 8 WARN |
+| Standard pacing | 7 | 7 | 7 / 7 | 2 of 14 | W29 | 0 FAIL, 12 WARN |
+| Priority pacing | 5 | 5 | 5 / 5 | 0 of 10 | W30 | 0 FAIL, 10 WARN |
+| Essential pacing | 5 | 5 | 5 / 5 | 0 of 10 | W30 | 0 FAIL, 10 WARN |
 
 ### Standard pacing
 
@@ -2243,7 +2243,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Turns and angles | `G2_Turns_and_angles` | W28 | 2.G.A.1 | 4 (2.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 1) |
 | Make 3D shapes | `G2_Make_3D_shapes` | W28 | 2.G.A.1, 1.G.A.1, K.G.B.5, 1.G.A.2 | 5 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
 | Right angles | `G2_Right_angles` | W29 | 2.G.A.1, 4.G.A.2 | 6 (2.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 6 (You Do 1) |
-| Draw polygons | `G2_Draw_polygons` | W29 | 2.G.A.1 | 7 (2.G.A.1; You Do 4; numbers changed) | 7 (You Do 4) |
+| Draw polygons | `G2_Draw_polygons` | W29 | 2.G.A.1 | 7 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 7 (Exit ticket 2) |
 
 ### Priority pacing
 
@@ -2253,7 +2253,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Recognize and describe 3D shapes | `G2_Recognise_and_describe_3D_shapes` | W29 | 2.G.A.1, 1.G.A.1 | 2 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
 | Turns and angles | `G2_Turns_and_angles` | W29 | 2.G.A.1 | 3 (2.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
 | Right angles | `G2_Right_angles` | W29 | 2.G.A.1, 4.G.A.2 | 4 (2.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 1) |
-| Draw polygons | `G2_Draw_polygons` | W30 | 2.G.A.1 | 5 (2.G.A.1; You Do 4; numbers changed) | 5 (You Do 4) |
+| Draw polygons | `G2_Draw_polygons` | W30 | 2.G.A.1 | 5 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 
 ### Essential pacing
 
@@ -2263,7 +2263,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Recognize and describe 3D shapes | `G2_Recognise_and_describe_3D_shapes` | W29 | 2.G.A.1, 1.G.A.1 | 2 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
 | Turns and angles | `G2_Turns_and_angles` | W29 | 2.G.A.1 | 3 (2.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
 | Right angles | `G2_Right_angles` | W30 | 2.G.A.1, 4.G.A.2 | 4 (2.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 1) |
-| Draw polygons | `G2_Draw_polygons` | W30 | 2.G.A.1 | 5 (2.G.A.1; You Do 4; numbers changed) | 5 (You Do 4) |
+| Draw polygons | `G2_Draw_polygons` | W30 | 2.G.A.1 | 5 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 
 ## G3.OA.1 Multiplication and Division A
 

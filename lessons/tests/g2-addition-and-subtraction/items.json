@@ -246,19 +246,13 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 21,
+    "warn": 19,
     "findings": [
      {
       "level": "WARN",
       "where": "G2.NBT.2 Standard pre 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Add_and_subtract_100s as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.NBT.2 Standard pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Make_connections as the lesson has it"
      },
      {
       "level": "WARN",
@@ -271,12 +265,6 @@
       "where": "G2.NBT.2 Standard post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Add_and_subtract_100s as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.NBT.2 Standard post 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Make_connections as the lesson has it"
      },
      {
       "level": "WARN",
@@ -466,20 +454,20 @@
         "2.NBT.B.9"
        ],
        "prompt": "Use the bar model. Write 2 subtraction facts.",
-       "form_prompt": "Use the bar model. Write 2 subtraction facts. 70 − 40 = (a) ___ 70 − 30 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Use the bar model. Write 2 subtraction facts. 90 − 70 = (a) ___ 90 − 20 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "30; 40",
+       "answer": "20; 70",
        "accept": [
-        "30; 40",
-        "30, 40"
+        "20; 70",
+        "20, 70"
        ],
-       "paper_answer": "30",
-       "answer_full": "30. 40.",
+       "paper_answer": "20",
+       "answer_full": "20. 70.",
        "points": 1,
-       "help": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"70 − 40 = blank 70 − 30 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"70 − 40 = blank 70 − 30 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"90 − 70 = blank 90 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"90 − 70 = blank 90 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-pre-3.png",
@@ -491,8 +479,12 @@
         "problem": "You Do 2",
         "helper": "len_bars"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "30": "20",
+        "40": "70",
+        "70": "90"
+       }
       },
       {
        "id": "G2_NBT_2-standard-pre-4",
@@ -774,35 +766,38 @@
         "2.NBT.B.5",
         "2.NBT.B.9"
        ],
-       "prompt": "I know 6 + 4 = 10. Complete.",
-       "form_prompt": "I know 6 + 4 = 10. Complete. 60 + 40 = (a) ___ 600 + 400 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Use the bar model. Write 2 subtraction facts.",
+       "form_prompt": "Use the bar model. Write 2 subtraction facts. 80 − 60 = (a) ___ 80 − 20 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "100; 1,000",
+       "answer": "20; 60",
        "accept": [
-        "100; 1,000",
-        "100; 1000",
-        "100, 1,000"
+        "20; 60",
+        "20, 60"
        ],
-       "paper_answer": "100",
-       "answer_full": "100. 1,000.",
+       "paper_answer": "20",
+       "answer_full": "20. 60.",
        "points": 1,
-       "help": "Say: \"I know 6 + 4 = 10. Complete.\" Read the answer line: \"60 + 40 = blank 600 + 400 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"I know 6 + 4 = 10. Complete.\" Read the answer line: \"60 + 40 = blank 600 + 400 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"80 − 60 = blank 80 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"80 − 60 = blank 80 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Make_connections",
         "title": "Make connections",
         "url": "/lessons/g2-make-connections/",
         "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "len_bars"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "30": "20",
+        "40": "60",
+        "70": "80"
+       }
       },
       {
        "id": "G2_NBT_2-standard-post-4",
@@ -1183,19 +1178,13 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 17,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
       "where": "G2.NBT.2 Priority pre 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Add_and_subtract_100s as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.NBT.2 Priority pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Make_connections as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1208,12 +1197,6 @@
       "where": "G2.NBT.2 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Add_and_subtract_100s as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.NBT.2 Priority post 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Make_connections as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1379,20 +1362,20 @@
         "2.NBT.B.9"
        ],
        "prompt": "Use the bar model. Write 2 subtraction facts.",
-       "form_prompt": "Use the bar model. Write 2 subtraction facts. 70 − 40 = (a) ___ 70 − 30 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Use the bar model. Write 2 subtraction facts. 90 − 70 = (a) ___ 90 − 20 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "30; 40",
+       "answer": "20; 70",
        "accept": [
-        "30; 40",
-        "30, 40"
+        "20; 70",
+        "20, 70"
        ],
-       "paper_answer": "30",
-       "answer_full": "30. 40.",
+       "paper_answer": "20",
+       "answer_full": "20. 70.",
        "points": 1,
-       "help": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"70 − 40 = blank 70 − 30 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"70 − 40 = blank 70 − 30 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"90 − 70 = blank 90 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"90 − 70 = blank 90 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-pre-3.png",
@@ -1404,8 +1387,12 @@
         "problem": "You Do 2",
         "helper": "len_bars"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "30": "20",
+        "40": "70",
+        "70": "90"
+       }
       },
       {
        "id": "G2_NBT_2-priority-pre-4",
@@ -1687,35 +1674,38 @@
         "2.NBT.B.5",
         "2.NBT.B.9"
        ],
-       "prompt": "I know 6 + 4 = 10. Complete.",
-       "form_prompt": "I know 6 + 4 = 10. Complete. 60 + 40 = (a) ___ 600 + 400 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Use the bar model. Write 2 subtraction facts.",
+       "form_prompt": "Use the bar model. Write 2 subtraction facts. 80 − 60 = (a) ___ 80 − 20 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "100; 1,000",
+       "answer": "20; 60",
        "accept": [
-        "100; 1,000",
-        "100; 1000",
-        "100, 1,000"
+        "20; 60",
+        "20, 60"
        ],
-       "paper_answer": "100",
-       "answer_full": "100. 1,000.",
+       "paper_answer": "20",
+       "answer_full": "20. 60.",
        "points": 1,
-       "help": "Say: \"I know 6 + 4 = 10. Complete.\" Read the answer line: \"60 + 40 = blank 600 + 400 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"I know 6 + 4 = 10. Complete.\" Read the answer line: \"60 + 40 = blank 600 + 400 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"80 − 60 = blank 80 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"80 − 60 = blank 80 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Make_connections",
         "title": "Make connections",
         "url": "/lessons/g2-make-connections/",
         "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "len_bars"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "30": "20",
+        "40": "60",
+        "70": "80"
+       }
       },
       {
        "id": "G2_NBT_2-priority-post-4",

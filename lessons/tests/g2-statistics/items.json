@@ -104,7 +104,7 @@
       "level": "WARN",
       "where": "G2.MD.5 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -128,7 +128,7 @@
       "level": "WARN",
       "where": "G2.MD.5 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Draw_bar_charts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -257,20 +257,20 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Draw the bar for Fish. 4 children chose fish.",
-       "form_prompt": "Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "prompt": "How many more chose Red than Blue?",
+       "form_prompt": "How many more chose Red than Blue? ___ more",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "3",
        "accept": [
-        "4"
+        "3"
        ],
-       "paper_answer": "a bar up to 4",
-       "answer_full": "a bar up to 4",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-4.png",
@@ -279,7 +279,7 @@
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
         "week": "W25",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 2",
         "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
@@ -478,20 +478,20 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Draw the bar for Blue. 2 children chose blue.",
-       "form_prompt": "Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number.",
+       "prompt": "Draw the bar for Fish. 4 children chose fish.",
+       "form_prompt": "Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "4",
        "accept": [
-        "2"
+        "4"
        ],
-       "paper_answer": "a bar up to 2",
-       "answer_full": "a bar up to 2",
+       "paper_answer": "a bar up to 4",
+       "answer_full": "a bar up to 4",
        "points": 1,
-       "help": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-4.png",
@@ -500,7 +500,7 @@
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
         "week": "W25",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
@@ -662,13 +662,13 @@
       "level": "WARN",
       "where": "G2.MD.5 Priority pre 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.MD.5 Priority pre 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Draw_bar_charts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -704,13 +704,13 @@
       "level": "WARN",
       "where": "G2.MD.5 Priority post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G2_Draw_bar_charts as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Draw_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.MD.5 Priority post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_Draw_bar_charts as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Draw_bar_charts as the lesson has it"
      }
     ]
    },
@@ -936,6 +936,40 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "prompt": "How many more chose Red than Blue?",
+       "form_prompt": "How many more chose Red than Blue? ___ more",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.D.10"
+       ],
        "prompt": "Draw the bar for Fish. 4 children chose fish.",
        "form_prompt": "Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number.",
        "form": "rephrased",
@@ -952,47 +986,13 @@
        "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-7.png",
-       "source_lesson": {
-        "id": "G2_Draw_bar_charts",
-        "title": "Draw bar charts",
-        "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W25",
-        "problem": "You Do 1",
-        "helper": "bar_graph"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_MD_5-priority-pre-8",
-       "n": 8,
-       "ccss": [
-        "2.MD.D.10"
-       ],
-       "prompt": "Draw the bar for Blue. 2 children chose blue.",
-       "form_prompt": "Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "a bar up to 2",
-       "answer_full": "a bar up to 2",
-       "points": 1,
-       "help": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-8.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
         "week": "W25",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
@@ -1004,7 +1004,7 @@
      "name": "Post-test",
      "paper": "g2-statistics/priority-post.pdf",
      "key": "g2-statistics/priority-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 8,
      "items": [
       {
@@ -1231,20 +1231,20 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Draw the bars. Use the table.",
-       "form_prompt": "Draw the bars. Use the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Draw the bar for Blue. 2 children chose blue.",
+       "form_prompt": "Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
-       "paper_answer": "bars to 3, 6, 4 and 1",
-       "answer_full": "bars to 3, 6, 4 and 1",
+       "paper_answer": "a bar up to 2",
+       "answer_full": "a bar up to 2",
        "points": 1,
-       "help": "Say: \"Draw the bars. Use the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the bars. Use the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-7.png",
@@ -1253,8 +1253,8 @@
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
         "week": "W25",
-        "problem": "You Do 4",
-        "helper": "tab_graph"
+        "problem": "You Do 2",
+        "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1265,20 +1265,20 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "The scale goes up in 2s. Draw a bar for Run: 5.",
-       "form_prompt": "The scale goes up in 2s. Draw a bar for Run: 5.",
+       "prompt": "How many chose Dog?",
+       "form_prompt": "How many chose Dog? ___ children",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "a bar halfway between 4 and 6",
+       "answer": "7",
        "accept": [
-        "a bar halfway between 4 and 6"
+        "7"
        ],
-       "paper_answer": "a bar halfway between 4 and 6",
-       "answer_full": "a bar halfway between 4 and 6",
+       "paper_answer": "7",
+       "answer_full": "7",
        "points": 1,
-       "help": "Say: \"The scale goes up in 2s. Draw a bar for Run: 5.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The scale goes up in 2s. Draw a bar for Run: 5.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many chose Dog?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many chose Dog?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-8.png",
@@ -1287,7 +1287,7 @@
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
         "week": "W25",
-        "problem": "You Do 5",
+        "problem": "You Do 3",
         "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
@@ -1362,13 +1362,13 @@
       "level": "WARN",
       "where": "G2.MD.5 Essential pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.MD.5 Essential pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Draw_bar_charts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1398,13 +1398,13 @@
       "level": "WARN",
       "where": "G2.MD.5 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G2_Draw_bar_charts as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Draw_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.MD.5 Essential post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_Draw_bar_charts as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Draw_bar_charts as the lesson has it"
      }
     ]
    },
@@ -1413,7 +1413,7 @@
      "name": "Pre-test",
      "paper": "g2-statistics/essential-pre.pdf",
      "key": "g2-statistics/essential-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 6,
      "items": [
       {
@@ -1559,6 +1559,40 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "prompt": "How many more chose Red than Blue?",
+       "form_prompt": "How many more chose Red than Blue? ___ more",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.D.10"
+       ],
        "prompt": "Draw the bar for Fish. 4 children chose fish.",
        "form_prompt": "Draw the bar for Fish. 4 children chose fish. How many do you draw? Type the number.",
        "form": "rephrased",
@@ -1575,47 +1609,13 @@
        "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-5.png",
-       "source_lesson": {
-        "id": "G2_Draw_bar_charts",
-        "title": "Draw bar charts",
-        "url": "/lessons/g2-draw-bar-charts/",
-        "week": "W25",
-        "problem": "You Do 1",
-        "helper": "bar_graph"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_MD_5-essential-pre-6",
-       "n": 6,
-       "ccss": [
-        "2.MD.D.10"
-       ],
-       "prompt": "Draw the bar for Blue. 2 children chose blue.",
-       "form_prompt": "Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "a bar up to 2",
-       "answer_full": "a bar up to 2",
-       "points": 1,
-       "help": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
         "week": "W25",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
@@ -1627,7 +1627,7 @@
      "name": "Post-test",
      "paper": "g2-statistics/essential-post.pdf",
      "key": "g2-statistics/essential-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 6,
      "items": [
       {
@@ -1783,20 +1783,20 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Draw the bars. Use the table.",
-       "form_prompt": "Draw the bars. Use the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Draw the bar for Blue. 2 children chose blue.",
+       "form_prompt": "Draw the bar for Blue. 2 children chose blue. How many do you draw? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
-       "paper_answer": "bars to 3, 6, 4 and 1",
-       "answer_full": "bars to 3, 6, 4 and 1",
+       "paper_answer": "a bar up to 2",
+       "answer_full": "a bar up to 2",
        "points": 1,
-       "help": "Say: \"Draw the bars. Use the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the bars. Use the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-5.png",
@@ -1805,8 +1805,8 @@
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
         "week": "W25",
-        "problem": "You Do 4",
-        "helper": "tab_graph"
+        "problem": "You Do 2",
+        "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1817,20 +1817,20 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "The scale goes up in 2s. Draw a bar for Run: 5.",
-       "form_prompt": "The scale goes up in 2s. Draw a bar for Run: 5.",
+       "prompt": "How many chose Dog?",
+       "form_prompt": "How many chose Dog? ___ children",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "a bar halfway between 4 and 6",
+       "answer": "7",
        "accept": [
-        "a bar halfway between 4 and 6"
+        "7"
        ],
-       "paper_answer": "a bar halfway between 4 and 6",
-       "answer_full": "a bar halfway between 4 and 6",
+       "paper_answer": "7",
+       "answer_full": "7",
        "points": 1,
-       "help": "Say: \"The scale goes up in 2s. Draw a bar for Run: 5.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The scale goes up in 2s. Draw a bar for Run: 5.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many chose Dog?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many chose Dog?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-6.png",
@@ -1839,7 +1839,7 @@
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
         "week": "W25",
-        "problem": "You Do 5",
+        "problem": "You Do 3",
         "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",

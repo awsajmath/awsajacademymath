@@ -120,7 +120,7 @@
       "level": "WARN",
       "where": "G2.MD.3 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Pounds_and_pence as the lesson has it"
      },
      {
       "level": "WARN",
@@ -474,20 +474,24 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Count the money.",
-       "form_prompt": "Count the money. ___ riyals",
+       "prompt": "Circle the money with the greater value.",
+       "form_prompt": "Circle the money with the greater value.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
+       "kind": "choice",
+       "choices": [
+        "50 dh",
+        "QR 1"
        ],
-       "paper_answer": "7 riyals",
-       "answer_full": "7 riyals",
+       "answer": "QR 1",
+       "accept": [
+        "QR 1",
+        "qr 1"
+       ],
+       "paper_answer": "QR 1",
+       "answer_full": "QR 1 (100 dirhams)",
        "points": 1,
-       "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the money with the greater value.\" Point to the picture. Read the choices: \"50 dh\", \"QR 1\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the money with the greater value.\" Point to the picture. Read the choices: \"50 dh\", \"QR 1\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-standard-post-1.png",
@@ -496,10 +500,10 @@
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
         "week": "W19",
-        "problem": "You Do 3",
-        "helper": "notes_svg"
+        "problem": "You Do 2",
+        "helper": "M"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       },
       {
@@ -857,7 +861,7 @@
       "level": "WARN",
       "where": "G2.MD.3 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Pounds_and_pence as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1211,20 +1215,24 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Count the money.",
-       "form_prompt": "Count the money. ___ riyals",
+       "prompt": "Circle the money with the greater value.",
+       "form_prompt": "Circle the money with the greater value.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
+       "kind": "choice",
+       "choices": [
+        "50 dh",
+        "QR 1"
        ],
-       "paper_answer": "7 riyals",
-       "answer_full": "7 riyals",
+       "answer": "QR 1",
+       "accept": [
+        "QR 1",
+        "qr 1"
+       ],
+       "paper_answer": "QR 1",
+       "answer_full": "QR 1 (100 dirhams)",
        "points": 1,
-       "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the money with the greater value.\" Point to the picture. Read the choices: \"50 dh\", \"QR 1\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the money with the greater value.\" Point to the picture. Read the choices: \"50 dh\", \"QR 1\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-priority-post-1.png",
@@ -1233,10 +1241,10 @@
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
         "week": "W20",
-        "problem": "You Do 3",
-        "helper": "notes_svg"
+        "problem": "You Do 2",
+        "helper": "M"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       },
       {
@@ -1594,7 +1602,7 @@
       "level": "WARN",
       "where": "G2.MD.3 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Pounds_and_pence as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1948,20 +1956,24 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Count the money.",
-       "form_prompt": "Count the money. ___ riyals",
+       "prompt": "Circle the money with the greater value.",
+       "form_prompt": "Circle the money with the greater value.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
+       "kind": "choice",
+       "choices": [
+        "50 dh",
+        "QR 1"
        ],
-       "paper_answer": "7 riyals",
-       "answer_full": "7 riyals",
+       "answer": "QR 1",
+       "accept": [
+        "QR 1",
+        "qr 1"
+       ],
+       "paper_answer": "QR 1",
+       "answer_full": "QR 1 (100 dirhams)",
        "points": 1,
-       "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the money with the greater value.\" Point to the picture. Read the choices: \"50 dh\", \"QR 1\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the money with the greater value.\" Point to the picture. Read the choices: \"50 dh\", \"QR 1\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-money/img/G2_MD_3-essential-post-1.png",
@@ -1970,10 +1982,10 @@
         "title": "Riyals and dirhams",
         "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
         "week": "W20",
-        "problem": "You Do 3",
-        "helper": "notes_svg"
+        "problem": "You Do 2",
+        "helper": "M"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       },
       {

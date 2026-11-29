@@ -102,7 +102,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -136,6 +136,12 @@
      },
      {
       "level": "WARN",
+      "where": "G2.G.2 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G2.G.2 Standard post 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
@@ -163,6 +169,12 @@
       "where": "G2.G.2 Standard post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Right_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.2 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_polygons as the lesson has it"
      }
     ]
    },
@@ -395,8 +407,8 @@
        "ccss": [
         "2.G.A.1"
        ],
-       "prompt": "Draw a square. Each side is 3 squares long.",
-       "form_prompt": "Draw a square. Each side is 3 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw a rectangle that is not a square.",
+       "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -404,11 +416,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A 3 by 3 square",
-       "answer_full": "A 3 by 3 square.",
+       "paper_answer": "Any rectangle with 2 long and 2 short sides",
+       "answer_full": "Any rectangle with 2 long and 2 short sides.",
        "points": 1,
-       "help": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-7.png",
@@ -417,13 +429,11 @@
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
         "week": "W29",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 1",
         "helper": "dotpaper"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     },
@@ -655,20 +665,20 @@
        "ccss": [
         "2.G.A.1"
        ],
-       "prompt": "Draw a square. Each side is 4 squares long.",
-       "form_prompt": "Draw a square. Each side is 4 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "hexagon",
        "accept": [
-        "1"
+        "hexagon"
        ],
-       "paper_answer": "A 4 by 4 square",
-       "answer_full": "A 4 by 4 square.",
+       "paper_answer": "hexagon",
+       "answer_full": "hexagon",
        "points": 1,
-       "help": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-7.png",
@@ -677,13 +687,11 @@
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
         "week": "W29",
-        "problem": "You Do 4",
-        "helper": "dotpaper"
+        "problem": "Exit ticket 2",
+        "helper": "shape"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -745,7 +753,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -773,6 +781,12 @@
      },
      {
       "level": "WARN",
+      "where": "G2.G.2 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G2.G.2 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
@@ -794,6 +808,12 @@
       "where": "G2.G.2 Priority post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Right_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.2 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_polygons as the lesson has it"
      }
     ]
    },
@@ -955,8 +975,8 @@
        "ccss": [
         "2.G.A.1"
        ],
-       "prompt": "Draw a square. Each side is 3 squares long.",
-       "form_prompt": "Draw a square. Each side is 3 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw a rectangle that is not a square.",
+       "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -964,11 +984,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A 3 by 3 square",
-       "answer_full": "A 3 by 3 square.",
+       "paper_answer": "Any rectangle with 2 long and 2 short sides",
+       "answer_full": "Any rectangle with 2 long and 2 short sides.",
        "points": 1,
-       "help": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-5.png",
@@ -977,13 +997,11 @@
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
         "week": "W30",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 1",
         "helper": "dotpaper"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     },
@@ -1144,20 +1162,20 @@
        "ccss": [
         "2.G.A.1"
        ],
-       "prompt": "Draw a square. Each side is 4 squares long.",
-       "form_prompt": "Draw a square. Each side is 4 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "hexagon",
        "accept": [
-        "1"
+        "hexagon"
        ],
-       "paper_answer": "A 4 by 4 square",
-       "answer_full": "A 4 by 4 square.",
+       "paper_answer": "hexagon",
+       "answer_full": "hexagon",
        "points": 1,
-       "help": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-5.png",
@@ -1166,13 +1184,11 @@
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
         "week": "W30",
-        "problem": "You Do 4",
-        "helper": "dotpaper"
+        "problem": "Exit ticket 2",
+        "helper": "shape"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -1234,7 +1250,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -1262,6 +1278,12 @@
      },
      {
       "level": "WARN",
+      "where": "G2.G.2 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G2.G.2 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
@@ -1283,6 +1305,12 @@
       "where": "G2.G.2 Essential post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Right_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.2 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_polygons as the lesson has it"
      }
     ]
    },
@@ -1444,8 +1472,8 @@
        "ccss": [
         "2.G.A.1"
        ],
-       "prompt": "Draw a square. Each side is 3 squares long.",
-       "form_prompt": "Draw a square. Each side is 3 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw a rectangle that is not a square.",
+       "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1453,11 +1481,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A 3 by 3 square",
-       "answer_full": "A 3 by 3 square.",
+       "paper_answer": "Any rectangle with 2 long and 2 short sides",
+       "answer_full": "Any rectangle with 2 long and 2 short sides.",
        "points": 1,
-       "help": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a square. Each side is 3 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-5.png",
@@ -1466,13 +1494,11 @@
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
         "week": "W30",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 1",
         "helper": "dotpaper"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     },
@@ -1633,20 +1659,20 @@
        "ccss": [
         "2.G.A.1"
        ],
-       "prompt": "Draw a square. Each side is 4 squares long.",
-       "form_prompt": "Draw a square. Each side is 4 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "hexagon",
        "accept": [
-        "1"
+        "hexagon"
        ],
-       "paper_answer": "A 4 by 4 square",
-       "answer_full": "A 4 by 4 square.",
+       "paper_answer": "hexagon",
+       "answer_full": "hexagon",
        "points": 1,
-       "help": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a square. Each side is 4 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-5.png",
@@ -1655,13 +1681,11 @@
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
         "week": "W30",
-        "problem": "You Do 4",
-        "helper": "dotpaper"
+        "problem": "Exit ticket 2",
+        "helper": "shape"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }

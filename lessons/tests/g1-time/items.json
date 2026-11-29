@@ -64,8 +64,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 10,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.MD.4 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Oclock_and_half_past as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G1.MD.4 Standard pre 3",
@@ -89,6 +95,12 @@
       "where": "G1.MD.4 Standard pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Minutes_in_an_hour as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.4 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
@@ -121,7 +133,7 @@
      "name": "Pre-test",
      "paper": "g1-time/standard-pre.pdf",
      "key": "g1-time/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 6,
      "items": [
       {
@@ -167,26 +179,20 @@
        "ccss": [
         "1.MD.B.3"
        ],
-       "prompt": "Circle the time.",
-       "form_prompt": "Circle the time.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 4 o’clock",
-        "b) half past 4",
-        "c) half past 6"
-       ],
-       "answer": "b) half past 4",
+       "prompt": "Draw the hands. Show 6:30.",
+       "form_prompt": "Draw the hands. Show 6:30. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "b) half past 4",
-        "b",
-        "half past 4"
+        "1"
        ],
-       "paper_answer": "b) half past 4",
-       "answer_full": "b) half past 4",
+       "paper_answer": "minute hand to 6; hour hand halfway between 6 and 7",
+       "answer_full": "minute hand to 6; hour hand halfway between 6 and 7",
        "points": 1,
-       "help": "Say: \"Circle the time.\" Point to the picture. Read the choices: \"a) 4 o’clock\", \"b) half past 4\", \"c) half past 6\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the time.\" Point to the picture. Read the choices: \"a) 4 o’clock\", \"b) half past 4\", \"c) half past 6\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-2.png",
@@ -195,13 +201,11 @@
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
         "week": "W22",
-        "problem": "You Do 6",
-        "helper": "clk"
+        "problem": "Exit ticket 1",
+        "helper": "clock_digi"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_MD_4-standard-pre-3",
@@ -397,26 +401,20 @@
        "ccss": [
         "1.MD.B.3"
        ],
-       "prompt": "Circle the time.",
-       "form_prompt": "Circle the time.",
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? It is half past ___ .",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 3 o’clock",
-        "b) half past 3",
-        "c) half past 6"
-       ],
-       "answer": "b) half past 3",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "b) half past 3",
-        "b",
-        "half past 3"
+        "1"
        ],
-       "paper_answer": "b) half past 3",
-       "answer_full": "b) half past 3",
+       "paper_answer": "1",
+       "answer_full": "1",
        "points": 1,
-       "help": "Say: \"Circle the time.\" Point to the picture. Read the choices: \"a) 3 o’clock\", \"b) half past 3\", \"c) half past 6\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the time.\" Point to the picture. Read the choices: \"a) 3 o’clock\", \"b) half past 3\", \"c) half past 6\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-2.png",
@@ -425,13 +423,11 @@
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
         "week": "W22",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": "clk"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_MD_4-standard-post-3",
@@ -597,19 +593,31 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 4,
     "findings": [
      {
       "level": "WARN",
-      "where": "G1.MD.4 Priority pre 3",
+      "where": "G1.MD.4 Priority pre 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.MD.4 Priority post 3",
+      "where": "G1.MD.4 Priority pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.4 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Oclock_and_half_past as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.4 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Oclock_and_half_past as the lesson has it"
      }
     ]
    },
@@ -664,48 +672,6 @@
        "ccss": [
         "1.MD.B.3"
        ],
-       "prompt": "Circle the time.",
-       "form_prompt": "Circle the time.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 4 o’clock",
-        "b) half past 4",
-        "c) half past 6"
-       ],
-       "answer": "b) half past 4",
-       "accept": [
-        "b) half past 4",
-        "b",
-        "half past 4"
-       ],
-       "paper_answer": "b) half past 4",
-       "answer_full": "b) half past 4",
-       "points": 1,
-       "help": "Say: \"Circle the time.\" Point to the picture. Read the choices: \"a) 4 o’clock\", \"b) half past 4\", \"c) half past 6\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the time.\" Point to the picture. Read the choices: \"a) 4 o’clock\", \"b) half past 4\", \"c) half past 6\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-2.png",
-       "source_lesson": {
-        "id": "G1_Oclock_and_half_past",
-        "title": "O'clock and half past",
-        "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W23",
-        "problem": "You Do 6",
-        "helper": "clk"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4"
-       }
-      },
-      {
-       "id": "G1_MD_4-priority-pre-3",
-       "n": 3,
-       "ccss": [
-        "1.MD.B.3"
-       ],
        "prompt": "Draw the hands. Show 6:30.",
        "form_prompt": "Draw the hands. Show 6:30. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -722,7 +688,7 @@
        "read_aloud": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-3.png",
+       "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-2.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -733,6 +699,40 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_4-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.B.3"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? It is half past ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "1",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "clk"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     },
@@ -740,7 +740,7 @@
      "name": "Post-test",
      "paper": "g1-time/priority-post.pdf",
      "key": "g1-time/priority-post-key.pdf",
-     "pages": 2,
+     "pages": 1,
      "minutes": 3,
      "items": [
       {
@@ -786,26 +786,20 @@
        "ccss": [
         "1.MD.B.3"
        ],
-       "prompt": "Circle the time.",
-       "form_prompt": "Circle the time.",
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? It is ___ o’clock.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 3 o’clock",
-        "b) half past 3",
-        "c) half past 6"
-       ],
-       "answer": "b) half past 3",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "b) half past 3",
-        "b",
-        "half past 3"
+        "4"
        ],
-       "paper_answer": "b) half past 3",
-       "answer_full": "b) half past 3",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Circle the time.\" Point to the picture. Read the choices: \"a) 3 o’clock\", \"b) half past 3\", \"c) half past 6\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the time.\" Point to the picture. Read the choices: \"a) 3 o’clock\", \"b) half past 3\", \"c) half past 6\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-post-2.png",
@@ -814,13 +808,11 @@
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
         "week": "W23",
-        "problem": "You Do 6",
+        "problem": "You Do 2",
         "helper": "clk"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_MD_4-priority-post-3",
@@ -828,20 +820,21 @@
        "ccss": [
         "1.MD.B.3"
        ],
-       "prompt": "What time is it?",
-       "form_prompt": "What time is it? It is half past ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2; 00",
        "accept": [
-        "1"
+        "2; 00",
+        "2, 00"
        ],
-       "paper_answer": "1",
-       "answer_full": "1",
+       "paper_answer": "2:00",
+       "answer_full": "2:00",
        "points": 1,
-       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-post-3.png",
@@ -850,7 +843,7 @@
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
         "week": "W23",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
@@ -877,19 +870,31 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 4,
     "findings": [
      {
       "level": "WARN",
-      "where": "G1.MD.4 Essential pre 3",
+      "where": "G1.MD.4 Essential pre 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.MD.4 Essential post 3",
+      "where": "G1.MD.4 Essential pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.4 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Oclock_and_half_past as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.4 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G1_Oclock_and_half_past as the lesson has it"
      }
     ]
    },
@@ -944,48 +949,6 @@
        "ccss": [
         "1.MD.B.3"
        ],
-       "prompt": "Circle the time.",
-       "form_prompt": "Circle the time.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 4 o’clock",
-        "b) half past 4",
-        "c) half past 6"
-       ],
-       "answer": "b) half past 4",
-       "accept": [
-        "b) half past 4",
-        "b",
-        "half past 4"
-       ],
-       "paper_answer": "b) half past 4",
-       "answer_full": "b) half past 4",
-       "points": 1,
-       "help": "Say: \"Circle the time.\" Point to the picture. Read the choices: \"a) 4 o’clock\", \"b) half past 4\", \"c) half past 6\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the time.\" Point to the picture. Read the choices: \"a) 4 o’clock\", \"b) half past 4\", \"c) half past 6\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-2.png",
-       "source_lesson": {
-        "id": "G1_Oclock_and_half_past",
-        "title": "O'clock and half past",
-        "url": "/lessons/g1-o-clock-and-half-past/",
-        "week": "W23",
-        "problem": "You Do 6",
-        "helper": "clk"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4"
-       }
-      },
-      {
-       "id": "G1_MD_4-essential-pre-3",
-       "n": 3,
-       "ccss": [
-        "1.MD.B.3"
-       ],
        "prompt": "Draw the hands. Show 6:30.",
        "form_prompt": "Draw the hands. Show 6:30. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1002,7 +965,7 @@
        "read_aloud": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-3.png",
+       "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-2.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1013,6 +976,40 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_4-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.B.3"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? It is half past ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "1",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "clk"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     },
@@ -1020,7 +1017,7 @@
      "name": "Post-test",
      "paper": "g1-time/essential-post.pdf",
      "key": "g1-time/essential-post-key.pdf",
-     "pages": 2,
+     "pages": 1,
      "minutes": 3,
      "items": [
       {
@@ -1066,26 +1063,20 @@
        "ccss": [
         "1.MD.B.3"
        ],
-       "prompt": "Circle the time.",
-       "form_prompt": "Circle the time.",
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? It is ___ o’clock.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 3 o’clock",
-        "b) half past 3",
-        "c) half past 6"
-       ],
-       "answer": "b) half past 3",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "b) half past 3",
-        "b",
-        "half past 3"
+        "4"
        ],
-       "paper_answer": "b) half past 3",
-       "answer_full": "b) half past 3",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Circle the time.\" Point to the picture. Read the choices: \"a) 3 o’clock\", \"b) half past 3\", \"c) half past 6\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the time.\" Point to the picture. Read the choices: \"a) 3 o’clock\", \"b) half past 3\", \"c) half past 6\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-post-2.png",
@@ -1094,13 +1085,11 @@
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
         "week": "W23",
-        "problem": "You Do 6",
+        "problem": "You Do 2",
         "helper": "clk"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_MD_4-essential-post-3",
@@ -1108,20 +1097,21 @@
        "ccss": [
         "1.MD.B.3"
        ],
-       "prompt": "What time is it?",
-       "form_prompt": "What time is it? It is half past ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2; 00",
        "accept": [
-        "1"
+        "2; 00",
+        "2, 00"
        ],
-       "paper_answer": "1",
-       "answer_full": "1",
+       "paper_answer": "2:00",
+       "answer_full": "2:00",
        "points": 1,
-       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-post-3.png",
@@ -1130,7 +1120,7 @@
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
         "week": "W23",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
