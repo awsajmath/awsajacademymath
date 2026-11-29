@@ -9132,15 +9132,169 @@
       "pages": 2
      }
     }
+   },
+   {
+    "kind": "rung",
+    "strand": "statistics-data",
+    "strand_name": "Statistics and Data",
+    "grade": "G1",
+    "items": "rung-statistics-data-g1/items.json",
+    "critical_steps": [
+     "g1-make-tally-charts",
+     "g1-block-diagrams",
+     "g1-draw-pictograms-1-1",
+     "g1-interpret-pictograms-1-1"
+    ],
+    "lessons": [
+     "G1_Make_tally_charts",
+     "G1_Block_diagrams",
+     "G1_Draw_pictograms_1_1",
+     "G1_Interpret_pictograms_1_1"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-statistics-data-g1/rung-pre.pdf",
+      "key": "rung-statistics-data-g1/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-statistics-data-g1/rung-post.pdf",
+      "key": "rung-statistics-data-g1/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "statistics-data",
+    "strand_name": "Statistics and Data",
+    "grade": "G2",
+    "items": "rung-statistics-data-g2/items.json",
+    "critical_steps": [
+     "g2-interpret-pictograms",
+     "g2-draw-pictograms",
+     "g2-interpret-bar-charts",
+     "g2-draw-bar-charts",
+     "g2-two-way-tables"
+    ],
+    "lessons": [
+     "G2_Interpret_pictograms",
+     "G2_Draw_pictograms",
+     "G2_Interpret_bar_charts",
+     "G2_Draw_bar_charts",
+     "G2_Two_way_tables"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-statistics-data-g2/rung-pre.pdf",
+      "key": "rung-statistics-data-g2/rung-pre-key.pdf",
+      "items": 5,
+      "pages": 2
+     },
+     "post": {
+      "paper": "rung-statistics-data-g2/rung-post.pdf",
+      "key": "rung-statistics-data-g2/rung-post-key.pdf",
+      "items": 5,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "statistics-data",
+    "strand_name": "Statistics and Data",
+    "grade": "G3",
+    "items": "rung-statistics-data-g3/items.json",
+    "critical_steps": [
+     "g3-interpret-charts",
+     "g3-comparison-sum-and-difference"
+    ],
+    "lessons": [
+     "G3_Interpret_charts",
+     "G3_Comparison_sum_and_difference"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-statistics-data-g3/rung-pre.pdf",
+      "key": "rung-statistics-data-g3/rung-pre-key.pdf",
+      "items": 4,
+      "pages": 1
+     },
+     "post": {
+      "paper": "rung-statistics-data-g3/rung-post.pdf",
+      "key": "rung-statistics-data-g3/rung-post-key.pdf",
+      "items": 4,
+      "pages": 1
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "statistics-data",
+    "strand_name": "Statistics and Data",
+    "grade": "G4",
+    "items": "rung-statistics-data-g4/items.json",
+    "critical_steps": [
+     "g4-read-and-interpret-tables",
+     "g4-read-and-interpret-timetables",
+     "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+     "g4-two-way-tables"
+    ],
+    "lessons": [
+     "G4_Read_and_interpret_tables",
+     "G4_Read_and_interpret_timetables",
+     "G4_Angles_are_additive",
+     "G4_Two_way_tables"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-statistics-data-g4/rung-pre.pdf",
+      "key": "rung-statistics-data-g4/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-statistics-data-g4/rung-post.pdf",
+      "key": "rung-statistics-data-g4/rung-post-key.pdf",
+      "items": 8,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "statistics-data",
+    "strand_name": "Statistics and Data",
+    "grade": "G5",
+    "items": "rung-statistics-data-g5/items.json",
+    "critical_steps": [
+     "g5-the-mean",
+     "g5-line-graphs"
+    ],
+    "lessons": [
+     "G5_The_mean",
+     "G5_Line_graphs"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-statistics-data-g5/rung-pre.pdf",
+      "key": "rung-statistics-data-g5/rung-pre-key.pdf",
+      "items": 4,
+      "pages": 2
+     },
+     "post": {
+      "paper": "rung-statistics-data-g5/rung-post.pdf",
+      "key": "rung-statistics-data-g5/rung-post-key.pdf",
+      "items": 4,
+      "pages": 1
+     }
+    }
    }
   ],
   "no_test": [
-   "Multiplication, Division, Operations G1",
-   "Statistics and Data G1",
-   "Statistics and Data G2",
-   "Statistics and Data G3",
-   "Statistics and Data G4",
-   "Statistics and Data G5"
+   "Multiplication, Division, Operations G1"
   ]
  }
 }

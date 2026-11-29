@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (903)
+## Rephrased (908)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -909,8 +909,13 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-pk | rung-pre 3 | Show 3 raisins on each biscuit. Count the biscuits. | Show 3 raisins on each biscuit. Count the biscuits. How many do you show? Type the number. | 3 |
 | rung-multiplication-division-operations-pk | rung-pre 4 | Draw the 4 counters on the 2 plates. | Draw the 4 counters on the 2 plates. How many do you draw? Type the number. | 2 |
 | rung-multiplication-division-operations-pk | rung-post 1 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
+| rung-statistics-data-g2 | rung-pre 4 | Draw the bar for Pear. 5 children chose pear. | Draw the bar for Pear. 5 children chose pear. How many do you draw? Type the number. | 5 |
+| rung-statistics-data-g2 | rung-post 3 | Find how many more points Sam got than Teddy. | Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 70; 40; 30 |
+| rung-statistics-data-g4 | rung-pre 3 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
+| rung-statistics-data-g4 | rung-pre 8 | Find a and b. | Find a and b. a = (a) ___ b = (b) ___ Type the answers in order, with a ; between them. | 13; 20 |
+| rung-statistics-data-g5 | rung-pre 4 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 22; 8; 14 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (493)
+## Paper only: the teacher marks the paper copy and enters right / wrong (497)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -1407,3 +1412,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-k | rung-pre 1 | Fill the track. Count back in 10s. | 30, 20 |
 | rung-multiplication-division-operations-k | rung-post 3 | Complete the number track. | 30, 40, 50 |
 | rung-multiplication-division-operations-pk | rung-post 3 | Draw 2 raisins on each biscuit. | 2 raisins on each of the 3 biscuits |
+| rung-statistics-data-g1 | rung-pre 1 | Draw tally marks for 14. | 2 gates and 4 marks |
+| rung-statistics-data-g1 | rung-pre 5 | Complete the pictogram. Use the numbers. | blue 4, red 2 circles |
+| rung-statistics-data-g1 | rung-post 2 | Draw tally marks for 7. | 1 gate and 2 marks |
+| rung-statistics-data-g1 | rung-post 5 | Complete the pictogram. Use the numbers. | blue 7, red 5 circles |
