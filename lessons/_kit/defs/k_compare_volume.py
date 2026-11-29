@@ -390,7 +390,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the glass that is half full.', at=2, correct_when='Points to B', tool={'k': 'jug', 'scale': False, 'jugs': [1, 0.5, 0.1]}),
         dict(mode='point', prompt='Point to the glass with the least water.', at=2, correct_when='Points to B', tool={'k': 'jug', 'scale': False, 'jugs': [0.6, 0.15, 0.9]}),
         dict(mode='hold_up', card='word', prompt='Show the more card or the less card.', choices=['more', 'less'], answer='less', correct_when='Shows less: less', tool={'k': 'jug', 'scale': False, 'jugs': [0.75, 0.35]}),
-        dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: B, A, C', tool={'k': 'jug', 'scale': False, 'jugs': [0.6, 0.2, 0.9]}),
+        dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C'], 'answer': 'B', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C'], 'answer': 'A', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C'], 'answer': 'C', 'card': 'word'}], correct_when='Points to them in order: B, A, C', tool={'k': 'jug', 'scale': False, 'jugs': [0.6, 0.2, 0.9]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A is wider, so A has more water.', tool={'k': 'jug', 'scale': False, 'jugs': [0.6, 0.6]}),
         dict(mode='build', prompt='Use water in the jug to show the water in glass A.', correct_when="Builds it: any water lower than B's", tool={'k': 'jug', 'scale': False, 'jugs': [0.3, 0.7]}),
     ],

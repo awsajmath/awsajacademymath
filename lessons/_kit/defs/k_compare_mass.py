@@ -396,7 +396,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to the heavier one.', correct_when='Points to the car', tool={'k': 'balance', 'left': ['car'], 'right': ['ball']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 2 cubes is fewer: the balloon is lighter.', tool={'k': 'balance', 'left': ['ball'], 'right': ['apple']}),
-        dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: C, A, B', tool={'k': 'cube', 'towers': [4, 5, 2]}),
+        dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C'], 'answer': 'C', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C'], 'answer': 'A', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C'], 'answer': 'B', 'card': 'word'}], correct_when='Points to them in order: C, A, B', tool={'k': 'cube', 'towers': [4, 5, 2]}),
         dict(mode='build', prompt='Put cubes for the ball.', correct_when='Builds it: 5 or more cubes (more than 4)', tool={'k': 'balance', 'left': ['apple'], 'right': ['cube', 'cube', 'cube', 'cube']}),
     ],
     "youdo": [
@@ -407,7 +407,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'cube', 'towers': [7, 2]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The balloon is 1 cube; the ball is 4 cubes.', tool={'k': 'balance', 'left': ['cube'], 'right': ['cube', 'cube', 'cube', 'cube']}),
         dict(mode='build', prompt='Put cubes for the pear.', correct_when='Builds it: 1 to 5 cubes (fewer than 6)', tool={'k': 'cube', 'n': 6}),
-        dict(mode='point', prompt='Point to all the words for the crayon.', correct_when='Points to light, small', tool={'k': 'balance', 'left': ['cube'], 'right': ['apple']}),
+        dict(mode='tap', card='word', prompt='Point to all the words for the crayon.', choices=['heavy', 'light', 'large', 'small'], answers=['light', 'small'], correct_when='Points to light, small', tool={'k': 'balance', 'left': ['cube'], 'right': ['apple']}),
     ],
     "exit": [
         dict(mode='hold_up', card='word', prompt='Show the heavier card or the lighter card.', choices=['heavier', 'lighter'], answer='lighter', correct_when='Shows lighter: lighter', tool={'k': 'balance', 'left': ['cube', 'cube', 'cube', 'cube'], 'right': ['cube', 'cube', 'cube', 'cube', 'cube', 'cube', 'cube', 'cube']}),

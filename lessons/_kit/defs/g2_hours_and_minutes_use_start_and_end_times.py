@@ -265,7 +265,7 @@ set_nopencil(L, {
     "ido": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[20, 30, 40], answer=30, correct_when='Shows 30 (the number cards): 30', tool={'k': 'clock', 'time': '2:10', 'to': '2:40'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 25 + 12 with your number cards.', choices=[36, 37, 38], answer=37, correct_when='Shows 37 (the number cards): 25 + 12 = 37; 37 minutes', tool={'k': 'clock', 'time': '3:35', 'to': '4:12'}),
-        dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ hour and ___ minutes.', correct_when='Says 1 hour and 25 minutes (or holds up the number cards): 1 hour and 25 minutes', tool={'k': 'clock', 'time': '1:20', 'to': '2:45'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ hour and ... minutes.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '1 hour and ___ minutes.', 'choices': [24, 25, 26], 'answer': 25, 'card': 'number'}], correct_when='Says 1 hour and 25 minutes (or holds up the number cards): 1 hour and 25 minutes', tool={'k': 'clock', 'time': '1:20', 'to': '2:45'}),
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[24, 25, 26], answer=25, correct_when='Shows 25 (the number cards): 25', tool={'k': 'clock', 'time': '5:25', 'to': '5:50'}),
@@ -279,7 +279,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right answer.', choices=['1 minute', '30 minutes', '1 hour', '100 minutes'], answer='1 hour', correct_when='Points to or taps 1 hour: c) 1 hour', tool={'k': 'clock', 'time': '7:00', 'to': '8:00'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[34, 35, 36], answer=35, correct_when='Shows 35 (the number cards): 35 (20 + 15)', tool={'k': 'clock', 'time': '7:40', 'to': '8:15'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[44, 45, 46], answer=45, correct_when='Shows 45 (the number cards): 45 (15 + 30)', tool={'k': 'clock', 'time': '11:45', 'to': '12:30'}),
-        dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ hour and ___ minutes.', correct_when='Says 1 hour and 45 minutes (or holds up the number cards): 1 hour and 45 minutes', tool={'k': 'clock', 'time': '2:50', 'to': '4:35'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ hour and ... minutes.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '1 hour and ___ minutes.', 'choices': [44, 45, 46], 'answer': 45, 'card': 'number'}], correct_when='Says 1 hour and 45 minutes (or holds up the number cards): 1 hour and 45 minutes', tool={'k': 'clock', 'time': '2:50', 'to': '4:35'}),
         dict(mode='point', prompt='Point to the longer film.', correct_when='Points to A: 1 hour and 35 minutes. B: 1 hour and 45 minutes. Film B is longer (by 10 minutes).', tool={'k': 'clock', 'time': '5:15', 'to': '6:50'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Huda right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No: 10 + 10 = 20 minutes', tool={'k': 'clock', 'time': '4:50', 'to': '5:10'}),
     ],

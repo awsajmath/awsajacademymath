@@ -25,7 +25,9 @@ const shotsDone = new Set();
 // the cards a lesson needs (same rule as nopencil_cards.needs) and what its cards.pdf says
 function cardWords(NP) {
   const w = new Set();
-  Object.values(NP).forEach(e => {
+  const all = [];
+  Object.values(NP).forEach(e => { all.push(e); (e.steps || []).forEach(t => all.push(t)); });
+  all.forEach(e => {
     if (e.card === 'number' || e.card === 'fingers') (e.choices || []).forEach(c => w.add(typeof c === 'number' && c > 20 ? String(c) + '/9' : String(c)));  // above 20: its own card (PK, K) or digit cards 0-9 (G1, G2)
     if (e.card === 'yesno') { w.add('yes'); w.add('no'); }
     if (e.card === 'samediff') { w.add('same'); w.add('different'); }
@@ -61,7 +63,9 @@ function pdfText(file) {
       ok(keys.length >= 10, `${vp} ${slug}: ${keys.length} problems have a No-pencil way`);
       if (w === 1366) {          // cards.pdf holds every needed card (checked once per lesson)
         if (layout === 'aplus') {
-          const t = pdfText(path.join(ROOT, 'lessons', slug, 'cards.pdf')).toLowerCase();
+          // the lesson sheet prints what the laminated master set lacks (Tim, 29 Nov): a card is in one of them
+          const t = [path.join(ROOT, 'lessons', slug, 'cards.pdf'), path.join(ROOT, 'lessons', 'cards', 'master.pdf'), path.join(ROOT, 'lessons', 'cards', 'master_digits.pdf')]
+            .filter(f => fs.existsSync(f)).map(pdfText).join('\n').toLowerCase();
           const miss = cardWords(NP).filter(x => !x.split('/').some(y => new RegExp('(^|\\s)' + y.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(\\s|$)').test(t)));
           ok(!miss.length, `${slug}: cards.pdf has every needed card (missing: ${miss.join(', ')})`);
         }
@@ -147,7 +151,32 @@ function pdfText(file) {
           continue;
         }
         // tiles or zones: a wrong one shows no ✓, the right one does
-        if (tiles.length) {
+        if (tiles.length && e.steps) {          // several blanks: a wrong tile, then each step's right tile in turn
+          const wrongT = await pg.$(`#npOv .np-tile:not([data-v="${e.steps[0].answer}"])`);
+          if (wrongT) { await wrongT.click(); await pg.waitForTimeout(40); if (await okShown()) bad.push(`${k}: wrong step tile shows ✓`); else res.wrong++; }
+          let fine = true;
+          for (let j = 0; j < e.steps.length; j++) {
+            if (await okShown()) { fine = false; bad.push(`${k}: ✓ before step ${j + 1}`); break; }
+            const st = await pg.$(`#npOv .np-sbtn[data-j="${j}"]`); if (st) { await st.click(); await pg.waitForTimeout(40); }
+            const r = await pg.$(`#npOv .np-tile[data-v="${e.steps[j].answer}"]`);
+            if (!r) { fine = false; bad.push(`${k}: no tile for step ${j + 1} (${e.steps[j].answer})`); break; }
+            await r.click(); await pg.waitForTimeout(j < e.steps.length - 1 ? 850 : 80);   // the board moves to the next blank after 0.7 s
+          }
+          if (fine && await okShown()) res.right++; else if (fine) bad.push(`${k}: all steps right shows no ✓`);
+          if (!shotsDone.has('steps') && w === 1366) { await pg.waitForTimeout(250); await shot(pg, `board_steps_${layout}`); shotsDone.add('steps'); }
+        } else if (tiles.length && e.answers) {   // several right tiles: ✓ only when all are found
+          const wrongT = await pg.evaluate(a => { const t = [...document.querySelectorAll('#npOv .np-tile')].find(x => !a.some(y => String(y).toLowerCase() === x.dataset.v.toLowerCase())); if (t) t.click(); return !!t; }, e.answers);
+          await pg.waitForTimeout(40);
+          if (wrongT) { if (await okShown()) bad.push(`${k}: wrong tile shows ✓`); else res.wrong++; }
+          await reopen();
+          let early = false;
+          for (let j = 0; j < e.answers.length; j++) {
+            await pg.click(`#npOv .np-tile[data-v="${e.answers[j]}"]`); await pg.waitForTimeout(40);
+            if (j < e.answers.length - 1 && await okShown()) early = true;
+          }
+          if (!early && await okShown()) res.right++; else bad.push(`${k}: answers ✓ early ${early}`);
+          if (!shotsDone.has('answers') && w === 1366) { await pg.waitForTimeout(250); await shot(pg, `board_answers_${layout}`); shotsDone.add('answers'); }
+        } else if (tiles.length) {
           const wrongT = await pg.$(`#npOv .np-tile:not([data-v="${e.answer}"])`), rightT = await pg.$(`#npOv .np-tile[data-v="${e.answer}"]`);
           if (!rightT) { bad.push(`${k}: no tile for ${e.answer}`); continue; }
           const box = await rightT.boundingBox(); if (box.width < 90 || box.height < 90) bad.push(`${k}: tile ${Math.round(box.width)}x${Math.round(box.height)} < 90`);

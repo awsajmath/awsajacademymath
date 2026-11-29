@@ -302,7 +302,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 4 × 5 with your number cards.', choices=[10, 20, 30], answer=20, correct_when='Shows 20 (the number cards): 4 × 5 = 20, 4 × 10 = 40, 40 + 20 = 60', tool={'k': 'pvchart', 'digits': 60}),
-        dict(mode='say', prompt='Tell me the number sentence.', frame='___ × ___ = ___.', correct_when='Says it (or holds up the number cards): 32 × 5 = 160', tool={'k': 'pvchart', 'digits': 160}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [31, 32, 33], 'answer': 32, 'card': 'number'}, {'prompt': '32 × ___ = ....', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '32 × 5 = ___.', 'choices': [159, 160, 161], 'answer': 160, 'card': 'number'}], correct_when='Says it (or holds up the number cards): 32 × 5 = 160', tool={'k': 'pvchart', 'digits': 160}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 10 × 4 with your number cards.', choices=[30, 40, 50], answer=40, correct_when='Shows 40 (the number cards): 40 · 16 · 56', tool={'k': 'partwhole', 'whole': 14, 'parts': [10, 4]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 15 ones must be exchanged: 60 + 15 = 75', tool={'k': 'pvchart', 'digits': 75}),
     ],

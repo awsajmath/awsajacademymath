@@ -387,7 +387,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the numbers.', frame='30, 29, 28, ___.', correct_when='Says it (or points while the adult says it): 30, 29, 28, 27. The number before 30 is 29.', tool={'k': 'numbertrack', 'from': 32, 'to': 27, 'hide': [30, 29, 28, 27]}),
     ],
     "wedo": [
-        dict(mode='point', prompt='Point to the numbers Tiny will say.', correct_when='Points to 29, 39', tool={'k': 'hundred', 'window': [21, 50], 'shade': [24, 29, 39, 40]}),
+        dict(mode='tap', card='number', prompt='Point to the numbers Tiny will say.', choices=[49, 29, 19, 39], answers=[29, 39], correct_when='Points to 29, 39', tool={'k': 'hundred', 'window': [21, 50], 'shade': [24, 29, 39, 40]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[40, 41, 42], answer=41, correct_when='Points to or taps 41: 41', tool={'k': 'bundles', 'tens': 4, 'ones': 1}),
         dict(mode='say', prompt='Say the numbers.', frame='15, 16, 17, 18 · 22, 23, ___', correct_when='Says it (or points while the adult says it): 15, 16, 17, 18 · 22, 23, 24', tool={'k': 'numbertrack', 'from': 15, 'to': 24, 'hide': [15, 16, 17, 18, 22, 23, 24]}),
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to Ron turned around at 40 and counted forwards. Counting back, 40 then 39.', tool={'k': 'numbertrack', 'from': 43, 'to': 37, 'hide': []}),

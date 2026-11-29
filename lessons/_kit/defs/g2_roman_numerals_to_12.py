@@ -266,7 +266,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='say', prompt='Tell me the numbers.', frame='They are ___, ___, ___, ___.', correct_when='Says them (or points to them): 1, 2, 3, 4, 5, 6', tool={'k': 'numbertrack', 'from': 1, 'to': 12, 'hide': []}),
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 4 · 6', tool={'k': 'numbertrack', 'from': 1, 'to': 12, 'hide': []}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '4 and ___.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 4 · 6', tool={'k': 'numbertrack', 'from': 1, 'to': 12, 'hide': []}),
         dict(mode='tap', card='word', prompt='Point to the clock that shows the time.', choices=["2 o'clock", "3 o'clock", "4 o'clock"], answer="3 o'clock", correct_when="Points to or taps 3 o'clock: 3 o'clock", tool={'k': 'clock', 'time': '3:00'}),
     ],
     "wedo": [
@@ -276,7 +276,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right time.', choices=['half past 6', 'half past 7', 'half past 8'], answer='half past 7', correct_when='Points to or taps half past 7: half past 7', tool={'k': 'clock', 'time': '7:30'}),
     ],
     "youdo": [
-        dict(mode='say', prompt='Tell me the numbers.', frame='They are ___, ___, ___.', correct_when='Says them (or points to them): 2, 5, 10', tool={'k': 'numbertrack', 'from': 1, 'to': 12, 'hide': []}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'They are ___.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': 'Show the 2nd missing number.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': 'Show the 3rd missing number.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}], correct_when='Says them (or points to them): 2, 5, 10', tool={'k': 'numbertrack', 'from': 1, 'to': 12, 'hide': []}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'numbertrack', 'from': 1, 'to': 12, 'hide': []}),
         dict(mode='tap', card='word', prompt='Point to the clock that shows the time.', choices=["8 o'clock", "9 o'clock", "10 o'clock"], answer="9 o'clock", correct_when="Points to or taps 9 o'clock: 9 o'clock", tool={'k': 'clock', 'time': '9:00'}),
         dict(mode='say', prompt='Tell me your answer.', frame='IV, VI, ___.', correct_when='Says it (or points while the adult says it): IV, VI, XI', tool={'k': 'numbertrack', 'from': 1, 'to': 12, 'hide': []}),
@@ -286,7 +286,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use the clock to show half past 4.', correct_when='Builds it: Minute hand to VI. Hour hand halfway between IV and V.', tool={'k': 'clock', 'time': '4:30'}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 9 · 11', tool={'k': 'numbertrack', 'from': 1, 'to': 12, 'hide': []}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [8, 9, 10], 'answer': 9, 'card': 'fingers'}, {'prompt': '9 and ___.', 'choices': [10, 11, 12], 'answer': 11, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 9 · 11', tool={'k': 'numbertrack', 'from': 1, 'to': 12, 'hide': []}),
         dict(mode='say', prompt='Tell me your answer.', frame='It is ___.', correct_when='Says it (or points while the adult says it): IV · VI', tool={'k': 'numbertrack', 'from': 1, 'to': 12, 'hide': []}),
     ],
 })

@@ -268,7 +268,7 @@ set_nopencil(L, {
     "ido": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[200, 300, 400], answer=300, correct_when='Shows 300 cm (number cards, arrow cards or base ten): 300 cm', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [3]}),
         dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[6, 7, 8], answer=7, correct_when='Points to or taps 7: 7 m', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [7]}),
-        dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ m ___ cm.', correct_when='Says 3 m 16 cm (or holds up 3 and 16): 3 m 16 cm', tool={'k': 'partwhole', 'whole': 316, 'parts': [300, 16]}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ m ... cm.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '3 m ___ cm.', 'choices': [15, 16, 17], 'answer': 16, 'card': 'number'}], correct_when='Says 3 m 16 cm (or holds up 3 and 16): 3 m 16 cm', tool={'k': 'partwhole', 'whole': 316, 'parts': [300, 16]}),
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[300, 400, 500], answer=400, correct_when='Shows 400 cm (number cards, arrow cards or base ten): 400 cm', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [4]}),
@@ -277,17 +277,17 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 5 m = 500 cm', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [5]}),
     ],
     "youdo": [
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 200 · 400', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [2, 4]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [199, 200, 201], 'answer': 200, 'card': 'number'}, {'prompt': '200 and ___.', 'choices': [399, 400, 401], 'answer': 400, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 200 · 400', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [2, 4]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[500, 600, 700], answer=600, correct_when='Shows 600 (number cards, arrow cards or base ten): 600', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [6]}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [5]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[410, 420, 430], answer=420, correct_when='Shows 420 (number cards, arrow cards or base ten): 420', tool={'k': 'partwhole', 'whole': '?', 'parts': [400, 20]}),
-        dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ m ___ cm.', correct_when='Says 3 m 80 cm (or holds up 3 and 80): 3 m 80 cm', tool={'k': 'partwhole', 'whole': 380, 'parts': [300, 80]}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ m ... cm.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '3 m ___ cm.', 'choices': [79, 80, 81], 'answer': 80, 'card': 'number'}], correct_when='Says 3 m 80 cm (or holds up 3 and 80): 3 m 80 cm', tool={'k': 'partwhole', 'whole': 380, 'parts': [300, 80]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 1 m 5 cm = 105 cm', tool={'k': 'partwhole', 'whole': '?', 'parts': [100, 5]}),
         dict(mode='point', prompt='Point to all that equal 2 m.', correct_when='Points to 200 cm and 1 m 100 cm', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [2]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[170, 180, 190], answer=180, correct_when='Shows 180 cm after the steps: 3 m = 300 cm · 300 − 120 = 180 cm', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [3]}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[800, 900, 1000], answer=900, correct_when='Shows 900 cm (number cards, arrow cards or base ten): 900 cm', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [9]}),
-        dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ m ___ cm.', correct_when='Says 2 m 65 cm (or holds up 2 and 65): 2 m 65 cm', tool={'k': 'partwhole', 'whole': 265, 'parts': [200, 65]}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ m ... cm.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '2 m ___ cm.', 'choices': [64, 65, 66], 'answer': 65, 'card': 'number'}], correct_when='Says 2 m 65 cm (or holds up 2 and 65): 2 m 65 cm', tool={'k': 'partwhole', 'whole': 265, 'parts': [200, 65]}),
     ],
 })

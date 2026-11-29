@@ -406,7 +406,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False · 532 − 2 = 530 (0 ones still fills the ones column)', tool={'k': 'base10', 'a': 532, 'b': 2, 'op': '-'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[478, 479, 480], answer=479, correct_when='Shows 479 (number cards, arrow cards or base ten): 479', tool={'k': 'pvchart', 'digits': 475}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[247, 248, 249], answer=248, correct_when='Shows 248 (number cards, arrow cards or base ten): 248', tool={'k': 'base10', 'a': 243, 'b': 5, 'op': '+'}),
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 4 · 5', tool={'k': 'pvchart', 'digits': 645}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '4 and ___.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 4 · 5', tool={'k': 'pvchart', 'digits': 645}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 352 + 4 with your number cards.', choices=[355, 356, 357], answer=356, correct_when='Shows 356 (number cards, arrow cards or base ten): 356', tool={'k': 'base10', 'a': 352, 'b': 4, 'op': '+'}),
@@ -414,7 +414,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[582, 583, 584], answer=583, correct_when='Shows 583 (number cards, arrow cards or base ten): 583', tool={'k': 'base10', 'a': 589, 'b': 6, 'op': '-'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 276 + 3 with your number cards.', choices=[278, 279, 280], answer=279, correct_when='Shows 279 (number cards, arrow cards or base ten): 279 · 310 · 628', tool={'k': 'base10', 'a': 276, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[480, 481, 482], answer=481, correct_when='Shows 481 (number cards, arrow cards or base ten): 481', tool={'k': 'pvchart', 'digits': 486}),
-        dict(mode='point', prompt='Point to all the number sentences that are true.', correct_when='Points to a) and c)', tool={'k': 'base10', 'a': 253, 'op': 'show'}),
+        dict(mode='tap', card='word', prompt='Point to all the number sentences that are true.', choices=['253 + 3 = 256', '253 + 3 = 283', '647 − 4 = 643', '532 − 2 = 53'], answers=['253 + 3 = 256', '647 − 4 = 643'], correct_when='Points to a) and c)', tool={'k': 'base10', 'a': 253, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 526 + 3 with your number cards.', choices=[528, 529, 530], answer=529, correct_when='Shows 529 (number cards, arrow cards or base ten): 529 · 529 − 2 = 527 books', tool={'k': 'base10', 'a': 526, 'op': 'show'}),
         dict(mode='hold_up', card='word', prompt='Show the card: odd or even?', choices=['odd', 'even'], answer='even', correct_when='Shows even: even · it ends in 0, because 0 + 5 = 5', tool={'k': 'base10', 'a': 120, 'op': 'show'}),
     ],

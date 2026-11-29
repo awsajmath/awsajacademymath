@@ -377,7 +377,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[61, 62, 63], answer=62, correct_when='Shows the 62 card: 62', tool={'k': 'compare', 'a': 26, 'b': 62}),
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='It is ___.', correct_when='Says it: 48 89', tool={'k': 'compare', 'a': 48, 'b': 89}),
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='100 is ___ 99.', correct_when='Says it: 100 > 99 · 43 > 34 (100 is greater than 99)', tool={'k': 'compare', 'a': 100, 'b': 99}),
-        dict(mode='point', prompt='Point to all the numbers greater than 45.', correct_when='Points to 54 and 47', tool={'k': 'hundred', 'shade': [45]}),
+        dict(mode='tap', card='number', prompt='Point to all the numbers greater than 45.', choices=[54, 39, 47, 40], answers=[54, 47], correct_when='Points to 54 and 47', tool={'k': 'hundred', 'shade': [45]}),
         dict(mode='say', prompt='Use the cards 2 and 6 to make a number greater than 50.', frame='My number is ___.', correct_when='Says or shows 62 with the 6 card first', tool={'k': 'compare', 'a': 62, 'b': 50}),
         dict(mode='say', prompt='Tell me a number greater than 48 and less than 61.', frame='My number is ___.', correct_when='Says any number from 49 to 60', tool={'k': 'hundred', 'shade': [48, 61]}),
     ],

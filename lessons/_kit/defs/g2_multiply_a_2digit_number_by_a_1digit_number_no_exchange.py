@@ -254,7 +254,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 3 × 30 with your number cards.', choices=[80, 90, 100], answer=90, correct_when='Shows 90 (the number cards): 90', tool={'k': 'pvchart', 'digits': 90, 'cols': ['T', 'O']}),
-        dict(mode='say', prompt='Tell me the missing numbers.', frame='The missing numbers are ___, ___.', correct_when='Says them (or points while the adult says them): 20 and 4', tool={'k': 'partwhole', 'whole': 24, 'parts': [20, 4]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}], correct_when='Says them (or points while the adult says them): 20 and 4', tool={'k': 'partwhole', 'whole': 24, 'parts': [20, 4]}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 2 × 4 on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'multchart', 'col': 2}),
     ],
     "ido": [

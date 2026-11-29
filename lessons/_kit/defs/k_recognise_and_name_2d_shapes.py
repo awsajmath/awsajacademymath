@@ -468,7 +468,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to rectangle', tool={'k': 'shapes2d', 'shapes': ['rectangle'], 'show': ['sides', 'vertices']}),
         dict(mode='point', prompt='Point to the triangles.', correct_when='Points to A and C', tool={'k': 'shapes2d', 'shapes': ['triangle', 'square', 'right triangle', 'circle'], 'show': ['sides', 'vertices']}),
         dict(mode='point', prompt='Point to the shapes.', correct_when='Points to Red: 3 triangles. Blue: 3 squares (1 turned). Green: 2 rectangles (1 standing up). ...', tool={'k': 'shapes2d', 'shapes': ['triangle', 'square', 'rectangle', 'circle', {'name': 'square', 'rotate': 45}, {'name': 'rectangle', 'rotate': 90}], 'show': ['sides', 'vertices']}),
-        dict(mode='point', prompt='Point to the squares.', correct_when='Points to B and C', tool={'k': 'shapes2d', 'shapes': [{'name': 'square', 'rotate': 20}, 'square', 'rectangle'], 'show': ['sides', 'vertices']}),
+        dict(mode='tap', card='word', prompt='Point to the squares.', choices=['A', 'B', 'C', 'D'], answers=['B', 'C'], correct_when='Points to B and C', tool={'k': 'shapes2d', 'shapes': [{'name': 'square', 'rotate': 20}, 'square', 'rectangle'], 'show': ['sides', 'vertices']}),
         dict(mode='point', prompt='Point to the shapes.', correct_when='Points to red: the 2 triangles · blue: the 2 squares (one turned) · green: the 2 rectangles (one ...', tool={'k': 'sorter', 'items': ['triangle', 'square', 'rectangle', 'circle', 'triangle', 'square', 'rectangle', 'circle'], 'groups': ['triangle', 'square', 'rectangle', 'circle']}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 sides · triangle', tool={'k': 'shapes2d', 'shapes': [{'name': 'triangle', 'regular': False, 'rotate': 90}], 'show': ['sides']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It is a square. It has 4 sides, all the same.', tool={'k': 'shapes2d', 'shapes': [{'name': 'square', 'rotate': 45}], 'show': ['sides']}),
@@ -476,6 +476,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 sides · square', tool={'k': 'shapes2d', 'shapes': [{'name': 'square', 'rotate': 45}], 'show': ['sides']}),
-        dict(mode='point', prompt='Point to the triangles.', correct_when='Points to B and C', tool={'k': 'shapes2d', 'shapes': ['pentagon', 'triangle', {'name': 'triangle', 'regular': False}], 'show': ['sides', 'vertices']}),
+        dict(mode='tap', card='word', prompt='Point to the triangles.', choices=['A', 'B', 'C'], answers=['B', 'C'], correct_when='Points to B and C', tool={'k': 'shapes2d', 'shapes': ['pentagon', 'triangle', {'name': 'triangle', 'regular': False}], 'show': ['sides', 'vertices']}),
     ],
 })

@@ -377,7 +377,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 48 + 24 with your number cards.', choices=[71, 72, 73], answer=72, correct_when='Shows 72 (the number cards): 72 hours', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1, 2, 3]}),
-        dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___, then ___.', correct_when='Says it (or points while the adult says it): evening 4, morning 1, midday 2, afternoon 3', tool={'k': 'clock', 'time': '12:00'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'then ___.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': 'then ___.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': 'then ___.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says it (or points while the adult says it): evening 4, morning 1, midday 2, afternoon 3', tool={'k': 'clock', 'time': '12:00'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False (1 day is 24 hours)', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1]}),
         dict(mode='say', prompt='Tell me your answer.', frame='We cannot tell (___ a.m.', correct_when='Says it (or points while the adult says it): We cannot tell (11 a.m. or 11 p.m.)', tool={'k': 'clock', 'time': '11:00'}),
     ],
@@ -392,7 +392,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes: 1 day = 24 hours, and 24 + 24 = 48', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1, 2]}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 24; 7', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [23, 24, 25], 'answer': 24, 'card': 'number'}, {'prompt': '24 and ___.', 'choices': [6, 7, 8], 'answer': 7, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 24; 7', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[95, 96, 97], answer=96, correct_when='Shows 96 (the number cards): 96', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1, 2, 3, 4]}),
     ],
 })

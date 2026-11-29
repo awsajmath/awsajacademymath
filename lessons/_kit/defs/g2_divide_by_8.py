@@ -277,7 +277,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 32 ÷ 8 on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 coins; 32 ÷ 8 = 4', tool={'k': 'barmodel', 'mode': 'share', 'total': 32, 'groups': 8, 'each': '?'}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 24 ÷ 8 on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 (each part is 3)', tool={'k': 'barmodel', 'mode': 'share', 'total': 24, 'groups': 8, 'each': '?'}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 40 ÷ 8 on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 bags; 5 × 8 = 40', tool={'k': 'barmodel', 'mode': 'group', 'total': 40, 'each': 8, 'groups': '?'}),
-        dict(mode='point', prompt='Point to all the numbers that divide by 8 exactly.', correct_when='Points to 32 and 64', tool={'k': 'multchart', 'col': 8}),
+        dict(mode='tap', card='number', prompt='Point to all the numbers that divide by 8 exactly.', choices=[23, 28, 32, 64, 65], answers=[32, 64], correct_when='Points to 32 and 64', tool={'k': 'multchart', 'col': 8}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 24 ÷ 8 on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'barmodel', 'mode': 'group', 'total': 24, 'each': 8, 'groups': '?'}),

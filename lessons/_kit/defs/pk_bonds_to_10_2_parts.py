@@ -397,6 +397,6 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your 2 parts.', frame='7 and 3 are a bond to ___.', correct_when='Says it (or points while the adult says it): any two-color split of 10, for example 7 and 3; the child says “7 and 3 are a bond to 10.”', tool={'k': 'tenframe', 'count': 7, 'count2': 3}),
     ],
     "exit": [
-        dict(mode='say', prompt='Say: “___ and ___ make 10.” 8 and ___ make 10?', frame='___ and ___ make 10.', correct_when='Says it (or points while the adult says it): any two parts that make 10 (for example 6 and 4); the other part of 8 is 2', tool={'k': 'tenframe', 'count': 6, 'count2': 4}),
+        dict(mode='hold_up', card='fingers', prompt='Say: “___ and ___ make 10.” 8 and ___ make 10?', steps=[{'prompt': '___ and ... make 10.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': '8 and ___ make 10.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}], correct_when='Says it (or points while the adult says it): any two parts that make 10 (for example 6 and 4); the other part of 8 is 2', tool={'k': 'tenframe', 'count': 6, 'count2': 4}),
     ],
 })

@@ -295,13 +295,13 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='tap', card='number', prompt='Point to the number the arrow shows.', choices=[50, 60, 70], answer=60, correct_when='Points to or taps 60: 60', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': 'all'}),
-        dict(mode='say', prompt='Tell me the missing numbers.', frame='The missing numbers are ___, ___.', correct_when='Says them (or points while the adult says them): 250, 300', tool={'k': 'numberline', 'from': 0, 'to': 300, 'step': 50, 'labels': 'all', 'marks': [250, 300]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [249, 250, 251], 'answer': 250, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [299, 300, 301], 'answer': 300, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 250, 300', tool={'k': 'numberline', 'from': 0, 'to': 300, 'step': 50, 'labels': 'all', 'marks': [250, 300]}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 50 ÷ 5 on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'barmodel', 'mode': 'share', 'total': 50, 'groups': 5, 'each': 10}),
     ],
     "ido": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[200, 300, 400], answer=300, correct_when='Shows 300 g (number cards, arrow cards or base ten): 300 g', tool={'k': 'scale', 'mode': 'dial', 'value': 300, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[640, 650, 660], answer=650, correct_when='Shows 650 g (number cards, arrow cards or base ten): 650 g', tool={'k': 'scale', 'mode': 'dial', 'value': 650, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 10 g; 30 g', tool={'k': 'scale', 'mode': 'dial', 'value': 30, 'max': 500, 'step': 50, 'minor': 2, 'unit': 'g'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '10 and ___.', 'choices': [29, 30, 31], 'answer': 30, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 10 g; 30 g', tool={'k': 'scale', 'mode': 'dial', 'value': 30, 'max': 500, 'step': 50, 'minor': 2, 'unit': 'g'}),
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[700, 800, 900], answer=800, correct_when='Shows 800 g (number cards, arrow cards or base ten): 800 g', tool={'k': 'scale', 'mode': 'dial', 'value': 800, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
@@ -312,7 +312,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[100, 200, 300], answer=200, correct_when='Shows 200 g (number cards, arrow cards or base ten): 200 g', tool={'k': 'scale', 'mode': 'dial', 'value': 200, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[440, 450, 460], answer=450, correct_when='Shows 450 g (number cards, arrow cards or base ten): 450 g', tool={'k': 'scale', 'mode': 'dial', 'value': 450, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 10 g; 60 g', tool={'k': 'scale', 'mode': 'dial', 'value': 60, 'max': 500, 'step': 50, 'minor': 2, 'unit': 'g'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '10 and ___.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 10 g; 60 g', tool={'k': 'scale', 'mode': 'dial', 'value': 60, 'max': 500, 'step': 50, 'minor': 2, 'unit': 'g'}),
         dict(mode='tap', card='word', prompt='Point to the right answer.', choices=['2 g', '200 g', '2,000 g'], answer='200 g', correct_when='Points to or taps 200 g: b) 200 g', tool={'k': 'scale', 'mode': 'dial', 'value': 200, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
         dict(mode='hold_up', card='number', prompt='Show how many grams with your number cards.', choices=[67, 68, 69], answer=68, correct_when='Shows 68 g (the number cards): 68 g'),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. The arrow is halfway between 600 g and 700 g: 650 g.', tool={'k': 'scale', 'mode': 'dial', 'value': 650, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
@@ -320,7 +320,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 250 + 140 with your number cards.', choices=[380, 390, 400], answer=390, correct_when='Shows 390 (number cards, arrow cards or base ten): 390 g; 390 − 90 = 300 g', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 390, 'parts': [90, '?'], 'unit': 'g'}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 10 g; 40 g', tool={'k': 'scale', 'mode': 'dial', 'value': 40, 'max': 500, 'step': 50, 'minor': 5, 'unit': 'g'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '10 and ___.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 10 g; 40 g', tool={'k': 'scale', 'mode': 'dial', 'value': 40, 'max': 500, 'step': 50, 'minor': 5, 'unit': 'g'}),
         dict(mode='tap', card='number', prompt='Point to the number the arrow shows.', choices=[640, 650, 660], answer=650, correct_when='Points to or taps 650: 650 g', tool={'k': 'scale', 'mode': 'dial', 'value': 650, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
     ],
 })

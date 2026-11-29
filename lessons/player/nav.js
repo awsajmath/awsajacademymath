@@ -507,7 +507,7 @@ ${main}${tw}</body></html>`;
   let moreSteps = lsGet('twMore', '0') === '1';
   let supOpen = lsGet('gSupOpen', '0') === '1';
   const SUPT = 'Additional supports';
-  const isStuck = o => /^if stuck/i.test(o.label), isNP = o => /no.?pencil/i.test(o.label);
+  const isStuck = o => /^if stuck/i.test(o.label), isNP = o => /no.?pencil|no writing/i.test(o.label);
   const STEPS_SHOWN = 3;
   function scriptHtml(P) {
     let h = '';

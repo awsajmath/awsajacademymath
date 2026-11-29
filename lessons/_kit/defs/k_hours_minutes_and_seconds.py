@@ -372,7 +372,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[0, 1, 2], answer=1, correct_when='Shows 1 (fingers or the 1 card): 1 minute', tool={'k': 'timer'}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[11, 12, 13], answer=12, correct_when='Shows the 12 card: 12', tool={'k': 'timer'}),
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to Sara', tool={'k': 'datatable', 'cols': ['Name', 'Seconds'], 'rows': ['Ali', 'Sara', 'Omar'], 'data': [[24], [9], [12]], 'title': 'Race times'}),
-        dict(mode='point', prompt='Point to all the things that take seconds.', correct_when='Points to clap and jump', tool={'k': 'sorter', 'items': ['clap', 'blink', 'brush teeth', 'eat lunch', 'sleep', 'school day'], 'groups': ['seconds', 'minutes', 'hours']}),
+        dict(mode='tap', card='word', prompt='Point to all the things that take seconds.', choices=['clap', 'sleep', 'jump', 'school', 'day'], answers=['clap', 'jump'], correct_when='Points to clap and jump', tool={'k': 'sorter', 'items': ['clap', 'blink', 'brush teeth', 'eat lunch', 'sleep', 'school day'], 'groups': ['seconds', 'minutes', 'hours']}),
     ],
     "exit": [
         dict(mode='hold_up', card='word', prompt='Show the seconds card, the minutes card or the hours card.', choices=['seconds', 'minutes', 'hours'], answer='seconds', correct_when='Shows seconds: seconds', tool={'k': 'sorter', 'items': ['clap', 'blink', 'brush teeth', 'eat lunch', 'sleep', 'school day'], 'groups': ['seconds', 'minutes', 'hours']}),

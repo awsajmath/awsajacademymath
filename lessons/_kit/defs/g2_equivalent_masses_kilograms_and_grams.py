@@ -275,13 +275,13 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: do the weights make 1 kg?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes (500 + 500 = 1,000)', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 1000, 'parts': [500, 500], 'unit': 'g'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[500, 600, 700], answer=600, correct_when='Shows 600 (number cards, arrow cards or base ten): 600', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 1000, 'parts': [400, '?'], 'unit': 'g'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[400, 500, 600], answer=500, correct_when='Shows 500 g (number cards, arrow cards or base ten): 500 g', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 1000, 'parts': [200, 200, 100, '?'], 'unit': 'g'}),
-        dict(mode='point', prompt='Point to all that make 1 kg.', correct_when='Points to a) and c)', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 100}),
+        dict(mode='tap', card='word', prompt='Point to all that make 1 kg.', choices=['500 g + 500 g', '700 g + 200 g', '250 g + 750 g', '600 g + 300 g'], answers=['500 g + 500 g', '250 g + 750 g'], correct_when='Points to a) and c)', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 100}),
         dict(mode='tap', card='word', prompt='Point to the right answer.', choices=['25 g', '250 g', '400 g', '4 g'], answer='250 g', correct_when='Points to or taps 250 g: b) 250 g', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 1000, 'parts': [250, 250, 250, 250], 'unit': 'g'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[240, 250, 260], answer=250, correct_when='Shows 250 g (number cards, arrow cards or base ten): 250 g', tool={'k': 'scale', 'mode': 'dial', 'value': 750, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
         dict(mode='hold_up', card='number', prompt='Show how many more grams make 1 kg with your number cards.', choices=[240, 250, 260], answer=250, correct_when='Shows 250 g (number cards, arrow cards or base ten): 250 g (300 + 450 = 750; 1,000 − 750 = 250)', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 1000, 'parts': [300, 450, '?'], 'unit': 'g'}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[500, 600, 700], answer=600, correct_when='Shows 600 (number cards, arrow cards or base ten): 600'),
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 500; 250'),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [499, 500, 501], 'answer': 500, 'card': 'number'}, {'prompt': '500 and ___.', 'choices': [249, 250, 251], 'answer': 250, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 500; 250'),
     ],
 })

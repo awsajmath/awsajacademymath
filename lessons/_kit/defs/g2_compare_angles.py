@@ -280,7 +280,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='point', prompt='Point to all the acute angles.', correct_when='Points to A and C', tool={'k': 'angle', 'deg': 30, 'hideDeg': True}),
-        dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___.', correct_when='Says it (or points while the adult says it): B, C, A (acute, right, obtuse)', tool={'k': 'angle', 'deg': 40, 'hideDeg': True}),
+        dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C'], 'answer': 'B', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C'], 'answer': 'C', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C'], 'answer': 'A', 'card': 'word'}], correct_when='Says it (or points while the adult says it): B, C, A (acute, right, obtuse)', tool={'k': 'angle', 'deg': 40, 'hideDeg': True}),
         dict(mode='hold_up', card='word', prompt='Show the card: acute or obtuse?', choices=['acute', 'obtuse'], answer='acute', correct_when='Shows acute: acute', tool={'k': 'clock', 'time': '2:00'}),
     ],
     "youdo": [
@@ -291,7 +291,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is the angle between the hands acute or obtuse?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: obtuse', tool={'k': 'clock', 'time': '4:00'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. False (the turn is the same). True.', tool={'k': 'angle', 'deg': 60, 'hideDeg': True}),
         dict(mode='build', prompt='Use the angle maker to show an obtuse angle.', correct_when='Builds it: Any angle smaller than a right angle; any angle greater than a right angle and less than ...', tool={'k': 'angle', 'deg': 45, 'hideDeg': True}),
-        dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___, then ___.', correct_when='Says it (or points while the adult says it): B, D, A, C', tool={'k': 'angle', 'deg': 30, 'hideDeg': True}),
+        dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'B', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'D', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'A', 'card': 'word'}, {'prompt': 'Point to the fourth one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'C', 'card': 'word'}], correct_when='Says it (or points while the adult says it): B, D, A, C', tool={'k': 'angle', 'deg': 30, 'hideDeg': True}),
     ],
     "exit": [
         dict(mode='hold_up', card='word', prompt='Show the card: acute or obtuse?', choices=['acute', 'obtuse'], answer='acute', correct_when='Shows acute: acute'),

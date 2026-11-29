@@ -625,7 +625,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the cake that is cut in half.', at=1, correct_when='Points to A', tool={'k': 'partition', 'shape': 'circle', 'parts': 2, 'shade': 1}),
         dict(mode='point', prompt='Point to the chocolate bar that is cut in half.', at=2, correct_when='Points to B', tool={'k': 'partition', 'shape': 'rectangle', 'parts': 2, 'shade': 1}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is the sandwich cut in half?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes', tool={'k': 'partition', 'shape': 'square', 'parts': 2, 'shade': 1}),
-        dict(mode='point', prompt='Point to the shapes that show a half.', correct_when='Points to B and C', tool={'k': 'partition', 'shape': 'circle', 'parts': 2, 'ways': 2}),
+        dict(mode='tap', card='word', prompt='Point to the shapes that show a half.', choices=['A', 'B', 'C'], answers=['B', 'C'], correct_when='Points to B and C', tool={'k': 'partition', 'shape': 'circle', 'parts': 2, 'ways': 2}),
         dict(mode='point', prompt='Point to the shapes that show a half.', correct_when='Points to A and C', tool={'k': 'partition', 'shape': 'square', 'parts': 2, 'ways': 2}),
         dict(mode='point', prompt='Point to the triangle that shows a half.', at=2, correct_when='Points to B', tool={'k': 'partition', 'shape': 'triangle', 'parts': 2, 'shade': 1}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is half of the shape shaded?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 2 of the 4 equal parts are shaded: the same size as the white part.', tool={'k': 'fractionbar', 'den': 4, 'shaded': 2}),

@@ -309,7 +309,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the clock that shows the time.', choices=['23 to 4', '22 to 4', '21 to 4'], answer='22 to 4', correct_when='Points to or taps 22 to 4: 22 minutes to 4', tool={'k': 'clock', 'time': '3:38', 'digital': False, 'hands': True}),
         dict(mode='build', prompt='Use the clock to show the time.', correct_when='Builds it: minute hand 2 marks past 3; hour hand just past 2', tool={'k': 'clock', 'time': '2:17', 'digital': False, 'hands': True}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. 35 + 25 = 60', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 60, 'parts': [35, 25], 'unit': 'minutes'}),
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 3; 3', tool={'k': 'clock', 'time': '2:31', 'digital': False, 'hands': True}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '3 and ___.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 3; 3', tool={'k': 'clock', 'time': '2:31', 'digital': False, 'hands': True}),
     ],
     "exit": [
         dict(mode='tap', card='word', prompt='Point to the clock that shows the time.', choices=['17 past 6', '18 past 6', '19 past 6'], answer='18 past 6', correct_when='Points to or taps 18 past 6: 18 minutes past 6', tool={'k': 'clock', 'time': '6:18', 'digital': False, 'hands': True}),

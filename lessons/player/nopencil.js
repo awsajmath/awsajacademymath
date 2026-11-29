@@ -1,7 +1,8 @@
 /* ✋ No-pencil way (lessons/_kit/handoff/team/NOPENCIL.md, Tim 28 Nov): every PK problem can also be answered without
    writing: point, tap, hold up fingers or a card, build, sort, match or say. Loaded by player.js (classic and A+).
-   - Data: each problem's note carries <div class="gnopencil" data-np='{mode, prompt, choices, answer, at, pairs, groups,
-     frame, correct_when, tool, card, pics, key}'> (lessons.set_nopencil). Nothing else is read; nothing is stored or sent.
+   - Data: each problem's note carries <div class="gnopencil" data-np='{mode, prompt, choices, answer, answers, steps, at,
+     pairs, groups, frame, correct_when, tool, card, pics, key}'> ("answers": several right tiles, all to find; "steps": one
+     tile row per blank, in turn, each {prompt, choices, answer, card}) (lessons.set_nopencil). Nothing else is read; nothing is stored or sent.
    - Guide: each note's div becomes a "✋ No-pencil way" strip, placed just before the Visual / concrete support card:
      mode, the child's prompt, "Correct when" for the adult, Open (the tool, pre-loaded), On the board, Answer cards.
    - Board: ✋ in the bar (classic) or the header (A+) on every slide with a No-pencil way. It shows the problem as
@@ -31,6 +32,7 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const P = () => window.AwsajPlayer || {};
   const LU = n => window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' }) : '';   // Lucide (vendor/lucide.js); ✋ stays: it names the feature
+  const same = (a, b) => String(a).toLowerCase() === String(b).toLowerCase();
   const MODES = { point: ['👉', 'Point'], tap: ['👆', 'Tap'], hold_up: ['✋', 'Hold up'], build: ['🧱', 'Build'], sort: ['🗂', 'Sort'], match: ['🔗', 'Match'], say: ['💬', 'Say'] };
   const CARDS = L.cards || null;
   const COLORS = { red: '#d33', blue: '#2f6fd1', yellow: '#f2c300', green: '#3f9b3a', orange: '#f08a24', purple: '#7b4bb7', pink: '#e85d9a' };
@@ -47,8 +49,10 @@
   function strip(e) {
     const d = document.createElement('div'); d.className = 'np-strip'; d.dataset.key = e.key || ''; d._np = e;
     const [ic, word] = MODES[e.mode] || ['✋', e.mode];
-    const ch = e.choices && e.mode !== 'point' ? `<span class="np-ch">${e.choices.map(c => `<i>${esc(c)}</i>`).join('')}</span>` : '';
-    d.innerHTML = `<div class="np-sh"><b>✋ No writing access</b><span class="np-m">${ic} ${esc(word)}</span></div>
+    const ch = e.steps ? `<span class="np-ch">${e.steps.map((t, i) => `<i>${i + 1}. ${esc(t.answer)}</i>`).join('')}</span>`
+      : e.choices && e.mode !== 'point' ? `<span class="np-ch">${e.choices.map(c => `<i${e.answers && e.answers.some(a => same(a, c)) ? ' class="np-a"' : ''}>${esc(c)}</i>`).join('')}</span>` : '';
+    const word2 = e.steps ? `${word} · ${e.steps.length} steps` : e.answers ? `${word} · ${e.answers.length} answers` : word;
+    d.innerHTML = `<div class="np-sh"><b>✋ No writing access</b><span class="np-m">${ic} ${esc(word2)}</span></div>
       <p class="np-sp">“${esc(e.prompt)}”${ch}</p>${e.frame ? `<p class="np-fr">Frame: “${esc(e.frame)}”</p>` : ''}
       <p class="np-cw"><b>Correct when:</b> ${esc(e.correct_when)}</p>
       <div class="np-sb">${e.tool ? `<button class="np-open" type="button">${LU('toolbox')} Open ${esc(toolName(e.tool.k))}</button>` : ''}<button class="np-board" type="button">✋ On the board</button>${CARDS ? `<a class="np-cards" href="${esc(CARDS)}" target="_blank" rel="noopener">${LU('printer')} Answer cards</a>` : ''}</div>`;
@@ -108,14 +112,14 @@
       const b = document.createElement('button'); b.id = 'npBtn'; b.type = 'button'; b.title = 'No writing access: answer this problem on the board (W)'; b.textContent = '✋';
       b.onclick = () => openBoard(); const g = $('#slideBtns'); bar.insertBefore(b, g || null);
       if (CARDS && !$('#npCardsBtn')) {
-        const a = document.createElement('a'); a.id = 'npCardsBtn'; a.href = CARDS; a.target = '_blank'; a.rel = 'noopener'; a.title = 'No writing access answer cards to print';
+        const a = document.createElement('a'); a.id = 'npCardsBtn'; a.href = CARDS; a.target = '_blank'; a.rel = 'noopener'; a.title = 'No writing access cards to print';
         a.innerHTML = `<button type="button">✋${LU('printer')} Cards</button>`; const xp = $('#xpBtn'); bar.insertBefore(a, xp ? xp.nextSibling : null);
       }
     }
     const hdr = $('#aphdr');
     if (hdr && !$('#apNp')) {
       const b = document.createElement('button'); b.className = 'ap-btn'; b.id = 'apNp'; b.type = 'button'; b.title = 'No writing access: answer this problem on the board (W)';
-      b.innerHTML = '<span class="np-hand" aria-hidden="true">✋</span><span class="bl">No writing</span>'; b.onclick = () => openBoard();
+      b.innerHTML = '<span class="np-hand" aria-hidden="true">✋</span><span class="bl">No writing access</span>'; b.onclick = () => openBoard();
       hdr.insertBefore(b, $('#apLesson') || null);
     }
     const on = slideItems().length > 0;
@@ -124,7 +128,7 @@
     const pr = $('.ap-mm[data-cmd="print"]');
     if (CARDS && pr && !pr.parentNode.querySelector('.np-mm')) {
       const a = document.createElement('a'); a.className = 'ap-mm np-mm'; a.href = CARDS; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('role', 'menuitem');
-      a.innerHTML = '<span class="np-hand" aria-hidden="true">✋</span><span>No writing access answer cards<small>print, cut, hold up</small></span>';
+      a.innerHTML = '<span class="np-hand" aria-hidden="true">✋</span><span>No writing access cards<small>print, cut, hold up</small></span>';
       pr.parentNode.insertBefore(a, pr.nextSibling);
     }
   }
@@ -169,7 +173,6 @@
     if (el) el.classList.add('np-right');
   }
   function nope(el) { if (!el) return; el.classList.remove('np-shake'); void el.offsetWidth; el.classList.add('np-shake'); }
-  const same = (a, b) => String(a).toLowerCase() === String(b).toLowerCase();
 
   function face(c, e) {                         // what a tile shows: a number (with dots), yes / no, a picture, a color, a word
     const pics = e.pics || {};
@@ -183,15 +186,57 @@
     return `<span class="np-w np-big">${esc(c)}</span>`;
   }
   function tiles(e, body) {
+    if (e.steps && e.steps.length) return stepped(e, body);
     const v = e.mode !== 'hold_up' || e.card === 'picture' ? visualOf(e.key) : null;
     if (v) { const pv = document.createElement('div'); pv.className = 'np-pic np-ref'; pv.appendChild(v); body.appendChild(pv); }
     const row = document.createElement('div'); row.className = 'np-tiles';
     (e.choices || []).forEach(c => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'np-tile'; b.dataset.v = c; b.innerHTML = face(c, e);
-      b.onclick = () => same(c, e.answer) ? good(b) : nope(b);
+      b.onclick = () => {
+        if (!e.answers) return same(c, e.answer) ? good(b) : nope(b);
+        if (!e.answers.some(a => same(a, c))) return nope(b);
+        b.classList.add('np-right');
+        const n = row.querySelectorAll('.np-tile.np-right').length;
+        cnt.textContent = `${n} of ${e.answers.length} found`;
+        if (n >= e.answers.length) good();
+      };
       row.appendChild(b);
     });
     body.appendChild(row);
+    const cnt = document.createElement('div'); cnt.className = 'np-cnt';
+    if (e.answers) { cnt.textContent = `Find ${e.answers.length}.`; body.appendChild(cnt); }
+  }
+  // several blanks: one tile row per blank, in turn (tap 1, 2, 3 to choose a blank)
+  function stepped(e, body) {
+    const v = visualOf(e.key);
+    if (v) { const pv = document.createElement('div'); pv.className = 'np-pic np-ref np-small'; pv.appendChild(v); body.appendChild(pv); }
+    const nav = document.createElement('div'); nav.className = 'np-steps';
+    const q = document.createElement('div'); q.className = 'np-stepq';
+    const host = document.createElement('div');
+    body.appendChild(nav); body.appendChild(q); body.appendChild(host);
+    const done = new Set(); let i = 0, tm = 0;
+    const show = k => {
+      clearTimeout(tm); i = k;
+      nav.innerHTML = e.steps.map((t, j) => `<button type="button" class="np-sbtn${j === i ? ' on' : ''}${done.has(j) ? ' ok' : ''}" data-j="${j}">${j + 1}</button>`).join('');
+      nav.querySelectorAll('.np-sbtn').forEach(b => b.onclick = () => show(+b.dataset.j));
+      const t = e.steps[i];
+      q.textContent = `${i + 1} of ${e.steps.length}: ${t.prompt}`;
+      host.innerHTML = '';
+      const row = document.createElement('div'); row.className = 'np-tiles';
+      t.choices.forEach(c => {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'np-tile'; b.dataset.v = c; b.innerHTML = face(c, Object.assign({}, e, t));
+        b.onclick = () => {
+          if (!same(c, t.answer)) return nope(b);
+          b.classList.add('np-right'); done.add(i);
+          if (done.size >= e.steps.length) { good(); show(i); return; }
+          const nx = e.steps.findIndex((_, j) => !done.has(j));
+          tm = setTimeout(() => { if (ov && ov.contains(host)) show(nx); }, 700);
+        };
+        row.appendChild(b);
+      });
+      host.appendChild(row);
+    };
+    show(0);
   }
   function adultCheck(body, word) {
     const r = document.createElement('div'); r.className = 'np-adultrow';

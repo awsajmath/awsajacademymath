@@ -1,4 +1,4 @@
-"""Printable No-pencil answer cards (handoff/team/NOPENCIL.md): one A4 sheet per lesson, lessons/<slug>/cards.html and
+"""Printable No writing access cards (teachers see "No writing access"; the code says nopencil) (handoff/team/NOPENCIL.md): one A4 sheet per lesson, lessons/<slug>/cards.html and
 cards.pdf, with the cards that lesson's No-pencil ways need (number cards, yes / no, same / different, more / fewer,
 word cards, picture cards). Large, dashed cut lines, black-and-white friendly. render_site.py calls build(L, out) for
 every lesson with L["nopencil"] (lessons.set_nopencil)."""
@@ -12,9 +12,14 @@ PER_PAGE = 6
 def needs(L):
     """the cards a lesson needs, in print order: [(kind, value, label)]."""
     nums, pairs, words, pics, wpics = set(), [], [], {}, {}
-    for sec, lst in (L.get('nopencil') or {}).items():
+    def flat(lst):
         for e in lst or []:
             if not e: continue
+            yield e
+            for t in e.get('steps') or []:              # several blanks: each step's cards too
+                yield dict(t, pics=e.get('pics') or {})
+    for sec, lst in (L.get('nopencil') or {}).items():
+        for e in flat(lst):
             c = e.get('card')
             if c in ('number', 'fingers'): nums.update(x for x in e.get('choices') or [] if isinstance(x, int))
             elif c in ('yesno', 'samediff', 'morefewer'):
@@ -106,7 +111,7 @@ body{{font-family:Andika,Lexend,sans-serif;color:#111;margin:0}}
 .pg:last-child{{page-break-after:auto}}
 .hd{{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5pt solid #111;padding-bottom:2mm;margin-bottom:3mm}}
 .hd b{{font-size:15pt}} .hd span{{font-size:10pt}}
-.grid{{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:84mm;gap:0}}
+.grid{{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:80mm;gap:0}}
 .card{{border:1.2pt dashed #555;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4mm;position:relative}}
 .card::before{{content:"\\2702";position:absolute;left:2mm;top:-3.2mm;font-size:10pt;background:white;padding:0 1mm}}
 .big{{font-size:120pt;font-weight:700;line-height:.95}}
@@ -122,6 +127,7 @@ body{{font-family:Andika,Lexend,sans-serif;color:#111;margin:0}}
 .dg .big{{font-size:90pt}}
 .ars{{display:flex;flex-wrap:wrap;gap:3mm 4mm;align-content:flex-start}}
 .ar{{border:1pt dashed #777;padding:1mm}}
+.mlist h2{{font-size:20pt;margin:6mm 0 2mm}} .mlist .ml{{font-size:22pt;line-height:1.6}}
 """
 
 
@@ -139,43 +145,93 @@ def _write(cards, title, sub, foot, out, name):
     return len(cards)
 
 
-MASTER = ([('num', n, str(n)) for n in range(21)]
-          + [('pair', 'yes', 'yes'), ('pair', 'no', 'no'), ('pair', 'same', 'same'), ('pair', 'diff', 'different'),
-             ('pair', 'more', 'more'), ('pair', 'fewer', 'less'), ('pair', 'fewer', 'fewer')])
+def _master():
+    import nopencil_pics as P
+    fr = ['1 half', '1 third', '2 thirds', '1 quarter', '2 quarters', '3 quarters']
+    clocks = [f"{h} o'clock" for h in range(1, 13)] + [f'half past {h}' for h in range(1, 13)]
+    return ([('num', n, str(n)) for n in range(21)]
+            + [('pair', 'yes', 'yes'), ('pair', 'no', 'no'), ('pair', 'same', 'same'), ('pair', 'diff', 'different'),
+               ('pair', 'more', 'more'), ('pair', 'fewer', 'less'), ('pair', 'fewer', 'fewer')]
+            + [('word', P.pic(w), w) for w in ('true', 'false')] + [('word', None, w) for w in ('<', '=', '>')]
+            + [('pic', P.pic(w), w) for w in fr] + [('word', P.pic(w), w) for w in clocks]
+            + [('digit', d, str(d)) for d in list(range(10)) * 2]
+            + [('arrow', v, str(v)) for p in (100, 10, 1) for v in range(p, 10 * p, p)])
+
+
+MASTER = _master()
+MASTER_KEYS = {(k if k not in ('word', 'pic') else 'wp', str(lab).lower()) for k, _, lab in MASTER}
+
+
+def in_master(c):
+    """a needed card the laminated master set already has (Tim, 29 Nov: master set + lesson extras)."""
+    k, v, lab = c
+    return (k if k not in ('word', 'pic') else 'wp', str(lab).lower()) in MASTER_KEYS
 
 
 def build_master(out):
-    """lessons/cards/master.html + master.pdf: the laminated No-pencil master set (Tim, for K-G2): number cards 0 to 20
-    (digit + ten frames), yes / no, same / different, more / less / fewer, each with its picture. One set per child or
-    pair replaces most of the per-lesson sheets; the lesson sheet (cards.pdf) keeps the word and picture cards."""
+    """the laminated No-pencil master set (Tim, 29 Nov: core + extras). lessons/cards/master.pdf (core, every child, PK-G2):
+    number cards 0 to 20 (digit + ten frames), yes / no, same / different, more / less / fewer, true / false, <, =, >;
+    master_time_fractions.pdf (G1-G2): fraction cards and o'clock / half past clocks; master_digits.pdf: digit and arrow
+    cards. The lesson sheet (cards.pdf) lists the master cards it uses and prints only the rest."""
     os.makedirs(out, exist_ok=True)
-    return _write(MASTER, 'No-pencil master set', 'Kindergarten to Grade 2',
-                  'Print on card, laminate, cut. One set per child for any K, Grade 1 or Grade 2 lesson: hold up or point to a card.', out, 'master')
+    tf = lambda c: c[0] == 'pic' or (c[0] == 'word' and ("o'clock" in c[2] or 'half past' in c[2]))
+    core = [c for c in MASTER if c[0] not in ('digit', 'arrow') and not tf(c)]
+    n = _write(core, 'No writing access master set: core', 'Pre-K to Grade 2, every child',
+               'Print on card, laminate, cut. One set per child or pair for any Pre-K to Grade 2 lesson: hold up or point to a card. '
+               'Grade 1-2 also: master_time_fractions.pdf (clocks, fractions) and master_digits.pdf (digit and arrow cards). '
+               'How to use it: nopencil_guide.pdf.', out, 'master')
+    _write([c for c in MASTER if tf(c)], 'No writing access master set: time and fractions', 'Grade 1 and Grade 2',
+           'Print on card, laminate, cut. One set per child or pair in Grade 1 and Grade 2 classes.', out, 'master_time_fractions')
+    _write_small([c for c in MASTER if c[0] in ('digit', 'arrow')], out, 'master_digits')
+    return n
+
+
+def _write_small(cards, out, name):
+    dg = [c for c in cards if c[0] == 'digit']; ar = [c for c in cards if c[0] == 'arrow']
+    pages = [('grid dgs', dg[i:i + 20]) for i in range(0, len(dg), 20)] + ([('ars', ar)] if ar else [])
+    body = ''.join(f'<div class="pg"><div class="hd"><b>&#9995; No writing access master set: digit and arrow cards</b><span>page {k + 1} of {len(pages)}</span></div>'
+                   f'<div class="{cls}">{"".join(_card(*c) for c in pg)}</div><div class="ft">Digit cards side by side make a number; arrow cards '
+                   f'lay on each other (hundreds, tens, ones) with the arrows lined up.</div></div>' for k, (cls, pg) in enumerate(pages))
+    doc = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>No writing access digit and arrow cards</title><style>{CSS}</style></head><body>{body}</body></html>'
+    open(os.path.join(out, name + '.html'), 'w', encoding='utf-8').write(doc.replace(FONTS, '../player/fonts/'))
+    from weasyprint import HTML
+    HTML(string=doc, base_url=out).write_pdf(os.path.join(out, name + '.pdf'))
 
 
 def build(L, out):
     """write out/cards.html and out/cards.pdf; returns the number of cards (0 = nothing written)."""
-    cards = needs(L)
-    if not cards: return 0
+    allc = needs(L)
+    if not allc: return 0
+    have = [c for c in allc if in_master(c)]
+    cards = [c for c in allc if not in_master(c)]            # Tim (29 Nov): the lesson sheet prints only what the master set lacks
     big = [c for c in cards if c[0] not in ('digit', 'arrow')]
     pages = [('grid', big[i:i + PER_PAGE]) for i in range(0, len(big), PER_PAGE)]
     dg = [c for c in cards if c[0] == 'digit']
     pages += [('grid dgs', dg[i:i + 20]) for i in range(0, len(dg), 20)]
     ar = [c for c in cards if c[0] == 'arrow']
     if ar: pages.append(('ars', ar))
-    master = ('Shared laminated master set: <a href="../cards/master.html">lessons/cards/master.html</a>.'
-              if L.get('grade') in ('Kindergarten', 'Grade 1', 'Grade 2') else '')
+    master = 'Shared laminated master set: <a href="../cards/master.html">lessons/cards/master.html</a>.'
+    seen, used = set(), []
+    for k, _, lab in have:
+        if k in ('digit', 'arrow'): lab = 'digit cards' if k == 'digit' else 'arrow cards'
+        if lab not in seen: seen.add(lab); used.append(lab)
     body = ''
+    if used:
+        body += (f'<div class="pg mlist"><div class="hd"><b>&#9995; No writing access cards &middot; {H.escape(L["title"])}</b>'
+                 f'<span>{H.escape(L.get("grade", ""))}</span></div><h2>From the master set</h2><p class="ml">'
+                 + ' &middot; '.join(H.escape(x) for x in used) + '</p>'
+                 + ('<h2>Lesson cards</h2><p>The next pages: cards for this lesson only. Cut on the dashed lines.</p>' if cards else '<p>This lesson needs no other cards.</p>')
+                 + f'<div class="ft">{master}</div></div>')
     for k, (cls, pg) in enumerate(pages):
         tip = ('Digit cards: put them side by side to make a number.' if 'dgs' in cls else
                'Arrow cards: lay the ones on the tens on the hundreds, arrows lined up, to make a number.' if cls == 'ars' else
                'Cut on the dashed lines. The child holds up or points to a card to answer. Keep each set in an envelope.')
-        body += (f'<div class="pg"><div class="hd"><b>&#9995; No-pencil answer cards &middot; {H.escape(L["title"])}</b>'
+        body += (f'<div class="pg"><div class="hd"><b>&#9995; No writing access cards &middot; {H.escape(L["title"])}</b>'
                  f'<span>{H.escape(L.get("grade", ""))} &middot; page {k + 1} of {len(pages)}</span></div>'
                  f'<div class="{cls}">{"".join(_card(*c) for c in pg)}</div>'
                  f'<div class="ft">{tip} {master}</div></div>')
-    doc = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Answer cards &middot; {H.escape(L["title"])}</title><style>{CSS}</style></head><body>{body}</body></html>'
+    doc = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>No writing access cards &middot; {H.escape(L["title"])}</title><style>{CSS}</style></head><body>{body}</body></html>'
     open(os.path.join(out, 'cards.html'), 'w', encoding='utf-8').write(doc.replace(FONTS, '../player/fonts/'))
     from weasyprint import HTML
     HTML(string=doc, base_url=out).write_pdf(os.path.join(out, 'cards.pdf'))
-    return len(cards)
+    return len(allc)
