@@ -41,10 +41,11 @@ Spot checks by eye: the 4/5 of 40 key, the books key and the new answer-line PNG
 - Geometry strand G1 item 3 (turns, no K-2 standard): replace it with a 1.G.A.1 shape item.
 - Remove the old pilot folders in lessons/tests: g1-place-value, k-place-value-within-50, k-place-value-within-100,
   diagnostic.
-- Fraction answers on the Form pictures: the numerator and denominator boxes show as two blanks ("2/9 × 4 = ___ ___");
-  draw them as a stacked fraction in answer_line.
-- Image paths: unit items.json use "/lessons/tests/..." and strand items.json "lessons/tests/..." (no leading slash);
-  make them the same, or make sure Forms.gs accepts both.
+- DONE (29 Nov, paper cut-outs): fraction answers on the Form pictures now show exactly as printed, because each Form
+  picture is the paper problem itself (lessons/_kit/paper_cutouts.py).
+- DONE (29 Nov, paper cut-outs): image paths are all "/lessons/tests/<test>/paper/<item id>.png", unit, rung and strand.
+- Fix 3 note: "cuboid" is also an internal shape name the drawings use; change only visible text (a text-node pass at
+  render time, like wordbank's US terms), then re-render the about 40 affected lessons, the tests and the cut-outs.
 - Strand CCSS left for the lead: MDO-PK item 3 "count all the spots" (K.OA.A.1 or K.CC.B.5?); the G5 "mean" items
   coded 5.MD.B.2.
 - The remaining open questions in ASSESSMENT_CHECK.md (Q5 weak items, Q6 crowded pictures, Q7 MDO-K "draw on the ten
