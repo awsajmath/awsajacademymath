@@ -8843,17 +8843,299 @@
       "pages": 3
      }
     }
+   },
+   {
+    "kind": "rung",
+    "strand": "geometry",
+    "strand_name": "Geometry",
+    "grade": "PK",
+    "items": "rung-geometry-pk/items.json",
+    "critical_steps": [
+     "pk-identify-and-name-circles-and-triangles",
+     "pk-shapes-in-the-environment",
+     "pk-describe-position",
+     "pk-identify-and-name-shapes-with-4-sides",
+     "pk-combine-shapes-with-4-sides",
+     "pk-my-day-and-night",
+     "pk-recognise-and-name-3-d-shapes",
+     "pk-use-3-d-shapes-for-tasks",
+     "pk-copy-and-continue-patterns",
+     "pk-manipulate-shapes",
+     "pk-compose-shapes",
+     "pk-explain-shape-arrangements",
+     "pk-decompose-shapes",
+     "pk-identify-units-of-repeating-patterns",
+     "pk-replicate-and-build-scenes-and-constructions",
+     "pk-describe-positions"
+    ],
+    "lessons": [
+     "PK_Identify_and_name_circles_and_triangles",
+     "PK_Shapes_in_the_environment",
+     "PK_Describe_position",
+     "PK_Identify_and_name_shapes_with_4_sides",
+     "PK_Combine_shapes_with_4_sides",
+     "PK_My_day_and_night",
+     "PK_Recognise_and_name_3_D_shapes",
+     "PK_Use_3_D_shapes_for_tasks",
+     "PK_Copy_and_continue_patterns",
+     "PK_Manipulate_shapes",
+     "PK_Compose_shapes",
+     "PK_Explain_shape_arrangements",
+     "PK_Decompose_shapes",
+     "PK_Identify_units_of_repeating_patterns",
+     "PK_Replicate_and_build_scenes_and_constructions",
+     "PK_Describe_positions"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-geometry-pk/rung-pre.pdf",
+      "key": "rung-geometry-pk/rung-pre-key.pdf",
+      "items": 6,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-geometry-pk/rung-post.pdf",
+      "key": "rung-geometry-pk/rung-post-key.pdf",
+      "items": 6,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "geometry",
+    "strand_name": "Geometry",
+    "grade": "K",
+    "items": "rung-geometry-k/items.json",
+    "critical_steps": [
+     "k-describe-turns",
+     "k-describe-position-left-and-right",
+     "k-describe-position-forwards-and-backwards",
+     "k-describe-position-above-and-below",
+     "k-build-and-draw-shapes",
+     "k-sort-2d-shapes",
+     "k-patterns-with-2d-and-3d-shapes"
+    ],
+    "lessons": [
+     "K_Describe_turns",
+     "K_Describe_position_left_and_right",
+     "K_Describe_position_forwards_and_backwards",
+     "K_Describe_position_above_and_below",
+     "K_Build_and_draw_shapes",
+     "K_Sort_2D_shapes",
+     "K_Patterns_with_2D_and_3D_shapes"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-geometry-k/rung-pre.pdf",
+      "key": "rung-geometry-k/rung-pre-key.pdf",
+      "items": 7,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-geometry-k/rung-post.pdf",
+      "key": "rung-geometry-k/rung-post-key.pdf",
+      "items": 7,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "geometry",
+    "strand_name": "Geometry",
+    "grade": "G1",
+    "items": "rung-geometry-g1/items.json",
+    "critical_steps": [
+     "g1-count-sides-on-2d-shapes",
+     "g1-count-vertices-on-2d-shapes",
+     "g1-draw-2d-shapes",
+     "g1-sort-2d-shapes",
+     "g1-count-faces-on-3d-shapes",
+     "g1-recognise-2d-and-3d-shapes",
+     "g1-count-edges-on-3d-shapes",
+     "g1-count-vertices-on-3d-shapes",
+     "g1-sort-3d-shapes",
+     "g1-compose-and-recompose-shapes",
+     "g1-describe-turns",
+     "g1-describe-movement-and-turns",
+     "g1-shape-patterns-with-turns"
+    ],
+    "lessons": [
+     "G1_Count_sides_on_2D_shapes",
+     "G1_Count_vertices_on_2D_shapes",
+     "G1_Draw_2D_shapes",
+     "G1_Sort_2D_shapes",
+     "G1_Count_faces_on_3D_shapes",
+     "G1_Recognise_2D_and_3D_shapes",
+     "G1_Count_edges_on_3D_shapes",
+     "G1_Count_vertices_on_3D_shapes",
+     "G1_Sort_3D_shapes",
+     "G1_Compose_and_recompose_shapes",
+     "G1_Describe_turns",
+     "G1_Describe_movement_and_turns",
+     "G1_Shape_patterns_with_turns"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-geometry-g1/rung-pre.pdf",
+      "key": "rung-geometry-g1/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-geometry-g1/rung-post.pdf",
+      "key": "rung-geometry-g1/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "geometry",
+    "strand_name": "Geometry",
+    "grade": "G2",
+    "items": "rung-geometry-g2/items.json",
+    "critical_steps": [
+     "g2-measure-and-draw-accurately",
+     "g2-turns-and-angles",
+     "g2-recognise-and-describe-2d-shapes",
+     "g2-recognise-and-describe-3d-shapes",
+     "g2-make-3d-shapes",
+     "g2-right-angles",
+     "g2-draw-polygons"
+    ],
+    "lessons": [
+     "G2_Measure_and_draw_accurately",
+     "G2_Turns_and_angles",
+     "G2_Recognise_and_describe_2D_shapes",
+     "G2_Recognise_and_describe_3D_shapes",
+     "G2_Make_3D_shapes",
+     "G2_Right_angles",
+     "G2_Draw_polygons"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-geometry-g2/rung-pre.pdf",
+      "key": "rung-geometry-g2/rung-pre-key.pdf",
+      "items": 7,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-geometry-g2/rung-post.pdf",
+      "key": "rung-geometry-g2/rung-post-key.pdf",
+      "items": 7,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "geometry",
+    "strand_name": "Geometry",
+    "grade": "G3",
+    "items": "rung-geometry-g3/items.json",
+    "critical_steps": [
+     "g3-polygons",
+     "g3-triangles",
+     "g3-quadrilaterals"
+    ],
+    "lessons": [
+     "G3_Polygons",
+     "G3_Triangles",
+     "G3_Quadrilaterals"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-geometry-g3/rung-pre.pdf",
+      "key": "rung-geometry-g3/rung-pre-key.pdf",
+      "items": 6,
+      "pages": 2
+     },
+     "post": {
+      "paper": "rung-geometry-g3/rung-post.pdf",
+      "key": "rung-geometry-g3/rung-post-key.pdf",
+      "items": 6,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "geometry",
+    "strand_name": "Geometry",
+    "grade": "G4",
+    "items": "rung-geometry-g4/items.json",
+    "critical_steps": [
+     "g4-points-lines-line-segments-and-rays",
+     "g4-understand-and-use-degrees",
+     "g4-classify-angles",
+     "g4-measure-angles-up-to-180",
+     "g4-draw-lines-and-angles-accurately",
+     "g4-regular-and-irregular-polygons",
+     "g4-estimate-angles",
+     "g4-lengths-and-angles-in-shapes"
+    ],
+    "lessons": [
+     "G4_Points_lines_line_segments_and_rays",
+     "G4_Understand_and_use_degrees",
+     "G4_Classify_angles",
+     "G4_Measure_angles_up_to_180",
+     "G4_Draw_lines_and_angles_accurately",
+     "G4_Regular_and_irregular_polygons",
+     "G4_Estimate_angles",
+     "G4_Lengths_and_angles_in_shapes"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-geometry-g4/rung-pre.pdf",
+      "key": "rung-geometry-g4/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-geometry-g4/rung-post.pdf",
+      "key": "rung-geometry-g4/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "geometry",
+    "strand_name": "Geometry",
+    "grade": "G5",
+    "items": "rung-geometry-g5/items.json",
+    "critical_steps": [
+     "g5-the-first-quadrant",
+     "g5-draw-shapes-accurately",
+     "g5-classify-two-dimensional-figures-in-a-hierarchy"
+    ],
+    "lessons": [
+     "G5_The_first_quadrant",
+     "G5_Draw_shapes_accurately",
+     "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-geometry-g5/rung-pre.pdf",
+      "key": "rung-geometry-g5/rung-pre-key.pdf",
+      "items": 6,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-geometry-g5/rung-post.pdf",
+      "key": "rung-geometry-g5/rung-post-key.pdf",
+      "items": 6,
+      "pages": 2
+     }
+    }
    }
   ],
   "no_test": [
    "Multiplication, Division, Operations G1",
-   "Geometry PK",
-   "Geometry K",
-   "Geometry G1",
-   "Geometry G2",
-   "Geometry G3",
-   "Geometry G4",
-   "Geometry G5",
    "Statistics and Data G1",
    "Statistics and Data G2",
    "Statistics and Data G3",

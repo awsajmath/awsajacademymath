@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (882)
+## Rephrased (903)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -833,6 +833,27 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-fractions-decimals-percentages-g5 | rung-post 4 | Work out 1.4 × 0.2. | Work out 1.4 × 0.2. 14 × 2 = (a) ___ 1.4 × 0.2 = (b) ___ Type the answers in order, with a ; between them. | 28; 0.28 |
 | rung-fractions-decimals-percentages-g5 | rung-post 6 | Find the answer. | Find the answer. 4/8 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them. | 4/40 |
 | rung-fractions-decimals-percentages-g5 | rung-post 8 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.5 = (a) ___ / 0.05 = (b) ___ / Type the answers in order, with a ; between them. | 5/10 |
+| rung-geometry-g1 | rung-pre 3 | How many faces on each? | How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them. | cuboid 6 faces |
+| rung-geometry-g2 | rung-pre 3 | Name the shape. How do you know? | Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them. | hexagon, 6 |
+| rung-geometry-g2 | rung-pre 4 | Count the faces, edges and vertices. | Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them. | 6; , 12; , 8 |
+| rung-geometry-g2 | rung-pre 5 | How many straws and clay balls make a square-based pyramid? | How many straws and clay balls make a square-based pyramid? (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them. | 8; ; 5 |
+| rung-geometry-g2 | rung-post 5 | Count the straws and the clay balls. | Count the straws and the clay balls. (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them. | 6; ; 4 |
+| rung-geometry-g3 | rung-pre 3 | Circle all the triangles. | Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; E |
+| rung-geometry-g3 | rung-post 3 | Circle all the isosceles triangles. | Circle all the isosceles triangles. (a) ___ , (b) ___ Type the answers in order, with a ; between them. | A and C |
+| rung-geometry-g4 | rung-pre 5 | Draw a 80° angle. The vertex is the red dot. | Draw a 80° angle. The vertex is the red dot. How many do you draw? Type the number. | 80 |
+| rung-geometry-g4 | rung-pre 8 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 42; 4 |
+| rung-geometry-g4 | rung-post 5 | Draw a 50° angle. The vertex is the red dot. | Draw a 50° angle. The vertex is the red dot. How many do you draw? Type the number. | 50 |
+| rung-geometry-g4 | rung-post 6 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; ; 32 |
+| rung-geometry-g4 | rung-post 8 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 22; 7 |
+| rung-geometry-g5 | rung-pre 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 9; 7; 0 |
+| rung-geometry-g5 | rung-pre 2 | Write the coordinates of a point 5 across and 7 up. | Write the coordinates of a point 5 across and 7 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 5; 7 |
+| rung-geometry-g5 | rung-post 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 9; 4; 0 |
+| rung-geometry-g5 | rung-post 2 | Write the coordinates of a point 5 across and 6 up. | Write the coordinates of a point 5 across and 6 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 5; 6 |
+| rung-geometry-k | rung-post 2 | Draw a square to the right of the star. | Draw a square to the right of the star. Which one? Type left, middle or right. | right |
+| rung-geometry-pk | rung-pre 1 | Circle what we do at night. | Circle what we do at night. Which one? Type first, second or third. | first |
+| rung-geometry-pk | rung-pre 4 | 1. Show the same pattern. 2. Show the next 2. | 1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number. | 2 |
+| rung-geometry-pk | rung-pre 6 | Circle the copy that is the same. | Circle the copy that is the same. Which one? Type left, middle or right. | right |
+| rung-geometry-pk | rung-post 6 | Color the tower the same. | Color the tower the same. Which one? Type top or bottom. | bottom |
 | rung-measurement-g1 | rung-pre 3 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 4 cm · 7 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 2; 4; 7 |
 | rung-measurement-g1 | rung-post 2 | Order the lengths. Start with the shortest. | Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them. | C; ,; A |
 | rung-measurement-g1 | rung-post 3 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 7 cm · 8 cm · 3 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 3; 7; 8 |
@@ -889,7 +910,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-pk | rung-pre 4 | Draw the 4 counters on the 2 plates. | Draw the 4 counters on the 2 plates. How many do you draw? Type the number. | 2 |
 | rung-multiplication-division-operations-pk | rung-post 1 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (470)
+## Paper only: the teacher marks the paper copy and enters right / wrong (493)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -1347,6 +1368,29 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-fractions-decimals-percentages-g3 | rung-post 3 | Complete the equivalent fractions. | 4/5 = 8/10 and 2/5 = 4/10 |
 | rung-fractions-decimals-percentages-g4 | rung-pre 1 | Complete the equivalent fractions. | 3/4 = 6/8 and 4/9 = 20/45 |
 | rung-fractions-decimals-percentages-g4 | rung-pre 7 | Complete the number line. | 2/4; 0.5 and 0.75 |
+| rung-geometry-g1 | rung-pre 2 | Draw a shape with 5 straight sides. Name it. | pentagon |
+| rung-geometry-g1 | rung-post 8 | Draw the next shape. | an arrow pointing up |
+| rung-geometry-g2 | rung-pre 7 | Draw a rectangle that is not a square. | Any rectangle with 2 long and 2 short sides |
+| rung-geometry-g3 | rung-pre 5 | Circle all the rectangles, rhombuses and squares. | A and C |
+| rung-geometry-g3 | rung-pre 6 | Circle the name of the shape. | square |
+| rung-geometry-g3 | rung-post 5 | Circle the name of the shape. | parallelogram |
+| rung-geometry-g4 | rung-pre 3 | Circle all the shapes with an obtuse angle. | B, D, F and H |
+| rung-geometry-g4 | rung-pre 6 | Circle regular or irregular for this hexagon. | regular |
+| rung-geometry-g4 | rung-post 1 | Draw a line segment from R to S. | A straight segment from R to S, no arrows |
+| rung-geometry-g4 | rung-post 3 | Circle all the acute angles. | A and C |
+| rung-geometry-k | rung-pre 6 | Sort the shapes. Write the letters. | triangles: A, D |
+| rung-geometry-k | rung-pre 7 | Draw the next 2 shapes. | circle, circle |
+| rung-geometry-k | rung-post 1 | Complete the sentence. Circle the turn. | quarter turn |
+| rung-geometry-k | rung-post 4 | Draw a square below the triangle. | a square under the triangle |
+| rung-geometry-k | rung-post 5 | Draw a rectangle. Use the dots. | any rectangle: 2 long sides, 2 short sides |
+| rung-geometry-pk | rung-pre 2 | Circle the cylinder. | the cylinder |
+| rung-geometry-pk | rung-pre 3 | Circle the shape that will roll down the ramp. | the cylinder |
+| rung-geometry-pk | rung-pre 5 | Circle the shape that fits the space. | the triangle; the child turns it to fit and says “I turned it.” |
+| rung-geometry-pk | rung-post 1 | Circle what we do at night. | the pajamas |
+| rung-geometry-pk | rung-post 2 | Circle the cube. | the cube |
+| rung-geometry-pk | rung-post 3 | Circle the best shape for a ball game. | the sphere |
+| rung-geometry-pk | rung-post 4 | Color the next bead. | blue |
+| rung-geometry-pk | rung-post 5 | Circle the shape that fits the space. | the triangle |
 | rung-measurement-g1 | rung-pre 4 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
 | rung-measurement-g4 | rung-post 3 | Complete the table. | 2 gallons = 8 quarts; 3 gallons = 12 quarts |
 | rung-measurement-k | rung-pre 2 | Circle all the words for the butterfly. | light, small, short |
