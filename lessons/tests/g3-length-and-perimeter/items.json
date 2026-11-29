@@ -243,7 +243,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-1.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -280,7 +280,7 @@
        "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-2.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
@@ -322,7 +322,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-3.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
@@ -358,7 +358,7 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-4.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
         "title": "Find missing lengths in rectilinear shapes",
@@ -396,7 +396,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-5.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
@@ -436,7 +436,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-6.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_polygons",
         "title": "Perimeter of polygons",
@@ -476,7 +476,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-7.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -515,7 +515,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-8.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -563,7 +563,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-1.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -600,7 +600,7 @@
        "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-2.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
@@ -642,7 +642,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-3.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
@@ -678,7 +678,7 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-4.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
         "title": "Find missing lengths in rectilinear shapes",
@@ -716,7 +716,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-5.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
@@ -756,7 +756,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-6.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-6.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_polygons",
         "title": "Perimeter of polygons",
@@ -795,7 +795,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-7.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-7.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -834,7 +834,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-8.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-8.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -1036,7 +1036,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-1.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -1073,7 +1073,7 @@
        "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-2.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
@@ -1115,7 +1115,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-3.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
@@ -1151,7 +1151,7 @@
        "answer_line": "The width is ___ cm.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-4.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
@@ -1187,7 +1187,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-5.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
@@ -1227,7 +1227,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-6.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -1266,7 +1266,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-7.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -1305,7 +1305,7 @@
        "answer_line": "___ sticks",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-8.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-8.png",
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
@@ -1350,7 +1350,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-1.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -1387,7 +1387,7 @@
        "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-2.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
@@ -1429,7 +1429,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-3.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
@@ -1465,7 +1465,7 @@
        "answer_line": "6 + 2 + 6 + 2 = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-4.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
@@ -1501,7 +1501,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-5.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
@@ -1541,7 +1541,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-6.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -1580,7 +1580,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-7.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-7.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -1619,7 +1619,7 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-8.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-8.png",
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
@@ -1818,7 +1818,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-1.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -1855,7 +1855,7 @@
        "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-2.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
@@ -1897,7 +1897,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-3.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
@@ -1933,7 +1933,7 @@
        "answer_line": "The width is ___ cm.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-4.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
@@ -1969,7 +1969,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-5.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
@@ -2009,7 +2009,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-6.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -2048,7 +2048,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-7.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-7.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -2087,7 +2087,7 @@
        "answer_line": "___ sticks",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-8.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-8.png",
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
@@ -2132,7 +2132,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-1.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -2169,7 +2169,7 @@
        "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-2.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
@@ -2211,7 +2211,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-3.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
@@ -2247,7 +2247,7 @@
        "answer_line": "6 + 2 + 6 + 2 = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-4.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
@@ -2283,7 +2283,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-5.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
@@ -2323,7 +2323,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-6.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-6.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -2362,7 +2362,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-7.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-7.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -2401,7 +2401,7 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-8.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-8.png",
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",

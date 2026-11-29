@@ -131,7 +131,7 @@
        "read_aloud": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-pre-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -166,7 +166,7 @@
        "read_aloud": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-pre-2.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -200,7 +200,7 @@
        "read_aloud": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-pre-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -234,7 +234,7 @@
        "read_aloud": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-pre-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-pre-4.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -277,7 +277,7 @@
        "read_aloud": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-post-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -311,7 +311,7 @@
        "read_aloud": "Say: \"How many children walk to school?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-post-2.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -345,7 +345,7 @@
        "read_aloud": "Say: \"How many children chose banana?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-post-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -379,7 +379,7 @@
        "read_aloud": "Say: \"How many more children chose banana than apple?\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-post-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",

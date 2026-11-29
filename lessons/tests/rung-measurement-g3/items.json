@@ -337,7 +337,7 @@
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-1.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -371,7 +371,7 @@
        "read_aloud": "Say: \"Find the area of the shape.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-2.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -406,7 +406,7 @@
        "read_aloud": "Say: \"Draw a shape with an area of 5 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-3.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -440,7 +440,7 @@
        "read_aloud": "Say: \"Find the perimeter of the triangle.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-4.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-pre-4.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_polygons",
         "title": "Perimeter of polygons",
@@ -474,7 +474,7 @@
        "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -508,7 +508,7 @@
        "read_aloud": "Say: \"It is evening. Write the time on the 24-hour clock.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-6.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-pre-6.png",
        "source_lesson": {
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
@@ -542,7 +542,7 @@
        "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-7.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-pre-7.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -579,7 +579,7 @@
        "read_aloud": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-8.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-pre-8.png",
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
@@ -622,7 +622,7 @@
        "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-1.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
@@ -656,7 +656,7 @@
        "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-2.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -691,7 +691,7 @@
        "read_aloud": "Say: \"Draw a shape with an area of 6 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-3.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -725,7 +725,7 @@
        "read_aloud": "Say: \"Find the perimeter of the triangle.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-4.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_polygons",
         "title": "Perimeter of polygons",
@@ -762,7 +762,7 @@
        "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-post-5.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -796,7 +796,7 @@
        "read_aloud": "Say: \"Write 5:50 p.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-post-6.png",
        "source_lesson": {
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
@@ -830,7 +830,7 @@
        "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-7.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-post-7.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -867,7 +867,7 @@
        "read_aloud": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-8.png",
+       "image": "/lessons/tests/rung-measurement-g3/paper/RUNG_measurement_G3-rung-post-8.png",
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",

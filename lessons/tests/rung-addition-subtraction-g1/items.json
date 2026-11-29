@@ -359,7 +359,7 @@
        "read_aloud": "Say: \"Which fact is related to 3 + 6 = 9? Circle it.\" Read the choices: \"a) 30 + 60 = 90\", \"b) 30 + 6 = 90\", \"c) 3 + 60 = 90\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-pre-1.png",
        "source_lesson": {
         "id": "G1_Related_facts",
         "title": "Related facts",
@@ -399,7 +399,7 @@
        "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-pre-2.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
@@ -438,7 +438,7 @@
        "read_aloud": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-pre-3.png",
        "source_lesson": {
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
@@ -472,7 +472,7 @@
        "read_aloud": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-pre-4.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -510,7 +510,7 @@
        "read_aloud": "Say: \"Add or subtract.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-pre-5.png",
        "source_lesson": {
         "id": "G1_Subtract_across_10",
         "title": "Subtract across 10",
@@ -544,7 +544,7 @@
        "read_aloud": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-6.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-pre-6.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
@@ -579,7 +579,7 @@
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"40 + blank = 100\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-7.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-pre-7.png",
        "source_lesson": {
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
@@ -613,7 +613,7 @@
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-pre-8.png",
        "source_lesson": {
         "id": "G1_10_more_10_less",
         "title": "10 more, 10 less",
@@ -649,7 +649,7 @@
        "read_aloud": "Say: \"Use base 10. Add and subtract the tens.\" Point to the picture. Read the answer line: \"24 + 20 = blank 57 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-pre-9.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-pre-9.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
@@ -699,7 +699,7 @@
        "read_aloud": "Say: \"Which fact is related to 3 + 4 = 7? Circle it.\" Read the choices: \"a) 30 + 40 = 70\", \"b) 30 + 4 = 70\", \"c) 3 + 40 = 70\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-post-1.png",
        "source_lesson": {
         "id": "G1_Related_facts",
         "title": "Related facts",
@@ -741,7 +741,7 @@
        "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-post-2.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
@@ -780,7 +780,7 @@
        "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"8 + blank = 15\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-post-3.png",
        "source_lesson": {
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
@@ -814,7 +814,7 @@
        "read_aloud": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-post-4.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -853,7 +853,7 @@
        "read_aloud": "Say: \"Find 15 − 7. Get to 10 first.\" Point to the picture. Read the answer line: \"15 − 5 = blank 10 − 2 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-post-5.png",
        "source_lesson": {
         "id": "G1_Subtract_across_10",
         "title": "Subtract across 10",
@@ -887,7 +887,7 @@
        "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-post-6.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
@@ -922,7 +922,7 @@
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"40 + blank = 100\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-7.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-post-7.png",
        "source_lesson": {
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
@@ -956,7 +956,7 @@
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-post-8.png",
        "source_lesson": {
         "id": "G1_10_more_10_less",
         "title": "10 more, 10 less",
@@ -992,7 +992,7 @@
        "read_aloud": "Say: \"Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.\" Point to the picture. Read the answer line: \"40 + 30 = blank Kim has blank marbles.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g1/img/RUNG_addition-subtraction_G1-rung-post-9.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g1/paper/RUNG_addition-subtraction_G1-rung-post-9.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",

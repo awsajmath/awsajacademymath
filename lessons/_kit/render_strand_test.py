@@ -329,6 +329,7 @@ def main(argv):
     import check_test_layout as CL
     res = CL.check_all(report)
     print(CL.report_text(res))
+    print('Next: python3 lessons/_kit/paper_cutouts.py 8977  (puts the paper cut-out of each question on its Form item)')
     if done: write_index(done, CL.summary(res))
     return 1 if (nf or LF or CL.n_fail(res)) else 0
 

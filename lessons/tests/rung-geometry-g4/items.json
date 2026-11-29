@@ -205,7 +205,7 @@
        "read_aloud": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-1.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-pre-1.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
@@ -239,7 +239,7 @@
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-2.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-pre-2.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -273,7 +273,7 @@
        "read_aloud": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-3.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-pre-3.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
@@ -307,7 +307,7 @@
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-4.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-pre-4.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -344,7 +344,7 @@
        "read_aloud": "Say: \"Draw a 80° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-5.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-pre-5.png",
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
@@ -380,7 +380,7 @@
        "read_aloud": "Say: \"Circle regular or irregular for this hexagon.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-6.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-pre-6.png",
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
@@ -420,7 +420,7 @@
        "read_aloud": "Say: \"Circle the best estimate.\" Point to the picture. Read the choices: \"a) 40°\", \"b) 90°\", \"c) 140°\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-7.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-pre-7.png",
        "source_lesson": {
         "id": "G4_Estimate_angles",
         "title": "Estimate angles",
@@ -456,7 +456,7 @@
        "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-8.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-pre-8.png",
        "source_lesson": {
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
@@ -502,7 +502,7 @@
        "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-1.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-post-1.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
@@ -536,7 +536,7 @@
        "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-2.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-post-2.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -570,7 +570,7 @@
        "read_aloud": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-3.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-post-3.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
@@ -604,7 +604,7 @@
        "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-4.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-post-4.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -641,7 +641,7 @@
        "read_aloud": "Say: \"Draw a 50° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-5.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-post-5.png",
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
@@ -678,7 +678,7 @@
        "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-6.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-post-6.png",
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
@@ -712,7 +712,7 @@
        "read_aloud": "Say: \"Estimate the angle.\" Point to the picture. Read the answer line: \"about blank °\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-7.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-post-7.png",
        "source_lesson": {
         "id": "G4_Estimate_angles",
         "title": "Estimate angles",
@@ -748,7 +748,7 @@
        "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-8.png",
+       "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-post-8.png",
        "source_lesson": {
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",

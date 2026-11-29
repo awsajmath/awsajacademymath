@@ -343,7 +343,7 @@
        "read_aloud": "Say: \"Count the dice. Complete the sentence.\" Point to the picture. Read the answer line: \"5 × 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
@@ -379,7 +379,7 @@
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Read the answer line: \"10 × 6 = blank 10 × 9 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
@@ -415,7 +415,7 @@
        "read_aloud": "Say: \"Count in 7s. Write the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
@@ -451,7 +451,7 @@
        "read_aloud": "Say: \"Count in 11s. Write the missing multiples.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-4.png",
        "source_lesson": {
         "id": "G3_11_times_table_and_division_facts",
         "title": "11 times-table and division facts",
@@ -486,7 +486,7 @@
        "read_aloud": "Say: \"Write the missing numbers in the 4 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
@@ -521,7 +521,7 @@
        "read_aloud": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-6.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
@@ -557,7 +557,7 @@
        "read_aloud": "Say: \"A menu has 3 breads and 4 fillings. How many sandwiches?\" Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-7.png",
        "source_lesson": {
         "id": "G3_Correspondence_problems",
         "title": "Correspondence problems",
@@ -595,7 +595,7 @@
        "read_aloud": "Say: \"Use the place value chart. Work out 41 × 10.\" Point to the picture. Read the answer line: \"41 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-pre-8.png",
        "source_lesson": {
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",
@@ -642,7 +642,7 @@
        "read_aloud": "Say: \"30 apples go into bags of 6. How many bags?\" Point to the picture. Read the answer line: \"30 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_6",
         "title": "Multiply and divide by 6",
@@ -678,7 +678,7 @@
        "read_aloud": "Say: \"Use 9 × 3 = 27.\" Read the answer line: \"9 × 6 = blank 9 × 9 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_The_3_6_and_9_times_tables",
         "title": "The 3, 6 and 9 times-tables",
@@ -714,7 +714,7 @@
        "read_aloud": "Say: \"Split 7 into 5 + 2.\" Read the answer line: \"5 × 7 = blank 2 × 7 = blank 7 × 7 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
@@ -750,7 +750,7 @@
        "read_aloud": "Say: \"Use 10 and 1.\" Read the answer line: \"10 × 9 = blank 11 × 9 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_11_times_table_and_division_facts",
         "title": "11 times-table and division facts",
@@ -785,7 +785,7 @@
        "read_aloud": "Say: \"Write the missing numbers in the 2 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-5.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
@@ -820,7 +820,7 @@
        "read_aloud": "Say: \"16 boys and 12 girls make teams of 4. Find how many teams there are.\" Point to the picture. Read the answer line: \"16 + 12 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-6.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
@@ -856,7 +856,7 @@
        "read_aloud": "Say: \"A menu has 6 breads and 7 fillings. How many sandwiches?\" Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-7.png",
        "source_lesson": {
         "id": "G3_Correspondence_problems",
         "title": "Correspondence problems",
@@ -894,7 +894,7 @@
        "read_aloud": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g3/paper/RUNG_multiplication-division-operations_G3-rung-post-8.png",
        "source_lesson": {
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",

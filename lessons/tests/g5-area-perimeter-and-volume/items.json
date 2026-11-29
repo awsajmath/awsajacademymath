@@ -277,7 +277,7 @@
        "answer_line": "2 feet = ___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-1.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -313,7 +313,7 @@
        "answer_line": "___ cm²",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-2.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Shapes_same_area",
         "title": "Shapes - same area",
@@ -355,7 +355,7 @@
        "answer_line": "Area = ___ square cm Perimeter = ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-3.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Area_and_perimeter",
         "title": "Area and perimeter",
@@ -392,7 +392,7 @@
        "answer_line": "___ full squares ___ half squares Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-4.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Area_of_a_triangle_counting_squares",
         "title": "Area of a triangle (counting squares)",
@@ -429,7 +429,7 @@
        "answer_line": "___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-5.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -467,7 +467,7 @@
        "answer_line": "___ × ___ × ___ = ___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-6.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
@@ -505,7 +505,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-7.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -541,7 +541,7 @@
        "answer_line": "___ strings",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-8.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
@@ -586,7 +586,7 @@
        "answer_line": "3 yards = ___ feet",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-1.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -622,7 +622,7 @@
        "answer_line": "___ cm²",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-2.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Shapes_same_area",
         "title": "Shapes - same area",
@@ -663,7 +663,7 @@
        "answer_line": "Area = ___ square cm Perimeter = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-3.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Area_and_perimeter",
         "title": "Area and perimeter",
@@ -700,7 +700,7 @@
        "answer_line": "___ full squares ___ half squares Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-4.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Area_of_a_triangle_counting_squares",
         "title": "Area of a triangle (counting squares)",
@@ -737,7 +737,7 @@
        "answer_line": "___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-5.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -775,7 +775,7 @@
        "answer_line": "___ × ___ × ___ = ___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-6.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
@@ -813,7 +813,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-7.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-post-7.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -849,7 +849,7 @@
        "answer_line": "___ feet",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-8.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-standard-post-8.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
@@ -1097,7 +1097,7 @@
        "answer_line": "2 feet = ___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-1.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -1135,7 +1135,7 @@
        "answer_line": "Area = ___ square cm Perimeter = ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-2.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Area_and_perimeter",
         "title": "Area and perimeter",
@@ -1172,7 +1172,7 @@
        "answer_line": "___ full squares ___ half squares Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-3.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Area_of_a_triangle_counting_squares",
         "title": "Area of a triangle (counting squares)",
@@ -1209,7 +1209,7 @@
        "answer_line": "___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-4.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -1247,7 +1247,7 @@
        "answer_line": "___ × ___ × ___ = ___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-5.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
@@ -1285,7 +1285,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-6.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -1321,7 +1321,7 @@
        "answer_line": "___ strings",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-7.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
@@ -1366,7 +1366,7 @@
        "answer_line": "3 yards = ___ feet",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-1.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -1403,7 +1403,7 @@
        "answer_line": "Area = ___ square cm Perimeter = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-2.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Area_and_perimeter",
         "title": "Area and perimeter",
@@ -1440,7 +1440,7 @@
        "answer_line": "___ full squares ___ half squares Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-3.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Area_of_a_triangle_counting_squares",
         "title": "Area of a triangle (counting squares)",
@@ -1477,7 +1477,7 @@
        "answer_line": "___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-4.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -1515,7 +1515,7 @@
        "answer_line": "___ × ___ × ___ = ___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-5.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
@@ -1553,7 +1553,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-6.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -1589,7 +1589,7 @@
        "answer_line": "___ feet",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-7.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-priority-post-7.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
@@ -1804,7 +1804,7 @@
        "answer_line": "2 feet = ___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-1.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -1842,7 +1842,7 @@
        "answer_line": "Area = ___ square cm Perimeter = ___ cm",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-2.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Area_and_perimeter",
         "title": "Area and perimeter",
@@ -1879,7 +1879,7 @@
        "answer_line": "___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-3.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -1917,7 +1917,7 @@
        "answer_line": "___ × ___ × ___ = ___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-4.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
@@ -1955,7 +1955,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-5.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -1991,7 +1991,7 @@
        "answer_line": "___ strings",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-6.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
@@ -2036,7 +2036,7 @@
        "answer_line": "3 yards = ___ feet",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-1.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -2073,7 +2073,7 @@
        "answer_line": "Area = ___ square cm Perimeter = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-2.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Area_and_perimeter",
         "title": "Area and perimeter",
@@ -2110,7 +2110,7 @@
        "answer_line": "___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-3.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -2148,7 +2148,7 @@
        "answer_line": "___ × ___ × ___ = ___ cm³",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-4.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
@@ -2186,7 +2186,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-5.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -2222,7 +2222,7 @@
        "answer_line": "___ feet",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-6.png",
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/paper/G5_MD_2-essential-post-6.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",

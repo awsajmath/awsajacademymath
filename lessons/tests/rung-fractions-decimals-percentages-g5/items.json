@@ -295,7 +295,7 @@
        "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank tens, blank ones, blank tenths, blank hundredths, blank thousandths The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-1.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-pre-1.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -329,7 +329,7 @@
        "read_aloud": "Say: \"Round 8.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-pre-2.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
@@ -367,7 +367,7 @@
        "read_aloud": "Say: \"Follow the arrows. 3.4 × 10² = ?\" Point to the picture. Read the answer line: \"3.4 × 10² = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-3.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-pre-3.png",
        "source_lesson": {
         "id": "G5_Powers_of_10_with_exponents",
         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
@@ -401,7 +401,7 @@
        "read_aloud": "Say: \"Use the grid. 0.2 × 0.3 = ?\" Point to the picture. Read the answer line: \"0.2 × 0.3 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-4.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-pre-4.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_decimals",
         "title": "Multiply decimals by decimals",
@@ -435,7 +435,7 @@
        "read_aloud": "Say: \"Use the column method. Work out 3.09 × 5.\" Point to the picture. Read the answer line: \"3.09 × 5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-pre-5.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-pre-5.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -473,7 +473,7 @@
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"4/6 ÷ 5 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-pre-6.png",
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
@@ -512,7 +512,7 @@
        "read_aloud": "Say: \"A rectangle is 1 1/2 m long and 3/4 m wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank m\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-pre-7.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
@@ -546,7 +546,7 @@
        "read_aloud": "Say: \"Write each decimal as a fraction.\" Read the answer line: \"0.9 = blank / 0.09 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-pre-8.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -595,7 +595,7 @@
        "read_aloud": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-post-1.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -629,7 +629,7 @@
        "read_aloud": "Say: \"Round 6.63 to the nearest tenth.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-post-2.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
@@ -667,7 +667,7 @@
        "read_aloud": "Say: \"Draw the arrows. 68 ÷ 10¹ = ?\" Point to the picture. Read the answer line: \"68 ÷ 10¹ = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-3.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-post-3.png",
        "source_lesson": {
         "id": "G5_Powers_of_10_with_exponents",
         "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
@@ -702,7 +702,7 @@
        "read_aloud": "Say: \"Work out 1.4 × 0.2.\" Read the answer line: \"14 × 2 = blank 1.4 × 0.2 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-post-4.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_decimals",
         "title": "Multiply decimals by decimals",
@@ -736,7 +736,7 @@
        "read_aloud": "Say: \"Use the column method. Work out 3.09 × 8.\" Point to the picture. Read the answer line: \"3.09 × 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/img/RUNG_fractions-decimals-percentages_G5-rung-post-5.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-post-5.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -774,7 +774,7 @@
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"4/8 ÷ 5 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-post-6.png",
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
@@ -813,7 +813,7 @@
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"2/5 × 3 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-post-7.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
@@ -847,7 +847,7 @@
        "read_aloud": "Say: \"Write each decimal as a fraction.\" Read the answer line: \"0.5 = blank / 0.05 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g5/paper/RUNG_fractions-decimals-percentages_G5-rung-post-8.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",

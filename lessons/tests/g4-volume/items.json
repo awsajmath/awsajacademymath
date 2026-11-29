@@ -125,7 +125,7 @@
        "answer_line": "about ___ mL",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-1.png",
+       "image": "/lessons/tests/g4-volume/paper/G4_MD_4-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
@@ -166,7 +166,7 @@
        "answer_line": "Volume: ___ mL Capacity: ___ mL",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-2.png",
+       "image": "/lessons/tests/g4-volume/paper/G4_MD_4-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
@@ -204,7 +204,7 @@
        "answer_line": "about ___ mL",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-pre-3.png",
+       "image": "/lessons/tests/g4-volume/paper/G4_MD_4-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
@@ -249,7 +249,7 @@
        "answer_line": "about ___ mL",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-1.png",
+       "image": "/lessons/tests/g4-volume/paper/G4_MD_4-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
@@ -290,7 +290,7 @@
        "answer_line": "Volume: ___ mL Capacity: ___ mL",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-2.png",
+       "image": "/lessons/tests/g4-volume/paper/G4_MD_4-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
@@ -328,7 +328,7 @@
        "answer_line": "about ___ mL",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-volume/img/G4_MD_4-standard-post-3.png",
+       "image": "/lessons/tests/g4-volume/paper/G4_MD_4-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",

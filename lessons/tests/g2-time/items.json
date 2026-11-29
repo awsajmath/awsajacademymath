@@ -180,7 +180,7 @@
        "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-1.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
@@ -219,7 +219,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-2.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
@@ -257,7 +257,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-3.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
@@ -296,7 +296,7 @@
        "answer_line": "4 × 7 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-4.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
@@ -333,7 +333,7 @@
        "answer_line": "1 day = ___ hours 1 week = ___ days",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-5.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Days_and_hours",
         "title": "Days and hours",
@@ -370,7 +370,7 @@
        "answer_line": "___ minutes and ___ seconds",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-6.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_Minutes_and_seconds",
         "title": "Minutes and seconds",
@@ -408,7 +408,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-pre-7.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-7.png",
        "source_lesson": {
         "id": "G2_Units_of_time",
         "title": "Units of time",
@@ -454,7 +454,7 @@
        "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-1.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
@@ -493,7 +493,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-2.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
@@ -531,7 +531,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-3.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
@@ -571,7 +571,7 @@
        "answer_line": "A year has ___ days. A leap year has ___ days.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-4.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
@@ -607,7 +607,7 @@
        "answer_line": "4 days = ___ hours",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-5.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Days_and_hours",
         "title": "Days and hours",
@@ -643,7 +643,7 @@
        "answer_line": "60 + 60 = ___ seconds",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-6.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-6.png",
        "source_lesson": {
         "id": "G2_Minutes_and_seconds",
         "title": "Minutes and seconds",
@@ -679,7 +679,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-standard-post-7.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-7.png",
        "source_lesson": {
         "id": "G2_Units_of_time",
         "title": "Units of time",
@@ -779,7 +779,7 @@
        "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-1.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
@@ -818,7 +818,7 @@
        "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-2.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
@@ -857,7 +857,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-3.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
@@ -896,7 +896,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-4.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
@@ -934,7 +934,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-5.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
@@ -976,7 +976,7 @@
        "answer_line": "8:15 p.m. 8:15 a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-pre-6.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-6.png",
        "source_lesson": {
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
@@ -1022,7 +1022,7 @@
        "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-1.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
@@ -1061,7 +1061,7 @@
        "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-2.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
@@ -1100,7 +1100,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-3.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
@@ -1139,7 +1139,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-4.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
@@ -1177,7 +1177,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-5.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
@@ -1216,7 +1216,7 @@
        "answer_line": "7:30 ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-priority-post-6.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-post-6.png",
        "source_lesson": {
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
@@ -1316,7 +1316,7 @@
        "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-1.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
@@ -1355,7 +1355,7 @@
        "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-2.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
@@ -1394,7 +1394,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-3.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
@@ -1433,7 +1433,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-4.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
@@ -1471,7 +1471,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-5.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
@@ -1513,7 +1513,7 @@
        "answer_line": "8:15 p.m. 8:15 a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-pre-6.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
@@ -1559,7 +1559,7 @@
        "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-1.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
@@ -1598,7 +1598,7 @@
        "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-2.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
@@ -1637,7 +1637,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-3.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
@@ -1676,7 +1676,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-4.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
@@ -1714,7 +1714,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-5.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
@@ -1753,7 +1753,7 @@
        "answer_line": "7:30 ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-time/img/G2_MD_4-essential-post-6.png",
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-post-6.png",
        "source_lesson": {
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",

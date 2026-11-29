@@ -564,7 +564,7 @@
        "read_aloud": "Say: \"How many counters? Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -600,7 +600,7 @@
        "read_aloud": "Say: \"Circle the box with fewer balls.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
@@ -636,7 +636,7 @@
        "read_aloud": "Say: \"Count. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 8\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_numbers",
         "title": "Compare numbers",
@@ -675,7 +675,7 @@
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-4.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -713,7 +713,7 @@
        "read_aloud": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-5.png",
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -747,7 +747,7 @@
        "read_aloud": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-6.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -783,7 +783,7 @@
        "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"20 is blank tens and blank ones.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-7.png",
        "source_lesson": {
         "id": "K_Understand_20",
         "title": "Understand 20",
@@ -817,7 +817,7 @@
        "read_aloud": "Say: \"Circle the rule.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-8.png",
        "source_lesson": {
         "id": "K_Sort_objects",
         "title": "Sort objects",
@@ -861,7 +861,7 @@
        "read_aloud": "Say: \"How many counters? Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -897,7 +897,7 @@
        "read_aloud": "Say: \"Circle the box with fewer balls.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
@@ -933,7 +933,7 @@
        "read_aloud": "Say: \"Count. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 7\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Compare_numbers",
         "title": "Compare numbers",
@@ -972,7 +972,7 @@
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-4.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -1010,7 +1010,7 @@
        "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-5.png",
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -1044,7 +1044,7 @@
        "read_aloud": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-6.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -1083,7 +1083,7 @@
        "read_aloud": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-7.png",
        "source_lesson": {
         "id": "K_Understand_20",
         "title": "Understand 20",
@@ -1117,7 +1117,7 @@
        "read_aloud": "Say: \"Circle another way to sort.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-8.png",
        "source_lesson": {
         "id": "K_Sort_objects",
         "title": "Sort objects",

@@ -202,7 +202,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-1.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -238,7 +238,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-2.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -274,7 +274,7 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-3.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -310,7 +310,7 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-4.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -347,7 +347,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-5.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -384,7 +384,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-6.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -420,7 +420,7 @@
        "answer_line": "A = ___ B = ___ A ___ B",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-7.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
@@ -456,7 +456,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-8.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
@@ -501,7 +501,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-1.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -537,7 +537,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-2.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -573,7 +573,7 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-3.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -610,7 +610,7 @@
        "answer_line": "___ rows of ___ squares. The area is ___ squares.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-4.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -647,7 +647,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-5.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -684,7 +684,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-6.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-6.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -720,7 +720,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-7.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-7.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
@@ -756,7 +756,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-8.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-8.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
@@ -950,7 +950,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-1.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -986,7 +986,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-2.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -1022,7 +1022,7 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-3.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -1058,7 +1058,7 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-4.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -1095,7 +1095,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-5.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -1132,7 +1132,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-6.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -1168,7 +1168,7 @@
        "answer_line": "A = ___ B = ___ A ___ B",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-7.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
@@ -1204,7 +1204,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-8.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
@@ -1249,7 +1249,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-1.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -1285,7 +1285,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-2.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -1321,7 +1321,7 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-3.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -1358,7 +1358,7 @@
        "answer_line": "___ rows of ___ squares. The area is ___ squares.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-4.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -1395,7 +1395,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-5.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -1432,7 +1432,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-6.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -1468,7 +1468,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-7.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-7.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
@@ -1504,7 +1504,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-8.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-8.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
@@ -1664,7 +1664,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-1.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -1700,7 +1700,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-2.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -1736,7 +1736,7 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-3.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -1772,7 +1772,7 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-4.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -1808,7 +1808,7 @@
        "answer_line": "A = ___ B = ___ A ___ B",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-5.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
@@ -1844,7 +1844,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-6.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
@@ -1889,7 +1889,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-post-1.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-post-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -1925,7 +1925,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-post-2.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-post-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -1961,7 +1961,7 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-post-3.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -1998,7 +1998,7 @@
        "answer_line": "___ rows of ___ squares. The area is ___ squares.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-post-4.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -2034,7 +2034,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-post-5.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
@@ -2070,7 +2070,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-post-6.png",
+       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-post-6.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",

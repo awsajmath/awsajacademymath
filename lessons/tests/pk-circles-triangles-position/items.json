@@ -177,7 +177,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-pre-1.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-standard-pre-1.png",
        "source_lesson": {
         "id": "PK_Identify_and_name_circles_and_triangles",
         "title": "Identify and name circles and triangles",
@@ -213,7 +213,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-pre-2.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-standard-pre-2.png",
        "source_lesson": {
         "id": "PK_Identify_and_name_circles_and_triangles",
         "title": "Identify and name circles and triangles",
@@ -250,7 +250,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-pre-3.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-standard-pre-3.png",
        "source_lesson": {
         "id": "PK_Compare_circles_and_triangles",
         "title": "Compare circles and triangles",
@@ -286,7 +286,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-pre-4.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-standard-pre-4.png",
        "source_lesson": {
         "id": "PK_Compare_circles_and_triangles",
         "title": "Compare circles and triangles",
@@ -322,7 +322,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-pre-5.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-standard-pre-5.png",
        "source_lesson": {
         "id": "PK_Shapes_in_the_environment",
         "title": "Shapes in the environment",
@@ -359,7 +359,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-pre-6.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_Describe_position",
         "title": "Describe position",
@@ -404,7 +404,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-post-1.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-standard-post-1.png",
        "source_lesson": {
         "id": "PK_Identify_and_name_circles_and_triangles",
         "title": "Identify and name circles and triangles",
@@ -440,7 +440,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-post-2.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-standard-post-2.png",
        "source_lesson": {
         "id": "PK_Identify_and_name_circles_and_triangles",
         "title": "Identify and name circles and triangles",
@@ -476,7 +476,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-post-3.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-standard-post-3.png",
        "source_lesson": {
         "id": "PK_Compare_circles_and_triangles",
         "title": "Compare circles and triangles",
@@ -512,7 +512,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-post-4.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-standard-post-4.png",
        "source_lesson": {
         "id": "PK_Compare_circles_and_triangles",
         "title": "Compare circles and triangles",
@@ -548,7 +548,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-post-5.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-standard-post-5.png",
        "source_lesson": {
         "id": "PK_Shapes_in_the_environment",
         "title": "Shapes in the environment",
@@ -584,7 +584,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-standard-post-6.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-standard-post-6.png",
        "source_lesson": {
         "id": "PK_Describe_position",
         "title": "Describe position",
@@ -744,7 +744,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-pre-1.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-priority-pre-1.png",
        "source_lesson": {
         "id": "PK_Identify_and_name_circles_and_triangles",
         "title": "Identify and name circles and triangles",
@@ -780,7 +780,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-pre-2.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-priority-pre-2.png",
        "source_lesson": {
         "id": "PK_Identify_and_name_circles_and_triangles",
         "title": "Identify and name circles and triangles",
@@ -816,7 +816,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-pre-3.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-priority-pre-3.png",
        "source_lesson": {
         "id": "PK_Shapes_in_the_environment",
         "title": "Shapes in the environment",
@@ -852,7 +852,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-pre-4.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-priority-pre-4.png",
        "source_lesson": {
         "id": "PK_Shapes_in_the_environment",
         "title": "Shapes in the environment",
@@ -889,7 +889,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-pre-5.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-priority-pre-5.png",
        "source_lesson": {
         "id": "PK_Describe_position",
         "title": "Describe position",
@@ -925,7 +925,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-pre-6.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-priority-pre-6.png",
        "source_lesson": {
         "id": "PK_Describe_position",
         "title": "Describe position",
@@ -970,7 +970,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-post-1.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-priority-post-1.png",
        "source_lesson": {
         "id": "PK_Identify_and_name_circles_and_triangles",
         "title": "Identify and name circles and triangles",
@@ -1006,7 +1006,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-post-2.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-priority-post-2.png",
        "source_lesson": {
         "id": "PK_Identify_and_name_circles_and_triangles",
         "title": "Identify and name circles and triangles",
@@ -1042,7 +1042,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-post-3.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-priority-post-3.png",
        "source_lesson": {
         "id": "PK_Shapes_in_the_environment",
         "title": "Shapes in the environment",
@@ -1078,7 +1078,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-post-4.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-priority-post-4.png",
        "source_lesson": {
         "id": "PK_Shapes_in_the_environment",
         "title": "Shapes in the environment",
@@ -1114,7 +1114,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-post-5.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-priority-post-5.png",
        "source_lesson": {
         "id": "PK_Describe_position",
         "title": "Describe position",
@@ -1150,7 +1150,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-priority-post-6.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-priority-post-6.png",
        "source_lesson": {
         "id": "PK_Describe_position",
         "title": "Describe position",
@@ -1277,7 +1277,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-pre-1.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-essential-pre-1.png",
        "source_lesson": {
         "id": "PK_Identify_and_name_circles_and_triangles",
         "title": "Identify and name circles and triangles",
@@ -1313,7 +1313,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-pre-2.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-essential-pre-2.png",
        "source_lesson": {
         "id": "PK_Identify_and_name_circles_and_triangles",
         "title": "Identify and name circles and triangles",
@@ -1350,7 +1350,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-pre-3.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-essential-pre-3.png",
        "source_lesson": {
         "id": "PK_Describe_position",
         "title": "Describe position",
@@ -1386,7 +1386,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-pre-4.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-essential-pre-4.png",
        "source_lesson": {
         "id": "PK_Describe_position",
         "title": "Describe position",
@@ -1431,7 +1431,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-post-1.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-essential-post-1.png",
        "source_lesson": {
         "id": "PK_Identify_and_name_circles_and_triangles",
         "title": "Identify and name circles and triangles",
@@ -1467,7 +1467,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-post-2.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-essential-post-2.png",
        "source_lesson": {
         "id": "PK_Identify_and_name_circles_and_triangles",
         "title": "Identify and name circles and triangles",
@@ -1503,7 +1503,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-post-3.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-essential-post-3.png",
        "source_lesson": {
         "id": "PK_Describe_position",
         "title": "Describe position",
@@ -1539,7 +1539,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-circles-triangles-position/img/PK_G_2-essential-post-4.png",
+       "image": "/lessons/tests/pk-circles-triangles-position/paper/PK_G_2-essential-post-4.png",
        "source_lesson": {
         "id": "PK_Describe_position",
         "title": "Describe position",

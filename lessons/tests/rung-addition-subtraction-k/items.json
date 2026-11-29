@@ -255,7 +255,7 @@
        "read_aloud": "Say: \"The whole is 10. One part is 3. Find the other part.\" Point to the picture. Read the answer line: \"3 + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -289,7 +289,7 @@
        "read_aloud": "Say: \"The whole is 7. The parts are 2 and 5. Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 2 = blank 7 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Fact_families_the_eight_facts",
         "title": "Fact families - the eight facts",
@@ -323,7 +323,7 @@
        "read_aloud": "Say: \"Circle 9. Draw 3 jumps back. Complete the subtraction.\" Point to the picture. Read the answer line: \"9 − 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Subtraction_on_a_number_line",
         "title": "Subtraction on a number line",
@@ -357,7 +357,7 @@
        "read_aloud": "Say: \"Jo has 9 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"9 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-4.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
@@ -392,7 +392,7 @@
        "read_aloud": "Say: \"Count on from 7. Find 7 + 3.\" Point to the picture. Read the answer line: \"7 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-5.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
@@ -427,7 +427,7 @@
        "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"Double 3 is blank . 3 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-6.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-6.png",
        "source_lesson": {
         "id": "K_Doubles",
         "title": "Doubles",
@@ -461,7 +461,7 @@
        "read_aloud": "Say: \"Mo has 5 cars. Ali has 9 cars. How many more does Ali have?\" Point to the picture. Read the answer line: \"Ali has blank more.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-7.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-7.png",
        "source_lesson": {
         "id": "K_Subtraction_finding_the_difference",
         "title": "Subtraction - finding the difference",
@@ -495,7 +495,7 @@
        "read_aloud": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"2 + blank = 9\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-8.png",
        "source_lesson": {
         "id": "K_Missing_number_problems",
         "title": "Missing number problems",
@@ -539,7 +539,7 @@
        "read_aloud": "Say: \"Find the bond to 10.\" Point to the picture. Read the answer line: \"blank + blank = 10\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -574,7 +574,7 @@
        "read_aloud": "Say: \"8 − 3 = 5, so 3 − 8 = 5. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Fact_families_the_eight_facts",
         "title": "Fact families - the eight facts",
@@ -608,7 +608,7 @@
        "read_aloud": "Say: \"Use the number line. Complete the subtraction.\" Point to the picture. Read the answer line: \"6 − 4 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Subtraction_on_a_number_line",
         "title": "Subtraction on a number line",
@@ -642,7 +642,7 @@
        "read_aloud": "Say: \"Use the number line. Complete the addition.\" Point to the picture. Read the answer line: \"3 + 1 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-4.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
@@ -677,7 +677,7 @@
        "read_aloud": "Say: \"First 6 children on the bus. Then 2 more get on. How many now?\" Point to the picture. Read the answer line: \"6 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-5.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
@@ -711,7 +711,7 @@
        "read_aloud": "Say: \"I double a number. I get 8. Find the number.\" Point to the picture. Read the answer line: \"Double blank is 8.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-6.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-6.png",
        "source_lesson": {
         "id": "K_Doubles",
         "title": "Doubles",
@@ -746,7 +746,7 @@
        "read_aloud": "Say: \"The difference between 8 and 3 is 5. Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-7.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-7.png",
        "source_lesson": {
         "id": "K_Subtraction_finding_the_difference",
         "title": "Subtraction - finding the difference",
@@ -780,7 +780,7 @@
        "read_aloud": "Say: \"Complete the part-whole model and the sentence.\" Point to the picture. Read the answer line: \"3 + blank = 5\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-8.png",
        "source_lesson": {
         "id": "K_Missing_number_problems",
         "title": "Missing number problems",

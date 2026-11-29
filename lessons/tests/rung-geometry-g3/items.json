@@ -165,7 +165,7 @@
        "read_aloud": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-pre-1.png",
+       "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -199,7 +199,7 @@
        "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-pre-2.png",
+       "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -235,7 +235,7 @@
        "read_aloud": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-pre-3.png",
+       "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -269,7 +269,7 @@
        "read_aloud": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-pre-4.png",
+       "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-pre-4.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -303,7 +303,7 @@
        "read_aloud": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-pre-5.png",
+       "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
@@ -337,7 +337,7 @@
        "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-pre-6.png",
+       "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-pre-6.png",
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
@@ -380,7 +380,7 @@
        "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-post-1.png",
+       "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -415,7 +415,7 @@
        "read_aloud": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-post-2.png",
+       "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -450,7 +450,7 @@
        "read_aloud": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-post-3.png",
+       "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -490,7 +490,7 @@
        "read_aloud": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -524,7 +524,7 @@
        "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-post-5.png",
+       "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-post-5.png",
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
@@ -558,7 +558,7 @@
        "read_aloud": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g3/img/RUNG_geometry_G3-rung-post-6.png",
+       "image": "/lessons/tests/rung-geometry-g3/paper/RUNG_geometry_G3-rung-post-6.png",
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",

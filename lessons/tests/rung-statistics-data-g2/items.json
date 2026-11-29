@@ -158,7 +158,7 @@
        "read_aloud": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-pre-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/paper/RUNG_statistics-data_G2-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -192,7 +192,7 @@
        "read_aloud": "Say: \"1 circle = 10. How many circles show 20?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-statistics-data-g2/paper/RUNG_statistics-data_G2-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -229,7 +229,7 @@
        "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-pre-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/paper/RUNG_statistics-data_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -263,7 +263,7 @@
        "read_aloud": "Say: \"Draw the bar for Pear. 5 children chose pear.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-pre-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/paper/RUNG_statistics-data_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -297,7 +297,7 @@
        "read_aloud": "Say: \"How many more children chose Football than Rugby?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-pre-5.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/paper/RUNG_statistics-data_G2-rung-pre-5.png",
        "source_lesson": {
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",
@@ -340,7 +340,7 @@
        "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/paper/RUNG_statistics-data_G2-rung-post-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -374,7 +374,7 @@
        "read_aloud": "Say: \"1 circle = 10. How many circles show 40?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-statistics-data-g2/paper/RUNG_statistics-data_G2-rung-post-2.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -412,7 +412,7 @@
        "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/paper/RUNG_statistics-data_G2-rung-post-3.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -446,7 +446,7 @@
        "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/paper/RUNG_statistics-data_G2-rung-post-4.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -480,7 +480,7 @@
        "read_aloud": "Say: \"How many girls chose Blue?\" Point to the picture. Read the answer line: \"blank girls\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g2/img/RUNG_statistics-data_G2-rung-post-5.png",
+       "image": "/lessons/tests/rung-statistics-data-g2/paper/RUNG_statistics-data_G2-rung-post-5.png",
        "source_lesson": {
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",

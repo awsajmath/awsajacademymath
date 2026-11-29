@@ -186,7 +186,7 @@
        "read_aloud": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-pre-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -221,7 +221,7 @@
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-pre-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -256,7 +256,7 @@
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 135 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -298,7 +298,7 @@
        "read_aloud": "Say: \"Round 513 to the nearest 100.\" Read the answer line: \"513 is between blank and blank . 513 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-pre-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -337,7 +337,7 @@
        "read_aloud": "Say: \"Round 1,452 to the nearest 10.\" Point to the picture. Read the answer line: \"1,452 → blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-pre-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -385,7 +385,7 @@
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-post-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -420,7 +420,7 @@
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-post-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -455,7 +455,7 @@
        "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 145 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -497,7 +497,7 @@
        "read_aloud": "Say: \"Round 743 to the nearest 100.\" Read the answer line: \"743 is between blank and blank . 743 rounds to blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -534,7 +534,7 @@
        "read_aloud": "Say: \"Round 3,352 to the nearest 10.\" Point to the picture. Read the answer line: \"3,352 → blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g3/img/RUNG_counting-place-value_G3-rung-post-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-post-5.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",

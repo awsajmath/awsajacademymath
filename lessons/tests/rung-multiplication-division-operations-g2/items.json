@@ -274,7 +274,7 @@
        "read_aloud": "Say: \"There are 34 cats and 25 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"34 + 25 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -308,7 +308,7 @@
        "read_aloud": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -342,7 +342,7 @@
        "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -377,7 +377,7 @@
        "read_aloud": "Say: \"Write two multiplications for the array: 3 rows of 10.\" Point to the picture. Read the answer line: \"blank × blank = blank blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_Use_arrays",
         "title": "Use arrays",
@@ -415,7 +415,7 @@
        "read_aloud": "Say: \"Count in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-5.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -450,7 +450,7 @@
        "read_aloud": "Say: \"An array has 4 rows of 5. Write two × facts.\" Point to the picture. Read the answer line: \"blank × blank = blank blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-6.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -485,7 +485,7 @@
        "read_aloud": "Say: \"Circle the pairs. Is 15 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 15 is odd even\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-7.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -519,7 +519,7 @@
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"3 × 6 blank 6 × 3\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-pre-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-pre-8.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",
@@ -562,7 +562,7 @@
        "read_aloud": "Say: \"There are 56 pencils. 31 are used. Circle True or False: 56 − 31 = ? matches the story. Then find ?.\" Point to the picture. Read the answer line: \"True False ? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -596,7 +596,7 @@
        "read_aloud": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -630,7 +630,7 @@
        "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"6 × 10 = blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-3.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -665,7 +665,7 @@
        "read_aloud": "Say: \"Write two multiplications for the array: 6 rows of 10.\" Point to the picture. Read the answer line: \"blank × blank = blank blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-4.png",
        "source_lesson": {
         "id": "G2_Use_arrays",
         "title": "Use arrays",
@@ -703,7 +703,7 @@
        "read_aloud": "Say: \"Count back in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-5.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -737,7 +737,7 @@
        "read_aloud": "Say: \"Double it twice to find 6 × 4.\" Point to the picture. Read the answer line: \"6 × 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-6.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -772,7 +772,7 @@
        "read_aloud": "Say: \"Circle the pairs. Is 7 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 7 is odd even\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-7.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -806,7 +806,7 @@
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"5 × 2 blank 4 × 2\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g2/img/RUNG_multiplication-division-operations_G2-rung-post-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g2/paper/RUNG_multiplication-division-operations_G2-rung-post-8.png",
        "source_lesson": {
         "id": "G2_Reasoning_about_multiplication",
         "title": "Reasoning about multiplication",

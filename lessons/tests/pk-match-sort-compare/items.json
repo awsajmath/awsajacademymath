@@ -282,7 +282,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-pre-1.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-standard-pre-1.png",
        "source_lesson": {
         "id": "PK_Match_objects",
         "title": "Match objects",
@@ -319,7 +319,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-pre-2.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-standard-pre-2.png",
        "source_lesson": {
         "id": "PK_Match_pictures_and_objects",
         "title": "Match pictures and objects",
@@ -356,7 +356,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-pre-3.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-standard-pre-3.png",
        "source_lesson": {
         "id": "PK_Identify_a_set",
         "title": "Identify a set",
@@ -392,7 +392,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-pre-4.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-standard-pre-4.png",
        "source_lesson": {
         "id": "PK_Explore_sorting_techniques",
         "title": "Explore sorting techniques",
@@ -429,7 +429,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-pre-5.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-standard-pre-5.png",
        "source_lesson": {
         "id": "PK_Create_sorting_rules",
         "title": "Create sorting rules",
@@ -465,7 +465,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-pre-6.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_Compare_amounts",
         "title": "Compare amounts",
@@ -511,7 +511,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-post-1.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-standard-post-1.png",
        "source_lesson": {
         "id": "PK_Match_objects",
         "title": "Match objects",
@@ -548,7 +548,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-post-2.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-standard-post-2.png",
        "source_lesson": {
         "id": "PK_Match_pictures_and_objects",
         "title": "Match pictures and objects",
@@ -585,7 +585,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-post-3.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-standard-post-3.png",
        "source_lesson": {
         "id": "PK_Identify_a_set",
         "title": "Identify a set",
@@ -621,7 +621,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-post-4.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-standard-post-4.png",
        "source_lesson": {
         "id": "PK_Explore_sorting_techniques",
         "title": "Explore sorting techniques",
@@ -657,7 +657,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-post-5.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-standard-post-5.png",
        "source_lesson": {
         "id": "PK_Create_sorting_rules",
         "title": "Create sorting rules",
@@ -693,7 +693,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-standard-post-6.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-standard-post-6.png",
        "source_lesson": {
         "id": "PK_Compare_amounts",
         "title": "Compare amounts",
@@ -967,7 +967,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-pre-1.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-priority-pre-1.png",
        "source_lesson": {
         "id": "PK_Match_objects",
         "title": "Match objects",
@@ -1004,7 +1004,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-pre-2.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-priority-pre-2.png",
        "source_lesson": {
         "id": "PK_Match_pictures_and_objects",
         "title": "Match pictures and objects",
@@ -1041,7 +1041,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-pre-3.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-priority-pre-3.png",
        "source_lesson": {
         "id": "PK_Identify_a_set",
         "title": "Identify a set",
@@ -1077,7 +1077,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-pre-4.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-priority-pre-4.png",
        "source_lesson": {
         "id": "PK_Explore_sorting_techniques",
         "title": "Explore sorting techniques",
@@ -1114,7 +1114,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-pre-5.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-priority-pre-5.png",
        "source_lesson": {
         "id": "PK_Create_sorting_rules",
         "title": "Create sorting rules",
@@ -1150,7 +1150,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-pre-6.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-priority-pre-6.png",
        "source_lesson": {
         "id": "PK_Compare_amounts",
         "title": "Compare amounts",
@@ -1196,7 +1196,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-post-1.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-priority-post-1.png",
        "source_lesson": {
         "id": "PK_Match_objects",
         "title": "Match objects",
@@ -1233,7 +1233,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-post-2.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-priority-post-2.png",
        "source_lesson": {
         "id": "PK_Match_pictures_and_objects",
         "title": "Match pictures and objects",
@@ -1270,7 +1270,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-post-3.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-priority-post-3.png",
        "source_lesson": {
         "id": "PK_Identify_a_set",
         "title": "Identify a set",
@@ -1306,7 +1306,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-post-4.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-priority-post-4.png",
        "source_lesson": {
         "id": "PK_Explore_sorting_techniques",
         "title": "Explore sorting techniques",
@@ -1342,7 +1342,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-post-5.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-priority-post-5.png",
        "source_lesson": {
         "id": "PK_Create_sorting_rules",
         "title": "Create sorting rules",
@@ -1378,7 +1378,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-priority-post-6.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-priority-post-6.png",
        "source_lesson": {
         "id": "PK_Compare_amounts",
         "title": "Compare amounts",
@@ -1586,7 +1586,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-pre-1.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-essential-pre-1.png",
        "source_lesson": {
         "id": "PK_Match_objects",
         "title": "Match objects",
@@ -1623,7 +1623,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-pre-2.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-essential-pre-2.png",
        "source_lesson": {
         "id": "PK_Match_objects",
         "title": "Match objects",
@@ -1659,7 +1659,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-pre-3.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-essential-pre-3.png",
        "source_lesson": {
         "id": "PK_Sort_objects_to_a_type",
         "title": "Sort objects to a type",
@@ -1695,7 +1695,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-pre-4.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-essential-pre-4.png",
        "source_lesson": {
         "id": "PK_Sort_objects_to_a_type",
         "title": "Sort objects to a type",
@@ -1731,7 +1731,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-pre-5.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-essential-pre-5.png",
        "source_lesson": {
         "id": "PK_Compare_amounts",
         "title": "Compare amounts",
@@ -1767,7 +1767,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-pre-6.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-essential-pre-6.png",
        "source_lesson": {
         "id": "PK_Compare_amounts",
         "title": "Compare amounts",
@@ -1813,7 +1813,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-post-1.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-essential-post-1.png",
        "source_lesson": {
         "id": "PK_Match_objects",
         "title": "Match objects",
@@ -1850,7 +1850,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-post-2.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-essential-post-2.png",
        "source_lesson": {
         "id": "PK_Match_objects",
         "title": "Match objects",
@@ -1886,7 +1886,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-post-3.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-essential-post-3.png",
        "source_lesson": {
         "id": "PK_Sort_objects_to_a_type",
         "title": "Sort objects to a type",
@@ -1922,7 +1922,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-post-4.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-essential-post-4.png",
        "source_lesson": {
         "id": "PK_Sort_objects_to_a_type",
         "title": "Sort objects to a type",
@@ -1958,7 +1958,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-post-5.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-essential-post-5.png",
        "source_lesson": {
         "id": "PK_Compare_amounts",
         "title": "Compare amounts",
@@ -1994,7 +1994,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-match-sort-compare/img/PK_CC_1-essential-post-6.png",
+       "image": "/lessons/tests/pk-match-sort-compare/paper/PK_CC_1-essential-post-6.png",
        "source_lesson": {
         "id": "PK_Compare_amounts",
         "title": "Compare amounts",

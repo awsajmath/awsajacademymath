@@ -217,7 +217,7 @@
        "answer_line": "60 + 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-1.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -256,7 +256,7 @@
        "answer_line": "___ balloons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-2.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -297,7 +297,7 @@
        "answer_line": "518 = ___ + ___ + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-3.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -333,7 +333,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -374,7 +374,7 @@
        "answer_line": "1 more than 399 is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-5.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -413,7 +413,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-6.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -453,7 +453,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-7.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G2_Order_numbers_to_1000",
         "title": "Order numbers to 1,000",
@@ -493,7 +493,7 @@
        "answer_line": "___ cards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-8.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G2_Count_in_50s",
         "title": "Count in 50s",
@@ -542,7 +542,7 @@
        "answer_line": "80 + 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-1.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -581,7 +581,7 @@
        "answer_line": "___ balloons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-2.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -621,7 +621,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-3.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -657,7 +657,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -698,7 +698,7 @@
        "answer_line": "1 more than 199 is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-5.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -737,7 +737,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-6.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-6.png",
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -777,7 +777,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-7.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-7.png",
        "source_lesson": {
         "id": "G2_Order_numbers_to_1000",
         "title": "Order numbers to 1,000",
@@ -817,7 +817,7 @@
        "answer_line": "___ cards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-8.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-8.png",
        "source_lesson": {
         "id": "G2_Count_in_50s",
         "title": "Count in 50s",
@@ -1029,7 +1029,7 @@
        "answer_line": "60 + 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-1.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -1068,7 +1068,7 @@
        "answer_line": "___ balloons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-2.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -1109,7 +1109,7 @@
        "answer_line": "518 = ___ + ___ + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-3.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1145,7 +1145,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -1186,7 +1186,7 @@
        "answer_line": "1 more than 399 is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-5.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -1225,7 +1225,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-6.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -1265,7 +1265,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-7.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G2_Order_numbers_to_1000",
         "title": "Order numbers to 1,000",
@@ -1305,7 +1305,7 @@
        "answer_line": "___ cards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-8.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G2_Count_in_50s",
         "title": "Count in 50s",
@@ -1354,7 +1354,7 @@
        "answer_line": "80 + 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-1.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -1393,7 +1393,7 @@
        "answer_line": "___ balloons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-2.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -1433,7 +1433,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-3.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1469,7 +1469,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -1510,7 +1510,7 @@
        "answer_line": "1 more than 199 is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-5.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -1549,7 +1549,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-6.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-6.png",
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -1589,7 +1589,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-7.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-7.png",
        "source_lesson": {
         "id": "G2_Order_numbers_to_1000",
         "title": "Order numbers to 1,000",
@@ -1629,7 +1629,7 @@
        "answer_line": "___ cards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-8.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-8.png",
        "source_lesson": {
         "id": "G2_Count_in_50s",
         "title": "Count in 50s",
@@ -1820,7 +1820,7 @@
        "answer_line": "___ tens and ___ ones",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-1.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
         "title": "Represent numbers to 100",
@@ -1857,7 +1857,7 @@
        "answer_line": "60 + 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-2.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -1897,7 +1897,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-3.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -1940,7 +1940,7 @@
        "answer_line": "518 = ___ + ___ + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-4.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1976,7 +1976,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -2018,7 +2018,7 @@
        "answer_line": "___ hundreds ___ tens ___ ones The number is ___ .",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-6.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_Hundreds_tens_and_ones",
         "title": "Hundreds, tens and ones",
@@ -2054,7 +2054,7 @@
        "answer_line": "1 more than 399 is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-7.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -2093,7 +2093,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-8.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -2141,7 +2141,7 @@
        "answer_line": "The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-1.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
         "title": "Represent numbers to 100",
@@ -2178,7 +2178,7 @@
        "answer_line": "80 + 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-2.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -2218,7 +2218,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-3.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -2260,7 +2260,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-4.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -2296,7 +2296,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -2337,7 +2337,7 @@
        "answer_line": "Yes No The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-6.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-6.png",
        "source_lesson": {
         "id": "G2_Hundreds_tens_and_ones",
         "title": "Hundreds, tens and ones",
@@ -2373,7 +2373,7 @@
        "answer_line": "1 more than 199 is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-7.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-7.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -2412,7 +2412,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-8.png",
+       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-8.png",
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",

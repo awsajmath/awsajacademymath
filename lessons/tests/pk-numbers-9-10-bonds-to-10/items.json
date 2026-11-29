@@ -293,7 +293,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-standard-pre-1.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-pre-1.png",
        "source_lesson": {
         "id": "PK_Find_9_and_10",
         "title": "Find 9 and 10",
@@ -330,7 +330,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-standard-pre-2.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-pre-2.png",
        "source_lesson": {
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
@@ -370,7 +370,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-standard-pre-3.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-pre-3.png",
        "source_lesson": {
         "id": "PK_Represent_9_and_10",
         "title": "Represent 9 and 10",
@@ -407,7 +407,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-standard-pre-4.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-pre-4.png",
        "source_lesson": {
         "id": "PK_Bonds_to_10_2_parts",
         "title": "Bonds to 10 (2 parts)",
@@ -444,7 +444,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-standard-pre-5.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-pre-5.png",
        "source_lesson": {
         "id": "PK_Make_arrangements_of_10",
         "title": "Make arrangements of 10",
@@ -481,7 +481,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-standard-pre-6.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_Bonds_to_10_3_parts",
         "title": "Bonds to 10 (3 parts)",
@@ -527,7 +527,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-standard-post-1.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-post-1.png",
        "source_lesson": {
         "id": "PK_Find_9_and_10",
         "title": "Find 9 and 10",
@@ -564,7 +564,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-standard-post-2.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-post-2.png",
        "source_lesson": {
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
@@ -604,7 +604,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-standard-post-3.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-post-3.png",
        "source_lesson": {
         "id": "PK_Represent_9_and_10",
         "title": "Represent 9 and 10",
@@ -641,7 +641,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-standard-post-4.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-post-4.png",
        "source_lesson": {
         "id": "PK_Bonds_to_10_2_parts",
         "title": "Bonds to 10 (2 parts)",
@@ -678,7 +678,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-standard-post-5.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-post-5.png",
        "source_lesson": {
         "id": "PK_Make_arrangements_of_10",
         "title": "Make arrangements of 10",
@@ -715,7 +715,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-standard-post-6.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-post-6.png",
        "source_lesson": {
         "id": "PK_Bonds_to_10_3_parts",
         "title": "Bonds to 10 (3 parts)",
@@ -1000,7 +1000,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-priority-pre-1.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-pre-1.png",
        "source_lesson": {
         "id": "PK_Find_9_and_10",
         "title": "Find 9 and 10",
@@ -1037,7 +1037,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-priority-pre-2.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-pre-2.png",
        "source_lesson": {
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
@@ -1077,7 +1077,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-priority-pre-3.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-pre-3.png",
        "source_lesson": {
         "id": "PK_Represent_9_and_10",
         "title": "Represent 9 and 10",
@@ -1114,7 +1114,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-priority-pre-4.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-pre-4.png",
        "source_lesson": {
         "id": "PK_Bonds_to_10_2_parts",
         "title": "Bonds to 10 (2 parts)",
@@ -1151,7 +1151,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-priority-pre-5.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-pre-5.png",
        "source_lesson": {
         "id": "PK_Make_arrangements_of_10",
         "title": "Make arrangements of 10",
@@ -1188,7 +1188,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-priority-pre-6.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-pre-6.png",
        "source_lesson": {
         "id": "PK_Bonds_to_10_3_parts",
         "title": "Bonds to 10 (3 parts)",
@@ -1234,7 +1234,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-priority-post-1.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-post-1.png",
        "source_lesson": {
         "id": "PK_Find_9_and_10",
         "title": "Find 9 and 10",
@@ -1271,7 +1271,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-priority-post-2.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-post-2.png",
        "source_lesson": {
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
@@ -1311,7 +1311,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-priority-post-3.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-post-3.png",
        "source_lesson": {
         "id": "PK_Represent_9_and_10",
         "title": "Represent 9 and 10",
@@ -1348,7 +1348,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-priority-post-4.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-post-4.png",
        "source_lesson": {
         "id": "PK_Bonds_to_10_2_parts",
         "title": "Bonds to 10 (2 parts)",
@@ -1385,7 +1385,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-priority-post-5.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-post-5.png",
        "source_lesson": {
         "id": "PK_Make_arrangements_of_10",
         "title": "Make arrangements of 10",
@@ -1422,7 +1422,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-priority-post-6.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-post-6.png",
        "source_lesson": {
         "id": "PK_Bonds_to_10_3_parts",
         "title": "Bonds to 10 (3 parts)",
@@ -1647,7 +1647,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-essential-pre-1.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-pre-1.png",
        "source_lesson": {
         "id": "PK_1_less",
         "title": "1 less",
@@ -1684,7 +1684,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-essential-pre-2.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-pre-2.png",
        "source_lesson": {
         "id": "PK_Find_9_and_10",
         "title": "Find 9 and 10",
@@ -1721,7 +1721,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-essential-pre-3.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-pre-3.png",
        "source_lesson": {
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
@@ -1761,7 +1761,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-essential-pre-4.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-pre-4.png",
        "source_lesson": {
         "id": "PK_Represent_9_and_10",
         "title": "Represent 9 and 10",
@@ -1797,7 +1797,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-essential-pre-5.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-pre-5.png",
        "source_lesson": {
         "id": "PK_Composition_to_10",
         "title": "Composition to 10",
@@ -1834,7 +1834,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-essential-pre-6.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-pre-6.png",
        "source_lesson": {
         "id": "PK_Bonds_to_10_2_parts",
         "title": "Bonds to 10 (2 parts)",
@@ -1879,7 +1879,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-essential-post-1.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-post-1.png",
        "source_lesson": {
         "id": "PK_1_less",
         "title": "1 less",
@@ -1916,7 +1916,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-essential-post-2.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-post-2.png",
        "source_lesson": {
         "id": "PK_Find_9_and_10",
         "title": "Find 9 and 10",
@@ -1953,7 +1953,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-essential-post-3.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-post-3.png",
        "source_lesson": {
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
@@ -1993,7 +1993,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-essential-post-4.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-post-4.png",
        "source_lesson": {
         "id": "PK_Represent_9_and_10",
         "title": "Represent 9 and 10",
@@ -2029,7 +2029,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-essential-post-5.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-post-5.png",
        "source_lesson": {
         "id": "PK_Composition_to_10",
         "title": "Composition to 10",
@@ -2066,7 +2066,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/img/PK_CC_6-essential-post-6.png",
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-post-6.png",
        "source_lesson": {
         "id": "PK_Bonds_to_10_2_parts",
         "title": "Bonds to 10 (2 parts)",

@@ -378,7 +378,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-1.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Equivalent_to_a_non_unit_fraction",
         "title": "Find fractions equivalent to a non-unit fraction",
@@ -414,7 +414,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-2.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Recognise_equivalent_fractions",
         "title": "Recognize equivalent fractions",
@@ -454,7 +454,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-3.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Order_fractions_less_than_1",
         "title": "Order fractions less than 1",
@@ -490,7 +490,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-4.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_fractions_greater_than_1",
         "title": "Compare and order fractions greater than 1",
@@ -526,7 +526,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-5.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Add_subtract_fractions_same_denominator",
         "title": "Add and subtract fractions with the same denominator",
@@ -562,7 +562,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-6.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Add_to_a_mixed_number",
         "title": "Add to a mixed number",
@@ -602,7 +602,7 @@
        "answer_line": "4 1/5 3 1/5 3 4/5",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-7.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
         "title": "Subtract from a mixed number - breaking the whole",
@@ -638,7 +638,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-8.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
@@ -686,7 +686,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-1.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Equivalent_to_a_non_unit_fraction",
         "title": "Find fractions equivalent to a non-unit fraction",
@@ -722,7 +722,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-2.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Recognise_equivalent_fractions",
         "title": "Recognize equivalent fractions",
@@ -762,7 +762,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-3.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Order_fractions_less_than_1",
         "title": "Order fractions less than 1",
@@ -798,7 +798,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-4.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_fractions_greater_than_1",
         "title": "Compare and order fractions greater than 1",
@@ -834,7 +834,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-5.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Add_subtract_fractions_same_denominator",
         "title": "Add and subtract fractions with the same denominator",
@@ -870,7 +870,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-6.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Add_to_a_mixed_number",
         "title": "Add to a mixed number",
@@ -910,7 +910,7 @@
        "answer_line": "3 4/5 3 1/5 4 1/5",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-7.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
         "title": "Subtract from a mixed number - breaking the whole",
@@ -946,7 +946,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-8.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
@@ -1304,7 +1304,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-1.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Equivalent_to_a_non_unit_fraction",
         "title": "Find fractions equivalent to a non-unit fraction",
@@ -1340,7 +1340,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-2.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Recognise_equivalent_fractions",
         "title": "Recognize equivalent fractions",
@@ -1380,7 +1380,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-3.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Order_fractions_less_than_1",
         "title": "Order fractions less than 1",
@@ -1416,7 +1416,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-4.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_fractions_greater_than_1",
         "title": "Compare and order fractions greater than 1",
@@ -1452,7 +1452,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-5.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Add_subtract_fractions_same_denominator",
         "title": "Add and subtract fractions with the same denominator",
@@ -1488,7 +1488,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-6.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Add_fractions_with_total_greater_than_1",
         "title": "Add fractions with total greater than 1",
@@ -1528,7 +1528,7 @@
        "answer_line": "4 4/6 2 4/6 2 6/6",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-7.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Subtract_two_mixed_numbers",
         "title": "Subtract two mixed numbers",
@@ -1564,7 +1564,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-8.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
@@ -1612,7 +1612,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-1.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Equivalent_to_a_non_unit_fraction",
         "title": "Find fractions equivalent to a non-unit fraction",
@@ -1648,7 +1648,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-2.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Recognise_equivalent_fractions",
         "title": "Recognize equivalent fractions",
@@ -1688,7 +1688,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-3.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Order_fractions_less_than_1",
         "title": "Order fractions less than 1",
@@ -1724,7 +1724,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-4.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_fractions_greater_than_1",
         "title": "Compare and order fractions greater than 1",
@@ -1760,7 +1760,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-5.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Add_subtract_fractions_same_denominator",
         "title": "Add and subtract fractions with the same denominator",
@@ -1796,7 +1796,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-6.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Add_fractions_with_total_greater_than_1",
         "title": "Add fractions with total greater than 1",
@@ -1836,7 +1836,7 @@
        "answer_line": "4 4/6 2 4/6 2 6/6",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-7.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Subtract_two_mixed_numbers",
         "title": "Subtract two mixed numbers",
@@ -1872,7 +1872,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-8.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-priority-post-8.png",
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
@@ -2167,7 +2167,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-1.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Equivalent_to_a_non_unit_fraction",
         "title": "Find fractions equivalent to a non-unit fraction",
@@ -2203,7 +2203,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-2.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Convert_improper_fractions_to_mixed_numbers",
         "title": "Convert improper fractions to mixed numbers",
@@ -2239,7 +2239,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-3.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Compare_fractions_less_than_1",
         "title": "Compare fractions less than 1",
@@ -2275,7 +2275,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-4.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Order_fractions_less_than_1",
         "title": "Order fractions less than 1",
@@ -2313,7 +2313,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-5.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Decompose_a_fraction",
         "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
@@ -2349,7 +2349,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-6.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Add_fractions_within_1",
         "title": "Add fractions within 1",
@@ -2389,7 +2389,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-7.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G4_Subtract_fractions",
         "title": "Subtract fractions",
@@ -2425,7 +2425,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-8.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",
@@ -2473,7 +2473,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-1.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Equivalent_to_a_non_unit_fraction",
         "title": "Find fractions equivalent to a non-unit fraction",
@@ -2509,7 +2509,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-2.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Convert_improper_fractions_to_mixed_numbers",
         "title": "Convert improper fractions to mixed numbers",
@@ -2545,7 +2545,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-3.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Compare_fractions_less_than_1",
         "title": "Compare fractions less than 1",
@@ -2581,7 +2581,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-4.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Order_fractions_less_than_1",
         "title": "Order fractions less than 1",
@@ -2618,7 +2618,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-5.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Decompose_a_fraction",
         "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
@@ -2654,7 +2654,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-6.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Add_fractions_within_1",
         "title": "Add fractions within 1",
@@ -2691,7 +2691,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-post-7.png",
        "source_lesson": {
         "id": "G4_Subtract_fractions",
         "title": "Subtract fractions",
@@ -2727,7 +2727,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-8.png",
+       "image": "/lessons/tests/g4-fractions-a/paper/G4_NF_1-essential-post-8.png",
        "source_lesson": {
         "id": "G4_Add_tenths_and_hundredths",
         "title": "Add tenths and hundredths (rename tenths as hundredths)",

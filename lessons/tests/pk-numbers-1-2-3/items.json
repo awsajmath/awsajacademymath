@@ -197,7 +197,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-1.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-pre-1.png",
        "source_lesson": {
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
@@ -233,7 +233,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-2.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-pre-2.png",
        "source_lesson": {
         "id": "PK_Subitise_1_2_and_3",
         "title": "Subitise 1, 2 and 3",
@@ -270,7 +270,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-3.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-pre-3.png",
        "source_lesson": {
         "id": "PK_Represent_1_2_and_3",
         "title": "Represent 1, 2 and 3",
@@ -306,7 +306,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-4.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-pre-4.png",
        "source_lesson": {
         "id": "PK_1_more",
         "title": "1 more",
@@ -342,7 +342,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-5.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-pre-5.png",
        "source_lesson": {
         "id": "PK_1_less",
         "title": "1 less",
@@ -378,7 +378,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-pre-6.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",
@@ -424,7 +424,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-1.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-post-1.png",
        "source_lesson": {
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
@@ -460,7 +460,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-2.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-post-2.png",
        "source_lesson": {
         "id": "PK_Subitise_1_2_and_3",
         "title": "Subitise 1, 2 and 3",
@@ -497,7 +497,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-3.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-post-3.png",
        "source_lesson": {
         "id": "PK_Represent_1_2_and_3",
         "title": "Represent 1, 2 and 3",
@@ -533,7 +533,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-4.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-post-4.png",
        "source_lesson": {
         "id": "PK_1_more",
         "title": "1 more",
@@ -569,7 +569,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-5.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-post-5.png",
        "source_lesson": {
         "id": "PK_1_less",
         "title": "1 less",
@@ -605,7 +605,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-standard-post-6.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-post-6.png",
        "source_lesson": {
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",
@@ -794,7 +794,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-1.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-pre-1.png",
        "source_lesson": {
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
@@ -830,7 +830,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-2.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-pre-2.png",
        "source_lesson": {
         "id": "PK_Subitise_1_2_and_3",
         "title": "Subitise 1, 2 and 3",
@@ -867,7 +867,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-3.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-pre-3.png",
        "source_lesson": {
         "id": "PK_Represent_1_2_and_3",
         "title": "Represent 1, 2 and 3",
@@ -903,7 +903,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-4.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-pre-4.png",
        "source_lesson": {
         "id": "PK_1_more",
         "title": "1 more",
@@ -939,7 +939,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-5.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-pre-5.png",
        "source_lesson": {
         "id": "PK_1_less",
         "title": "1 less",
@@ -975,7 +975,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-pre-6.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-pre-6.png",
        "source_lesson": {
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",
@@ -1021,7 +1021,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-1.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-post-1.png",
        "source_lesson": {
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
@@ -1057,7 +1057,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-2.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-post-2.png",
        "source_lesson": {
         "id": "PK_Subitise_1_2_and_3",
         "title": "Subitise 1, 2 and 3",
@@ -1094,7 +1094,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-3.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-post-3.png",
        "source_lesson": {
         "id": "PK_Represent_1_2_and_3",
         "title": "Represent 1, 2 and 3",
@@ -1130,7 +1130,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-4.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-post-4.png",
        "source_lesson": {
         "id": "PK_1_more",
         "title": "1 more",
@@ -1166,7 +1166,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-5.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-post-5.png",
        "source_lesson": {
         "id": "PK_1_less",
         "title": "1 less",
@@ -1202,7 +1202,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-priority-post-6.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-post-6.png",
        "source_lesson": {
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",
@@ -1391,7 +1391,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-1.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-pre-1.png",
        "source_lesson": {
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
@@ -1427,7 +1427,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-2.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-pre-2.png",
        "source_lesson": {
         "id": "PK_Subitise_1_2_and_3",
         "title": "Subitise 1, 2 and 3",
@@ -1464,7 +1464,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-3.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-pre-3.png",
        "source_lesson": {
         "id": "PK_Represent_1_2_and_3",
         "title": "Represent 1, 2 and 3",
@@ -1500,7 +1500,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-4.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-pre-4.png",
        "source_lesson": {
         "id": "PK_1_more",
         "title": "1 more",
@@ -1536,7 +1536,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-5.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-pre-5.png",
        "source_lesson": {
         "id": "PK_1_less",
         "title": "1 less",
@@ -1572,7 +1572,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-pre-6.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-pre-6.png",
        "source_lesson": {
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",
@@ -1618,7 +1618,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-1.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-post-1.png",
        "source_lesson": {
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
@@ -1654,7 +1654,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-2.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-post-2.png",
        "source_lesson": {
         "id": "PK_Subitise_1_2_and_3",
         "title": "Subitise 1, 2 and 3",
@@ -1691,7 +1691,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-3.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-post-3.png",
        "source_lesson": {
         "id": "PK_Represent_1_2_and_3",
         "title": "Represent 1, 2 and 3",
@@ -1727,7 +1727,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-4.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-post-4.png",
        "source_lesson": {
         "id": "PK_1_more",
         "title": "1 more",
@@ -1763,7 +1763,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-5.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-post-5.png",
        "source_lesson": {
         "id": "PK_1_less",
         "title": "1 less",
@@ -1799,7 +1799,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-1-2-3/img/PK_CC_2-essential-post-6.png",
+       "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-post-6.png",
        "source_lesson": {
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",

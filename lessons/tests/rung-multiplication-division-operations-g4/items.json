@@ -333,7 +333,7 @@
        "read_aloud": "Say: \"Find 4,400 ÷ 100.\" Point to the picture. Read the answer line: \"4,400 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-1.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -370,7 +370,7 @@
        "read_aloud": "Say: \"Work out 23 × 14. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -404,7 +404,7 @@
        "read_aloud": "Say: \"Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3.\" Point to the picture. Read the answer line: \"396 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-3.png",
        "source_lesson": {
         "id": "G4_Efficient_division",
         "title": "Efficient division",
@@ -439,7 +439,7 @@
        "read_aloud": "Say: \"Look at the array. Complete.\" Point to the picture. Read the answer line: \"blank × blank = 15, so blank and blank are factors of 15.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-4.png",
        "source_lesson": {
         "id": "G4_Factors",
         "title": "Factors",
@@ -473,7 +473,7 @@
        "read_aloud": "Say: \"Start at 9. Add 6 each time.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-5.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -507,7 +507,7 @@
        "read_aloud": "Say: \"30 = 5 × 6. Finish the sentence.\" Point to the picture. Read the answer line: \"30 is blank times as many as 6.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -546,7 +546,7 @@
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"42 ÷ 6 = blank 42 is blank times as many as 6.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -586,7 +586,7 @@
        "read_aloud": "Say: \"7 boxes of 24 eggs. How many eggs?\" Point to the picture. Read the answer line: \"24 × 7 = blank Answer: blank eggs\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-pre-8.png",
        "source_lesson": {
         "id": "G4_Solve_problems_mult_and_div",
         "title": "Solve problems with multiplication and division",
@@ -629,7 +629,7 @@
        "read_aloud": "Say: \"Find 7,700 ÷ 100.\" Point to the picture. Read the answer line: \"7,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-1.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -667,7 +667,7 @@
        "read_aloud": "Say: \"Use the area model: 31 × 12.\" Point to the picture. Read the answer line: \"31 × 12 = blank + blank + blank + blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -702,7 +702,7 @@
        "read_aloud": "Say: \"24 ÷ 6. Split the array in half, then into 3 rows.\" Point to the picture. Read the answer line: \"24 ÷ 2 = blank blank ÷ 3 = blank 24 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-3.png",
        "source_lesson": {
         "id": "G4_Efficient_division",
         "title": "Efficient division",
@@ -736,7 +736,7 @@
        "read_aloud": "Say: \"Fill the factor bug for 26.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-4.png",
        "source_lesson": {
         "id": "G4_Factors",
         "title": "Factors",
@@ -770,7 +770,7 @@
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-5.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -804,7 +804,7 @@
        "read_aloud": "Say: \"21 = 3 × 7. Finish the sentence.\" Point to the picture. Read the answer line: \"21 is blank times as many as 7.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -843,7 +843,7 @@
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"12 ÷ 3 = blank 12 is blank times as many as 3.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -883,7 +883,7 @@
        "read_aloud": "Say: \"4 children share 96 stickers. How many each?\" Point to the picture. Read the answer line: \"96 ÷ 4 = blank Answer: blank stickers\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-post-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g4/paper/RUNG_multiplication-division-operations_G4-rung-post-8.png",
        "source_lesson": {
         "id": "G4_Solve_problems_mult_and_div",
         "title": "Solve problems with multiplication and division",

@@ -166,7 +166,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-pre-1.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
@@ -202,7 +202,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-pre-2.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
@@ -238,7 +238,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-pre-3.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
@@ -274,7 +274,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-pre-4.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
         "title": "Subtract two 3-digit numbers - more than one exchange",
@@ -311,7 +311,7 @@
        "answer_line": "___ books",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-pre-5.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
@@ -360,7 +360,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-post-1.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
@@ -396,7 +396,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-post-2.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
@@ -432,7 +432,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-post-3.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
@@ -468,7 +468,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-post-4.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
         "title": "Subtract two 3-digit numbers - more than one exchange",
@@ -505,7 +505,7 @@
        "answer_line": "___ books",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-standard-post-5.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
@@ -667,7 +667,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-pre-1.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
@@ -703,7 +703,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-pre-2.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
@@ -739,7 +739,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-pre-3.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
@@ -775,7 +775,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-pre-4.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
         "title": "Subtract two 3-digit numbers - more than one exchange",
@@ -812,7 +812,7 @@
        "answer_line": "___ books",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-pre-5.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
@@ -861,7 +861,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-post-1.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
@@ -897,7 +897,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-post-2.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
@@ -933,7 +933,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-post-3.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
@@ -969,7 +969,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-post-4.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
         "title": "Subtract two 3-digit numbers - more than one exchange",
@@ -1006,7 +1006,7 @@
        "answer_line": "___ books",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-priority-post-5.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
@@ -1168,7 +1168,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-pre-1.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
@@ -1204,7 +1204,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-pre-2.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
@@ -1240,7 +1240,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-pre-3.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
@@ -1276,7 +1276,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-pre-4.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
         "title": "Subtract two 3-digit numbers - more than one exchange",
@@ -1313,7 +1313,7 @@
        "answer_line": "___ books",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-pre-5.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
@@ -1362,7 +1362,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-post-1.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
@@ -1398,7 +1398,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-post-2.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
@@ -1434,7 +1434,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-post-3.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
@@ -1470,7 +1470,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-post-4.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
         "title": "Subtract two 3-digit numbers - more than one exchange",
@@ -1507,7 +1507,7 @@
        "answer_line": "___ books",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-addition-and-subtraction/img/G3_NBT_2-essential-post-5.png",
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",

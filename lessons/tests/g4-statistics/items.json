@@ -176,7 +176,7 @@
        "answer_line": "___ more children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-1.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_tables",
         "title": "Read and interpret tables",
@@ -218,7 +218,7 @@
        "answer_line": "Amir Dana Rami Omar",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-2.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_tables",
         "title": "Read and interpret tables",
@@ -255,7 +255,7 @@
        "answer_line": "___ hours ___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-3.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -291,7 +291,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-4.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -327,7 +327,7 @@
        "answer_line": "___ boys",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-5.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Two_way_tables",
         "title": "Two-way tables",
@@ -364,7 +364,7 @@
        "answer_line": "a = ___ b = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-6.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Two_way_tables",
         "title": "Two-way tables",
@@ -400,7 +400,7 @@
        "answer_line": "90 − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-7.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -439,7 +439,7 @@
        "answer_line": "170 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-8.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -487,7 +487,7 @@
        "answer_line": "___ books",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-1.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_tables",
         "title": "Read and interpret tables",
@@ -531,7 +531,7 @@
        "answer_line": "a) Sunday b) Monday c) Wednesday d) Thursday",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-2.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_tables",
         "title": "Read and interpret tables",
@@ -574,7 +574,7 @@
        "answer_line": "a) 06:52 b) 07:05 c) 07:15 d) 07:25",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-3.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -610,7 +610,7 @@
        "answer_line": "___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-4.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -646,7 +646,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-5.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Two_way_tables",
         "title": "Two-way tables",
@@ -682,7 +682,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-6.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Two_way_tables",
         "title": "Two-way tables",
@@ -718,7 +718,7 @@
        "answer_line": "90 − 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-7.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -757,7 +757,7 @@
        "answer_line": "160 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-8.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -863,7 +863,7 @@
        "answer_line": "___ hours ___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-1.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -899,7 +899,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-2.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -935,7 +935,7 @@
        "answer_line": "90 − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-3.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -974,7 +974,7 @@
        "answer_line": "170 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-4.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1029,7 +1029,7 @@
        "answer_line": "a) 06:52 b) 07:05 c) 07:15 d) 07:25",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-1.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -1065,7 +1065,7 @@
        "answer_line": "___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-2.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -1101,7 +1101,7 @@
        "answer_line": "90 − 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-3.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1140,7 +1140,7 @@
        "answer_line": "160 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-4.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1246,7 +1246,7 @@
        "answer_line": "___ hours ___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-1.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -1282,7 +1282,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-2.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -1318,7 +1318,7 @@
        "answer_line": "90 − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-3.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1357,7 +1357,7 @@
        "answer_line": "170 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-4.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1412,7 +1412,7 @@
        "answer_line": "a) 06:52 b) 07:05 c) 07:15 d) 07:25",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-1.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -1448,7 +1448,7 @@
        "answer_line": "___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-2.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
@@ -1484,7 +1484,7 @@
        "answer_line": "90 − 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-3.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1523,7 +1523,7 @@
        "answer_line": "160 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-4.png",
+       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",

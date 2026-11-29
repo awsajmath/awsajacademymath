@@ -169,7 +169,7 @@
        "answer_line": "It is an ___ . Its sides are equal different",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-pre-1.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -205,7 +205,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-pre-2.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -243,7 +243,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-pre-3.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -279,7 +279,7 @@
        "answer_line": "It is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-pre-4.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -315,7 +315,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-pre-5.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
@@ -351,7 +351,7 @@
        "answer_line": "square rectangle rhombus",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-pre-6.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
@@ -396,7 +396,7 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-post-1.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -433,7 +433,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-post-2.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -470,7 +470,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-post-3.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -512,7 +512,7 @@
        "answer_line": "a) equilateral b) isosceles c) scalene",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-post-4.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -548,7 +548,7 @@
        "answer_line": "rhombus parallelogram trapezoid",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-post-5.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
@@ -584,7 +584,7 @@
        "answer_line": "___ right angles",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-standard-post-6.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-post-6.png",
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
@@ -745,7 +745,7 @@
        "answer_line": "It is an ___ . Its sides are equal different",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-pre-1.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -781,7 +781,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-pre-2.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -819,7 +819,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-pre-3.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -855,7 +855,7 @@
        "answer_line": "It is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-pre-4.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -891,7 +891,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-pre-5.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
@@ -927,7 +927,7 @@
        "answer_line": "square rectangle rhombus",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-pre-6.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
@@ -972,7 +972,7 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-post-1.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -1009,7 +1009,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-post-2.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
@@ -1046,7 +1046,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-post-3.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -1088,7 +1088,7 @@
        "answer_line": "a) equilateral b) isosceles c) scalene",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-post-4.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -1124,7 +1124,7 @@
        "answer_line": "rhombus parallelogram trapezoid",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-post-5.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
@@ -1160,7 +1160,7 @@
        "answer_line": "___ right angles",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-priority-post-6.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Quadrilaterals",
         "title": "Quadrilaterals",
@@ -1267,7 +1267,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-essential-pre-1.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -1303,7 +1303,7 @@
        "answer_line": "It is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-essential-pre-2.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -1345,7 +1345,7 @@
        "answer_line": "a) equilateral b) isosceles c) scalene",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-essential-pre-3.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -1391,7 +1391,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-essential-post-1.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -1428,7 +1428,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-essential-post-2.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",
@@ -1470,7 +1470,7 @@
        "answer_line": "a) equilateral b) isosceles c) scalene",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-shape/img/G3_G_1-essential-post-3.png",
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Triangles",
         "title": "Triangles",

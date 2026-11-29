@@ -173,7 +173,7 @@
        "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-1.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -208,7 +208,7 @@
        "read_aloud": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -243,7 +243,7 @@
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-3.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -277,7 +277,7 @@
        "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-4.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-pre-4.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -311,7 +311,7 @@
        "read_aloud": "Say: \"How many equal intervals from 0 to 1? What is each interval?\" Point to the picture. Read the answer line: \"There are blank equal intervals.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-5.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_Fractions_on_a_number_line",
         "title": "Fractions on a number line",
@@ -355,7 +355,7 @@
        "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-1.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -390,7 +390,7 @@
        "read_aloud": "Say: \"Circle the improper fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -425,7 +425,7 @@
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-3.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -459,7 +459,7 @@
        "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-4.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -493,7 +493,7 @@
        "read_aloud": "Say: \"Write the fraction over each interval.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-5.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-post-5.png",
        "source_lesson": {
         "id": "G3_Fractions_on_a_number_line",
         "title": "Fractions on a number line",

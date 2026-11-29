@@ -225,7 +225,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -261,7 +261,7 @@
        "answer_line": "Total: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -297,7 +297,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -333,7 +333,7 @@
        "answer_line": "In the hundreds place I write ___ 552 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -369,7 +369,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -405,7 +405,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
@@ -441,7 +441,7 @@
        "answer_line": "396 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-7.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Efficient_division",
         "title": "Efficient division",
@@ -479,7 +479,7 @@
        "answer_line": "21 × 100 = ___ ___ − 21 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -529,7 +529,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -565,7 +565,7 @@
        "answer_line": "Total: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -602,7 +602,7 @@
        "answer_line": "31 × 12 = ___ + ___ + ___ + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -638,7 +638,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -675,7 +675,7 @@
        "answer_line": "In the tens place I write ___ 9,306 ÷ 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -712,7 +712,7 @@
        "answer_line": "27 ÷ 4 = ___ r ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
@@ -749,7 +749,7 @@
        "answer_line": "24 ÷ 2 = ___ ___ ÷ 3 = ___ 24 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-7.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Efficient_division",
         "title": "Efficient division",
@@ -787,7 +787,7 @@
        "answer_line": "11 × 100 = ___ ___ − 11 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -978,7 +978,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -1014,7 +1014,7 @@
        "answer_line": "Total: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -1050,7 +1050,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -1086,7 +1086,7 @@
        "answer_line": "In the hundreds place I write ___ 552 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -1122,7 +1122,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -1158,7 +1158,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
@@ -1204,7 +1204,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -1240,7 +1240,7 @@
        "answer_line": "Total: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -1277,7 +1277,7 @@
        "answer_line": "31 × 12 = ___ + ___ + ___ + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -1313,7 +1313,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -1350,7 +1350,7 @@
        "answer_line": "In the tens place I write ___ 9,306 ÷ 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -1387,7 +1387,7 @@
        "answer_line": "27 ÷ 4 = ___ r ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
@@ -1574,7 +1574,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -1610,7 +1610,7 @@
        "answer_line": "Total: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -1646,7 +1646,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -1682,7 +1682,7 @@
        "answer_line": "In the hundreds place I write ___ 552 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -1718,7 +1718,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -1754,7 +1754,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
@@ -1800,7 +1800,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -1836,7 +1836,7 @@
        "answer_line": "Total: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -1873,7 +1873,7 @@
        "answer_line": "31 × 12 = ___ + ___ + ___ + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -1909,7 +1909,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -1946,7 +1946,7 @@
        "answer_line": "In the tens place I write ___ 9,306 ÷ 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -1983,7 +1983,7 @@
        "answer_line": "27 ÷ 4 = ___ r ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",

@@ -174,7 +174,7 @@
        "answer_line": "The bucket is heavier lighter than the ball.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-1.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -211,7 +211,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-2.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Measure_mass",
         "title": "Measure mass",
@@ -249,7 +249,7 @@
        "answer_line": "4 − 2 = ___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-3.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -292,7 +292,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-4.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Full_and_empty",
         "title": "Full and empty",
@@ -328,7 +328,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-5.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Compare_volume",
         "title": "Compare volume",
@@ -365,7 +365,7 @@
        "answer_line": "The capacity is ___ cups.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-6.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-6.png",
        "source_lesson": {
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
@@ -403,7 +403,7 @@
        "answer_line": "3 ___ 3",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-7.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-7.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
@@ -451,7 +451,7 @@
        "answer_line": "heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-1.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -488,7 +488,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-2.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-2.png",
        "source_lesson": {
         "id": "K_Measure_mass",
         "title": "Measure mass",
@@ -526,7 +526,7 @@
        "answer_line": "6 − 3 = ___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-3.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-3.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -570,7 +570,7 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-4.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-4.png",
        "source_lesson": {
         "id": "K_Full_and_empty",
         "title": "Full and empty",
@@ -609,7 +609,7 @@
        "answer_line": "more less",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-5.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-5.png",
        "source_lesson": {
         "id": "K_Compare_volume",
         "title": "Compare volume",
@@ -646,7 +646,7 @@
        "answer_line": "The capacity is ___ cups.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-6.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-6.png",
        "source_lesson": {
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
@@ -684,7 +684,7 @@
        "answer_line": "4 ___ 4",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-7.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-7.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
@@ -810,7 +810,7 @@
        "answer_line": "The bucket is heavier lighter than the ball.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-1.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -847,7 +847,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-2.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Measure_mass",
         "title": "Measure mass",
@@ -885,7 +885,7 @@
        "answer_line": "4 − 2 = ___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-3.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -925,7 +925,7 @@
        "answer_line": "The capacity is ___ cups.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-4.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-pre-4.png",
        "source_lesson": {
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
@@ -963,7 +963,7 @@
        "answer_line": "3 ___ 3",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-5.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
@@ -1011,7 +1011,7 @@
        "answer_line": "heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-1.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -1048,7 +1048,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-2.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-post-2.png",
        "source_lesson": {
         "id": "K_Measure_mass",
         "title": "Measure mass",
@@ -1086,7 +1086,7 @@
        "answer_line": "6 − 3 = ___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-3.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-post-3.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -1126,7 +1126,7 @@
        "answer_line": "The capacity is ___ cups.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-4.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-post-4.png",
        "source_lesson": {
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
@@ -1164,7 +1164,7 @@
        "answer_line": "4 ___ 4",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-5.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-post-5.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
@@ -1292,7 +1292,7 @@
        "answer_line": "The bucket is heavier lighter than the ball.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-1.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -1329,7 +1329,7 @@
        "answer_line": "heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-2.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -1365,7 +1365,7 @@
        "answer_line": "4 − 2 = ___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-3.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -1404,7 +1404,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-4.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-pre-4.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -1442,7 +1442,7 @@
        "answer_line": "3 ___ 3",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-5.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
@@ -1484,7 +1484,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-6.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-pre-6.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
@@ -1533,7 +1533,7 @@
        "answer_line": "clip book",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-1.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-1.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -1573,7 +1573,7 @@
        "answer_line": "spoon bucket",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-2.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-2.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -1609,7 +1609,7 @@
        "answer_line": "6 − 3 = ___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-3.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -1648,7 +1648,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-4.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-4.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -1686,7 +1686,7 @@
        "answer_line": "4 ___ 4",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-5.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-5.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
@@ -1728,7 +1728,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-6.png",
+       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-6.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",

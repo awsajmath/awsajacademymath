@@ -179,7 +179,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-1.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Dual_bar_charts",
         "title": "Dual bar charts",
@@ -215,7 +215,7 @@
        "answer_line": "___ visitors",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-2.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Dual_bar_charts",
         "title": "Dual bar charts",
@@ -251,7 +251,7 @@
        "answer_line": "Total = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-3.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -291,7 +291,7 @@
        "answer_line": "Mean = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-4.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -327,7 +327,7 @@
        "answer_line": "___ km",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-5.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -364,7 +364,7 @@
        "answer_line": "___ − ___ = ___ °C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-6.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -409,7 +409,7 @@
        "answer_line": "___ students",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-1.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Dual_bar_charts",
         "title": "Dual bar charts",
@@ -445,7 +445,7 @@
        "answer_line": "___ students",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-2.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Dual_bar_charts",
         "title": "Dual bar charts",
@@ -481,7 +481,7 @@
        "answer_line": "Total = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-3.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-standard-post-3.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -527,7 +527,7 @@
        "answer_line": "a) 16 b) 4 c) 5",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-4.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-standard-post-4.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -563,7 +563,7 @@
        "answer_line": "___ km",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-5.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -599,7 +599,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-6.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -713,7 +713,7 @@
        "answer_line": "Total = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-1.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -753,7 +753,7 @@
        "answer_line": "Mean = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-2.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -789,7 +789,7 @@
        "answer_line": "___ km",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-3.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -826,7 +826,7 @@
        "answer_line": "___ − ___ = ___ °C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-4.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -871,7 +871,7 @@
        "answer_line": "Total = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-1.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-priority-post-1.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -917,7 +917,7 @@
        "answer_line": "a) 16 b) 4 c) 5",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-2.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-priority-post-2.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -953,7 +953,7 @@
        "answer_line": "___ km",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-3.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -989,7 +989,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-4.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -1103,7 +1103,7 @@
        "answer_line": "Total = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-1.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -1143,7 +1143,7 @@
        "answer_line": "Mean = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-2.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -1179,7 +1179,7 @@
        "answer_line": "___ km",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-3.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -1216,7 +1216,7 @@
        "answer_line": "___ − ___ = ___ °C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-4.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -1261,7 +1261,7 @@
        "answer_line": "Total = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-1.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-essential-post-1.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -1307,7 +1307,7 @@
        "answer_line": "a) 16 b) 4 c) 5",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-2.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-essential-post-2.png",
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -1343,7 +1343,7 @@
        "answer_line": "___ km",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-3.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -1379,7 +1379,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-4.png",
+       "image": "/lessons/tests/g5-statistics/paper/G5_MD_3-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",

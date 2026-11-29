@@ -210,7 +210,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-1.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
         "title": "Multiply fractions by integers",
@@ -251,7 +251,7 @@
        "answer_line": "4/7 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-2.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -290,7 +290,7 @@
        "answer_line": "2/3 × 3/4 = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-3.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Area_rectangle_fractional_sides",
         "title": "Find the area of a rectangle with fractional side lengths",
@@ -326,7 +326,7 @@
        "answer_line": "8/41 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-4.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
@@ -366,7 +366,7 @@
        "answer_line": "3/5 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-5.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
@@ -407,7 +407,7 @@
        "answer_line": "2/3 ÷ 2 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-6.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
@@ -446,7 +446,7 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-7.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -483,7 +483,7 @@
        "answer_line": "6 ÷ 1/5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-8.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
@@ -532,7 +532,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-1.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
         "title": "Multiply fractions by integers",
@@ -573,7 +573,7 @@
        "answer_line": "2/3 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-2.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -612,7 +612,7 @@
        "answer_line": "___ m²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-3.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Area_rectangle_fractional_sides",
         "title": "Find the area of a rectangle with fractional side lengths",
@@ -648,7 +648,7 @@
        "answer_line": "8/31 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-4.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
@@ -688,7 +688,7 @@
        "answer_line": "3/6 ÷ 5 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-5.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
@@ -729,7 +729,7 @@
        "answer_line": "5/6 ÷ 5 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-6.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
@@ -768,7 +768,7 @@
        "answer_line": "1/4 of 28 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-7.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-7.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -805,7 +805,7 @@
        "answer_line": "5 ÷ 1/4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-8.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-8.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
@@ -1011,7 +1011,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-1.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
         "title": "Multiply fractions by integers",
@@ -1052,7 +1052,7 @@
        "answer_line": "4/7 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-2.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -1091,7 +1091,7 @@
        "answer_line": "2/3 × 3/4 = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-3.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Area_rectangle_fractional_sides",
         "title": "Find the area of a rectangle with fractional side lengths",
@@ -1127,7 +1127,7 @@
        "answer_line": "8/41 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-4.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
@@ -1167,7 +1167,7 @@
        "answer_line": "3/5 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-5.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
@@ -1208,7 +1208,7 @@
        "answer_line": "2/3 ÷ 2 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-6.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
@@ -1247,7 +1247,7 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-7.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -1284,7 +1284,7 @@
        "answer_line": "6 ÷ 1/5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-8.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-8.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
@@ -1333,7 +1333,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-1.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
         "title": "Multiply fractions by integers",
@@ -1374,7 +1374,7 @@
        "answer_line": "2/3 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-2.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -1413,7 +1413,7 @@
        "answer_line": "___ m²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-3.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Area_rectangle_fractional_sides",
         "title": "Find the area of a rectangle with fractional side lengths",
@@ -1449,7 +1449,7 @@
        "answer_line": "8/31 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-4.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
@@ -1489,7 +1489,7 @@
        "answer_line": "3/6 ÷ 5 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-5.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
@@ -1530,7 +1530,7 @@
        "answer_line": "5/6 ÷ 5 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-6.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
@@ -1569,7 +1569,7 @@
        "answer_line": "1/4 of 28 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-7.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-7.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -1606,7 +1606,7 @@
        "answer_line": "5 ÷ 1/4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-8.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-8.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
@@ -1806,7 +1806,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-1.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
         "title": "Multiply fractions by integers",
@@ -1842,7 +1842,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-2.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_fractions",
         "title": "Multiply fractions by fractions",
@@ -1883,7 +1883,7 @@
        "answer_line": "4/7 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-3.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -1922,7 +1922,7 @@
        "answer_line": "2/3 × 3/4 = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-4.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Area_rectangle_fractional_sides",
         "title": "Find the area of a rectangle with fractional side lengths",
@@ -1958,7 +1958,7 @@
        "answer_line": "8/41 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-5.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
@@ -1998,7 +1998,7 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-6.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -2034,7 +2034,7 @@
        "answer_line": "The whole is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-7.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-7.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount_find_the_whole",
         "title": "Fraction of an amount - find the whole",
@@ -2071,7 +2071,7 @@
        "answer_line": "6 ÷ 1/5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-8.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-8.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
@@ -2120,7 +2120,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-1.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
         "title": "Multiply fractions by integers",
@@ -2156,7 +2156,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-2.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_fractions",
         "title": "Multiply fractions by fractions",
@@ -2197,7 +2197,7 @@
        "answer_line": "2/3 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-3.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -2236,7 +2236,7 @@
        "answer_line": "___ m²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-4.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Area_rectangle_fractional_sides",
         "title": "Find the area of a rectangle with fractional side lengths",
@@ -2272,7 +2272,7 @@
        "answer_line": "8/31 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-5.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
@@ -2312,7 +2312,7 @@
        "answer_line": "1/4 of 28 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-6.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-6.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -2349,7 +2349,7 @@
        "answer_line": "One part is ___ The whole is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-7.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-7.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount_find_the_whole",
         "title": "Fraction of an amount - find the whole",
@@ -2386,7 +2386,7 @@
        "answer_line": "5 ÷ 1/4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-8.png",
+       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-8.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",

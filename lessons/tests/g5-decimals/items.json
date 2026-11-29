@@ -258,7 +258,7 @@
        "answer_line": "0.08 = 8 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-1.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
@@ -299,7 +299,7 @@
        "answer_line": "___ tens, ___ ones, ___ tenths, ___ hundredths, ___ thousandths The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-2.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -335,7 +335,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-3.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
@@ -371,7 +371,7 @@
        "answer_line": "42.35 + 3.12 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-4.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
@@ -411,7 +411,7 @@
        "answer_line": "6.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-5.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -451,7 +451,7 @@
        "answer_line": "54 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-6.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -490,7 +490,7 @@
        "answer_line": "5.3 × 5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-7.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -530,7 +530,7 @@
        "answer_line": "0.5 × 5 = ___ kg",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-8.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-pre-8.png",
        "source_lesson": {
         "id": "G5_Multiply_and_divide_decimals_in_context",
         "title": "Multiply and divide decimals in context",
@@ -580,7 +580,7 @@
        "answer_line": "0.06 = 6 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-1.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
@@ -621,7 +621,7 @@
        "answer_line": "3.041: ___ 70.36: ___ 0.003: ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-2.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -657,7 +657,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-3.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
@@ -693,7 +693,7 @@
        "answer_line": "22.35 + 3.82 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-4.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
@@ -733,7 +733,7 @@
        "answer_line": "8.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-5.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -773,7 +773,7 @@
        "answer_line": "74 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-6.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -812,7 +812,7 @@
        "answer_line": "6.3 × 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-7.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-post-7.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -852,7 +852,7 @@
        "answer_line": "0.2 × 7 = ___ kg",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-8.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-standard-post-8.png",
        "source_lesson": {
         "id": "G5_Multiply_and_divide_decimals_in_context",
         "title": "Multiply and divide decimals in context",
@@ -1106,7 +1106,7 @@
        "answer_line": "0.08 = 8 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-1.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
@@ -1147,7 +1147,7 @@
        "answer_line": "___ tens, ___ ones, ___ tenths, ___ hundredths, ___ thousandths The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-2.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -1183,7 +1183,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-3.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
@@ -1219,7 +1219,7 @@
        "answer_line": "42.35 + 3.12 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-4.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
@@ -1259,7 +1259,7 @@
        "answer_line": "6.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-5.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1299,7 +1299,7 @@
        "answer_line": "54 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-6.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1338,7 +1338,7 @@
        "answer_line": "5.3 × 5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-7.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-pre-7.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -1378,7 +1378,7 @@
        "answer_line": "0.5 × 5 = ___ kg",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-8.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-pre-8.png",
        "source_lesson": {
         "id": "G5_Multiply_and_divide_decimals_in_context",
         "title": "Multiply and divide decimals in context",
@@ -1428,7 +1428,7 @@
        "answer_line": "0.06 = 6 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-1.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
@@ -1469,7 +1469,7 @@
        "answer_line": "3.041: ___ 70.36: ___ 0.003: ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-2.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -1505,7 +1505,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-3.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
@@ -1541,7 +1541,7 @@
        "answer_line": "22.35 + 3.82 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-4.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
@@ -1581,7 +1581,7 @@
        "answer_line": "8.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-5.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1621,7 +1621,7 @@
        "answer_line": "74 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-6.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1660,7 +1660,7 @@
        "answer_line": "6.3 × 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-7.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-post-7.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -1700,7 +1700,7 @@
        "answer_line": "0.2 × 7 = ___ kg",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-8.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-priority-post-8.png",
        "source_lesson": {
         "id": "G5_Multiply_and_divide_decimals_in_context",
         "title": "Multiply and divide decimals in context",
@@ -1912,7 +1912,7 @@
        "answer_line": "0.08 = 8 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-1.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
@@ -1953,7 +1953,7 @@
        "answer_line": "___ tens, ___ ones, ___ tenths, ___ hundredths, ___ thousandths The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-2.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -1992,7 +1992,7 @@
        "answer_line": "8 tenths 8 hundredths",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-3.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Read_write_decimals_thousandths",
         "title": "Read and write decimals to thousandths in word form and expanded form",
@@ -2031,7 +2031,7 @@
        "answer_line": "42.35 + 3.12 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-4.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
@@ -2071,7 +2071,7 @@
        "answer_line": "6.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-5.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -2111,7 +2111,7 @@
        "answer_line": "54 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-6.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-pre-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -2150,7 +2150,7 @@
        "answer_line": "5.3 × 5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-7.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-pre-7.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -2190,7 +2190,7 @@
        "answer_line": "15.2 ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-8.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-pre-8.png",
        "source_lesson": {
         "id": "G5_Divide_decimals_by_integers",
         "title": "Divide decimals by integers",
@@ -2240,7 +2240,7 @@
        "answer_line": "0.06 = 6 tenths True False 10 thousandths = 1 hundredth True False 0.4 = 0.400 True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-1.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
@@ -2281,7 +2281,7 @@
        "answer_line": "3.041: ___ 70.36: ___ 0.003: ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-2.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -2320,7 +2320,7 @@
        "answer_line": "6 tenths 6 hundredths",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-3.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Read_write_decimals_thousandths",
         "title": "Read and write decimals to thousandths in word form and expanded form",
@@ -2359,7 +2359,7 @@
        "answer_line": "22.35 + 3.82 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-4.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
         "title": "Add and subtract decimals",
@@ -2399,7 +2399,7 @@
        "answer_line": "8.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-5.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -2439,7 +2439,7 @@
        "answer_line": "74 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-6.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-post-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -2478,7 +2478,7 @@
        "answer_line": "6.3 × 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-7.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-post-7.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -2518,7 +2518,7 @@
        "answer_line": "15.2 ÷ 8 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-8.png",
+       "image": "/lessons/tests/g5-decimals/paper/G5_NBT_3-essential-post-8.png",
        "source_lesson": {
         "id": "G5_Divide_decimals_by_integers",
         "title": "Divide decimals by integers",

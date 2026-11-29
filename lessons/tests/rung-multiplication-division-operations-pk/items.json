@@ -253,7 +253,7 @@
        "read_aloud": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-1.png",
        "source_lesson": {
         "id": "PK_Explore_sharing",
         "title": "Explore sharing",
@@ -287,7 +287,7 @@
        "read_aloud": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-2.png",
        "source_lesson": {
         "id": "PK_Sharing",
         "title": "Sharing",
@@ -321,7 +321,7 @@
        "read_aloud": "Say: \"Show 3 raisins on each biscuit. Count the biscuits.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-3.png",
        "source_lesson": {
         "id": "PK_Grouping",
         "title": "Grouping",
@@ -355,7 +355,7 @@
        "read_aloud": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-4.png",
        "source_lesson": {
         "id": "PK_Even_and_odd_sharing",
         "title": "Even and odd sharing",
@@ -391,7 +391,7 @@
        "read_aloud": "Say: \"Count the marbles. Color 1 box for each marble.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-5.png",
        "source_lesson": {
         "id": "PK_Deepen_understanding",
         "title": "Deepen understanding",
@@ -427,7 +427,7 @@
        "read_aloud": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-6.png",
        "source_lesson": {
         "id": "PK_Patterns_and_relationships",
         "title": "Patterns and relationships",
@@ -470,7 +470,7 @@
        "read_aloud": "Say: \"Circle the plates that are fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-1.png",
        "source_lesson": {
         "id": "PK_Explore_sharing",
         "title": "Explore sharing",
@@ -504,7 +504,7 @@
        "read_aloud": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-2.png",
        "source_lesson": {
         "id": "PK_Sharing",
         "title": "Sharing",
@@ -538,7 +538,7 @@
        "read_aloud": "Say: \"Draw 2 raisins on each biscuit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-3.png",
        "source_lesson": {
         "id": "PK_Grouping",
         "title": "Grouping",
@@ -572,7 +572,7 @@
        "read_aloud": "Say: \"Count each plate. Circle even or odd.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-4.png",
        "source_lesson": {
         "id": "PK_Even_and_odd_sharing",
         "title": "Even and odd sharing",
@@ -607,7 +607,7 @@
        "read_aloud": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-5.png",
        "source_lesson": {
         "id": "PK_Deepen_understanding",
         "title": "Deepen understanding",
@@ -642,7 +642,7 @@
        "read_aloud": "Say: \"Count the small rods. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-6.png",
        "source_lesson": {
         "id": "PK_Patterns_and_relationships",
         "title": "Patterns and relationships",

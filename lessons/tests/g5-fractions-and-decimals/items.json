@@ -99,7 +99,7 @@
        "answer_line": "0.8 = ___ / 0.08 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-standard-pre-1.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -139,7 +139,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-standard-pre-2.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -178,7 +178,7 @@
        "answer_line": "3 ÷ 9 = ___ / 6 ÷ 10 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-standard-pre-3.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -217,7 +217,7 @@
        "answer_line": "1/4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-standard-pre-4.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -262,7 +262,7 @@
        "answer_line": "0.6 = ___ / 0.06 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-standard-post-1.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -302,7 +302,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-standard-post-2.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -341,7 +341,7 @@
        "answer_line": "4 ÷ 9 = ___ / 5 ÷ 10 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-standard-post-3.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -380,7 +380,7 @@
        "answer_line": "3/8 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-standard-post-4.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -471,7 +471,7 @@
        "answer_line": "0.8 = ___ / 0.08 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-priority-pre-1.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -511,7 +511,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-priority-pre-2.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -550,7 +550,7 @@
        "answer_line": "3 ÷ 9 = ___ / 6 ÷ 10 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-priority-pre-3.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -589,7 +589,7 @@
        "answer_line": "1/4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-priority-pre-4.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -634,7 +634,7 @@
        "answer_line": "0.6 = ___ / 0.06 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-priority-post-1.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -674,7 +674,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-priority-post-2.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -713,7 +713,7 @@
        "answer_line": "4 ÷ 9 = ___ / 5 ÷ 10 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-priority-post-3.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -752,7 +752,7 @@
        "answer_line": "3/8 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-priority-post-4.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -843,7 +843,7 @@
        "answer_line": "0.8 = ___ / 0.08 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-essential-pre-1.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -883,7 +883,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-essential-pre-2.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -922,7 +922,7 @@
        "answer_line": "3 ÷ 9 = ___ / 6 ÷ 10 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-essential-pre-3.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -961,7 +961,7 @@
        "answer_line": "1/4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-essential-pre-4.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -1006,7 +1006,7 @@
        "answer_line": "0.6 = ___ / 0.06 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-essential-post-1.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -1046,7 +1046,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-essential-post-2.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Decimal_and_fraction_equivalents",
         "title": "Decimal and fraction equivalents",
@@ -1085,7 +1085,7 @@
        "answer_line": "4 ÷ 9 = ___ / 5 ÷ 10 = ___ /",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-essential-post-3.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
@@ -1124,7 +1124,7 @@
        "answer_line": "3/8 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-and-decimals/img/G5_NF_3-essential-post-4.png",
+       "image": "/lessons/tests/g5-fractions-and-decimals/paper/G5_NF_3-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",

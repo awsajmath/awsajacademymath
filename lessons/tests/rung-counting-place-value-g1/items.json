@@ -205,7 +205,7 @@
        "read_aloud": "Say: \"Count. Complete.\" Point to the picture. Read the answer line: \"27 = 10 + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-pre-1.png",
        "source_lesson": {
         "id": "G1_Flexibly_partition_numbers_to_100",
         "title": "Flexibly partition numbers to 100",
@@ -239,7 +239,7 @@
        "read_aloud": "Say: \"Write the number.\" Read the answer line: \"90 + 9 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-pre-2.png",
        "source_lesson": {
         "id": "G1_Write_numbers_to_100_in_expanded_form",
         "title": "Write numbers to 100 in expanded form",
@@ -277,7 +277,7 @@
        "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is pointing to blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": true,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-pre-3.png",
        "source_lesson": {
         "id": "G1_10s_on_the_number_line_to_100",
         "title": "10s on the number line to 100",
@@ -314,7 +314,7 @@
        "read_aloud": "Say: \"Draw an arrow to estimate 65.\" Point to the picture. Read the answer line: \"65 is between blank and blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-pre-4.png",
        "source_lesson": {
         "id": "G1_Estimate_numbers_on_a_number_line",
         "title": "Estimate numbers on a number line",
@@ -348,7 +348,7 @@
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"5 tens 3 ones blank 4 tens 7 ones\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-pre-5.png",
        "source_lesson": {
         "id": "G1_Compare_objects",
         "title": "Compare objects",
@@ -385,7 +385,7 @@
        "read_aloud": "Say: \"Count on from 96.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-pre-6.png",
        "source_lesson": {
         "id": "G1_Count_on_to_120",
         "title": "Count on to 120",
@@ -420,7 +420,7 @@
        "read_aloud": "Say: \"Write from greatest to smallest: 83, 27, 80\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-pre-7.png",
        "source_lesson": {
         "id": "G1_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -458,7 +458,7 @@
        "read_aloud": "Say: \"Count the counters in 2s.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-pre-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-pre-8.png",
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
@@ -501,7 +501,7 @@
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Read the answer line: \"38 = 20 + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-post-1.png",
        "source_lesson": {
         "id": "G1_Flexibly_partition_numbers_to_100",
         "title": "Flexibly partition numbers to 100",
@@ -535,7 +535,7 @@
        "read_aloud": "Say: \"Write the number.\" Read the answer line: \"70 + 5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-post-2.png",
        "source_lesson": {
         "id": "G1_Write_numbers_to_100_in_expanded_form",
         "title": "Write numbers to 100 in expanded form",
@@ -573,7 +573,7 @@
        "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is pointing to blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": true,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-post-3.png",
        "source_lesson": {
         "id": "G1_10s_on_the_number_line_to_100",
         "title": "10s on the number line to 100",
@@ -609,7 +609,7 @@
        "read_aloud": "Say: \"Estimate the number the arrow points to.\" Point to the picture. Read the answer line: \"It is about blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": true,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-post-4.png",
        "source_lesson": {
         "id": "G1_Estimate_numbers_on_a_number_line",
         "title": "Estimate numbers on a number line",
@@ -643,7 +643,7 @@
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"5 tens 3 ones blank 4 tens 7 ones\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-post-5.png",
        "source_lesson": {
         "id": "G1_Compare_objects",
         "title": "Compare objects",
@@ -680,7 +680,7 @@
        "read_aloud": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g1/img/RUNG_counting-place-value_G1-rung-post-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-post-6.png",
        "source_lesson": {
         "id": "G1_Count_on_to_120",
         "title": "Count on to 120",
@@ -715,7 +715,7 @@
        "read_aloud": "Say: \"Write from greatest to smallest: 93, 57, 90\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-post-7.png",
        "source_lesson": {
         "id": "G1_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -754,7 +754,7 @@
        "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"60, 65, 70, blank , blank , 85\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g1/paper/RUNG_counting-place-value_G1-rung-post-8.png",
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",

@@ -259,7 +259,7 @@
        "read_aloud": "Say: \"Find 3,256 − 100. Circle the place that changes.\" Read the answer line: \"3,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-1.png",
        "source_lesson": {
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
@@ -297,7 +297,7 @@
        "read_aloud": "Say: \"The numbers go up by 1,000. Find the mistake. Write the correct number.\" Read the answer line: \"7,855 · 8,855 · 9,855 · 11,855 It should be blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-2.png",
        "source_lesson": {
         "id": "G4_10_100_1000_10000_100000_more_or_less",
         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
@@ -338,7 +338,7 @@
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-3.png",
        "source_lesson": {
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
@@ -375,7 +375,7 @@
        "read_aloud": "Say: \"Order from smallest to greatest: 80,500 · 5,540 · 85,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-4.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_1000000",
         "title": "Compare and order numbers to 1,000,000",
@@ -414,7 +414,7 @@
        "read_aloud": "Say: \"Round 1,752 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-5.png",
        "source_lesson": {
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -454,7 +454,7 @@
        "read_aloud": "Say: \"Round 36,472.\" Read the answer line: \"nearest 100: blank nearest 1,000: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-6.png",
        "source_lesson": {
         "id": "G4_Round_within_100000",
         "title": "Round within 100,000",
@@ -493,7 +493,7 @@
        "read_aloud": "Say: \"Round 665,210 to the nearest 1,000.\" Read the answer line: \"665,210 rounds to blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-7.png",
        "source_lesson": {
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
@@ -532,7 +532,7 @@
        "read_aloud": "Say: \"Find 3 × 20.\" Point to the picture. Read the answer line: \"3 × 2 tens = blank tens 3 × 20 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-8.png",
        "source_lesson": {
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
@@ -576,7 +576,7 @@
        "read_aloud": "Say: \"Find 4,256 − 100. Circle the place that changes.\" Read the answer line: \"4,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-1.png",
        "source_lesson": {
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
@@ -614,7 +614,7 @@
        "read_aloud": "Say: \"The numbers go up by 1,000. Find the mistake. Write the correct number.\" Read the answer line: \"7,675 · 8,675 · 9,675 · 11,675 It should be blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-2.png",
        "source_lesson": {
         "id": "G4_10_100_1000_10000_100000_more_or_less",
         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
@@ -655,7 +655,7 @@
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-3.png",
        "source_lesson": {
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
@@ -692,7 +692,7 @@
        "read_aloud": "Say: \"Order from smallest to greatest: 60,500 · 5,540 · 65,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-4.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_1000000",
         "title": "Compare and order numbers to 1,000,000",
@@ -731,7 +731,7 @@
        "read_aloud": "Say: \"Round 4,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-5.png",
        "source_lesson": {
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -771,7 +771,7 @@
        "read_aloud": "Say: \"Round 37,472.\" Read the answer line: \"nearest 100: blank nearest 1,000: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-6.png",
        "source_lesson": {
         "id": "G4_Round_within_100000",
         "title": "Round within 100,000",
@@ -810,7 +810,7 @@
        "read_aloud": "Say: \"Round 865,210 to the nearest 1,000.\" Read the answer line: \"865,210 rounds to blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-7.png",
        "source_lesson": {
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
@@ -850,7 +850,7 @@
        "read_aloud": "Say: \"Find 70 × 60.\" Read the answer line: \"7 × 6 = blank 7 tens × 6 tens = blank hundreds 70 × 60 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-8.png",
        "source_lesson": {
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",

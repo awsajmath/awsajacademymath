@@ -199,7 +199,7 @@
        "read_aloud": "Say: \"Find 3,435 + 2,326. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-pre-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -238,7 +238,7 @@
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-pre-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -273,7 +273,7 @@
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-pre-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -309,7 +309,7 @@
        "read_aloud": "Say: \"Annie says 6,921 + 1,145 = 38,066. Estimate. Circle Yes or No.\" Read the answer line: \"7,000 + 1,000 = blank Yes No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-pre-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -348,7 +348,7 @@
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-pre-5.png",
        "source_lesson": {
         "id": "G4_Inverse_operations_add_sub",
         "title": "Inverse operations (addition and subtraction)",
@@ -388,7 +388,7 @@
        "read_aloud": "Say: \"Ali has 250 stickers. Ben has 75 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-6.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-pre-6.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -423,7 +423,7 @@
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"7,560 − 717 blank 7,560 − 2,380\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-pre-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -461,7 +461,7 @@
        "read_aloud": "Say: \"95 − 29 = 96 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-pre-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-pre-8.png",
        "source_lesson": {
         "id": "G4_Find_missing_numbers",
         "title": "Find missing numbers",
@@ -510,7 +510,7 @@
        "read_aloud": "Say: \"Find 3,525 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-post-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -549,7 +549,7 @@
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-post-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -584,7 +584,7 @@
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-post-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -620,7 +620,7 @@
        "read_aloud": "Say: \"Annie says 6,811 + 1,275 = 18,086. Estimate. Circle Yes or No.\" Read the answer line: \"7,000 + 1,000 = blank Yes No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-post-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -660,7 +660,7 @@
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-post-5.png",
        "source_lesson": {
         "id": "G4_Inverse_operations_add_sub",
         "title": "Inverse operations (addition and subtraction)",
@@ -699,7 +699,7 @@
        "read_aloud": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-6.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-post-6.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -734,7 +734,7 @@
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"4,660 − 927 blank 4,660 − 1,370\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-post-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -772,7 +772,7 @@
        "read_aloud": "Say: \"65 − 49 = 66 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g4/img/RUNG_addition-subtraction_G4-rung-post-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g4/paper/RUNG_addition-subtraction_G4-rung-post-8.png",
        "source_lesson": {
         "id": "G4_Find_missing_numbers",
         "title": "Find missing numbers",

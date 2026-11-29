@@ -203,7 +203,7 @@
        "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-1.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -245,7 +245,7 @@
        "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-2.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -282,7 +282,7 @@
        "answer_line": "___ quarters",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-3.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -319,7 +319,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-4.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -356,7 +356,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-5.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -393,7 +393,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-6.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -429,7 +429,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-7.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -465,7 +465,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-8.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -510,7 +510,7 @@
        "answer_line": "5/8 + ___ / = 1",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-1.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -546,7 +546,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-2.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -583,7 +583,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-3.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -620,7 +620,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-4.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -657,7 +657,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-5.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -694,7 +694,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-6.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -730,7 +730,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-7.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -766,7 +766,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-8.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-8.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -961,7 +961,7 @@
        "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-1.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -1003,7 +1003,7 @@
        "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-2.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -1040,7 +1040,7 @@
        "answer_line": "___ quarters",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-3.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1077,7 +1077,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-4.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1114,7 +1114,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-5.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1151,7 +1151,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-6.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1187,7 +1187,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-7.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -1223,7 +1223,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-8.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -1268,7 +1268,7 @@
        "answer_line": "5/8 + ___ / = 1",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-1.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -1304,7 +1304,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-2.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -1341,7 +1341,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-3.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1378,7 +1378,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-4.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1415,7 +1415,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-5.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1452,7 +1452,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-6.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1488,7 +1488,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-7.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -1524,7 +1524,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-8.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-8.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -1719,7 +1719,7 @@
        "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-1.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -1761,7 +1761,7 @@
        "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-2.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -1798,7 +1798,7 @@
        "answer_line": "___ quarters",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-3.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1835,7 +1835,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-4.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1872,7 +1872,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-5.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1909,7 +1909,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-6.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1945,7 +1945,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-7.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -1981,7 +1981,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-8.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -2026,7 +2026,7 @@
        "answer_line": "5/8 + ___ / = 1",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-1.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -2062,7 +2062,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-2.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -2099,7 +2099,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-3.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -2136,7 +2136,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-4.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -2173,7 +2173,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-5.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -2210,7 +2210,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-6.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -2246,7 +2246,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-7.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -2282,7 +2282,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-8.png",
+       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-8.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",

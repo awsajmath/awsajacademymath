@@ -266,7 +266,7 @@
        "answer_line": "24 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -306,7 +306,7 @@
        "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -343,7 +343,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-3.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Use_arrays",
         "title": "Use arrays",
@@ -384,7 +384,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -421,7 +421,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Multiples_of_5_and_10",
         "title": "Multiples of 5 and 10",
@@ -458,7 +458,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -495,7 +495,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-7.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -532,7 +532,7 @@
        "answer_line": "___ pairs. ___ left over. 15 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-8.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -577,7 +577,7 @@
        "answer_line": "44 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -616,7 +616,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -653,7 +653,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-3.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Use_arrays",
         "title": "Use arrays",
@@ -694,7 +694,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -731,7 +731,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Multiples_of_5_and_10",
         "title": "Multiples of 5 and 10",
@@ -768,7 +768,7 @@
        "answer_line": "14 × 3 = 36 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-6.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -804,7 +804,7 @@
        "answer_line": "6 × 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-7.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-7.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -841,7 +841,7 @@
        "answer_line": "___ pairs. ___ left over. 7 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-8.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -1099,7 +1099,7 @@
        "answer_line": "24 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -1139,7 +1139,7 @@
        "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -1176,7 +1176,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-3.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Use_arrays",
         "title": "Use arrays",
@@ -1217,7 +1217,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -1254,7 +1254,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Multiples_of_5_and_10",
         "title": "Multiples of 5 and 10",
@@ -1291,7 +1291,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -1328,7 +1328,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-7.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -1365,7 +1365,7 @@
        "answer_line": "___ pairs. ___ left over. 15 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-8.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -1410,7 +1410,7 @@
        "answer_line": "44 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -1449,7 +1449,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -1486,7 +1486,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-3.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Use_arrays",
         "title": "Use arrays",
@@ -1527,7 +1527,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -1564,7 +1564,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Multiples_of_5_and_10",
         "title": "Multiples of 5 and 10",
@@ -1601,7 +1601,7 @@
        "answer_line": "14 × 3 = 36 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-6.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -1637,7 +1637,7 @@
        "answer_line": "6 × 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-7.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-7.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -1674,7 +1674,7 @@
        "answer_line": "___ pairs. ___ left over. 7 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-8.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -1932,7 +1932,7 @@
        "answer_line": "24 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -1972,7 +1972,7 @@
        "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -2009,7 +2009,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-3.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Use_arrays",
         "title": "Use arrays",
@@ -2050,7 +2050,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -2087,7 +2087,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Multiples_of_5_and_10",
         "title": "Multiples of 5 and 10",
@@ -2124,7 +2124,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -2161,7 +2161,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-7.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -2198,7 +2198,7 @@
        "answer_line": "___ pairs. ___ left over. 15 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-8.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -2243,7 +2243,7 @@
        "answer_line": "44 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -2282,7 +2282,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -2319,7 +2319,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-3.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Use_arrays",
         "title": "Use arrays",
@@ -2360,7 +2360,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -2397,7 +2397,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Multiples_of_5_and_10",
         "title": "Multiples of 5 and 10",
@@ -2434,7 +2434,7 @@
        "answer_line": "14 × 3 = 36 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-6.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -2470,7 +2470,7 @@
        "answer_line": "6 × 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-7.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-7.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -2507,7 +2507,7 @@
        "answer_line": "___ pairs. ___ left over. 7 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-8.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",

@@ -251,7 +251,7 @@
        "answer_line": "4,500 ÷ 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -291,7 +291,7 @@
        "answer_line": "___ × ___ = 15, so ___ and ___ are factors of 15.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Factors",
         "title": "Factors",
@@ -327,7 +327,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
@@ -363,7 +363,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -409,7 +409,7 @@
        "answer_line": "Alternate All odd All even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -446,7 +446,7 @@
        "answer_line": "40 is ___ times as many as 8. 40 is ___ times as many as 5.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -487,7 +487,7 @@
        "answer_line": "21 ÷ 3 = ___ 21 is ___ times as many as 3.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-7.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -527,7 +527,7 @@
        "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -572,7 +572,7 @@
        "answer_line": "3,700 ÷ 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -611,7 +611,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Factors",
         "title": "Factors",
@@ -647,7 +647,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
@@ -683,7 +683,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -725,7 +725,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -762,7 +762,7 @@
        "answer_line": "30 is ___ times as many as 6. 30 is ___ times as many as 5.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -803,7 +803,7 @@
        "answer_line": "30 ÷ 5 = ___ 30 is ___ times as many as 5.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-7.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -843,7 +843,7 @@
        "answer_line": "17 ÷ 3 = ___ Round up Drop it The answer Share it Answer: ___ tents",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -1086,7 +1086,7 @@
        "answer_line": "4,500 ÷ 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1126,7 +1126,7 @@
        "answer_line": "___ × ___ = 15, so ___ and ___ are factors of 15.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Factors",
         "title": "Factors",
@@ -1162,7 +1162,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
@@ -1198,7 +1198,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -1244,7 +1244,7 @@
        "answer_line": "Alternate All odd All even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -1281,7 +1281,7 @@
        "answer_line": "40 is ___ times as many as 8. 40 is ___ times as many as 5.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -1322,7 +1322,7 @@
        "answer_line": "21 ÷ 3 = ___ 21 is ___ times as many as 3.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-7.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -1362,7 +1362,7 @@
        "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -1407,7 +1407,7 @@
        "answer_line": "3,700 ÷ 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1446,7 +1446,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Factors",
         "title": "Factors",
@@ -1482,7 +1482,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Multiples_of_10_100_and_1000",
         "title": "Multiples of 10, 100 and 1,000",
@@ -1518,7 +1518,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -1560,7 +1560,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -1597,7 +1597,7 @@
        "answer_line": "30 is ___ times as many as 6. 30 is ___ times as many as 5.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -1638,7 +1638,7 @@
        "answer_line": "30 ÷ 5 = ___ 30 is ___ times as many as 5.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-7.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -1678,7 +1678,7 @@
        "answer_line": "17 ÷ 3 = ___ Round up Drop it The answer Share it Answer: ___ tents",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-post-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -1895,7 +1895,7 @@
        "answer_line": "25 × 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1934,7 +1934,7 @@
        "answer_line": "4,500 ÷ 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1974,7 +1974,7 @@
        "answer_line": "Factors: ___ ___ ___ ___ Yes No",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
@@ -2010,7 +2010,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -2056,7 +2056,7 @@
        "answer_line": "Alternate All odd All even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -2093,7 +2093,7 @@
        "answer_line": "40 is ___ times as many as 8. 40 is ___ times as many as 5.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -2134,7 +2134,7 @@
        "answer_line": "21 ÷ 3 = ___ 21 is ___ times as many as 3.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-7.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -2174,7 +2174,7 @@
        "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -2220,7 +2220,7 @@
        "answer_line": "35 × 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -2259,7 +2259,7 @@
        "answer_line": "3,700 ÷ 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -2298,7 +2298,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
@@ -2334,7 +2334,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -2376,7 +2376,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -2413,7 +2413,7 @@
        "answer_line": "30 is ___ times as many as 6. 30 is ___ times as many as 5.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -2454,7 +2454,7 @@
        "answer_line": "30 ÷ 5 = ___ 30 is ___ times as many as 5.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-7.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-post-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -2494,7 +2494,7 @@
        "answer_line": "17 ÷ 3 = ___ Round up Drop it The answer Share it Answer: ___ tents",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-post-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",

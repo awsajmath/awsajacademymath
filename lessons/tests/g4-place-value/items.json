@@ -262,7 +262,7 @@
        "answer_line": "1,266 − 100 = ___ thousands hundreds tens ones",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-1.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
@@ -303,7 +303,7 @@
        "answer_line": "1,000 less than 40,417 is ___ . ___ is 10 less than 40,417.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-2.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_10_100_1000_10000_100000_more_or_less",
         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
@@ -344,7 +344,7 @@
        "answer_line": "The arrow points to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-3.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
@@ -383,7 +383,7 @@
        "answer_line": "2,000 + 10,000 ___ 11,000",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-4.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_100000",
         "title": "Compare and order numbers to 100,000",
@@ -424,7 +424,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_1000000",
         "title": "Compare and order numbers to 1,000,000",
@@ -464,7 +464,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-6.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -505,7 +505,7 @@
        "answer_line": "565,210 rounds to ___ .",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-7.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
@@ -546,7 +546,7 @@
        "answer_line": "3 × 2 tens = ___ tens 3 × 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-pre-8.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
@@ -592,7 +592,7 @@
        "answer_line": "2,256 − 100 = ___ thousands hundreds tens ones",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-1.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
@@ -633,7 +633,7 @@
        "answer_line": "1,000 less than 30,417 is ___ . ___ is 10 less than 30,417.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-2.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-post-2.png",
        "source_lesson": {
         "id": "G4_10_100_1000_10000_100000_more_or_less",
         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
@@ -674,7 +674,7 @@
        "answer_line": "The arrow points to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-3.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
@@ -713,7 +713,7 @@
        "answer_line": "3,000 + 10,000 ___ 11,000",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-4.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_100000",
         "title": "Compare and order numbers to 100,000",
@@ -754,7 +754,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_1000000",
         "title": "Compare and order numbers to 1,000,000",
@@ -794,7 +794,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-6.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -835,7 +835,7 @@
        "answer_line": "785,210 rounds to ___ .",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-7.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
@@ -877,7 +877,7 @@
        "answer_line": "7 × 6 = ___ 7 tens × 6 tens = ___ hundreds 70 × 60 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-standard-post-8.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
@@ -1131,7 +1131,7 @@
        "answer_line": "1,266 − 100 = ___ thousands hundreds tens ones",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-1.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
@@ -1172,7 +1172,7 @@
        "answer_line": "1,000 less than 40,417 is ___ . ___ is 10 less than 40,417.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-2.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_10_100_1000_10000_100000_more_or_less",
         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
@@ -1213,7 +1213,7 @@
        "answer_line": "The arrow points to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-3.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
@@ -1252,7 +1252,7 @@
        "answer_line": "2,000 + 10,000 ___ 11,000",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-4.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_100000",
         "title": "Compare and order numbers to 100,000",
@@ -1293,7 +1293,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_1000000",
         "title": "Compare and order numbers to 1,000,000",
@@ -1333,7 +1333,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-6.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -1374,7 +1374,7 @@
        "answer_line": "565,210 rounds to ___ .",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-7.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
@@ -1415,7 +1415,7 @@
        "answer_line": "3 × 2 tens = ___ tens 3 × 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-pre-8.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
@@ -1461,7 +1461,7 @@
        "answer_line": "2,256 − 100 = ___ thousands hundreds tens ones",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-1.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
@@ -1502,7 +1502,7 @@
        "answer_line": "1,000 less than 30,417 is ___ . ___ is 10 less than 30,417.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-2.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-post-2.png",
        "source_lesson": {
         "id": "G4_10_100_1000_10000_100000_more_or_less",
         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
@@ -1543,7 +1543,7 @@
        "answer_line": "The arrow points to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-3.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
@@ -1582,7 +1582,7 @@
        "answer_line": "3,000 + 10,000 ___ 11,000",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-4.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_100000",
         "title": "Compare and order numbers to 100,000",
@@ -1623,7 +1623,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_1000000",
         "title": "Compare and order numbers to 1,000,000",
@@ -1663,7 +1663,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-6.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -1704,7 +1704,7 @@
        "answer_line": "785,210 rounds to ___ .",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-7.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
@@ -1746,7 +1746,7 @@
        "answer_line": "7 × 6 = ___ 7 tens × 6 tens = ___ hundreds 70 × 60 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-priority-post-8.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-priority-post-8.png",
        "source_lesson": {
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
@@ -1955,7 +1955,7 @@
        "answer_line": "1,266 − 100 = ___ thousands hundreds tens ones",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-1.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
@@ -1995,7 +1995,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-2.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Powers_of_10",
         "title": "Powers of 10",
@@ -2035,7 +2035,7 @@
        "answer_line": "80,000 + 700 + 7 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-3.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Partition_numbers_to_1000000",
         "title": "Partition numbers to 1,000,000",
@@ -2077,7 +2077,7 @@
        "answer_line": "The arrow points to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-4.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
@@ -2116,7 +2116,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_1000000",
         "title": "Compare and order numbers to 1,000,000",
@@ -2156,7 +2156,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-6.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -2197,7 +2197,7 @@
        "answer_line": "565,210 rounds to ___ .",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-7.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
@@ -2238,7 +2238,7 @@
        "answer_line": "3 × 2 tens = ___ tens 3 × 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-pre-8.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
@@ -2284,7 +2284,7 @@
        "answer_line": "2,256 − 100 = ___ thousands hundreds tens ones",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-1.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
@@ -2324,7 +2324,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-2.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Powers_of_10",
         "title": "Powers of 10",
@@ -2364,7 +2364,7 @@
        "answer_line": "60,000 + 600 + 7 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-3.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Partition_numbers_to_1000000",
         "title": "Partition numbers to 1,000,000",
@@ -2406,7 +2406,7 @@
        "answer_line": "The arrow points to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-4.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
@@ -2445,7 +2445,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_1000000",
         "title": "Compare and order numbers to 1,000,000",
@@ -2485,7 +2485,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-6.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -2526,7 +2526,7 @@
        "answer_line": "785,210 rounds to ___ .",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-7.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-post-7.png",
        "source_lesson": {
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
@@ -2568,7 +2568,7 @@
        "answer_line": "7 × 6 = ___ 7 tens × 6 tens = ___ hundreds 70 × 60 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-essential-post-8.png",
+       "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-essential-post-8.png",
        "source_lesson": {
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",

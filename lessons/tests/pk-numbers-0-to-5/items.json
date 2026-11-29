@@ -216,7 +216,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-1.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-pre-1.png",
        "source_lesson": {
         "id": "PK_1_more",
         "title": "1 more",
@@ -253,7 +253,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-2.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-pre-2.png",
        "source_lesson": {
         "id": "PK_Introduce_zero",
         "title": "Introduce zero",
@@ -290,7 +290,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-3.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-pre-3.png",
        "source_lesson": {
         "id": "PK_Find_0_to_5",
         "title": "Find 0 to 5",
@@ -327,7 +327,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-4.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-pre-4.png",
        "source_lesson": {
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
@@ -363,7 +363,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-5.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-pre-5.png",
        "source_lesson": {
         "id": "PK_Composition",
         "title": "Composition",
@@ -403,7 +403,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-pre-6.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
         "title": "Conceptual subitising to 5",
@@ -448,7 +448,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-post-1.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-post-1.png",
        "source_lesson": {
         "id": "PK_1_more",
         "title": "1 more",
@@ -485,7 +485,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-post-2.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-post-2.png",
        "source_lesson": {
         "id": "PK_Introduce_zero",
         "title": "Introduce zero",
@@ -522,7 +522,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-post-3.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-post-3.png",
        "source_lesson": {
         "id": "PK_Find_0_to_5",
         "title": "Find 0 to 5",
@@ -559,7 +559,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-post-4.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-post-4.png",
        "source_lesson": {
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
@@ -595,7 +595,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-post-5.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-post-5.png",
        "source_lesson": {
         "id": "PK_Composition",
         "title": "Composition",
@@ -635,7 +635,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-standard-post-6.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-post-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
         "title": "Conceptual subitising to 5",
@@ -843,7 +843,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-1.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-pre-1.png",
        "source_lesson": {
         "id": "PK_1_more",
         "title": "1 more",
@@ -880,7 +880,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-2.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-pre-2.png",
        "source_lesson": {
         "id": "PK_Introduce_zero",
         "title": "Introduce zero",
@@ -917,7 +917,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-3.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-pre-3.png",
        "source_lesson": {
         "id": "PK_Find_0_to_5",
         "title": "Find 0 to 5",
@@ -954,7 +954,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-4.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-pre-4.png",
        "source_lesson": {
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
@@ -990,7 +990,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-5.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-pre-5.png",
        "source_lesson": {
         "id": "PK_Composition",
         "title": "Composition",
@@ -1030,7 +1030,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-pre-6.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-pre-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
         "title": "Conceptual subitising to 5",
@@ -1075,7 +1075,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-post-1.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-post-1.png",
        "source_lesson": {
         "id": "PK_1_more",
         "title": "1 more",
@@ -1112,7 +1112,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-post-2.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-post-2.png",
        "source_lesson": {
         "id": "PK_Introduce_zero",
         "title": "Introduce zero",
@@ -1149,7 +1149,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-post-3.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-post-3.png",
        "source_lesson": {
         "id": "PK_Find_0_to_5",
         "title": "Find 0 to 5",
@@ -1186,7 +1186,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-post-4.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-post-4.png",
        "source_lesson": {
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
@@ -1222,7 +1222,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-post-5.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-post-5.png",
        "source_lesson": {
         "id": "PK_Composition",
         "title": "Composition",
@@ -1262,7 +1262,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-priority-post-6.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-post-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
         "title": "Conceptual subitising to 5",
@@ -1470,7 +1470,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-1.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-pre-1.png",
        "source_lesson": {
         "id": "PK_1_more",
         "title": "1 more",
@@ -1507,7 +1507,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-2.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-pre-2.png",
        "source_lesson": {
         "id": "PK_Introduce_zero",
         "title": "Introduce zero",
@@ -1544,7 +1544,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-3.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-pre-3.png",
        "source_lesson": {
         "id": "PK_Find_0_to_5",
         "title": "Find 0 to 5",
@@ -1581,7 +1581,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-4.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-pre-4.png",
        "source_lesson": {
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
@@ -1617,7 +1617,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-5.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-pre-5.png",
        "source_lesson": {
         "id": "PK_Composition",
         "title": "Composition",
@@ -1657,7 +1657,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-pre-6.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-pre-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
         "title": "Conceptual subitising to 5",
@@ -1702,7 +1702,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-post-1.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-post-1.png",
        "source_lesson": {
         "id": "PK_1_more",
         "title": "1 more",
@@ -1739,7 +1739,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-post-2.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-post-2.png",
        "source_lesson": {
         "id": "PK_Introduce_zero",
         "title": "Introduce zero",
@@ -1776,7 +1776,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-post-3.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-post-3.png",
        "source_lesson": {
         "id": "PK_Find_0_to_5",
         "title": "Find 0 to 5",
@@ -1813,7 +1813,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-post-4.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-post-4.png",
        "source_lesson": {
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
@@ -1849,7 +1849,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-post-5.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-post-5.png",
        "source_lesson": {
         "id": "PK_Composition",
         "title": "Composition",
@@ -1889,7 +1889,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-0-to-5/img/PK_CC_4-essential-post-6.png",
+       "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-post-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
         "title": "Conceptual subitising to 5",

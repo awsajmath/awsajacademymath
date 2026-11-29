@@ -280,7 +280,7 @@
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-1.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-pre-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -315,7 +315,7 @@
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -349,7 +349,7 @@
        "read_aloud": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-3.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-pre-3.png",
        "source_lesson": {
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
@@ -384,7 +384,7 @@
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-4.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -418,7 +418,7 @@
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-5.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-pre-5.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -452,7 +452,7 @@
        "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-6.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-pre-6.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -487,7 +487,7 @@
        "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-7.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-pre-7.png",
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
@@ -523,7 +523,7 @@
        "read_aloud": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-pre-8.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-pre-8.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",
@@ -568,7 +568,7 @@
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-post-1.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-post-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -602,7 +602,7 @@
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -636,7 +636,7 @@
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-post-3.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-post-3.png",
        "source_lesson": {
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
@@ -671,7 +671,7 @@
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -705,7 +705,7 @@
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-post-5.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-post-5.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -739,7 +739,7 @@
        "read_aloud": "Say: \"A bus goes 25 km to the museum. Then it goes 25 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-post-6.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-post-6.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -774,7 +774,7 @@
        "read_aloud": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-post-7.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-post-7.png",
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
@@ -810,7 +810,7 @@
        "read_aloud": "Say: \"Read the jug. The jug holds 1,000 mL when full.\" Point to the picture. Read the answer line: \"Volume: blank mL Capacity: blank mL\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g4/img/RUNG_measurement_G4-rung-post-8.png",
+       "image": "/lessons/tests/rung-measurement-g4/paper/RUNG_measurement_G4-rung-post-8.png",
        "source_lesson": {
         "id": "G4_Estimate_capacity",
         "title": "Estimate capacity",

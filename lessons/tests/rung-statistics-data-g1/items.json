@@ -164,7 +164,7 @@
        "read_aloud": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -198,7 +198,7 @@
        "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-2.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-2.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -232,7 +232,7 @@
        "read_aloud": "Say: \"Find how many more like yellow than red.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-3.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -266,7 +266,7 @@
        "read_aloud": "Say: \"Find how many children chose mint.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-4.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -300,7 +300,7 @@
        "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-5.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-5.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -337,7 +337,7 @@
        "read_aloud": "Say: \"8 children chose football. Sam drew this. Is Sam right? Explain why.\" Point to the picture. Read the answer line: \"Yes No Sam needs blank circles.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-6.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-6.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -374,7 +374,7 @@
        "read_aloud": "Say: \"Tiny says: “6 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 8 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-7.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-7.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -416,7 +416,7 @@
        "read_aloud": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"salad\", \"fish\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-8.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-8.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -459,7 +459,7 @@
        "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -493,7 +493,7 @@
        "read_aloud": "Say: \"Draw tally marks for 7.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-2.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-2.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -527,7 +527,7 @@
        "read_aloud": "Say: \"Find how many children chose a dog.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-3.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -566,7 +566,7 @@
        "read_aloud": "Say: \"Circle the least popular pet.\" Point to the picture. Read the choices: \"bird\", \"dog\", \"fish\", \"cat\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-4.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -600,7 +600,7 @@
        "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-5.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-5.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -637,7 +637,7 @@
        "read_aloud": "Say: \"9 children chose football. Sam drew this. Is Sam right? Explain why.\" Point to the picture. Read the answer line: \"Yes No Sam needs blank circles.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-6.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-6.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -674,7 +674,7 @@
        "read_aloud": "Say: \"Tiny says: “3 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 5 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-7.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-7.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -712,7 +712,7 @@
        "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-8.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-8.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",

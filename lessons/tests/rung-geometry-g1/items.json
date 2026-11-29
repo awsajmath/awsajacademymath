@@ -315,7 +315,7 @@
        "read_aloud": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-1.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-1.png",
        "source_lesson": {
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
@@ -349,7 +349,7 @@
        "read_aloud": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-2.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-2.png",
        "source_lesson": {
         "id": "G1_Draw_2D_shapes",
         "title": "Draw 2D shapes",
@@ -383,7 +383,7 @@
        "read_aloud": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-3.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-3.png",
        "source_lesson": {
         "id": "G1_Count_faces_on_3D_shapes",
         "title": "Count faces on 3D shapes",
@@ -417,7 +417,7 @@
        "read_aloud": "Say: \"How many edges?\" Point to the picture. Read the answer line: \"A triangular prism has blank edges.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-4.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-4.png",
        "source_lesson": {
         "id": "G1_Count_edges_on_3D_shapes",
         "title": "Count edges on 3D shapes",
@@ -452,7 +452,7 @@
        "read_aloud": "Say: \"How many vertices?\" Point to the picture. Read the answer line: \"blank vertices\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-5.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-5.png",
        "source_lesson": {
         "id": "G1_Count_vertices_on_3D_shapes",
         "title": "Count vertices on 3D shapes",
@@ -486,7 +486,7 @@
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-6.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-6.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -528,7 +528,7 @@
        "read_aloud": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-7.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-7.png",
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
@@ -562,7 +562,7 @@
        "read_aloud": "Say: \"Draw the next shape. Complete the sentence.\" Point to the picture. Read the answer line: \"The shape makes a blank turn counterclockwise each time.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-pre-8.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-pre-8.png",
        "source_lesson": {
         "id": "G1_Shape_patterns_with_turns",
         "title": "Shape patterns with turns",
@@ -605,7 +605,7 @@
        "read_aloud": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-1.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-1.png",
        "source_lesson": {
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
@@ -640,7 +640,7 @@
        "read_aloud": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-2.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-2.png",
        "source_lesson": {
         "id": "G1_Draw_2D_shapes",
         "title": "Draw 2D shapes",
@@ -678,7 +678,7 @@
        "read_aloud": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-3.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-3.png",
        "source_lesson": {
         "id": "G1_Count_faces_on_3D_shapes",
         "title": "Count faces on 3D shapes",
@@ -716,7 +716,7 @@
        "read_aloud": "Say: \"True or false? All 3D shapes have an even number of edges.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-4.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-4.png",
        "source_lesson": {
         "id": "G1_Count_edges_on_3D_shapes",
         "title": "Count edges on 3D shapes",
@@ -754,7 +754,7 @@
        "read_aloud": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-5.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-5.png",
        "source_lesson": {
         "id": "G1_Count_vertices_on_3D_shapes",
         "title": "Count vertices on 3D shapes",
@@ -788,7 +788,7 @@
        "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-6.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-6.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -828,7 +828,7 @@
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"full\", \"half\", \"quarter\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-7.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-7.png",
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
@@ -862,7 +862,7 @@
        "read_aloud": "Say: \"Draw the next shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g1/img/RUNG_geometry_G1-rung-post-8.png",
+       "image": "/lessons/tests/rung-geometry-g1/paper/RUNG_geometry_G1-rung-post-8.png",
        "source_lesson": {
         "id": "G1_Shape_patterns_with_turns",
         "title": "Shape patterns with turns",

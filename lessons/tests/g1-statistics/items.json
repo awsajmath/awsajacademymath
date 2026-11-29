@@ -115,7 +115,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-1.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -154,7 +154,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-2.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-2.png",
        "source_lesson": {
         "id": "G1_Tables",
         "title": "Tables",
@@ -193,7 +193,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-3.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-3.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -231,7 +231,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-4.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-4.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -270,7 +270,7 @@
        "answer_line": "Yes No 4 − 1 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-5.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-5.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -319,7 +319,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-1.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -358,7 +358,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-2.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-2.png",
        "source_lesson": {
         "id": "G1_Tables",
         "title": "Tables",
@@ -397,7 +397,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-3.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-3.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -435,7 +435,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-4.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-4.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -474,7 +474,7 @@
        "answer_line": "Yes No 7 − 1 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-5.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-5.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -612,7 +612,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-1.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -651,7 +651,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-2.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-2.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -687,7 +687,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-3.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-3.png",
        "source_lesson": {
         "id": "G1_Tables",
         "title": "Tables",
@@ -726,7 +726,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-4.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-4.png",
        "source_lesson": {
         "id": "G1_Tables",
         "title": "Tables",
@@ -762,7 +762,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-5.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-5.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -801,7 +801,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-6.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-6.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -839,7 +839,7 @@
        "answer_line": "Yes No 4 − 1 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-7.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-7.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -883,7 +883,7 @@
        "answer_line": "rice fish salad",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-8.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-8.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -928,7 +928,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-1.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -967,7 +967,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-2.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-2.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -1003,7 +1003,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-3.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-3.png",
        "source_lesson": {
         "id": "G1_Tables",
         "title": "Tables",
@@ -1046,7 +1046,7 @@
        "answer_line": "fish dog cat",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-4.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-4.png",
        "source_lesson": {
         "id": "G1_Tables",
         "title": "Tables",
@@ -1082,7 +1082,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-5.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-5.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -1121,7 +1121,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-6.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-6.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -1159,7 +1159,7 @@
        "answer_line": "Yes No 7 − 1 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-7.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-7.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -1199,7 +1199,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-8.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-8.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -1312,7 +1312,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-1.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -1351,7 +1351,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-2.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-2.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -1387,7 +1387,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-3.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-3.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -1426,7 +1426,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-4.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-4.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -1464,7 +1464,7 @@
        "answer_line": "Yes No 4 − 1 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-5.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-5.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -1508,7 +1508,7 @@
        "answer_line": "rice fish salad",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-6.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-6.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -1553,7 +1553,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-1.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -1592,7 +1592,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-2.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-2.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -1628,7 +1628,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-3.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-3.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -1667,7 +1667,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-4.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-4.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -1705,7 +1705,7 @@
        "answer_line": "Yes No 7 − 1 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-5.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-5.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -1745,7 +1745,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-6.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-6.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",

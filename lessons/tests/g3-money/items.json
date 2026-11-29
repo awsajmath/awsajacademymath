@@ -151,7 +151,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-pre-1.png",
+       "image": "/lessons/tests/g3-money/paper/G3_MD_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Compare_amounts_of_money",
         "title": "Compare amounts of money",
@@ -187,7 +187,7 @@
        "answer_line": "A ___ B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-pre-2.png",
+       "image": "/lessons/tests/g3-money/paper/G3_MD_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Compare_amounts_of_money",
         "title": "Compare amounts of money",
@@ -223,7 +223,7 @@
        "answer_line": "QR 40 and 7 dh ___ QR 40 and 3 dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-pre-3.png",
+       "image": "/lessons/tests/g3-money/paper/G3_MD_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Compare_amounts_of_money",
         "title": "Compare amounts of money",
@@ -270,7 +270,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-post-1.png",
+       "image": "/lessons/tests/g3-money/paper/G3_MD_3-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Compare_amounts_of_money",
         "title": "Compare amounts of money",
@@ -306,7 +306,7 @@
        "answer_line": "QR 7 and 43 dh ___ QR 7 and 34 dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-post-2.png",
+       "image": "/lessons/tests/g3-money/paper/G3_MD_3-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Compare_amounts_of_money",
         "title": "Compare amounts of money",
@@ -342,7 +342,7 @@
        "answer_line": "QR 4 and 7 dh ___ QR 4 and 70 dh",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-post-3.png",
+       "image": "/lessons/tests/g3-money/paper/G3_MD_3-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Compare_amounts_of_money",
         "title": "Compare amounts of money",

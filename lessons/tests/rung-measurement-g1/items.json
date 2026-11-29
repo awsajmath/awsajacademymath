@@ -177,7 +177,7 @@
        "read_aloud": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-1.png",
+       "image": "/lessons/tests/rung-measurement-g1/paper/RUNG_measurement_G1-rung-pre-1.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -213,7 +213,7 @@
        "read_aloud": "Say: \"Measure both. Write <, > or =.\" Point to the picture. Read the answer line: \"11 cm blank 7 cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-2.png",
+       "image": "/lessons/tests/rung-measurement-g1/paper/RUNG_measurement_G1-rung-pre-2.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -247,7 +247,7 @@
        "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"4 cm · 7 cm · 2 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g1/paper/RUNG_measurement_G1-rung-pre-3.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -285,7 +285,7 @@
        "read_aloud": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-4.png",
+       "image": "/lessons/tests/rung-measurement-g1/paper/RUNG_measurement_G1-rung-pre-4.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -319,7 +319,7 @@
        "read_aloud": "Say: \"How many hours in 1 day?\" Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g1/paper/RUNG_measurement_G1-rung-pre-5.png",
        "source_lesson": {
         "id": "G1_Hours_in_a_day",
         "title": "Hours in a day",
@@ -353,7 +353,7 @@
        "read_aloud": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-6.png",
+       "image": "/lessons/tests/rung-measurement-g1/paper/RUNG_measurement_G1-rung-pre-6.png",
        "source_lesson": {
         "id": "G1_Minutes_in_an_hour",
         "title": "Minutes in an hour",
@@ -398,7 +398,7 @@
        "read_aloud": "Say: \"How many cubes long is the eraser?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-1.png",
+       "image": "/lessons/tests/rung-measurement-g1/paper/RUNG_measurement_G1-rung-post-1.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -436,7 +436,7 @@
        "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Point to the picture. Read the answer line: \"blank blank blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-2.png",
+       "image": "/lessons/tests/rung-measurement-g1/paper/RUNG_measurement_G1-rung-post-2.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -470,7 +470,7 @@
        "read_aloud": "Say: \"Order the heights. Start with the shortest.\" Read the answer line: \"7 cm · 8 cm · 3 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g1/paper/RUNG_measurement_G1-rung-post-3.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -508,7 +508,7 @@
        "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-4.png",
+       "image": "/lessons/tests/rung-measurement-g1/paper/RUNG_measurement_G1-rung-post-4.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -547,7 +547,7 @@
        "read_aloud": "Say: \"Circle the time when a new day starts.\" Read the choices: \"a) noon\", \"b) midnight\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g1/paper/RUNG_measurement_G1-rung-post-5.png",
        "source_lesson": {
         "id": "G1_Hours_in_a_day",
         "title": "Hours in a day",
@@ -582,7 +582,7 @@
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 hour: blank minutes A quarter of an hour: blank minutes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g1/paper/RUNG_measurement_G1-rung-post-6.png",
        "source_lesson": {
         "id": "G1_Minutes_in_an_hour",
         "title": "Minutes in an hour",

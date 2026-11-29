@@ -218,7 +218,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-1.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -256,7 +256,7 @@
        "answer_line": "The ball is between the ___ and the ___. book ball can",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-2.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G1_Language_of_position",
         "title": "Language of position",
@@ -292,7 +292,7 @@
        "answer_line": "___ squares down",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-3.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G1_Describe_movement",
         "title": "Describe movement",
@@ -336,7 +336,7 @@
        "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-4.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
@@ -375,7 +375,7 @@
        "answer_line": "counterclockwise clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-5.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G1_Describe_movement_and_turns",
         "title": "Describe movement and turns",
@@ -411,7 +411,7 @@
        "answer_line": "The shape makes a ___ turn counterclockwise each time.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-pre-6.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G1_Shape_patterns_with_turns",
         "title": "Shape patterns with turns",
@@ -456,7 +456,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-1.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-post-1.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -495,7 +495,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-2.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-post-2.png",
        "source_lesson": {
         "id": "G1_Language_of_position",
         "title": "Language of position",
@@ -531,7 +531,7 @@
        "answer_line": "___ squares down",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-3.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-post-3.png",
        "source_lesson": {
         "id": "G1_Describe_movement",
         "title": "Describe movement",
@@ -573,7 +573,7 @@
        "answer_line": "It is a ___ turn. full half quarter",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-4.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-post-4.png",
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
@@ -609,7 +609,7 @@
        "answer_line": "It moves ___ squares forwards.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-5.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-post-5.png",
        "source_lesson": {
         "id": "G1_Describe_movement_and_turns",
         "title": "Describe movement and turns",
@@ -645,7 +645,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-standard-post-6.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-standard-post-6.png",
        "source_lesson": {
         "id": "G1_Shape_patterns_with_turns",
         "title": "Shape patterns with turns",
@@ -873,7 +873,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-1.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -914,7 +914,7 @@
        "answer_line": "circle square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-2.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -950,7 +950,7 @@
        "answer_line": "The ball is between the ___ and the ___. book ball can",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-3.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G1_Language_of_position",
         "title": "Language of position",
@@ -986,7 +986,7 @@
        "answer_line": "apple car",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-4.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G1_Language_of_position",
         "title": "Language of position",
@@ -1022,7 +1022,7 @@
        "answer_line": "___ squares down",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-5.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-pre-5.png",
        "source_lesson": {
         "id": "G1_Describe_movement",
         "title": "Describe movement",
@@ -1061,7 +1061,7 @@
        "answer_line": "___ squares up ___ squares right",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-6.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-pre-6.png",
        "source_lesson": {
         "id": "G1_Describe_movement",
         "title": "Describe movement",
@@ -1106,7 +1106,7 @@
        "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-7.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-pre-7.png",
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
@@ -1146,7 +1146,7 @@
        "answer_line": "It is a ___ turn. full half quarter",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-pre-8.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-pre-8.png",
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
@@ -1191,7 +1191,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-1.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-post-1.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -1229,7 +1229,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-2.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-post-2.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -1266,7 +1266,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-3.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-post-3.png",
        "source_lesson": {
         "id": "G1_Language_of_position",
         "title": "Language of position",
@@ -1302,7 +1302,7 @@
        "answer_line": "cat bird frog",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-4.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-post-4.png",
        "source_lesson": {
         "id": "G1_Language_of_position",
         "title": "Language of position",
@@ -1338,7 +1338,7 @@
        "answer_line": "___ squares down",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-5.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-post-5.png",
        "source_lesson": {
         "id": "G1_Describe_movement",
         "title": "Describe movement",
@@ -1377,7 +1377,7 @@
        "answer_line": "___ squares up ___ squares right",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-6.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-post-6.png",
        "source_lesson": {
         "id": "G1_Describe_movement",
         "title": "Describe movement",
@@ -1419,7 +1419,7 @@
        "answer_line": "It turns ___. clockwise counterclockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-7.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-post-7.png",
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
@@ -1455,7 +1455,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-priority-post-8.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-priority-post-8.png",
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
@@ -1650,7 +1650,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-1.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -1691,7 +1691,7 @@
        "answer_line": "circle square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-2.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -1727,7 +1727,7 @@
        "answer_line": "The ball is between the ___ and the ___. book ball can",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-3.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G1_Language_of_position",
         "title": "Language of position",
@@ -1763,7 +1763,7 @@
        "answer_line": "apple car",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-4.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G1_Language_of_position",
         "title": "Language of position",
@@ -1805,7 +1805,7 @@
        "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-5.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
@@ -1845,7 +1845,7 @@
        "answer_line": "It is a ___ turn. full half quarter",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-pre-6.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-essential-pre-6.png",
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
@@ -1890,7 +1890,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-1.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-essential-post-1.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -1928,7 +1928,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-2.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-essential-post-2.png",
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
         "title": "Compose and recompose shapes",
@@ -1965,7 +1965,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-3.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-essential-post-3.png",
        "source_lesson": {
         "id": "G1_Language_of_position",
         "title": "Language of position",
@@ -2001,7 +2001,7 @@
        "answer_line": "cat bird frog",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-4.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-essential-post-4.png",
        "source_lesson": {
         "id": "G1_Language_of_position",
         "title": "Language of position",
@@ -2040,7 +2040,7 @@
        "answer_line": "It turns ___. clockwise counterclockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-5.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-essential-post-5.png",
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
@@ -2076,7 +2076,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-position-and-direction/img/G1_G_3-essential-post-6.png",
+       "image": "/lessons/tests/g1-position-and-direction/paper/G1_G_3-essential-post-6.png",
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",

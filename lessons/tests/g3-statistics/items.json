@@ -134,7 +134,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-pre-1.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -171,7 +171,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-pre-2.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -207,7 +207,7 @@
        "answer_line": "___ more hours",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-pre-3.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -243,7 +243,7 @@
        "answer_line": "___ hours",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-pre-4.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -288,7 +288,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-post-1.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -324,7 +324,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-post-2.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -360,7 +360,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-post-3.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -396,7 +396,7 @@
        "answer_line": "___ more children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-standard-post-4.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -522,7 +522,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-pre-1.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -559,7 +559,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-pre-2.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -595,7 +595,7 @@
        "answer_line": "___ more hours",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-pre-3.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -631,7 +631,7 @@
        "answer_line": "___ hours",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-pre-4.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -676,7 +676,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-post-1.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -712,7 +712,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-post-2.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -748,7 +748,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-post-3.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -784,7 +784,7 @@
        "answer_line": "___ more children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-priority-post-4.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -889,7 +889,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-1.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -926,7 +926,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-2.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -962,7 +962,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-pre-3.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -1007,7 +1007,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-1.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -1049,7 +1049,7 @@
        "answer_line": "a) 1 car b) 5 cars c) 10 cars",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-2.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
@@ -1085,7 +1085,7 @@
        "answer_line": "___ books",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-statistics/img/G3_MD_5-essential-post-3.png",
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",

@@ -211,7 +211,7 @@
        "answer_line": "6 + 3 + 6 + 3 = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-pre-1.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
@@ -247,7 +247,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-pre-2.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_rectilinear_shapes",
         "title": "Perimeter of rectilinear shapes",
@@ -283,7 +283,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-pre-3.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_polygons",
         "title": "Perimeter of polygons",
@@ -320,7 +320,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-pre-4.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -360,7 +360,7 @@
        "answer_line": "___ cm²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-pre-5.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
@@ -396,7 +396,7 @@
        "answer_line": "about ___ cm²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-pre-6.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Estimate_area",
         "title": "Estimate area",
@@ -441,7 +441,7 @@
        "answer_line": "4 × 5 = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-post-1.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
@@ -477,7 +477,7 @@
        "answer_line": "a = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-post-2.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_rectilinear_shapes",
         "title": "Perimeter of rectilinear shapes",
@@ -513,7 +513,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-post-3.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_polygons",
         "title": "Perimeter of polygons",
@@ -550,7 +550,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-post-4.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -591,7 +591,7 @@
        "answer_line": "A = ___ cm² B = ___ cm² total = ___ cm²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-post-5.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
@@ -628,7 +628,7 @@
        "answer_line": "about ___ m²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-post-6.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Estimate_area",
         "title": "Estimate area",
@@ -766,7 +766,7 @@
        "answer_line": "6 + 3 + 6 + 3 = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-pre-1.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
@@ -802,7 +802,7 @@
        "answer_line": "4 × 5 = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-pre-2.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
@@ -839,7 +839,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-pre-3.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -880,7 +880,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square m",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-pre-4.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -919,7 +919,7 @@
        "answer_line": "___ cm²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-pre-5.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
@@ -956,7 +956,7 @@
        "answer_line": "A = ___ cm² B = ___ cm² total = ___ cm²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-pre-6.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
@@ -1001,7 +1001,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-post-1.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
@@ -1037,7 +1037,7 @@
        "answer_line": "1 side = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-post-2.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
@@ -1074,7 +1074,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-post-3.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -1115,7 +1115,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square m",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-post-4.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -1154,7 +1154,7 @@
        "answer_line": "___ cm²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-post-5.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
@@ -1190,7 +1190,7 @@
        "answer_line": "___ m²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-post-6.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
@@ -1328,7 +1328,7 @@
        "answer_line": "6 + 3 + 6 + 3 = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-pre-1.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
@@ -1364,7 +1364,7 @@
        "answer_line": "4 × 5 = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-pre-2.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
@@ -1401,7 +1401,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-pre-3.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -1442,7 +1442,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square m",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-pre-4.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -1481,7 +1481,7 @@
        "answer_line": "___ cm²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-pre-5.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
@@ -1518,7 +1518,7 @@
        "answer_line": "A = ___ cm² B = ___ cm² total = ___ cm²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-pre-6.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
@@ -1563,7 +1563,7 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-post-1.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
@@ -1599,7 +1599,7 @@
        "answer_line": "1 side = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-post-2.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
@@ -1636,7 +1636,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-post-3.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -1677,7 +1677,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square m",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-post-4.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -1716,7 +1716,7 @@
        "answer_line": "___ cm²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-post-5.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",
@@ -1752,7 +1752,7 @@
        "answer_line": "___ m²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-post-6.png",
+       "image": "/lessons/tests/g4-perimeter-and-area/paper/G4_MD_1-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Area_of_compound_shapes",
         "title": "Area of compound shapes",

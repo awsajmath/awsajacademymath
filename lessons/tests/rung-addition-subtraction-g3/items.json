@@ -159,7 +159,7 @@
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g3/paper/RUNG_addition-subtraction_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
@@ -193,7 +193,7 @@
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g3/paper/RUNG_addition-subtraction_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
@@ -227,7 +227,7 @@
        "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g3/paper/RUNG_addition-subtraction_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
@@ -261,7 +261,7 @@
        "read_aloud": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g3/paper/RUNG_addition-subtraction_G3-rung-pre-4.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
         "title": "Subtract two 3-digit numbers - more than one exchange",
@@ -296,7 +296,7 @@
        "read_aloud": "Say: \"A school has 415 books. It buys 228 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g3/paper/RUNG_addition-subtraction_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",
@@ -343,7 +343,7 @@
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g3/paper/RUNG_addition-subtraction_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
@@ -377,7 +377,7 @@
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g3/paper/RUNG_addition-subtraction_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
@@ -411,7 +411,7 @@
        "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g3/paper/RUNG_addition-subtraction_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
@@ -445,7 +445,7 @@
        "read_aloud": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g3/paper/RUNG_addition-subtraction_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
         "title": "Subtract two 3-digit numbers - more than one exchange",
@@ -480,7 +480,7 @@
        "read_aloud": "Say: \"A school has 525 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g3/paper/RUNG_addition-subtraction_G3-rung-post-5.png",
        "source_lesson": {
         "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
         "title": "Solve addition and subtraction word problems within 1,000 using bar models",

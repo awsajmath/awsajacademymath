@@ -315,7 +315,7 @@
        "answer_line": "83 × 100 = ___ ___ − 83 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-1.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -356,7 +356,7 @@
        "answer_line": "800 ÷ 4 = ___ 68 ÷ 4 = ___ 868 ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-2.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -392,7 +392,7 @@
        "answer_line": "85 × 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-3.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
@@ -428,7 +428,7 @@
        "answer_line": "6.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-4.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -468,7 +468,7 @@
        "answer_line": "54 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-5.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -508,7 +508,7 @@
        "answer_line": "QR 6.99 → QR 7 is ___ QR 7 → QR 10 is ___ QR 10 − QR 6.99 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-6.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Mental_calculations_and_estimation",
         "title": "Mental calculations and estimation",
@@ -550,7 +550,7 @@
        "answer_line": "Factors: ___ ___ Yes No",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-7.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G5_Primes_to_100",
         "title": "Primes to 100",
@@ -588,7 +588,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-pre-8.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -634,7 +634,7 @@
        "answer_line": "73 × 100 = ___ ___ − 73 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-1.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -675,7 +675,7 @@
        "answer_line": "600 ÷ 6 = ___ 36 ÷ 6 = ___ 636 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-2.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -711,7 +711,7 @@
        "answer_line": "25 × 5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-3.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
@@ -747,7 +747,7 @@
        "answer_line": "8.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-4.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -787,7 +787,7 @@
        "answer_line": "74 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-5.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -827,7 +827,7 @@
        "answer_line": "QR 7.99 → QR 8 is ___ QR 8 → QR 10 is ___ QR 10 − QR 7.99 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-6.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Mental_calculations_and_estimation",
         "title": "Mental calculations and estimation",
@@ -869,7 +869,7 @@
        "answer_line": "Factors: ___ ___ Yes No",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-7.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-post-7.png",
        "source_lesson": {
         "id": "G5_Primes_to_100",
         "title": "Primes to 100",
@@ -907,7 +907,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-standard-post-8.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-standard-post-8.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -1214,7 +1214,7 @@
        "answer_line": "83 × 100 = ___ ___ − 83 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-1.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -1255,7 +1255,7 @@
        "answer_line": "800 ÷ 4 = ___ 68 ÷ 4 = ___ 868 ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-2.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -1291,7 +1291,7 @@
        "answer_line": "85 × 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-3.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
@@ -1327,7 +1327,7 @@
        "answer_line": "6.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-4.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1367,7 +1367,7 @@
        "answer_line": "54 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-5.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1407,7 +1407,7 @@
        "answer_line": "QR 6.99 → QR 7 is ___ QR 7 → QR 10 is ___ QR 10 − QR 6.99 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-6.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Mental_calculations_and_estimation",
         "title": "Mental calculations and estimation",
@@ -1449,7 +1449,7 @@
        "answer_line": "Factors: ___ ___ Yes No",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-7.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G5_Primes_to_100",
         "title": "Primes to 100",
@@ -1487,7 +1487,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-pre-8.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-pre-8.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -1533,7 +1533,7 @@
        "answer_line": "73 × 100 = ___ ___ − 73 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-1.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -1574,7 +1574,7 @@
        "answer_line": "600 ÷ 6 = ___ 36 ÷ 6 = ___ 636 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-2.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -1610,7 +1610,7 @@
        "answer_line": "25 × 5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-3.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
@@ -1646,7 +1646,7 @@
        "answer_line": "8.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-4.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1686,7 +1686,7 @@
        "answer_line": "74 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-5.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1726,7 +1726,7 @@
        "answer_line": "QR 7.99 → QR 8 is ___ QR 8 → QR 10 is ___ QR 10 − QR 7.99 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-6.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Mental_calculations_and_estimation",
         "title": "Mental calculations and estimation",
@@ -1768,7 +1768,7 @@
        "answer_line": "Factors: ___ ___ Yes No",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-7.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-post-7.png",
        "source_lesson": {
         "id": "G5_Primes_to_100",
         "title": "Primes to 100",
@@ -1806,7 +1806,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-priority-post-8.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-priority-post-8.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -2077,7 +2077,7 @@
        "answer_line": "a) − 200,000, then + 1 b) − 200,000, then − 1 c) − 100,000, then + 1 The answer is ___ .",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-1.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_integers",
         "title": "Add and subtract integers",
@@ -2114,7 +2114,7 @@
        "answer_line": "83 × 100 = ___ ___ − 83 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-2.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -2155,7 +2155,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-3.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Short_division",
         "title": "Short division",
@@ -2191,7 +2191,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-4.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Long_division_with_remainders",
         "title": "Long division with remainders",
@@ -2228,7 +2228,7 @@
        "answer_line": "800 ÷ 4 = ___ 68 ÷ 4 = ___ 868 ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-5.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -2265,7 +2265,7 @@
        "answer_line": "54 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-6.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -2305,7 +2305,7 @@
        "answer_line": "Factors: ___ ___ Yes No",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-7.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-pre-7.png",
        "source_lesson": {
         "id": "G5_Primes_to_100",
         "title": "Primes to 100",
@@ -2343,7 +2343,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-pre-8.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-pre-8.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -2395,7 +2395,7 @@
        "answer_line": "a) − 200,000, then + 1 b) − 200,000, then − 1 c) − 100,000, then + 1 The answer is ___ .",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-1.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Add_and_subtract_integers",
         "title": "Add and subtract integers",
@@ -2432,7 +2432,7 @@
        "answer_line": "73 × 100 = ___ ___ − 73 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-2.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -2473,7 +2473,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-3.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Short_division",
         "title": "Short division",
@@ -2509,7 +2509,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-4.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Long_division_with_remainders",
         "title": "Long division with remainders",
@@ -2546,7 +2546,7 @@
        "answer_line": "600 ÷ 6 = ___ 36 ÷ 6 = ___ 636 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-5.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -2583,7 +2583,7 @@
        "answer_line": "74 ÷ 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-6.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-post-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -2623,7 +2623,7 @@
        "answer_line": "Factors: ___ ___ Yes No",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-7.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-post-7.png",
        "source_lesson": {
         "id": "G5_Primes_to_100",
         "title": "Primes to 100",
@@ -2661,7 +2661,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-four-operations/img/G5_NBT_2-essential-post-8.png",
+       "image": "/lessons/tests/g5-four-operations/paper/G5_NBT_2-essential-post-8.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",

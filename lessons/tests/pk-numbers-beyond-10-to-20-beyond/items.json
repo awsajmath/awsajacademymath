@@ -200,7 +200,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-pre-1.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-pre-1.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_10_13",
         "title": "Build numbers beyond 10 (10 -13)",
@@ -238,7 +238,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-pre-2.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-pre-2.png",
        "source_lesson": {
         "id": "PK_Continue_patterns_beyond_10_10_13",
         "title": "Continue patterns beyond 10 (10-13)",
@@ -275,7 +275,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-pre-3.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-pre-3.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_14_20",
         "title": "Build numbers beyond 10 (14-20)",
@@ -314,7 +314,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-pre-4.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-pre-4.png",
        "source_lesson": {
         "id": "PK_Continue_patterns_beyond_10_14_20",
         "title": "Continue patterns beyond 10 (14-20)",
@@ -351,7 +351,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-pre-5.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-pre-5.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_beyond_20",
         "title": "Verbal counting beyond 20",
@@ -388,7 +388,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-pre-6.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_patterns",
         "title": "Verbal counting patterns",
@@ -434,7 +434,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-post-1.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-post-1.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_10_13",
         "title": "Build numbers beyond 10 (10 -13)",
@@ -471,7 +471,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-post-2.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-post-2.png",
        "source_lesson": {
         "id": "PK_Continue_patterns_beyond_10_10_13",
         "title": "Continue patterns beyond 10 (10-13)",
@@ -508,7 +508,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-post-3.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-post-3.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_14_20",
         "title": "Build numbers beyond 10 (14-20)",
@@ -545,7 +545,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-post-4.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-post-4.png",
        "source_lesson": {
         "id": "PK_Continue_patterns_beyond_10_14_20",
         "title": "Continue patterns beyond 10 (14-20)",
@@ -581,7 +581,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-post-5.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-post-5.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_beyond_20",
         "title": "Verbal counting beyond 20",
@@ -618,7 +618,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-standard-post-6.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-post-6.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_patterns",
         "title": "Verbal counting patterns",
@@ -810,7 +810,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-pre-1.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-pre-1.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_10_13",
         "title": "Build numbers beyond 10 (10 -13)",
@@ -848,7 +848,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-pre-2.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-pre-2.png",
        "source_lesson": {
         "id": "PK_Continue_patterns_beyond_10_10_13",
         "title": "Continue patterns beyond 10 (10-13)",
@@ -885,7 +885,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-pre-3.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-pre-3.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_14_20",
         "title": "Build numbers beyond 10 (14-20)",
@@ -924,7 +924,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-pre-4.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-pre-4.png",
        "source_lesson": {
         "id": "PK_Continue_patterns_beyond_10_14_20",
         "title": "Continue patterns beyond 10 (14-20)",
@@ -961,7 +961,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-pre-5.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-pre-5.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_beyond_20",
         "title": "Verbal counting beyond 20",
@@ -998,7 +998,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-pre-6.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-pre-6.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_patterns",
         "title": "Verbal counting patterns",
@@ -1044,7 +1044,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-post-1.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-post-1.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_10_13",
         "title": "Build numbers beyond 10 (10 -13)",
@@ -1081,7 +1081,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-post-2.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-post-2.png",
        "source_lesson": {
         "id": "PK_Continue_patterns_beyond_10_10_13",
         "title": "Continue patterns beyond 10 (10-13)",
@@ -1118,7 +1118,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-post-3.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-post-3.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_14_20",
         "title": "Build numbers beyond 10 (14-20)",
@@ -1155,7 +1155,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-post-4.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-post-4.png",
        "source_lesson": {
         "id": "PK_Continue_patterns_beyond_10_14_20",
         "title": "Continue patterns beyond 10 (14-20)",
@@ -1191,7 +1191,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-post-5.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-post-5.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_beyond_20",
         "title": "Verbal counting beyond 20",
@@ -1228,7 +1228,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-priority-post-6.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-post-6.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_patterns",
         "title": "Verbal counting patterns",
@@ -1420,7 +1420,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-pre-1.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-pre-1.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_10_13",
         "title": "Build numbers beyond 10 (10 -13)",
@@ -1458,7 +1458,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-pre-2.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-pre-2.png",
        "source_lesson": {
         "id": "PK_Continue_patterns_beyond_10_10_13",
         "title": "Continue patterns beyond 10 (10-13)",
@@ -1495,7 +1495,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-pre-3.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-pre-3.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_14_20",
         "title": "Build numbers beyond 10 (14-20)",
@@ -1534,7 +1534,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-pre-4.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-pre-4.png",
        "source_lesson": {
         "id": "PK_Continue_patterns_beyond_10_14_20",
         "title": "Continue patterns beyond 10 (14-20)",
@@ -1571,7 +1571,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-pre-5.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-pre-5.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_beyond_20",
         "title": "Verbal counting beyond 20",
@@ -1608,7 +1608,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-pre-6.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-pre-6.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_patterns",
         "title": "Verbal counting patterns",
@@ -1654,7 +1654,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-post-1.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-post-1.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_10_13",
         "title": "Build numbers beyond 10 (10 -13)",
@@ -1691,7 +1691,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-post-2.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-post-2.png",
        "source_lesson": {
         "id": "PK_Continue_patterns_beyond_10_10_13",
         "title": "Continue patterns beyond 10 (10-13)",
@@ -1728,7 +1728,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-post-3.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-post-3.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_14_20",
         "title": "Build numbers beyond 10 (14-20)",
@@ -1765,7 +1765,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-post-4.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-post-4.png",
        "source_lesson": {
         "id": "PK_Continue_patterns_beyond_10_14_20",
         "title": "Continue patterns beyond 10 (14-20)",
@@ -1801,7 +1801,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-post-5.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-post-5.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_beyond_20",
         "title": "Verbal counting beyond 20",
@@ -1838,7 +1838,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/img/PK_CC_7-essential-post-6.png",
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-post-6.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_patterns",
         "title": "Verbal counting patterns",

@@ -253,7 +253,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-1.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -290,7 +290,7 @@
        "answer_line": "5 kg = ___ g",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-2.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -327,7 +327,7 @@
        "answer_line": "___ cm = ___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-3.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -363,7 +363,7 @@
        "answer_line": "7 minutes = ___ seconds",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-4.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -399,7 +399,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-5.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -436,7 +436,7 @@
        "answer_line": "2 inches is about ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-6.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
@@ -472,7 +472,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-7.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -508,7 +508,7 @@
        "answer_line": "The journey is ___ h ___ min.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-8.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
@@ -553,7 +553,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-1.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -589,7 +589,7 @@
        "answer_line": "3,000 m = ___ km",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-2.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -626,7 +626,7 @@
        "answer_line": "16.5 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-3.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -663,7 +663,7 @@
        "answer_line": "45 days = ___ weeks and ___ days",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-4.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -699,7 +699,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-5.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -736,7 +736,7 @@
        "answer_line": "20 cm is about ___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-6.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
@@ -772,7 +772,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-7.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -808,7 +808,7 @@
        "answer_line": "The duration is ___ minutes.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-8.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
@@ -1053,7 +1053,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-1.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -1090,7 +1090,7 @@
        "answer_line": "5 kg = ___ g",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-2.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1127,7 +1127,7 @@
        "answer_line": "___ cm = ___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-3.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -1163,7 +1163,7 @@
        "answer_line": "7 minutes = ___ seconds",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-4.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1199,7 +1199,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-5.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -1236,7 +1236,7 @@
        "answer_line": "2 inches is about ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-6.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
@@ -1272,7 +1272,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-7.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -1308,7 +1308,7 @@
        "answer_line": "The journey is ___ h ___ min.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-8.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-8.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
@@ -1353,7 +1353,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-1.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -1389,7 +1389,7 @@
        "answer_line": "3,000 m = ___ km",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-2.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1426,7 +1426,7 @@
        "answer_line": "16.5 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-3.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -1463,7 +1463,7 @@
        "answer_line": "45 days = ___ weeks and ___ days",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-4.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1499,7 +1499,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-5.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -1536,7 +1536,7 @@
        "answer_line": "20 cm is about ___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-6.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Convert_between_metric_and_imperial_units",
         "title": "Convert between metric and imperial units",
@@ -1572,7 +1572,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-7.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -1608,7 +1608,7 @@
        "answer_line": "The duration is ___ minutes.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-8.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-8.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
@@ -1837,7 +1837,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-1.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -1874,7 +1874,7 @@
        "answer_line": "5 kg = ___ g",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-2.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1911,7 +1911,7 @@
        "answer_line": "___ cm = ___ mm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-3.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -1947,7 +1947,7 @@
        "answer_line": "7 minutes = ___ seconds",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-4.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1983,7 +1983,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-5.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
@@ -2019,7 +2019,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-6.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -2055,7 +2055,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-7.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -2091,7 +2091,7 @@
        "answer_line": "The journey is ___ h ___ min.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-8.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-8.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
@@ -2136,7 +2136,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-1.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -2172,7 +2172,7 @@
        "answer_line": "3,000 m = ___ km",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-2.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -2209,7 +2209,7 @@
        "answer_line": "16.5 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-3.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -2246,7 +2246,7 @@
        "answer_line": "45 days = ___ weeks and ___ days",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-4.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -2282,7 +2282,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-5.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
@@ -2318,7 +2318,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-6.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -2354,7 +2354,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-7.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-7.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -2390,7 +2390,7 @@
        "answer_line": "The duration is ___ minutes.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-8.png",
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-8.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",

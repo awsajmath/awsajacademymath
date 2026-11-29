@@ -132,7 +132,7 @@
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-1.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -166,7 +166,7 @@
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -200,7 +200,7 @@
        "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-3.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -238,7 +238,7 @@
        "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"2 halves\", \"1 half\", \"1 third\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-pre-4.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -282,7 +282,7 @@
        "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-1.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -316,7 +316,7 @@
        "read_aloud": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -350,7 +350,7 @@
        "read_aloud": "Say: \"All the parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank halves = 1 whole\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-3.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-post-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -384,7 +384,7 @@
        "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"I shade blank more thirds.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/img/RUNG_fractions-decimals-percentages_G2-rung-post-4.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g2/paper/RUNG_fractions-decimals-percentages_G2-rung-post-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",

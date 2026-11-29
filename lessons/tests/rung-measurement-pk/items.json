@@ -315,7 +315,7 @@
        "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-1.png",
+       "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-pre-1.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -350,7 +350,7 @@
        "read_aloud": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-2.png",
+       "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-pre-2.png",
        "source_lesson": {
         "id": "PK_Explore_simple_patterns",
         "title": "Explore simple patterns",
@@ -386,7 +386,7 @@
        "read_aloud": "Say: \"Copy the train. Add the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-3.png",
+       "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-pre-3.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_simple_patterns",
         "title": "Copy and continue simple patterns",
@@ -421,7 +421,7 @@
        "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-4.png",
+       "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-pre-4.png",
        "source_lesson": {
         "id": "PK_Find_a_balance",
         "title": "Find a balance",
@@ -456,7 +456,7 @@
        "read_aloud": "Say: \"Point to the long one. Point to the short one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-5.png",
+       "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-pre-5.png",
        "source_lesson": {
         "id": "PK_Explore_length",
         "title": "Explore length",
@@ -490,7 +490,7 @@
        "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-6.png",
+       "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-pre-6.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -533,7 +533,7 @@
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-1.png",
+       "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-post-1.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -568,7 +568,7 @@
        "read_aloud": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-2.png",
+       "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-post-2.png",
        "source_lesson": {
         "id": "PK_Explore_simple_patterns",
         "title": "Explore simple patterns",
@@ -603,7 +603,7 @@
        "read_aloud": "Say: \"Color the next cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-3.png",
+       "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-post-3.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_simple_patterns",
         "title": "Copy and continue simple patterns",
@@ -637,7 +637,7 @@
        "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-4.png",
+       "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-post-4.png",
        "source_lesson": {
         "id": "PK_Find_a_balance",
         "title": "Find a balance",
@@ -671,7 +671,7 @@
        "read_aloud": "Say: \"Circle the long one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-5.png",
+       "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-post-5.png",
        "source_lesson": {
         "id": "PK_Explore_length",
         "title": "Explore length",
@@ -705,7 +705,7 @@
        "read_aloud": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-6.png",
+       "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-post-6.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",

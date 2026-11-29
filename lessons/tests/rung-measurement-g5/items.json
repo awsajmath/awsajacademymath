@@ -258,7 +258,7 @@
        "read_aloud": "Say: \"Circle the best unit for the capacity of a bucket.\" Point to the picture. Read the choices: \"L\", \"kg\", \"mL\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-1.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-pre-1.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -294,7 +294,7 @@
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"4 km = blank m 9 m = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-pre-2.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -328,7 +328,7 @@
        "read_aloud": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-3.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-pre-3.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -362,7 +362,7 @@
        "read_aloud": "Say: \"Use the double number line.\" Point to the picture. Read the answer line: \"20 miles ≈ blank km\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-4.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-pre-4.png",
        "source_lesson": {
         "id": "G5_Miles_and_kilometres",
         "title": "Miles and kilometers",
@@ -396,7 +396,7 @@
        "read_aloud": "Say: \"Convert 3 gallons to pints.\" Point to the picture. Read the answer line: \"blank pints\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-5.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-pre-5.png",
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -431,7 +431,7 @@
        "read_aloud": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-6.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-pre-6.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -467,7 +467,7 @@
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-7.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-pre-7.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
@@ -503,7 +503,7 @@
        "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-pre-8.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-pre-8.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -553,7 +553,7 @@
        "read_aloud": "Say: \"Circle the best estimate for the mass of an apple.\" Point to the picture. Read the choices: \"a) 150 g\", \"b) 150 kg\", \"c) 15 kg\", \"d) 2 t\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-1.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-post-1.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -588,7 +588,7 @@
        "read_aloud": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-post-2.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -622,7 +622,7 @@
        "read_aloud": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-3.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-post-3.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -656,7 +656,7 @@
        "read_aloud": "Say: \"5 miles ≈ 8 km. Convert 20 miles to km.\" Read the answer line: \"20 miles ≈ blank km\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-post-4.png",
        "source_lesson": {
         "id": "G5_Miles_and_kilometres",
         "title": "Miles and kilometers",
@@ -690,7 +690,7 @@
        "read_aloud": "Say: \"Convert 7 pounds to ounces.\" Point to the picture. Read the answer line: \"blank ounces\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-5.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-post-5.png",
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -725,7 +725,7 @@
        "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-6.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-post-6.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -761,7 +761,7 @@
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-7.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-post-7.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
@@ -797,7 +797,7 @@
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g5/img/RUNG_measurement_G5-rung-post-8.png",
+       "image": "/lessons/tests/rung-measurement-g5/paper/RUNG_measurement_G5-rung-post-8.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",

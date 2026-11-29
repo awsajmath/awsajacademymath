@@ -179,7 +179,7 @@
        "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/paper/RUNG_addition-subtraction_PK-rung-pre-1.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -214,7 +214,7 @@
        "read_aloud": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/paper/RUNG_addition-subtraction_PK-rung-pre-2.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -249,7 +249,7 @@
        "read_aloud": "Say: \"Add yellow counters to make 7. Say how many you added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/paper/RUNG_addition-subtraction_PK-rung-pre-3.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -284,7 +284,7 @@
        "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/paper/RUNG_addition-subtraction_PK-rung-pre-4.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -319,7 +319,7 @@
        "read_aloud": "Say: \"First 7 buns. Take away 3. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/paper/RUNG_addition-subtraction_PK-rung-pre-5.png",
        "source_lesson": {
         "id": "PK_Take_away",
         "title": "Take away",
@@ -354,7 +354,7 @@
        "read_aloud": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-6.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/paper/RUNG_addition-subtraction_PK-rung-pre-6.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_take_away",
         "title": "How many did I take away",
@@ -398,7 +398,7 @@
        "read_aloud": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/paper/RUNG_addition-subtraction_PK-rung-post-1.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -433,7 +433,7 @@
        "read_aloud": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/paper/RUNG_addition-subtraction_PK-rung-post-2.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -468,7 +468,7 @@
        "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/paper/RUNG_addition-subtraction_PK-rung-post-3.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -503,7 +503,7 @@
        "read_aloud": "Say: \"First 6. Now 8. Color yellow counters to make 8.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/paper/RUNG_addition-subtraction_PK-rung-post-4.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_add",
         "title": "How many did I add",
@@ -538,7 +538,7 @@
        "read_aloud": "Say: \"Draw an X on 1 apple. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/paper/RUNG_addition-subtraction_PK-rung-post-5.png",
        "source_lesson": {
         "id": "PK_Take_away",
         "title": "Take away",
@@ -573,7 +573,7 @@
        "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-6.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/paper/RUNG_addition-subtraction_PK-rung-post-6.png",
        "source_lesson": {
         "id": "PK_How_many_did_I_take_away",
         "title": "How many did I take away",

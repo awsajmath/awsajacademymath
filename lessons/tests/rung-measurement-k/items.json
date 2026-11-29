@@ -255,7 +255,7 @@
        "read_aloud": "Say: \"Count each group. Circle the group with more.\" Point to the picture. Read the choices: \"balloons\", \"bananas\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -293,7 +293,7 @@
        "read_aloud": "Say: \"Circle all the words for the butterfly.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -328,7 +328,7 @@
        "read_aloud": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -363,7 +363,7 @@
        "read_aloud": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-4.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-4.png",
        "source_lesson": {
         "id": "K_Measure_mass",
         "title": "Measure mass",
@@ -401,7 +401,7 @@
        "read_aloud": "Say: \"Which can hold the most water? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-5.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-5.png",
        "source_lesson": {
         "id": "K_Full_and_empty",
         "title": "Full and empty",
@@ -435,7 +435,7 @@
        "read_aloud": "Say: \"Draw the water. Make the glass half full.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-6.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-6.png",
        "source_lesson": {
         "id": "K_Compare_volume",
         "title": "Compare volume",
@@ -470,7 +470,7 @@
        "read_aloud": "Say: \"2 cups fill 1 glass. How many cups fill 2 glasses?\" Point to the picture. Read the answer line: \"blank cups\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-7.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-7.png",
        "source_lesson": {
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
@@ -508,7 +508,7 @@
        "read_aloud": "Say: \"Circle the month after May.\" Point to the picture. Read the choices: \"March\", \"June\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-8.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-8.png",
        "source_lesson": {
         "id": "K_Months_of_the_year",
         "title": "Months of the year",
@@ -555,7 +555,7 @@
        "read_aloud": "Say: \"Count each group. Circle the group with more.\" Point to the picture. Read the choices: \"balloons\", \"bananas\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-1.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -596,7 +596,7 @@
        "read_aloud": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -631,7 +631,7 @@
        "read_aloud": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -670,7 +670,7 @@
        "read_aloud": "Say: \"The ball side is down. Is the mass of the ball 4 cubes?\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-4.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-4.png",
        "source_lesson": {
         "id": "K_Measure_mass",
         "title": "Measure mass",
@@ -709,7 +709,7 @@
        "read_aloud": "Say: \"Circle the glass that is nearly full.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-5.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-5.png",
        "source_lesson": {
         "id": "K_Full_and_empty",
         "title": "Full and empty",
@@ -746,7 +746,7 @@
        "read_aloud": "Say: \"Glass A has ___ water than glass B. Circle the word.\" Point to the picture. Read the choices: \"more\", \"less\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-6.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-6.png",
        "source_lesson": {
         "id": "K_Compare_volume",
         "title": "Compare volume",
@@ -785,7 +785,7 @@
        "read_aloud": "Say: \"Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-7.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-7.png",
        "source_lesson": {
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
@@ -823,7 +823,7 @@
        "read_aloud": "Say: \"Circle the missing month.\" Point to the picture. Read the choices: \"September\", \"November\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-8.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-8.png",
        "source_lesson": {
         "id": "K_Months_of_the_year",
         "title": "Months of the year",

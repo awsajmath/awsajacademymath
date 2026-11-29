@@ -464,7 +464,7 @@
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-1.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-pre-1.png",
        "source_lesson": {
         "id": "G4_Equivalent_to_a_non_unit_fraction",
         "title": "Find fractions equivalent to a non-unit fraction",
@@ -498,7 +498,7 @@
        "read_aloud": "Say: \"Compare 3/4 and 5/8. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-pre-2.png",
        "source_lesson": {
         "id": "G4_Compare_fractions_less_than_1",
         "title": "Compare fractions less than 1",
@@ -532,7 +532,7 @@
        "read_aloud": "Say: \"Which is greater: 5/2 or 9/4? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-3.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-pre-3.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_fractions_greater_than_1",
         "title": "Compare and order fractions greater than 1",
@@ -566,7 +566,7 @@
        "read_aloud": "Say: \"Find 7/9 + 8/9. Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-4.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-pre-4.png",
        "source_lesson": {
         "id": "G4_Add_subtract_fractions_same_denominator",
         "title": "Add and subtract fractions with the same denominator",
@@ -600,7 +600,7 @@
        "read_aloud": "Say: \"Find the missing fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-5.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-pre-5.png",
        "source_lesson": {
         "id": "G4_Add_to_a_mixed_number",
         "title": "Add to a mixed number",
@@ -638,7 +638,7 @@
        "read_aloud": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"3 1/5\", \"4 1/5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-6.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-pre-6.png",
        "source_lesson": {
         "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
         "title": "Subtract from a mixed number - breaking the whole",
@@ -672,7 +672,7 @@
        "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-7.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-pre-7.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
@@ -707,7 +707,7 @@
        "read_aloud": "Say: \"Round 3.31 to 1 decimal place.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-pre-8.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-pre-8.png",
        "source_lesson": {
         "id": "G4_Round_to_1_decimal_place",
         "title": "Round to 1 decimal place",
@@ -753,7 +753,7 @@
        "read_aloud": "Say: \"Use the bars. Complete 2/3 = ?/9.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-1.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-post-1.png",
        "source_lesson": {
         "id": "G4_Equivalent_to_a_non_unit_fraction",
         "title": "Find fractions equivalent to a non-unit fraction",
@@ -787,7 +787,7 @@
        "read_aloud": "Say: \"Compare 3/10 and 3/23. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-post-2.png",
        "source_lesson": {
         "id": "G4_Compare_fractions_less_than_1",
         "title": "Compare fractions less than 1",
@@ -821,7 +821,7 @@
        "read_aloud": "Say: \"Which is greater: 2 3/7 or 2 9/14? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-3.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-post-3.png",
        "source_lesson": {
         "id": "G4_Compare_and_order_fractions_greater_than_1",
         "title": "Compare and order fractions greater than 1",
@@ -855,7 +855,7 @@
        "read_aloud": "Say: \"Find 3 − 5/7. Use the bars.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-4.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-post-4.png",
        "source_lesson": {
         "id": "G4_Add_subtract_fractions_same_denominator",
         "title": "Add and subtract fractions with the same denominator",
@@ -889,7 +889,7 @@
        "read_aloud": "Say: \"Find the missing fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-5.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-post-5.png",
        "source_lesson": {
         "id": "G4_Add_to_a_mixed_number",
         "title": "Add to a mixed number",
@@ -927,7 +927,7 @@
        "read_aloud": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"4 1/5\", \"3 1/5\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-6.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-post-6.png",
        "source_lesson": {
         "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
         "title": "Subtract from a mixed number - breaking the whole",
@@ -962,7 +962,7 @@
        "read_aloud": "Say: \"Write 1/4 and 3/5 as decimals.\" Read the answer line: \"1/4 = blank 3/5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-post-7.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
@@ -997,7 +997,7 @@
        "read_aloud": "Say: \"Round 5.31 to 1 decimal place.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/img/RUNG_fractions-decimals-percentages_G4-rung-post-8.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g4/paper/RUNG_fractions-decimals-percentages_G4-rung-post-8.png",
        "source_lesson": {
         "id": "G4_Round_to_1_decimal_place",
         "title": "Round to 1 decimal place",

@@ -412,7 +412,7 @@
        "read_aloud": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture. Read the answer line: \"43 + 25 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-1.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
@@ -447,7 +447,7 @@
        "read_aloud": "Say: \"Find the lengths that the arrows point to.\" Point to the picture. Read the answer line: \"A = blank mm B = blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-2.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_Measure_in_millimetres",
         "title": "Measure in millimeters",
@@ -486,7 +486,7 @@
        "read_aloud": "Say: \"Find the length of the straw.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-3.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Measure_in_centimetres_and_millimetres",
         "title": "Measure in centimeters and millimeters",
@@ -520,7 +520,7 @@
        "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"170 cm blank 2 m\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -554,7 +554,7 @@
        "read_aloud": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-5.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-5.png",
        "source_lesson": {
         "id": "G2_Show_measurement_data_on_a_line_plot",
         "title": "Show measurement data on a line plot",
@@ -588,7 +588,7 @@
        "read_aloud": "Say: \"Find how much longer the marker is than the eraser.\" Point to the picture. Read the answer line: \"6 + / − 2 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-6.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-6.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
@@ -623,7 +623,7 @@
        "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals and blank dirhams\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-7.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-7.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -658,7 +658,7 @@
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-8.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-8.png",
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
@@ -704,7 +704,7 @@
        "read_aloud": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture. Read the answer line: \"86 − 34 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-1.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_on_a_number_line",
         "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
@@ -739,7 +739,7 @@
        "read_aloud": "Say: \"Find the lengths that the arrows point to.\" Point to the picture. Read the answer line: \"A = blank mm B = blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-2.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-2.png",
        "source_lesson": {
         "id": "G2_Measure_in_millimetres",
         "title": "Measure in millimeters",
@@ -778,7 +778,7 @@
        "read_aloud": "Say: \"Find the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-3.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-3.png",
        "source_lesson": {
         "id": "G2_Measure_in_centimetres_and_millimetres",
         "title": "Measure in centimeters and millimeters",
@@ -812,7 +812,7 @@
        "read_aloud": "Say: \"Order the lengths. Start with the longest.\" Read the answer line: \"60 mm · 8 cm · 7 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-4.png",
        "source_lesson": {
         "id": "G2_Compare_lengths",
         "title": "Compare lengths",
@@ -847,7 +847,7 @@
        "read_aloud": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-5.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-5.png",
        "source_lesson": {
         "id": "G2_Show_measurement_data_on_a_line_plot",
         "title": "Show measurement data on a line plot",
@@ -881,7 +881,7 @@
        "read_aloud": "Say: \"The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.\" Point to the picture. Read the answer line: \"15 + / − 8 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-6.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-6.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
@@ -916,7 +916,7 @@
        "read_aloud": "Say: \"True or false? You can make 1 riyal with coins.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-7.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-7.png",
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
         "title": "Riyals and dirhams",
@@ -951,7 +951,7 @@
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-8.png",
+       "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-8.png",
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",

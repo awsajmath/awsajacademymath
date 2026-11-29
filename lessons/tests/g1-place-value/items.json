@@ -284,7 +284,7 @@
        "answer_line": "There are ___ cubes.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-pre-1.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G1_Count_objects_to_100_by_making_10s",
         "title": "Count objects to 100 by making 10s",
@@ -323,7 +323,7 @@
        "answer_line": "___ tens and ___ ones The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-pre-2.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G1_Use_a_place_value_chart",
         "title": "Use a place value chart",
@@ -361,7 +361,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-pre-3.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G1_Write_numbers_to_100_in_words",
         "title": "Write numbers to 100 in words",
@@ -400,7 +400,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-pre-4.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G1_Write_numbers_to_100_in_expanded_form",
         "title": "Write numbers to 100 in expanded form",
@@ -440,7 +440,7 @@
        "answer_line": "The arrow is on ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-pre-5.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G1_10s_and_1s_on_the_number_line_to_100",
         "title": "10s and 1s on the number line to 100",
@@ -480,7 +480,7 @@
        "answer_line": "5 tens 3 ones ___ 4 tens 7 ones",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-pre-6.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G1_Compare_objects",
         "title": "Compare objects",
@@ -519,7 +519,7 @@
        "answer_line": "83 ___ 29 72 ___ 79",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-pre-7.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -561,7 +561,7 @@
        "answer_line": "70, 75, 80, ___ , ___ , 95",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-pre-8.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
@@ -614,7 +614,7 @@
        "answer_line": "There are ___ cubes.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-post-1.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-post-1.png",
        "source_lesson": {
         "id": "G1_Count_objects_to_100_by_making_10s",
         "title": "Count objects to 100 by making 10s",
@@ -653,7 +653,7 @@
        "answer_line": "___ tens and ___ ones The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-post-2.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-post-2.png",
        "source_lesson": {
         "id": "G1_Use_a_place_value_chart",
         "title": "Use a place value chart",
@@ -691,7 +691,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-post-3.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-post-3.png",
        "source_lesson": {
         "id": "G1_Write_numbers_to_100_in_words",
         "title": "Write numbers to 100 in words",
@@ -730,7 +730,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-post-4.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-post-4.png",
        "source_lesson": {
         "id": "G1_Write_numbers_to_100_in_expanded_form",
         "title": "Write numbers to 100 in expanded form",
@@ -770,7 +770,7 @@
        "answer_line": "The arrow is on ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-post-5.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-post-5.png",
        "source_lesson": {
         "id": "G1_10s_and_1s_on_the_number_line_to_100",
         "title": "10s and 1s on the number line to 100",
@@ -810,7 +810,7 @@
        "answer_line": "5 tens 3 ones ___ 4 tens 7 ones",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-post-6.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-post-6.png",
        "source_lesson": {
         "id": "G1_Compare_objects",
         "title": "Compare objects",
@@ -849,7 +849,7 @@
        "answer_line": "73 ___ 49 52 ___ 59",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-post-7.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-post-7.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -891,7 +891,7 @@
        "answer_line": "50, 55, 60, ___ , ___ , 75",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-standard-post-8.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-standard-post-8.png",
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
@@ -1159,7 +1159,7 @@
        "answer_line": "There are ___ cubes.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-pre-1.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G1_Count_objects_to_100_by_making_10s",
         "title": "Count objects to 100 by making 10s",
@@ -1198,7 +1198,7 @@
        "answer_line": "___ tens and ___ ones The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-pre-2.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G1_Use_a_place_value_chart",
         "title": "Use a place value chart",
@@ -1236,7 +1236,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-pre-3.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G1_Write_numbers_to_100_in_words",
         "title": "Write numbers to 100 in words",
@@ -1275,7 +1275,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-pre-4.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G1_Write_numbers_to_100_in_expanded_form",
         "title": "Write numbers to 100 in expanded form",
@@ -1315,7 +1315,7 @@
        "answer_line": "The arrow is on ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-pre-5.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G1_10s_and_1s_on_the_number_line_to_100",
         "title": "10s and 1s on the number line to 100",
@@ -1355,7 +1355,7 @@
        "answer_line": "83 ___ 29 72 ___ 79",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-pre-6.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -1397,7 +1397,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G1_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -1438,7 +1438,7 @@
        "answer_line": "73, 76, 79, ___ , ___ , 88",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-pre-8.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G1_Count_in_3s",
         "title": "Count in 3s",
@@ -1491,7 +1491,7 @@
        "answer_line": "There are ___ cubes.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-post-1.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-post-1.png",
        "source_lesson": {
         "id": "G1_Count_objects_to_100_by_making_10s",
         "title": "Count objects to 100 by making 10s",
@@ -1530,7 +1530,7 @@
        "answer_line": "___ tens and ___ ones The number is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-post-2.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-post-2.png",
        "source_lesson": {
         "id": "G1_Use_a_place_value_chart",
         "title": "Use a place value chart",
@@ -1568,7 +1568,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-post-3.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-post-3.png",
        "source_lesson": {
         "id": "G1_Write_numbers_to_100_in_words",
         "title": "Write numbers to 100 in words",
@@ -1607,7 +1607,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-post-4.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-post-4.png",
        "source_lesson": {
         "id": "G1_Write_numbers_to_100_in_expanded_form",
         "title": "Write numbers to 100 in expanded form",
@@ -1647,7 +1647,7 @@
        "answer_line": "The arrow is on ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-post-5.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-post-5.png",
        "source_lesson": {
         "id": "G1_10s_and_1s_on_the_number_line_to_100",
         "title": "10s and 1s on the number line to 100",
@@ -1687,7 +1687,7 @@
        "answer_line": "73 ___ 49 52 ___ 59",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-post-6.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-post-6.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -1729,7 +1729,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-post-7.png",
        "source_lesson": {
         "id": "G1_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -1770,7 +1770,7 @@
        "answer_line": "83, 86, 89, ___ , ___ , 98",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-priority-post-8.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-priority-post-8.png",
        "source_lesson": {
         "id": "G1_Count_in_3s",
         "title": "Count in 3s",
@@ -1974,7 +1974,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-1.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G1_Numbers_to_20",
         "title": "Numbers to 20",
@@ -2014,7 +2014,7 @@
        "answer_line": "There are ___ cubes.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-2.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G1_Count_objects_to_100_by_making_10s",
         "title": "Count objects to 100 by making 10s",
@@ -2052,7 +2052,7 @@
        "answer_line": "70 + 8 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-3.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -2093,7 +2093,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-4.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G1_Flexibly_partition_numbers_to_100",
         "title": "Flexibly partition numbers to 100",
@@ -2134,7 +2134,7 @@
        "answer_line": "The arrow is pointing to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-5.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G1_10s_on_the_number_line_to_100",
         "title": "10s on the number line to 100",
@@ -2172,7 +2172,7 @@
        "answer_line": "83 ___ 29 72 ___ 79",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-6.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -2214,7 +2214,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G1_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -2255,7 +2255,7 @@
        "answer_line": "70, 75, 80, ___ , ___ , 95",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-8.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
@@ -2307,7 +2307,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-1.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-post-1.png",
        "source_lesson": {
         "id": "G1_Numbers_to_20",
         "title": "Numbers to 20",
@@ -2347,7 +2347,7 @@
        "answer_line": "There are ___ cubes.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-2.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-post-2.png",
        "source_lesson": {
         "id": "G1_Count_objects_to_100_by_making_10s",
         "title": "Count objects to 100 by making 10s",
@@ -2385,7 +2385,7 @@
        "answer_line": "60 + 8 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-3.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-post-3.png",
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
         "title": "Partition numbers to 100",
@@ -2426,7 +2426,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-4.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-post-4.png",
        "source_lesson": {
         "id": "G1_Flexibly_partition_numbers_to_100",
         "title": "Flexibly partition numbers to 100",
@@ -2467,7 +2467,7 @@
        "answer_line": "The arrow is pointing to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-5.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-post-5.png",
        "source_lesson": {
         "id": "G1_10s_on_the_number_line_to_100",
         "title": "10s on the number line to 100",
@@ -2505,7 +2505,7 @@
        "answer_line": "73 ___ 49 52 ___ 59",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-6.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-post-6.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -2547,7 +2547,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-post-7.png",
        "source_lesson": {
         "id": "G1_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -2588,7 +2588,7 @@
        "answer_line": "50, 55, 60, ___ , ___ , 75",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-8.png",
+       "image": "/lessons/tests/g1-place-value/paper/G1_NBT_1-essential-post-8.png",
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",

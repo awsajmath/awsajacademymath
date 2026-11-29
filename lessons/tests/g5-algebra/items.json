@@ -146,7 +146,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-1.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -186,7 +186,7 @@
        "answer_line": "Expression: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-2.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -226,7 +226,7 @@
        "answer_line": "The input is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-3.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -266,7 +266,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-4.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
@@ -307,7 +307,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-5.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -343,7 +343,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-6.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -388,7 +388,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-1.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -428,7 +428,7 @@
        "answer_line": "Expression: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-2.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -468,7 +468,7 @@
        "answer_line": "The input is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-3.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-standard-post-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -508,7 +508,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-4.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-standard-post-4.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
@@ -549,7 +549,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-5.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -585,7 +585,7 @@
        "answer_line": "Each y is ___ times x.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-6.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -714,7 +714,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-1.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -754,7 +754,7 @@
        "answer_line": "Expression: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-2.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -794,7 +794,7 @@
        "answer_line": "The input is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-3.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -834,7 +834,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-4.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -870,7 +870,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-5.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -915,7 +915,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-1.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -955,7 +955,7 @@
        "answer_line": "Expression: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-2.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -995,7 +995,7 @@
        "answer_line": "The input is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-3.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-priority-post-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -1035,7 +1035,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-4.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -1071,7 +1071,7 @@
        "answer_line": "Each y is ___ times x.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-5.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -1200,7 +1200,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-1.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -1240,7 +1240,7 @@
        "answer_line": "Expression: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-2.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -1280,7 +1280,7 @@
        "answer_line": "The input is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-3.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -1320,7 +1320,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-4.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -1356,7 +1356,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-5.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -1401,7 +1401,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-1.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -1441,7 +1441,7 @@
        "answer_line": "Expression: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-2.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -1481,7 +1481,7 @@
        "answer_line": "The input is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-3.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-essential-post-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -1521,7 +1521,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-4.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -1557,7 +1557,7 @@
        "answer_line": "Each y is ___ times x.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-5.png",
+       "image": "/lessons/tests/g5-algebra/paper/G5_OA_2-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",

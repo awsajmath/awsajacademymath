@@ -78,7 +78,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -119,7 +119,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -162,7 +162,7 @@
        "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-pre-3.png",
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -211,7 +211,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-standard-post-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -252,7 +252,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-standard-post-2.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -295,7 +295,7 @@
        "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-post-3.png",
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-standard-post-3.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -368,7 +368,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -409,7 +409,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -452,7 +452,7 @@
        "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-pre-3.png",
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -501,7 +501,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-priority-post-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -542,7 +542,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-priority-post-2.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -585,7 +585,7 @@
        "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-post-3.png",
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-priority-post-3.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -658,7 +658,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -699,7 +699,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -742,7 +742,7 @@
        "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-pre-3.png",
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -791,7 +791,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-essential-post-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -832,7 +832,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-essential-post-2.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -875,7 +875,7 @@
        "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-essential-post-3.png",
+       "image": "/lessons/tests/g5-position-and-direction/paper/G5_G_2-essential-post-3.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",

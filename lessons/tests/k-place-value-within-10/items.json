@@ -248,7 +248,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-1.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -287,7 +287,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-2.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -325,7 +325,7 @@
        "answer_line": "The number after 2 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-3.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
         "title": "Count on from any number",
@@ -364,7 +364,7 @@
        "answer_line": "1 more than 5 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-4.png",
        "source_lesson": {
         "id": "K_1_more",
         "title": "1 more",
@@ -403,7 +403,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-5.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
         "title": "Count backwards within 10",
@@ -439,7 +439,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-6.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-6.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
@@ -478,7 +478,7 @@
        "answer_line": "1 is less than greater than equal to 3.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-7.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-7.png",
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
         "title": "Less than, greater than, equal to",
@@ -518,7 +518,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-8.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-8.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -566,7 +566,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-1.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -605,7 +605,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-2.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-2.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -643,7 +643,7 @@
        "answer_line": "The number after 3 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-3.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-3.png",
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
         "title": "Count on from any number",
@@ -682,7 +682,7 @@
        "answer_line": "1 more than 4 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-4.png",
        "source_lesson": {
         "id": "K_1_more",
         "title": "1 more",
@@ -721,7 +721,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-5.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
         "title": "Count backwards within 10",
@@ -757,7 +757,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-6.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-6.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
@@ -796,7 +796,7 @@
        "answer_line": "1 is less than greater than equal to 2.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-7.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-7.png",
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
         "title": "Less than, greater than, equal to",
@@ -836,7 +836,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-8.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-8.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -1079,7 +1079,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-1.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -1118,7 +1118,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-2.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -1156,7 +1156,7 @@
        "answer_line": "The number after 2 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-3.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
         "title": "Count on from any number",
@@ -1195,7 +1195,7 @@
        "answer_line": "1 more than 5 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-4.png",
        "source_lesson": {
         "id": "K_1_more",
         "title": "1 more",
@@ -1234,7 +1234,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-5.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
         "title": "Count backwards within 10",
@@ -1270,7 +1270,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-6.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-6.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
@@ -1309,7 +1309,7 @@
        "answer_line": "1 is less than greater than equal to 3.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-7.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-7.png",
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
         "title": "Less than, greater than, equal to",
@@ -1349,7 +1349,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-8.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-8.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -1397,7 +1397,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-1.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -1436,7 +1436,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-2.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-2.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -1474,7 +1474,7 @@
        "answer_line": "The number after 3 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-3.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-3.png",
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
         "title": "Count on from any number",
@@ -1513,7 +1513,7 @@
        "answer_line": "1 more than 4 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-4.png",
        "source_lesson": {
         "id": "K_1_more",
         "title": "1 more",
@@ -1552,7 +1552,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-5.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
         "title": "Count backwards within 10",
@@ -1588,7 +1588,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-6.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-6.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
@@ -1627,7 +1627,7 @@
        "answer_line": "1 is less than greater than equal to 2.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-7.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-7.png",
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
         "title": "Less than, greater than, equal to",
@@ -1667,7 +1667,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-8.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-8.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -1863,7 +1863,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-1.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -1902,7 +1902,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-2.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -1940,7 +1940,7 @@
        "answer_line": "The number after 2 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-3.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
         "title": "Count on from any number",
@@ -1979,7 +1979,7 @@
        "answer_line": "1 more than 5 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-4.png",
        "source_lesson": {
         "id": "K_1_more",
         "title": "1 more",
@@ -2018,7 +2018,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-5.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
         "title": "Count backwards within 10",
@@ -2054,7 +2054,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-6.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-6.png",
        "source_lesson": {
         "id": "K_Compare_groups_by_matching",
         "title": "Compare groups by matching",
@@ -2093,7 +2093,7 @@
        "answer_line": "1 is less than greater than equal to 3.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-7.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-7.png",
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
         "title": "Less than, greater than, equal to",
@@ -2131,7 +2131,7 @@
        "answer_line": "___ jumps",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-8.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-8.png",
        "source_lesson": {
         "id": "K_The_number_line",
         "title": "The number line",
@@ -2179,7 +2179,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-1.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -2218,7 +2218,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-2.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-2.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -2256,7 +2256,7 @@
        "answer_line": "The number after 3 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-3.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-3.png",
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
         "title": "Count on from any number",
@@ -2295,7 +2295,7 @@
        "answer_line": "1 more than 4 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-4.png",
        "source_lesson": {
         "id": "K_1_more",
         "title": "1 more",
@@ -2334,7 +2334,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-5.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
         "title": "Count backwards within 10",
@@ -2370,7 +2370,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-6.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-6.png",
        "source_lesson": {
         "id": "K_Compare_groups_by_matching",
         "title": "Compare groups by matching",
@@ -2409,7 +2409,7 @@
        "answer_line": "1 is less than greater than equal to 2.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-7.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-7.png",
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
         "title": "Less than, greater than, equal to",
@@ -2447,7 +2447,7 @@
        "answer_line": "___ jumps",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-8.png",
+       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-8.png",
        "source_lesson": {
         "id": "K_The_number_line",
         "title": "The number line",

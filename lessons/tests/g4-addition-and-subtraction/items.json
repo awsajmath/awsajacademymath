@@ -186,7 +186,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-1.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -227,7 +227,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-2.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -264,7 +264,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-3.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -302,7 +302,7 @@
        "answer_line": "7,000 + 1,000 = ___ Yes No",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-4.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -344,7 +344,7 @@
        "answer_line": "1,700 + 1,400 = ___ 3,100 − 1,400 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-5.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Inverse_operations_add_sub",
         "title": "Inverse operations (addition and subtraction)",
@@ -385,7 +385,7 @@
        "answer_line": "Difference = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-6.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -421,7 +421,7 @@
        "answer_line": "5,560 − 927 ___ 5,560 − 1,370",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-7.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -461,7 +461,7 @@
        "answer_line": "The missing number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-8.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Find_missing_numbers",
         "title": "Find missing numbers",
@@ -512,7 +512,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-1.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -553,7 +553,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-2.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -590,7 +590,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-3.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -628,7 +628,7 @@
        "answer_line": "7,000 + 1,000 = ___ Yes No",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-4.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -670,7 +670,7 @@
        "answer_line": "1,600 + 1,400 = ___ 3,000 − 1,400 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-5.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Inverse_operations_add_sub",
         "title": "Inverse operations (addition and subtraction)",
@@ -711,7 +711,7 @@
        "answer_line": "Pages read = ___ Pages left = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-6.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -747,7 +747,7 @@
        "answer_line": "5,560 − 717 ___ 5,560 − 2,380",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-7.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -787,7 +787,7 @@
        "answer_line": "The missing number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-8.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Find_missing_numbers",
         "title": "Find missing numbers",
@@ -961,7 +961,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-1.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -1002,7 +1002,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-2.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -1039,7 +1039,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-3.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -1077,7 +1077,7 @@
        "answer_line": "7,000 + 1,000 = ___ Yes No",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-4.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -1119,7 +1119,7 @@
        "answer_line": "1,700 + 1,400 = ___ 3,100 − 1,400 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-5.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Inverse_operations_add_sub",
         "title": "Inverse operations (addition and subtraction)",
@@ -1160,7 +1160,7 @@
        "answer_line": "Difference = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-6.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -1196,7 +1196,7 @@
        "answer_line": "5,560 − 927 ___ 5,560 − 1,370",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-7.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -1246,7 +1246,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-1.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -1287,7 +1287,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-2.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -1324,7 +1324,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-3.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -1362,7 +1362,7 @@
        "answer_line": "7,000 + 1,000 = ___ Yes No",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-4.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -1404,7 +1404,7 @@
        "answer_line": "1,600 + 1,400 = ___ 3,000 − 1,400 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-5.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Inverse_operations_add_sub",
         "title": "Inverse operations (addition and subtraction)",
@@ -1445,7 +1445,7 @@
        "answer_line": "Pages read = ___ Pages left = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-6.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -1481,7 +1481,7 @@
        "answer_line": "5,560 − 717 ___ 5,560 − 2,380",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-7.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -1636,7 +1636,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-1.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -1677,7 +1677,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-2.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -1714,7 +1714,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-3.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -1752,7 +1752,7 @@
        "answer_line": "7,000 + 1,000 = ___ Yes No",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-4.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -1793,7 +1793,7 @@
        "answer_line": "Difference = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-5.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",
@@ -1839,7 +1839,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-1.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
@@ -1880,7 +1880,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-2.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Add_whole_numbers_more_than_four_digits",
         "title": "Add whole numbers with more than four digits",
@@ -1917,7 +1917,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-3.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Subtract_whole_numbers_more_than_four_digits",
         "title": "Subtract whole numbers with more than four digits",
@@ -1955,7 +1955,7 @@
        "answer_line": "7,000 + 1,000 = ___ Yes No",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-4.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
@@ -1997,7 +1997,7 @@
        "answer_line": "Pages read = ___ Pages left = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-5.png",
+       "image": "/lessons/tests/g4-addition-and-subtraction/paper/G4_NBT_2-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Multi_step_addition_and_subtraction_problems",
         "title": "Multi-step addition and subtraction problems",

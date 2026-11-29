@@ -285,7 +285,7 @@
        "answer_line": "It has ___ sides. It is a",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-pre-1.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
@@ -322,7 +322,7 @@
        "answer_line": "A pentagon has ___ vertices. A hexagon has ___ vertices.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-pre-2.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G1_Count_vertices_on_2D_shapes",
         "title": "Count vertices on 2D shapes",
@@ -358,7 +358,7 @@
        "answer_line": "It is a",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-pre-3.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G1_Draw_2D_shapes",
         "title": "Draw 2D shapes",
@@ -394,7 +394,7 @@
        "answer_line": "A ___ faces B ___ faces",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-pre-4.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G1_Count_faces_on_3D_shapes",
         "title": "Count faces on 3D shapes",
@@ -430,7 +430,7 @@
        "answer_line": "A triangular prism has ___ edges.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-pre-5.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G1_Count_edges_on_3D_shapes",
         "title": "Count edges on 3D shapes",
@@ -467,7 +467,7 @@
        "answer_line": "___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-pre-6.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G1_Count_vertices_on_3D_shapes",
         "title": "Count vertices on 3D shapes",
@@ -508,7 +508,7 @@
        "answer_line": "A B C It is the only one with a .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-pre-7.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G1_Sort_3D_shapes",
         "title": "Sort 3D shapes",
@@ -548,7 +548,7 @@
        "answer_line": "cuboid pyramid cone",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-pre-8.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
         "title": "Make patterns with 2D and 3D shapes",
@@ -593,7 +593,7 @@
        "answer_line": "Yes No It has ___ sides. It is a",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-post-1.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-1.png",
        "source_lesson": {
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
@@ -629,7 +629,7 @@
        "answer_line": "This shape has ___ vertices.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-post-2.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "G1_Count_vertices_on_2D_shapes",
         "title": "Count vertices on 2D shapes",
@@ -666,7 +666,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-post-3.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-3.png",
        "source_lesson": {
         "id": "G1_Draw_2D_shapes",
         "title": "Draw 2D shapes",
@@ -706,7 +706,7 @@
        "answer_line": "False True",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-post-4.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-4.png",
        "source_lesson": {
         "id": "G1_Count_faces_on_3D_shapes",
         "title": "Count faces on 3D shapes",
@@ -746,7 +746,7 @@
        "answer_line": "False True",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-post-5.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-5.png",
        "source_lesson": {
         "id": "G1_Count_edges_on_3D_shapes",
         "title": "Count edges on 3D shapes",
@@ -786,7 +786,7 @@
        "answer_line": "more fewer A cylinder has vertices than a cube.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-post-6.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-6.png",
        "source_lesson": {
         "id": "G1_Count_vertices_on_3D_shapes",
         "title": "Count vertices on 3D shapes",
@@ -827,7 +827,7 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-post-7.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-7.png",
        "source_lesson": {
         "id": "G1_Sort_3D_shapes",
         "title": "Sort 3D shapes",
@@ -866,7 +866,7 @@
        "answer_line": "sphere cube",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-standard-post-8.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-8.png",
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
         "title": "Make patterns with 2D and 3D shapes",
@@ -1082,7 +1082,7 @@
        "answer_line": "It has ___ sides. It is a",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-priority-pre-1.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
@@ -1119,7 +1119,7 @@
        "answer_line": "A pentagon has ___ vertices. A hexagon has ___ vertices.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-priority-pre-2.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G1_Count_vertices_on_2D_shapes",
         "title": "Count vertices on 2D shapes",
@@ -1156,7 +1156,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-priority-pre-3.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G1_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -1192,7 +1192,7 @@
        "answer_line": "A ___ faces B ___ faces",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-priority-pre-4.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G1_Count_faces_on_3D_shapes",
         "title": "Count faces on 3D shapes",
@@ -1233,7 +1233,7 @@
        "answer_line": "A B C It is the only one with a .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-priority-pre-5.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G1_Sort_3D_shapes",
         "title": "Sort 3D shapes",
@@ -1273,7 +1273,7 @@
        "answer_line": "cuboid pyramid cone",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-priority-pre-6.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
         "title": "Make patterns with 2D and 3D shapes",
@@ -1318,7 +1318,7 @@
        "answer_line": "Yes No It has ___ sides. It is a",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-priority-post-1.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-post-1.png",
        "source_lesson": {
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
@@ -1354,7 +1354,7 @@
        "answer_line": "This shape has ___ vertices.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-priority-post-2.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-post-2.png",
        "source_lesson": {
         "id": "G1_Count_vertices_on_2D_shapes",
         "title": "Count vertices on 2D shapes",
@@ -1396,7 +1396,7 @@
        "answer_line": "a) triangle b) trapezoid c) square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-priority-post-3.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-post-3.png",
        "source_lesson": {
         "id": "G1_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -1436,7 +1436,7 @@
        "answer_line": "False True",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-priority-post-4.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-post-4.png",
        "source_lesson": {
         "id": "G1_Count_faces_on_3D_shapes",
         "title": "Count faces on 3D shapes",
@@ -1477,7 +1477,7 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-priority-post-5.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-post-5.png",
        "source_lesson": {
         "id": "G1_Sort_3D_shapes",
         "title": "Sort 3D shapes",
@@ -1516,7 +1516,7 @@
        "answer_line": "sphere cube",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-priority-post-6.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-post-6.png",
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
         "title": "Make patterns with 2D and 3D shapes",
@@ -1748,7 +1748,7 @@
        "answer_line": "It has ___ sides. It is a",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-pre-1.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
@@ -1784,7 +1784,7 @@
        "answer_line": "Yes No It has ___ sides. It is a",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-pre-2.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
@@ -1821,7 +1821,7 @@
        "answer_line": "A pentagon has ___ vertices. A hexagon has ___ vertices.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-pre-3.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G1_Count_vertices_on_2D_shapes",
         "title": "Count vertices on 2D shapes",
@@ -1857,7 +1857,7 @@
        "answer_line": "This shape has ___ vertices.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-pre-4.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G1_Count_vertices_on_2D_shapes",
         "title": "Count vertices on 2D shapes",
@@ -1894,7 +1894,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-pre-5.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G1_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -1936,7 +1936,7 @@
        "answer_line": "a) triangle b) trapezoid c) square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-pre-6.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G1_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -1976,7 +1976,7 @@
        "answer_line": "cuboid pyramid cone",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-pre-7.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
         "title": "Make patterns with 2D and 3D shapes",
@@ -2015,7 +2015,7 @@
        "answer_line": "sphere cube",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-pre-8.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
         "title": "Make patterns with 2D and 3D shapes",
@@ -2061,7 +2061,7 @@
        "answer_line": "A pentagon has ___ sides. A triangle has ___ sides.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-post-1.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-1.png",
        "source_lesson": {
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
@@ -2097,7 +2097,7 @@
        "answer_line": "A has ___ sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-post-2.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-2.png",
        "source_lesson": {
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
@@ -2134,7 +2134,7 @@
        "answer_line": "A pentagon has ___ vertices. A triangle has ___ vertices.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-post-3.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "G1_Count_vertices_on_2D_shapes",
         "title": "Count vertices on 2D shapes",
@@ -2170,7 +2170,7 @@
        "answer_line": "A has ___ vertices.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-post-4.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-4.png",
        "source_lesson": {
         "id": "G1_Count_vertices_on_2D_shapes",
         "title": "Count vertices on 2D shapes",
@@ -2206,7 +2206,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-post-5.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-5.png",
        "source_lesson": {
         "id": "G1_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -2242,7 +2242,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-post-6.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-6.png",
        "source_lesson": {
         "id": "G1_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -2282,7 +2282,7 @@
        "answer_line": "cylinder cone sphere",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-post-7.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-7.png",
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
         "title": "Make patterns with 2D and 3D shapes",
@@ -2321,7 +2321,7 @@
        "answer_line": "sphere cube",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/img/G1_G_1-essential-post-8.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-8.png",
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
         "title": "Make patterns with 2D and 3D shapes",

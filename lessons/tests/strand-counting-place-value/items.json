@@ -57,7 +57,7 @@
        ],
        "read_aloud": "Look at the two sets of apples. Circle the set with more.",
        "picture": "Two boxed rows of apples, one above the other, lined up on the left: 2 apples in the top row, 5 in the bottom row; all apples the same size",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-PK-A1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-A1.png",
        "source_lesson": "pk-compare-amounts"
       },
       {
@@ -83,7 +83,7 @@
        ],
        "read_aloud": "Look at the ten frame. How many counters? Circle the number.",
        "picture": "A ten frame with 7 counters (top row of 5 filled first, then 2 in the bottom row); number cards 6, 7, 8 stacked beside it",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-PK-A2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-A2.png",
        "source_lesson": "pk-represent-6-7-and-8"
       },
       {
@@ -110,7 +110,7 @@
        ],
        "read_aloud": "Here are 4 balls. Here is 1 more ball. How many balls now? Circle the number on the track.",
        "picture": "4 balls in a straight line and 1 green ball beside them; a big number track 1 to 5 under them to circle the answer",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-PK-A3.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-A3.png",
        "source_lesson": "pk-1-more"
       }
      ]
@@ -137,7 +137,7 @@
        ],
        "read_aloud": "Look at the number track. Find 7. What number is 1 less than 7?",
        "picture": "A big number track of 6 boxes, 4 to 9, with 7 circled in blue",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-K-A1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-A1.png",
        "source_lesson": "k-1-less"
       },
       {
@@ -158,7 +158,7 @@
        ],
        "read_aloud": "One ten frame is full. That is 10. The other has 5. Write the number.",
        "picture": "Two ten frames side by side: the first full of 10 red counters, the second with 5 yellow counters",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-K-A2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-A2.png",
        "source_lesson": "k-understand-14-15-and-16"
       },
       {
@@ -182,7 +182,7 @@
        ],
        "read_aloud": "Look at 14 and 19. Which number is smaller? Circle it.",
        "picture": "Two panels side by side: a header card '14' with its ten frames below, and a header card '19' with its ten frames below",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-K-A3.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-A3.png",
        "source_lesson": "k-compare-numbers-to-20"
       }
      ]
@@ -209,7 +209,7 @@
        ],
        "read_aloud": "Count in 10s with me. 20, 30, 40. What number goes where the question mark is?",
        "picture": "A big number track of 4 boxes: 20, 30, 40, then an empty box",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G1-A1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G1-A1.png",
        "source_lesson": "g1-10s-on-the-number-line-to-100"
       },
       {
@@ -231,7 +231,7 @@
        ],
        "read_aloud": "Here are 5 tens and 6 ones. Write the number.",
        "picture": "Base 10: 5 tens rods (columns of 10 yellow cubes) in a row, then 6 single cubes",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G1-A2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G1-A2.png",
        "source_lesson": "g1-recognise-tens-and-ones"
       },
       {
@@ -258,7 +258,7 @@
        ],
        "read_aloud": "Is 63 less than, greater than, or equal to 36? Choose the sign.",
        "picture": "Two small Tens | Ones tables side by side, one showing 63 and one showing 36, each labeled with its number; '63 □ 36' written below",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G1-A3.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G1-A3.png",
        "source_lesson": "g1-compare-numbers"
       }
      ]
@@ -286,7 +286,7 @@
        ],
        "read_aloud": "The whole is 36. One part is 30. Find the missing part.",
        "picture": "A big part-whole model: whole 36 in the top circle, parts 30 and an empty circle below",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G2-A1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G2-A1.png",
        "source_lesson": "g2-partition-numbers-to-100"
       },
       {
@@ -308,7 +308,7 @@
        ],
        "read_aloud": "Look at the place value chart. 7 hundreds, 0 tens and 4 ones. Write the number.",
        "picture": "A Hundreds | Tens | Ones chart with place value counters: 7 hundred counters (100), 0 ten counters (10), 4 one counters (1)",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G2-A2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G2-A2.png",
        "source_lesson": "g2-hundreds-tens-and-ones"
       },
       {
@@ -331,7 +331,7 @@
        ],
        "read_aloud": "Look at the base 10. Find 100 more than 452.",
        "picture": "Base 10 in order, left to right: 4 hundred flats, 5 tens rods, 2 ones cubes",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G2-A3.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G2-A3.png",
        "source_lesson": "g2-find-1-10-or-100-more-or-less"
       }
      ]
@@ -361,7 +361,7 @@
        ],
        "read_aloud": "Look at the counters. Write the number shown.",
        "picture": "Place value counters grouped by value: 3 counters labeled 100, 5 labeled 10, 2 labeled 1",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G3-A1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-A1.png",
        "source_lesson": "g3-represent-numbers-to-1000"
       },
       {
@@ -382,7 +382,7 @@
        ],
        "read_aloud": "Round 640 to the nearest 100. Is it closer to 600 or 700?",
        "picture": "A rounding number line from 600 to 700 with 10 intervals, 600, 650 and 700 labeled, the halfway mark a tall red line labeled 'halfway', and 640 marked",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G3-A2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-A2.png",
        "source_lesson": "g3-round-to-the-nearest-100"
       },
       {
@@ -409,7 +409,7 @@
        ],
        "read_aloud": "Which number rounds to 560 when you round to the nearest 10? 554, 555, or 566?",
        "picture": "None: the lesson problem has no picture; the three numbers are printed to circle",
-       "image": null,
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-A3.png",
        "source_lesson": "g3-round-to-the-nearest-10"
       }
      ]
@@ -439,7 +439,7 @@
        ],
        "read_aloud": "Look at the number line from 70,000 to 80,000. What number is the arrow pointing to?",
        "picture": "A number line from 70,000 to 80,000 with a mark every 1,000 (only the ends labeled) and an arrow above 73,000",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G4-A1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-A1.png",
        "source_lesson": "g4-numbers-to-100000"
       },
       {
@@ -462,7 +462,7 @@
        ],
        "read_aloud": "Round 6,712 to the nearest 1,000. Is it closer to 6,000 or 7,000?",
        "picture": "A rounding number line from 6,000 to 7,000 with marks every 100, the halfway point 6,500 dashed in blue, and 6,712 shown as a red arrow",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G4-A2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-A2.png",
        "source_lesson": "g4-round-to-the-nearest-10-100-or-1000"
       },
       {
@@ -486,7 +486,7 @@
        ],
        "read_aloud": "Look at the place value chart. Find 10,000 more than 53,742.",
        "picture": "A place value chart (TTh, Th, H, T, O) with the digits of 53,742 and the ten thousands column highlighted in yellow",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G4-A3.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-A3.png",
        "source_lesson": "g4-10-100-1000-10000-100000-more-or-less"
       }
      ]
@@ -516,7 +516,7 @@
        ],
        "read_aloud": "Look at the number 2,573,104. What is the value of the 7?",
        "picture": "A grouped place value chart (Millions | Thousands | Ones, each with H T O) showing the digits of 2,573,104",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G5-A1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G5-A1.png",
        "source_lesson": "g5-numbers-to-10000000"
       },
       {
@@ -543,7 +543,7 @@
        ],
        "read_aloud": "Is 385,214 less than, greater than, or equal to 385,124? Choose the sign.",
        "picture": "A place value chart (HTh, TTh, Th, H, T, O) with 385,214 on the top row and 385,124 below it, the hundreds column highlighted in yellow",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G5-A2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G5-A2.png",
        "source_lesson": "g5-compare-and-order-any-integers"
       },
       {
@@ -567,7 +567,7 @@
        ],
        "read_aloud": "Find 163 times 100.",
        "picture": "A digit chart (HTh, TTh, Th, H, T, O) with 163 on the top row, empty boxes on the row below, and arrows moving each digit 2 places to the left, labeled × 100",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G5-A3.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G5-A3.png",
        "source_lesson": "g5-powers-of-10"
       }
      ]
@@ -605,7 +605,7 @@
        ],
        "read_aloud": "Look at the two sets of apples. Circle the set with more.",
        "picture": "Two boxed rows of apples, one above the other, lined up on the left: 5 apples in the top row, 1 in the bottom row; all apples the same size",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-PK-B1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-B1.png",
        "source_lesson": "pk-compare-amounts"
       },
       {
@@ -631,7 +631,7 @@
        ],
        "read_aloud": "Look at the ten frame. How many counters? Circle the number.",
        "picture": "A ten frame with 8 counters (top row of 5 filled first, then 3 in the bottom row); number cards 6, 7, 8 stacked beside it",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-PK-B2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-B2.png",
        "source_lesson": "pk-represent-6-7-and-8"
       },
       {
@@ -658,7 +658,7 @@
        ],
        "read_aloud": "Here are 3 balls. Here is 1 more ball. How many balls now? Circle the number on the track.",
        "picture": "3 balls in a straight line and 1 green ball beside them; a big number track 1 to 5 under them to circle the answer",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-PK-B3.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-B3.png",
        "source_lesson": "pk-1-more"
       }
      ]
@@ -685,7 +685,7 @@
        ],
        "read_aloud": "Look at the number track. Find 6. What number is 1 less than 6?",
        "picture": "A big number track of 6 boxes, 3 to 8, with 6 circled in blue",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-K-B1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-B1.png",
        "source_lesson": "k-1-less"
       },
       {
@@ -706,7 +706,7 @@
        ],
        "read_aloud": "One ten frame is full. That is 10. The other has 3. Write the number.",
        "picture": "Two ten frames side by side: the first full of 10 red counters, the second with 3 yellow counters",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-K-B2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-B2.png",
        "source_lesson": "k-understand-14-15-and-16"
       },
       {
@@ -730,7 +730,7 @@
        ],
        "read_aloud": "Look at 17 and 12. Which number is smaller? Circle it.",
        "picture": "Two panels side by side: a header card '17' with its ten frames below, and a header card '12' with its ten frames below",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-K-B3.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-B3.png",
        "source_lesson": "k-compare-numbers-to-20"
       }
      ]
@@ -757,7 +757,7 @@
        ],
        "read_aloud": "Count in 10s with me. 50, 60, 70. What number goes where the question mark is?",
        "picture": "A big number track of 4 boxes: 50, 60, 70, then an empty box",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G1-B1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G1-B1.png",
        "source_lesson": "g1-10s-on-the-number-line-to-100"
       },
       {
@@ -779,7 +779,7 @@
        ],
        "read_aloud": "Here are 6 tens and 2 ones. Write the number.",
        "picture": "Base 10: 6 tens rods (columns of 10 yellow cubes) in a row, then 2 single cubes",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G1-B2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G1-B2.png",
        "source_lesson": "g1-recognise-tens-and-ones"
       },
       {
@@ -806,7 +806,7 @@
        ],
        "read_aloud": "Is 29 less than, greater than, or equal to 41? Choose the sign.",
        "picture": "Two small Tens | Ones tables side by side, one showing 29 and one showing 41, each labeled with its number; '29 □ 41' written below",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G1-B3.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G1-B3.png",
        "source_lesson": "g1-compare-numbers"
       }
      ]
@@ -834,7 +834,7 @@
        ],
        "read_aloud": "The whole is 54. One part is 50. Find the missing part.",
        "picture": "A big part-whole model: whole 54 in the top circle, parts 50 and an empty circle below",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G2-B1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G2-B1.png",
        "source_lesson": "g2-partition-numbers-to-100"
       },
       {
@@ -856,7 +856,7 @@
        ],
        "read_aloud": "Look at the place value chart. 6 hundreds, 4 tens and 0 ones. Write the number.",
        "picture": "A Hundreds | Tens | Ones chart with place value counters: 6 hundred counters (100), 4 ten counters (10), 0 one counters (1)",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G2-B2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G2-B2.png",
        "source_lesson": "g2-hundreds-tens-and-ones"
       },
       {
@@ -879,7 +879,7 @@
        ],
        "read_aloud": "Look at the base 10. Find 100 more than 627.",
        "picture": "Base 10 in order, left to right: 6 hundred flats, 2 tens rods, 7 ones cubes",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G2-B3.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G2-B3.png",
        "source_lesson": "g2-find-1-10-or-100-more-or-less"
       }
      ]
@@ -909,7 +909,7 @@
        ],
        "read_aloud": "Look at the counters. Write the number shown.",
        "picture": "Place value counters grouped by value: 6 counters labeled 100, 2 labeled 10, 8 labeled 1",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G3-B1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-B1.png",
        "source_lesson": "g3-represent-numbers-to-1000"
       },
       {
@@ -930,7 +930,7 @@
        ],
        "read_aloud": "Round 370 to the nearest 100. Is it closer to 300 or 400?",
        "picture": "A rounding number line from 300 to 400 with 10 intervals, 300, 350 and 400 labeled, the halfway mark a tall red line labeled 'halfway', and 370 marked",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G3-B2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-B2.png",
        "source_lesson": "g3-round-to-the-nearest-100"
       },
       {
@@ -957,7 +957,7 @@
        ],
        "read_aloud": "Which number rounds to 430 when you round to the nearest 10? 424, 425, or 436?",
        "picture": "None: the lesson problem has no picture; the three numbers are printed to circle",
-       "image": null,
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-B3.png",
        "source_lesson": "g3-round-to-the-nearest-10"
       }
      ]
@@ -987,7 +987,7 @@
        ],
        "read_aloud": "Look at the number line from 20,000 to 30,000. What number is the arrow pointing to?",
        "picture": "A number line from 20,000 to 30,000 with a mark every 1,000 (only the ends labeled) and an arrow above 26,000",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G4-B1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-B1.png",
        "source_lesson": "g4-numbers-to-100000"
       },
       {
@@ -1010,7 +1010,7 @@
        ],
        "read_aloud": "Round 3,481 to the nearest 1,000. Is it closer to 3,000 or 4,000?",
        "picture": "A rounding number line from 3,000 to 4,000 with marks every 100, the halfway point 3,500 dashed in blue, and 3,481 shown as a red arrow",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G4-B2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-B2.png",
        "source_lesson": "g4-round-to-the-nearest-10-100-or-1000"
       },
       {
@@ -1034,7 +1034,7 @@
        ],
        "read_aloud": "Look at the place value chart. Find 10,000 more than 46,219.",
        "picture": "A place value chart (TTh, Th, H, T, O) with the digits of 46,219 and the ten thousands column highlighted in yellow",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G4-B3.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-B3.png",
        "source_lesson": "g4-10-100-1000-10000-100000-more-or-less"
       }
      ]
@@ -1064,7 +1064,7 @@
        ],
        "read_aloud": "Look at the number 3,268,450. What is the value of the 6?",
        "picture": "A grouped place value chart (Millions | Thousands | Ones, each with H T O) showing the digits of 3,268,450",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G5-B1.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G5-B1.png",
        "source_lesson": "g5-numbers-to-10000000"
       },
       {
@@ -1091,7 +1091,7 @@
        ],
        "read_aloud": "Is 602,731 less than, greater than, or equal to 620,371? Choose the sign.",
        "picture": "A place value chart (HTh, TTh, Th, H, T, O) with 602,731 on the top row and 620,371 below it, the ten thousands column highlighted in yellow",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G5-B2.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G5-B2.png",
        "source_lesson": "g5-compare-and-order-any-integers"
       },
       {
@@ -1115,7 +1115,7 @@
        ],
        "read_aloud": "Find 52 times 1,000.",
        "picture": "A digit chart (HTh, TTh, Th, H, T, O) with 52 on the top row, empty boxes on the row below, and arrows moving each digit 3 places to the left, labeled × 1,000",
-       "image": "lessons/tests/strand-counting-place-value/img/CPV-G5-B3.png",
+       "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G5-B3.png",
        "source_lesson": "g5-powers-of-10"
       }
      ]

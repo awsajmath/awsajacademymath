@@ -794,7 +794,7 @@
        "read_aloud": "Say: \"Circle the picture that shows zero.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-1.png",
        "source_lesson": {
         "id": "PK_Introduce_zero",
         "title": "Introduce zero",
@@ -829,7 +829,7 @@
        "read_aloud": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-2.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
         "title": "Conceptual subitising to 5",
@@ -864,7 +864,7 @@
        "read_aloud": "Say: \"1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-3.png",
        "source_lesson": {
         "id": "PK_Make_pairs_odd_and_even",
         "title": "Make pairs-odd and even",
@@ -900,7 +900,7 @@
        "read_aloud": "Say: \"2 here and 5 here. How many altogether?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-4.png",
        "source_lesson": {
         "id": "PK_Combine_2_groups",
         "title": "Combine 2 groups",
@@ -935,7 +935,7 @@
        "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-5.png",
        "source_lesson": {
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
@@ -973,7 +973,7 @@
        "read_aloud": "Say: \"1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-6.png",
        "source_lesson": {
         "id": "PK_Bonds_to_10_2_parts",
         "title": "Bonds to 10 (2 parts)",
@@ -1008,7 +1008,7 @@
        "read_aloud": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-7.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_10_13",
         "title": "Build numbers beyond 10 (10 -13)",
@@ -1043,7 +1043,7 @@
        "read_aloud": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-8.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_patterns",
         "title": "Verbal counting patterns",
@@ -1087,7 +1087,7 @@
        "read_aloud": "Say: \"Circle the bowl with zero fish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-1.png",
        "source_lesson": {
         "id": "PK_Introduce_zero",
         "title": "Introduce zero",
@@ -1122,7 +1122,7 @@
        "read_aloud": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-2.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
         "title": "Conceptual subitising to 5",
@@ -1157,7 +1157,7 @@
        "read_aloud": "Say: \"Draw a loop around each pair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-3.png",
        "source_lesson": {
         "id": "PK_Make_pairs_odd_and_even",
         "title": "Make pairs-odd and even",
@@ -1192,7 +1192,7 @@
        "read_aloud": "Say: \"Count each group. Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-4.png",
        "source_lesson": {
         "id": "PK_Combine_2_groups",
         "title": "Combine 2 groups",
@@ -1227,7 +1227,7 @@
        "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-5.png",
        "source_lesson": {
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
@@ -1265,7 +1265,7 @@
        "read_aloud": "Say: \"Draw counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-6.png",
        "source_lesson": {
         "id": "PK_Bonds_to_10_2_parts",
         "title": "Bonds to 10 (2 parts)",
@@ -1300,7 +1300,7 @@
        "read_aloud": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-7.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_10_13",
         "title": "Build numbers beyond 10 (10 -13)",
@@ -1335,7 +1335,7 @@
        "read_aloud": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-8.png",
        "source_lesson": {
         "id": "PK_Verbal_counting_patterns",
         "title": "Verbal counting patterns",

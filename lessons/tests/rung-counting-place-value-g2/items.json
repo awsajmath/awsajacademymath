@@ -276,7 +276,7 @@
        "read_aloud": "Say: \"Draw 52 with lines and dots.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
         "title": "Represent numbers to 100",
@@ -310,7 +310,7 @@
        "read_aloud": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Read the answer line: \"blank balloons\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -347,7 +347,7 @@
        "read_aloud": "Say: \"Write the numeral for 20 + 5 + 600.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -388,7 +388,7 @@
        "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -423,7 +423,7 @@
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"blank hundreds blank tens blank ones The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-pre-5.png",
        "source_lesson": {
         "id": "G2_Hundreds_tens_and_ones",
         "title": "Hundreds, tens and ones",
@@ -457,7 +457,7 @@
        "read_aloud": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-pre-6.png",
        "source_lesson": {
         "id": "G2_Count_in_50s",
         "title": "Count in 50s",
@@ -492,7 +492,7 @@
        "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Read the answer line: \"Each interval is worth blank It counts up in blank s.\". Do not read out numbers that are only in the picture.",
        "model_boxes": true,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-pre-7.png",
        "source_lesson": {
         "id": "G2_Number_line_to_100",
         "title": "Number line to 100",
@@ -527,7 +527,7 @@
        "read_aloud": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-pre-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-pre-8.png",
        "source_lesson": {
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
@@ -570,7 +570,7 @@
        "read_aloud": "Say: \"Count the tens and ones.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-post-1.png",
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
         "title": "Represent numbers to 100",
@@ -604,7 +604,7 @@
        "read_aloud": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Read the answer line: \"blank balloons\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-post-2.png",
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -641,7 +641,7 @@
        "read_aloud": "Say: \"Write the numeral for 10 + 5 + 600.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-post-3.png",
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -681,7 +681,7 @@
        "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-post-4.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -715,7 +715,7 @@
        "read_aloud": "Say: \"Tiny says, “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny correct?\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-post-5.png",
        "source_lesson": {
         "id": "G2_Hundreds_tens_and_ones",
         "title": "Hundreds, tens and ones",
@@ -749,7 +749,7 @@
        "read_aloud": "Say: \"Count in 50s. Fill in the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-post-6.png",
        "source_lesson": {
         "id": "G2_Count_in_50s",
         "title": "Count in 50s",
@@ -785,7 +785,7 @@
        "read_aloud": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-post-7.png",
        "source_lesson": {
         "id": "G2_Number_line_to_100",
         "title": "Number line to 100",
@@ -821,7 +821,7 @@
        "read_aloud": "Say: \"Estimate where 250 belongs. Draw an arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g2/img/RUNG_counting-place-value_G2-rung-post-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-g2/paper/RUNG_counting-place-value_G2-rung-post-8.png",
        "source_lesson": {
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",

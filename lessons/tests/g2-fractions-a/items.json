@@ -136,7 +136,7 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-1.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -172,7 +172,7 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-2.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -208,7 +208,7 @@
        "answer_line": "___ thirds = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-3.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -248,7 +248,7 @@
        "answer_line": "1 third 1 half 2 halves",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-4.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -294,7 +294,7 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-1.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -330,7 +330,7 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-2.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -366,7 +366,7 @@
        "answer_line": "___ halves = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-3.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -402,7 +402,7 @@
        "answer_line": "I shade ___ more thirds.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-4.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -530,7 +530,7 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-1.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -566,7 +566,7 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-2.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -602,7 +602,7 @@
        "answer_line": "___ thirds = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-3.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -642,7 +642,7 @@
        "answer_line": "1 third 1 half 2 halves",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-4.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -688,7 +688,7 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-1.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -724,7 +724,7 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-2.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -760,7 +760,7 @@
        "answer_line": "___ halves = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-3.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -796,7 +796,7 @@
        "answer_line": "I shade ___ more thirds.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-4.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -924,7 +924,7 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-1.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -960,7 +960,7 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-2.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -996,7 +996,7 @@
        "answer_line": "___ thirds = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-3.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -1036,7 +1036,7 @@
        "answer_line": "1 third 1 half 2 halves",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-4.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -1082,7 +1082,7 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-1.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -1118,7 +1118,7 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-2.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -1154,7 +1154,7 @@
        "answer_line": "___ halves = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-3.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -1190,7 +1190,7 @@
        "answer_line": "I shade ___ more thirds.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-4.png",
+       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",

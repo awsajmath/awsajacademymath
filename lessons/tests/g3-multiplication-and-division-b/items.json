@@ -208,7 +208,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-1.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Multiply_by_1_and_0",
         "title": "Multiply by 1 and 0",
@@ -247,7 +247,7 @@
        "answer_line": "40 ÷ 1 = ___ 8 ÷ 8 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-2.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Divide_a_number_by_1_and_itself",
         "title": "Divide a number by 1 and itself",
@@ -286,7 +286,7 @@
        "answer_line": "55 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
@@ -324,7 +324,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
@@ -360,7 +360,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-5.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
@@ -397,7 +397,7 @@
        "answer_line": "7 × 9 = 7 × 3 × ___ = 21 × ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_Use_factor_pairs",
         "title": "Use factor pairs",
@@ -435,7 +435,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G3_Correspondence_problems",
         "title": "Correspondence problems",
@@ -475,7 +475,7 @@
        "answer_line": "10 × 4 = ___ 8 × 4 = ___ ___ + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-8.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G3_Efficient_multiplication",
         "title": "Efficient multiplication",
@@ -521,7 +521,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-1.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Multiply_by_1_and_0",
         "title": "Multiply by 1 and 0",
@@ -560,7 +560,7 @@
        "answer_line": "50 ÷ 1 = ___ 7 ÷ 7 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-2.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Divide_a_number_by_1_and_itself",
         "title": "Divide a number by 1 and itself",
@@ -599,7 +599,7 @@
        "answer_line": "95 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
@@ -637,7 +637,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
@@ -674,7 +674,7 @@
        "answer_line": "5 × ___ = 35 ___ ÷ 4 = 8",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-5.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
@@ -711,7 +711,7 @@
        "answer_line": "12 × 7 = 2 × 6 × 7 = 2 × ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-post-6.png",
        "source_lesson": {
         "id": "G3_Use_factor_pairs",
         "title": "Use factor pairs",
@@ -749,7 +749,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-post-7.png",
        "source_lesson": {
         "id": "G3_Correspondence_problems",
         "title": "Correspondence problems",
@@ -790,7 +790,7 @@
        "answer_line": "7 × 10 = ___ ___ − 7 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-8.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-standard-post-8.png",
        "source_lesson": {
         "id": "G3_Efficient_multiplication",
         "title": "Efficient multiplication",
@@ -965,7 +965,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-1.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Multiply_by_1_and_0",
         "title": "Multiply by 1 and 0",
@@ -1003,7 +1003,7 @@
        "answer_line": "55 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-2.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
@@ -1041,7 +1041,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
@@ -1078,7 +1078,7 @@
        "answer_line": "5 × 4 = ___ ___ − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
@@ -1114,7 +1114,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-5.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
@@ -1151,7 +1151,7 @@
        "answer_line": "7 × 9 = 7 × 3 × ___ = 21 × ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Use_factor_pairs",
         "title": "Use factor pairs",
@@ -1189,7 +1189,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_Correspondence_problems",
         "title": "Correspondence problems",
@@ -1239,7 +1239,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-1.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Multiply_by_1_and_0",
         "title": "Multiply by 1 and 0",
@@ -1277,7 +1277,7 @@
        "answer_line": "95 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-2.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
@@ -1315,7 +1315,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
@@ -1352,7 +1352,7 @@
        "answer_line": "16 + 12 = ___ ___ ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
@@ -1389,7 +1389,7 @@
        "answer_line": "5 × ___ = 35 ___ ÷ 4 = 8",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-5.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
@@ -1426,7 +1426,7 @@
        "answer_line": "12 × 7 = 2 × 6 × 7 = 2 × ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Use_factor_pairs",
         "title": "Use factor pairs",
@@ -1464,7 +1464,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-priority-post-7.png",
        "source_lesson": {
         "id": "G3_Correspondence_problems",
         "title": "Correspondence problems",
@@ -1649,7 +1649,7 @@
        "answer_line": "55 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-1.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
@@ -1687,7 +1687,7 @@
        "answer_line": "7 × 4 = (5 × 4) + (2 × 4) = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-2.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
@@ -1723,7 +1723,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
@@ -1759,7 +1759,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
@@ -1796,7 +1796,7 @@
        "answer_line": "5 × 4 = ___ ___ − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-5.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
@@ -1833,7 +1833,7 @@
        "answer_line": "16 + 12 = ___ ___ ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
@@ -1869,7 +1869,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-7.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-pre-7.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
@@ -1906,7 +1906,7 @@
        "answer_line": "5 × ___ = 35 ___ ÷ 4 = 8",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-8.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-pre-8.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
@@ -1951,7 +1951,7 @@
        "answer_line": "95 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-1.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
@@ -1990,7 +1990,7 @@
        "answer_line": "2 × 5 = ___ 5 × 2 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-2.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
@@ -2026,7 +2026,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-3.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
@@ -2062,7 +2062,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
@@ -2098,7 +2098,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
@@ -2135,7 +2135,7 @@
        "answer_line": "3 × 8 = ___ 40 − ___ = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-post-6.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
@@ -2171,7 +2171,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-7.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-post-7.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
@@ -2208,7 +2208,7 @@
        "answer_line": "___ × ___ = 12",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-8.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/paper/G3_OA_2-essential-post-8.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",

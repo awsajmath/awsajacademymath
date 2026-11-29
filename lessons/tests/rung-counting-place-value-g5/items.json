@@ -138,7 +138,7 @@
        "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/paper/RUNG_counting-place-value_G5-rung-pre-1.png",
        "source_lesson": {
         "id": "G5_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
@@ -173,7 +173,7 @@
        "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"1060325 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g5/paper/RUNG_counting-place-value_G5-rung-pre-2.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -209,7 +209,7 @@
        "read_aloud": "Say: \"Write 2,615,307 in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/paper/RUNG_counting-place-value_G5-rung-pre-3.png",
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
@@ -244,7 +244,7 @@
        "read_aloud": "Say: \"Find 67 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/paper/RUNG_counting-place-value_G5-rung-pre-4.png",
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -282,7 +282,7 @@
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/paper/RUNG_counting-place-value_G5-rung-pre-5.png",
        "source_lesson": {
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",
@@ -328,7 +328,7 @@
        "read_aloud": "Say: \"Partition 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/paper/RUNG_counting-place-value_G5-rung-post-1.png",
        "source_lesson": {
         "id": "G5_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
@@ -363,7 +363,7 @@
        "read_aloud": "Say: \"Write the number with commas.\" Read the answer line: \"1360345 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g5/paper/RUNG_counting-place-value_G5-rung-post-2.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -400,7 +400,7 @@
        "read_aloud": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/paper/RUNG_counting-place-value_G5-rung-post-3.png",
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
@@ -435,7 +435,7 @@
        "read_aloud": "Say: \"Find 77 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/paper/RUNG_counting-place-value_G5-rung-post-4.png",
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -473,7 +473,7 @@
        "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g5/paper/RUNG_counting-place-value_G5-rung-post-5.png",
        "source_lesson": {
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",

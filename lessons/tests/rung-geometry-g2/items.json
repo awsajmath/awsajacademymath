@@ -245,7 +245,7 @@
        "read_aloud": "Say: \"Use your ruler. Draw a line 3 cm long.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
@@ -287,7 +287,7 @@
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-2.png",
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
@@ -322,7 +322,7 @@
        "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-3.png",
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
@@ -358,7 +358,7 @@
        "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-4.png",
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
@@ -393,7 +393,7 @@
        "read_aloud": "Say: \"How many straws and clay balls make a square-based pyramid?\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-5.png",
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-5.png",
        "source_lesson": {
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
@@ -428,7 +428,7 @@
        "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-6.png",
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-6.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
@@ -462,7 +462,7 @@
        "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-7.png",
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-7.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
@@ -505,7 +505,7 @@
        "read_aloud": "Say: \"Use your ruler. Draw a line 4 cm long.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-1.png",
        "source_lesson": {
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
@@ -547,7 +547,7 @@
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-2.png",
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-2.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
@@ -583,7 +583,7 @@
        "read_aloud": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-3.png",
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-3.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
@@ -618,7 +618,7 @@
        "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-4.png",
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-4.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
@@ -653,7 +653,7 @@
        "read_aloud": "Say: \"Count the straws and the clay balls.\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-5.png",
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-5.png",
        "source_lesson": {
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
@@ -688,7 +688,7 @@
        "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-6.png",
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-6.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
@@ -722,7 +722,7 @@
        "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-7.png",
+       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-7.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",

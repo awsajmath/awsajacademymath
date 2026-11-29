@@ -457,7 +457,7 @@
        "read_aloud": "Say: \"Use a part-whole model: 868 ÷ 4.\" Point to the picture. Read the answer line: \"800 ÷ 4 = blank 68 ÷ 4 = blank 868 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-1.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -491,7 +491,7 @@
        "read_aloud": "Say: \"The bar shows 85 × 5 = 425. Work out 85 × 6.\" Point to the picture. Read the answer line: \"85 × 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-2.png",
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
@@ -526,7 +526,7 @@
        "read_aloud": "Say: \"Draw the arrows. 55 ÷ 100 = ?\" Point to the picture. Read the answer line: \"55 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-3.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -563,7 +563,7 @@
        "read_aloud": "Say: \"Work out 57 + 35 in your head. Say your strategy.\" Read the answer line: \"57 + 35 = blank I used blankblankblankblankblankblankblank_\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-4.png",
        "source_lesson": {
         "id": "G5_Mental_calculations_and_estimation",
         "title": "Mental calculations and estimation",
@@ -597,7 +597,7 @@
        "read_aloud": "Say: \"Work it out: 25 + 9 × 13\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-5.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -631,7 +631,7 @@
        "read_aloud": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-6.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -666,7 +666,7 @@
        "read_aloud": "Say: \"A garden bed is 6 m long and 4 m wide. Find the area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-7.png",
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -701,7 +701,7 @@
        "read_aloud": "Say: \"5 tickets cost QR 6.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-8.png",
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -741,7 +741,7 @@
        "read_aloud": "Say: \"0.5 is greater than 0.48. Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-pre-9.png",
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
@@ -788,7 +788,7 @@
        "read_aloud": "Say: \"Use a part-whole model: 840 ÷ 4.\" Point to the picture. Read the answer line: \"800 ÷ 4 = blank 40 ÷ 4 = blank 840 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-1.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -822,7 +822,7 @@
        "read_aloud": "Say: \"The bar shows 25 × 4 = 100. Work out 25 × 5.\" Point to the picture. Read the answer line: \"25 × 5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-2.png",
        "source_lesson": {
         "id": "G5_Reason_from_known_facts",
         "title": "Reason from known facts",
@@ -857,7 +857,7 @@
        "read_aloud": "Say: \"Draw the arrows. 45 ÷ 100 = ?\" Point to the picture. Read the answer line: \"45 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-3.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -895,7 +895,7 @@
        "read_aloud": "Say: \"Estimate 790 − 210.\" Read the answer line: \"≈ blank − blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-4.png",
        "source_lesson": {
         "id": "G5_Mental_calculations_and_estimation",
         "title": "Mental calculations and estimation",
@@ -929,7 +929,7 @@
        "read_aloud": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-5.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
@@ -963,7 +963,7 @@
        "read_aloud": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-6.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -998,7 +998,7 @@
        "read_aloud": "Say: \"Find the perimeter of the garden bed.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-7.png",
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -1033,7 +1033,7 @@
        "read_aloud": "Say: \"5 tickets cost QR 9.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-8.png",
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -1073,7 +1073,7 @@
        "read_aloud": "Say: \"0.8 is greater than 0.78. Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/paper/RUNG_multiplication-division-operations_G5-rung-post-9.png",
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",

@@ -385,7 +385,7 @@
        "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-1.png",
+       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-pre-1.png",
        "source_lesson": {
         "id": "PK_My_day_and_night",
         "title": "My day and night",
@@ -420,7 +420,7 @@
        "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-2.png",
+       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-pre-2.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
@@ -454,7 +454,7 @@
        "read_aloud": "Say: \"Circle the shape that will roll down the ramp.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-3.png",
+       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-pre-3.png",
        "source_lesson": {
         "id": "PK_Use_3_D_shapes_for_tasks",
         "title": "Use 3-D shapes for tasks",
@@ -489,7 +489,7 @@
        "read_aloud": "Say: \"1. Show the same pattern. 2. Show the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-4.png",
+       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-pre-4.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_patterns",
         "title": "Copy and continue patterns",
@@ -523,7 +523,7 @@
        "read_aloud": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-5.png",
+       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-pre-5.png",
        "source_lesson": {
         "id": "PK_Manipulate_shapes",
         "title": "Manipulate shapes",
@@ -557,7 +557,7 @@
        "read_aloud": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-6.png",
+       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-pre-6.png",
        "source_lesson": {
         "id": "PK_Replicate_and_build_scenes_and_constructions",
         "title": "Replicate and build scenes and constructions",
@@ -601,7 +601,7 @@
        "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-1.png",
+       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-post-1.png",
        "source_lesson": {
         "id": "PK_My_day_and_night",
         "title": "My day and night",
@@ -636,7 +636,7 @@
        "read_aloud": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-2.png",
+       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-post-2.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
@@ -670,7 +670,7 @@
        "read_aloud": "Say: \"Circle the best shape for a ball game.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-3.png",
+       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-post-3.png",
        "source_lesson": {
         "id": "PK_Use_3_D_shapes_for_tasks",
         "title": "Use 3-D shapes for tasks",
@@ -705,7 +705,7 @@
        "read_aloud": "Say: \"Color the next bead.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-4.png",
+       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-post-4.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_patterns",
         "title": "Copy and continue patterns",
@@ -739,7 +739,7 @@
        "read_aloud": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-5.png",
+       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-post-5.png",
        "source_lesson": {
         "id": "PK_Manipulate_shapes",
         "title": "Manipulate shapes",
@@ -773,7 +773,7 @@
        "read_aloud": "Say: \"Color the tower the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-6.png",
+       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-post-6.png",
        "source_lesson": {
         "id": "PK_Replicate_and_build_scenes_and_constructions",
         "title": "Replicate and build scenes and constructions",

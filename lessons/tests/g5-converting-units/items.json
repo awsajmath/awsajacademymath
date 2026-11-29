@@ -179,7 +179,7 @@
        "answer_line": "kg mL L",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-1.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -217,7 +217,7 @@
        "answer_line": "4 km = ___ m 9 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-2.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -260,7 +260,7 @@
        "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-3.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -296,7 +296,7 @@
        "answer_line": "20 miles ≈ ___ km",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-4.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Miles_and_kilometres",
         "title": "Miles and kilometers",
@@ -332,7 +332,7 @@
        "answer_line": "7 feet = ___ inches",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-5.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -384,7 +384,7 @@
        "answer_line": "a) 150 g b) 150 kg c) 15 kg d) 2 t",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-1.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -421,7 +421,7 @@
        "answer_line": "1.5 m = ___ cm ___ is greater.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-2.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -464,7 +464,7 @@
        "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-3.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -500,7 +500,7 @@
        "answer_line": "20 miles ≈ ___ km",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-4.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Miles_and_kilometres",
         "title": "Miles and kilometers",
@@ -536,7 +536,7 @@
        "answer_line": "160 ounces = ___ pounds",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-5.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -722,7 +722,7 @@
        "answer_line": "kg mL L",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-1.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -764,7 +764,7 @@
        "answer_line": "mL cm L g",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-2.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -802,7 +802,7 @@
        "answer_line": "4 km = ___ m 9 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-3.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -839,7 +839,7 @@
        "answer_line": "1.5 m = ___ cm ___ is greater.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-4.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -882,7 +882,7 @@
        "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-5.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -918,7 +918,7 @@
        "answer_line": "7 feet = ___ inches",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-6.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -954,7 +954,7 @@
        "answer_line": "160 ounces = ___ pounds",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-7.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -1006,7 +1006,7 @@
        "answer_line": "a) 150 g b) 150 kg c) 15 kg d) 2 t",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-1.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -1045,7 +1045,7 @@
        "answer_line": "km m",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-2.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
@@ -1083,7 +1083,7 @@
        "answer_line": "2 km = ___ m 7 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-3.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1121,7 +1121,7 @@
        "answer_line": "5 kg = ___ g 3 L = ___ mL",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-4.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1164,7 +1164,7 @@
        "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-5.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -1200,7 +1200,7 @@
        "answer_line": "___ ounces",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-6.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -1236,7 +1236,7 @@
        "answer_line": "1 foot = ___ inches",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-7.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-7.png",
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -1386,7 +1386,7 @@
        "answer_line": "4 km = ___ m 9 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-pre-1.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1423,7 +1423,7 @@
        "answer_line": "1.5 m = ___ cm ___ is greater.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-pre-2.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1466,7 +1466,7 @@
        "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-pre-3.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -1502,7 +1502,7 @@
        "answer_line": "7 feet = ___ inches",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-pre-4.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -1538,7 +1538,7 @@
        "answer_line": "160 ounces = ___ pounds",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-pre-5.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -1585,7 +1585,7 @@
        "answer_line": "2 km = ___ m 7 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-post-1.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1623,7 +1623,7 @@
        "answer_line": "5 kg = ___ g 3 L = ___ mL",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-post-2.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
@@ -1666,7 +1666,7 @@
        "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-post-3.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -1702,7 +1702,7 @@
        "answer_line": "___ ounces",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-post-4.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",
@@ -1738,7 +1738,7 @@
        "answer_line": "1 foot = ___ inches",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-post-5.png",
+       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Imperial_measures",
         "title": "Imperial measures",

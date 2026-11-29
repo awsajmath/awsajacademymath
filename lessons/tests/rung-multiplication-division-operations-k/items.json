@@ -111,7 +111,7 @@
        "read_aloud": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -146,7 +146,7 @@
        "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -181,7 +181,7 @@
        "read_aloud": "Say: \"How many muffins?\" Point to the picture. Read the answer line: \"There are blank trays of 10. There are blank muffins.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -225,7 +225,7 @@
        "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank altogether.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -260,7 +260,7 @@
        "read_aloud": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -294,7 +294,7 @@
        "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",

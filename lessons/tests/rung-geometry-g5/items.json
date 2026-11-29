@@ -199,7 +199,7 @@
        "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-1.png",
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-pre-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -237,7 +237,7 @@
        "read_aloud": "Say: \"Write the coordinates of a point 5 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-pre-2.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -275,7 +275,7 @@
        "read_aloud": "Say: \"Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.\" Read the answer line: \"The 3rd angle is blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-pre-3.png",
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
         "title": "Draw shapes accurately",
@@ -316,7 +316,7 @@
        "read_aloud": "Say: \"Which tool do you use to draw a 45° angle? Circle.\" Read the choices: \"a) a ruler\", \"b) a protractor\", \"c) squared paper\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-pre-4.png",
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
         "title": "Draw shapes accurately",
@@ -355,7 +355,7 @@
        "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-5.png",
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-pre-5.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -396,7 +396,7 @@
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-6.png",
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-pre-6.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -441,7 +441,7 @@
        "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-1.png",
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-post-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -479,7 +479,7 @@
        "read_aloud": "Say: \"Write the coordinates of a point 5 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-post-2.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -523,7 +523,7 @@
        "read_aloud": "Say: \"Which triangle can you draw? Circle.\" Read the choices: \"a) angles 90° and 95°\", \"b) angles 60° and 60°\", \"c) angles 120° and 70°\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-post-3.png",
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
         "title": "Draw shapes accurately",
@@ -558,7 +558,7 @@
        "read_aloud": "Say: \"Draw a triangle. The base is 7 cm. The angles at the base are 40° and 60°. Measure the 3rd angle.\" Read the answer line: \"The 3rd angle is blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-post-4.png",
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
         "title": "Draw shapes accurately",
@@ -597,7 +597,7 @@
        "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-5.png",
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-post-5.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",
@@ -632,7 +632,7 @@
        "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-6.png",
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-post-6.png",
        "source_lesson": {
         "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
         "title": "Classify two-dimensional figures in a hierarchy",

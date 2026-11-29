@@ -1070,6 +1070,7 @@ def main(argv):
         write_page(); write_report(); write_form_list()
         nfail += CL.n_fail(lr)
     print(f'done in {time.time() - t0:.0f}s')
+    print('Next: python3 lessons/_kit/paper_cutouts.py 8977  (puts the paper cut-out of each question on its Form item)')
     return 1 if nfail else 0
 
 

@@ -102,7 +102,7 @@
        "answer_line": "B is ___ times the size of A.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-1.png",
+       "image": "/lessons/tests/g5-ratio/paper/G5_OA_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -143,7 +143,7 @@
        "answer_line": "9 is ___ more than 3. 9 is ___ times the size of 3.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-2.png",
+       "image": "/lessons/tests/g5-ratio/paper/G5_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -179,7 +179,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-3.png",
+       "image": "/lessons/tests/g5-ratio/paper/G5_OA_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -224,7 +224,7 @@
        "answer_line": "B is ___ times the size of A.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-1.png",
+       "image": "/lessons/tests/g5-ratio/paper/G5_OA_1-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -264,7 +264,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-2.png",
+       "image": "/lessons/tests/g5-ratio/paper/G5_OA_1-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -301,7 +301,7 @@
        "answer_line": "Add 14: ___ Multiply by 3: ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-3.png",
+       "image": "/lessons/tests/g5-ratio/paper/G5_OA_1-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",

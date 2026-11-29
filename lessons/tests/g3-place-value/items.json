@@ -235,7 +235,7 @@
        "answer_line": "The number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-1.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -272,7 +272,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-2.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -309,7 +309,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-3.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -346,7 +346,7 @@
        "answer_line": "812 rounds to ___ 145 rounds to ___ 797 rounds to ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-4.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -390,7 +390,7 @@
        "answer_line": "613 is between ___ and ___ . 613 rounds to ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-5.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -431,7 +431,7 @@
        "answer_line": "3,152 → ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-pre-6.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -481,7 +481,7 @@
        "answer_line": "The number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-1.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -518,7 +518,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-2.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -555,7 +555,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-3.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -592,7 +592,7 @@
        "answer_line": "612 rounds to ___ 135 rounds to ___ 597 rounds to ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-4.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -636,7 +636,7 @@
        "answer_line": "733 is between ___ and ___ . 733 rounds to ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-5.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -675,7 +675,7 @@
        "answer_line": "3,252 → ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-standard-post-6.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-standard-post-6.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -906,7 +906,7 @@
        "answer_line": "The number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-1.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -943,7 +943,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-2.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -980,7 +980,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-3.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -1017,7 +1017,7 @@
        "answer_line": "812 rounds to ___ 145 rounds to ___ 797 rounds to ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-4.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -1061,7 +1061,7 @@
        "answer_line": "613 is between ___ and ___ . 613 rounds to ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-5.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -1102,7 +1102,7 @@
        "answer_line": "3,152 → ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-pre-6.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -1152,7 +1152,7 @@
        "answer_line": "The number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-1.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -1189,7 +1189,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-2.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1226,7 +1226,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-3.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -1263,7 +1263,7 @@
        "answer_line": "612 rounds to ___ 135 rounds to ___ 597 rounds to ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-4.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -1307,7 +1307,7 @@
        "answer_line": "733 is between ___ and ___ . 733 rounds to ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-5.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -1346,7 +1346,7 @@
        "answer_line": "3,252 → ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-priority-post-6.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -1531,7 +1531,7 @@
        "answer_line": "The number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-1.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -1568,7 +1568,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-2.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1605,7 +1605,7 @@
        "answer_line": "812 rounds to ___ 145 rounds to ___ 797 rounds to ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-3.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -1649,7 +1649,7 @@
        "answer_line": "613 is between ___ and ___ . 613 rounds to ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-4.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -1690,7 +1690,7 @@
        "answer_line": "3,152 → ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-pre-5.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
@@ -1740,7 +1740,7 @@
        "answer_line": "The number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-1.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -1777,7 +1777,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-2.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1814,7 +1814,7 @@
        "answer_line": "612 rounds to ___ 135 rounds to ___ 597 rounds to ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-3.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
@@ -1858,7 +1858,7 @@
        "answer_line": "733 is between ___ and ___ . 733 rounds to ___",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-4.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
@@ -1897,7 +1897,7 @@
        "answer_line": "3,252 → ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-place-value/img/G3_NBT_1-essential-post-5.png",
+       "image": "/lessons/tests/g3-place-value/paper/G3_NBT_1-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",

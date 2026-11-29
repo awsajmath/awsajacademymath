@@ -177,7 +177,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-1.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-standard-pre-1.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -213,7 +213,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-2.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-standard-pre-2.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -249,7 +249,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-3.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-standard-pre-3.png",
        "source_lesson": {
         "id": "PK_Compare_capacity",
         "title": "Compare capacity",
@@ -285,7 +285,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-4.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-standard-pre-4.png",
        "source_lesson": {
         "id": "PK_Compare_capacity",
         "title": "Compare capacity",
@@ -322,7 +322,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-5.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-standard-pre-5.png",
        "source_lesson": {
         "id": "PK_Find_a_balance",
         "title": "Find a balance",
@@ -358,7 +358,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-pre-6.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_Explore_capacity",
         "title": "Explore capacity",
@@ -403,7 +403,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-1.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-standard-post-1.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -439,7 +439,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-2.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-standard-post-2.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -475,7 +475,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-3.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-standard-post-3.png",
        "source_lesson": {
         "id": "PK_Compare_capacity",
         "title": "Compare capacity",
@@ -511,7 +511,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-4.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-standard-post-4.png",
        "source_lesson": {
         "id": "PK_Compare_capacity",
         "title": "Compare capacity",
@@ -547,7 +547,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-5.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-standard-post-5.png",
        "source_lesson": {
         "id": "PK_Find_a_balance",
         "title": "Find a balance",
@@ -583,7 +583,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-standard-post-6.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-standard-post-6.png",
        "source_lesson": {
         "id": "PK_Explore_capacity",
         "title": "Explore capacity",
@@ -710,7 +710,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-pre-1.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-priority-pre-1.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -746,7 +746,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-pre-2.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-priority-pre-2.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -782,7 +782,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-pre-3.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-priority-pre-3.png",
        "source_lesson": {
         "id": "PK_Explore_capacity",
         "title": "Explore capacity",
@@ -818,7 +818,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-pre-4.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-priority-pre-4.png",
        "source_lesson": {
         "id": "PK_Explore_capacity",
         "title": "Explore capacity",
@@ -863,7 +863,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-post-1.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-priority-post-1.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -899,7 +899,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-post-2.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-priority-post-2.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -935,7 +935,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-post-3.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-priority-post-3.png",
        "source_lesson": {
         "id": "PK_Explore_capacity",
         "title": "Explore capacity",
@@ -971,7 +971,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-priority-post-4.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-priority-post-4.png",
        "source_lesson": {
         "id": "PK_Explore_capacity",
         "title": "Explore capacity",
@@ -1098,7 +1098,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-pre-1.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-essential-pre-1.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -1134,7 +1134,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-pre-2.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-essential-pre-2.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -1170,7 +1170,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-pre-3.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-essential-pre-3.png",
        "source_lesson": {
         "id": "PK_Explore_capacity",
         "title": "Explore capacity",
@@ -1206,7 +1206,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-pre-4.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-essential-pre-4.png",
        "source_lesson": {
         "id": "PK_Explore_capacity",
         "title": "Explore capacity",
@@ -1251,7 +1251,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-post-1.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-essential-post-1.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -1287,7 +1287,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-post-2.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-essential-post-2.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -1323,7 +1323,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-post-3.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-essential-post-3.png",
        "source_lesson": {
         "id": "PK_Explore_capacity",
         "title": "Explore capacity",
@@ -1359,7 +1359,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-mass-capacity/img/PK_MD_1-essential-post-4.png",
+       "image": "/lessons/tests/pk-mass-capacity/paper/PK_MD_1-essential-post-4.png",
        "source_lesson": {
         "id": "PK_Explore_capacity",
         "title": "Explore capacity",

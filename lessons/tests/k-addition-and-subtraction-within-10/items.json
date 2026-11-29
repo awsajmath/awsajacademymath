@@ -292,7 +292,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-1.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
@@ -332,7 +332,7 @@
        "answer_line": "2 + 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-2.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
@@ -368,7 +368,7 @@
        "answer_line": "2 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-3.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -407,7 +407,7 @@
        "answer_line": "4 + 2 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-4.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Addition_add_together",
         "title": "Addition - add together",
@@ -447,7 +447,7 @@
        "answer_line": "5 + 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-5.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
@@ -486,7 +486,7 @@
        "answer_line": "7 − 4 = ___ 7 − 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-6.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-pre-6.png",
        "source_lesson": {
         "id": "K_Fact_families_the_eight_facts",
         "title": "Fact families - the eight facts",
@@ -527,7 +527,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-7.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-pre-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left )",
@@ -567,7 +567,7 @@
        "answer_line": "8 − 2 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-pre-8.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-pre-8.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
@@ -616,7 +616,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-1.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-post-1.png",
        "source_lesson": {
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
@@ -658,7 +658,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-post-2.png",
        "source_lesson": {
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
@@ -694,7 +694,7 @@
        "answer_line": "4 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-3.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-post-3.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -733,7 +733,7 @@
        "answer_line": "3 + 2 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-4.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-post-4.png",
        "source_lesson": {
         "id": "K_Addition_add_together",
         "title": "Addition - add together",
@@ -773,7 +773,7 @@
        "answer_line": "4 + 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-5.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-post-5.png",
        "source_lesson": {
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
@@ -813,7 +813,7 @@
        "answer_line": "8 − 5 = ___ 8 − 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-6.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-post-6.png",
        "source_lesson": {
         "id": "K_Fact_families_the_eight_facts",
         "title": "Fact families - the eight facts",
@@ -853,7 +853,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-7.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-post-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left )",
@@ -892,7 +892,7 @@
        "answer_line": "7 − 2 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-standard-post-8.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-standard-post-8.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
@@ -1179,7 +1179,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-1.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
@@ -1219,7 +1219,7 @@
        "answer_line": "2 + 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-2.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
@@ -1255,7 +1255,7 @@
        "answer_line": "2 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-3.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -1294,7 +1294,7 @@
        "answer_line": "4 + 2 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-4.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-pre-4.png",
        "source_lesson": {
         "id": "K_Addition_add_together",
         "title": "Addition - add together",
@@ -1334,7 +1334,7 @@
        "answer_line": "5 + 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-5.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
@@ -1373,7 +1373,7 @@
        "answer_line": "7 − 4 = ___ 7 − 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-6.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-pre-6.png",
        "source_lesson": {
         "id": "K_Fact_families_the_eight_facts",
         "title": "Fact families - the eight facts",
@@ -1414,7 +1414,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-7.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-pre-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left )",
@@ -1454,7 +1454,7 @@
        "answer_line": "8 − 2 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-pre-8.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-pre-8.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
@@ -1503,7 +1503,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-1.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-post-1.png",
        "source_lesson": {
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
@@ -1545,7 +1545,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-post-2.png",
        "source_lesson": {
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
@@ -1581,7 +1581,7 @@
        "answer_line": "4 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-3.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-post-3.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -1620,7 +1620,7 @@
        "answer_line": "3 + 2 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-4.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-post-4.png",
        "source_lesson": {
         "id": "K_Addition_add_together",
         "title": "Addition - add together",
@@ -1660,7 +1660,7 @@
        "answer_line": "4 + 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-5.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-post-5.png",
        "source_lesson": {
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
@@ -1700,7 +1700,7 @@
        "answer_line": "8 − 5 = ___ 8 − 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-6.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-post-6.png",
        "source_lesson": {
         "id": "K_Fact_families_the_eight_facts",
         "title": "Fact families - the eight facts",
@@ -1740,7 +1740,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-7.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-post-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left )",
@@ -1779,7 +1779,7 @@
        "answer_line": "7 − 2 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-priority-post-8.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-priority-post-8.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
@@ -1989,7 +1989,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-1.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
@@ -2029,7 +2029,7 @@
        "answer_line": "2 + 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-2.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
@@ -2066,7 +2066,7 @@
        "answer_line": "___ + ___ = 5",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-3.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Systematic_number_bonds_within_10",
         "title": "Systematic number bonds within 10",
@@ -2104,7 +2104,7 @@
        "answer_line": "2 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-4.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-pre-4.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -2143,7 +2143,7 @@
        "answer_line": "5 + 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-5.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
@@ -2182,7 +2182,7 @@
        "answer_line": "7 − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-6.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-pre-6.png",
        "source_lesson": {
         "id": "K_Subtraction_find_a_part",
         "title": "Subtraction - find a part",
@@ -2222,7 +2222,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-7.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-pre-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left )",
@@ -2262,7 +2262,7 @@
        "answer_line": "8 − 2 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-pre-8.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-pre-8.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
@@ -2311,7 +2311,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-1.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-post-1.png",
        "source_lesson": {
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
@@ -2353,7 +2353,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-post-2.png",
        "source_lesson": {
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
@@ -2390,7 +2390,7 @@
        "answer_line": "___ + ___ = 6",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-3.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-post-3.png",
        "source_lesson": {
         "id": "K_Systematic_number_bonds_within_10",
         "title": "Systematic number bonds within 10",
@@ -2428,7 +2428,7 @@
        "answer_line": "4 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-4.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-post-4.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -2467,7 +2467,7 @@
        "answer_line": "4 + 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-5.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-post-5.png",
        "source_lesson": {
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
@@ -2507,7 +2507,7 @@
        "answer_line": "6 − 5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-6.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-post-6.png",
        "source_lesson": {
         "id": "K_Subtraction_find_a_part",
         "title": "Subtraction - find a part",
@@ -2547,7 +2547,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-7.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-post-7.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left )",
@@ -2586,7 +2586,7 @@
        "answer_line": "7 − 2 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-10/img/K_OA_1-essential-post-8.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-10/paper/K_OA_1-essential-post-8.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",

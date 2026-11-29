@@ -161,7 +161,7 @@
        "answer_line": "It is half past ___ . ___ : ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-1.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-pre-1.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -199,7 +199,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-2.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-pre-2.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -235,7 +235,7 @@
        "answer_line": "___ hours",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-3.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-pre-3.png",
        "source_lesson": {
         "id": "G1_Hours_in_a_day",
         "title": "Hours in a day",
@@ -276,7 +276,7 @@
        "answer_line": "a) noon b) midnight",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-4.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-pre-4.png",
        "source_lesson": {
         "id": "G1_Hours_in_a_day",
         "title": "Hours in a day",
@@ -312,7 +312,7 @@
        "answer_line": "___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-5.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-pre-5.png",
        "source_lesson": {
         "id": "G1_Minutes_in_an_hour",
         "title": "Minutes in an hour",
@@ -349,7 +349,7 @@
        "answer_line": "1 hour: ___ minutes A quarter of an hour: ___ minutes",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-pre-6.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-pre-6.png",
        "source_lesson": {
         "id": "G1_Minutes_in_an_hour",
         "title": "Minutes in an hour",
@@ -395,7 +395,7 @@
        "answer_line": "It is half past ___ . ___ : ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-1.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-post-1.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -433,7 +433,7 @@
        "answer_line": "It is half past ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-2.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-post-2.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -476,7 +476,7 @@
        "answer_line": "a) 2 at night b) 2 in the day c) half past 10 at night d) half past 10 in the morning",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-3.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-post-3.png",
        "source_lesson": {
         "id": "G1_Hours_in_a_day",
         "title": "Hours in a day",
@@ -512,7 +512,7 @@
        "answer_line": "___ hours",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-4.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-post-4.png",
        "source_lesson": {
         "id": "G1_Hours_in_a_day",
         "title": "Hours in a day",
@@ -548,7 +548,7 @@
        "answer_line": "___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-5.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-post-5.png",
        "source_lesson": {
         "id": "G1_Minutes_in_an_hour",
         "title": "Minutes in an hour",
@@ -584,7 +584,7 @@
        "answer_line": "___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-standard-post-6.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-post-6.png",
        "source_lesson": {
         "id": "G1_Minutes_in_an_hour",
         "title": "Minutes in an hour",
@@ -678,7 +678,7 @@
        "answer_line": "It is half past ___ . ___ : ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-1.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-priority-pre-1.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -716,7 +716,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-2.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-priority-pre-2.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -752,7 +752,7 @@
        "answer_line": "It is half past ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-pre-3.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-priority-pre-3.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -798,7 +798,7 @@
        "answer_line": "It is half past ___ . ___ : ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-post-1.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-priority-post-1.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -836,7 +836,7 @@
        "answer_line": "It is ___ o’clock.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-post-2.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-priority-post-2.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -873,7 +873,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-priority-post-3.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-priority-post-3.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -967,7 +967,7 @@
        "answer_line": "It is half past ___ . ___ : ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-1.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-essential-pre-1.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1005,7 +1005,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-2.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-essential-pre-2.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1041,7 +1041,7 @@
        "answer_line": "It is half past ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-pre-3.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-essential-pre-3.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1087,7 +1087,7 @@
        "answer_line": "It is half past ___ . ___ : ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-post-1.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-essential-post-1.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1125,7 +1125,7 @@
        "answer_line": "It is ___ o’clock.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-post-2.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-essential-post-2.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1162,7 +1162,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-time/img/G1_MD_4-essential-post-3.png",
+       "image": "/lessons/tests/g1-time/paper/G1_MD_4-essential-post-3.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",

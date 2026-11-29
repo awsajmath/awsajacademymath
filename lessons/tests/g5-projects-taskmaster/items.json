@@ -155,7 +155,7 @@
        "answer_line": "30 − 3 × 2 2 + 4 × 4 48 ÷ (4 − 2) (2 + 4) × 4",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-1.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Consolidation_of_arithmetic",
         "title": "Consolidation of arithmetic",
@@ -192,7 +192,7 @@
        "answer_line": "QR ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-2.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -233,7 +233,7 @@
        "answer_line": "QR ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-3.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -274,7 +274,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -315,7 +315,7 @@
        "answer_line": "___ m²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-5.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -353,7 +353,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-6.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
@@ -397,7 +397,7 @@
        "answer_line": "always sometimes never",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-7.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
@@ -447,7 +447,7 @@
        "answer_line": "2 + 4 × 4 30 − 3 × 2 48 ÷ (4 − 2) (2 + 4) × 4",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-1.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Consolidation_of_arithmetic",
         "title": "Consolidation of arithmetic",
@@ -484,7 +484,7 @@
        "answer_line": "QR ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-2.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -525,7 +525,7 @@
        "answer_line": "QR ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-3.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -566,7 +566,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -607,7 +607,7 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-5.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -645,7 +645,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-6.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
@@ -689,7 +689,7 @@
        "answer_line": "always sometimes never",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-7.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-7.png",
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",

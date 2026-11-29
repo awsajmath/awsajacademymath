@@ -181,7 +181,7 @@
        "answer_line": "apple melon",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-standard-pre-1.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G1_Compare_mass",
         "title": "Compare mass",
@@ -223,7 +223,7 @@
        "answer_line": "cup bag",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-standard-pre-2.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G1_Compare_mass",
         "title": "Compare mass",
@@ -259,7 +259,7 @@
        "answer_line": "A ___ B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-standard-pre-3.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G1_Compare_volume_and_capacity",
         "title": "Compare volume and capacity",
@@ -300,7 +300,7 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-standard-pre-4.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G1_Compare_volume_and_capacity",
         "title": "Compare volume and capacity",
@@ -348,7 +348,7 @@
        "answer_line": "apple melon",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-standard-post-1.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-post-1.png",
        "source_lesson": {
         "id": "G1_Compare_mass",
         "title": "Compare mass",
@@ -390,7 +390,7 @@
        "answer_line": "cup bag",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-standard-post-2.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-post-2.png",
        "source_lesson": {
         "id": "G1_Compare_mass",
         "title": "Compare mass",
@@ -426,7 +426,7 @@
        "answer_line": "pour one into the other look at which is taller",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-standard-post-3.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-post-3.png",
        "source_lesson": {
         "id": "G1_Compare_volume_and_capacity",
         "title": "Compare volume and capacity",
@@ -466,7 +466,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-standard-post-4.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-post-4.png",
        "source_lesson": {
         "id": "G1_Compare_volume_and_capacity",
         "title": "Compare volume and capacity",
@@ -639,7 +639,7 @@
        "answer_line": "apple melon",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-priority-pre-1.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G1_Compare_mass",
         "title": "Compare mass",
@@ -681,7 +681,7 @@
        "answer_line": "cup bag",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-priority-pre-2.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G1_Compare_mass",
         "title": "Compare mass",
@@ -717,7 +717,7 @@
        "answer_line": "A ___ B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-priority-pre-3.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G1_Compare_volume_and_capacity",
         "title": "Compare volume and capacity",
@@ -758,7 +758,7 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-priority-pre-4.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G1_Compare_volume_and_capacity",
         "title": "Compare volume and capacity",
@@ -806,7 +806,7 @@
        "answer_line": "apple melon",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-priority-post-1.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-post-1.png",
        "source_lesson": {
         "id": "G1_Compare_mass",
         "title": "Compare mass",
@@ -848,7 +848,7 @@
        "answer_line": "cup bag",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-priority-post-2.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-post-2.png",
        "source_lesson": {
         "id": "G1_Compare_mass",
         "title": "Compare mass",
@@ -884,7 +884,7 @@
        "answer_line": "pour one into the other look at which is taller",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-priority-post-3.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-post-3.png",
        "source_lesson": {
         "id": "G1_Compare_volume_and_capacity",
         "title": "Compare volume and capacity",
@@ -924,7 +924,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-priority-post-4.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-post-4.png",
        "source_lesson": {
         "id": "G1_Compare_volume_and_capacity",
         "title": "Compare volume and capacity",
@@ -1097,7 +1097,7 @@
        "answer_line": "apple melon",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-essential-pre-1.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G1_Compare_mass",
         "title": "Compare mass",
@@ -1139,7 +1139,7 @@
        "answer_line": "cup bag",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-essential-pre-2.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G1_Compare_mass",
         "title": "Compare mass",
@@ -1175,7 +1175,7 @@
        "answer_line": "A ___ B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-essential-pre-3.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G1_Compare_volume_and_capacity",
         "title": "Compare volume and capacity",
@@ -1216,7 +1216,7 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-essential-pre-4.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G1_Compare_volume_and_capacity",
         "title": "Compare volume and capacity",
@@ -1264,7 +1264,7 @@
        "answer_line": "apple melon",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-essential-post-1.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-post-1.png",
        "source_lesson": {
         "id": "G1_Compare_mass",
         "title": "Compare mass",
@@ -1306,7 +1306,7 @@
        "answer_line": "cup bag",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-essential-post-2.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-post-2.png",
        "source_lesson": {
         "id": "G1_Compare_mass",
         "title": "Compare mass",
@@ -1342,7 +1342,7 @@
        "answer_line": "pour one into the other look at which is taller",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-essential-post-3.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-post-3.png",
        "source_lesson": {
         "id": "G1_Compare_volume_and_capacity",
         "title": "Compare volume and capacity",
@@ -1382,7 +1382,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-mass-capacity-and-temperature/img/G1_MD_3-essential-post-4.png",
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-post-4.png",
        "source_lesson": {
         "id": "G1_Compare_volume_and_capacity",
         "title": "Compare volume and capacity",

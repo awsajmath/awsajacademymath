@@ -418,7 +418,7 @@
        "read_aloud": "Say: \"Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300.\" Point to the picture. Read the answer line: \"= blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-pre-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
@@ -453,7 +453,7 @@
        "read_aloud": "Say: \"195 comes out of the machine. What number went in?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-pre-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_Spot_the_pattern",
         "title": "Spot the pattern",
@@ -491,7 +491,7 @@
        "read_aloud": "Say: \"Use the number line. Work out 915 − 30.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-pre-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Subtract_10s_across_a_100",
         "title": "Subtract 10s across a 100",
@@ -534,7 +534,7 @@
        "read_aloud": "Say: \"I know 6 + 4 = 10. Complete.\" Read the answer line: \"60 + 40 = blank 600 + 400 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_Make_connections",
         "title": "Make connections",
@@ -568,7 +568,7 @@
        "read_aloud": "Say: \"Rice: 516 g. Dates: 229 g. Find the total mass.\" Point to the picture. Read the answer line: \"Total: blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-pre-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-pre-5.png",
        "source_lesson": {
         "id": "G2_Add_two_numbers_across_a_10",
         "title": "Add two numbers (across a 10)",
@@ -606,7 +606,7 @@
        "read_aloud": "Say: \"Ribbon A is 462 cm. Ribbon B is 229 cm. Find the difference.\" Point to the picture. Read the answer line: \"Difference: blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-pre-6.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-pre-6.png",
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_across_a_10",
         "title": "Subtract two numbers (across a 10)",
@@ -645,7 +645,7 @@
        "read_aloud": "Say: \"Find 12 + 23 + 31.\" Point to the picture. Read the answer line: \"blank + blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-pre-7.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-pre-7.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -679,7 +679,7 @@
        "read_aloud": "Say: \"Count the tens. Complete.\" Point to the picture. Read the answer line: \"40 + 30 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-pre-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-pre-8.png",
        "source_lesson": {
         "id": "G2_Apply_number_bonds_within_10",
         "title": "Apply number bonds within 10",
@@ -723,7 +723,7 @@
        "read_aloud": "Say: \"Use the counters. Work out 400 + 300.\" Point to the picture. Read the answer line: \"= blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-post-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-post-1.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
@@ -758,7 +758,7 @@
        "read_aloud": "Say: \"195 comes out of the machine. What number went in?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-post-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-post-2.png",
        "source_lesson": {
         "id": "G2_Spot_the_pattern",
         "title": "Spot the pattern",
@@ -796,7 +796,7 @@
        "read_aloud": "Say: \"Use the number line. Work out 815 − 40.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-post-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-post-3.png",
        "source_lesson": {
         "id": "G2_Subtract_10s_across_a_100",
         "title": "Subtract 10s across a 100",
@@ -838,7 +838,7 @@
        "read_aloud": "Say: \"Use 13 − 6 = 7. Find 130 − 60.\" Read the answer line: \"130 − 60 = blank I know because 13 tens − 6 tens = blank tens.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-post-4.png",
        "source_lesson": {
         "id": "G2_Make_connections",
         "title": "Make connections",
@@ -872,7 +872,7 @@
        "read_aloud": "Say: \"Rice: 516 g. Dates: 139 g. Find the total mass.\" Point to the picture. Read the answer line: \"Total: blank g\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-post-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-post-5.png",
        "source_lesson": {
         "id": "G2_Add_two_numbers_across_a_10",
         "title": "Add two numbers (across a 10)",
@@ -910,7 +910,7 @@
        "read_aloud": "Say: \"Ribbon A is 252 cm. Ribbon B is 119 cm. Find the difference.\" Point to the picture. Read the answer line: \"Difference: blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-post-6.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-post-6.png",
        "source_lesson": {
         "id": "G2_Subtract_two_numbers_across_a_10",
         "title": "Subtract two numbers (across a 10)",
@@ -947,7 +947,7 @@
        "read_aloud": "Say: \"Circle True or False. 20 + 30 + 10 + 20 = 80\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-post-7.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-post-7.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -981,7 +981,7 @@
        "read_aloud": "Say: \"Count the hundreds. Find 200 + 500.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-g2/img/RUNG_addition-subtraction_G2-rung-post-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-g2/paper/RUNG_addition-subtraction_G2-rung-post-8.png",
        "source_lesson": {
         "id": "G2_Apply_number_bonds_within_10",
         "title": "Apply number bonds within 10",

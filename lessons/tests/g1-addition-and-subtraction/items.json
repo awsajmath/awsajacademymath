@@ -217,7 +217,7 @@
        "answer_line": "3 + 8 = ___ 11 − 8 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-1.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
@@ -263,7 +263,7 @@
        "answer_line": "a) 20 + 70 = 90 b) 20 + 7 = 90 c) 2 + 70 = 90",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-2.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G1_Related_facts",
         "title": "Related facts",
@@ -305,7 +305,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-3.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
@@ -347,7 +347,7 @@
        "answer_line": "9 + ___ = 10 10 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-4.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G1_Add_by_making_10",
         "title": "Add by making 10",
@@ -384,7 +384,7 @@
        "answer_line": "2 + 5 + 8 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-5.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
@@ -420,7 +420,7 @@
        "answer_line": "6 + 5 ___ 6 + 7",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-6.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
@@ -460,7 +460,7 @@
        "answer_line": "10 + 4 = 12 + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-7.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
@@ -496,7 +496,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-8.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -545,7 +545,7 @@
        "answer_line": "3 + 7 = ___ 10 − 7 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-1.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-1.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
@@ -592,7 +592,7 @@
        "answer_line": "a) 20 + 60 = 80 b) 20 + 6 = 80 c) 2 + 60 = 80",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-2.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-2.png",
        "source_lesson": {
         "id": "G1_Related_facts",
         "title": "Related facts",
@@ -636,7 +636,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-3.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-3.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
@@ -678,7 +678,7 @@
        "answer_line": "6 + ___ = 10 10 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-4.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-4.png",
        "source_lesson": {
         "id": "G1_Add_by_making_10",
         "title": "Add by making 10",
@@ -715,7 +715,7 @@
        "answer_line": "8 + ___ = 15",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-5.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-5.png",
        "source_lesson": {
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
@@ -751,7 +751,7 @@
        "answer_line": "3 + 2 ___ 3 + 4",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-6.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-6.png",
        "source_lesson": {
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
@@ -791,7 +791,7 @@
        "answer_line": "20 + 9 = 25 + ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-7.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-7.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
@@ -827,7 +827,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-8.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-8.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -1039,7 +1039,7 @@
        "answer_line": "3 + 8 = ___ 11 − 8 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-1.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
@@ -1085,7 +1085,7 @@
        "answer_line": "a) 20 + 70 = 90 b) 20 + 7 = 90 c) 2 + 70 = 90",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-2.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G1_Related_facts",
         "title": "Related facts",
@@ -1127,7 +1127,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-3.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
@@ -1169,7 +1169,7 @@
        "answer_line": "9 + ___ = 10 10 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-4.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G1_Add_by_making_10",
         "title": "Add by making 10",
@@ -1206,7 +1206,7 @@
        "answer_line": "2 + 5 + 8 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-5.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
@@ -1242,7 +1242,7 @@
        "answer_line": "6 + 5 ___ 6 + 7",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-6.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
@@ -1282,7 +1282,7 @@
        "answer_line": "10 + 4 = 12 + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-7.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
@@ -1318,7 +1318,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-8.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -1367,7 +1367,7 @@
        "answer_line": "3 + 7 = ___ 10 − 7 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-1.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-1.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
@@ -1414,7 +1414,7 @@
        "answer_line": "a) 20 + 60 = 80 b) 20 + 6 = 80 c) 2 + 60 = 80",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-2.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-2.png",
        "source_lesson": {
         "id": "G1_Related_facts",
         "title": "Related facts",
@@ -1458,7 +1458,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-3.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-3.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
@@ -1500,7 +1500,7 @@
        "answer_line": "6 + ___ = 10 10 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-4.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-4.png",
        "source_lesson": {
         "id": "G1_Add_by_making_10",
         "title": "Add by making 10",
@@ -1537,7 +1537,7 @@
        "answer_line": "8 + ___ = 15",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-5.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-5.png",
        "source_lesson": {
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
@@ -1573,7 +1573,7 @@
        "answer_line": "3 + 2 ___ 3 + 4",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-6.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-6.png",
        "source_lesson": {
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
@@ -1613,7 +1613,7 @@
        "answer_line": "20 + 9 = 25 + ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-7.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-7.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
@@ -1649,7 +1649,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-8.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-8.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -1806,7 +1806,7 @@
        "answer_line": "7 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-1.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G1_Bonds_to_10",
         "title": "Bonds to 10",
@@ -1846,7 +1846,7 @@
        "answer_line": "3 + 8 = ___ 11 − 8 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-2.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
@@ -1887,7 +1887,7 @@
        "answer_line": "9 + ___ = 10 10 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-3.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G1_Add_by_making_10",
         "title": "Add by making 10",
@@ -1923,7 +1923,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-4.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G1_Subtract_across_10",
         "title": "Subtract across 10",
@@ -1959,7 +1959,7 @@
        "answer_line": "10 + 4 = 12 + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-5.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
@@ -1995,7 +1995,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-6.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
@@ -2043,7 +2043,7 @@
        "answer_line": "8 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-1.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-post-1.png",
        "source_lesson": {
         "id": "G1_Bonds_to_10",
         "title": "Bonds to 10",
@@ -2083,7 +2083,7 @@
        "answer_line": "3 + 7 = ___ 10 − 7 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-2.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-post-2.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
@@ -2125,7 +2125,7 @@
        "answer_line": "6 + ___ = 10 10 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-3.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-post-3.png",
        "source_lesson": {
         "id": "G1_Add_by_making_10",
         "title": "Add by making 10",
@@ -2162,7 +2162,7 @@
        "answer_line": "15 − 5 = ___ 10 − 2 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-4.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-post-4.png",
        "source_lesson": {
         "id": "G1_Subtract_across_10",
         "title": "Subtract across 10",
@@ -2198,7 +2198,7 @@
        "answer_line": "20 + 9 = 25 + ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-5.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-post-5.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
@@ -2234,7 +2234,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-6.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-post-6.png",
        "source_lesson": {
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",

@@ -239,7 +239,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-1.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "PK_Explore_length",
         "title": "Explore length",
@@ -276,7 +276,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-2.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-standard-pre-2.png",
        "source_lesson": {
         "id": "PK_Compare_length",
         "title": "Compare length",
@@ -312,7 +312,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-3.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-standard-pre-3.png",
        "source_lesson": {
         "id": "PK_Explore_height",
         "title": "Explore height",
@@ -348,7 +348,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-4.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-standard-pre-4.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -385,7 +385,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-5.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-standard-pre-5.png",
        "source_lesson": {
         "id": "PK_Talk_about_time",
         "title": "Talk about time",
@@ -422,7 +422,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-pre-6.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_Order_and_sequence_time",
         "title": "Order and sequence time",
@@ -467,7 +467,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-1.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "PK_Explore_length",
         "title": "Explore length",
@@ -503,7 +503,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-2.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-standard-post-2.png",
        "source_lesson": {
         "id": "PK_Compare_length",
         "title": "Compare length",
@@ -539,7 +539,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-3.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-standard-post-3.png",
        "source_lesson": {
         "id": "PK_Explore_height",
         "title": "Explore height",
@@ -575,7 +575,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-4.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-standard-post-4.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -612,7 +612,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-5.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-standard-post-5.png",
        "source_lesson": {
         "id": "PK_Talk_about_time",
         "title": "Talk about time",
@@ -649,7 +649,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-standard-post-6.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-standard-post-6.png",
        "source_lesson": {
         "id": "PK_Order_and_sequence_time",
         "title": "Order and sequence time",
@@ -855,7 +855,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-1.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-priority-pre-1.png",
        "source_lesson": {
         "id": "PK_Compare_length",
         "title": "Compare length",
@@ -891,7 +891,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-2.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-priority-pre-2.png",
        "source_lesson": {
         "id": "PK_Compare_length",
         "title": "Compare length",
@@ -927,7 +927,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-3.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-priority-pre-3.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -963,7 +963,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-4.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-priority-pre-4.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -1000,7 +1000,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-5.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-priority-pre-5.png",
        "source_lesson": {
         "id": "PK_Order_and_sequence_time",
         "title": "Order and sequence time",
@@ -1037,7 +1037,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-pre-6.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-priority-pre-6.png",
        "source_lesson": {
         "id": "PK_Order_and_sequence_time",
         "title": "Order and sequence time",
@@ -1082,7 +1082,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-1.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "PK_Compare_length",
         "title": "Compare length",
@@ -1118,7 +1118,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-2.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-priority-post-2.png",
        "source_lesson": {
         "id": "PK_Compare_length",
         "title": "Compare length",
@@ -1154,7 +1154,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-3.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-priority-post-3.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -1191,7 +1191,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-4.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-priority-post-4.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -1228,7 +1228,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-5.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-priority-post-5.png",
        "source_lesson": {
         "id": "PK_Order_and_sequence_time",
         "title": "Order and sequence time",
@@ -1266,7 +1266,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-priority-post-6.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-priority-post-6.png",
        "source_lesson": {
         "id": "PK_Order_and_sequence_time",
         "title": "Order and sequence time",
@@ -1393,7 +1393,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-pre-1.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-essential-pre-1.png",
        "source_lesson": {
         "id": "PK_Compare_length",
         "title": "Compare length",
@@ -1429,7 +1429,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-pre-2.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-essential-pre-2.png",
        "source_lesson": {
         "id": "PK_Compare_length",
         "title": "Compare length",
@@ -1465,7 +1465,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-pre-3.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -1501,7 +1501,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-pre-4.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-essential-pre-4.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -1546,7 +1546,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-post-1.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-essential-post-1.png",
        "source_lesson": {
         "id": "PK_Compare_length",
         "title": "Compare length",
@@ -1582,7 +1582,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-post-2.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-essential-post-2.png",
        "source_lesson": {
         "id": "PK_Compare_length",
         "title": "Compare length",
@@ -1618,7 +1618,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-post-3.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -1655,7 +1655,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-length-height-time/img/PK_MD_2-essential-post-4.png",
+       "image": "/lessons/tests/pk-length-height-time/paper/PK_MD_2-essential-post-4.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
