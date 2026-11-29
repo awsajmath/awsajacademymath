@@ -117,7 +117,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 9,
     "findings": [
      {
       "level": "WARN",
@@ -139,6 +139,12 @@
      },
      {
       "level": "WARN",
+      "where": "G3.OA.2 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Efficient_multiplication as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G3.OA.2 Standard post 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Find_the_rule_in_an_input_output_table as the lesson has it"
@@ -154,6 +160,12 @@
       "where": "G3.OA.2 Standard post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Use_factor_pairs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Standard post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Efficient_multiplication as the lesson has it"
      },
      {
       "level": "WARN",
@@ -178,15 +190,21 @@
         "3.OA.B.5"
        ],
        "prompt": "Write a multiplication for the strawberries.",
+       "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 × 1 = 6",
-       "answer_full": "6 × 1 = 6",
+       "answer": "6; 1; 6",
        "accept": [
-        "6 × 1 = 6"
+        "6; 1; 6",
+        "6, 1, 6"
        ],
+       "paper_answer": "6 × 1 = 6",
+       "answer_full": "6 × 1 = 6",
        "points": 1,
+       "help": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-1.png",
        "source_lesson": {
@@ -210,15 +228,21 @@
         "3.OA.B.6"
        ],
        "prompt": "Complete.",
-       "kind": "number",
+       "form_prompt": "Complete. 40 ÷ 1 = (a) ___ 8 ÷ 8 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "40",
-       "answer_full": "40 · 1",
+       "answer": "40; 1",
        "accept": [
-        "40"
+        "40; 1",
+        "40, 1"
        ],
+       "paper_answer": "40",
+       "answer_full": "40 · 1",
        "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"40 ÷ 1 = blank 8 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"40 ÷ 1 = blank 8 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -242,15 +266,20 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
+       "form_prompt": "Complete. 55 × 1 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "55",
-       "answer_full": "55",
        "accept": [
         "55"
        ],
+       "paper_answer": "55",
+       "answer_full": "55",
        "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"55 × 1 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"55 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -273,15 +302,20 @@
         "3.OA.D.9"
        ],
        "prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "add 7",
-       "answer_full": "add 7. 14",
        "accept": [
         "add 7"
        ],
+       "paper_answer": "add 7",
+       "answer_full": "add 7. 14",
        "points": 1,
+       "help": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-4.png",
        "source_lesson": {
@@ -302,15 +336,20 @@
         "3.OA.A.4"
        ],
        "prompt": "Complete the factor rainbow for 20.",
-       "kind": "text",
+       "form_prompt": "Complete the factor rainbow for 20. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1, 2, 4, 5, 10, 20",
-       "answer_full": "1, 2, 4, 5, 10, 20 (1 × 20, 2 × 10, 4 × 5)",
+       "answer": "1",
        "accept": [
-        "1, 2, 4, 5, 10, 20"
+        "1"
        ],
+       "paper_answer": "1, 2, 4, 5, 10, 20",
+       "answer_full": "1, 2, 4, 5, 10, 20 (1 × 20, 2 × 10, 4 × 5)",
        "points": 1,
+       "help": "Say: \"Complete the factor rainbow for 20.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the factor rainbow for 20.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-5.png",
        "source_lesson": {
@@ -331,15 +370,21 @@
         "3.OA.B.5"
        ],
        "prompt": "Use the array. Complete.",
+       "form_prompt": "Use the array. Complete. 7 × 9 = 7 × 3 × (a) ___ = 21 × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7 × 9 = 7 × 3 × 3 = 21 × 3 = 63",
-       "answer_full": "7 × 9 = 7 × 3 × 3 = 21 × 3 = 63",
+       "answer": "3; 3; 63",
        "accept": [
-        "7 × 9 = 7 × 3 × 3 = 21 × 3 = 63"
+        "3; 3; 63",
+        "3, 3, 63"
        ],
+       "paper_answer": "7 × 9 = 7 × 3 × 3 = 21 × 3 = 63",
+       "answer_full": "7 × 9 = 7 × 3 × 3 = 21 × 3 = 63",
        "points": 1,
+       "help": "Say: \"Use the array. Complete.\" Point to the picture. Read the answer line: \"7 × 9 = 7 × 3 × blank = 21 × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the array. Complete.\" Point to the picture. Read the answer line: \"7 × 9 = 7 × 3 × blank = 21 × blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-6.png",
        "source_lesson": {
@@ -361,15 +406,21 @@
         "3.OA.D.8"
        ],
        "prompt": "A menu has 3 breads and 7 fillings. How many sandwiches?",
+       "form_prompt": "A menu has 3 breads and 7 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 7 = 21",
-       "answer_full": "3 × 7 = 21",
+       "answer": "3; 7; 21",
        "accept": [
-        "3 × 7 = 21"
+        "3; 7; 21",
+        "3, 7, 21"
        ],
+       "paper_answer": "3 × 7 = 21",
+       "answer_full": "3 × 7 = 21",
        "points": 1,
+       "help": "Say: \"A menu has 3 breads and 7 fillings. How many sandwiches?\" Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A menu has 3 breads and 7 fillings. How many sandwiches?\" Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -393,20 +444,21 @@
        "ccss": [
         "3.OA.B.5"
        ],
-       "prompt": "Tiny works out 41 × 2. What mistake has Tiny made?",
+       "prompt": "Work out 18 × 4. Partition 18 into 10 and 8.",
+       "form_prompt": "Work out 18 × 4. Partition 18 into 10 and 8. 10 × 4 = (a) ___ 8 × 4 = (b) ___ (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
-       "choices": [
-        "add 2",
-        "take away 2"
-       ],
-       "answer": "Tiny should add 2",
-       "answer_full": "Tiny should add 2 (one more 2). 41 × 2 = 82",
+       "choices": [],
+       "answer": "40 + 32 = 72",
        "accept": [
-        "Tiny should add 2",
-        "tiny should add 2"
+        "40 + 32 = 72"
        ],
+       "paper_answer": "40 + 32 = 72",
+       "answer_full": "40 + 32 = 72",
        "points": 1,
-       "read_aloud": "Say: \"Tiny works out 41 × 2. What mistake has Tiny made?\" Point to the picture. Read the choices: \"add 2\", \"take away 2\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work out 18 × 4. Partition 18 into 10 and 8.\" Point to the picture. Read the answer line: \"10 × 4 = blank 8 × 4 = blank blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out 18 × 4. Partition 18 into 10 and 8.\" Point to the picture. Read the answer line: \"10 × 4 = blank 8 × 4 = blank blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-pre-8.png",
        "source_lesson": {
@@ -414,18 +466,11 @@
         "title": "Efficient multiplication",
         "url": "/lessons/g3-efficient-multiplication/",
         "week": "W07",
-        "problem": "You Do 5",
-        "helper": "talk"
+        "problem": "You Do 1",
+        "helper": "arr"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "21": "41",
-        "63": "82",
-        "60": "80",
-        "20": "40",
-        "57": "78"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     },
@@ -443,15 +488,21 @@
         "3.OA.B.5"
        ],
        "prompt": "Write a multiplication for the strawberries.",
+       "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7 × 1 = 7",
-       "answer_full": "7 × 1 = 7",
+       "answer": "7; 1; 7",
        "accept": [
-        "7 × 1 = 7"
+        "7; 1; 7",
+        "7, 1, 7"
        ],
+       "paper_answer": "7 × 1 = 7",
+       "answer_full": "7 × 1 = 7",
        "points": 1,
+       "help": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-1.png",
        "source_lesson": {
@@ -475,15 +526,21 @@
         "3.OA.B.6"
        ],
        "prompt": "Complete.",
-       "kind": "number",
+       "form_prompt": "Complete. 50 ÷ 1 = (a) ___ 7 ÷ 7 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "50",
-       "answer_full": "50 · 1",
+       "answer": "50; 1",
        "accept": [
-        "50"
+        "50; 1",
+        "50, 1"
        ],
+       "paper_answer": "50",
+       "answer_full": "50 · 1",
        "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"50 ÷ 1 = blank 7 ÷ 7 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"50 ÷ 1 = blank 7 ÷ 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -507,15 +564,20 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
+       "form_prompt": "Complete. 95 × 1 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "95",
-       "answer_full": "95",
        "accept": [
         "95"
        ],
+       "paper_answer": "95",
+       "answer_full": "95",
        "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"95 × 1 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"95 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -538,15 +600,20 @@
         "3.OA.D.9"
        ],
        "prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "multiply by 10",
-       "answer_full": "multiply by 10. 40",
        "accept": [
         "multiply by 10"
        ],
+       "paper_answer": "multiply by 10",
+       "answer_full": "multiply by 10. 40",
        "points": 1,
+       "help": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-4.png",
        "source_lesson": {
@@ -567,15 +634,21 @@
         "3.OA.A.4"
        ],
        "prompt": "Find the missing numbers.",
-       "kind": "number",
+       "form_prompt": "Find the missing numbers. 5 × (a) ___ = 35 (b) ___ ÷ 4 = 8 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "7",
-       "answer_full": "7 · 32",
+       "answer": "7; 32",
        "accept": [
-        "7"
+        "7; 32",
+        "7, 32"
        ],
+       "paper_answer": "7",
+       "answer_full": "7 · 32",
        "points": 1,
+       "help": "Say: \"Find the missing numbers.\" Read the answer line: \"5 × blank = 35 blank ÷ 4 = 8\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing numbers.\" Read the answer line: \"5 × blank = 35 blank ÷ 4 = 8\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -596,15 +669,21 @@
         "3.OA.B.5"
        ],
        "prompt": "Split 12 into 2 × 6. Complete.",
+       "form_prompt": "Split 12 into 2 × 6. Complete. 12 × 7 = 2 × 6 × 7 = 2 × (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "12 × 7 = 2 × 6 × 7 = 2 × 42 = 84",
-       "answer_full": "12 × 7 = 2 × 6 × 7 = 2 × 42 = 84",
+       "answer": "42; 84",
        "accept": [
-        "12 × 7 = 2 × 6 × 7 = 2 × 42 = 84"
+        "42; 84",
+        "42, 84"
        ],
+       "paper_answer": "12 × 7 = 2 × 6 × 7 = 2 × 42 = 84",
+       "answer_full": "12 × 7 = 2 × 6 × 7 = 2 × 42 = 84",
        "points": 1,
+       "help": "Say: \"Split 12 into 2 × 6. Complete.\" Point to the picture. Read the answer line: \"12 × 7 = 2 × 6 × 7 = 2 × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split 12 into 2 × 6. Complete.\" Point to the picture. Read the answer line: \"12 × 7 = 2 × 6 × 7 = 2 × blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-6.png",
        "source_lesson": {
@@ -626,15 +705,21 @@
         "3.OA.D.8"
        ],
        "prompt": "A menu has 5 breads and 6 fillings. How many sandwiches?",
+       "form_prompt": "A menu has 5 breads and 6 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 × 6 = 30",
-       "answer_full": "5 × 6 = 30",
+       "answer": "5; 6; 30",
        "accept": [
-        "5 × 6 = 30"
+        "5; 6; 30",
+        "5, 6, 30"
        ],
+       "paper_answer": "5 × 6 = 30",
+       "answer_full": "5 × 6 = 30",
        "points": 1,
+       "help": "Say: \"A menu has 5 breads and 6 fillings. How many sandwiches?\" Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A menu has 5 breads and 6 fillings. How many sandwiches?\" Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -658,20 +743,22 @@
        "ccss": [
         "3.OA.B.5"
        ],
-       "prompt": "Tiny works out 31 × 2. What mistake has Tiny made?",
+       "prompt": "Work out 7 × 9. Use 7 × 10.",
+       "form_prompt": "Work out 7 × 9. Use 7 × 10. 7 × 10 = (a) ___ (b) ___ − 7 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
-       "choices": [
-        "add 2",
-        "take away 2"
-       ],
-       "answer": "Tiny should add 2",
-       "answer_full": "Tiny should add 2 (one more 2). 31 × 2 = 62",
+       "choices": [],
+       "answer": "70; 7; 63",
        "accept": [
-        "Tiny should add 2",
-        "tiny should add 2"
+        "70; 7; 63",
+        "70, 7, 63"
        ],
+       "paper_answer": "70 − 7 = 63",
+       "answer_full": "70 − 7 = 63",
        "points": 1,
-       "read_aloud": "Say: \"Tiny works out 31 × 2. What mistake has Tiny made?\" Point to the picture. Read the choices: \"add 2\", \"take away 2\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work out 7 × 9. Use 7 × 10.\" Point to the picture. Read the answer line: \"7 × 10 = blank blank − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out 7 × 9. Use 7 × 10.\" Point to the picture. Read the answer line: \"7 × 10 = blank blank − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-standard-post-8.png",
        "source_lesson": {
@@ -679,17 +766,11 @@
         "title": "Efficient multiplication",
         "url": "/lessons/g3-efficient-multiplication/",
         "week": "W07",
-        "problem": "You Do 5",
-        "helper": "talk"
+        "problem": "You Do 2",
+        "helper": "arr"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "21": "31",
-        "63": "62",
-        "20": "30",
-        "57": "58"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -836,15 +917,21 @@
         "3.OA.B.5"
        ],
        "prompt": "Write a multiplication for the strawberries.",
+       "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 × 1 = 6",
-       "answer_full": "6 × 1 = 6",
+       "answer": "6; 1; 6",
        "accept": [
-        "6 × 1 = 6"
+        "6; 1; 6",
+        "6, 1, 6"
        ],
+       "paper_answer": "6 × 1 = 6",
+       "answer_full": "6 × 1 = 6",
        "points": 1,
+       "help": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-1.png",
        "source_lesson": {
@@ -867,15 +954,20 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
+       "form_prompt": "Complete. 55 × 1 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "55",
-       "answer_full": "55",
        "accept": [
         "55"
        ],
+       "paper_answer": "55",
+       "answer_full": "55",
        "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"55 × 1 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"55 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -898,15 +990,20 @@
         "3.OA.D.9"
        ],
        "prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "add 7",
-       "answer_full": "add 7. 14",
        "accept": [
         "add 7"
        ],
+       "paper_answer": "add 7",
+       "answer_full": "add 7. 14",
        "points": 1,
+       "help": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-3.png",
        "source_lesson": {
@@ -927,15 +1024,21 @@
         "3.OA.D.8"
        ],
        "prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left.",
+       "form_prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 × 4 = 20",
-       "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
+       "answer": "2; 0. 20; 14",
        "accept": [
-        "5 × 4 = 20"
+        "2; 0. 20; 14",
+        "2, 0. 20, 14"
        ],
+       "paper_answer": "5 × 4 = 20",
+       "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
        "points": 1,
+       "help": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-4.png",
        "source_lesson": {
@@ -956,15 +1059,20 @@
         "3.OA.A.4"
        ],
        "prompt": "Complete the factor rainbow for 20.",
-       "kind": "text",
+       "form_prompt": "Complete the factor rainbow for 20. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1, 2, 4, 5, 10, 20",
-       "answer_full": "1, 2, 4, 5, 10, 20 (1 × 20, 2 × 10, 4 × 5)",
+       "answer": "1",
        "accept": [
-        "1, 2, 4, 5, 10, 20"
+        "1"
        ],
+       "paper_answer": "1, 2, 4, 5, 10, 20",
+       "answer_full": "1, 2, 4, 5, 10, 20 (1 × 20, 2 × 10, 4 × 5)",
        "points": 1,
+       "help": "Say: \"Complete the factor rainbow for 20.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the factor rainbow for 20.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-5.png",
        "source_lesson": {
@@ -985,15 +1093,21 @@
         "3.OA.B.5"
        ],
        "prompt": "Use the array. Complete.",
+       "form_prompt": "Use the array. Complete. 7 × 9 = 7 × 3 × (a) ___ = 21 × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7 × 9 = 7 × 3 × 3 = 21 × 3 = 63",
-       "answer_full": "7 × 9 = 7 × 3 × 3 = 21 × 3 = 63",
+       "answer": "3; 3; 63",
        "accept": [
-        "7 × 9 = 7 × 3 × 3 = 21 × 3 = 63"
+        "3; 3; 63",
+        "3, 3, 63"
        ],
+       "paper_answer": "7 × 9 = 7 × 3 × 3 = 21 × 3 = 63",
+       "answer_full": "7 × 9 = 7 × 3 × 3 = 21 × 3 = 63",
        "points": 1,
+       "help": "Say: \"Use the array. Complete.\" Point to the picture. Read the answer line: \"7 × 9 = 7 × 3 × blank = 21 × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the array. Complete.\" Point to the picture. Read the answer line: \"7 × 9 = 7 × 3 × blank = 21 × blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-6.png",
        "source_lesson": {
@@ -1015,15 +1129,21 @@
         "3.OA.D.8"
        ],
        "prompt": "A menu has 3 breads and 7 fillings. How many sandwiches?",
+       "form_prompt": "A menu has 3 breads and 7 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 7 = 21",
-       "answer_full": "3 × 7 = 21",
+       "answer": "3; 7; 21",
        "accept": [
-        "3 × 7 = 21"
+        "3; 7; 21",
+        "3, 7, 21"
        ],
+       "paper_answer": "3 × 7 = 21",
+       "answer_full": "3 × 7 = 21",
        "points": 1,
+       "help": "Say: \"A menu has 3 breads and 7 fillings. How many sandwiches?\" Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A menu has 3 breads and 7 fillings. How many sandwiches?\" Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1057,15 +1177,21 @@
         "3.OA.B.5"
        ],
        "prompt": "Write a multiplication for the strawberries.",
+       "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7 × 1 = 7",
-       "answer_full": "7 × 1 = 7",
+       "answer": "7; 1; 7",
        "accept": [
-        "7 × 1 = 7"
+        "7; 1; 7",
+        "7, 1, 7"
        ],
+       "paper_answer": "7 × 1 = 7",
+       "answer_full": "7 × 1 = 7",
        "points": 1,
+       "help": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-1.png",
        "source_lesson": {
@@ -1088,15 +1214,20 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
+       "form_prompt": "Complete. 95 × 1 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "95",
-       "answer_full": "95",
        "accept": [
         "95"
        ],
+       "paper_answer": "95",
+       "answer_full": "95",
        "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"95 × 1 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"95 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1119,15 +1250,20 @@
         "3.OA.D.9"
        ],
        "prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "multiply by 10",
-       "answer_full": "multiply by 10. 40",
        "accept": [
         "multiply by 10"
        ],
+       "paper_answer": "multiply by 10",
+       "answer_full": "multiply by 10. 40",
        "points": 1,
+       "help": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-3.png",
        "source_lesson": {
@@ -1148,15 +1284,21 @@
         "3.OA.D.8"
        ],
        "prompt": "16 boys and 12 girls make teams of 4. Find how many teams there are.",
+       "form_prompt": "16 boys and 12 girls make teams of 4. Find how many teams there are. 16 + 12 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "16 + 12 = 28",
-       "answer_full": "16 + 12 = 28. 28 ÷ 4 = 7 teams.",
+       "answer": "2; 8. 28; 7",
        "accept": [
-        "16 + 12 = 28"
+        "2; 8. 28; 7",
+        "2, 8. 28, 7"
        ],
+       "paper_answer": "16 + 12 = 28",
+       "answer_full": "16 + 12 = 28. 28 ÷ 4 = 7 teams.",
        "points": 1,
+       "help": "Say: \"16 boys and 12 girls make teams of 4. Find how many teams there are.\" Point to the picture. Read the answer line: \"16 + 12 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"16 boys and 12 girls make teams of 4. Find how many teams there are.\" Point to the picture. Read the answer line: \"16 + 12 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-4.png",
        "source_lesson": {
@@ -1177,15 +1319,21 @@
         "3.OA.A.4"
        ],
        "prompt": "Find the missing numbers.",
-       "kind": "number",
+       "form_prompt": "Find the missing numbers. 5 × (a) ___ = 35 (b) ___ ÷ 4 = 8 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "7",
-       "answer_full": "7 · 32",
+       "answer": "7; 32",
        "accept": [
-        "7"
+        "7; 32",
+        "7, 32"
        ],
+       "paper_answer": "7",
+       "answer_full": "7 · 32",
        "points": 1,
+       "help": "Say: \"Find the missing numbers.\" Read the answer line: \"5 × blank = 35 blank ÷ 4 = 8\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing numbers.\" Read the answer line: \"5 × blank = 35 blank ÷ 4 = 8\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1206,15 +1354,21 @@
         "3.OA.B.5"
        ],
        "prompt": "Split 12 into 2 × 6. Complete.",
+       "form_prompt": "Split 12 into 2 × 6. Complete. 12 × 7 = 2 × 6 × 7 = 2 × (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "12 × 7 = 2 × 6 × 7 = 2 × 42 = 84",
-       "answer_full": "12 × 7 = 2 × 6 × 7 = 2 × 42 = 84",
+       "answer": "42; 84",
        "accept": [
-        "12 × 7 = 2 × 6 × 7 = 2 × 42 = 84"
+        "42; 84",
+        "42, 84"
        ],
+       "paper_answer": "12 × 7 = 2 × 6 × 7 = 2 × 42 = 84",
+       "answer_full": "12 × 7 = 2 × 6 × 7 = 2 × 42 = 84",
        "points": 1,
+       "help": "Say: \"Split 12 into 2 × 6. Complete.\" Point to the picture. Read the answer line: \"12 × 7 = 2 × 6 × 7 = 2 × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split 12 into 2 × 6. Complete.\" Point to the picture. Read the answer line: \"12 × 7 = 2 × 6 × 7 = 2 × blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-6.png",
        "source_lesson": {
@@ -1236,15 +1390,21 @@
         "3.OA.D.8"
        ],
        "prompt": "A menu has 5 breads and 6 fillings. How many sandwiches?",
+       "form_prompt": "A menu has 5 breads and 6 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 × 6 = 30",
-       "answer_full": "5 × 6 = 30",
+       "answer": "5; 6; 30",
        "accept": [
-        "5 × 6 = 30"
+        "5; 6; 30",
+        "5, 6, 30"
        ],
+       "paper_answer": "5 × 6 = 30",
+       "answer_full": "5 × 6 = 30",
        "points": 1,
+       "help": "Say: \"A menu has 5 breads and 6 fillings. How many sandwiches?\" Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A menu has 5 breads and 6 fillings. How many sandwiches?\" Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1311,8 +1471,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 14,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.OA.2 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Properties_of_multiplication as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G3.OA.2 Essential pre 3",
@@ -1351,39 +1517,45 @@
      },
      {
       "level": "WARN",
+      "where": "G3.OA.2 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Properties_of_multiplication as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G3.OA.2 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Find_the_rule_in_an_input_output_table as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Find_the_rule_in_an_input_output_table as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.2 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Find_the_rule_in_an_input_output_table as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Find_the_rule_in_an_input_output_table as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.2 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.2 Essential post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.2 Essential post 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Factor_pairs as the lesson has it"
+      "msg": "no number to change: You Do 5 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.2 Essential post 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Factor_pairs as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Factor_pairs as the lesson has it"
      }
     ]
    },
@@ -1402,15 +1574,20 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
+       "form_prompt": "Complete. 55 × 1 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "55",
-       "answer_full": "55",
        "accept": [
         "55"
        ],
+       "paper_answer": "55",
+       "answer_full": "55",
        "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"55 × 1 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"55 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1432,33 +1609,33 @@
        "ccss": [
         "3.OA.B.5"
        ],
-       "prompt": "4 × (5 + 7) = 48. Complete. Do not multiply.",
+       "prompt": "Split 7 rows of 4. Find 7 × 4.",
+       "form_prompt": "Split 7 rows of 4. Find 7 × 4. 7 × 4 = (5 × 4) + (2 × 4) = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "48",
-       "answer_full": "48 (distributive)",
+       "answer": "28",
        "accept": [
-        "48"
+        "28"
        ],
+       "paper_answer": "(5 × 4) +",
+       "answer_full": "(5 × 4) + (2 × 4) = 20 + 8 = 28",
        "points": 1,
-       "read_aloud": "Say: \"4 × (5 + 7) = 48. Complete. Do not multiply.\" Read the answer line: \"(4 × 5) + (4 × 7) = blank\". Do not read out numbers that are only in the picture.",
-       "picture": false,
-       "image": null,
+       "help": "Say: \"Split 7 rows of 4. Find 7 × 4.\" Point to the picture. Read the answer line: \"7 × 4 = (5 × 4) + (2 × 4) = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split 7 rows of 4. Find 7 × 4.\" Point to the picture. Read the answer line: \"7 × 4 = (5 × 4) + (2 × 4) = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
         "week": "W06",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "Exit ticket 1",
+        "helper": "arr"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "4": "5",
-        "5": "7",
-        "27": "48"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_2-essential-pre-3",
@@ -1467,15 +1644,20 @@
         "3.OA.D.9"
        ],
        "prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "add 7",
-       "answer_full": "add 7. 14",
        "accept": [
         "add 7"
        ],
+       "paper_answer": "add 7",
+       "answer_full": "add 7. 14",
        "points": 1,
+       "help": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-3.png",
        "source_lesson": {
@@ -1496,15 +1678,20 @@
         "3.OA.D.9"
        ],
        "prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "multiply by 10",
-       "answer_full": "multiply by 10. 40",
        "accept": [
         "multiply by 10"
        ],
+       "paper_answer": "multiply by 10",
+       "answer_full": "multiply by 10. 40",
        "points": 1,
+       "help": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-4.png",
        "source_lesson": {
@@ -1525,15 +1712,21 @@
         "3.OA.D.8"
        ],
        "prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left.",
+       "form_prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 × 4 = 20",
-       "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
+       "answer": "2; 0. 20; 14",
        "accept": [
-        "5 × 4 = 20"
+        "2; 0. 20; 14",
+        "2, 0. 20, 14"
        ],
+       "paper_answer": "5 × 4 = 20",
+       "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
        "points": 1,
+       "help": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-5.png",
        "source_lesson": {
@@ -1554,15 +1747,21 @@
         "3.OA.D.8"
        ],
        "prompt": "16 boys and 12 girls make teams of 4. Find how many teams there are.",
+       "form_prompt": "16 boys and 12 girls make teams of 4. Find how many teams there are. 16 + 12 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "16 + 12 = 28",
-       "answer_full": "16 + 12 = 28. 28 ÷ 4 = 7 teams.",
+       "answer": "2; 8. 28; 7",
        "accept": [
-        "16 + 12 = 28"
+        "2; 8. 28; 7",
+        "2, 8. 28, 7"
        ],
+       "paper_answer": "16 + 12 = 28",
+       "answer_full": "16 + 12 = 28. 28 ÷ 4 = 7 teams.",
        "points": 1,
+       "help": "Say: \"16 boys and 12 girls make teams of 4. Find how many teams there are.\" Point to the picture. Read the answer line: \"16 + 12 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"16 boys and 12 girls make teams of 4. Find how many teams there are.\" Point to the picture. Read the answer line: \"16 + 12 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-6.png",
        "source_lesson": {
@@ -1583,15 +1782,20 @@
         "3.OA.A.4"
        ],
        "prompt": "Complete the factor rainbow for 20.",
-       "kind": "text",
+       "form_prompt": "Complete the factor rainbow for 20. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1, 2, 4, 5, 10, 20",
-       "answer_full": "1, 2, 4, 5, 10, 20 (1 × 20, 2 × 10, 4 × 5)",
+       "answer": "1",
        "accept": [
-        "1, 2, 4, 5, 10, 20"
+        "1"
        ],
+       "paper_answer": "1, 2, 4, 5, 10, 20",
+       "answer_full": "1, 2, 4, 5, 10, 20 (1 × 20, 2 × 10, 4 × 5)",
        "points": 1,
+       "help": "Say: \"Complete the factor rainbow for 20.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the factor rainbow for 20.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-7.png",
        "source_lesson": {
@@ -1612,15 +1816,21 @@
         "3.OA.A.4"
        ],
        "prompt": "Find the missing numbers.",
-       "kind": "number",
+       "form_prompt": "Find the missing numbers. 5 × (a) ___ = 35 (b) ___ ÷ 4 = 8 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "7",
-       "answer_full": "7 · 32",
+       "answer": "7; 32",
        "accept": [
-        "7"
+        "7; 32",
+        "7, 32"
        ],
+       "paper_answer": "7",
+       "answer_full": "7 · 32",
        "points": 1,
+       "help": "Say: \"Find the missing numbers.\" Read the answer line: \"5 × blank = 35 blank ÷ 4 = 8\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing numbers.\" Read the answer line: \"5 × blank = 35 blank ÷ 4 = 8\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1640,7 +1850,7 @@
      "name": "Post-test",
      "paper": "g3-multiplication-and-division-b/essential-post.pdf",
      "key": "g3-multiplication-and-division-b/essential-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -1650,15 +1860,20 @@
         "3.OA.B.5"
        ],
        "prompt": "Complete.",
+       "form_prompt": "Complete. 95 × 1 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "95",
-       "answer_full": "95",
        "accept": [
         "95"
        ],
+       "paper_answer": "95",
+       "answer_full": "95",
        "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"95 × 1 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Read the answer line: \"95 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1680,33 +1895,34 @@
        "ccss": [
         "3.OA.B.5"
        ],
-       "prompt": "2 × (3 + 6) = 18. Complete. Do not multiply.",
-       "kind": "number",
+       "prompt": "Find both products.",
+       "form_prompt": "Find both products. 2 × 5 = (a) ___ 5 × 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "18",
-       "answer_full": "18 (distributive)",
+       "answer": "10; 10",
        "accept": [
-        "18"
+        "10; 10",
+        "10, 10"
        ],
+       "paper_answer": "10",
+       "answer_full": "10 · 10",
        "points": 1,
-       "read_aloud": "Say: \"2 × (3 + 6) = 18. Complete. Do not multiply.\" Read the answer line: \"(2 × 3) + (2 × 6) = blank\". Do not read out numbers that are only in the picture.",
-       "picture": false,
-       "image": null,
+       "help": "Say: \"Find both products.\" Point to the picture. Read the answer line: \"2 × 5 = blank 5 × 2 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find both products.\" Point to the picture. Read the answer line: \"2 × 5 = blank 5 × 2 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
         "week": "W06",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "side"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "3",
-        "5": "6",
-        "27": "18"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_2-essential-post-3",
@@ -1715,15 +1931,20 @@
         "3.OA.D.9"
        ],
        "prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "multiply by 10",
-       "answer_full": "multiply by 10. 40",
+       "answer": "add 2",
        "accept": [
-        "multiply by 10"
+        "add 2"
        ],
+       "paper_answer": "add 2",
+       "answer_full": "add 2. 6",
        "points": 1,
+       "help": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-3.png",
        "source_lesson": {
@@ -1731,7 +1952,7 @@
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
         "week": "W07",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 1",
         "helper": "IO"
        },
        "how": "as in the lesson, no number to change",
@@ -1743,16 +1964,21 @@
        "ccss": [
         "3.OA.D.9"
        ],
-       "prompt": "Find the rule. Write the missing output.",
+       "prompt": "The rule is add 5. Write the missing outputs.",
+       "form_prompt": "The rule is add 5. Write the missing outputs.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "add 7",
-       "answer_full": "add 7. 14",
+       "answer": "11, 13",
        "accept": [
-        "add 7"
+        "11, 13"
        ],
+       "paper_answer": "11, 13",
+       "answer_full": "11, 13",
        "points": 1,
-       "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The rule is add 5. Write the missing outputs.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The rule is add 5. Write the missing outputs.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-4.png",
        "source_lesson": {
@@ -1760,7 +1986,7 @@
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
         "week": "W07",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "IO"
        },
        "how": "as in the lesson, no number to change",
@@ -1772,25 +1998,30 @@
        "ccss": [
         "3.OA.D.8"
        ],
-       "prompt": "16 boys and 12 girls make teams of 4. Find how many teams there are.",
+       "prompt": "3 plates have 7 dates each. 4 dates are eaten. Find how many dates are left.",
+       "form_prompt": "3 plates have 7 dates each. 4 dates are eaten. Find how many dates are left.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "16 + 12 = 28",
-       "answer_full": "16 + 12 = 28. 28 ÷ 4 = 7 teams.",
+       "answer": "3 × 7 = 21",
        "accept": [
-        "16 + 12 = 28"
+        "3 × 7 = 21"
        ],
+       "paper_answer": "3 × 7 = 21",
+       "answer_full": "3 × 7 = 21. 21 − 4 = 17 dates.",
        "points": 1,
-       "read_aloud": "Say: \"16 boys and 12 girls make teams of 4. Find how many teams there are.\" Point to the picture. Read the answer line: \"16 + 12 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-5.png",
+       "help": "Say: \"3 plates have 7 dates each. 4 dates are eaten. Find how many dates are left.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"3 plates have 7 dates each. 4 dates are eaten. Find how many dates are left.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
         "week": "W07",
-        "problem": "You Do 2",
-        "helper": "bar"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1801,16 +2032,22 @@
        "ccss": [
         "3.OA.D.8"
        ],
-       "prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left.",
+       "prompt": "Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left.",
+       "form_prompt": "Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left. 3 × 8 = (a) ___ 40 − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 × 4 = 20",
-       "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
+       "answer": "24.; 24; 16",
        "accept": [
-        "5 × 4 = 20"
+        "24.; 24; 16",
+        "24., 24, 16"
        ],
+       "paper_answer": "3 × 8 = 24",
+       "answer_full": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.",
        "points": 1,
-       "read_aloud": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left.\" Point to the picture. Read the answer line: \"3 × 8 = blank 40 − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left.\" Point to the picture. Read the answer line: \"3 × 8 = blank 40 − blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-6.png",
        "source_lesson": {
@@ -1818,7 +2055,7 @@
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
         "week": "W07",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "bar"
        },
        "how": "as in the lesson, no number to change",
@@ -1830,25 +2067,30 @@
        "ccss": [
         "3.OA.A.4"
        ],
-       "prompt": "Find the missing numbers.",
-       "kind": "number",
+       "prompt": "Find all the factor pairs of 15.",
+       "form_prompt": "Find all the factor pairs of 15.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "7",
-       "answer_full": "7 · 32",
+       "answer": "1 and 15, 3 and 5",
        "accept": [
-        "7"
+        "1 and 15, 3 and 5"
        ],
+       "paper_answer": "1 and 15, 3 and 5",
+       "answer_full": "1 and 15, 3 and 5",
        "points": 1,
-       "read_aloud": "Say: \"Find the missing numbers.\" Read the answer line: \"5 × blank = 35 blank ÷ 4 = 8\". Do not read out numbers that are only in the picture.",
-       "picture": false,
-       "image": null,
+       "help": "Say: \"Find all the factor pairs of 15.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find all the factor pairs of 15.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-7.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
         "url": "/lessons/g3-factor-pairs/",
         "week": "W07",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 5",
+        "helper": "rainbow"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1859,16 +2101,22 @@
        "ccss": [
         "3.OA.A.4"
        ],
-       "prompt": "Complete the factor rainbow for 20.",
+       "prompt": "Write the factor pair.",
+       "form_prompt": "Write the factor pair. (a) ___ × (b) ___ = 12 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1, 2, 4, 5, 10, 20",
-       "answer_full": "1, 2, 4, 5, 10, 20 (1 × 20, 2 × 10, 4 × 5)",
+       "answer": "3; 4",
        "accept": [
-        "1, 2, 4, 5, 10, 20"
+        "3; 4",
+        "3, 4"
        ],
+       "paper_answer": "3 × 4 = 12",
+       "answer_full": "3 × 4 = 12 (or 4 × 3)",
        "points": 1,
-       "read_aloud": "Say: \"Complete the factor rainbow for 20.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the factor pair.\" Point to the picture. Read the answer line: \"blank × blank = 12\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the factor pair.\" Point to the picture. Read the answer line: \"blank × blank = 12\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-8.png",
        "source_lesson": {
@@ -1876,8 +2124,8 @@
         "title": "Factor pairs",
         "url": "/lessons/g3-factor-pairs/",
         "week": "W07",
-        "problem": "Exit ticket 2",
-        "helper": "rainbow"
+        "problem": "You Do 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

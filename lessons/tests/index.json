@@ -4376,7 +4376,7 @@
         "paper": "g3-multiplication-and-division-b/essential-post.pdf",
         "key": "g3-multiplication-and-division-b/essential-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      }
@@ -4689,7 +4689,7 @@
         "paper": "g3-area/essential-pre.pdf",
         "key": "g3-area/essential-pre-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g3-area/essential-post.pdf",
@@ -4730,13 +4730,13 @@
         "paper": "g3-length-and-perimeter/standard-pre.pdf",
         "key": "g3-length-and-perimeter/standard-pre-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "g3-length-and-perimeter/standard-post.pdf",
         "key": "g3-length-and-perimeter/standard-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -4758,13 +4758,13 @@
         "paper": "g3-length-and-perimeter/priority-pre.pdf",
         "key": "g3-length-and-perimeter/priority-pre-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "g3-length-and-perimeter/priority-post.pdf",
         "key": "g3-length-and-perimeter/priority-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -4786,13 +4786,13 @@
         "paper": "g3-length-and-perimeter/essential-pre.pdf",
         "key": "g3-length-and-perimeter/essential-pre-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "g3-length-and-perimeter/essential-post.pdf",
         "key": "g3-length-and-perimeter/essential-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      }

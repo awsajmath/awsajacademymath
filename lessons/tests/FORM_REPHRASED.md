@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (669)
+## Rephrased (772)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -233,6 +233,109 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g2-time | essential-post 2 | What time is it? | What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them. | 30; 5 |
 | g2-time | essential-post 3 | Write the time on the digital clock. | Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them. | 7; 45 |
 | g2-time | essential-post 4 | Write the time on the digital clock. | Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them. | 3; 30 |
+| g3-addition-and-subtraction | standard-pre 1 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 782 |
+| g3-addition-and-subtraction | standard-pre 2 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 822 |
+| g3-addition-and-subtraction | standard-pre 3 | Complete the column subtraction. | Complete the column subtraction. How many do you complete? Type the number. | 318 |
+| g3-addition-and-subtraction | standard-post 1 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 437 |
+| g3-addition-and-subtraction | standard-post 2 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 927 |
+| g3-addition-and-subtraction | standard-post 3 | Complete the column subtraction. | Complete the column subtraction. How many do you complete? Type the number. | 157 |
+| g3-addition-and-subtraction | priority-pre 1 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 782 |
+| g3-addition-and-subtraction | priority-pre 2 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 822 |
+| g3-addition-and-subtraction | priority-pre 3 | Complete the column subtraction. | Complete the column subtraction. How many do you complete? Type the number. | 318 |
+| g3-addition-and-subtraction | priority-post 1 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 437 |
+| g3-addition-and-subtraction | priority-post 2 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 927 |
+| g3-addition-and-subtraction | priority-post 3 | Complete the column subtraction. | Complete the column subtraction. How many do you complete? Type the number. | 157 |
+| g3-addition-and-subtraction | essential-pre 1 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 782 |
+| g3-addition-and-subtraction | essential-pre 2 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 822 |
+| g3-addition-and-subtraction | essential-pre 3 | Complete the column subtraction. | Complete the column subtraction. How many do you complete? Type the number. | 318 |
+| g3-addition-and-subtraction | essential-post 1 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 437 |
+| g3-addition-and-subtraction | essential-post 2 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 927 |
+| g3-addition-and-subtraction | essential-post 3 | Complete the column subtraction. | Complete the column subtraction. How many do you complete? Type the number. | 157 |
+| g3-area | standard-pre 5 | Draw a shape with an area of 5 square units. | Draw a shape with an area of 5 square units. How many do you draw? Type the number. | 5 |
+| g3-area | standard-pre 6 | Draw a shape with an area of 6 square units. | Draw a shape with an area of 6 square units. How many do you draw? Type the number. | 6 |
+| g3-area | standard-pre 7 | Find each area. Then write <, > or =. | Find each area. Then write <, > or =. A = (a) ___ B = (b) ___ A (c) ___ B Type the answers in order, with a ; between them. | 9 and 7 |
+| g3-area | standard-post 4 | Count the rows. Find the area. | Count the rows. Find the area. (a) ___ rows of (b) ___ squares. The area is (c) ___ squares. Type the answers in order, with a ; between them. | 2; 6; 12 |
+| g3-area | priority-pre 5 | Draw a shape with an area of 5 square units. | Draw a shape with an area of 5 square units. How many do you draw? Type the number. | 5 |
+| g3-area | priority-pre 6 | Draw a shape with an area of 6 square units. | Draw a shape with an area of 6 square units. How many do you draw? Type the number. | 6 |
+| g3-area | priority-pre 7 | Find each area. Then write <, > or =. | Find each area. Then write <, > or =. A = (a) ___ B = (b) ___ A (c) ___ B Type the answers in order, with a ; between them. | 9 and 7 |
+| g3-area | priority-post 4 | Count the rows. Find the area. | Count the rows. Find the area. (a) ___ rows of (b) ___ squares. The area is (c) ___ squares. Type the answers in order, with a ; between them. | 2; 6; 12 |
+| g3-area | essential-pre 5 | Find each area. Then write <, > or =. | Find each area. Then write <, > or =. A = (a) ___ B = (b) ___ A (c) ___ B Type the answers in order, with a ; between them. | 9 and 7 |
+| g3-area | essential-post 4 | Count the rows. Find the area. | Count the rows. Find the area. (a) ___ rows of (b) ___ squares. The area is (c) ___ squares. Type the answers in order, with a ; between them. | 2; 6; 12 |
+| g3-fractions | standard-post 2 | Shade more parts to make 1 whole. | Shade more parts to make 1 whole. 5/8 + (a) ___ (b) ___ = 1 Type the answers in order, with a ; between them. | 3; /8 |
+| g3-fractions | priority-post 2 | Shade more parts to make 1 whole. | Shade more parts to make 1 whole. 5/8 + (a) ___ (b) ___ = 1 Type the answers in order, with a ; between them. | 3; /8 |
+| g3-fractions | essential-post 2 | Shade more parts to make 1 whole. | Shade more parts to make 1 whole. 5/8 + (a) ___ (b) ___ = 1 Type the answers in order, with a ; between them. | 3; /8 |
+| g3-money | standard-pre 1 | Order from smallest to greatest. Write the letters. | Order from smallest to greatest. Write the letters. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | B; A; D; C |
+| g3-money | standard-post 1 | Order from greatest to smallest. Write the letters. | Order from greatest to smallest. Write the letters. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | D; B; C; A |
+| g3-multiplication-and-division-a | standard-pre 4 | Complete the table. | Complete the table. 10 × 6 = (a) ___ 10 × 9 = (b) ___ Type the answers in order, with a ; between them. | 60; 90 |
+| g3-multiplication-and-division-a | standard-pre 6 | Write the fact family. | Write the fact family. 5 × 7 = (a) ___ 7 × (b) ___ = 35 35 ÷ 7 = (c) ___ 35 ÷ (d) ___ = 7 Type the answers in order, with a ; between them. | 35; 5; 5; 5 |
+| g3-multiplication-and-division-a | standard-pre 7 | Find 4 × 12. Use the counters. | Find 4 × 12. Use the counters. 4 × 10 = (a) ___ 4 × 2 = (b) ___ 4 × 12 = (c) ___ Type the answers in order, with a ; between them. | 40; 8; 48 |
+| g3-multiplication-and-division-a | standard-post 2 | Find the missing number. | Find the missing number. 6 × (a) ___ = 36 (b) ___ ÷ 7 = 10 Type the answers in order, with a ; between them. | 6; 70 |
+| g3-multiplication-and-division-a | standard-post 3 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 72; 4 |
+| g3-multiplication-and-division-a | standard-post 4 | Use 9 × 3 = 27. | Use 9 × 3 = 27. 9 × 6 = (a) ___ 9 × 9 = (b) ___ Type the answers in order, with a ; between them. | 54; 81 |
+| g3-multiplication-and-division-a | standard-post 5 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 35; 14; 49 |
+| g3-multiplication-and-division-a | standard-post 6 | Write the fact family. | Write the fact family. 6 × 7 = (a) ___ 7 × 6 = (b) ___ 42 ÷ 7 = (c) ___ 42 ÷ 6 = (d) ___ Type the answers in order, with a ; between them. | 42; 42; 6; 7 |
+| g3-multiplication-and-division-a | priority-pre 4 | Complete the table. | Complete the table. 10 × 6 = (a) ___ 10 × 9 = (b) ___ Type the answers in order, with a ; between them. | 60; 90 |
+| g3-multiplication-and-division-a | priority-pre 6 | Write the fact family. | Write the fact family. 5 × 7 = (a) ___ 7 × (b) ___ = 35 35 ÷ 7 = (c) ___ 35 ÷ (d) ___ = 7 Type the answers in order, with a ; between them. | 35; 5; 5; 5 |
+| g3-multiplication-and-division-a | priority-post 2 | Find the missing number. | Find the missing number. 6 × (a) ___ = 36 (b) ___ ÷ 7 = 10 Type the answers in order, with a ; between them. | 6; 70 |
+| g3-multiplication-and-division-a | priority-post 3 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 72; 4 |
+| g3-multiplication-and-division-a | priority-post 4 | Use 9 × 3 = 27. | Use 9 × 3 = 27. 9 × 6 = (a) ___ 9 × 9 = (b) ___ Type the answers in order, with a ; between them. | 54; 81 |
+| g3-multiplication-and-division-a | priority-post 5 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 35; 14; 49 |
+| g3-multiplication-and-division-a | priority-post 6 | Write the fact family. | Write the fact family. 6 × 7 = (a) ___ 7 × 6 = (b) ___ 42 ÷ 7 = (c) ___ 42 ÷ 6 = (d) ___ Type the answers in order, with a ; between them. | 42; 42; 6; 7 |
+| g3-multiplication-and-division-a | priority-post 7 | Use 10 and 1. | Use 10 and 1. 10 × 9 = (a) ___ 11 × 9 = (b) ___ Type the answers in order, with a ; between them. | 90; 99 |
+| g3-multiplication-and-division-a | essential-pre 6 | Write the fact family. | Write the fact family. 5 × 7 = (a) ___ 7 × (b) ___ = 35 35 ÷ 7 = (c) ___ 35 ÷ (d) ___ = 7 Type the answers in order, with a ; between them. | 35; 5; 5; 5 |
+| g3-multiplication-and-division-a | essential-pre 7 | Find 4 × 12. Use the counters. | Find 4 × 12. Use the counters. 4 × 10 = (a) ___ 4 × 2 = (b) ___ 4 × 12 = (c) ___ Type the answers in order, with a ; between them. | 40; 8; 48 |
+| g3-multiplication-and-division-a | essential-post 2 | Find the missing number. | Find the missing number. 6 × (a) ___ = 36 (b) ___ ÷ 7 = 10 Type the answers in order, with a ; between them. | 6; 70 |
+| g3-multiplication-and-division-a | essential-post 4 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 72; 4 |
+| g3-multiplication-and-division-a | essential-post 5 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 35; 14; 49 |
+| g3-multiplication-and-division-a | essential-post 6 | Write the fact family. | Write the fact family. 6 × 7 = (a) ___ 7 × 6 = (b) ___ 42 ÷ 7 = (c) ___ 42 ÷ 6 = (d) ___ Type the answers in order, with a ; between them. | 42; 42; 6; 7 |
+| g3-multiplication-and-division-b | standard-pre 1 | Write a multiplication for the strawberries. | Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 6; 1; 6 |
+| g3-multiplication-and-division-b | standard-pre 2 | Complete. | Complete. 40 ÷ 1 = (a) ___ 8 ÷ 8 = (b) ___ Type the answers in order, with a ; between them. | 40; 1 |
+| g3-multiplication-and-division-b | standard-pre 6 | Use the array. Complete. | Use the array. Complete. 7 × 9 = 7 × 3 × (a) ___ = 21 × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 3; 63 |
+| g3-multiplication-and-division-b | standard-pre 7 | A menu has 3 breads and 7 fillings. How many sandwiches? | A menu has 3 breads and 7 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 7; 21 |
+| g3-multiplication-and-division-b | standard-pre 8 | Work out 18 × 4. Partition 18 into 10 and 8. | Work out 18 × 4. Partition 18 into 10 and 8. 10 × 4 = (a) ___ 8 × 4 = (b) ___ (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them. | 40 + 32 = 72 |
+| g3-multiplication-and-division-b | standard-post 1 | Write a multiplication for the strawberries. | Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 1; 7 |
+| g3-multiplication-and-division-b | standard-post 2 | Complete. | Complete. 50 ÷ 1 = (a) ___ 7 ÷ 7 = (b) ___ Type the answers in order, with a ; between them. | 50; 1 |
+| g3-multiplication-and-division-b | standard-post 5 | Find the missing numbers. | Find the missing numbers. 5 × (a) ___ = 35 (b) ___ ÷ 4 = 8 Type the answers in order, with a ; between them. | 7; 32 |
+| g3-multiplication-and-division-b | standard-post 6 | Split 12 into 2 × 6. Complete. | Split 12 into 2 × 6. Complete. 12 × 7 = 2 × 6 × 7 = 2 × (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 42; 84 |
+| g3-multiplication-and-division-b | standard-post 7 | A menu has 5 breads and 6 fillings. How many sandwiches? | A menu has 5 breads and 6 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 5; 6; 30 |
+| g3-multiplication-and-division-b | standard-post 8 | Work out 7 × 9. Use 7 × 10. | Work out 7 × 9. Use 7 × 10. 7 × 10 = (a) ___ (b) ___ − 7 = (c) ___ Type the answers in order, with a ; between them. | 70; 7; 63 |
+| g3-multiplication-and-division-b | priority-pre 1 | Write a multiplication for the strawberries. | Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 6; 1; 6 |
+| g3-multiplication-and-division-b | priority-pre 4 | 5 bags of 4 oranges. 6 are eaten. Find how many are left. | 5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them. | 2; 0. 20; 14 |
+| g3-multiplication-and-division-b | priority-pre 6 | Use the array. Complete. | Use the array. Complete. 7 × 9 = 7 × 3 × (a) ___ = 21 × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 3; 63 |
+| g3-multiplication-and-division-b | priority-pre 7 | A menu has 3 breads and 7 fillings. How many sandwiches? | A menu has 3 breads and 7 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 7; 21 |
+| g3-multiplication-and-division-b | priority-post 1 | Write a multiplication for the strawberries. | Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 1; 7 |
+| g3-multiplication-and-division-b | priority-post 4 | 16 boys and 12 girls make teams of 4. Find how many teams there are. | 16 boys and 12 girls make teams of 4. Find how many teams there are. 16 + 12 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 2; 8. 28; 7 |
+| g3-multiplication-and-division-b | priority-post 5 | Find the missing numbers. | Find the missing numbers. 5 × (a) ___ = 35 (b) ___ ÷ 4 = 8 Type the answers in order, with a ; between them. | 7; 32 |
+| g3-multiplication-and-division-b | priority-post 6 | Split 12 into 2 × 6. Complete. | Split 12 into 2 × 6. Complete. 12 × 7 = 2 × 6 × 7 = 2 × (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 42; 84 |
+| g3-multiplication-and-division-b | priority-post 7 | A menu has 5 breads and 6 fillings. How many sandwiches? | A menu has 5 breads and 6 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 5; 6; 30 |
+| g3-multiplication-and-division-b | essential-pre 5 | 5 bags of 4 oranges. 6 are eaten. Find how many are left. | 5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them. | 2; 0. 20; 14 |
+| g3-multiplication-and-division-b | essential-pre 6 | 16 boys and 12 girls make teams of 4. Find how many teams there are. | 16 boys and 12 girls make teams of 4. Find how many teams there are. 16 + 12 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 2; 8. 28; 7 |
+| g3-multiplication-and-division-b | essential-pre 8 | Find the missing numbers. | Find the missing numbers. 5 × (a) ___ = 35 (b) ___ ÷ 4 = 8 Type the answers in order, with a ; between them. | 7; 32 |
+| g3-multiplication-and-division-b | essential-post 2 | Find both products. | Find both products. 2 × 5 = (a) ___ 5 × 2 = (b) ___ Type the answers in order, with a ; between them. | 10; 10 |
+| g3-multiplication-and-division-b | essential-post 6 | Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left. | Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left. 3 × 8 = (a) ___ 40 − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 24.; 24; 16 |
+| g3-multiplication-and-division-b | essential-post 8 | Write the factor pair. | Write the factor pair. (a) ___ × (b) ___ = 12 Type the answers in order, with a ; between them. | 3; 4 |
+| g3-place-value | standard-pre 4 | Round each number to the nearest 10. | Round each number to the nearest 10. 812 rounds to (a) ___ 145 rounds to (b) ___ 797 rounds to (c) ___ Type the answers in order, with a ; between them. | 810; 150; 800 |
+| g3-place-value | standard-pre 5 | Round 613 to the nearest 100. | Round 613 to the nearest 100. 613 is between (a) ___ and (b) ___ . 613 rounds to (c) ___ Type the answers in order, with a ; between them. | 600; 700; 600 |
+| g3-place-value | standard-post 3 | Complete the number line. | Complete the number line. How many do you complete? Type the number. | 200 |
+| g3-place-value | standard-post 4 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 135 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 140; 600 |
+| g3-place-value | standard-post 5 | Round 733 to the nearest 100. | Round 733 to the nearest 100. 733 is between (a) ___ and (b) ___ . 733 rounds to (c) ___ Type the answers in order, with a ; between them. | 700; 800; 700 |
+| g3-place-value | priority-pre 4 | Round each number to the nearest 10. | Round each number to the nearest 10. 812 rounds to (a) ___ 145 rounds to (b) ___ 797 rounds to (c) ___ Type the answers in order, with a ; between them. | 810; 150; 800 |
+| g3-place-value | priority-pre 5 | Round 613 to the nearest 100. | Round 613 to the nearest 100. 613 is between (a) ___ and (b) ___ . 613 rounds to (c) ___ Type the answers in order, with a ; between them. | 600; 700; 600 |
+| g3-place-value | priority-post 3 | Complete the number line. | Complete the number line. How many do you complete? Type the number. | 200 |
+| g3-place-value | priority-post 4 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 135 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 140; 600 |
+| g3-place-value | priority-post 5 | Round 733 to the nearest 100. | Round 733 to the nearest 100. 733 is between (a) ___ and (b) ___ . 733 rounds to (c) ___ Type the answers in order, with a ; between them. | 700; 800; 700 |
+| g3-place-value | essential-pre 3 | Round each number to the nearest 10. | Round each number to the nearest 10. 812 rounds to (a) ___ 145 rounds to (b) ___ 797 rounds to (c) ___ Type the answers in order, with a ; between them. | 810; 150; 800 |
+| g3-place-value | essential-pre 4 | Round 613 to the nearest 100. | Round 613 to the nearest 100. 613 is between (a) ___ and (b) ___ . 613 rounds to (c) ___ Type the answers in order, with a ; between them. | 600; 700; 600 |
+| g3-place-value | essential-post 3 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 135 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 140; 600 |
+| g3-place-value | essential-post 4 | Round 733 to the nearest 100. | Round 733 to the nearest 100. 733 is between (a) ___ and (b) ___ . 733 rounds to (c) ___ Type the answers in order, with a ; between them. | 700; 800; 700 |
+| g3-shape | standard-pre 3 | Circle all the triangles. | Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; E |
+| g3-shape | standard-post 3 | Circle all the isosceles triangles. | Circle all the isosceles triangles. (a) ___ , (b) ___ Type the answers in order, with a ; between them. | A and C |
+| g3-shape | priority-pre 3 | Circle all the triangles. | Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; E |
+| g3-shape | priority-post 3 | Circle all the isosceles triangles. | Circle all the isosceles triangles. (a) ___ , (b) ___ Type the answers in order, with a ; between them. | A and C |
+| g3-shape | essential-pre 1 | Circle all the triangles. | Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; E |
+| g3-shape | essential-post 1 | Circle all the isosceles triangles. | Circle all the isosceles triangles. (a) ___ , (b) ___ Type the answers in order, with a ; between them. | A and C |
+| g3-time | priority-post 1 | Complete. | Complete. 6 weeks = (a) ___ days 60 months = (b) ___ years Type the answers in order, with a ; between them. | 42; 5 |
+| g3-time | essential-post 1 | Complete. | Complete. 6 weeks = (a) ___ days 60 months = (b) ___ years Type the answers in order, with a ; between them. | 42; 5 |
 | g4-addition-and-subtraction | standard-pre 4 | Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable? | Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them. | 7,000 + 3,000 = 10,000 |
 | g4-addition-and-subtraction | standard-post 4 | Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable? | Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them. | 7,000 + 3,000 = 10,000 |
 | g4-addition-and-subtraction | standard-post 6 | A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. | A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. Pages read = (a) ___ Pages left = (b) ___ Type the answers in order, with a ; between them. | 82; 41 |
@@ -676,7 +779,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-sharing-grouping-doubles | priority-post 2 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 | pk-sharing-grouping-doubles | essential-post 3 | 1. Circle groups of 3. 2. Color the one left over. | 1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right. | left |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (386)
+## Paper only: the teacher marks the paper copy and enters right / wrong (435)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -723,6 +826,55 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g2-statistics | priority-pre 4 | Complete the pictogram. 1 circle = 2 pets. | cats 2, dogs 5, fish 3 and a half circles |
 | g2-statistics | priority-post 7 | Draw the bars. Use the table. | bars to 3, 6, 4 and 1 |
 | g2-statistics | essential-post 5 | Draw the bars. Use the table. | bars to 3, 6, 4 and 1 |
+| g3-area | standard-pre 2 | Circle the shape with the greater area. | A |
+| g3-area | standard-pre 8 | Circle the shape with the greater area. | B |
+| g3-area | standard-post 6 | Draw 2 different rectangles. Each has an area of 12 square units. | Two of: 2 rows of 6, 3 rows of 4, 1 row of 12 |
+| g3-area | standard-post 7 | Circle the shape with the greater area. | B |
+| g3-area | standard-post 8 | Circle the shape with the smaller area. | B |
+| g3-area | priority-pre 2 | Circle the shape with the greater area. | A |
+| g3-area | priority-pre 8 | Circle the shape with the greater area. | B |
+| g3-area | priority-post 6 | Draw 2 different rectangles. Each has an area of 12 square units. | Two of: 2 rows of 6, 3 rows of 4, 1 row of 12 |
+| g3-area | priority-post 7 | Circle the shape with the greater area. | B |
+| g3-area | priority-post 8 | Circle the shape with the smaller area. | B |
+| g3-area | essential-pre 2 | Circle the shape with the greater area. | A |
+| g3-area | essential-pre 6 | Circle the shape with the greater area. | B |
+| g3-area | essential-post 5 | Circle the shape with the greater area. | B |
+| g3-area | essential-post 6 | Circle the shape with the smaller area. | B |
+| g3-fractions | standard-pre 4 | Circle the improper fractions. | 5/5 and 7/4 |
+| g3-fractions | standard-pre 5 | Complete the equivalent fractions. | 1/3 = 2/6 and 2/3 = 4/6 |
+| g3-fractions | standard-pre 6 | Complete the equivalent fractions. | 4/5 = 8/10 and 2/5 = 4/10 |
+| g3-fractions | standard-post 3 | Complete. | 4/4 = 1 whole, 8/4 = 2 wholes |
+| g3-fractions | standard-post 5 | Complete the equivalent fractions. | 1 4/6 = 1 2/3 and 1 2/6 = 1 1/3 |
+| g3-fractions | standard-post 7 | Shade the bottom bar to show the same amount. | 3/6 |
+| g3-fractions | standard-post 8 | Shade the bottom bar to show the same amount. | 4/8 |
+| g3-fractions | priority-pre 4 | Circle the improper fractions. | 5/5 and 7/4 |
+| g3-fractions | priority-pre 5 | Complete the equivalent fractions. | 1/3 = 2/6 and 2/3 = 4/6 |
+| g3-fractions | priority-pre 6 | Complete the equivalent fractions. | 4/5 = 8/10 and 2/5 = 4/10 |
+| g3-fractions | priority-post 3 | Complete. | 4/4 = 1 whole, 8/4 = 2 wholes |
+| g3-fractions | priority-post 5 | Complete the equivalent fractions. | 1 4/6 = 1 2/3 and 1 2/6 = 1 1/3 |
+| g3-fractions | priority-post 7 | Shade the bottom bar to show the same amount. | 3/6 |
+| g3-fractions | priority-post 8 | Shade the bottom bar to show the same amount. | 4/8 |
+| g3-fractions | essential-pre 4 | Circle the improper fractions. | 5/5 and 7/4 |
+| g3-fractions | essential-pre 5 | Complete the equivalent fractions. | 1/3 = 2/6 and 2/3 = 4/6 |
+| g3-fractions | essential-pre 6 | Complete the equivalent fractions. | 4/5 = 8/10 and 2/5 = 4/10 |
+| g3-fractions | essential-post 3 | Complete. | 4/4 = 1 whole, 8/4 = 2 wholes |
+| g3-fractions | essential-post 5 | Complete the equivalent fractions. | 1 4/6 = 1 2/3 and 1 2/6 = 1 1/3 |
+| g3-fractions | essential-post 7 | Shade the bottom bar to show the same amount. | 3/6 |
+| g3-fractions | essential-post 8 | Shade the bottom bar to show the same amount. | 4/8 |
+| g3-multiplication-and-division-b | standard-pre 5 | Complete the factor rainbow for 20. | 1, 2, 4, 5, 10, 20 |
+| g3-multiplication-and-division-b | priority-pre 5 | Complete the factor rainbow for 20. | 1, 2, 4, 5, 10, 20 |
+| g3-multiplication-and-division-b | essential-pre 7 | Complete the factor rainbow for 20. | 1, 2, 4, 5, 10, 20 |
+| g3-place-value | standard-post 2 | Complete the part-whole model. | 491 = 400 + 90 + 1 |
+| g3-place-value | priority-post 2 | Complete the part-whole model. | 491 = 400 + 90 + 1 |
+| g3-place-value | essential-post 2 | Complete the part-whole model. | 491 = 400 + 90 + 1 |
+| g3-shape | standard-pre 5 | Circle all the rectangles, rhombuses and squares. | A and C |
+| g3-shape | standard-pre 6 | Circle the name of the shape. | square |
+| g3-shape | standard-post 5 | Circle the name of the shape. | parallelogram |
+| g3-shape | priority-pre 5 | Circle all the rectangles, rhombuses and squares. | A and C |
+| g3-shape | priority-pre 6 | Circle the name of the shape. | square |
+| g3-shape | priority-post 5 | Circle the name of the shape. | parallelogram |
+| g3-time | priority-post 2 | Complete the table. | 14, 28, 42 |
+| g3-time | essential-post 2 | Complete the table. | 14, 28, 42 |
 | g4-converting-units | essential-post 5 | Complete the table. | 2 gallons = 8 quarts; 3 gallons = 12 quarts |
 | g4-decimals-tenths-and-hundredths | standard-pre 7 | Complete the number line. | 2/4; 0.5 and 0.75 |
 | g4-decimals-tenths-and-hundredths | priority-pre 7 | Complete the number line. | 2/4; 0.5 and 0.75 |
