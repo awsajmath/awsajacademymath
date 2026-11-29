@@ -205,15 +205,9 @@
        "paper_answer": "18 cm",
        "answer_full": "18 cm",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "answer_line": "Perimeter = ___ cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-pre-1.png",
        "source_lesson": {
@@ -247,12 +241,7 @@
        "points": 1,
        "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "Perimeter = ___ cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-pre-2.png",
        "source_lesson": {
@@ -286,12 +275,7 @@
        "points": 1,
        "help": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "Perimeter = ___ cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-pre-3.png",
        "source_lesson": {
@@ -312,7 +296,6 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area of the rectangle.",
-<<<<<<< HEAD
        "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
@@ -321,27 +304,13 @@
        "accept": [
         "6; 5; 30; 30",
         "6, 5, 30, 30"
-=======
-       "kind": "measure",
-       "choices": [],
-       "answer": "30 square cm",
-       "answer_full": "6 × 5 = 30. 30 square cm.",
-       "accept": [
-        "30 square cm",
-        "30"
->>>>>>> assess-check
        ],
        "paper_answer": "6 × 5 = 30",
        "answer_full": "6 × 5 = 30. 30 square cm.",
        "points": 1,
        "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ × ___ = ___ Area = ___ square cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-pre-4.png",
        "source_lesson": {
@@ -379,12 +348,7 @@
        "points": 1,
        "help": "Say: \"Find the area. Split it into rectangles.\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area. Split it into rectangles.\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ cm²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-pre-5.png",
        "source_lesson": {
@@ -418,12 +382,7 @@
        "points": 1,
        "help": "Say: \"Estimate the area.\" Point to the picture. Read the answer line: \"about blank cm²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Estimate the area.\" Point to the picture. Read the answer line: \"about blank cm²\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "about ___ cm²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-pre-6.png",
        "source_lesson": {
@@ -464,15 +423,9 @@
        "paper_answer": "20 cm",
        "answer_full": "20 cm",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the perimeter of the square.\" Point to the picture. Read the answer line: \"4 × 5 = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the perimeter of the square.\" Point to the picture. Read the answer line: \"4 × 5 = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "answer_line": "Perimeter = ___ cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-post-1.png",
        "source_lesson": {
@@ -506,12 +459,7 @@
        "points": 1,
        "help": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find a.\" Point to the picture. Read the answer line: \"a = blank cm\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "a = ___ cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-post-2.png",
        "source_lesson": {
@@ -545,12 +493,7 @@
        "points": 1,
        "help": "Say: \"A triangle has sides of 6 cm, 10 cm and 8 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A triangle has sides of 6 cm, 10 cm and 8 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "Perimeter = ___ cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-post-3.png",
        "source_lesson": {
@@ -571,7 +514,6 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area of the rectangle.",
-<<<<<<< HEAD
        "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
@@ -580,27 +522,13 @@
        "accept": [
         "8; 5; 40; 40",
         "8, 5, 40, 40"
-=======
-       "kind": "measure",
-       "choices": [],
-       "answer": "40 square cm",
-       "answer_full": "8 × 5 = 40. 40 square cm.",
-       "accept": [
-        "40 square cm",
-        "40"
->>>>>>> assess-check
        ],
        "paper_answer": "8 × 5 = 40",
        "answer_full": "8 × 5 = 40. 40 square cm.",
        "points": 1,
        "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ × ___ = ___ Area = ___ square cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-post-4.png",
        "source_lesson": {
@@ -639,12 +567,7 @@
        "points": 1,
        "help": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "A = ___ cm² B = ___ cm² total = ___ cm²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-post-5.png",
        "source_lesson": {
@@ -679,12 +602,7 @@
        "points": 1,
        "help": "Say: \"1 square is 100 m². Estimate the area of the lake.\" Point to the picture. Read the answer line: \"about blank m²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1 square is 100 m². Estimate the area of the lake.\" Point to the picture. Read the answer line: \"about blank m²\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "about ___ m²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-standard-post-6.png",
        "source_lesson": {
@@ -740,33 +658,22 @@
    ],
    "gate": {
     "fail": 0,
-<<<<<<< HEAD
     "warn": 8,
     "findings": [
      {
       "level": "WARN",
       "where": "G4.MD.1 Priority pre 1",
-=======
-    "warn": 6,
-    "findings": [
-     {
-      "level": "WARN",
-      "where": "G4.MD.1 Priority pre 2",
->>>>>>> assess-check
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Perimeter_of_rectangles as the lesson has it"
      },
      {
       "level": "WARN",
-<<<<<<< HEAD
       "where": "G4.MD.1 Priority pre 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Perimeter_of_rectangles as the lesson has it"
      },
      {
       "level": "WARN",
-=======
->>>>>>> assess-check
       "where": "G4.MD.1 Priority pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Area_of_compound_shapes as the lesson has it"
@@ -779,7 +686,6 @@
      },
      {
       "level": "WARN",
-<<<<<<< HEAD
       "where": "G4.MD.1 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G4_Perimeter_of_rectangles as the lesson has it"
@@ -789,11 +695,6 @@
       "where": "G4.MD.1 Priority post 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Perimeter_of_rectangles as the lesson has it"
-=======
-      "where": "G4.MD.1 Priority post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Perimeter_of_rectangles as the lesson has it"
->>>>>>> assess-check
      },
      {
       "level": "WARN",
@@ -814,7 +715,7 @@
      "name": "Pre-test",
      "paper": "g4-perimeter-and-area/priority-pre.pdf",
      "key": "g4-perimeter-and-area/priority-pre-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 6,
      "items": [
       {
@@ -835,15 +736,9 @@
        "paper_answer": "18 cm",
        "answer_full": "18 cm",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "answer_line": "Perimeter = ___ cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-pre-1.png",
        "source_lesson": {
@@ -863,7 +758,6 @@
        "ccss": [
         "4.MD.A.3"
        ],
-<<<<<<< HEAD
        "prompt": "Find the perimeter of the square.",
        "form_prompt": "Find the perimeter of the square. 4 × 5 = ___ cm",
        "form": "as on paper",
@@ -872,29 +766,13 @@
        "answer": "20",
        "accept": [
         "20"
-=======
-       "prompt": "Find the perimeter.",
-       "kind": "measure",
-       "choices": [],
-       "answer": "18 cm",
-       "answer_full": "18 cm",
-       "accept": [
-        "18 cm",
-        "18"
->>>>>>> assess-check
        ],
        "paper_answer": "20 cm",
        "answer_full": "20 cm",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the perimeter of the square.\" Point to the picture. Read the answer line: \"4 × 5 = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the perimeter of the square.\" Point to the picture. Read the answer line: \"4 × 5 = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
-       "answer_line": "6 + 3 + 6 + 3 = ___ cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-pre-2.png",
        "source_lesson": {
@@ -902,7 +780,7 @@
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
         "week": "W26",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
@@ -915,7 +793,6 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area of the rectangle.",
-<<<<<<< HEAD
        "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
@@ -924,27 +801,13 @@
        "accept": [
         "6; 5; 30; 30",
         "6, 5, 30, 30"
-=======
-       "kind": "measure",
-       "choices": [],
-       "answer": "30 square cm",
-       "answer_full": "6 × 5 = 30. 30 square cm.",
-       "accept": [
-        "30 square cm",
-        "30"
->>>>>>> assess-check
        ],
        "paper_answer": "6 × 5 = 30",
        "answer_full": "6 × 5 = 30. 30 square cm.",
        "points": 1,
        "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ × ___ = ___ Area = ___ square cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-pre-3.png",
        "source_lesson": {
@@ -973,31 +836,19 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-<<<<<<< HEAD
        "answer": "10; 4; 40; 40",
        "accept": [
         "10; 4; 40; 40",
         "10, 4, 40, 40"
-=======
-       "answer": "40 square m",
-       "answer_full": "10 × 4 = 40. 40 square m.",
-       "accept": [
-        "40 square m"
->>>>>>> assess-check
        ],
        "paper_answer": "10 × 4 = 40",
        "answer_full": "10 × 4 = 40. 40 square m.",
        "points": 1,
        "help": "Say: \"A garden is 10 m long and 4 m wide. Find the area.\" Read the answer line: \"blank × blank = blank Area = blank square m\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A garden is 10 m long and 4 m wide. Find the area.\" Read the answer line: \"blank × blank = blank Area = blank square m\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ × ___ = ___ Area = ___ square m",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": false,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-pre-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -1032,12 +883,7 @@
        "points": 1,
        "help": "Say: \"Find the area. Split it into rectangles.\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area. Split it into rectangles.\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ cm²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-pre-5.png",
        "source_lesson": {
@@ -1072,12 +918,7 @@
        "points": 1,
        "help": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "A = ___ cm² B = ___ cm² total = ___ cm²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-pre-6.png",
        "source_lesson": {
@@ -1120,12 +961,7 @@
        "points": 1,
        "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "Perimeter = ___ cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-post-1.png",
        "source_lesson": {
@@ -1150,34 +986,18 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-<<<<<<< HEAD
        "answer": "9",
        "accept": [
         "9"
-=======
-       "answer": "20 cm",
-       "answer_full": "20 cm",
-       "accept": [
-        "20 cm",
-        "20"
->>>>>>> assess-check
        ],
        "paper_answer": "36 ÷ 4 = 9 cm",
        "answer_full": "36 ÷ 4 = 9 cm",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"A square has a perimeter of 36 cm. How long is 1 side?\" Read the answer line: \"1 side = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A square has a perimeter of 36 cm. How long is 1 side?\" Read the answer line: \"1 side = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the perimeter of the square.\" Point to the picture. Read the answer line: \"4 × 5 = blank cm\". Do not read out numbers that are only in the picture.",
-       "answer_line": "4 × 5 = ___ cm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-post-2.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
@@ -1196,7 +1016,6 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area of the rectangle.",
-<<<<<<< HEAD
        "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
@@ -1205,27 +1024,13 @@
        "accept": [
         "8; 5; 40; 40",
         "8, 5, 40, 40"
-=======
-       "kind": "measure",
-       "choices": [],
-       "answer": "40 square cm",
-       "answer_full": "8 × 5 = 40. 40 square cm.",
-       "accept": [
-        "40 square cm",
-        "40"
->>>>>>> assess-check
        ],
        "paper_answer": "8 × 5 = 40",
        "answer_full": "8 × 5 = 40. 40 square cm.",
        "points": 1,
        "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ × ___ = ___ Area = ___ square cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-post-3.png",
        "source_lesson": {
@@ -1254,31 +1059,19 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-<<<<<<< HEAD
        "answer": "10; 2; 20; 20",
        "accept": [
         "10; 2; 20; 20",
         "10, 2, 20, 20"
-=======
-       "answer": "20 square m",
-       "answer_full": "10 × 2 = 20. 20 square m.",
-       "accept": [
-        "20 square m"
->>>>>>> assess-check
        ],
        "paper_answer": "10 × 2 = 20",
        "answer_full": "10 × 2 = 20. 20 square m.",
        "points": 1,
        "help": "Say: \"A garden is 10 m long and 2 m wide. Find the area.\" Read the answer line: \"blank × blank = blank Area = blank square m\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A garden is 10 m long and 2 m wide. Find the area.\" Read the answer line: \"blank × blank = blank Area = blank square m\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ × ___ = ___ Area = ___ square m",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": false,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -1311,15 +1104,9 @@
        "paper_answer": "16 cm²",
        "answer_full": "16 cm²",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the area. Each square is 1 cm².\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area. Each square is 1 cm².\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
-       "answer_line": "A = ___ cm² B = ___ cm² total = ___ cm²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-post-5.png",
        "source_lesson": {
@@ -1353,12 +1140,7 @@
        "points": 1,
        "help": "Say: \"Find the area. Whole − cut-out.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area. Whole − cut-out.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ m²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-priority-post-6.png",
        "source_lesson": {
@@ -1414,33 +1196,22 @@
    ],
    "gate": {
     "fail": 0,
-<<<<<<< HEAD
     "warn": 8,
     "findings": [
      {
       "level": "WARN",
       "where": "G4.MD.1 Essential pre 1",
-=======
-    "warn": 6,
-    "findings": [
-     {
-      "level": "WARN",
-      "where": "G4.MD.1 Essential pre 2",
->>>>>>> assess-check
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Perimeter_of_rectangles as the lesson has it"
      },
      {
       "level": "WARN",
-<<<<<<< HEAD
       "where": "G4.MD.1 Essential pre 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Perimeter_of_rectangles as the lesson has it"
      },
      {
       "level": "WARN",
-=======
->>>>>>> assess-check
       "where": "G4.MD.1 Essential pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Area_of_compound_shapes as the lesson has it"
@@ -1453,7 +1224,6 @@
      },
      {
       "level": "WARN",
-<<<<<<< HEAD
       "where": "G4.MD.1 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G4_Perimeter_of_rectangles as the lesson has it"
@@ -1463,11 +1233,6 @@
       "where": "G4.MD.1 Essential post 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Perimeter_of_rectangles as the lesson has it"
-=======
-      "where": "G4.MD.1 Essential post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Perimeter_of_rectangles as the lesson has it"
->>>>>>> assess-check
      },
      {
       "level": "WARN",
@@ -1488,7 +1253,7 @@
      "name": "Pre-test",
      "paper": "g4-perimeter-and-area/essential-pre.pdf",
      "key": "g4-perimeter-and-area/essential-pre-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 6,
      "items": [
       {
@@ -1509,15 +1274,9 @@
        "paper_answer": "18 cm",
        "answer_full": "18 cm",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "answer_line": "Perimeter = ___ cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-pre-1.png",
        "source_lesson": {
@@ -1537,7 +1296,6 @@
        "ccss": [
         "4.MD.A.3"
        ],
-<<<<<<< HEAD
        "prompt": "Find the perimeter of the square.",
        "form_prompt": "Find the perimeter of the square. 4 × 5 = ___ cm",
        "form": "as on paper",
@@ -1546,29 +1304,13 @@
        "answer": "20",
        "accept": [
         "20"
-=======
-       "prompt": "Find the perimeter.",
-       "kind": "measure",
-       "choices": [],
-       "answer": "18 cm",
-       "answer_full": "18 cm",
-       "accept": [
-        "18 cm",
-        "18"
->>>>>>> assess-check
        ],
        "paper_answer": "20 cm",
        "answer_full": "20 cm",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the perimeter of the square.\" Point to the picture. Read the answer line: \"4 × 5 = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the perimeter of the square.\" Point to the picture. Read the answer line: \"4 × 5 = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 3 + 6 + 3 = blank cm\". Do not read out numbers that are only in the picture.",
-       "answer_line": "6 + 3 + 6 + 3 = ___ cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-pre-2.png",
        "source_lesson": {
@@ -1576,7 +1318,7 @@
         "title": "Perimeter of rectangles",
         "url": "/lessons/g4-perimeter-of-rectangles/",
         "week": "W26",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
@@ -1589,7 +1331,6 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area of the rectangle.",
-<<<<<<< HEAD
        "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
@@ -1598,27 +1339,13 @@
        "accept": [
         "6; 5; 30; 30",
         "6, 5, 30, 30"
-=======
-       "kind": "measure",
-       "choices": [],
-       "answer": "30 square cm",
-       "answer_full": "6 × 5 = 30. 30 square cm.",
-       "accept": [
-        "30 square cm",
-        "30"
->>>>>>> assess-check
        ],
        "paper_answer": "6 × 5 = 30",
        "answer_full": "6 × 5 = 30. 30 square cm.",
        "points": 1,
        "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ × ___ = ___ Area = ___ square cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-pre-3.png",
        "source_lesson": {
@@ -1647,31 +1374,19 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-<<<<<<< HEAD
        "answer": "10; 4; 40; 40",
        "accept": [
         "10; 4; 40; 40",
         "10, 4, 40, 40"
-=======
-       "answer": "40 square m",
-       "answer_full": "10 × 4 = 40. 40 square m.",
-       "accept": [
-        "40 square m"
->>>>>>> assess-check
        ],
        "paper_answer": "10 × 4 = 40",
        "answer_full": "10 × 4 = 40. 40 square m.",
        "points": 1,
        "help": "Say: \"A garden is 10 m long and 4 m wide. Find the area.\" Read the answer line: \"blank × blank = blank Area = blank square m\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A garden is 10 m long and 4 m wide. Find the area.\" Read the answer line: \"blank × blank = blank Area = blank square m\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ × ___ = ___ Area = ___ square m",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": false,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-pre-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -1706,12 +1421,7 @@
        "points": 1,
        "help": "Say: \"Find the area. Split it into rectangles.\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area. Split it into rectangles.\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ cm²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-pre-5.png",
        "source_lesson": {
@@ -1746,12 +1456,7 @@
        "points": 1,
        "help": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "A = ___ cm² B = ___ cm² total = ___ cm²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-pre-6.png",
        "source_lesson": {
@@ -1794,12 +1499,7 @@
        "points": 1,
        "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "Perimeter = ___ cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-post-1.png",
        "source_lesson": {
@@ -1824,34 +1524,18 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-<<<<<<< HEAD
        "answer": "9",
        "accept": [
         "9"
-=======
-       "answer": "20 cm",
-       "answer_full": "20 cm",
-       "accept": [
-        "20 cm",
-        "20"
->>>>>>> assess-check
        ],
        "paper_answer": "36 ÷ 4 = 9 cm",
        "answer_full": "36 ÷ 4 = 9 cm",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"A square has a perimeter of 36 cm. How long is 1 side?\" Read the answer line: \"1 side = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A square has a perimeter of 36 cm. How long is 1 side?\" Read the answer line: \"1 side = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the perimeter of the square.\" Point to the picture. Read the answer line: \"4 × 5 = blank cm\". Do not read out numbers that are only in the picture.",
-       "answer_line": "4 × 5 = ___ cm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-post-2.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G4_Perimeter_of_rectangles",
         "title": "Perimeter of rectangles",
@@ -1870,7 +1554,6 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area of the rectangle.",
-<<<<<<< HEAD
        "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
@@ -1879,27 +1562,13 @@
        "accept": [
         "8; 5; 40; 40",
         "8, 5, 40, 40"
-=======
-       "kind": "measure",
-       "choices": [],
-       "answer": "40 square cm",
-       "answer_full": "8 × 5 = 40. 40 square cm.",
-       "accept": [
-        "40 square cm",
-        "40"
->>>>>>> assess-check
        ],
        "paper_answer": "8 × 5 = 40",
        "answer_full": "8 × 5 = 40. 40 square cm.",
        "points": 1,
        "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ × ___ = ___ Area = ___ square cm",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-post-3.png",
        "source_lesson": {
@@ -1928,31 +1597,19 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-<<<<<<< HEAD
        "answer": "10; 2; 20; 20",
        "accept": [
         "10; 2; 20; 20",
         "10, 2, 20, 20"
-=======
-       "answer": "20 square m",
-       "answer_full": "10 × 2 = 20. 20 square m.",
-       "accept": [
-        "20 square m"
->>>>>>> assess-check
        ],
        "paper_answer": "10 × 2 = 20",
        "answer_full": "10 × 2 = 20. 20 square m.",
        "points": 1,
        "help": "Say: \"A garden is 10 m long and 2 m wide. Find the area.\" Read the answer line: \"blank × blank = blank Area = blank square m\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A garden is 10 m long and 2 m wide. Find the area.\" Read the answer line: \"blank × blank = blank Area = blank square m\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ × ___ = ___ Area = ___ square m",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": false,
-       "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -1985,15 +1642,9 @@
        "paper_answer": "16 cm²",
        "answer_full": "16 cm²",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the area. Each square is 1 cm².\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area. Each square is 1 cm².\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find the area. Split the shape into A and B.\" Point to the picture. Read the answer line: \"A = blank cm² B = blank cm² total = blank cm²\". Do not read out numbers that are only in the picture.",
-       "answer_line": "A = ___ cm² B = ___ cm² total = ___ cm²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-post-5.png",
        "source_lesson": {
@@ -2027,12 +1678,7 @@
        "points": 1,
        "help": "Say: \"Find the area. Whole − cut-out.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area. Whole − cut-out.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ m²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-perimeter-and-area/img/G4_MD_1-essential-post-6.png",
        "source_lesson": {

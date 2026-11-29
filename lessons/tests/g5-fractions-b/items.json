@@ -126,11 +126,7 @@
    ],
    "gate": {
     "fail": 0,
-<<<<<<< HEAD
     "warn": 8,
-=======
-    "warn": 10,
->>>>>>> assess-check
     "findings": [
      {
       "level": "WARN",
@@ -146,15 +142,6 @@
      },
      {
       "level": "WARN",
-<<<<<<< HEAD
-=======
-      "where": "G5.NF.2 Standard pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
->>>>>>> assess-check
       "where": "G5.NF.2 Standard pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Fraction_of_an_amount as the lesson has it"
@@ -173,15 +160,6 @@
      },
      {
       "level": "WARN",
-<<<<<<< HEAD
-=======
-      "where": "G5.NF.2 Standard post 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
->>>>>>> assess-check
       "where": "G5.NF.2 Standard post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Fraction_of_an_amount as the lesson has it"
@@ -228,12 +206,7 @@
        "points": 1,
        "help": "Say: \"Use the bars. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the bars. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": null,
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-1.png",
        "source_lesson": {
@@ -272,16 +245,9 @@
        "points": 1,
        "help": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "answer_line": "2/5 × 40 ○ 40 < > =",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-2.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -292,12 +258,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "3": "4",
         "5": "7"
-=======
-        "3": "2"
->>>>>>> assess-check
        }
       },
       {
@@ -312,25 +274,15 @@
        "kind": "text",
        "choices": [],
        "answer": "6/12 square units",
-<<<<<<< HEAD
-=======
-       "answer_full": "6/12 square units (= 1/2)",
->>>>>>> assess-check
        "accept": [
         "6/12 square units"
        ],
        "paper_answer": "6/12 square units",
        "answer_full": "6/12 square units (= 1/2)",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Square: 1 unit by 1 unit. Find the shaded area.\" Point to the picture. Read the answer line: \"2/3 × 3/4 = blank square units\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Square: 1 unit by 1 unit. Find the shaded area.\" Point to the picture. Read the answer line: \"2/3 × 3/4 = blank square units\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Square: 1 unit by 1 unit. Find the shaded area.\" Point to the picture. Read the answer line: \"2/3 × 3/4 = blank square units\". Do not read out numbers that are only in the picture.",
-       "answer_line": "2/3 × 3/4 = ___ square units",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-3.png",
        "source_lesson": {
@@ -350,7 +302,6 @@
        "ccss": [
         "5.NF.B.7"
        ],
-<<<<<<< HEAD
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 8/41 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -359,32 +310,15 @@
        "answer": "2/41",
        "accept": [
         "2/41"
-=======
-       "prompt": "Share the shaded parts between 2.",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "2/5",
-       "answer_full": "2/5",
-       "accept": [
-        "2/5"
->>>>>>> assess-check
        ],
        "paper_answer": "2/41",
        "answer_full": "2/41",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer.\" Read the answer line: \"8/41 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"8/41 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Share the shaded parts between 2.\" Point to the picture. Read the answer line: \"4/5 ÷ 2 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "4/5 ÷ 2 = ___ ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-4.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
@@ -393,17 +327,12 @@
         "problem": "You Do 2",
         "helper": ""
        },
-<<<<<<< HEAD
        "how": "numbers changed",
        "numbers_changed": {
         "6": "8",
         "11": "41",
         "3": "4"
        }
-=======
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
->>>>>>> assess-check
       },
       {
        "id": "G5_NF_2-standard-pre-5",
@@ -411,7 +340,6 @@
        "ccss": [
         "5.NF.B.7"
        ],
-<<<<<<< HEAD
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 3/5 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -420,54 +348,29 @@
        "answer": "3/20",
        "accept": [
         "3/20"
-=======
-       "prompt": "Find the answers.",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "3/16",
-       "answer_full": "1/12. 3/16.",
-       "accept": [
-        "3/16"
->>>>>>> assess-check
        ],
        "paper_answer": "3/20",
        "answer_full": "3/20",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer.\" Read the answer line: \"3/5 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"3/5 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"1/6 ÷ 2 = blank blank 3/8 ÷ 2 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "1/6 ÷ 2 = ___ ___ 3/8 ÷ 2 = ___ ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-5.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
         "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
         "week": "W17",
-<<<<<<< HEAD
         "problem": "You Do 2",
-=======
-        "problem": "You Do 3",
->>>>>>> assess-check
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "2": "3",
         "7": "5",
         "3": "4",
         "21": "20"
-=======
-        "5": "3"
->>>>>>> assess-check
        }
       },
       {
@@ -476,7 +379,6 @@
        "ccss": [
         "5.NF.B.6"
        ],
-<<<<<<< HEAD
        "prompt": "Find the answer. Do × before +.",
        "form_prompt": "Find the answer. Do × before +. 3/4 + 3/4 × 4 = ___",
        "form": "as on paper",
@@ -485,48 +387,27 @@
        "answer": "3 3/4",
        "accept": [
         "3 3/4"
-=======
-       "prompt": "Find the answer.",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "5/10",
-       "answer_full": "5/10",
-       "accept": [
-        "5/10"
->>>>>>> assess-check
        ],
        "paper_answer": "3 3/4",
        "answer_full": "3 3/4",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer. Do × before +.\" Read the answer line: \"3/4 + 3/4 × 4 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer. Do × before +.\" Read the answer line: \"3/4 + 3/4 × 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"1/2 × 5/5 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "1/2 × 5/5 = ___ ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-6.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
         "week": "W17",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "2": "3",
         "3": "4"
-=======
-        "3": "5"
->>>>>>> assess-check
        }
       },
       {
@@ -549,12 +430,7 @@
        "points": 1,
        "help": "Say: \"Find 5/6 of 240 m. Use the bar.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 5/6 of 240 m. Use the bar.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ m",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-7.png",
        "source_lesson": {
@@ -587,15 +463,9 @@
        "paper_answer": "30",
        "answer_full": "30",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Count the hops of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the hops of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find how many halves are in 2.\" Point to the picture. Read the answer line: \"2 ÷ 1/2 = blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "2 ÷ 1/2 = ___",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-8.png",
        "source_lesson": {
@@ -608,14 +478,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "3": "5",
         "4": "6",
         "12": "30"
-=======
-        "3": "2",
-        "6": "4"
->>>>>>> assess-check
        }
       }
      ]
@@ -647,12 +512,7 @@
        "points": 1,
        "help": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": null,
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-1.png",
        "source_lesson": {
@@ -691,16 +551,9 @@
        "points": 1,
        "help": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "answer_line": "5/5 × 40 ○ 40 < > =",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-2.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -711,12 +564,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "3": "2",
         "5": "3"
-=======
-        "3": "5"
->>>>>>> assess-check
        }
       },
       {
@@ -726,7 +575,6 @@
         "5.NF.B.4.B"
        ],
        "prompt": "A card is 3/5 m long and 1/2 m wide. Find its area.",
-<<<<<<< HEAD
        "form_prompt": "A card is 3/5 m long and 1/2 m wide. Find its area. ___ m²",
        "form": "as on paper",
        "kind": "fraction",
@@ -734,27 +582,13 @@
        "answer": "3/10",
        "accept": [
         "3/10"
-=======
-       "kind": "text",
-       "choices": [],
-       "answer": "3/10 m²",
-       "answer_full": "3/10 m²",
-       "accept": [
-        "3/10 m²"
->>>>>>> assess-check
        ],
        "paper_answer": "3/10 m²",
        "answer_full": "3/10 m²",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"A card is 3/5 m long and 1/2 m wide. Find its area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A card is 3/5 m long and 1/2 m wide. Find its area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"A card is 3/5 m long and 1/2 m wide. Find its area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
-       "answer_line": "___ m²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-3.png",
        "source_lesson": {
@@ -775,7 +609,6 @@
         "5.NF.B.7"
        ],
        "prompt": "Find the answer.",
-<<<<<<< HEAD
        "form_prompt": "Find the answer. 8/31 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
@@ -783,37 +616,20 @@
        "answer": "2/31",
        "accept": [
         "2/31"
-=======
-       "kind": "fraction",
-       "choices": [],
-       "answer": "2/7",
-       "answer_full": "2/7",
-       "accept": [
-        "2/7"
->>>>>>> assess-check
        ],
        "paper_answer": "2/31",
        "answer_full": "2/31",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer.\" Read the answer line: \"8/31 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"8/31 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"6/7 ÷ 3 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "6/7 ÷ 3 = ___ ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-4.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
         "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
         "week": "W17",
-<<<<<<< HEAD
         "problem": "You Do 2",
         "helper": ""
        },
@@ -823,13 +639,6 @@
         "11": "31",
         "3": "4"
        }
-=======
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
->>>>>>> assess-check
       },
       {
        "id": "G5_NF_2-standard-post-5",
@@ -837,7 +646,6 @@
        "ccss": [
         "5.NF.B.7"
        ],
-<<<<<<< HEAD
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 3/6 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -846,54 +654,29 @@
        "answer": "3/30",
        "accept": [
         "3/30"
-=======
-       "prompt": "Find the answers.",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "6/16",
-       "answer_full": "1/12. 6/16.",
-       "accept": [
-        "6/16"
->>>>>>> assess-check
        ],
        "paper_answer": "3/30",
        "answer_full": "3/30",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer.\" Read the answer line: \"3/6 ÷ 5 = blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"3/6 ÷ 5 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"1/6 ÷ 2 = blank blank 6/8 ÷ 2 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "1/6 ÷ 2 = ___ ___ 6/8 ÷ 2 = ___ ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-5.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
         "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
         "week": "W17",
-<<<<<<< HEAD
         "problem": "You Do 2",
-=======
-        "problem": "You Do 3",
->>>>>>> assess-check
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "2": "3",
         "7": "6",
         "3": "5",
         "21": "30"
-=======
-        "5": "6"
->>>>>>> assess-check
        }
       },
       {
@@ -902,7 +685,6 @@
        "ccss": [
         "5.NF.B.6"
        ],
-<<<<<<< HEAD
        "prompt": "Find the answer. Do × before +.",
        "form_prompt": "Find the answer. Do × before +. 4/5 + 4/5 × 5 = ___",
        "form": "as on paper",
@@ -911,48 +693,27 @@
        "answer": "4 4/5",
        "accept": [
         "4 4/5"
-=======
-       "prompt": "Find the answer.",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "2/10",
-       "answer_full": "2/10",
-       "accept": [
-        "2/10"
->>>>>>> assess-check
        ],
        "paper_answer": "4 4/5",
        "answer_full": "4 4/5",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer. Do × before +.\" Read the answer line: \"4/5 + 4/5 × 5 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer. Do × before +.\" Read the answer line: \"4/5 + 4/5 × 5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"1/2 × 2/5 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "1/2 × 2/5 = ___ ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-6.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
         "week": "W17",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "2": "4",
         "3": "5"
-=======
-        "3": "2"
->>>>>>> assess-check
        }
       },
       {
@@ -973,15 +734,9 @@
        "paper_answer": "7",
        "answer_full": "7",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find 1/4 of 28.\" Point to the picture. Read the answer line: \"1/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/4 of 28.\" Point to the picture. Read the answer line: \"1/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find 3/4 of 28.\" Point to the picture. Read the answer line: \"3/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "3/4 of 28 = ___",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-7.png",
        "source_lesson": {
@@ -1014,15 +769,9 @@
        "paper_answer": "20",
        "answer_full": "20",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Count the hops of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the hops of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find how many halves are in 4.\" Point to the picture. Read the answer line: \"4 ÷ 1/2 = blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "4 ÷ 1/2 = ___",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-8.png",
        "source_lesson": {
@@ -1036,12 +785,8 @@
        "how": "numbers changed",
        "numbers_changed": {
         "3": "4",
-<<<<<<< HEAD
         "4": "5",
         "12": "20"
-=======
-        "6": "8"
->>>>>>> assess-check
        }
       }
      ]
@@ -1150,11 +895,7 @@
    ],
    "gate": {
     "fail": 0,
-<<<<<<< HEAD
     "warn": 8,
-=======
-    "warn": 10,
->>>>>>> assess-check
     "findings": [
      {
       "level": "WARN",
@@ -1170,15 +911,6 @@
      },
      {
       "level": "WARN",
-<<<<<<< HEAD
-=======
-      "where": "G5.NF.2 Priority pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
->>>>>>> assess-check
       "where": "G5.NF.2 Priority pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Fraction_of_an_amount as the lesson has it"
@@ -1197,15 +929,6 @@
      },
      {
       "level": "WARN",
-<<<<<<< HEAD
-=======
-      "where": "G5.NF.2 Priority post 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
->>>>>>> assess-check
       "where": "G5.NF.2 Priority post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Fraction_of_an_amount as the lesson has it"
@@ -1252,12 +975,7 @@
        "points": 1,
        "help": "Say: \"Use the bars. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the bars. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": null,
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-1.png",
        "source_lesson": {
@@ -1296,16 +1014,9 @@
        "points": 1,
        "help": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "answer_line": "2/5 × 40 ○ 40 < > =",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-2.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -1316,12 +1027,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "3": "4",
         "5": "7"
-=======
-        "3": "2"
->>>>>>> assess-check
        }
       },
       {
@@ -1336,25 +1043,15 @@
        "kind": "text",
        "choices": [],
        "answer": "6/12 square units",
-<<<<<<< HEAD
-=======
-       "answer_full": "6/12 square units (= 1/2)",
->>>>>>> assess-check
        "accept": [
         "6/12 square units"
        ],
        "paper_answer": "6/12 square units",
        "answer_full": "6/12 square units (= 1/2)",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Square: 1 unit by 1 unit. Find the shaded area.\" Point to the picture. Read the answer line: \"2/3 × 3/4 = blank square units\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Square: 1 unit by 1 unit. Find the shaded area.\" Point to the picture. Read the answer line: \"2/3 × 3/4 = blank square units\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Square: 1 unit by 1 unit. Find the shaded area.\" Point to the picture. Read the answer line: \"2/3 × 3/4 = blank square units\". Do not read out numbers that are only in the picture.",
-       "answer_line": "2/3 × 3/4 = ___ square units",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-3.png",
        "source_lesson": {
@@ -1374,7 +1071,6 @@
        "ccss": [
         "5.NF.B.7"
        ],
-<<<<<<< HEAD
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 8/41 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1383,32 +1079,15 @@
        "answer": "2/41",
        "accept": [
         "2/41"
-=======
-       "prompt": "Share the shaded parts between 2.",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "2/5",
-       "answer_full": "2/5",
-       "accept": [
-        "2/5"
->>>>>>> assess-check
        ],
        "paper_answer": "2/41",
        "answer_full": "2/41",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer.\" Read the answer line: \"8/41 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"8/41 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Share the shaded parts between 2.\" Point to the picture. Read the answer line: \"4/5 ÷ 2 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "4/5 ÷ 2 = ___ ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-4.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
@@ -1417,17 +1096,12 @@
         "problem": "You Do 2",
         "helper": ""
        },
-<<<<<<< HEAD
        "how": "numbers changed",
        "numbers_changed": {
         "6": "8",
         "11": "41",
         "3": "4"
        }
-=======
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
->>>>>>> assess-check
       },
       {
        "id": "G5_NF_2-priority-pre-5",
@@ -1435,7 +1109,6 @@
        "ccss": [
         "5.NF.B.7"
        ],
-<<<<<<< HEAD
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 3/5 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1444,54 +1117,29 @@
        "answer": "3/20",
        "accept": [
         "3/20"
-=======
-       "prompt": "Find the answers.",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "3/16",
-       "answer_full": "1/12. 3/16.",
-       "accept": [
-        "3/16"
->>>>>>> assess-check
        ],
        "paper_answer": "3/20",
        "answer_full": "3/20",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer.\" Read the answer line: \"3/5 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"3/5 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"1/6 ÷ 2 = blank blank 3/8 ÷ 2 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "1/6 ÷ 2 = ___ ___ 3/8 ÷ 2 = ___ ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-5.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
         "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
         "week": "W17",
-<<<<<<< HEAD
         "problem": "You Do 2",
-=======
-        "problem": "You Do 3",
->>>>>>> assess-check
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "2": "3",
         "7": "5",
         "3": "4",
         "21": "20"
-=======
-        "5": "3"
->>>>>>> assess-check
        }
       },
       {
@@ -1500,7 +1148,6 @@
        "ccss": [
         "5.NF.B.6"
        ],
-<<<<<<< HEAD
        "prompt": "Find the answer. Do × before +.",
        "form_prompt": "Find the answer. Do × before +. 3/4 + 3/4 × 4 = ___",
        "form": "as on paper",
@@ -1509,48 +1156,27 @@
        "answer": "3 3/4",
        "accept": [
         "3 3/4"
-=======
-       "prompt": "Find the answer.",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "5/10",
-       "answer_full": "5/10",
-       "accept": [
-        "5/10"
->>>>>>> assess-check
        ],
        "paper_answer": "3 3/4",
        "answer_full": "3 3/4",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer. Do × before +.\" Read the answer line: \"3/4 + 3/4 × 4 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer. Do × before +.\" Read the answer line: \"3/4 + 3/4 × 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"1/2 × 5/5 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "1/2 × 5/5 = ___ ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-6.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
         "week": "W18",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "2": "3",
         "3": "4"
-=======
-        "3": "5"
->>>>>>> assess-check
        }
       },
       {
@@ -1573,12 +1199,7 @@
        "points": 1,
        "help": "Say: \"Find 5/6 of 240 m. Use the bar.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 5/6 of 240 m. Use the bar.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ m",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-7.png",
        "source_lesson": {
@@ -1611,15 +1232,9 @@
        "paper_answer": "30",
        "answer_full": "30",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Count the hops of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the hops of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find how many halves are in 2.\" Point to the picture. Read the answer line: \"2 ÷ 1/2 = blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "2 ÷ 1/2 = ___",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-8.png",
        "source_lesson": {
@@ -1632,14 +1247,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "3": "5",
         "4": "6",
         "12": "30"
-=======
-        "3": "2",
-        "6": "4"
->>>>>>> assess-check
        }
       }
      ]
@@ -1671,12 +1281,7 @@
        "points": 1,
        "help": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": null,
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-1.png",
        "source_lesson": {
@@ -1715,16 +1320,9 @@
        "points": 1,
        "help": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "answer_line": "5/5 × 40 ○ 40 < > =",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-2.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -1735,12 +1333,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "3": "2",
         "5": "3"
-=======
-        "3": "5"
->>>>>>> assess-check
        }
       },
       {
@@ -1750,7 +1344,6 @@
         "5.NF.B.4.B"
        ],
        "prompt": "A card is 3/5 m long and 1/2 m wide. Find its area.",
-<<<<<<< HEAD
        "form_prompt": "A card is 3/5 m long and 1/2 m wide. Find its area. ___ m²",
        "form": "as on paper",
        "kind": "fraction",
@@ -1758,27 +1351,13 @@
        "answer": "3/10",
        "accept": [
         "3/10"
-=======
-       "kind": "text",
-       "choices": [],
-       "answer": "3/10 m²",
-       "answer_full": "3/10 m²",
-       "accept": [
-        "3/10 m²"
->>>>>>> assess-check
        ],
        "paper_answer": "3/10 m²",
        "answer_full": "3/10 m²",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"A card is 3/5 m long and 1/2 m wide. Find its area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A card is 3/5 m long and 1/2 m wide. Find its area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"A card is 3/5 m long and 1/2 m wide. Find its area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
-       "answer_line": "___ m²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-3.png",
        "source_lesson": {
@@ -1799,7 +1378,6 @@
         "5.NF.B.7"
        ],
        "prompt": "Find the answer.",
-<<<<<<< HEAD
        "form_prompt": "Find the answer. 8/31 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
@@ -1807,37 +1385,20 @@
        "answer": "2/31",
        "accept": [
         "2/31"
-=======
-       "kind": "fraction",
-       "choices": [],
-       "answer": "2/7",
-       "answer_full": "2/7",
-       "accept": [
-        "2/7"
->>>>>>> assess-check
        ],
        "paper_answer": "2/31",
        "answer_full": "2/31",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer.\" Read the answer line: \"8/31 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"8/31 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"6/7 ÷ 3 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "6/7 ÷ 3 = ___ ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-4.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
         "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
         "week": "W17",
-<<<<<<< HEAD
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1847,13 +1408,6 @@
         "11": "31",
         "3": "4"
        }
-=======
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
->>>>>>> assess-check
       },
       {
        "id": "G5_NF_2-priority-post-5",
@@ -1861,7 +1415,6 @@
        "ccss": [
         "5.NF.B.7"
        ],
-<<<<<<< HEAD
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 3/6 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1870,54 +1423,29 @@
        "answer": "3/30",
        "accept": [
         "3/30"
-=======
-       "prompt": "Find the answers.",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "6/16",
-       "answer_full": "1/12. 6/16.",
-       "accept": [
-        "6/16"
->>>>>>> assess-check
        ],
        "paper_answer": "3/30",
        "answer_full": "3/30",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer.\" Read the answer line: \"3/6 ÷ 5 = blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"3/6 ÷ 5 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"1/6 ÷ 2 = blank blank 6/8 ÷ 2 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "1/6 ÷ 2 = ___ ___ 6/8 ÷ 2 = ___ ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-5.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
         "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
         "week": "W17",
-<<<<<<< HEAD
         "problem": "You Do 2",
-=======
-        "problem": "You Do 3",
->>>>>>> assess-check
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "2": "3",
         "7": "6",
         "3": "5",
         "21": "30"
-=======
-        "5": "6"
->>>>>>> assess-check
        }
       },
       {
@@ -1926,7 +1454,6 @@
        "ccss": [
         "5.NF.B.6"
        ],
-<<<<<<< HEAD
        "prompt": "Find the answer. Do × before +.",
        "form_prompt": "Find the answer. Do × before +. 4/5 + 4/5 × 5 = ___",
        "form": "as on paper",
@@ -1935,48 +1462,27 @@
        "answer": "4 4/5",
        "accept": [
         "4 4/5"
-=======
-       "prompt": "Find the answer.",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "2/10",
-       "answer_full": "2/10",
-       "accept": [
-        "2/10"
->>>>>>> assess-check
        ],
        "paper_answer": "4 4/5",
        "answer_full": "4 4/5",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer. Do × before +.\" Read the answer line: \"4/5 + 4/5 × 5 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer. Do × before +.\" Read the answer line: \"4/5 + 4/5 × 5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"1/2 × 2/5 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "1/2 × 2/5 = ___ ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-6.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
         "week": "W18",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "2": "4",
         "3": "5"
-=======
-        "3": "2"
->>>>>>> assess-check
        }
       },
       {
@@ -1997,15 +1503,9 @@
        "paper_answer": "7",
        "answer_full": "7",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find 1/4 of 28.\" Point to the picture. Read the answer line: \"1/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/4 of 28.\" Point to the picture. Read the answer line: \"1/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find 3/4 of 28.\" Point to the picture. Read the answer line: \"3/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "3/4 of 28 = ___",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-7.png",
        "source_lesson": {
@@ -2038,15 +1538,9 @@
        "paper_answer": "20",
        "answer_full": "20",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Count the hops of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the hops of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find how many halves are in 4.\" Point to the picture. Read the answer line: \"4 ÷ 1/2 = blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "4 ÷ 1/2 = ___",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-8.png",
        "source_lesson": {
@@ -2060,12 +1554,8 @@
        "how": "numbers changed",
        "numbers_changed": {
         "3": "4",
-<<<<<<< HEAD
         "4": "5",
         "12": "20"
-=======
-        "6": "8"
->>>>>>> assess-check
        }
       }
      ]
@@ -2156,11 +1646,7 @@
    ],
    "gate": {
     "fail": 0,
-<<<<<<< HEAD
     "warn": 8,
-=======
-    "warn": 12,
->>>>>>> assess-check
     "findings": [
      {
       "level": "WARN",
@@ -2182,24 +1668,9 @@
      },
      {
       "level": "WARN",
-<<<<<<< HEAD
-=======
-      "where": "G5.NF.2 Essential pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
->>>>>>> assess-check
       "where": "G5.NF.2 Essential pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Fraction_of_an_amount as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NF.2 Essential pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Fraction_of_an_amount_find_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
@@ -2221,27 +1692,9 @@
      },
      {
       "level": "WARN",
-<<<<<<< HEAD
       "where": "G5.NF.2 Essential post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Fraction_of_an_amount as the lesson has it"
-=======
-      "where": "G5.NF.2 Essential post 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NF.2 Essential post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Fraction_of_an_amount as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NF.2 Essential post 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Fraction_of_an_amount_find_the_whole as the lesson has it"
->>>>>>> assess-check
      }
     ]
    },
@@ -2273,12 +1726,7 @@
        "points": 1,
        "help": "Say: \"Use the bars. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the bars. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": null,
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-1.png",
        "source_lesson": {
@@ -2312,12 +1760,7 @@
        "points": 1,
        "help": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": null,
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-2.png",
        "source_lesson": {
@@ -2356,16 +1799,9 @@
        "points": 1,
        "help": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "answer_line": "2/5 × 40 ○ 40 < > =",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-3.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -2376,12 +1812,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "3": "4",
         "5": "7"
-=======
-        "3": "2"
->>>>>>> assess-check
        }
       },
       {
@@ -2396,25 +1828,15 @@
        "kind": "text",
        "choices": [],
        "answer": "6/12 square units",
-<<<<<<< HEAD
-=======
-       "answer_full": "6/12 square units (= 1/2)",
->>>>>>> assess-check
        "accept": [
         "6/12 square units"
        ],
        "paper_answer": "6/12 square units",
        "answer_full": "6/12 square units (= 1/2)",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Square: 1 unit by 1 unit. Find the shaded area.\" Point to the picture. Read the answer line: \"2/3 × 3/4 = blank square units\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Square: 1 unit by 1 unit. Find the shaded area.\" Point to the picture. Read the answer line: \"2/3 × 3/4 = blank square units\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Square: 1 unit by 1 unit. Find the shaded area.\" Point to the picture. Read the answer line: \"2/3 × 3/4 = blank square units\". Do not read out numbers that are only in the picture.",
-       "answer_line": "2/3 × 3/4 = ___ square units",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-4.png",
        "source_lesson": {
@@ -2434,7 +1856,6 @@
        "ccss": [
         "5.NF.B.7"
        ],
-<<<<<<< HEAD
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 8/41 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2443,32 +1864,15 @@
        "answer": "2/41",
        "accept": [
         "2/41"
-=======
-       "prompt": "Share the shaded parts between 2.",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "2/5",
-       "answer_full": "2/5",
-       "accept": [
-        "2/5"
->>>>>>> assess-check
        ],
        "paper_answer": "2/41",
        "answer_full": "2/41",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer.\" Read the answer line: \"8/41 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"8/41 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Share the shaded parts between 2.\" Point to the picture. Read the answer line: \"4/5 ÷ 2 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "4/5 ÷ 2 = ___ ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-5.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
@@ -2477,17 +1881,12 @@
         "problem": "You Do 2",
         "helper": ""
        },
-<<<<<<< HEAD
        "how": "numbers changed",
        "numbers_changed": {
         "6": "8",
         "11": "41",
         "3": "4"
        }
-=======
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
->>>>>>> assess-check
       },
       {
        "id": "G5_NF_2-essential-pre-6",
@@ -2509,12 +1908,7 @@
        "points": 1,
        "help": "Say: \"Find 5/6 of 240 m. Use the bar.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 5/6 of 240 m. Use the bar.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": "___ m",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-6.png",
        "source_lesson": {
@@ -2534,7 +1928,6 @@
        "ccss": [
         "5.NF.B.4"
        ],
-<<<<<<< HEAD
        "prompt": "1/2 of an amount is 10. Find the whole.",
        "form_prompt": "1/2 of an amount is 10. Find the whole. The whole is ___",
        "form": "as on paper",
@@ -2543,28 +1936,13 @@
        "answer": "20",
        "accept": [
         "20"
-=======
-       "prompt": "1/3 of an amount is 20. Find the whole.",
-       "kind": "number",
-       "choices": [],
-       "answer": "60",
-       "answer_full": "60",
-       "accept": [
-        "60"
->>>>>>> assess-check
        ],
        "paper_answer": "20",
        "answer_full": "20",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"1/2 of an amount is 10. Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1/2 of an amount is 10. Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"1/3 of an amount is 20. Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "The whole is ___",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-7.png",
        "source_lesson": {
@@ -2575,17 +1953,12 @@
         "problem": "Exit ticket 1",
         "helper": "FW"
        },
-<<<<<<< HEAD
        "how": "numbers changed",
        "numbers_changed": {
         "3": "2",
         "20": "10",
         "60": "20"
        }
-=======
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
->>>>>>> assess-check
       },
       {
        "id": "G5_NF_2-essential-pre-8",
@@ -2606,15 +1979,9 @@
        "paper_answer": "30",
        "answer_full": "30",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Count the hops of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the hops of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find how many halves are in 2.\" Point to the picture. Read the answer line: \"2 ÷ 1/2 = blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "2 ÷ 1/2 = ___",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-8.png",
        "source_lesson": {
@@ -2627,14 +1994,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "3": "5",
         "4": "6",
         "12": "30"
-=======
-        "3": "2",
-        "6": "4"
->>>>>>> assess-check
        }
       }
      ]
@@ -2666,12 +2028,7 @@
        "points": 1,
        "help": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": null,
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-1.png",
        "source_lesson": {
@@ -2705,12 +2062,7 @@
        "points": 1,
        "help": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
-=======
-       "answer_line": null,
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-2.png",
        "source_lesson": {
@@ -2749,16 +2101,9 @@
        "points": 1,
        "help": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Compare. Do not multiply. Circle >, < or =.\" Read the choices: \"<\", \">\", \"=\". Do not read out numbers that are only in the picture.",
-<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "answer_line": "5/5 × 40 ○ 40 < > =",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-3.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -2769,12 +2114,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-<<<<<<< HEAD
         "3": "2",
         "5": "3"
-=======
-        "3": "5"
->>>>>>> assess-check
        }
       },
       {
@@ -2784,7 +2125,6 @@
         "5.NF.B.4.B"
        ],
        "prompt": "A card is 3/5 m long and 1/2 m wide. Find its area.",
-<<<<<<< HEAD
        "form_prompt": "A card is 3/5 m long and 1/2 m wide. Find its area. ___ m²",
        "form": "as on paper",
        "kind": "fraction",
@@ -2792,27 +2132,13 @@
        "answer": "3/10",
        "accept": [
         "3/10"
-=======
-       "kind": "text",
-       "choices": [],
-       "answer": "3/10 m²",
-       "answer_full": "3/10 m²",
-       "accept": [
-        "3/10 m²"
->>>>>>> assess-check
        ],
        "paper_answer": "3/10 m²",
        "answer_full": "3/10 m²",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"A card is 3/5 m long and 1/2 m wide. Find its area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A card is 3/5 m long and 1/2 m wide. Find its area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"A card is 3/5 m long and 1/2 m wide. Find its area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
-       "answer_line": "___ m²",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-4.png",
        "source_lesson": {
@@ -2833,7 +2159,6 @@
         "5.NF.B.7"
        ],
        "prompt": "Find the answer.",
-<<<<<<< HEAD
        "form_prompt": "Find the answer. 8/31 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
@@ -2841,37 +2166,20 @@
        "answer": "2/31",
        "accept": [
         "2/31"
-=======
-       "kind": "fraction",
-       "choices": [],
-       "answer": "2/7",
-       "answer_full": "2/7",
-       "accept": [
-        "2/7"
->>>>>>> assess-check
        ],
        "paper_answer": "2/31",
        "answer_full": "2/31",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find the answer.\" Read the answer line: \"8/31 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"8/31 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
-=======
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"6/7 ÷ 3 = blank blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "6/7 ÷ 3 = ___ ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-5.png",
->>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
         "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
         "week": "W17",
-<<<<<<< HEAD
         "problem": "You Do 2",
         "helper": ""
        },
@@ -2881,13 +2189,6 @@
         "11": "31",
         "3": "4"
        }
-=======
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
->>>>>>> assess-check
       },
       {
        "id": "G5_NF_2-essential-post-6",
@@ -2907,15 +2208,9 @@
        "paper_answer": "7",
        "answer_full": "7",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Find 1/4 of 28.\" Point to the picture. Read the answer line: \"1/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/4 of 28.\" Point to the picture. Read the answer line: \"1/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find 3/4 of 28.\" Point to the picture. Read the answer line: \"3/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "3/4 of 28 = ___",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-6.png",
        "source_lesson": {
@@ -2935,7 +2230,6 @@
        "ccss": [
         "5.NF.B.4"
        ],
-<<<<<<< HEAD
        "prompt": "1/5 of an amount is 10. Find the whole.",
        "form_prompt": "1/5 of an amount is 10. Find the whole. The whole is ___",
        "form": "as on paper",
@@ -2944,28 +2238,13 @@
        "answer": "50",
        "accept": [
         "50"
-=======
-       "prompt": "4/5 of an amount is 20. Find one part. Then find the whole.",
-       "kind": "text",
-       "choices": [],
-       "answer": "5 and 25",
-       "answer_full": "5 and 25",
-       "accept": [
-        "5 and 25"
->>>>>>> assess-check
        ],
        "paper_answer": "50",
        "answer_full": "50",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"1/5 of an amount is 10. Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1/5 of an amount is 10. Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"4/5 of an amount is 20. Find one part. Then find the whole.\" Point to the picture. Read the answer line: \"One part is blank The whole is blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "One part is ___ The whole is ___",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-7.png",
        "source_lesson": {
@@ -2973,20 +2252,15 @@
         "title": "Fraction of an amount - find the whole",
         "url": "/lessons/g5-fraction-of-an-amount-find-the-whole/",
         "week": "W18",
-        "problem": "Exit ticket 2",
+        "problem": "Exit ticket 1",
         "helper": "FW"
        },
-<<<<<<< HEAD
        "how": "numbers changed",
        "numbers_changed": {
         "3": "5",
         "20": "10",
         "60": "50"
        }
-=======
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
->>>>>>> assess-check
       },
       {
        "id": "G5_NF_2-essential-post-8",
@@ -3007,15 +2281,9 @@
        "paper_answer": "20",
        "answer_full": "20",
        "points": 1,
-<<<<<<< HEAD
        "help": "Say: \"Count the hops of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the hops of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-=======
-       "read_aloud": "Say: \"Find how many halves are in 4.\" Point to the picture. Read the answer line: \"4 ÷ 1/2 = blank\". Do not read out numbers that are only in the picture.",
-       "answer_line": "4 ÷ 1/2 = ___",
-       "scoring": "auto",
->>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-8.png",
        "source_lesson": {
@@ -3029,12 +2297,8 @@
        "how": "numbers changed",
        "numbers_changed": {
         "3": "4",
-<<<<<<< HEAD
         "4": "5",
         "12": "20"
-=======
-        "6": "8"
->>>>>>> assess-check
        }
       }
      ]

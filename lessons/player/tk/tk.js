@@ -336,7 +336,7 @@
     if (t === 'reset') { ctx.reset(); return ctx.toast('Back to the start'); }
     if (t === 'eye') {
       const all = b.getAttribute('aria-pressed') === 'true';
-      ctx.save();
+      // showing or hiding the answer is not a move (tool audit, 29 Nov): Undo stays for the class's own moves
       if (all) { s.all = false; s.rev = s.revBefore || {}; delete s.revBefore; if (def.answer) def.answer(ctx, false); }
       else { s.revBefore = Object.assign({}, s.rev); s.all = true; if (def.answer) def.answer(ctx, true); }
       return ctx.draw();

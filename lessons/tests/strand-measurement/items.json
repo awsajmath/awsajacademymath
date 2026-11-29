@@ -167,13 +167,9 @@
        "ccss": [
         "K.MD.A.2"
        ],
-<<<<<<< HEAD
        "prompt": "Circle the container with the greater capacity.",
        "form_prompt": "Choose the container with the greater capacity.",
        "help": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
-=======
-       "prompt": "Choose the container that holds more.",
->>>>>>> assess-check
        "kind": "choice",
        "choices": [
         "A",
@@ -186,7 +182,7 @@
         "the bucket",
         "bucket"
        ],
-       "read_aloud": "Look at A and B. Count the cups each one holds. Which one holds more, A or B?",
+       "read_aloud": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
        "picture": "holds_row([('mug', 3, 'A'), ('bucket', 6, 'B')]): a mug (3 cups) and a bucket (6 cups), letters A and B",
        "image": "lessons/tests/strand-measurement/img/MEA-K-A3.png",
        "source_lesson": "k-compare-capacity"
@@ -776,13 +772,9 @@
        "ccss": [
         "K.MD.A.2"
        ],
-<<<<<<< HEAD
        "prompt": "Circle the container with the greater capacity.",
        "form_prompt": "Choose the container with the greater capacity.",
        "help": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
-=======
-       "prompt": "Choose the container that holds more.",
->>>>>>> assess-check
        "kind": "choice",
        "choices": [
         "A",
@@ -795,7 +787,7 @@
         "the pot",
         "pot"
        ],
-       "read_aloud": "Look at A and B. Count the cups each one holds. Which one holds more, A or B?",
+       "read_aloud": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
        "picture": "holds_row([('pot', 5, 'A'), ('glass', 2, 'B')]): a pot (5 cups) and a glass (2 cups), letters A and B",
        "image": "lessons/tests/strand-measurement/img/MEA-K-B3.png",
        "source_lesson": "k-compare-capacity"

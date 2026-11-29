@@ -530,7 +530,7 @@ async function sorterB(pg, W, theme) {
   await act(pg, 'col'); await swatch(pg, '#FB8C00'); eq((await S(pg, k)).col.b1, '#FB8C00', `${L}: box: colour it`);
   await act(pg, 'empty'); eq((await wh())[0], -1, `${L}: box: empty it`); await act(pg, 'empty', true); ok(/empty/.test(await toast(pg, k)), `${L}: a disabled action says why`); await esc(pg);
   await pg.click(`${P} .wy-eye`); eq(await wh(), [1, 0, 1, 0, 2, 1], `${L}: 👁 sorts them all`); await pg.click(`${P} .wy-eye`); eq(await wh(), [-1, -1, -1, -1, -1, -1], `${L}: hide puts them back`);
-  await undo(pg); eq(await wh(), [1, 0, 1, 0, 2, 1], `${L}: undo`);
+  await undo(pg); eq(await wh(), [1, -1, -1, -1, -1, -1], `${L}: undo skips showing the answer and undoes the last move (empty the box)`);
   await reset(pg, k); eq(await wh(), [-1, -1, -1, -1, -1, -1], `${L}: start again`);
   await magic(pg, '#D81B60', await card(2)); eq((await S(pg, k)).col.i2, '#D81B60', `${L}: 🪄 colours a card`);
   await drag(pg, await card(2), await box(1)); eq((await S(pg, k)).col.i2, '#D81B60', `${L}: the 🪄 colour moves with the card`);
