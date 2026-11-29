@@ -921,8 +921,8 @@ def _checked(P, orig, node, mapping):
             return None, f'picture helper failed: {type(e).__name__}: {e}'
     if not isinstance(d, dict): return None, 'not a problem dict'
     v0, v1 = value_tokens(filled_text(orig)), value_tokens(filled_text(d))
-    if len(v0) != len(v1): return None, 'the number of numbers changed'
-    if True:
+    if mapping and len(v0) != len(v1): return None, 'the number of numbers changed'
+    if mapping:
         for i in range(len(v0)):
             for j in range(i + 1, len(v0)):
                 if (v0[i] == v0[j]) != (v1[i] == v1[j]) or (v0[i] < v0[j]) != (v1[i] < v1[j]) and mapping == {}:

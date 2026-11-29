@@ -155,10 +155,10 @@ def lesson_candidates(l, uid):
     if key in _CAND: return _CAND[key]
     u = unit_info(uid); g = u['grade']
     out = []
-    for P in LI.problems(l.L):
-        if P.stars == 3: continue
+    probs = LI.problems(l.L)
+    easy = [P for P in probs if P.stars != 3 and not ((P.orig or {}).get('multistep') or (P.orig or {}).get('work') is True)]
+    for P in (easy or probs):                     # star 3 / multi-step problems only when the lesson has nothing else
         o = P.orig or {}
-        if o.get('multistep') or o.get('work') is True: continue
         if re.search(r'\b(problem|question|number) \d\b|\babove\b|\bprevious\b|\blast (problem|question)\b', plain(o.get('prompt')), re.I): continue
         pr = re.sub(r'<[^>]+>', ' ', str(o.get('prompt', '')))
         sA = zlib.crc32(f'{SALT}{l.L["id"]}|{P.kind}|{P.idx}|A'.encode()); sB = zlib.crc32(f'{SALT}{l.L["id"]}|{P.kind}|{P.idx}|B'.encode())
