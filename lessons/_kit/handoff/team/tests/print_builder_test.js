@@ -10,6 +10,7 @@
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');
+const ROOT = path.resolve(__dirname, '../../../../..');
 const argv = process.argv.slice(2), si = argv.indexOf('--shots'), SHOTS = si >= 0 ? argv.splice(si, 2)[1] : null;
 const PORT = argv.shift();
 if (!/^\d+$/.test(PORT || '')) { console.error('usage: print_builder_test.js PORT [--shots DIR] [slug ...]'); process.exit(2); }
@@ -61,11 +62,17 @@ async function lessonLight(b, slug) {
   const { ctx, p, errs } = await lessonPage(b, slug, 'light');
   // the 5 names in the guide (A+ side deck and its Additional supports tab)
   const text = await p.evaluate(() => document.body.innerText + ' ' + [...document.querySelectorAll('[title],[aria-label]')].map(e => e.title || e.getAttribute('aria-label')).join(' '));
-  const guideTxt = await p.evaluate(async () => {
-    const t = [...document.querySelectorAll('button,[role=tab]')].find(x => /Additional supports/.test(x.textContent)); if (t) t.click();
-    await new Promise(r => setTimeout(r, 400)); return document.body.innerText;
-  });
-  NAMES.forEach(n => ok((text + guideTxt).includes(n), `${slug}: "${n}" in the guide`));
+  // step through the slides with the Additional supports tab open (each support shows for the problem in focus)
+  let guideTxt = '';
+  await p.evaluate(() => window.AwsajAplus && window.AwsajAplus.activate('support'));
+  for (let i = 0; i < 45 && !NAMES.every(n => (text + guideTxt).includes(n)); i++) {
+    await p.mouse.click(5, 400).catch(() => { }); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(250);
+    await p.evaluate(() => window.AwsajAplus && window.AwsajAplus.activate('support'));
+    guideTxt += await p.evaluate(() => document.body.innerText);
+  }
+  // No writing access shows in the guide only where the lesson has a no-pencil way (PK to G2 today; none in G5)
+  const hasNP = /nopencil|No writing access/i.test(fs.readFileSync(path.join(ROOT, 'lessons', slug, 'index.html'), 'utf8'));
+  NAMES.filter(n => hasNP || n !== 'No writing access').forEach(n => ok((text + guideTxt).includes(n), `${slug}: "${n}" in the guide`));
   ok(!/Visual \/ concrete support|No-pencil way|ELL \/ Tier 2\b/.test(guideTxt), `${slug}: no old support labels in the guide`);
 
   await openPanel(p);

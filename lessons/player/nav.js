@@ -543,17 +543,14 @@ ${main}${tw}</body></html>`;
     if (st.length) out.push(item('stuck', 'If stuck', st.map(o => `<div class="gsit">${o.html}</div>`).join('')));
     return out;
   }
-  // the chips of the strip: one per support (the card gives Concrete and Visual when it has them)
+  // the chips of the strip: one per support
   function supportChips(items) {
     const c = [];
     items.forEach(d => {
       const k = d.dataset.si;
       if (k === 'np') c.push(['np', '✋ No writing access']); else if (k === 'ell') c.push(['ell', 'ELL access']); else if (k === 'tier2') c.push(['tier2', 'Tier 2-3 access']);
       else if (k === 'stuck') c.push(['stuck', 'If stuck']);
-      else if (k === 'cv') { const h5 = [...d.querySelectorAll('h5')].map(x => x.textContent);
-        if (h5.some(t => /concrete|hands/i.test(t))) c.push(['concrete', 'Concrete']);
-        if (h5.some(t => /visual|picture|draw/i.test(t))) c.push(['visual', 'Visual']);
-        if (!h5.some(t => /concrete|hands|visual|picture|draw/i.test(t))) c.push(['cv', 'Concrete/visual access']); }
+      else if (k === 'cv') c.push(['cv', 'Concrete/visual access']);      // one chip, the card's name (Tim, 29 Nov: the 5 names)
     });
     return c;
   }
