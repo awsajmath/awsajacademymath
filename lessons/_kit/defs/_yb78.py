@@ -198,6 +198,9 @@ def shift(a, cols, places=1, down=False, b_=None, fs=38, cw=60, lab=None):
             x = lx + c * cw
             b += f'<rect x="{x}" y="{yy:.0f}" width="{cw}" height="{rh:.0f}" fill="#fefefe" stroke="{INK}" stroke-width="2" data-cell="0"/>'
             v = row[c]
+            if ri == 1 and b_ == "":           # a model row (strand tests: the answer box is below): its places, in grey
+                b += (f'<text x="{x + cw / 2:.0f}" y="{yy + rh / 2 + 8:.0f}" text-anchor="middle" font-size="22" '
+                      f'font-family="Andika, sans-serif" fill="#9aa5b1">{cols[c]}</text>')
             if v == "?":
                 wr = True
                 b += BX(x + 7, yy + 6, cw - 14, rh - 12, 1.8)
