@@ -199,7 +199,7 @@
  },
  "unit_tests": {
   "about": "Lesson-focused unit tests, every unit PK4-G5, three versions (Standard, Priority, Essential pacing), pre and post. Built by lessons/_kit/render_unit_test.py; items from real lesson problems (tests/lesson_items.py).",
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "units": [
    {
     "unit": "PK.CC.1",
@@ -3830,7 +3830,7 @@
         "paper": "g2-money/standard-post.pdf",
         "key": "g2-money/standard-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -3854,7 +3854,7 @@
         "paper": "g2-money/priority-post.pdf",
         "key": "g2-money/priority-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -3878,7 +3878,7 @@
         "paper": "g2-money/essential-post.pdf",
         "key": "g2-money/essential-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      }

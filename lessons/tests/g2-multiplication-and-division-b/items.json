@@ -52,8 +52,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 4,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G2.OA.2 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Multiples_of_10 as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G2.OA.2 Standard pre 2",
@@ -62,9 +68,15 @@
      },
      {
       "level": "WARN",
-      "where": "G2.OA.2 Standard post 2",
+      "where": "G2.OA.2 Standard post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Multiples_of_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.OA.2 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Multiples_of_10 as the lesson has it"
      }
     ]
    },
@@ -82,41 +94,33 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 72 × 10 = (a) ___ 10 × 65 = (b) ___ (c) ___ = 58 × 10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Count in 10s. Fill the track.",
+       "form_prompt": "Count in 10s. Fill the track.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "720; 650; 580",
+       "answer": "220, 240, 250",
        "accept": [
-        "720; 650; 580",
-        "720, 650, 580"
+        "220, 240, 250"
        ],
-       "paper_answer": "720",
-       "answer_full": "720 · 650 · 580",
+       "paper_answer": "220, 240, 250",
+       "answer_full": "220, 240, 250",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 58 × 10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 58 × 10\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
         "url": "/lessons/g2-multiples-of-10/",
         "week": "W09",
-        "problem": "You Do 6",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "track"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "28": "58",
-        "35": "65",
-        "42": "72",
-        "280": "580",
-        "350": "650",
-        "420": "720"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G2_OA_2-standard-pre-2",
@@ -245,48 +249,6 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 72 × 10 = (a) ___ 10 × 55 = (b) ___ (c) ___ = 38 × 10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "720; 550; 380",
-       "accept": [
-        "720; 550; 380",
-        "720, 550, 380"
-       ],
-       "paper_answer": "720",
-       "answer_full": "720 · 550 · 380",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 55 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 55 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G2_Multiples_of_10",
-        "title": "Multiples of 10",
-        "url": "/lessons/g2-multiples-of-10/",
-        "week": "W09",
-        "problem": "You Do 6",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "28": "38",
-        "35": "55",
-        "42": "72",
-        "280": "380",
-        "350": "550",
-        "420": "720"
-       }
-      },
-      {
-       "id": "G2_OA_2-standard-post-2",
-       "n": 2,
-       "ccss": [
-        "2.NBT.A.2"
-       ],
        "prompt": "Circle the multiples of 10.",
        "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -303,7 +265,7 @@
        "read_aloud": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -311,6 +273,41 @@
         "week": "W09",
         "problem": "You Do 3",
         "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_OA_2-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "Use the ten frames. Complete.",
+       "form_prompt": "Use the ten frames. Complete. 24 × 10 = (a) ___ 24 tens is (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "240; 240",
+       "accept": [
+        "240; 240",
+        "240, 240"
+       ],
+       "paper_answer": "240",
+       "answer_full": "240 · 24 tens is 240",
+       "points": 1,
+       "help": "Say: \"Use the ten frames. Complete.\" Point to the picture. Read the answer line: \"24 × 10 = blank 24 tens is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the ten frames. Complete.\" Point to the picture. Read the answer line: \"24 × 10 = blank 24 tens is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-standard-post-2.png",
+       "source_lesson": {
+        "id": "G2_Multiples_of_10",
+        "title": "Multiples of 10",
+        "url": "/lessons/g2-multiples-of-10/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -425,8 +422,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 4,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G2.OA.2 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Multiples_of_10 as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G2.OA.2 Priority pre 2",
@@ -435,9 +438,15 @@
      },
      {
       "level": "WARN",
-      "where": "G2.OA.2 Priority post 2",
+      "where": "G2.OA.2 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Multiples_of_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.OA.2 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Multiples_of_10 as the lesson has it"
      }
     ]
    },
@@ -455,41 +464,33 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 72 × 10 = (a) ___ 10 × 65 = (b) ___ (c) ___ = 58 × 10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Count in 10s. Fill the track.",
+       "form_prompt": "Count in 10s. Fill the track.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "720; 650; 580",
+       "answer": "220, 240, 250",
        "accept": [
-        "720; 650; 580",
-        "720, 650, 580"
+        "220, 240, 250"
        ],
-       "paper_answer": "720",
-       "answer_full": "720 · 650 · 580",
+       "paper_answer": "220, 240, 250",
+       "answer_full": "220, 240, 250",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 58 × 10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 58 × 10\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
         "url": "/lessons/g2-multiples-of-10/",
         "week": "W09",
-        "problem": "You Do 6",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "track"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "28": "58",
-        "35": "65",
-        "42": "72",
-        "280": "580",
-        "350": "650",
-        "420": "720"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G2_OA_2-priority-pre-2",
@@ -618,48 +619,6 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 72 × 10 = (a) ___ 10 × 55 = (b) ___ (c) ___ = 38 × 10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "720; 550; 380",
-       "accept": [
-        "720; 550; 380",
-        "720, 550, 380"
-       ],
-       "paper_answer": "720",
-       "answer_full": "720 · 550 · 380",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 55 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 55 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G2_Multiples_of_10",
-        "title": "Multiples of 10",
-        "url": "/lessons/g2-multiples-of-10/",
-        "week": "W09",
-        "problem": "You Do 6",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "28": "38",
-        "35": "55",
-        "42": "72",
-        "280": "380",
-        "350": "550",
-        "420": "720"
-       }
-      },
-      {
-       "id": "G2_OA_2-priority-post-2",
-       "n": 2,
-       "ccss": [
-        "2.NBT.A.2"
-       ],
        "prompt": "Circle the multiples of 10.",
        "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -676,7 +635,7 @@
        "read_aloud": "Say: \"Circle the multiples of 10.\" Point to the picture. Read the answer line: \"I know blank is a multiple of 10 because blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
@@ -684,6 +643,41 @@
         "week": "W09",
         "problem": "You Do 3",
         "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_OA_2-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "Use the ten frames. Complete.",
+       "form_prompt": "Use the ten frames. Complete. 24 × 10 = (a) ___ 24 tens is (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "240; 240",
+       "accept": [
+        "240; 240",
+        "240, 240"
+       ],
+       "paper_answer": "240",
+       "answer_full": "240 · 24 tens is 240",
+       "points": 1,
+       "help": "Say: \"Use the ten frames. Complete.\" Point to the picture. Read the answer line: \"24 × 10 = blank 24 tens is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the ten frames. Complete.\" Point to the picture. Read the answer line: \"24 × 10 = blank 24 tens is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-priority-post-2.png",
+       "source_lesson": {
+        "id": "G2_Multiples_of_10",
+        "title": "Multiples of 10",
+        "url": "/lessons/g2-multiples-of-10/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -788,8 +782,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G2.OA.2 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Multiples_of_10 as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G2.OA.2 Essential pre 2",
@@ -801,6 +801,12 @@
       "where": "G2.OA.2 Essential pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Multiples_of_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.OA.2 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Multiples_of_10 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -830,41 +836,33 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 72 × 10 = (a) ___ 10 × 65 = (b) ___ (c) ___ = 58 × 10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Count in 10s. Fill the track.",
+       "form_prompt": "Count in 10s. Fill the track.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "720; 650; 580",
+       "answer": "220, 240, 250",
        "accept": [
-        "720; 650; 580",
-        "720, 650, 580"
+        "220, 240, 250"
        ],
-       "paper_answer": "720",
-       "answer_full": "720 · 650 · 580",
+       "paper_answer": "220, 240, 250",
+       "answer_full": "220, 240, 250",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 58 × 10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 65 = blank blank = 58 × 10\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 10s. Fill the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
         "url": "/lessons/g2-multiples-of-10/",
         "week": "W09",
-        "problem": "You Do 6",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "track"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "28": "58",
-        "35": "65",
-        "42": "72",
-        "280": "580",
-        "350": "650",
-        "420": "720"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G2_OA_2-essential-pre-2",
@@ -949,41 +947,34 @@
        "ccss": [
         "2.NBT.A.2"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 72 × 10 = (a) ___ 10 × 55 = (b) ___ (c) ___ = 38 × 10 Type the answers in order, with a ; between them.",
+       "prompt": "Use the ten frames. Complete.",
+       "form_prompt": "Use the ten frames. Complete. 24 × 10 = (a) ___ 24 tens is (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "720; 550; 380",
+       "answer": "240; 240",
        "accept": [
-        "720; 550; 380",
-        "720, 550, 380"
+        "240; 240",
+        "240, 240"
        ],
-       "paper_answer": "720",
-       "answer_full": "720 · 550 · 380",
+       "paper_answer": "240",
+       "answer_full": "240 · 24 tens is 240",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 55 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"72 × 10 = blank 10 × 55 = blank blank = 38 × 10\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the ten frames. Complete.\" Point to the picture. Read the answer line: \"24 × 10 = blank 24 tens is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the ten frames. Complete.\" Point to the picture. Read the answer line: \"24 × 10 = blank 24 tens is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/img/G2_OA_2-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Multiples_of_10",
         "title": "Multiples of 10",
         "url": "/lessons/g2-multiples-of-10/",
         "week": "W09",
-        "problem": "You Do 6",
-        "helper": "Constant"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "28": "38",
-        "35": "55",
-        "42": "72",
-        "280": "380",
-        "350": "550",
-        "420": "720"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G2_OA_2-essential-post-2",

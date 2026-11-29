@@ -238,26 +238,26 @@
         "1.OA.B.4",
         "1.NBT.C.4"
        ],
-       "prompt": "Which fact is related to 2 + 3 = 5? Circle it.",
-       "form_prompt": "Which fact is related to 2 + 3 = 5? Circle it.",
+       "prompt": "Which fact is related to 2 + 7 = 9? Circle it.",
+       "form_prompt": "Which fact is related to 2 + 7 = 9? Circle it.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 20 + 30 = 50",
-        "b) 20 + 3 = 50",
-        "c) 2 + 30 = 50"
+        "a) 20 + 70 = 90",
+        "b) 20 + 7 = 90",
+        "c) 2 + 70 = 90"
        ],
-       "answer": "a) 20 + 30 = 50",
+       "answer": "a) 20 + 70 = 90",
        "accept": [
-        "a) 20 + 30 = 50",
+        "a) 20 + 70 = 90",
         "a",
-        "20 + 30 = 50"
+        "20 + 70 = 90"
        ],
-       "paper_answer": "a) 20 + 30 = 50",
-       "answer_full": "a) 20 + 30 = 50",
+       "paper_answer": "a) 20 + 70 = 90",
+       "answer_full": "a) 20 + 70 = 90",
        "points": 1,
-       "help": "Say: \"Which fact is related to 2 + 3 = 5? Circle it.\" Read the choices: \"a) 20 + 30 = 50\", \"b) 20 + 3 = 50\", \"c) 2 + 30 = 50\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which fact is related to 2 + 3 = 5? Circle it.\" Read the choices: \"a) 20 + 30 = 50\", \"b) 20 + 3 = 50\", \"c) 2 + 30 = 50\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which fact is related to 2 + 7 = 9? Circle it.\" Read the choices: \"a) 20 + 70 = 90\", \"b) 20 + 7 = 90\", \"c) 2 + 70 = 90\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which fact is related to 2 + 7 = 9? Circle it.\" Read the choices: \"a) 20 + 70 = 90\", \"b) 20 + 7 = 90\", \"c) 2 + 70 = 90\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -272,11 +272,9 @@
        "how": "numbers changed",
        "numbers_changed": {
         "4": "2",
-        "5": "3",
+        "5": "7",
         "40": "20",
-        "50": "30",
-        "9": "5",
-        "90": "50"
+        "50": "70"
        }
       },
       {
@@ -291,12 +289,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "37",
+       "answer": "57",
        "accept": [
-        "37"
+        "57"
        ],
-       "paper_answer": "37",
-       "answer_full": "37",
+       "paper_answer": "57",
+       "answer_full": "57",
        "points": 1,
        "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -314,8 +312,8 @@
        "how": "numbers changed",
        "numbers_changed": {
         "4": "2",
-        "69": "39",
-        "65": "37"
+        "69": "59",
+        "65": "57"
        }
       },
       {
@@ -607,12 +605,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "57",
+       "answer": "96",
        "accept": [
-        "57"
+        "96"
        ],
-       "paper_answer": "57",
-       "answer_full": "57",
+       "paper_answer": "96",
+       "answer_full": "96",
        "points": 1,
        "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -629,9 +627,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2",
-        "69": "59",
-        "65": "57"
+        "4": "3",
+        "69": "99",
+        "65": "96"
        }
       },
       {
@@ -1032,26 +1030,26 @@
         "1.OA.B.4",
         "1.NBT.C.4"
        ],
-       "prompt": "Which fact is related to 2 + 3 = 5? Circle it.",
-       "form_prompt": "Which fact is related to 2 + 3 = 5? Circle it.",
+       "prompt": "Which fact is related to 2 + 7 = 9? Circle it.",
+       "form_prompt": "Which fact is related to 2 + 7 = 9? Circle it.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 20 + 30 = 50",
-        "b) 20 + 3 = 50",
-        "c) 2 + 30 = 50"
+        "a) 20 + 70 = 90",
+        "b) 20 + 7 = 90",
+        "c) 2 + 70 = 90"
        ],
-       "answer": "a) 20 + 30 = 50",
+       "answer": "a) 20 + 70 = 90",
        "accept": [
-        "a) 20 + 30 = 50",
+        "a) 20 + 70 = 90",
         "a",
-        "20 + 30 = 50"
+        "20 + 70 = 90"
        ],
-       "paper_answer": "a) 20 + 30 = 50",
-       "answer_full": "a) 20 + 30 = 50",
+       "paper_answer": "a) 20 + 70 = 90",
+       "answer_full": "a) 20 + 70 = 90",
        "points": 1,
-       "help": "Say: \"Which fact is related to 2 + 3 = 5? Circle it.\" Read the choices: \"a) 20 + 30 = 50\", \"b) 20 + 3 = 50\", \"c) 2 + 30 = 50\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which fact is related to 2 + 3 = 5? Circle it.\" Read the choices: \"a) 20 + 30 = 50\", \"b) 20 + 3 = 50\", \"c) 2 + 30 = 50\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which fact is related to 2 + 7 = 9? Circle it.\" Read the choices: \"a) 20 + 70 = 90\", \"b) 20 + 7 = 90\", \"c) 2 + 70 = 90\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which fact is related to 2 + 7 = 9? Circle it.\" Read the choices: \"a) 20 + 70 = 90\", \"b) 20 + 7 = 90\", \"c) 2 + 70 = 90\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -1066,11 +1064,9 @@
        "how": "numbers changed",
        "numbers_changed": {
         "4": "2",
-        "5": "3",
+        "5": "7",
         "40": "20",
-        "50": "30",
-        "9": "5",
-        "90": "50"
+        "50": "70"
        }
       },
       {
@@ -1085,12 +1081,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "37",
+       "answer": "57",
        "accept": [
-        "37"
+        "57"
        ],
-       "paper_answer": "37",
-       "answer_full": "37",
+       "paper_answer": "57",
+       "answer_full": "57",
        "points": 1,
        "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1108,8 +1104,8 @@
        "how": "numbers changed",
        "numbers_changed": {
         "4": "2",
-        "69": "39",
-        "65": "37"
+        "69": "59",
+        "65": "57"
        }
       },
       {
@@ -1401,12 +1397,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "57",
+       "answer": "96",
        "accept": [
-        "57"
+        "96"
        ],
-       "paper_answer": "57",
-       "answer_full": "57",
+       "paper_answer": "96",
+       "answer_full": "96",
        "points": 1,
        "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1423,9 +1419,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2",
-        "69": "59",
-        "65": "57"
+        "4": "3",
+        "69": "99",
+        "65": "96"
        }
       },
       {

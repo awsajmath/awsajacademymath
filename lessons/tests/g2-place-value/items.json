@@ -349,19 +349,19 @@
         "2.NBT.B.8"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 1 more than 599 is ___",
+       "form_prompt": "Complete. 1 more than 399 is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "600",
+       "answer": "400",
        "accept": [
-        "600"
+        "400"
        ],
-       "paper_answer": "600",
-       "answer_full": "600",
+       "paper_answer": "400",
+       "answer_full": "400",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 more than 599 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 more than 599 is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -375,8 +375,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "299": "599",
-        "300": "600"
+        "299": "399",
+        "300": "400"
        }
       },
       {
@@ -385,20 +385,20 @@
        "ccss": [
         "2.NBT.A.4"
        ],
-       "prompt": "Circle all the numbers greater than 650.",
-       "form_prompt": "Circle all the numbers greater than 650. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "285 < 672",
        "accept": [
-        "1"
+        "285 < 672"
        ],
-       "paper_answer": "740 and 654",
-       "answer_full": "740 and 654",
+       "paper_answer": "285 < 672",
+       "answer_full": "285 < 672",
        "points": 1,
-       "help": "Say: \"Circle all the numbers greater than 650.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the numbers greater than 650.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-6.png",
@@ -407,15 +407,13 @@
         "title": "Compare numbers to 1,000",
         "url": "/lessons/g2-compare-numbers-to-1000/",
         "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": "num_row"
+        "problem": "You Do 1",
+        "helper": "pvt2"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "450": "650",
-        "445": "645",
-        "454": "654",
-        "540": "740"
+        "295": "285",
+        "372": "672"
        }
       },
       {
@@ -429,13 +427,13 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "145; 252; 515",
+       "answer": "115; 182; 205",
        "accept": [
-        "145; 252; 515",
-        "145, 252, 515"
+        "115; 182; 205",
+        "115, 182, 205"
        ],
-       "paper_answer": "145, 252, 515",
-       "answer_full": "145, 252, 515",
+       "paper_answer": "115, 182, 205",
+       "answer_full": "115, 182, 205",
        "points": 1,
        "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
@@ -452,9 +450,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "125": "145",
-        "152": "252",
-        "215": "515"
+        "125": "115",
+        "152": "182",
+        "215": "205"
        }
       },
       {
@@ -511,19 +509,19 @@
         "2.NBT.A.3"
        ],
        "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 40 + 4 = ___",
+       "form_prompt": "Find the whole. 80 + 4 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "44",
+       "answer": "84",
        "accept": [
-        "44"
+        "84"
        ],
-       "paper_answer": "44",
-       "answer_full": "44",
+       "paper_answer": "84",
+       "answer_full": "84",
        "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"40 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"40 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-1.png",
@@ -537,8 +535,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "70": "40",
-        "74": "44"
+        "70": "80",
+        "74": "84"
        }
       },
       {
@@ -695,20 +693,20 @@
        "ccss": [
         "2.NBT.A.4"
        ],
-       "prompt": "Circle all the numbers greater than 470.",
-       "form_prompt": "Circle all the numbers greater than 470. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "195 < 272",
        "accept": [
-        "1"
+        "195 < 272"
        ],
-       "paper_answer": "550 and 474",
-       "answer_full": "550 and 474",
+       "paper_answer": "195 < 272",
+       "answer_full": "195 < 272",
        "points": 1,
-       "help": "Say: \"Circle all the numbers greater than 470.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the numbers greater than 470.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-6.png",
@@ -717,15 +715,13 @@
         "title": "Compare numbers to 1,000",
         "url": "/lessons/g2-compare-numbers-to-1000/",
         "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": "num_row"
+        "problem": "You Do 1",
+        "helper": "pvt2"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "450": "470",
-        "445": "465",
-        "454": "474",
-        "540": "550"
+        "295": "195",
+        "372": "272"
        }
       },
       {
@@ -739,13 +735,13 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "115; 142; 185",
+       "answer": "135; 142; 315",
        "accept": [
-        "115; 142; 185",
-        "115, 142, 185"
+        "135; 142; 315",
+        "135, 142, 315"
        ],
-       "paper_answer": "115, 142, 185",
-       "answer_full": "115, 142, 185",
+       "paper_answer": "135, 142, 315",
+       "answer_full": "135, 142, 315",
        "points": 1,
        "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
@@ -762,9 +758,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "125": "115",
+        "125": "135",
         "152": "142",
-        "215": "185"
+        "215": "315"
        }
       },
       {
@@ -1133,19 +1129,19 @@
         "2.NBT.B.8"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 1 more than 599 is ___",
+       "form_prompt": "Complete. 1 more than 399 is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "600",
+       "answer": "400",
        "accept": [
-        "600"
+        "400"
        ],
-       "paper_answer": "600",
-       "answer_full": "600",
+       "paper_answer": "400",
+       "answer_full": "400",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 more than 599 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 more than 599 is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -1159,8 +1155,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "299": "599",
-        "300": "600"
+        "299": "399",
+        "300": "400"
        }
       },
       {
@@ -1169,20 +1165,20 @@
        "ccss": [
         "2.NBT.A.4"
        ],
-       "prompt": "Circle all the numbers greater than 650.",
-       "form_prompt": "Circle all the numbers greater than 650. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "285 < 672",
        "accept": [
-        "1"
+        "285 < 672"
        ],
-       "paper_answer": "740 and 654",
-       "answer_full": "740 and 654",
+       "paper_answer": "285 < 672",
+       "answer_full": "285 < 672",
        "points": 1,
-       "help": "Say: \"Circle all the numbers greater than 650.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the numbers greater than 650.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-6.png",
@@ -1191,15 +1187,13 @@
         "title": "Compare numbers to 1,000",
         "url": "/lessons/g2-compare-numbers-to-1000/",
         "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": "num_row"
+        "problem": "You Do 1",
+        "helper": "pvt2"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "450": "650",
-        "445": "645",
-        "454": "654",
-        "540": "740"
+        "295": "285",
+        "372": "672"
        }
       },
       {
@@ -1213,13 +1207,13 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "145; 252; 515",
+       "answer": "115; 182; 205",
        "accept": [
-        "145; 252; 515",
-        "145, 252, 515"
+        "115; 182; 205",
+        "115, 182, 205"
        ],
-       "paper_answer": "145, 252, 515",
-       "answer_full": "145, 252, 515",
+       "paper_answer": "115, 182, 205",
+       "answer_full": "115, 182, 205",
        "points": 1,
        "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
@@ -1236,9 +1230,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "125": "145",
-        "152": "252",
-        "215": "515"
+        "125": "115",
+        "152": "182",
+        "215": "205"
        }
       },
       {
@@ -1295,19 +1289,19 @@
         "2.NBT.A.3"
        ],
        "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 40 + 4 = ___",
+       "form_prompt": "Find the whole. 80 + 4 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "44",
+       "answer": "84",
        "accept": [
-        "44"
+        "84"
        ],
-       "paper_answer": "44",
-       "answer_full": "44",
+       "paper_answer": "84",
+       "answer_full": "84",
        "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"40 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"40 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-1.png",
@@ -1321,8 +1315,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "70": "40",
-        "74": "44"
+        "70": "80",
+        "74": "84"
        }
       },
       {
@@ -1479,20 +1473,20 @@
        "ccss": [
         "2.NBT.A.4"
        ],
-       "prompt": "Circle all the numbers greater than 470.",
-       "form_prompt": "Circle all the numbers greater than 470. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "195 < 272",
        "accept": [
-        "1"
+        "195 < 272"
        ],
-       "paper_answer": "550 and 474",
-       "answer_full": "550 and 474",
+       "paper_answer": "195 < 272",
+       "answer_full": "195 < 272",
        "points": 1,
-       "help": "Say: \"Circle all the numbers greater than 470.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the numbers greater than 470.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-6.png",
@@ -1501,15 +1495,13 @@
         "title": "Compare numbers to 1,000",
         "url": "/lessons/g2-compare-numbers-to-1000/",
         "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": "num_row"
+        "problem": "You Do 1",
+        "helper": "pvt2"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "450": "470",
-        "445": "465",
-        "454": "474",
-        "540": "550"
+        "295": "195",
+        "372": "272"
        }
       },
       {
@@ -1523,13 +1515,13 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "115; 142; 185",
+       "answer": "135; 142; 315",
        "accept": [
-        "115; 142; 185",
-        "115, 142, 185"
+        "135; 142; 315",
+        "135, 142, 315"
        ],
-       "paper_answer": "115, 142, 185",
-       "answer_full": "115, 142, 185",
+       "paper_answer": "135, 142, 315",
+       "answer_full": "135, 142, 315",
        "points": 1,
        "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
@@ -1546,9 +1538,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "125": "115",
+        "125": "135",
         "152": "142",
-        "215": "185"
+        "215": "315"
        }
       },
       {
@@ -1969,19 +1961,19 @@
         "2.NBT.B.8"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 1 more than 599 is ___",
+       "form_prompt": "Complete. 1 more than 399 is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "600",
+       "answer": "400",
        "accept": [
-        "600"
+        "400"
        ],
-       "paper_answer": "600",
-       "answer_full": "600",
+       "paper_answer": "400",
+       "answer_full": "400",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 more than 599 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 more than 599 is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -1995,8 +1987,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "299": "599",
-        "300": "600"
+        "299": "399",
+        "300": "400"
        }
       },
       {
@@ -2005,20 +1997,20 @@
        "ccss": [
         "2.NBT.A.4"
        ],
-       "prompt": "Circle all the numbers greater than 650.",
-       "form_prompt": "Circle all the numbers greater than 650. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "285 < 672",
        "accept": [
-        "1"
+        "285 < 672"
        ],
-       "paper_answer": "740 and 654",
-       "answer_full": "740 and 654",
+       "paper_answer": "285 < 672",
+       "answer_full": "285 < 672",
        "points": 1,
-       "help": "Say: \"Circle all the numbers greater than 650.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the numbers greater than 650.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-8.png",
@@ -2027,15 +2019,13 @@
         "title": "Compare numbers to 1,000",
         "url": "/lessons/g2-compare-numbers-to-1000/",
         "week": "W04",
-        "problem": "Exit ticket 2",
-        "helper": "num_row"
+        "problem": "You Do 1",
+        "helper": "pvt2"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "450": "650",
-        "445": "645",
-        "454": "654",
-        "540": "740"
+        "295": "285",
+        "372": "672"
        }
       }
      ]
@@ -2089,19 +2079,19 @@
         "2.NBT.A.3"
        ],
        "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 40 + 4 = ___",
+       "form_prompt": "Find the whole. 80 + 4 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "44",
+       "answer": "84",
        "accept": [
-        "44"
+        "84"
        ],
-       "paper_answer": "44",
-       "answer_full": "44",
+       "paper_answer": "84",
+       "answer_full": "84",
        "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"40 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"40 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-2.png",
@@ -2115,8 +2105,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "70": "40",
-        "74": "44"
+        "70": "80",
+        "74": "84"
        }
       },
       {
@@ -2310,20 +2300,20 @@
        "ccss": [
         "2.NBT.A.4"
        ],
-       "prompt": "Circle all the numbers greater than 470.",
-       "form_prompt": "Circle all the numbers greater than 470. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "195 < 272",
        "accept": [
-        "1"
+        "195 < 272"
        ],
-       "paper_answer": "550 and 474",
-       "answer_full": "550 and 474",
+       "paper_answer": "195 < 272",
+       "answer_full": "195 < 272",
        "points": 1,
-       "help": "Say: \"Circle all the numbers greater than 470.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the numbers greater than 470.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-8.png",
@@ -2332,15 +2322,13 @@
         "title": "Compare numbers to 1,000",
         "url": "/lessons/g2-compare-numbers-to-1000/",
         "week": "W04",
-        "problem": "Exit ticket 2",
-        "helper": "num_row"
+        "problem": "You Do 1",
+        "helper": "pvt2"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "450": "470",
-        "445": "465",
-        "454": "474",
-        "540": "550"
+        "295": "195",
+        "372": "272"
        }
       }
      ]

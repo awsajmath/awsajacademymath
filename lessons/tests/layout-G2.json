@@ -8,7 +8,7 @@
  "G2.NBT.1 standard-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "G2.NBT.1 priority-pre": {
@@ -20,7 +20,7 @@
  "G2.NBT.1 priority-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "G2.NBT.1 essential-pre": {
@@ -38,13 +38,13 @@
  "G2.NBT.2 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 3,
   "findings": []
  },
  "G2.NBT.2 standard-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 3,
   "findings": []
  },
  "G2.NBT.2 priority-pre": {
@@ -56,25 +56,25 @@
  "G2.NBT.2 priority-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 5,
   "findings": []
  },
  "G2.NBT.2 essential-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 5,
   "findings": []
  },
  "G2.NBT.2 essential-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 5,
   "findings": []
  },
  "G2.OA.2 standard-pre": {
   "pages": 2,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "G2.OA.2 standard-post": {
@@ -86,7 +86,7 @@
  "G2.OA.2 priority-pre": {
   "pages": 2,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "G2.OA.2 priority-post": {
@@ -98,7 +98,7 @@
  "G2.OA.2 essential-pre": {
   "pages": 2,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "G2.OA.2 essential-post": {
@@ -116,7 +116,7 @@
  "G2.OA.1 standard-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 2,
   "findings": []
  },
  "G2.OA.1 priority-pre": {
@@ -128,7 +128,7 @@
  "G2.OA.1 priority-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 2,
   "findings": []
  },
  "G2.OA.1 essential-pre": {
@@ -140,13 +140,13 @@
  "G2.OA.1 essential-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 2,
   "findings": []
  },
  "G2.MD.1 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 4,
+  "warn": 5,
   "findings": []
  },
  "G2.MD.1 standard-post": {
@@ -158,7 +158,7 @@
  "G2.MD.1 priority-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 4,
+  "warn": 5,
   "findings": []
  },
  "G2.MD.1 priority-post": {
@@ -170,7 +170,7 @@
  "G2.MD.1 essential-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 4,
+  "warn": 5,
   "findings": []
  },
  "G2.MD.1 essential-post": {
@@ -186,9 +186,9 @@
   "findings": []
  },
  "G2.MD.3 standard-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 4,
   "findings": []
  },
  "G2.MD.3 priority-pre": {
@@ -198,9 +198,9 @@
   "findings": []
  },
  "G2.MD.3 priority-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 4,
   "findings": []
  },
  "G2.MD.3 essential-pre": {
@@ -210,9 +210,9 @@
   "findings": []
  },
  "G2.MD.3 essential-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 4,
   "findings": []
  },
  "G2.MD.4 standard-pre": {

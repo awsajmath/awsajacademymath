@@ -145,8 +145,8 @@
      {
       "level": "WARN",
       "where": "G2.OA.1 Standard pre 2",
-      "rule": "language",
-      "msg": "prompt has 19 words (the lesson's own wording)"
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -181,8 +181,8 @@
      {
       "level": "WARN",
       "where": "G2.OA.1 Standard post 2",
-      "rule": "language",
-      "msg": "prompt has 19 words (the lesson's own wording)"
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Two_step_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -248,20 +248,20 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "There are 64 cats and 35 dogs. How many animals altogether?",
-       "form_prompt": "There are 64 cats and 35 dogs. How many animals altogether? 64 + 35 = ? ? = ___",
+       "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
+       "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "99",
+       "answer": "39",
        "accept": [
-        "99"
+        "39"
        ],
-       "paper_answer": "64 + 35 = ?",
-       "answer_full": "64 + 35 = ? · ? = 99",
+       "paper_answer": "24 + 15 = ?",
+       "answer_full": "24 + 15 = ? · ? = 39",
        "points": 1,
-       "help": "Say: \"There are 64 cats and 35 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"64 + 35 = ? ? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 64 cats and 35 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"64 + 35 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-1.png",
@@ -275,9 +275,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "25": "35",
-        "34": "64",
-        "59": "99"
+        "25": "15",
+        "34": "24",
+        "59": "39"
        }
       },
       {
@@ -286,39 +286,33 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?",
-       "form_prompt": "76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+       "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "−, +",
+       "answer": "35",
        "accept": [
-        "−, +"
+        "35"
        ],
-       "paper_answer": "−, +",
-       "answer_full": "−, + · 76 − 28 = 48 · 48 + 35 = 83",
+       "paper_answer": "35",
+       "answer_full": "35 · 25",
        "points": 1,
-       "help": "Say: \"76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
         "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "steps2"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "18": "28",
-        "25": "35",
-        "46": "76",
-        "28": "48",
-        "53": "83"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G2_OA_1-standard-pre-3",
@@ -549,20 +543,20 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
-       "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
+       "prompt": "There are 44 cats and 15 dogs. How many animals altogether?",
+       "form_prompt": "There are 44 cats and 15 dogs. How many animals altogether? 44 + 15 = ? ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "39",
+       "answer": "59",
        "accept": [
-        "39"
+        "59"
        ],
-       "paper_answer": "24 + 15 = ?",
-       "answer_full": "24 + 15 = ? · ? = 39",
+       "paper_answer": "44 + 15 = ?",
+       "answer_full": "44 + 15 = ? · ? = 59",
        "points": 1,
-       "help": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"There are 44 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"44 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 44 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"44 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-1.png",
@@ -577,8 +571,7 @@
        "how": "numbers changed",
        "numbers_changed": {
         "25": "15",
-        "34": "24",
-        "59": "39"
+        "34": "44"
        }
       },
       {
@@ -587,39 +580,33 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?",
-       "form_prompt": "76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "−, +",
+       "answer": "+, +",
        "accept": [
-        "−, +"
+        "+, +"
        ],
-       "paper_answer": "−, +",
-       "answer_full": "−, + · 76 − 28 = 48 · 48 + 45 = 93",
+       "paper_answer": "+, +",
+       "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
        "points": 1,
-       "help": "Say: \"76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
         "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "cmp"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "18": "28",
-        "25": "45",
-        "46": "76",
-        "28": "48",
-        "53": "93"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G2_OA_1-standard-post-3",
@@ -959,8 +946,8 @@
      {
       "level": "WARN",
       "where": "G2.OA.1 Priority pre 2",
-      "rule": "language",
-      "msg": "prompt has 19 words (the lesson's own wording)"
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -995,8 +982,8 @@
      {
       "level": "WARN",
       "where": "G2.OA.1 Priority post 2",
-      "rule": "language",
-      "msg": "prompt has 19 words (the lesson's own wording)"
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Two_step_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1062,20 +1049,20 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "There are 64 cats and 35 dogs. How many animals altogether?",
-       "form_prompt": "There are 64 cats and 35 dogs. How many animals altogether? 64 + 35 = ? ? = ___",
+       "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
+       "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "99",
+       "answer": "39",
        "accept": [
-        "99"
+        "39"
        ],
-       "paper_answer": "64 + 35 = ?",
-       "answer_full": "64 + 35 = ? · ? = 99",
+       "paper_answer": "24 + 15 = ?",
+       "answer_full": "24 + 15 = ? · ? = 39",
        "points": 1,
-       "help": "Say: \"There are 64 cats and 35 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"64 + 35 = ? ? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 64 cats and 35 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"64 + 35 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-1.png",
@@ -1089,9 +1076,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "25": "35",
-        "34": "64",
-        "59": "99"
+        "25": "15",
+        "34": "24",
+        "59": "39"
        }
       },
       {
@@ -1100,39 +1087,33 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?",
-       "form_prompt": "76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+       "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "−, +",
+       "answer": "35",
        "accept": [
-        "−, +"
+        "35"
        ],
-       "paper_answer": "−, +",
-       "answer_full": "−, + · 76 − 28 = 48 · 48 + 35 = 83",
+       "paper_answer": "35",
+       "answer_full": "35 · 25",
        "points": 1,
-       "help": "Say: \"76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
         "week": "W09",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "steps2"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "18": "28",
-        "25": "35",
-        "46": "76",
-        "28": "48",
-        "53": "83"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G2_OA_1-priority-pre-3",
@@ -1363,20 +1344,20 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
-       "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
+       "prompt": "There are 44 cats and 15 dogs. How many animals altogether?",
+       "form_prompt": "There are 44 cats and 15 dogs. How many animals altogether? 44 + 15 = ? ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "39",
+       "answer": "59",
        "accept": [
-        "39"
+        "59"
        ],
-       "paper_answer": "24 + 15 = ?",
-       "answer_full": "24 + 15 = ? · ? = 39",
+       "paper_answer": "44 + 15 = ?",
+       "answer_full": "44 + 15 = ? · ? = 59",
        "points": 1,
-       "help": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"There are 44 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"44 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 44 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"44 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-1.png",
@@ -1391,8 +1372,7 @@
        "how": "numbers changed",
        "numbers_changed": {
         "25": "15",
-        "34": "24",
-        "59": "39"
+        "34": "44"
        }
       },
       {
@@ -1401,39 +1381,33 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?",
-       "form_prompt": "76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "−, +",
+       "answer": "+, +",
        "accept": [
-        "−, +"
+        "+, +"
        ],
-       "paper_answer": "−, +",
-       "answer_full": "−, + · 76 − 28 = 48 · 48 + 45 = 93",
+       "paper_answer": "+, +",
+       "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
        "points": 1,
-       "help": "Say: \"76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
         "week": "W09",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "cmp"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "18": "28",
-        "25": "45",
-        "46": "76",
-        "28": "48",
-        "53": "93"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G2_OA_1-priority-post-3",
@@ -1773,8 +1747,8 @@
      {
       "level": "WARN",
       "where": "G2.OA.1 Essential pre 2",
-      "rule": "language",
-      "msg": "prompt has 19 words (the lesson's own wording)"
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1809,8 +1783,8 @@
      {
       "level": "WARN",
       "where": "G2.OA.1 Essential post 2",
-      "rule": "language",
-      "msg": "prompt has 19 words (the lesson's own wording)"
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Two_step_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1876,20 +1850,20 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "There are 64 cats and 35 dogs. How many animals altogether?",
-       "form_prompt": "There are 64 cats and 35 dogs. How many animals altogether? 64 + 35 = ? ? = ___",
+       "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
+       "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "99",
+       "answer": "39",
        "accept": [
-        "99"
+        "39"
        ],
-       "paper_answer": "64 + 35 = ?",
-       "answer_full": "64 + 35 = ? · ? = 99",
+       "paper_answer": "24 + 15 = ?",
+       "answer_full": "24 + 15 = ? · ? = 39",
        "points": 1,
-       "help": "Say: \"There are 64 cats and 35 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"64 + 35 = ? ? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 64 cats and 35 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"64 + 35 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-1.png",
@@ -1903,9 +1877,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "25": "35",
-        "34": "64",
-        "59": "99"
+        "25": "15",
+        "34": "24",
+        "59": "39"
        }
       },
       {
@@ -1914,39 +1888,33 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?",
-       "form_prompt": "76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+       "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "−, +",
+       "answer": "35",
        "accept": [
-        "−, +"
+        "35"
        ],
-       "paper_answer": "−, +",
-       "answer_full": "−, + · 76 − 28 = 48 · 48 + 35 = 83",
+       "paper_answer": "35",
+       "answer_full": "35 · 25",
        "points": 1,
-       "help": "Say: \"76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"76 books are on a shelf. 28 are taken. Then 35 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
         "week": "W09",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "steps2"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "18": "28",
-        "25": "35",
-        "46": "76",
-        "28": "48",
-        "53": "83"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G2_OA_1-essential-pre-3",
@@ -2177,20 +2145,20 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
-       "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
+       "prompt": "There are 44 cats and 15 dogs. How many animals altogether?",
+       "form_prompt": "There are 44 cats and 15 dogs. How many animals altogether? 44 + 15 = ? ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "39",
+       "answer": "59",
        "accept": [
-        "39"
+        "59"
        ],
-       "paper_answer": "24 + 15 = ?",
-       "answer_full": "24 + 15 = ? · ? = 39",
+       "paper_answer": "44 + 15 = ?",
+       "answer_full": "44 + 15 = ? · ? = 59",
        "points": 1,
-       "help": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"There are 44 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"44 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 44 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"44 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-1.png",
@@ -2205,8 +2173,7 @@
        "how": "numbers changed",
        "numbers_changed": {
         "25": "15",
-        "34": "24",
-        "59": "39"
+        "34": "44"
        }
       },
       {
@@ -2215,39 +2182,33 @@
        "ccss": [
         "2.OA.A.1"
        ],
-       "prompt": "76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?",
-       "form_prompt": "76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "−, +",
+       "answer": "+, +",
        "accept": [
-        "−, +"
+        "+, +"
        ],
-       "paper_answer": "−, +",
-       "answer_full": "−, + · 76 − 28 = 48 · 48 + 45 = 93",
+       "paper_answer": "+, +",
+       "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
        "points": 1,
-       "help": "Say: \"76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"76 books are on a shelf. 28 are taken. Then 45 are put back. How many books are on the shelf now?\" Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
         "week": "W09",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "cmp"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "18": "28",
-        "25": "45",
-        "46": "76",
-        "28": "48",
-        "53": "93"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G2_OA_1-essential-post-3",

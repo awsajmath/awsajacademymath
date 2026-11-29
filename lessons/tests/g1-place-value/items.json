@@ -375,8 +375,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Is 9 + 40 = 76? Circle True or False.",
-       "form_prompt": "Is 9 + 40 = 76? Circle True or False.",
+       "prompt": "Is 9 + 50 = 76? Circle True or False.",
+       "form_prompt": "Is 9 + 50 = 76? Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -386,10 +386,10 @@
         "false"
        ],
        "paper_answer": "False",
-       "answer_full": "False. 9 + 40 = 49.",
+       "answer_full": "False. 9 + 50 = 59.",
        "points": 1,
-       "help": "Say: \"Is 9 + 40 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is 9 + 40 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Is 9 + 50 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 9 + 50 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -404,8 +404,8 @@
        "how": "numbers changed",
        "numbers_changed": {
         "7": "9",
-        "60": "40",
-        "67": "49"
+        "60": "50",
+        "67": "59"
        }
       },
       {
@@ -457,12 +457,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "57",
+       "answer": "17",
        "accept": [
-        "57"
+        "17"
        ],
-       "paper_answer": "83 > 57",
-       "answer_full": "83 > 57",
+       "paper_answer": "23 > 17",
+       "answer_full": "23 > 17",
        "points": 1,
        "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"5 tens 3 ones blank 4 tens 7 ones\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"5 tens 3 ones blank 4 tens 7 ones\". Do not read out numbers that are only in the picture.",
@@ -479,8 +479,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "47": "57",
-        "53": "83"
+        "47": "17",
+        "53": "23"
        }
       },
       {
@@ -490,20 +490,20 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 63 (a) ___ 29 32 (b) ___ 59 Type the answers in order, with a ; between them.",
+       "form_prompt": "Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "32; 59",
+       "answer": "72; 79",
        "accept": [
-        "32; 59",
-        "32, 59"
+        "72; 79",
+        "72, 79"
        ],
-       "paper_answer": "63 > 29",
-       "answer_full": "63 > 29 · 32 < 59",
+       "paper_answer": "83 > 29",
+       "answer_full": "83 > 29 · 72 < 79",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"63 blank 29 32 blank 59\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"63 blank 29 32 blank 59\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 29 72 blank 79\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 29 72 blank 79\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -518,9 +518,9 @@
        "how": "numbers changed",
        "numbers_changed": {
         "39": "29",
-        "62": "32",
-        "69": "59",
-        "93": "63"
+        "62": "72",
+        "69": "79",
+        "93": "83"
        }
       },
       {
@@ -530,20 +530,20 @@
         "1.NBT.A.1"
        ],
        "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. 40, 45, 50, (a) ___ , (b) ___ , 65 Type the answers in order, with a ; between them.",
+       "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "55; 60",
+       "answer": "85; 90",
        "accept": [
-        "55; 60",
-        "55, 60"
+        "85; 90",
+        "85, 90"
        ],
-       "paper_answer": "55, 60",
-       "answer_full": "55, 60",
+       "paper_answer": "85, 90",
+       "answer_full": "85, 90",
        "points": 1,
-       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"40, 45, 50, blank , blank , 65\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"40, 45, 50, blank , blank , 65\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -557,12 +557,12 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "60": "40",
-        "85": "65",
-        "65": "45",
-        "70": "50",
-        "75": "55",
-        "80": "60"
+        "60": "70",
+        "85": "95",
+        "65": "75",
+        "70": "80",
+        "75": "85",
+        "80": "90"
        }
       }
      ]
@@ -690,8 +690,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Is 8 + 30 = 76? Circle True or False.",
-       "form_prompt": "Is 8 + 30 = 76? Circle True or False.",
+       "prompt": "Is 8 + 50 = 76? Circle True or False.",
+       "form_prompt": "Is 8 + 50 = 76? Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -701,10 +701,10 @@
         "false"
        ],
        "paper_answer": "False",
-       "answer_full": "False. 8 + 30 = 38.",
+       "answer_full": "False. 8 + 50 = 58.",
        "points": 1,
-       "help": "Say: \"Is 8 + 30 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is 8 + 30 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Is 8 + 50 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 8 + 50 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -719,8 +719,8 @@
        "how": "numbers changed",
        "numbers_changed": {
         "7": "8",
-        "60": "30",
-        "67": "38"
+        "60": "50",
+        "67": "58"
        }
       },
       {
@@ -734,12 +734,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "23",
+       "answer": "73",
        "accept": [
-        "23"
+        "73"
        ],
-       "paper_answer": "23",
-       "answer_full": "23",
+       "paper_answer": "73",
+       "answer_full": "73",
        "points": 1,
        "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
@@ -756,9 +756,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "50": "20",
-        "53": "23",
-        "60": "30"
+        "50": "70",
+        "53": "73",
+        "60": "80"
        }
       },
       {
@@ -805,20 +805,20 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 73 (a) ___ 19 32 (b) ___ 59 Type the answers in order, with a ; between them.",
+       "form_prompt": "Write <, > or =. 73 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "32; 59",
+       "answer": "52; 59",
        "accept": [
-        "32; 59",
-        "32, 59"
+        "52; 59",
+        "52, 59"
        ],
-       "paper_answer": "73 > 19",
-       "answer_full": "73 > 19 · 32 < 59",
+       "paper_answer": "73 > 49",
+       "answer_full": "73 > 49 · 52 < 59",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"73 blank 19 32 blank 59\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"73 blank 19 32 blank 59\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"73 blank 49 52 blank 59\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"73 blank 49 52 blank 59\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -832,8 +832,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "39": "19",
-        "62": "32",
+        "39": "49",
+        "62": "52",
         "69": "59",
         "93": "73"
        }
@@ -845,20 +845,20 @@
         "1.NBT.A.1"
        ],
        "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
+       "form_prompt": "Count in 5s. Fill in the missing numbers. 50, 55, 60, (a) ___ , (b) ___ , 75 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "85; 90",
+       "answer": "65; 70",
        "accept": [
-        "85; 90",
-        "85, 90"
+        "65; 70",
+        "65, 70"
        ],
-       "paper_answer": "85, 90",
-       "answer_full": "85, 90",
+       "paper_answer": "65, 70",
+       "answer_full": "65, 70",
        "points": 1,
-       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"50, 55, 60, blank , blank , 75\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"50, 55, 60, blank , blank , 75\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -872,12 +872,12 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "60": "70",
-        "85": "95",
-        "65": "75",
-        "70": "80",
-        "75": "85",
-        "80": "90"
+        "60": "50",
+        "85": "75",
+        "65": "55",
+        "70": "60",
+        "75": "65",
+        "80": "70"
        }
       }
      ]
@@ -1220,8 +1220,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Is 9 + 40 = 76? Circle True or False.",
-       "form_prompt": "Is 9 + 40 = 76? Circle True or False.",
+       "prompt": "Is 9 + 50 = 76? Circle True or False.",
+       "form_prompt": "Is 9 + 50 = 76? Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -1231,10 +1231,10 @@
         "false"
        ],
        "paper_answer": "False",
-       "answer_full": "False. 9 + 40 = 49.",
+       "answer_full": "False. 9 + 50 = 59.",
        "points": 1,
-       "help": "Say: \"Is 9 + 40 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is 9 + 40 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Is 9 + 50 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 9 + 50 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -1249,8 +1249,8 @@
        "how": "numbers changed",
        "numbers_changed": {
         "7": "9",
-        "60": "40",
-        "67": "49"
+        "60": "50",
+        "67": "59"
        }
       },
       {
@@ -1298,20 +1298,20 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 63 (a) ___ 29 32 (b) ___ 59 Type the answers in order, with a ; between them.",
+       "form_prompt": "Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "32; 59",
+       "answer": "72; 79",
        "accept": [
-        "32; 59",
-        "32, 59"
+        "72; 79",
+        "72, 79"
        ],
-       "paper_answer": "63 > 29",
-       "answer_full": "63 > 29 · 32 < 59",
+       "paper_answer": "83 > 29",
+       "answer_full": "83 > 29 · 72 < 79",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"63 blank 29 32 blank 59\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"63 blank 29 32 blank 59\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 29 72 blank 79\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 29 72 blank 79\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -1326,9 +1326,9 @@
        "how": "numbers changed",
        "numbers_changed": {
         "39": "29",
-        "62": "32",
-        "69": "59",
-        "93": "63"
+        "62": "72",
+        "69": "79",
+        "93": "83"
        }
       },
       {
@@ -1377,20 +1377,20 @@
         "1.NBT.A.1"
        ],
        "prompt": "Count in 3s. Fill in the missing numbers.",
-       "form_prompt": "Count in 3s. Fill in the missing numbers. 43, 46, 49, (a) ___ , (b) ___ , 58 Type the answers in order, with a ; between them.",
+       "form_prompt": "Count in 3s. Fill in the missing numbers. 73, 76, 79, (a) ___ , (b) ___ , 88 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "52; 55",
+       "answer": "82; 85",
        "accept": [
-        "52; 55",
-        "52, 55"
+        "82; 85",
+        "82, 85"
        ],
-       "paper_answer": "52, 55",
-       "answer_full": "52, 55",
+       "paper_answer": "82, 85",
+       "answer_full": "82, 85",
        "points": 1,
-       "help": "Say: \"Count in 3s. Fill in the missing numbers.\" Read the answer line: \"43, 46, 49, blank , blank , 58\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 3s. Fill in the missing numbers.\" Read the answer line: \"43, 46, 49, blank , blank , 58\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count in 3s. Fill in the missing numbers.\" Read the answer line: \"73, 76, 79, blank , blank , 88\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 3s. Fill in the missing numbers.\" Read the answer line: \"73, 76, 79, blank , blank , 88\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -1404,12 +1404,12 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "63": "43",
-        "78": "58",
-        "66": "46",
-        "69": "49",
-        "72": "52",
-        "75": "55"
+        "63": "73",
+        "78": "88",
+        "66": "76",
+        "69": "79",
+        "72": "82",
+        "75": "85"
        }
       }
      ]
@@ -1537,8 +1537,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Is 8 + 30 = 76? Circle True or False.",
-       "form_prompt": "Is 8 + 30 = 76? Circle True or False.",
+       "prompt": "Is 8 + 50 = 76? Circle True or False.",
+       "form_prompt": "Is 8 + 50 = 76? Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -1548,10 +1548,10 @@
         "false"
        ],
        "paper_answer": "False",
-       "answer_full": "False. 8 + 30 = 38.",
+       "answer_full": "False. 8 + 50 = 58.",
        "points": 1,
-       "help": "Say: \"Is 8 + 30 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is 8 + 30 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Is 8 + 50 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 8 + 50 = 76? Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -1566,8 +1566,8 @@
        "how": "numbers changed",
        "numbers_changed": {
         "7": "8",
-        "60": "30",
-        "67": "38"
+        "60": "50",
+        "67": "58"
        }
       },
       {
@@ -1581,12 +1581,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "23",
+       "answer": "73",
        "accept": [
-        "23"
+        "73"
        ],
-       "paper_answer": "23",
-       "answer_full": "23",
+       "paper_answer": "73",
+       "answer_full": "73",
        "points": 1,
        "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
@@ -1603,9 +1603,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "50": "20",
-        "53": "23",
-        "60": "30"
+        "50": "70",
+        "53": "73",
+        "60": "80"
        }
       },
       {
@@ -1615,20 +1615,20 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 73 (a) ___ 19 32 (b) ___ 59 Type the answers in order, with a ; between them.",
+       "form_prompt": "Write <, > or =. 73 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "32; 59",
+       "answer": "52; 59",
        "accept": [
-        "32; 59",
-        "32, 59"
+        "52; 59",
+        "52, 59"
        ],
-       "paper_answer": "73 > 19",
-       "answer_full": "73 > 19 · 32 < 59",
+       "paper_answer": "73 > 49",
+       "answer_full": "73 > 49 · 52 < 59",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"73 blank 19 32 blank 59\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"73 blank 19 32 blank 59\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"73 blank 49 52 blank 59\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"73 blank 49 52 blank 59\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -1642,8 +1642,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "39": "19",
-        "62": "32",
+        "39": "49",
+        "62": "52",
         "69": "59",
         "93": "73"
        }
@@ -1694,20 +1694,20 @@
         "1.NBT.A.1"
        ],
        "prompt": "Count in 3s. Fill in the missing numbers.",
-       "form_prompt": "Count in 3s. Fill in the missing numbers. 73, 76, 79, (a) ___ , (b) ___ , 88 Type the answers in order, with a ; between them.",
+       "form_prompt": "Count in 3s. Fill in the missing numbers. 83, 86, 89, (a) ___ , (b) ___ , 98 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "82; 85",
+       "answer": "92; 95",
        "accept": [
-        "82; 85",
-        "82, 85"
+        "92; 95",
+        "92, 95"
        ],
-       "paper_answer": "82, 85",
-       "answer_full": "82, 85",
+       "paper_answer": "92, 95",
+       "answer_full": "92, 95",
        "points": 1,
-       "help": "Say: \"Count in 3s. Fill in the missing numbers.\" Read the answer line: \"73, 76, 79, blank , blank , 88\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 3s. Fill in the missing numbers.\" Read the answer line: \"73, 76, 79, blank , blank , 88\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count in 3s. Fill in the missing numbers.\" Read the answer line: \"83, 86, 89, blank , blank , 98\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 3s. Fill in the missing numbers.\" Read the answer line: \"83, 86, 89, blank , blank , 98\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -1721,12 +1721,12 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "63": "73",
-        "78": "88",
-        "66": "76",
-        "69": "79",
-        "72": "82",
-        "75": "85"
+        "63": "83",
+        "78": "98",
+        "66": "86",
+        "69": "89",
+        "72": "92",
+        "75": "95"
        }
       }
      ]
@@ -1971,19 +1971,19 @@
         "1.NBT.B.2"
        ],
        "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 40 + 7 = ___",
+       "form_prompt": "Find the whole. 70 + 8 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "47",
+       "answer": "78",
        "accept": [
-        "47"
+        "78"
        ],
-       "paper_answer": "47",
-       "answer_full": "47",
+       "paper_answer": "78",
+       "answer_full": "78",
        "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"40 + 7 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"40 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"70 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"70 + 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-3.png",
@@ -1997,9 +1997,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "9": "7",
-        "50": "40",
-        "59": "47"
+        "9": "8",
+        "50": "70",
+        "59": "78"
        }
       },
       {
@@ -2008,8 +2008,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Tiny says: “44 = 10 + 30.” Circle True or False.",
-       "form_prompt": "Tiny says: “44 = 10 + 30.” Circle True or False.",
+       "prompt": "Tiny says: “94 = 20 + 70.” Circle True or False.",
+       "form_prompt": "Tiny says: “94 = 20 + 70.” Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -2019,10 +2019,10 @@
         "false"
        ],
        "paper_answer": "False",
-       "answer_full": "False. 10 + 30 = 40, not 44.",
+       "answer_full": "False. 20 + 70 = 90, not 94.",
        "points": 1,
-       "help": "Say: \"Tiny says: “44 = 10 + 30.” Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “44 = 10 + 30.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Tiny says: “94 = 20 + 70.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “94 = 20 + 70.” Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -2036,10 +2036,10 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "30": "10",
-        "40": "30",
-        "74": "44",
-        "70": "40"
+        "30": "20",
+        "40": "70",
+        "74": "94",
+        "70": "90"
        }
       },
       {
@@ -2085,20 +2085,20 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 63 (a) ___ 29 32 (b) ___ 59 Type the answers in order, with a ; between them.",
+       "form_prompt": "Write <, > or =. 83 (a) ___ 29 72 (b) ___ 79 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "32; 59",
+       "answer": "72; 79",
        "accept": [
-        "32; 59",
-        "32, 59"
+        "72; 79",
+        "72, 79"
        ],
-       "paper_answer": "63 > 29",
-       "answer_full": "63 > 29 · 32 < 59",
+       "paper_answer": "83 > 29",
+       "answer_full": "83 > 29 · 72 < 79",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"63 blank 29 32 blank 59\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"63 blank 29 32 blank 59\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 29 72 blank 79\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 29 72 blank 79\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -2113,9 +2113,9 @@
        "how": "numbers changed",
        "numbers_changed": {
         "39": "29",
-        "62": "32",
-        "69": "59",
-        "93": "63"
+        "62": "72",
+        "69": "79",
+        "93": "83"
        }
       },
       {
@@ -2164,20 +2164,20 @@
         "1.NBT.A.1"
        ],
        "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. 40, 45, 50, (a) ___ , (b) ___ , 65 Type the answers in order, with a ; between them.",
+       "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "55; 60",
+       "answer": "85; 90",
        "accept": [
-        "55; 60",
-        "55, 60"
+        "85; 90",
+        "85, 90"
        ],
-       "paper_answer": "55, 60",
-       "answer_full": "55, 60",
+       "paper_answer": "85, 90",
+       "answer_full": "85, 90",
        "points": 1,
-       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"40, 45, 50, blank , blank , 65\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"40, 45, 50, blank , blank , 65\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -2191,12 +2191,12 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "60": "40",
-        "85": "65",
-        "65": "45",
-        "70": "50",
-        "75": "55",
-        "80": "60"
+        "60": "70",
+        "85": "95",
+        "65": "75",
+        "70": "80",
+        "75": "85",
+        "80": "90"
        }
       }
      ]
@@ -2326,8 +2326,8 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Tiny says: “64 = 10 + 50.” Circle True or False.",
-       "form_prompt": "Tiny says: “64 = 10 + 50.” Circle True or False.",
+       "prompt": "Tiny says: “94 = 40 + 50.” Circle True or False.",
+       "form_prompt": "Tiny says: “94 = 40 + 50.” Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -2337,10 +2337,10 @@
         "false"
        ],
        "paper_answer": "False",
-       "answer_full": "False. 10 + 50 = 60, not 64.",
+       "answer_full": "False. 40 + 50 = 90, not 94.",
        "points": 1,
-       "help": "Say: \"Tiny says: “64 = 10 + 50.” Circle True or False.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “64 = 10 + 50.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Tiny says: “94 = 40 + 50.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “94 = 40 + 50.” Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -2354,10 +2354,10 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "30": "10",
+        "30": "40",
         "40": "50",
-        "74": "64",
-        "70": "60"
+        "74": "94",
+        "70": "90"
        }
       },
       {
@@ -2403,20 +2403,20 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 73 (a) ___ 19 32 (b) ___ 59 Type the answers in order, with a ; between them.",
+       "form_prompt": "Write <, > or =. 73 (a) ___ 49 52 (b) ___ 59 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "32; 59",
+       "answer": "52; 59",
        "accept": [
-        "32; 59",
-        "32, 59"
+        "52; 59",
+        "52, 59"
        ],
-       "paper_answer": "73 > 19",
-       "answer_full": "73 > 19 · 32 < 59",
+       "paper_answer": "73 > 49",
+       "answer_full": "73 > 49 · 52 < 59",
        "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"73 blank 19 32 blank 59\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"73 blank 19 32 blank 59\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"73 blank 49 52 blank 59\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"73 blank 49 52 blank 59\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -2430,8 +2430,8 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "39": "19",
-        "62": "32",
+        "39": "49",
+        "62": "52",
         "69": "59",
         "93": "73"
        }
@@ -2482,20 +2482,20 @@
         "1.NBT.A.1"
        ],
        "prompt": "Count in 5s. Fill in the missing numbers.",
-       "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
+       "form_prompt": "Count in 5s. Fill in the missing numbers. 50, 55, 60, (a) ___ , (b) ___ , 75 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "85; 90",
+       "answer": "65; 70",
        "accept": [
-        "85; 90",
-        "85, 90"
+        "65; 70",
+        "65, 70"
        ],
-       "paper_answer": "85, 90",
-       "answer_full": "85, 90",
+       "paper_answer": "65, 70",
+       "answer_full": "65, 70",
        "points": 1,
-       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"50, 55, 60, blank , blank , 75\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"50, 55, 60, blank , blank , 75\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
@@ -2509,12 +2509,12 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "60": "70",
-        "85": "95",
-        "65": "75",
-        "70": "80",
-        "75": "85",
-        "80": "90"
+        "60": "50",
+        "85": "75",
+        "65": "55",
+        "70": "60",
+        "75": "65",
+        "80": "70"
        }
       }
      ]
