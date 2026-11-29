@@ -109,50 +109,56 @@
       return s.line == null ? 'Drag the red handle across the wall to find equal fractions.' : '';
     },
     summary: ctx => { const s = ctx.s; return { W: s.W, rows: s.rows.map(r => [r.d, shN(r)]), line: s.line, aligned: s.line != null ? aligned(s, s.line).map(r => r.d) : [], tray: s.tray.map(p => p.d), lab: s.lab, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
+    fluid: true,                   // drawn again when its room's width changes (the label size follows the room)
     draw(ctx) {
       const { s, v } = ctx, G = geo(s), sel = ctx.sel || {}, al = s.line != null ? aligned(s, s.line) : [];
+      // readable in a narrow panel (tool audit D15): the labels grow (up to 3x) so they show at the readable size; each still fits its part
+      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, kx = rm.w > 0 ? Math.min(rm.w / G.W, rm.h > 0 ? rm.h / G.H : 9) : 0;
+      const F = kx > 0 ? Math.max(1, Math.min(3, (ctx.txtPx ? ctx.txtPx() : 16) / (20 * kx))) : 1;
       let g = '';
       // equal shading without a line: rows shaded from the left to the same amount
       const eqSh = {}; s.rows.filter(r => contig(r)).forEach(r => { const k = (shN(r) / r.d).toFixed(6); (eqSh[k] = eqSh[k] || []).push(r.id); });
       s.rows.forEach((r, ri) => {
         const y = G.ry[ri], pw = G.Lw / r.d, n = r.d * s.W, on = new Set(r.sh), c = colOf(r.d);
         g += `<g class="fs-row" data-row="${r.id}"><rect class="fs-grip${sel.row === r.id ? ' sel' : ''}" data-rowg="${r.id}" x="8" y="${y}" width="${X0 - 24}" height="${RH}" rx="14"/>`;
-        g += r.d === 1 ? T((X0 - 16) / 2 + 4, y + RH / 2, '1 whole', 24, 't-ink') : W1.fracSVG(46, y + RH / 2, 1, r.d, 24) + T(118, y + RH / 2, P1.partWord(r.d, 2), W1.fitSize(P1.partWord(r.d, 2), 96, 18), 't-muted');
+        g += r.d === 1 ? T((X0 - 16) / 2 + 4, y + RH / 2, '1 whole', W1.fitSize('1 whole', X0 - 24, Math.min(24 * F, RH * 0.6)), 't-ink')
+          : F > 1.4 ? W1.fracSVG((X0 - 16) / 2, y + RH / 2, 1, r.d, Math.min(24 * F, RH * 0.42)) : W1.fracSVG(46, y + RH / 2, 1, r.d, 24) + T(118, y + RH / 2, P1.partWord(r.d, 2), W1.fitSize(P1.partWord(r.d, 2), 96, 18), 't-muted');
         for (let i = 0; i < n; i++) {
           const x = X0 + i * pw, cc = s.col['p' + r.id + '_' + i], sl = sel.parts && sel.parts.includes(r.id + ':' + i);
           g += `<rect class="fs-p${on.has(i) ? ' on' : ''}${sl ? ' sel' : ''}" data-part="${r.id}:${i}" x="${x}" y="${y}" width="${pw}" height="${RH}" style="--fs:${cc || c}"/>`;
           if (s.lab !== 'none' && pw >= 54) {
             const tc = on.has(i) ? 'fs-t on' : 'fs-t';
-            if (r.d === 1) g += T(x + pw / 2, y + RH / 2, s.W > 1 ? '1 whole' : '1 whole', 26, tc);
-            else if (s.lab === 'word' && pw >= P1.ordinal(r.d).length * 12) g += T(x + pw / 2, y + RH / 2, P1.ordinal(r.d), W1.fitSize(P1.ordinal(r.d), pw, 22), tc);
-            else if (s.lab !== 'word') g += `<g class="${on.has(i) ? 'fs-on' : ''}">` + W1.fracSVG(x + pw / 2, y + RH / 2, 1, r.d, Math.min(26, pw / 2.6), tc) + '</g>';
+            if (r.d === 1) g += T(x + pw / 2, y + RH / 2, '1 whole', W1.fitSize('1 whole', pw, Math.min(26 * F, RH * 0.6)), tc);
+            else if (s.lab === 'word' && pw >= P1.ordinal(r.d).length * 12) g += T(x + pw / 2, y + RH / 2, P1.ordinal(r.d), W1.fitSize(P1.ordinal(r.d), pw, 22 * F), tc);
+            else if (s.lab !== 'word') g += `<g class="${on.has(i) ? 'fs-on' : ''}">` + W1.fracSVG(x + pw / 2, y + RH / 2, 1, r.d, Math.min(26 * F, RH * 0.42, F > 1 ? pw / 1.5 : pw / 2.6), tc) + '</g>';
           }
         }
         if (r.d === 1) for (let w = 0; w < s.W; w++) g += `<rect class="fs-whole" x="${X0 + w * G.Lw + 3}" y="${y - 5}" width="${G.Lw - 6}" height="${RH + 10}" rx="18"/>`;
         if (al.includes(r) && s.line > EPS) g += `<rect class="fs-eq" x="${X0 - 4}" y="${y - 4}" width="${s.line * G.Lw + 8}" height="${RH + 8}" rx="10"/>`;
         const ek = contig(r) && r.d > 1 ? (shN(r) / r.d).toFixed(6) : null;
-        if (ek && eqSh[ek] && eqSh[ek].length >= 2 && s.line == null) g += `<rect class="fs-eq" x="${X0 - 4}" y="${y - 4}" width="${shN(r) * pw + 8}" height="${RH + 8}" rx="10"/>` + T(X0 + shN(r) * pw + 40, y + 16, 'equal', 18, 'fs-eqt');
+        if (ek && eqSh[ek] && eqSh[ek].length >= 2 && s.line == null) g += `<rect class="fs-eq" x="${X0 - 4}" y="${y - 4}" width="${shN(r) * pw + 8}" height="${RH + 8}" rx="10"/>` + T(X0 + shN(r) * pw + 40, y + 16, 'equal', Math.min(18 * F, 30), 'fs-eqt');
         // the shaded amount beside the row (? until tapped)
         const rx = X0 + SL + 16, q = 'r' + r.id, shw = ctx.shown(q);
         if (r.d > 1 && shN(r)) {
-          g += `<g class="w2-q${shw ? ' on' : ''}" data-q="${q}"><rect x="${rx}" y="${y + 4}" width="${RO - 22}" height="${RH - 8}" rx="12"/>` + (shw ? W1.fracSVG(rx + (RO - 22) / 2, y + RH / 2, shN(r), r.d, 26) : T(rx + (RO - 22) / 2, y + RH / 2, '?', 30, '')) + '</g>';
+          g += `<g class="w2-q${shw ? ' on' : ''}" data-q="${q}"><rect x="${rx}" y="${y + 4}" width="${RO - 22}" height="${RH - 8}" rx="12"/>` + (shw ? W1.fracSVG(rx + (RO - 22) / 2, y + RH / 2, shN(r), r.d, Math.min(26 * F, RH * 0.42)) : T(rx + (RO - 22) / 2, y + RH / 2, '?', Math.min(30 * F, RH * 0.7), '')) + '</g>';
           const other = s.rows.filter(o => o !== r && o.d > 1 && shN(o));
-          if (other.length === 1 && shw && ctx.shown('r' + other[0].id) && shN(r) / r.d > shN(other[0]) / other[0].d + EPS) g += T(rx + (RO - 22) / 2, y - 2, 'more', 18, 'fs-more');
+          if (other.length === 1 && shw && ctx.shown('r' + other[0].id) && shN(r) / r.d > shN(other[0]) / other[0].d + EPS) g += T(rx + (RO - 22) / 2, y - 2, 'more', Math.min(18 * F, 30), 'fs-more');
         }
         g += '</g>';
       });
       // the tray
       const ty = G.trayY, sm = sumOf(s);
-      g += `<rect class="fs-tray${sel.tray ? ' hi' : ''}" data-tray="1" x="${X0}" y="${ty}" width="${G.TW * G.Lw}" height="${RH}" rx="10"/>` + T(X0 / 2, ty + RH / 2 - 12, 'Tray', 22, 't-ink') + T(X0 / 2, ty + RH / 2 + 16, 'drag parts here', 15, 't-muted');
+      g += `<rect class="fs-tray${sel.tray ? ' hi' : ''}" data-tray="1" x="${X0}" y="${ty}" width="${G.TW * G.Lw}" height="${RH}" rx="10"/>` + (F > 1.4 ? T(X0 / 2, ty + RH / 2, 'Tray', W1.fitSize('Tray', X0 - 24, Math.min(22 * F, RH * 0.5)), 't-ink') : T(X0 / 2, ty + RH / 2 - 12, 'Tray', 22, 't-ink') + T(X0 / 2, ty + RH / 2 + 16, 'drag parts here', W1.fitSize('drag parts here', X0 - 20, 18), 't-muted'));
       let tx = X0; s.tray.forEach(p => { const w = G.Lw / p.d, cc = s.col['t' + p.id];
-        g += `<g class="fs-tpg" data-tp="${p.id}"><rect class="fs-tp${sel.tp === p.id ? ' sel' : ''}" x="${tx}" y="${ty + 6}" width="${w}" height="${RH - 12}" style="--fs:${cc || colOf(p.d)}"/>` + (w >= 54 && s.lab !== 'none' ? W1.fracSVG(tx + w / 2, ty + RH / 2, 1, p.d, Math.min(24, w / 2.6), 'fs-t on') : '') + '</g>'; tx += w; });
+        g += `<g class="fs-tpg" data-tp="${p.id}"><rect class="fs-tp${sel.tp === p.id ? ' sel' : ''}" x="${tx}" y="${ty + 6}" width="${w}" height="${RH - 12}" style="--fs:${cc || colOf(p.d)}"/>` + (w >= 54 && s.lab !== 'none' ? W1.fracSVG(tx + w / 2, ty + RH / 2, 1, p.d, Math.min(24 * F, RH * 0.42, F > 1 ? w / 1.5 : w / 2.6), 'fs-t on') : '') + '</g>'; tx += w; });
       for (let w = 0; w < G.TW; w++) if (trayLen(s) >= w + 1 - EPS) g += `<rect class="fs-whole" x="${X0 + w * G.Lw + 3}" y="${ty - 2}" width="${G.Lw - 6}" height="${RH + 4}" rx="16"/>`;
-      if (sm) { const shw = ctx.shown('sum'), rx = X0 + SL + 16; g += `<g class="w2-q${shw ? ' on' : ''}" data-q="sum"><rect x="${rx}" y="${ty + 4}" width="${RO - 22}" height="${RH - 8}" rx="12"/>` + (shw ? W1.fracSVG(rx + (RO - 22) / 2, ty + RH / 2, sm.n, sm.d, 26) : T(rx + (RO - 22) / 2, ty + RH / 2, '?', 30, '')) + '</g>'; }
+      if (sm) { const shw = ctx.shown('sum'), rx = X0 + SL + 16; g += `<g class="w2-q${shw ? ' on' : ''}" data-q="sum"><rect x="${rx}" y="${ty + 4}" width="${RO - 22}" height="${RH - 8}" rx="12"/>` + (shw ? W1.fracSVG(rx + (RO - 22) / 2, ty + RH / 2, sm.n, sm.d, Math.min(26 * F, RH * 0.42)) : T(rx + (RO - 22) / 2, ty + RH / 2, '?', Math.min(30 * F, RH * 0.7), '')) + '</g>'; }
       // the ruler line and its handle (parked at 0 until dragged)
       const lv = s.line == null ? 0 : s.line, lx = X0 + lv * G.Lw;
       g += `<g class="fs-ruler" data-ruler="1"><path class="fs-rl${s.line == null ? ' park' : ''}" d="M${lx} ${TOP - 22}V${G.ry[G.ry.length - 1] + RH + 8}"/>` +
         `<g class="fs-h" data-rh="1"><circle cx="${lx}" cy="${TOP - 46}" r="34"/>${T(lx, TOP - 46, '⇔', 30, '')}</g></g>`;
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Fraction wall with ${s.rows.length} strips">${g}</svg>`;
+      ctx.minFs = 30;                // the kit keeps the labels readable: a band asks for the height they need (tool audit D15)
       size(ctx, G.W, G.H);
     },
     parts: '[data-part], [data-rowg], [data-tp], [data-rh]',

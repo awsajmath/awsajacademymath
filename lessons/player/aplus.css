@@ -120,7 +120,7 @@ html.aplus .ap-tab.on{background:var(--c-panel);color:var(--c-ink);border-color:
 html.aplus .ap-tab.on::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:4px;background:var(--c-panel)}
 html.aplus .ap-tab.on.pinned{padding-right:12px}
 html.aplus .ap-tab .ti{font-size:22px;line-height:1}
-html.aplus .ap-tab .tn{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;min-width:0;white-space:normal;overflow:hidden;overflow-wrap:anywhere;line-height:1.1;max-width:min(96px,100%);font-size:14px}  /* 14 px, two lines (tool audit A6) */
+html.aplus .ap-tab .tn{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;min-width:0;white-space:normal;overflow:hidden;overflow-wrap:normal;word-break:normal;line-height:1.1;max-width:96px;font-size:14px}  /* 14 px, two lines (tool audit A6) */
 html.aplus .ap-tab.on .tn{font-size:15px;max-width:140px}
 html.aplus #apPins .ap-tab:not(.on){min-width:58px;padding:0 3px}
 html.aplus #apTabbar [data-tidy][disabled]{display:none}
