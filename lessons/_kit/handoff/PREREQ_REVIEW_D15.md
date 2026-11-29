@@ -6,34 +6,38 @@ Files changed: `lessons/_kit/strands/prereq.json` (only `requires` and `requires
 
 ## Summary
 
-- 103 links dropped, 90 links added (MISSING), on 105 steps. No cycles.
-- Connections: 106 before, 78 after.
+- 116 links dropped, 104 links added (MISSING), on 118 steps, in two rounds: round 1 (28 Nov, 105 steps) and round 2 (29 Nov, 14 steps, after the lead answered: weak keeps rechecked against the lessons, misfiled steps moved). No cycles.
+- 5 steps moved to their content strand (round 2): G4 Angles are additive: find an unknown angle in a decomposed angle to Geometry; PK My day and night to Measurement; PK Explore simple patterns to Geometry; PK Copy and continue simple patterns to Geometry; PK Create simple patterns to Geometry.
+- Made permanent in `build_prereq.py` (round 2): the links in `REVIEW_D15`, the strand moves in `STRAND_D15`, and a G4 Position and direction step in `EXTRA_TO_BUILD`. A rerun now reproduces every reviewed link.
+- Connections: 106 before, 77 after.
 - The pattern behind most drops: the Phase 2 script linked each step to the step before it in the same pacing unit (`wrm-order`) and to the best title or code match in the grade below (`cross-grade`). Where a unit mixes topics (money then measurement, data then length, capacity then mass) or the grade below has no lesson of that kind, the link was to an unrelated step. The flagged ones are all dropped: Even and odd sharing is kept only for Find a half (that lesson halves an amount by sharing into 2 groups); money conversion no longer feeds any measurement conversion; cross-strand links are kept only where the progression supports them, and several real cross-strand prerequisites were added.
 
 ## Counts per strand
 
-| Strand | Critical (power standard) steps | Connections before | Connections after | Links feeding critical steps before | after | Dropped | Added |
-|---|---|---|---|---|---|---|---|
-| Counting and Place Value | 102 | 18 | 15 | 151 | 150 | 22 | 21 |
-| Addition and Subtraction | 54 | 12 | 10 | 99 | 99 | 14 | 14 |
-| Multiplication, Division, Operations | 52 | 25 | 17 | 92 | 87 | 8 | 3 |
-| Fractions, Decimals and Percentages | 45 | 8 | 6 | 84 | 81 | 12 | 9 |
-| Measurement | 59 | 23 | 16 | 99 | 96 | 29 | 26 |
-| Geometry | 42 | 15 | 13 | 63 | 61 | 13 | 11 |
-| Statistics and Data | 12 | 5 | 1 | 20 | 21 | 5 | 6 |
-| Total | 366 | 106 | 78 | 608 | 595 | 103 | 90 |
+| Strand | Critical steps before | Critical steps after | Connections before | Connections after | Links feeding critical steps before | after | Dropped | Added |
+|---|---|---|---|---|---|---|---|---|
+| Counting and Place Value | 102 | 102 | 18 | 15 | 151 | 150 | 22 | 21 |
+| Addition and Subtraction | 54 | 54 | 12 | 9 | 99 | 99 | 15 | 15 |
+| Multiplication, Division, Operations | 52 | 52 | 25 | 16 | 92 | 88 | 9 | 5 |
+| Fractions, Decimals and Percentages | 45 | 45 | 8 | 6 | 84 | 81 | 19 | 16 |
+| Measurement | 59 | 58 | 23 | 16 | 99 | 94 | 29 | 27 |
+| Geometry | 42 | 43 | 15 | 14 | 63 | 63 | 17 | 14 |
+| Statistics and Data | 12 | 12 | 5 | 1 | 20 | 21 | 5 | 6 |
+| Total | 366 | 366 | 106 | 77 | 608 | 596 | 116 | 104 |
 
-Critical steps do not change (they come from the pacing guide). "Links feeding critical steps" counts every `requires` link of a critical step, within the strand or not.
+Critical steps come from the pacing guide; the only change is the 5 steps moved to another strand (round 2): Angles are additive (G4) from Statistics to Geometry, PK Explore simple patterns and Copy and continue simple patterns from Measurement to Geometry, PK My day and night from Geometry to Measurement.
+
+"Links feeding critical steps" counts every `requires` link of a critical step, within the strand or not.
 
 Connections that left the critical path, and steps that joined it as new connections:
 
 - **Counting and Place Value**. Left: G2 Count in 50s; K Estimate on a number line to 20; K Estimate on a number line to 50; PK Bonds to 10 (3 parts); PK Create sorting rules; PK Double to 8 (make a double). Joined: G1 10s and 1s on the number line to 100; G1 Recognize tens and ones; G3 Represent numbers to 1,000.
-- **Addition and Subtraction**. Left: G1 Add three 1-digit numbers; G2 Add up to four two-digit numbers; K Doubles. Joined: K Subtraction - counting back.
-- **Multiplication, Division, Operations**. Left: G2 Multiply by 4; G2 Use arrays; G3 Use factor pairs; G4 Efficient division; G4 Multiples of 10, 100 and 1,000; G4 Multiplicative comparison word problems: how many times as many? (unknown multiplier); G5 Add and subtract integers; G5 Common multiples. Joined: none.
+- **Addition and Subtraction**. Left: G1 Add three 1-digit numbers; G1 Missing number problems; G2 Add up to four two-digit numbers; K Doubles. Joined: K Subtraction - counting back.
+- **Multiplication, Division, Operations**. Left: G2 Multiply by 4; G2 The 4 times-table; G2 Use arrays; G3 Use factor pairs; G4 Efficient division; G4 Multiples of 10, 100 and 1,000; G4 Multiplicative comparison word problems: how many times as many? (unknown multiplier); G5 Add and subtract integers; G5 Common multiples. Joined: none.
 - **Fractions, Decimals and Percentages**. Left: G4 Round to 1 decimal place; G5 Round decimals. Joined: none.
 - **Measurement**. Left: G2 Measure lengths of a set of objects to the nearest whole unit; G3 Calculate with money (US: dollars & cents); G3 Convert between pounds and pence; G3 Perimeter of polygons; G4 Estimate capacity; G4 Line plots with fractions; K Compare mass; K Months of the year; K Sort into categories, count each group and find the total; PK Find a balance. Joined: G3 Measure and estimate mass and liquid volume (g, kg, ml, l); G4 Area of compound shapes; G4 Area of rectangles.
 - **Geometry**. Left: G5 Draw shapes accurately; K Patterns with 2D and 3D shapes; PK Combine shapes with 4 sides; PK Replicate and build scenes and constructions; PK Shapes in the environment; PK Use 3-D shapes for tasks. Joined: K Compose shapes from smaller shapes; K Recognize and name 2D shapes; K Recognize and name 3D shapes; K Sort 3-D shapes.
-- **Statistics and Data**. Left: G2 Draw pictograms; G2 Two-way tables; G4 Angles are additive: find an unknown angle in a decomposed angle; G5 The mean. Joined: none.
+- **Statistics and Data**. Left: G2 Draw pictograms; G2 Two-way tables; G5 The mean. Joined: none.
 
 ## Every change, with its reason
 
@@ -84,6 +88,7 @@ Grade and title of the step, then what was dropped and what was added. Slugs are
 | G2 Apply number bonds within 10 | G2 Add up to four two-digit numbers | - | Adding four 2-digit numbers is harder than and not needed for applying bonds within 10 (2.OA.B.2); Bonds to 10 (kept) is the prerequisite. |
 | G3 Add two 4-digit numbers - more than one exchange | G2 Inverse operations | G2 Add two numbers (across a 100) | More than one exchange builds on adding with exchanges across 10 and 100 in G2. |
 | G3 Subtract two 3-digit numbers - more than one exchange | G2 Inverse operations | G2 Subtract two numbers (across a 100) | As above, for subtraction. |
+| G1 Bonds to 100 (tens) | G1 Missing number problems | K Tens to 100 (Counting and Place Value) | The lesson turns bonds to 10 into bonds to 100 in tens ("Same digits. Now they are tens"): bonds to 10 (kept) and counting in tens are the prerequisites, not missing number problems. Cross-strand. |
 
 ### Multiplication, Division, Operations
 
@@ -97,6 +102,7 @@ Grade and title of the step, then what was dropped and what was added. Slugs are
 | G4 Multi-step word problems: divide and interpret the remainder | G4 Multiplicative comparison word problems: how many times as many? (unknown multiplier) | G4 Divide with remainders | Interpreting the remainder (4.OA.A.3) needs division with remainders; the comparison lesson is not the prerequisite. |
 | G5 Multiply up to a 4-digit number by a 2-digit number | G5 Add and subtract integers | - | The previous lesson on the pacing, not a prerequisite. 2-digit by 2-digit multiplication (kept) is. |
 | G5 Mental calculations and estimation | G5 Common multiples | - | Common multiples are not needed for mental calculation and estimation; Round to check answers (kept) is. |
+| G3 12 times-table and division facts | G2 The 4 times-table | G2 Multiples of 10; G2 Multiples of 2 | The lesson partitions 12 into 10 and 2 ("Each 12 is 1 ten and 2 ones"): the 10 and 2 times tables are the prerequisites, not the 4 times-table. |
 
 ### Fractions, Decimals and Percentages
 
@@ -113,6 +119,13 @@ Grade and title of the step, then what was dropped and what was added. Slugs are
 | G2 Partition a rectangle into rows and columns of squares | G1 Recognize three quarters | G1 Compose and recompose shapes (Geometry); G1 Equal and unequal parts | 2.G.A.2 builds on composing shapes (1.G.A.2) and equal parts (1.G.A.3) (Geometry progression), not on three quarters. Cross-strand. |
 | G5 Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern | G5 Round decimals; G4 Round to 1 decimal place | G4 Thousandths on a place value chart; G5 Powers of 10 (Counting and Place Value); G5 Divide by 10, 100 and 1,000 (Multiplication, Division, Operations) | 5.NBT.A.2 needs decimal place value, powers of 10 with exponents and multiplying/dividing by 10, 100 and 1,000. Rounding is not needed. Two of the adds are cross-strand. |
 | G5 Fractions as division | G4 Subtract fractions | G4 Convert improper fractions to mixed numbers | Fractions as division (5.NF.B.3) builds on improper fractions to mixed numbers (a division with remainder), not on subtracting fractions. |
+| G4 Add fractions within 1 | G3 Fractions on a number line | G3 Equivalent fraction families | The lesson makes the denominators the same before adding: equivalent fractions are the prerequisite, not the number line. |
+| G4 Subtract fractions | G3 Fractions on a number line | G3 Equivalent fraction families | As above, for subtraction. |
+| G4 Add fractions with total greater than 1 | G3 Fractions on a number line | G3 Understand improper fractions | A total greater than 1 is written as a mixed number: improper fractions are the prerequisite. |
+| G4 Add to a mixed number | G3 Fractions on a number line | G3 Understand improper fractions | Mixed numbers build on improper fractions (3.NF.A.3.C). |
+| G4 Add two mixed numbers | G3 Fractions on a number line | G3 Understand improper fractions | As above. |
+| G4 Subtract from a mixed number | G3 Fractions on a number line | G3 Understand improper fractions | As above. |
+| G4 Subtract two mixed numbers | G3 Fractions on a number line | G3 Understand improper fractions | As above. |
 
 ### Measurement
 
@@ -148,6 +161,7 @@ Grade and title of the step, then what was dropped and what was added. Slugs are
 | G5 Volume of composite solids | G4 Estimate capacity | G4 Area of compound shapes | Composite solids (5.MD.C.5.C, add the parts) parallel compound-shape area (4.MD.A.3); capacity is not needed. |
 | G5 Convert customary units of length (inches, feet, yards, miles) | - | G4 Customary length and weight - inches, feet, yards, ounces and pounds | Missing: customary length in G5 builds directly on G4 inches, feet and yards. |
 | G5 Imperial measures | - | G4 Customary length and weight - inches, feet, yards, ounces and pounds | Missing: as above. |
+| PK Talk about time | - | PK My day and night (Geometry) | My day and night (moved to Measurement) is the first time lesson: day and night, morning. Talk about time builds on it. |
 
 ### Geometry
 
@@ -167,6 +181,10 @@ Grade and title of the step, then what was dropped and what was added. Slugs are
 | G4 Classify angles | G3 Quadrilaterals | G2 Right angles | Acute and obtuse are defined against the right angle; quadrilaterals are not needed. G3 has no angle step. |
 | G4 Lengths and angles in shapes | - | G4 Measure angles up to 180° | Missing: finding angles in shapes (4.MD.C.7) needs measuring angles (4.MD.C.6). Estimate angles (kept) is not enough on its own. |
 | G5 Classify two-dimensional figures in a hierarchy | G5 Draw shapes accurately | - | Drawing accurately is not needed to classify; Regular and irregular polygons (kept, 4.G.A.2) is. |
+| G4 Angles are additive: find an unknown angle in a decomposed angle | G4 Read and interpret timetables (Statistics and Data); G3 Comparison, sum and difference (Statistics and Data) | G4 Measure angles up to 180° | Moved to Geometry (an angle lesson: add and subtract to find a missing angle). Its old links were the data steps before it in the Statistics unit; finding an unknown angle needs measuring angles (4.MD.C.6). |
+| G4 Lengths and angles in shapes | - | G4 Angles are additive: find an unknown angle in a decomposed angle (Statistics and Data) | Missing: both are 4.MD.C.7 (find unknown angles by addition and subtraction). Pacing: Angles are additive is taught in W27, after this step (W21); see questions. |
+| PK Explore simple patterns | PK Compare size (Measurement) | - | Moved to Geometry with the other PK pattern steps. Comparing size is not needed for patterns. |
+| G4 Draw lines and angles accurately | G3 Quadrilaterals | G3 Measure to the half and quarter inch (Measurement) | Drawing lines accurately needs measuring with a ruler (G3); quadrilaterals are not needed. Measure angles up to 180 degrees (kept) covers the protractor. Cross-strand. |
 
 ### Statistics and Data
 
@@ -220,7 +238,7 @@ KEEP = the connection is a real prerequisite of at least one critical step and s
 | K | Missing number problems | KEEP | G1 Solve one-step word problems within 20 using bar models | - |
 | G1 | Related facts | KEEP | G1 Add and subtract 1s | - |
 | G1 | Add three 1-digit numbers | DROP | - | G1 Solve one-step word problems within 20 using bar models |
-| G1 | Missing number problems | KEEP | G1 Bonds to 100 (tens) | - |
+| G1 | Missing number problems | DROP | - | G1 Bonds to 100 (tens) |
 | G2 | Add up to four two-digit numbers | DROP | - | G2 Apply number bonds within 10 |
 
 ### Multiplication, Division, Operations
@@ -235,7 +253,7 @@ KEEP = the connection is a real prerequisite of at least one critical step and s
 | G2 | Use arrays | DROP | - | G2 Multiples of 2 |
 | G2 | The 3 times table | KEEP | G3 Multiples of 3; G3 The 3, 6 and 9 times-tables; G3 Multiply and divide by 9; G3 6 times-table and division facts; G3 Multiply and divide by 6; G3 9 times-table and division facts | - |
 | G2 | Multiply by 4 | DROP | - | G2 Odd and even numbers |
-| G2 | The 4 times-table | KEEP | G3 12 times-table and division facts | - |
+| G2 | The 4 times-table | DROP | - | G3 12 times-table and division facts |
 | G2 | Reasoning about multiplication | KEEP | G3 Multiply and divide by 7; G3 7 times-table and division facts | - |
 | G3 | Properties of multiplication: commutative, identity and distributive | KEEP | G4 Multiply a 2-digit number by a 2-digit number (area model); G4 Multiply up to a 4-digit number by a 1-digit number | - |
 | G3 | Two-step word problems with the four operations | KEEP | G4 Multi-step word problems: divide and interpret the remainder; G4 Solve problems with multiplication and division; G4 Solve problems with multiplication | - |
@@ -258,7 +276,7 @@ KEEP = the connection is a real prerequisite of at least one critical step and s
 | Grade | Connection | Verdict | Needed for: kept | Needed for: dropped |
 |---|---|---|---|---|
 | G3 | Equivalent fraction families | KEEP | G4 Recognize equivalent fractions; G4 Find fractions equivalent to a non-unit fraction; G4 Find fractions equivalent to a unit fraction | - |
-| G3 | Fractions on a number line | KEEP | G4 Subtract two mixed numbers; G4 Add two mixed numbers; G4 Add and subtract fractions with the same denominator; G4 Subtract from a mixed number; G4 Order fractions less than 1; G4 Decompose a fraction into a sum of fractions (equations and drawings); G4 Subtract fractions; G4 Compare and order fractions greater than 1; G4 Add fractions within 1; G4 Add fractions with total greater than 1; G4 Add to a mixed number; G4 Compare fractions less than 1 | - |
+| G3 | Fractions on a number line | PARTLY | G4 Add and subtract fractions with the same denominator; G4 Order fractions less than 1; G4 Decompose a fraction into a sum of fractions (equations and drawings); G4 Compare and order fractions greater than 1; G4 Compare fractions less than 1 | G4 Subtract two mixed numbers; G4 Add two mixed numbers; G4 Subtract from a mixed number; G4 Subtract fractions; G4 Add fractions within 1; G4 Add fractions with total greater than 1; G4 Add to a mixed number |
 | G4 | Equivalent fractions and decimals | KEEP | G5 Decimal and fraction equivalents | - |
 | G4 | Thousandths as decimals | KEEP | G5 Divide by a decimal; G5 Multiply and divide decimals in context; G5 Multiply decimals by decimals; G5 Add and subtract decimals; G5 Divide decimals by integers; G5 Multiply decimals by integers | - |
 | G4 | Thousandths on a place value chart | KEEP | G5 Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left; G5 Place value - integers and decimals; G5 Place value within 1 | - |
@@ -324,20 +342,19 @@ KEEP = the connection is a real prerequisite of at least one critical step and s
 | G4 | Angles are additive: find an unknown angle in a decomposed angle | DROP | - | G4 Two-way tables |
 | G5 | The mean | DROP | - | G5 Line graphs |
 
-## For the curriculum lead to decide
+## Decisions taken (29 Nov) and what is still open
 
-- **Angles are additive (G4, 4.MD.C.7) is filed in the G4 Statistics unit (G4.MD.2).** It is an angle lesson and probably belongs in G4 Geometry (G4.G.1). Its link into Two-way tables is dropped. It is not linked into Lengths and angles in shapes because on the current pacing it is taught later (W27) than that step (W21); if it moves to Geometry before W21, link it.
-- **Line graphs (G5, W25) now builds on The first quadrant (G5, Geometry, W29).** Line graphs carry 5.G.A.2 (graph points in the first quadrant), so the coordinate plane is the real prerequisite, but the pacing teaches it 4 weeks later. Either move The first quadrant before Line graphs or accept that the pathway sends a student forward in the year.
-- **The first quadrant (G5) has no real G4 prerequisite.** G4 has no position or coordinates step, so it still builds on Lengths and angles in shapes (weak, kept for lack of better). A G4 position and direction step (or a link to a number line step) would fill it.
-- **My day and night (PK) is a time lesson filed in PK Geometry (PK.G.3).** Its shape link is dropped; consider moving it to Measurement next to Talk about time.
-- **PK patterns sit in two strands** (Explore simple patterns, Copy and continue simple patterns in Measurement via PK.G.1; Copy and continue patterns, Identify units of repeating patterns in Geometry). I linked Copy and continue patterns to Copy and continue simple patterns across strands. One home for PK patterns would be cleaner.
-- **Measure to the half and quarter inch (G3) now builds on Fractions on a number line (G3, Fractions)**, a ruler being a fraction number line (3.MD.B.4 with 3.NF.A.2). This makes Fractions on a number line needed in two strands. Confirm you want this cross-strand link.
-- **G4 metric conversions now build on Measure and estimate mass and liquid volume (G3)** and on Multiply by 10, 100 and 1,000 (G4). The G3 step is the only G3 mass or capacity lesson; it is optional on the pacing but now on the critical path as a connection.
-- **Kept but weak (no better step exists, or a judgment call):** The 4 times-table for the 12 times-table (hand-checked pilot edge; 10s plus 2s is the more usual route); Quadrilaterals (G3) for Points, lines, line segments and rays and for Draw lines and angles accurately (G3 has no line or angle step); Fractions on a number line (G3) for the G4 fraction addition and subtraction steps (kept: the progression builds 4.NF.B.3 on 3.NF.A.2b, a/b as a lengths of 1/b; Understand the numerators of non-unit fractions would also do); Missing number problems (G1) for Bonds to 100 (tens); Solve multi-step problems for Order of operations; Show measurement data on a line plot (G2) for Build a line plot (G3, kept, a real progression link).
-- **Even and odd sharing stays a connection, for Find a half only.** The G1 lesson finds half of an amount by sharing into 2 equal groups, which is exactly the PK lesson. It no longer feeds the other 8 G1 fraction steps.
-- **Pipeline: a rerun of `build_prereq.py` would undo this review.** prereq.json was edited directly as asked. `build_prereq.py` regenerates every link from the pacing and its scoring, and it no longer reproduces the committed prereq.json anyway (a test run on rel2 gave 674 steps against 689, and 4 HAND entries name steps that are not published). Before the next rerun, the changes in this file need to go into the script: the cross-grade ones into `HAND`, the dropped `wrm-order` links into a new drop list (the script has no way to drop those today).
-- **`chain` is now stale for 109 steps.** `chain` (nearest step per lower grade) is computed by `build_prereq.py` and must not be hand-edited, so it was left as it was. Some chain entries are no longer reachable through `requires`. Nothing on the site or in `build_intervention_units.py` reads `chain` (it is copied into pathways.json only), so nothing visible changes; it will be right after the next `build_prereq.py` run once the review is ported.
-- **Rebuild reorders a few steps.** A plain `build_pathways.py` run on the unchanged rel2 inputs already differs from the committed pathways.json by 162 lines: the order of steps inside some rungs (for example G1 Statistics and G2 Counting and Place Value). The committed file came from an earlier build. This rebuild includes that reorder.
+- **Angles are additive: moved to Geometry (decided).** It is now in the G4 Geometry rung, builds on Measure angles up to 180 degrees, and is a prerequisite of Lengths and angles in shapes (both 4.MD.C.7). **Still open:** the pacing teaches it in W27 (G4 Statistics unit), after Lengths and angles in shapes (W21). The pacing guide should move it into G4 Shape (G4.G.1); until then the pathway points forward in the year here.
+- **Line graphs (G5, W25) builds on The first quadrant (G5, W29): left as it is (no preference given).** The coordinate plane is the real prerequisite (5.G.A.2); the pacing teaches it 4 weeks later.
+- **G4 Position and direction: added to the to-build list (decided).** `prereq.json` `to_build` and `prereq_review.md` now list it. Until it exists, The first quadrant (G5) still builds on Lengths and angles in shapes (weak).
+- **PK My day and night: moved to Measurement (decided).** It is the first PK time lesson; Talk about time now builds on it.
+- **PK patterns: one home, Geometry (decided).** Explore simple patterns, Copy and continue simple patterns and Create simple patterns moved from Measurement (their unit PK.G.1 is filed under Measurement on the Sheet) to join the other PK pattern steps in Geometry. Counting patterns (Counting and Place Value) and Patterns and relationships (Multiplication, Division, Operations) are number patterns and stay. **Still open:** the Sheet still files PK.G.1 under Measurement, so coverage.md shows these steps there; the override lives in `STRAND_D15`.
+- **Weak keeps rechecked against the lessons (decided):** 12 times-table now builds on the 10 and 2 times tables (the lesson partitions 12 into 10 and 2); the G4 fraction steps that make denominators the same build on Equivalent fraction families, and the mixed-number steps on Understand improper fractions (Fractions on a number line stays for comparing, ordering, decomposing and same-denominator steps); Bonds to 100 (tens) builds on counting in tens, not Missing number problems; Draw lines and angles accurately builds on G3 ruler measuring, not Quadrilaterals. Kept after the recheck: Quadrilaterals for Points, lines, line segments and rays (G3 has no line step; sides are line segments) and Solve multi-step problems for Order of operations (the lesson combines the operations).
+- **Even and odd sharing stays a connection, for Find a half only.** The G1 lesson finds half of an amount by sharing into 2 equal groups, exactly the PK lesson.
+- **Measure to the half and quarter inch (G3) builds on Fractions on a number line (G3)**, a ruler being a fraction number line. Fractions on a number line is taught first (W07 against W20).
+- **Still open: 15 steps the builder no longer sees.** G4 and G5 percentages (11 steps) and G4/G5 Common factors and Common multiples (4) have lessons and are on the pathway, but `build_prereq.py` no longer lists them as published steps (they carry off-grade codes: percent is 6.RP, common multiples 6.NS.B.4). A full rerun would take them off the pathway, so prereq.json keeps them as they were and only the chains of the other 674 steps were refreshed. Decide: keep them on the pathway (then the builder needs to include them) or take them off. The 4 HAND entries naming the common factor and multiple steps report the same thing.
+- **`chain` refreshed.** Chains come from the builder run with the review applied (243 changed). One chain is still out of date, linked to the 15 steps above.
+- **Rebuild reorders a few steps.** A plain `build_pathways.py` run on the unchanged rel2 inputs already differs from the committed pathways.json in the order of steps inside some rungs. The committed file came from an earlier build. This rebuild includes that reorder.
 
 ## Appendix: every link that fed a critical step before this review (608), with its verdict
 
@@ -540,7 +557,7 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | G1 Solve one-step word problems within 20 using bar models (`g1-solve-one-step-word-problems-within-20-using-bar-models`) | K Missing number problems (`k-missing-number-problems`) | cross-grade | KEEP |
 | G1 Subtract across 10 (`g1-subtract-across-10`) | G1 Solve one-step word problems within 20 using bar models (`g1-solve-one-step-word-problems-within-20-using-bar-models`) | wrm-order | KEEP |
 | G1 Subtract across 10 (`g1-subtract-across-10`) | K Doubles (`k-doubles`) | cross-grade | DROP |
-| G1 Bonds to 100 (tens) (`g1-bonds-to-100-tens`) | G1 Missing number problems (`g1-missing-number-problems`) | wrm-order | KEEP |
+| G1 Bonds to 100 (tens) (`g1-bonds-to-100-tens`) | G1 Missing number problems (`g1-missing-number-problems`) | wrm-order | DROP |
 | G1 Bonds to 100 (tens) (`g1-bonds-to-100-tens`) | K Number bonds to 10 (`k-number-bonds-to-10`) | cross-grade | KEEP |
 | G1 Add to the next 10 (`g1-add-to-the-next-10`) | G1 Bonds to 100 (tens) (`g1-bonds-to-100-tens`) | wrm-order | KEEP |
 | G1 Add to the next 10 (`g1-add-to-the-next-10`) | K Doubles (`k-doubles`) | cross-grade | DROP |
@@ -637,6 +654,7 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | G2 Add and subtract 100s (`g2-add-and-subtract-100s`) | G1 Add and subtract 10s (`g1-add-and-subtract-10s`) | review-d15 | MISSING |
 | G3 Add two 4-digit numbers - more than one exchange (`g3-add-two-4-digit-numbers-more-than-one-exchange`) | G2 Add two numbers (across a 100) (`g2-add-two-numbers-across-a-100`) | review-d15 | MISSING |
 | G3 Subtract two 3-digit numbers - more than one exchange (`g3-subtract-two-4-digit-numbers-more-than-one-exchange`) | G2 Subtract two numbers (across a 100) (`g2-subtract-two-numbers-across-a-100`) | review-d15 | MISSING |
+| G1 Bonds to 100 (tens) (`g1-bonds-to-100-tens`) | K Tens to 100 (Counting and Place Value) (`k-tens-to-100`) | review-d15 | MISSING |
 
 ### Multiplication, Division, Operations
 
@@ -671,7 +689,7 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | G3 11 times-table and division facts (`g3-11-times-table-and-division-facts`) | G3 7 times-table and division facts (`g3-7-times-table-and-division-facts`) | wrm-order | KEEP |
 | G3 11 times-table and division facts (`g3-11-times-table-and-division-facts`) | G2 Multiples of 10 (`g2-multiples-of-10`) | cross-grade | KEEP |
 | G3 12 times-table and division facts (`g3-12-times-table-and-division-facts`) | G3 11 times-table and division facts (`g3-11-times-table-and-division-facts`) | wrm-order | KEEP |
-| G3 12 times-table and division facts (`g3-12-times-table-and-division-facts`) | G2 The 4 times-table (`g2-the-4-times-table`) | cross-grade | KEEP |
+| G3 12 times-table and division facts (`g3-12-times-table-and-division-facts`) | G2 The 4 times-table (`g2-the-4-times-table`) | cross-grade | DROP |
 | G3 Patterns on the multiplication table (`g3-patterns-on-the-multiplication-table`) | G3 12 times-table and division facts (`g3-12-times-table-and-division-facts`) | wrm-order | KEEP |
 | G3 Patterns on the multiplication table (`g3-patterns-on-the-multiplication-table`) | G2 Odd and even numbers (`g2-odd-and-even-numbers`) | cross-grade | KEEP |
 | G3 Correspondence problems (`g3-correspondence-problems`) | G3 Use factor pairs (`g3-use-factor-pairs`) | wrm-order | DROP |
@@ -737,6 +755,8 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | G2 Multiples of 2 (`g2-multiples-of-2`) | G2 Multiplication - equal groups (`g2-multiplication-equal-groups`) | review-d15 | MISSING |
 | G4 Solve problems with multiplication (`g4-solve-problems-with-multiplication`) | G4 Multiply up to a 4-digit number by a 1-digit number (`g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number`) | review-d15 | MISSING |
 | G4 Multi-step word problems: divide and interpret the remainder (`g4-multi-step-word-problems-divide-and-interpret-the-remainder`) | G4 Divide with remainders (`g4-divide-with-remainders`) | review-d15 | MISSING |
+| G3 12 times-table and division facts (`g3-12-times-table-and-division-facts`) | G2 Multiples of 10 (`g2-multiples-of-10`) | review-d15 | MISSING |
+| G3 12 times-table and division facts (`g3-12-times-table-and-division-facts`) | G2 Multiples of 2 (`g2-multiples-of-2`) | review-d15 | MISSING |
 
 ### Fractions, Decimals and Percentages
 
@@ -787,21 +807,21 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | G4 Add and subtract fractions with the same denominator (`g4-add-and-subtract-fractions-with-the-same-denominator`) | G4 Compare and order fractions greater than 1 (`g4-compare-and-order-fractions-greater-than-1`) | wrm-order | KEEP |
 | G4 Add and subtract fractions with the same denominator (`g4-add-and-subtract-fractions-with-the-same-denominator`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | KEEP |
 | G4 Add fractions within 1 (`g4-add-fractions-within-1`) | G4 Add and subtract fractions with the same denominator (`g4-add-and-subtract-fractions-with-the-same-denominator`) | wrm-order | KEEP |
-| G4 Add fractions within 1 (`g4-add-fractions-within-1`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | KEEP |
+| G4 Add fractions within 1 (`g4-add-fractions-within-1`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | DROP |
 | G4 Add fractions with total greater than 1 (`g4-add-fractions-with-total-greater-than-1`) | G4 Add fractions within 1 (`g4-add-fractions-within-1`) | wrm-order | KEEP |
-| G4 Add fractions with total greater than 1 (`g4-add-fractions-with-total-greater-than-1`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | KEEP |
+| G4 Add fractions with total greater than 1 (`g4-add-fractions-with-total-greater-than-1`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | DROP |
 | G4 Add to a mixed number (`g4-add-to-a-mixed-number`) | G4 Add fractions with total greater than 1 (`g4-add-fractions-with-total-greater-than-1`) | wrm-order | KEEP |
-| G4 Add to a mixed number (`g4-add-to-a-mixed-number`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | KEEP |
+| G4 Add to a mixed number (`g4-add-to-a-mixed-number`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | DROP |
 | G4 Add two mixed numbers (`g4-add-two-mixed-numbers`) | G4 Add to a mixed number (`g4-add-to-a-mixed-number`) | wrm-order | KEEP |
-| G4 Add two mixed numbers (`g4-add-two-mixed-numbers`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | KEEP |
+| G4 Add two mixed numbers (`g4-add-two-mixed-numbers`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | DROP |
 | G4 Subtract fractions (`g4-subtract-fractions`) | G4 Add two mixed numbers (`g4-add-two-mixed-numbers`) | wrm-order | KEEP |
-| G4 Subtract fractions (`g4-subtract-fractions`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | KEEP |
+| G4 Subtract fractions (`g4-subtract-fractions`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | DROP |
 | G4 Subtract from a mixed number (`g4-subtract-from-a-mixed-number`) | G4 Subtract fractions (`g4-subtract-fractions`) | wrm-order | KEEP |
-| G4 Subtract from a mixed number (`g4-subtract-from-a-mixed-number`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | KEEP |
+| G4 Subtract from a mixed number (`g4-subtract-from-a-mixed-number`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | DROP |
 | G4 Subtract from a mixed number - breaking the whole (`g4-subtract-from-a-mixed-number-breaking-the-whole`) | G4 Subtract from a mixed number (`g4-subtract-from-a-mixed-number`) | wrm-order | KEEP |
 | G4 Subtract from a mixed number - breaking the whole (`g4-subtract-from-a-mixed-number-breaking-the-whole`) | G3 Understand the whole (`g3-understand-the-whole`) | cross-grade | KEEP |
 | G4 Subtract two mixed numbers (`g4-subtract-two-mixed-numbers`) | G4 Subtract from a mixed number - breaking the whole (`g4-subtract-from-a-mixed-number-breaking-the-whole`) | wrm-order | KEEP |
-| G4 Subtract two mixed numbers (`g4-subtract-two-mixed-numbers`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | KEEP |
+| G4 Subtract two mixed numbers (`g4-subtract-two-mixed-numbers`) | G3 Fractions on a number line (`g3-fractions-on-a-number-line`) | cross-grade | DROP |
 | G5 Place value within 1 (`g5-place-value-within-1`) | G4 Thousandths on a place value chart (`g4-thousandths-on-a-place-value-chart`) | cross-grade | KEEP |
 | G5 Place value - integers and decimals (`g5-place-value-integers-and-decimals`) | G5 Place value within 1 (`g5-place-value-within-1`) | wrm-order | KEEP |
 | G5 Place value - integers and decimals (`g5-place-value-integers-and-decimals`) | G4 Thousandths on a place value chart (`g4-thousandths-on-a-place-value-chart`) | cross-grade | KEEP |
@@ -835,12 +855,19 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | G5 Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern (`g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern`) | G5 Powers of 10 (Counting and Place Value) (`g5-powers-of-10`) | review-d15 | MISSING |
 | G5 Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern (`g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern`) | G5 Divide by 10, 100 and 1,000 (Multiplication, Division, Operations) (`g5-divide-by-10-100-and-1000`) | review-d15 | MISSING |
 | G5 Fractions as division (`g5-fractions-as-division`) | G4 Convert improper fractions to mixed numbers (`g4-convert-improper-fractions-to-mixed-numbers`) | review-d15 | MISSING |
+| G4 Add fractions within 1 (`g4-add-fractions-within-1`) | G3 Equivalent fraction families (`g3-equivalent-fraction-families`) | review-d15 | MISSING |
+| G4 Subtract fractions (`g4-subtract-fractions`) | G3 Equivalent fraction families (`g3-equivalent-fraction-families`) | review-d15 | MISSING |
+| G4 Add fractions with total greater than 1 (`g4-add-fractions-with-total-greater-than-1`) | G3 Understand improper fractions (`g3-understand-improper-fractions`) | review-d15 | MISSING |
+| G4 Add to a mixed number (`g4-add-to-a-mixed-number`) | G3 Understand improper fractions (`g3-understand-improper-fractions`) | review-d15 | MISSING |
+| G4 Add two mixed numbers (`g4-add-two-mixed-numbers`) | G3 Understand improper fractions (`g3-understand-improper-fractions`) | review-d15 | MISSING |
+| G4 Subtract from a mixed number (`g4-subtract-from-a-mixed-number`) | G3 Understand improper fractions (`g3-understand-improper-fractions`) | review-d15 | MISSING |
+| G4 Subtract two mixed numbers (`g4-subtract-two-mixed-numbers`) | G3 Understand improper fractions (`g3-understand-improper-fractions`) | review-d15 | MISSING |
 
 ### Measurement
 
 | Critical step | Requires | Kind | Verdict |
 |---|---|---|---|
-| PK Explore simple patterns (`pk-explore-simple-patterns`) | PK Compare size (`pk-compare-size`) | wrm-order | KEEP |
+| PK Explore simple patterns (`pk-explore-simple-patterns`) | PK Compare size (`pk-compare-size`) | wrm-order | DROP |
 | PK Compare mass (`pk-compare-mass-spring`) | PK Compare capacity (`pk-compare-capacity`) | wrm-order | DROP |
 | PK Copy and continue simple patterns (`pk-copy-and-continue-simple-patterns`) | PK Explore simple patterns (`pk-explore-simple-patterns`) | wrm-order | KEEP |
 | PK Explore capacity (`pk-explore-capacity`) | PK Find a balance (`pk-find-a-balance`) | wrm-order | DROP |
@@ -965,6 +992,7 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | G5 Volume of composite solids (`g5-volume-of-composite-solids`) | G4 Area of compound shapes (`g4-area-of-compound-shapes`) | review-d15 | MISSING |
 | G5 Convert customary units of length (inches, feet, yards, miles) (`g5-convert-customary-units-of-length-inches-feet-yards-miles`) | G4 Customary length and weight - inches, feet, yards, ounces and pounds (`g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds`) | review-d15 | MISSING |
 | G5 Imperial measures (`g5-imperial-measures`) | G4 Customary length and weight - inches, feet, yards, ounces and pounds (`g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds`) | review-d15 | MISSING |
+| PK Talk about time (`pk-talk-about-time`) | PK My day and night (Geometry) (`pk-my-day-and-night`) | review-d15 | MISSING (feeds a non-critical step) |
 
 ### Geometry
 
@@ -1025,7 +1053,7 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | G4 Classify angles (`g4-classify-angles`) | G4 Understand and use degrees (`g4-understand-and-use-degrees`) | wrm-order | KEEP |
 | G4 Classify angles (`g4-classify-angles`) | G3 Quadrilaterals (`g3-quadrilaterals`) | cross-grade | DROP |
 | G4 Draw lines and angles accurately (`g4-draw-lines-and-angles-accurately`) | G4 Measure angles up to 180° (`g4-measure-angles-up-to-180`) | wrm-order | KEEP |
-| G4 Draw lines and angles accurately (`g4-draw-lines-and-angles-accurately`) | G3 Quadrilaterals (`g3-quadrilaterals`) | cross-grade | KEEP |
+| G4 Draw lines and angles accurately (`g4-draw-lines-and-angles-accurately`) | G3 Quadrilaterals (`g3-quadrilaterals`) | cross-grade | DROP |
 | G4 Regular and irregular polygons (`g4-regular-and-irregular-polygons`) | G4 Draw lines and angles accurately (`g4-draw-lines-and-angles-accurately`) | wrm-order | KEEP |
 | G4 Regular and irregular polygons (`g4-regular-and-irregular-polygons`) | G3 Polygons (`g3-polygons`) | cross-grade | KEEP |
 | G4 Lengths and angles in shapes (`g4-lengths-and-angles-in-shapes`) | G4 Estimate angles (`g4-estimate-angles`) | wrm-order | KEEP |
@@ -1044,6 +1072,8 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | G2 Right angles (`g2-right-angles`) | G1 Describe turns (`g1-describe-turns`) | review-d15 | MISSING |
 | G4 Classify angles (`g4-classify-angles`) | G2 Right angles (`g2-right-angles`) | review-d15 | MISSING |
 | G4 Lengths and angles in shapes (`g4-lengths-and-angles-in-shapes`) | G4 Measure angles up to 180° (`g4-measure-angles-up-to-180`) | review-d15 | MISSING |
+| G4 Lengths and angles in shapes (`g4-lengths-and-angles-in-shapes`) | G4 Angles are additive: find an unknown angle in a decomposed angle (Statistics and Data) (`g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle`) | review-d15 | MISSING |
+| G4 Draw lines and angles accurately (`g4-draw-lines-and-angles-accurately`) | G3 Measure to the half and quarter inch (Measurement) (`g3-measure-to-the-half-and-quarter-inch`) | review-d15 | MISSING |
 
 ### Statistics and Data
 
@@ -1075,4 +1105,5 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | G4 Two-way tables (`g4-two-way-tables`) | G4 Read and interpret tables (`g4-read-and-interpret-tables`) | review-d15 | MISSING |
 | G4 Read and interpret timetables (`g4-read-and-interpret-timetables`) | G3 Convert from the 24 hour clock (Measurement) (`g3-convert-from-the-24-hour-clock`) | review-d15 | MISSING |
 | G5 Line graphs (`g5-line-graphs`) | G5 The first quadrant (Geometry) (`g5-the-first-quadrant`) | review-d15 | MISSING |
+| G4 Angles are additive: find an unknown angle in a decomposed angle (`g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle`) | G4 Measure angles up to 180° (Geometry) (`g4-measure-angles-up-to-180`) | review-d15 | MISSING (feeds a non-critical step) |
 
