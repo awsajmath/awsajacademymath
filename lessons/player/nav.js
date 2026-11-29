@@ -171,8 +171,13 @@
   /* ---------- student pages switches (printSt): which sections and support pages go in the document ---------- */
   const ST_SEC = [['warm', 'flame', 'Warm-up', 'The warm-up and the check'], ['ido', 'eye', 'I Do', 'The teacher shows'],
     ['wedo', 'group', 'We Do', 'We solve together'], ['youdo', 'pen-line', 'You Do', 'Students work alone'], ['exit', 'circle-check', 'Exit ticket', 'The last check']];
+  // the sections the student sheet really has (its sec-* bars; the slides can have more, e.g. a PK sheet with only You Do)
+  let stSheetSecs = null;
   const stHas = (() => { const s = new Set(TOC.map(p => p.pfx === 'pre' ? 'warm' : p.pfx));
-    return k => k === 'warm' || !TOC.length || s.has(k); })();
+    return k => k === 'warm' || (stSheetSecs ? stSheetSecs.has(k) : !TOC.length || s.has(k)); })();
+  (() => { const src = L.sheetHtml || (/\.html?$/i.test(L.sheet || '') ? L.sheet : ''); if (!src) return;
+    fetch(src).then(r => r.ok ? r.text() : '').then(t => { const m = [...t.matchAll(/class="bar sec-(\w+)/g)].map(x => x[1]); if (!m.length) return;
+      stSheetSecs = new Set(m); if (printBox.classList.contains('open')) renderPrint(); }).catch(() => { }); })();
   // support versions: No-pencil answer cards (L.cards, cards.pdf), Concrete / visual pages (L.visual / L.visualHtml, when a lesson has them)
   const ST_SUP = [['nowrite', 'scissors', 'No writing access: answer cards', 'Cut-out cards to hold up instead of writing', () => !!L.cards],
     ['visual', 'shapes', 'Concrete/visual access: pages', 'Picture and hands-on versions of the problems', () => !!(L.visual || L.visualHtml)]];
