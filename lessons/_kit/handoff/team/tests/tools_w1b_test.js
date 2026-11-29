@@ -33,7 +33,7 @@ async function page(b, W, H, theme, opts = {}) {
   const ctx = await b.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   await ctx.addInitScript(([theme, tips]) => {
     try { if (sessionStorage.getItem('tkInit')) return; sessionStorage.setItem('tkInit', '1'); } catch (e) { return; }
-    localStorage.setItem('awsajPlayer:toolTheme', JSON.stringify(theme));
+    localStorage.setItem('awsajPlayer:toolTheme', JSON.stringify(theme)); localStorage.setItem('awsajTK:bubbleStay', '1');  // these suites test each action; bubble_close_test.js tests closing
     if (!tips) localStorage.setItem('awsajPlayer:toolTips', '0');
   }, [theme, !!opts.tips]);
   const pg = await ctx.newPage();

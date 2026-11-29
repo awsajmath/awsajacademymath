@@ -360,6 +360,8 @@
   }
 
   /* ---------------- the context bubble: 2-4 actions, each with a hint; disabled actions say why */
+  const BUB_STAY = /^(more|less|add|add5|add10|sub|sub10|copy|next|prev|roll|again|plus|minus|inc|dec|up|down|step|one|take1)$/;
+  const bubbleStay = () => { try { return localStorage.getItem('awsajTK:bubbleStay') === '1'; } catch (e) { return false; } };   // test suites only
   function bubble(ctx, at, spec, onClose) {
     let view = 'acts', colId = null;
     const el = popup('', at, 'wy-bub', 'above', () => { ctx.sel = null; unmark(ctx); if (onClose) onClose(); });
@@ -382,12 +384,13 @@
       const b = e.target.closest('button'); if (!b) return;
       const sp = spec(); if (!sp) return closePops();
       if (b.dataset.v) { view = 'acts'; return paint(); }
-      if (b.dataset.c != null) { const a = sp.acts.find(x => x.id === colId); ctx.save(); a.colour.set(b.dataset.c || null); view = 'acts'; ctx.draw(); return paint(); }
+      if (b.dataset.c != null) { const a = sp.acts.find(x => x.id === colId); ctx.save(); a.colour.set(b.dataset.c || null); view = 'acts'; ctx.draw(); return bubbleStay() ? paint() : closePops(); }
       const a = sp.acts.find(x => x.id === b.dataset.a); if (!a) return;
       if (a.dis) return ctx.toast(a.why || 'Not now');
       if (a.colour) { view = 'col'; colId = a.id; return paint(); }
       ctx.act(a.run);
-      if (a.close) return closePops();
+      // Tim, 29 Nov (tool audit A2): the bubble closes after an action; a repeat step (1 more, take 1, next, roll) keeps it open
+      if (a.close || !(a.stay || BUB_STAY.test(a.id) || bubbleStay())) return closePops();
       paint();
     });
     el.addEventListener('keydown', e => {
