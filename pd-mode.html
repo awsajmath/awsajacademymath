@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PD mode · Awsaj Math</title>
+<style>
+  :root { --bar: #1d1d1d; --ink: #fff; --on: #ffd23f; --on-ink: #1d1d1d; --soft: #3a3a3a; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bar); font: 16px Lexend, 'Segoe UI', system-ui, sans-serif; }
+  #pdbar { height: 52px; display: flex; align-items: center; gap: 10px; padding: 0 10px; color: var(--ink); }
+  #pdbar b { font-size: 15px; font-weight: 600; margin-right: 6px; white-space: nowrap; }
+  .seg { display: inline-flex; background: var(--soft); border-radius: 12px; padding: 3px; }
+  .seg button, #pdbar .x { font-family: inherit; font-size: 16px; font-weight: 700; border: 0; border-radius: 10px; min-height: 44px; padding: 0 18px; cursor: pointer; background: transparent; color: var(--ink); display: inline-flex; align-items: center; gap: 8px; }
+  .seg button[aria-pressed="true"] { background: var(--on); color: var(--on-ink); }
+  .seg svg, .x svg { width: 20px; height: 20px; }
+  #pdbar .x { margin-left: auto; background: var(--soft); font-weight: 600; font-size: 15px; }
+  #pdbar small { color: #bbb; font-size: 13px; white-space: nowrap; }
+  #frames { position: absolute; top: 52px; left: 0; right: 0; bottom: 0; }
+  #frames iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #fff; }
+  #frames iframe[hidden] { display: block; visibility: hidden; pointer-events: none; }
+  @media (max-width: 700px) { #pdbar b, #pdbar small { display: none; } .seg button { padding: 0 12px; } }
+</style>
+</head>
+<body>
+<!-- PD mode (Tim, 29 Nov): the site and the PD deck in two live frames; the switch only shows or hides one, so each keeps its place
+     (the deck stays on its slide, the site on its lesson, page and tools). Links that would open a new tab stay inside the site frame. -->
+<div id="pdbar" role="toolbar" aria-label="PD mode">
+  <b>PD mode</b>
+  <div class="seg" role="group" aria-label="Show">
+    <button type="button" id="bSite" aria-pressed="false" title="Show the site (Alt+S switches)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Site</button>
+    <button type="button" id="bDeck" aria-pressed="true" title="Show the PD slides (Alt+S switches)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg>Slides</button>
+  </div>
+  <small>Each keeps its place · Alt+S switches</small>
+  <button type="button" class="x" id="bExit" title="Leave PD mode: the site page you are on, on its own"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Exit</button>
+</div>
+<div id="frames">
+  <iframe id="fSite" title="Awsaj Math site" allow="fullscreen; clipboard-write" hidden></iframe>
+  <iframe id="fDeck" title="PD presentation" allow="fullscreen" allowfullscreen></iframe>
+</div>
+<script>
+(function () {
+  var DECK = 'https://docs.google.com/presentation/d/1KNrQHrpsrtYsvOHvAJVmHT2bA39vOnT1h4XAU8kZozg/embed?start=false&loop=false&delayms=60000';
+  var q = new URLSearchParams(location.search);
+  // the site page to start on: only a path on this site (never another site)
+  var start = q.get('u') || 'index.html';
+  try { var u = new URL(start, location.href); start = u.origin === location.origin ? u.pathname + u.search + u.hash : 'index.html'; } catch (e) { start = 'index.html'; }
+  var fSite = document.getElementById('fSite'), fDeck = document.getElementById('fDeck');
+  var bSite = document.getElementById('bSite'), bDeck = document.getElementById('bDeck');
+  fSite.src = start; fDeck.src = DECK;
+  var view = q.get('show') === 'site' ? 'site' : 'deck';
+  function show(v) {
+    view = v;
+    fSite.hidden = v !== 'site'; fDeck.hidden = v !== 'deck';
+    bSite.setAttribute('aria-pressed', v === 'site'); bDeck.setAttribute('aria-pressed', v === 'deck');
+    try { (v === 'site' ? fSite : fDeck).focus(); } catch (e) { }
+  }
+  window.AwsajPD = { show: show, toggle: function () { show(view === 'site' ? 'deck' : 'site'); } };
+  bSite.onclick = function () { show('site'); };
+  bDeck.onclick = function () { show('deck'); };
+  document.getElementById('bExit').onclick = function () {
+    var href = 'index.html'; try { href = fSite.contentWindow.location.href; } catch (e) { }
+    location.href = href;
+  };
+  function key(e) { if (e.altKey && (e.key === 's' || e.key === 'S')) { e.preventDefault(); window.AwsajPD.toggle(); } }
+  document.addEventListener('keydown', key);
+  // inside the site frame: Alt+S switches too, and a link that would open a new tab opens in the frame (so PD mode keeps it)
+  fSite.addEventListener('load', function () {
+    var d; try { d = fSite.contentDocument; } catch (e) { return; }
+    if (!d) return;
+    d.addEventListener('keydown', key);
+    d.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[target="_blank"]');
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      var h; try { h = new URL(a.getAttribute('href'), d.baseURI); } catch (x) { return; }
+      if (h.origin !== location.origin || /\.pdf($|[?#])/i.test(h.pathname)) return;
+      e.preventDefault(); fSite.contentWindow.location.href = h.href;
+    }, true);
+  });
+  show(view);
+})();
+</script>
+</body>
+</html>

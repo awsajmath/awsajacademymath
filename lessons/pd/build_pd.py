@@ -101,7 +101,7 @@ ul{margin:0;padding-left:22px} li{margin:3px 0}
 def page(title, body, up=''):
     return (f'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n'
             f'<title>{html.escape(title)}</title>\n<link rel="stylesheet" href="{up}pd.css">\n</head>\n<body>\n{NOTE}\n<main>\n'
-            f'<nav><a class="b" href="{up}../../index.html">Awsaj Math</a>{"" if not up and title.startswith("Professional") else f"<a class=b href=index.html>All PD guides</a>"}</nav>\n'
+            f'<nav><a class="b" href="{up}../../index.html">Awsaj Math</a>{"" if not up and title.startswith("Professional") else f"<a class=b href=index.html>All PD guides</a>"}<a class="b" href="{up}../../pd-mode.html" title="The PD slides and the site, each keeping its place">PD mode: slides + site</a></nav>\n'
             f'{body}\n</main>\n</body>\n</html>\n')
 
 
