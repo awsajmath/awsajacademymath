@@ -290,7 +290,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is this line straight?', choices=['yes', 'no'], answer='no', correct_when='Shows no: no', tool={'k': 'shapes2d', 'shapes': ['circle', 'square'], 'show': ['sides']}),
     ],
     "ido": [
-        dict(mode='point', prompt='Point to the horizontal lines.', correct_when='Points to B and C', tool={'k': 'shapes2d', 'shapes': ['square']}),
+        dict(mode='tap', card='word', prompt='Point to the horizontal lines.', choices=['A', 'B', 'C', 'D'], answers=['B', 'C'], correct_when='Points to B and C', tool={'k': 'shapes2d', 'shapes': ['square']}),
         dict(mode='point', prompt='Point to the vertical lines.', correct_when='Points to A and C', tool={'k': 'angle', 'deg': 90, 'label': 'Horizontal base, vertical arm'}),
     ],
     "wedo": [
@@ -301,7 +301,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the horizontal lines.', correct_when='Points to A and D', tool={'k': 'angle', 'deg': 90, 'label': 'Horizontal base, vertical arm'}),
-        dict(mode='point', prompt='Point to the vertical lines.', correct_when='Points to B and C', tool={'k': 'angle', 'deg': 90, 'label': 'Horizontal base, vertical arm'}),
+        dict(mode='tap', card='word', prompt='Point to the vertical lines.', choices=['A', 'B', 'C', 'D'], answers=['B', 'C'], correct_when='Points to B and C', tool={'k': 'angle', 'deg': 90, 'label': 'Horizontal base, vertical arm'}),
         dict(mode='build', prompt='Use the grid to show a vertical line 3 squares long.', correct_when='Builds it: a line straight up and down, 3 squares long', tool={'k': 'grid', 'cols': 10, 'rows': 6}),
         dict(mode='say', prompt='Tell me your answer.', frame='A neither, B horizontal, C ___.', correct_when='Says it (or points while the adult says it): A neither, B horizontal, C vertical', tool={'k': 'angle', 'deg': 90, 'label': 'Horizontal base, vertical arm'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. It slopes, so it is neither. Length does not matter.', tool={'k': 'angle', 'deg': 90, 'label': 'Horizontal base, vertical arm'}),

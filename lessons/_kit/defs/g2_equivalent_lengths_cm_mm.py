@@ -289,7 +289,7 @@ set_nopencil(L, {
     "ido": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[70, 80, 90], answer=80, correct_when='Shows 80 mm (the number cards): 80 mm', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'mm': True, 'start': 0, 'end': 8}),
         dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[30, 40, 50], answer=40, correct_when='Points to or taps 40: 40 mm', tool={'k': 'convert', 'pair': 'cm-mm', 'rows': [4]}),
-        dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ cm ___ mm.', correct_when='Says 5 cm 2 mm (or holds up 5 and 2): 5 cm 2 mm', tool={'k': 'partwhole', 'whole': 52, 'parts': [50, 2]}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ cm ... mm.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '5 cm ___ mm.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}], correct_when='Says 5 cm 2 mm (or holds up 5 and 2): 5 cm 2 mm', tool={'k': 'partwhole', 'whole': 52, 'parts': [50, 2]}),
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[20, 30, 40], answer=30, correct_when='Shows 30 mm (the number cards): 30 mm', tool={'k': 'convert', 'pair': 'cm-mm', 'rows': [3]}),
@@ -302,13 +302,13 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[80, 90, 100], answer=90, correct_when='Shows 90 (the number cards): 90', tool={'k': 'convert', 'pair': 'cm-mm', 'rows': [9]}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'convert', 'pair': 'cm-mm', 'rows': [4]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[74, 75, 76], answer=75, correct_when='Shows 75 (the number cards): 75', tool={'k': 'partwhole', 'whole': '?', 'parts': [70, 5]}),
-        dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ cm ___ mm.', correct_when='Says 3 cm 8 mm (or holds up 3 and 8): 3 cm 8 mm', tool={'k': 'partwhole', 'whole': 38, 'parts': [30, 8]}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ cm ... mm.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '3 cm ___ mm.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}], correct_when='Says 3 cm 8 mm (or holds up 3 and 8): 3 cm 8 mm', tool={'k': 'partwhole', 'whole': 38, 'parts': [30, 8]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 4 cm 6 mm = 46 mm', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'mm': True, 'start': 0, 'end': 4.6}),
         dict(mode='point', prompt='Point to all that equal 5 cm.', correct_when='Points to 50 mm and 4 cm 10 mm', tool={'k': 'convert', 'pair': 'cm-mm', 'rows': [5]}),
         dict(mode='hold_up', card='number', prompt='Show how many mm longer with your number cards.', choices=[24, 25, 26], answer=25, correct_when='Shows 25 mm after the steps: 9 cm = 90 mm · 90 − 65 = 25 mm', tool={'k': 'convert', 'pair': 'cm-mm', 'rows': [9]}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[60, 70, 80], answer=70, correct_when='Shows 70 mm (the number cards): 70 mm', tool={'k': 'convert', 'pair': 'cm-mm', 'rows': [7]}),
-        dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ cm ___ mm.', correct_when='Says 6 cm 4 mm (or holds up 6 and 4): 6 cm 4 mm', tool={'k': 'partwhole', 'whole': 64, 'parts': [60, 4]}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ cm ... mm.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '6 cm ___ mm.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}], correct_when='Says 6 cm 4 mm (or holds up 6 and 4): 6 cm 4 mm', tool={'k': 'partwhole', 'whole': 64, 'parts': [60, 4]}),
     ],
 })

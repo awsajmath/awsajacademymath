@@ -353,7 +353,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 43 − 3 with your number cards.', choices=[30, 40, 50], answer=40, correct_when='Shows 40 (the number cards): 40; 36', tool={'k': 'numberline', 'from': 36, 'to': 43, 'step': 1, 'labels': 'all', 'jumps': [[43, 40, '−3'], [40, 36, '−4']]}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 341 − 5 with your number cards.', choices=[335, 336, 337], answer=336, correct_when='Shows 336 (number cards, arrow cards or base ten): −1 to 340, −4 to 336. 336.', tool={'k': 'numberline', 'from': 336, 'to': 341, 'step': 1, 'jumps': [[341, 340, '−1'], [340, 336, '−4']]}),
-        dict(mode='point', prompt='Point to all that cross a 10.', correct_when='Points to a), b) and d). 238 − 7 = 231 stays in the same ten.', tool={'k': 'tenframe', 'count': 8}),
+        dict(mode='tap', card='word', prompt='Point to all that cross a 10.', choices=['95 − 8', '613 − 5', '238 − 7', '452 − 6'], answers=['95 − 8', '613 − 5', '452 − 6'], correct_when='Points to a), b) and d). 238 − 7 = 231 stays in the same ten.', tool={'k': 'tenframe', 'count': 8}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 63 − 5 with your number cards.', choices=[57, 58, 59], answer=58, correct_when='Shows 58 (the number cards): 58', tool={'k': 'numberline', 'from': 58, 'to': 63, 'step': 1}),

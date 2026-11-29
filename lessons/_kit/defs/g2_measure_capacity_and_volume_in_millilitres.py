@@ -276,8 +276,8 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your answer.', frame='b) ___.', correct_when='Says it (or points while the adult says it): b) 200', tool={'k': 'numberline', 'from': 0, 'to': 300, 'step': 50}),
     ],
     "ido": [
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 100 mL; 700 mL', tool={'k': 'jug', 'value': 700, 'max': 1000, 'step': 100, 'minor': 1, 'unit': 'ml'}),
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 250 mL; 750 mL', tool={'k': 'jug', 'value': 750, 'max': 1000, 'step': 250, 'minor': 1, 'unit': 'ml'}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [99, 100, 101], 'answer': 100, 'card': 'number'}, {'prompt': '100 and ___.', 'choices': [699, 700, 701], 'answer': 700, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 100 mL; 700 mL', tool={'k': 'jug', 'value': 700, 'max': 1000, 'step': 100, 'minor': 1, 'unit': 'ml'}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [249, 250, 251], 'answer': 250, 'card': 'number'}, {'prompt': '250 and ___.', 'choices': [749, 750, 751], 'answer': 750, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 250 mL; 750 mL', tool={'k': 'jug', 'value': 750, 'max': 1000, 'step': 250, 'minor': 1, 'unit': 'ml'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[640, 650, 660], answer=650, correct_when='Shows 650 mL (number cards, arrow cards or base ten): 650 mL', tool={'k': 'jug', 'value': 650, 'max': 1000, 'step': 100, 'minor': 1, 'unit': 'ml'}),
     ],
     "wedo": [

@@ -489,7 +489,7 @@ set_nopencil(L, {
     "prereq": [
         dict(mode='hold_up', card='fingers', prompt='Show the missing number on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'tenframe', 'count': 7}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 40 + 30 + 20 with your number cards.', choices=[80, 90, 100], answer=90, correct_when='Shows 90 (the number cards): 90', tool={'k': 'bundles', 'tens': 4, 'ones': 0}),
-        dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ tens ___ ones.', correct_when='Says 2 tens 3 ones (or holds up the number cards): 2 tens 3 ones', tool={'k': 'bundles', 'tens': 2, 'ones': 3}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ tens ... ones.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '2 tens ___ ones.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says 2 tens 3 ones (or holds up the number cards): 2 tens 3 ones', tool={'k': 'bundles', 'tens': 2, 'ones': 3}),
     ],
     "ido": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 23 + 14 + 31 with your number cards.', choices=[67, 68, 69], answer=68, correct_when='Shows 68 (the number cards): 60 · 8 · 60 + 8 = 68', tool={'k': 'bundles', 'tens': 2, 'ones': 3}),

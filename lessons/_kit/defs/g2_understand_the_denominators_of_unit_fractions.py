@@ -386,7 +386,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[0, 1, 2], answer=1, correct_when='Shows 1 fourth after the steps: 4 equal parts. Denominator 4. 1 fourth', tool={'k': 'fractionbar', 'den': 4, 'shaded': 1}),
         dict(mode='hold_up', card='word', prompt='Show the card: halves, thirds or fourths?', choices=['halves', 'thirds', 'fourths'], answer='thirds', correct_when='Shows thirds: thirds (3 equal parts)', tool={'k': 'fractionbar', 'den': 3, 'shaded': 0}),
-        dict(mode='point', prompt='Point to all the shapes split into 4 equal parts.', correct_when='Points to A, C and D (B has 4 parts, but they are not equal)', tool={'k': 'fractionbar', 'den': 4, 'shaded': 0}),
+        dict(mode='tap', card='word', prompt='Point to all the shapes split into 4 equal parts.', choices=['A', 'B', 'C', 'D'], answers=['A', 'C', 'D'], correct_when='Points to A, C and D (B has 4 parts, but they are not equal)', tool={'k': 'fractionbar', 'den': 4, 'shaded': 0}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: do you agree?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The parts are not equal, so it is not 1 third.'),
     ],
     "youdo": [

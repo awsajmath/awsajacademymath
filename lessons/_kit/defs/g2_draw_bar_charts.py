@@ -400,7 +400,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 52 − 18 with your number cards.', choices=[33, 34, 35], answer=34, correct_when='Shows 34 (the number cards): 34', tool={'k': 'bundles', 'tens': 5, 'ones': 2}),
     ],
     "prereq": [
-        dict(mode='say', prompt='Tell me the missing numbers.', frame='The missing numbers are ___, ___.', correct_when='Says them (or points while the adult says them): 6, 8', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 2, 'labels': 'all'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': 'Show missing number 2.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}], correct_when='Says them (or points while the adult says them): 6, 8', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 2, 'labels': 'all'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many tally marks on your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9', tool={'k': 'tally', 'n': 9, 'hide': True}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'barchart', 'cats': ['Red', 'Blue'], 'vals': [5, 3], 'step': 1, 'max': 6}),
     ],
@@ -423,7 +423,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use the bar graph to show a bar for Run: 5.', correct_when='Builds it: a bar halfway between 4 and 6', tool={'k': 'barchart', 'cats': ['Swim', 'Run'], 'vals': [8, 0], 'step': 2, 'max': 10}),
         dict(mode='point', prompt='Point to the wrong bar.', correct_when='Points to Walk (it shows 5, the table says 3)', tool={'k': 'barchart', 'cats': ['Bus', 'Car', 'Walk'], 'vals': [4, 6, 5], 'step': 1, 'max': 7}),
         dict(mode='build', prompt='Use the bar graph to show the bars.', correct_when='Builds it: bars to 6, 7, 5 and 2', tool={'k': 'barchart', 'cats': ['Blue', 'Yellow', 'Green', 'Red'], 'vals': [0, 0, 0, 0], 'step': 1, 'max': 8}),
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 20; 5', tool={'k': 'barchart', 'cats': ['Blue', 'Yellow', 'Green', 'Red'], 'vals': [6, 7, 5, 2], 'step': 1, 'max': 8}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': '20 and ___.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 20; 5', tool={'k': 'barchart', 'cats': ['Blue', 'Yellow', 'Green', 'Red'], 'vals': [6, 7, 5, 2], 'step': 1, 'max': 8}),
     ],
     "exit": [
         dict(mode='build', prompt='Use the bar graph to show the bar for Pear.', correct_when='Builds it: a bar up to 5', tool={'k': 'barchart', 'cats': ['Apple', 'Pear'], 'vals': [3, 0], 'step': 1, 'max': 6}),

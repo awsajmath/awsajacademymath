@@ -420,7 +420,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[12, 13, 14], answer=13, correct_when='Shows 13 tens (the number cards): 13 tens', tool={'k': 'base10', 'a': 130, 'op': 'show'}),
-        dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ hundred ___ tens.', correct_when='Says 1 hundred 3 tens (or holds up the number cards): 1 hundred 3 tens', tool={'k': 'base10', 'a': 130, 'op': 'show'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ hundred ... tens.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '1 hundred ___ tens.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says 1 hundred 3 tens (or holds up the number cards): 1 hundred 3 tens', tool={'k': 'base10', 'a': 130, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 156 + 128 with your number cards.', choices=[283, 284, 285], answer=284, correct_when='Shows 284 (number cards, arrow cards or base ten): 284', tool={'k': 'base10', 'a': 156, 'b': 128, 'op': '+'}),
     ],
     "ido": [
@@ -441,7 +441,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 248 + 390 with your number cards.', choices=[637, 638, 639], answer=638, correct_when='Shows 638 (number cards, arrow cards or base ten): 638 stickers', tool={'k': 'base10', 'a': 248, 'b': 390, 'op': '+'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 13 ones and 10 tens: 2 exchanges. 603', tool={'k': 'base10', 'a': 345, 'b': 258, 'op': '+'}),
         dict(mode='say', prompt='Tell me your answer.', frame='Across a 10: 134 + 209, 375 + ___.', correct_when='Says it (or points while the adult says it): Across a 10: 134 + 209, 375 + 215 · Across a 100: 482 + 283, 794 + 114', tool={'k': 'base10', 'a': 482, 'op': 'show'}),
-        dict(mode='say', prompt='Tell me the missing digits.', frame='The missing digits are ___ and ___ and ___.', correct_when='Says them (or holds up the digit cards): 466 + 253 = 719 (6, 5, 7)', tool={'k': 'base10', 'a': 466, 'b': 253, 'op': '+'}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing digits are ___ and ... and ....', 'choices': [465, 466, 467], 'answer': 466, 'card': 'number'}, {'prompt': 'The missing digits are 466 and ___ and ....', 'choices': [252, 253, 254], 'answer': 253, 'card': 'number'}, {'prompt': 'The missing digits are 466 and 253 and ___.', 'choices': [718, 719, 720], 'answer': 719, 'card': 'number'}], correct_when='Says them (or holds up the digit cards): 466 + 253 = 719 (6, 5, 7)', tool={'k': 'base10', 'a': 466, 'b': 253, 'op': '+'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 277 + 114 with your number cards.', choices=[390, 391, 392], answer=391, correct_when='Shows 391 (number cards, arrow cards or base ten): Second turn 391 · 277 + 391 = 668 points', tool={'k': 'base10', 'a': 277, 'b': 114, 'op': '+'}),
     ],
     "exit": [

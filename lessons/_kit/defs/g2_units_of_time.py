@@ -371,13 +371,13 @@ set_nopencil(L, {
     "ido": [
         dict(mode='point', prompt='Point to the unit.', correct_when='Points to seconds', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1, 2]}),
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>', correct_when='Shows > (greater than): >', tool={'k': 'convert', 'pair': 'h-min', 'rows': [1]}),
-        dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___.', correct_when='Says it (or points while the adult says it): C, A, B', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1]}),
+        dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C'], 'answer': 'C', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C'], 'answer': 'A', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C'], 'answer': 'B', 'card': 'word'}], correct_when='Says it (or points while the adult says it): C, A, B', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1]}),
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the unit.', correct_when='Points to hours', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1, 2]}),
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>', correct_when='Shows > (greater than): >', tool={'k': 'convert', 'pair': 'h-min', 'rows': [1, 2]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 1 minute = 60 seconds. 59 seconds is shorter than 60 seconds.', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1]}),
-        dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___.', correct_when='Says it (or points while the adult says it): C, B, A', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1, 2]}),
+        dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C'], 'answer': 'C', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C'], 'answer': 'B', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C'], 'answer': 'A', 'card': 'word'}], correct_when='Says it (or points while the adult says it): C, B, A', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1, 2]}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the unit.', correct_when='Points to minutes', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1, 2]}),
@@ -385,12 +385,12 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the activity that takes longer.', correct_when='Points to cook dinner', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1, 2]}),
         dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='=', correct_when='Shows = (equal to): =', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1, 2]}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[0, 1, 2], answer=1, correct_when='Shows 1 hour (fingers or the 1 card): 1 hour', tool={'k': 'convert', 'pair': 'h-min', 'rows': [1]}),
-        dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___.', correct_when='Says it (or points while the adult says it): C, A, B', tool={'k': 'convert', 'pair': 'h-min', 'rows': [1]}),
+        dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C'], 'answer': 'C', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C'], 'answer': 'A', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C'], 'answer': 'B', 'card': 'word'}], correct_when='Says it (or points while the adult says it): C, A, B', tool={'k': 'convert', 'pair': 'h-min', 'rows': [1]}),
         dict(mode='say', prompt='Tell me your answer.', frame='Jo ___.', correct_when='Says it (or points while the adult says it): Jo wins. 22 seconds faster.', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. 3 days = 24 + 24 + 24 = 72 hours. 72 > 70.', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1, 2, 3]}),
     ],
     "exit": [
         dict(mode='point', prompt='Point to the unit.', correct_when='Points to seconds', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1, 2]}),
-        dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___.', correct_when='Says it (or points while the adult says it): B, C, A', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1, 2]}),
+        dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C'], 'answer': 'B', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C'], 'answer': 'C', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C'], 'answer': 'A', 'card': 'word'}], correct_when='Says it (or points while the adult says it): B, C, A', tool={'k': 'convert', 'pair': 'min-s', 'rows': [1, 2]}),
     ],
 })

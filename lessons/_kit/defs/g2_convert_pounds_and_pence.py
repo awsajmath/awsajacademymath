@@ -361,7 +361,7 @@ from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 70 + 30 with your number cards.', choices=[0, 100, 200], answer=100, correct_when='Shows 100 (number cards, arrow cards or base ten): 100', tool={'k': 'bundles', 'tens': 10, 'ones': 0}),
-        dict(mode='say', prompt='Tell me the missing numbers.', frame='The missing numbers are ___, ___.', correct_when='Says them (or points while the adult says them): 400, 500', tool={'k': 'numberline', 'from': 0, 'to': 500, 'step': 100, 'labels': 'all', 'marks': [400, 500]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [399, 400, 401], 'answer': 400, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [499, 500, 501], 'answer': 500, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 400, 500', tool={'k': 'numberline', 'from': 0, 'to': 500, 'step': 100, 'labels': 'all', 'marks': [400, 500]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[344, 345, 346], answer=345, correct_when='Shows 345 (number cards, arrow cards or base ten): 345', tool={'k': 'pvchart', 'digits': 345, 'cols': ['H', 'T', 'O']}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 4 × 5 with your number cards.', choices=[10, 20, 30], answer=20, correct_when='Shows 20 (the number cards): 20', tool={'k': 'array', 'rows': 4, 'cols': 5}),
     ],

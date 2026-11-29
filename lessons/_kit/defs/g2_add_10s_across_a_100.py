@@ -424,7 +424,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 100 − 70 with your number cards.', choices=[20, 30, 40], answer=30, correct_when='Shows 30 (the number cards): 30', tool={'k': 'base10', 'a': 100, 'b': 70, 'op': '-'}),
-        dict(mode='say', prompt='Tell me the missing numbers.', frame='The missing numbers are ___, ___.', correct_when='Says them (or points while the adult says them): 300, 310', tool={'k': 'numberline', 'from': 270, 'to': 320, 'step': 10, 'labels': [280, 290]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [299, 300, 301], 'answer': 300, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [309, 310, 311], 'answer': 310, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 300, 310', tool={'k': 'numberline', 'from': 270, 'to': 320, 'step': 10, 'labels': [280, 290]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[20, 30, 40], answer=30, correct_when='Shows 30 (the number cards): 30', tool={'k': 'base10', 'a': 50, 'op': 'show'}),
     ],
     "ido": [

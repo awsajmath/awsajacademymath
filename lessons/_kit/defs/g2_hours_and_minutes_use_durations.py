@@ -318,7 +318,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='tap', card='word', prompt='Point to the right time.', choices=['4:50 p.m.', '4:55 p.m.', '5:00 p.m.'], answer='4:55 p.m.', correct_when='Points to or taps 4:55 p.m.: 4:55 p.m.', tool={'k': 'clock', 'time': '4:10', 'to': '4:55'}),
         dict(mode='build', prompt='Use the clock to show the time 52 minutes later.', correct_when='Builds it: 12:41 (11 minutes to 12:00, then 41 more)', tool={'k': 'clock', 'time': '11:49', 'to': '12:41'}),
-        dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ hour and ___ minutes.', correct_when='Says 1 hour and 15 minutes (or holds up the number cards): 1 hour and 15 minutes', tool={'k': 'convert', 'pair': 'h-min', 'rows': [1, 2]}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ hour and ... minutes.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '1 hour and ___ minutes.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says 1 hour and 15 minutes (or holds up the number cards): 1 hour and 15 minutes', tool={'k': 'convert', 'pair': 'h-min', 'rows': [1, 2]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False: 75 minutes = 1 hour and 15 minutes, so 6:15 p.m.', tool={'k': 'clock', 'time': '5:00', 'to': '6:15'}),
     ],
     "youdo": [

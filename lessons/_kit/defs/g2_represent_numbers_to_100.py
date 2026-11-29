@@ -363,7 +363,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='point', prompt='Point to all the pictures that show 32.', correct_when='Points to A and C', tool={'k': 'bundles', 'tens': 3, 'ones': 2}),
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 1; 11', tool={'k': 'bundles', 'tens': 4, 'ones': 1}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '1 and ___.', 'choices': [10, 11, 12], 'answer': 11, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 1; 11', tool={'k': 'bundles', 'tens': 4, 'ones': 1}),
         dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ lines and ___ dots.', correct_when='Says 4 lines and 3 dots (or holds up the number cards): 4 lines and 3 dots. 4 tens and 3 ones.', tool={'k': 'bundles', 'tens': 4, 'ones': 3}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 4 tens and 3 ones is 43.', tool={'k': 'bundles', 'tens': 4, 'ones': 3}),
     ],
@@ -372,7 +372,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ tens and ___ ones.', correct_when='Says 3 tens and 7 ones (or holds up the number cards): 3 tens and 7 ones. 37.', tool={'k': 'bundles', 'tens': 3, 'ones': 7}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[63, 64, 65], answer=64, correct_when='Shows 64 (the number cards): 64', tool={'k': 'bundles', 'tens': 6, 'ones': 4}),
         dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ lines, ___ dots.', correct_when='Says 5 lines, 0 dots (or holds up the number cards): 5 lines, 0 dots. 5 tens and 0 ones.', tool={'k': 'bundles', 'tens': 5, 'ones': 0}),
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 7; 17', tool={'k': 'bundles', 'tens': 4, 'ones': 7}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [6, 7, 8], 'answer': 7, 'card': 'fingers'}, {'prompt': '7 and ___.', 'choices': [16, 17, 18], 'answer': 17, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 7; 17', tool={'k': 'bundles', 'tens': 4, 'ones': 7}),
         dict(mode='tap', card='number', prompt='Point to the right answer.', choices=[58, 85, 805], answer=85, correct_when='Points to or taps 85: b) 85', tool={'k': 'bundles', 'tens': 8, 'ones': 5}),
         dict(mode='hold_up', card='fingers', prompt='Show how many groups of 100 on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 tens (fingers or the 10 card): 10 tens; 10 tens = 1 group of 100 (100).', tool={'k': 'bundles', 'tens': 10, 'ones': 0}),
         dict(mode='build', prompt='Use bundles of tens to show the smallest 2-digit number.', correct_when='Builds it: 20. 0 tens is not a 2-digit number, so 2 goes in the tens.', tool={'k': 'bundles', 'tens': 2, 'ones': 0}),

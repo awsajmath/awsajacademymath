@@ -308,7 +308,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me the fractions.', frame='___, ___.', correct_when='Says them (or points to them on the line): 6 tenths, 7 tenths', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 10, 'labels': 'all', 'marks': []}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ fifths, ___ fifths.', correct_when='Says 3 fifths, 4 fifths (or holds up the number cards): 3 fifths, 4 fifths (and 5 fifths = 1)'),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ fifths.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '___ fifths.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}], correct_when='Says 3 fifths, 4 fifths (or holds up the number cards): 3 fifths, 4 fifths (and 5 fifths = 1)'),
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['3 sixths', '4 sixths', '5 sixths'], answer='4 sixths', correct_when='Points to or taps 4 sixths: 4 sixths', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 6, 'labels': 'all', 'marks': [0.6667]}),
     ],
 })

@@ -317,7 +317,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 36 + 27 with your number cards.', choices=[62, 63, 64], answer=63, correct_when='Shows 63 (the number cards): 63'),
     ],
     "prereq": [
-        dict(mode='say', prompt='Tell me the missing numbers.', frame='The missing numbers are ___, ___.', correct_when='Says them (or points while the adult says them): 8, 10', tool={'k': 'counters', 'n': 10, 'rows': 2}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': 'Show missing number 2.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}], correct_when='Says them (or points while the adult says them): 8, 10', tool={'k': 'counters', 'n': 10, 'rows': 2}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are the groups equal?', choices=['yes', 'no'], answer='no', correct_when='Shows no: not equal', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'total': 9}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 5 × 3 with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 (the number cards): 15', tool={'k': 'equalgroups', 'groups': 3, 'each': 5, 'total': 15}),
     ],

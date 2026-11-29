@@ -397,7 +397,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[50, 60, 70], answer=60, correct_when='Shows 60 (the number cards): 60', tool={'k': 'numbertrack', 'from': 90, 'to': 60}),
     ],
     "prereq": [
-        dict(mode='say', prompt='Tell me the missing numbers.', frame='The missing numbers are ___, ___.', correct_when='Says them (or points while the adult says them): 300, 290', tool={'k': 'base10', 'a': 320, 'op': 'show'}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [299, 300, 301], 'answer': 300, 'card': 'number'}, {'prompt': 'Show missing number 2.', 'choices': [289, 290, 291], 'answer': 290, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 300, 290', tool={'k': 'base10', 'a': 320, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 100 − 40 with your number cards.', choices=[50, 60, 70], answer=60, correct_when='Shows 60 (the number cards): 60', tool={'k': 'base10', 'a': 100, 'b': 40, 'op': '-'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[40, 50, 60], answer=50, correct_when='Shows 50 (the number cards): 50', tool={'k': 'partwhole', 'whole': 80, 'parts': [30, '?']}),
     ],

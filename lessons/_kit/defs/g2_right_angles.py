@@ -356,7 +356,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is this a right angle?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. It is turned, but the checker fits.', tool={'k': 'angle', 'deg': 90, 'hideDeg': True}),
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 1. 4.', tool={'k': 'turns', 'start': 'up', 'turn': 4, 'dir': 'clockwise'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '1 and ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 1. 4.', tool={'k': 'turns', 'start': 'up', 'turn': 4, 'dir': 'clockwise'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many right angles on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'shapes2d', 'shape': 'rectangle', 'show': ['angles']}),
     ],
     "wedo": [
@@ -375,7 +375,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your answer.', frame='A quarter turn is ___ right angle.', correct_when='Says it (or points while the adult says it): A quarter turn is 1 right angle. A half turn is 2. 1 + 2 = 3 right angles.', tool={'k': 'turns', 'start': 'up', 'turn': 3, 'dir': 'clockwise'}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 1. 4.', tool={'k': 'turns', 'start': 'up', 'turn': 4, 'dir': 'clockwise'}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '1 and ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 1. 4.', tool={'k': 'turns', 'start': 'up', 'turn': 4, 'dir': 'clockwise'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: how do you know?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. The checker fits. It is a quarter turn.', tool={'k': 'angle', 'deg': 90, 'hideDeg': True}),
     ],
 })
