@@ -181,8 +181,9 @@ async function site(b, W, H) {
   await inv(p, `${L} intervention page`);
   await shot(p, `page-intervention-${W}`);
   await p.click('.pw-tile[data-strand=measurement]'); await p.waitForSelector('.pw-rung', { timeout: 10000 });
-  const lad = await p.evaluate(() => ({ url: location.pathname, rungs: [...document.querySelectorAll('.pw-rung')].map(r => r.dataset.grade), links: [...document.querySelectorAll('.pw-ls a')].map(a => new URL(a.href).pathname) }));
+  const lad = await p.evaluate(() => ({ url: location.pathname, rungs: [...document.querySelectorAll('.pw-rung')].map(r => r.dataset.grade), links: [...document.querySelectorAll('.pw-ls a')].map(a => new URL(a.href).pathname.replace(/group\.html$/, '')), rows: [...document.querySelectorAll('.pw-lr')].map(r => [...r.querySelectorAll('a')].map(a => a.textContent).join('|')) }));
   ok(/\/lessons\/intervention\/measurement\/$/.test(lad.url) && lad.rungs[0] === 'PK' && lad.rungs[lad.rungs.length - 1] === 'G5' && lad.links.length > 10, `${L}: /lessons/intervention/measurement/ is the ladder ${JSON.stringify(lad.rungs)}`);
+  ok(lad.rows.length > 10 && lad.rows.every(x => /^(Sheet\|)?Slides\|Print\|Group$/.test(x)), `${L}: every ladder lesson has the grade level buttons: Sheet, Slides, Print, Group (${lad.rows[0]})`);
   const miss2 = lad.links.filter(h => !fs.existsSync(path.join(ROOT, decodeURIComponent(h), 'index.html')));
   ok(!miss2.length, `${L}: ladder page links are real lessons (${miss2.slice(0, 2).join(', ')})`);
   // strand tests (Phase 3): "When to give the assessments", Form A / B and keys, each a real file; a test row on every rung

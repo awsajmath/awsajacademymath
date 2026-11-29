@@ -67,3 +67,11 @@ h1{display:flex;align-items:center;gap:12px;font-size:32px;margin:14px 0 6px}
 :root:not([data-theme="light"]) .pw-stest{background:#3A2F14;border-color:#E0A93A}:root:not([data-theme="light"]) .pw-stest h2,:root:not([data-theme="light"]) .pw-stest p{color:#F5DFA8}
 :root:not([data-theme="light"]) .pw-stest .pw-tb{background:#1C232B;color:#F5DFA8;border-color:#E0A93A}}
 @media (max-width:600px){.pw-oc{margin-left:0}.pw-rh .pw-cnt{flex-basis:100%}}
+
+/* lesson buttons: the same four as the grade level pathway */
+.pw-lr{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.pw-lr+.pw-lr{margin-top:6px}
+.pw-lt{flex:1 1 100%;font-weight:600;font-size:15px}
+.pw-lb{min-height:48px}
+.pw-lb.pri{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.pw-lb.pri:hover{opacity:.9}

@@ -8,7 +8,8 @@
   const P = {
     dots: 'M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M6 18h.01M12 18h.01M18 18h.01', plusminus: 'M7 4v8M3 8h8M14 17h7',
     times: 'M5 5l6 6M11 5l-6 6M14 15h7M17.5 12v.01M17.5 18v.01', bars: 'M4 6h16v4H4zM4 14h7v4H4zM13 14h7v4h-7z', ruler: 'M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2',
-    shape: 'M12 3l9 16H3z', chart: 'M4 20V10M10 20V4M16 20v-7M2 20h20', play: 'M7 4l13 8-13 8z', home: 'M3 11l9-7 9 7M5 10v10h14V10', prev: 'M15 5l-7 7 7 7', info: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v5M12 8v.01', 'file-check': 'M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z M14 2v5a1 1 0 0 0 1 1h5 M9 15l2 2 4-4', 'chevron-down': 'M6 9l6 6 6-6', 'chevrons-up-down': 'M7 15l5 5 5-5 M7 9l5-5 5 5', 'chevrons-down-up': 'M7 20l5-5 5 5 M7 4l5 5 5-5'
+    shape: 'M12 3l9 16H3z', sheet: 'M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7zM14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8',
+    print: 'M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6M7 14h10v8H7z', group: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75', chart: 'M4 20V10M10 20V4M16 20v-7M2 20h20', play: 'M7 4l13 8-13 8z', home: 'M3 11l9-7 9 7M5 10v10h14V10', prev: 'M15 5l-7 7 7 7', info: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v5M12 8v.01', 'file-check': 'M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z M14 2v5a1 1 0 0 0 1 1h5 M9 15l2 2 4-4', 'chevron-down': 'M6 9l6 6 6-6', 'chevrons-up-down': 'M7 15l5 5 5-5 M7 9l5-5 5 5', 'chevrons-down-up': 'M7 20l5-5 5 5 M7 4l5 5 5-5'
   };
   const ic = (n, s = 22) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${P[n] || P.dots}"/></svg>`;
   const GC = { PK: ['#F2C8A0', '#1A1614'], K: ['#F6C96A', '#1A1614'], G1: ['#E86A5C', '#FFF7F3'], G2: ['#9AB88B', '#0F1C10'], G3: ['#7A9AC2', '#0B1A2E'], G4: ['#C291B8', '#1A0F18'], G5: ['#8B7FC0', '#F5F3FB'] };
@@ -30,6 +31,15 @@
     const href = x => (x.strand === s.id ? '' : `${up}${x.strand}/`) + '#step-' + x.step;
     const chips = (lab, l) => l && l.length ? `<p class="pw-links"><b>${lab}</b> ${l.map(x => `<a href="${href(x)}">${esc(x.title)}${x.strand !== s.id ? ` <small>(${esc((pw.strands.find(q => q.id === x.strand) || {}).name || x.strand)})</small>` : ''}</a>`).join(' ')}</p>` : '';
     const links = st => chips('Builds on:', st.builds_on) + chips('Needed for:', st.needed_for);
+    // each lesson: the same buttons as the grade level pathway (Sheet, Slides, Print, Group); a step with two lessons names each
+    const US = t => String(t).replace(/\b(R|r)ecognis/g, '$1ecogniz').replace(/\b(O|o)rganis/g, '$1rganiz').replace(/\b(C|c)olour/g, '$1olor').replace(/metre/g, 'meter').replace(/Metre/g, 'Meter').replace(/litre/g, 'liter').replace(/Litre/g, 'Liter');
+    const lb = (h, n, label, title, cls, data) => `<a class="pw-btn pw-lb${cls ? ' ' + cls : ''}" href="${h}" target="_blank" rel="noreferrer" title="${title}"${data}>${ic(n, 18)}${label}</a>`;
+    const lrow = (l, id, st) => { const p = ROOT + l.path, d = ` data-lesson="${esc(id)}"`;
+      return `<div class="pw-lr">${st.lessons.length > 1 ? `<span class="pw-lt">${esc(US(l.title))}</span>` : ''}` +
+        (l.sheet ? lb(p + '#sheet', 'sheet', 'Sheet', 'The student sheet, in the lesson (Sheet view)', '', d) : '') +
+        lb(p + '#slides', 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', d) +
+        lb(p + '#print', 'print', 'Print', 'Print: tick the parts you want, then print or save as PDF', '', d) +
+        lb(p + 'group.html', 'group', 'Group', 'Group view: one page for the adult leading one group', '', d) + `</div>`; };
     // assessments: the strand test (top), and on each rung its rung tests and the grade-level unit tests (optional)
     const A = window.AwsajAssess, T = AT.T || {};
     const tl = l => `<a class="pw-btn pw-tb" href="${ROOT}${esc(l.href)}" target="_blank" rel="noreferrer">${esc(l.label)}</a>`;
@@ -55,7 +65,7 @@
     main.innerHTML = top + `<h1>${ic(s.icon, 32)} ${esc(s.name)}</h1><p class="pw-about">${esc(s.about)}</p>` + stPanel + banner + when + draft + views +
       `<ol class="pw-ladder">` + s.rungs.map(r => { const c = GC[r.grade] || ['#ddd', '#111'];
         const step = st => `<li id="step-${esc(st.step)}" class="pw-step ${st.kind}${st.critical || st.connection ? ' crit' : ''}" data-kind="${st.kind}" data-critical="${st.critical ? 1 : st.connection ? 2 : 0}"><div class="pw-sh"><span class="pw-code">${esc(st.ccss)}</span>${st.critical ? `<span class="pw-crit" title="${st.critical_from ? 'Essential pacing step (no power standards are marked for this grade)' : 'Power standard on the pacing guide'}">Critical</span>` : ''}${st.connection ? `<span class="pw-conn" title="Not a power standard, but a critical step needs it first">Connection</span>` : ''}<span>${esc(st.title)}</span>${st.unit ? `<span class="pw-unit">${esc(st.unit)}${st.unit_name ? ' · ' + esc(st.unit_name) : ''}</span>` : ''}</div>
-          ${links(st)}<div class="pw-ls">${st.lessons.map(id => { const l = by[id]; return l ? `<a class="pw-btn" href="${ROOT}${l.path}#slides" target="_blank" rel="noreferrer" data-lesson="${esc(id)}">${ic('play', 16)}${esc(l.title)}</a>` : `<span class="pw-nb">${esc(id.replace(/_/g, ' '))} (not built yet)</span>`; }).join('')}</div></li>`;
+          ${links(st)}<div class="pw-ls">${st.lessons.map(id => { const l = by[id]; return l ? lrow(l, id, st) : `<span class="pw-nb">${esc(US(id.replace(/_/g, ' ')))} (not built yet)</span>`; }).join('')}</div></li>`;
         const RT = rungTests(r) || { bar: '', opt: '' };
         return `<li class="pw-rung" data-grade="${r.grade}" data-open="0"><button type="button" class="pw-rh" aria-expanded="false"><span class="pw-g" style="background:${c[0]};color:${c[1]}">${esc(r.grade === 'PK' ? 'PK4' : r.grade.replace('G', ''))}</span><b>${esc(r.name)}</b><span class="pw-cnt">${r.steps.filter(x => x.critical).length} critical + ${r.steps.filter(x => x.connection).length} connections · ${r.steps.length} in the full chain</span><span class="pw-chev">${ic('chevron-down', 24)}</span></button>${RT.bar}<div class="pw-body">${RT.opt}<ol>${r.steps.map(step).join('')}</ol></div></li>`; }).join('') + `</ol>`;
     // rungs: closed by default (Tim, 29 Nov); the open ones are remembered on this device; a #step- link opens its rung
