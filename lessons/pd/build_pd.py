@@ -143,14 +143,14 @@ def main():
         f.write(CSS.lstrip())
     tiles = ''.join(f'<a class="tile" href="{slug}.html" data-guide="{slug}"><b>{html.escape(t)}</b><span>{html.escape(sub)}</span></a>' for slug, t, sub, _ in GUIDES)
     tiles += '<a class="tile" href="lesson-flow.html" data-guide="lesson-flow"><b>Printable: the 45-minute lesson flow</b><span>One page for every classroom.</span></a>'
-    QG = [('b', 'quick-guide-b-two-pathways', 'The two pathways and the decision points'), ('c', 'quick-guide-c-assessments', 'Assessments'),
+    QG = [('b', 'quick-guide-b-two-pathways', 'The two pathways and the decision points'), ('c', 'quick-guide-c-assessments', 'Assessments'), ('g', 'quick-guide-g-strand-record', 'Using the strand record (Google Sheet)'),
           ('a', 'quick-guide-a-lesson-on-the-board', 'Navigating a lesson on the board'), ('f', 'quick-guide-f-no-writing-access', 'No writing access: teacher guide'),
           ('d', 'quick-guide-d-printing', 'Printing'), ('e', 'quick-guide-e-leading-a-group', 'For instructional assistants: leading a group')]
     qtiles = ''.join(f'<a class="tile" href="guides/{f}.pdf" target="_blank" rel="noopener" data-quick="{l}"><b>{html.escape(t)}</b><span>Quick guide {l} · PDF, one page</span></a>' for l, f, t in QG)
     idx = ('<h1>Professional development</h1><p class="sub">Short guides for teachers and instructional assistants. '
            'The curriculum lead runs the PD sessions; these pages are what the sessions point to.</p>'
            '<h2 style="margin-top:22px">Quick guides: one page each, to print or keep</h2>'
-           '<p class="sub"><a class="b" href="guides/pd-quick-guides-all.pdf" target="_blank" rel="noopener"><b>All the quick guides in one PDF</b> (7 pages, with contents)</a></p>'
+           '<p class="sub"><a class="b" href="guides/pd-quick-guides-all.pdf" target="_blank" rel="noopener"><b>All the quick guides in one PDF</b> (8 pages, with contents)</a></p>'
            f'<div class="tiles">{qtiles}</div>'
            '<h2 style="margin-top:22px">Guides on the website</h2>'
            f'<div class="tiles">{tiles}</div>')

@@ -192,9 +192,40 @@ G.append(('e', 'Quick guide e - For instructional assistants - leading a group',
 <div class="tips"><b>Stuck?</b> Ask your teacher first, then the grade band teacher leaders.</div>
 </div>"""))
 
-ORDER = ['b', 'c', 'a', 'f', 'd', 'e']
+G.append(('g', 'Quick guide g - Using the strand record (Google Sheet)', '📊', 'Using the strand record',
+ 'One Google Sheet per school per year, in the school Drive, kept by the curriculum lead. The Forms fill it in; you type only in the light blue cells.', """
+<div class="cols">
+<h2>1. Before the unit</h2>
+<ul><li><b>Unit Plan</b> tab: add the unit and its dates, and pick the class's pacing: Standard, Priority or Essential.</li>
+<li>Your <b>grade tab</b> (PK, KG, G1 to G5): one row per student: School ID (a new student uses their Qatar ID until the School ID is issued), class, name and support.</li></ul>
+<h2>2. Day 1: the pre-tests</h2>
+<ol><li>Give the strand test and the lesson pre-test on their Google Form.</li>
+<li>The first question asks how it is being taken: <b>Student online</b>, <b>Teacher entered paper copy</b> or <b>Teacher read aloud</b>.</li>
+<li>Students type their School ID and name. No sign-in.</li>
+<li>Scores arrive on the <b>Strand Tests</b> and <b>Lesson Tests</b> tabs, and your grade tab updates by itself.</li></ol>
+<h2>3. Read your grade tab</h2>
+<table><tr><td class="ic">🟩</td><td class="k">Green</td><td>At or above grade in that strand.</td></tr>
+<tr><td class="ic">🟨</td><td class="k">Amber</td><td>1 or 2 grades below.</td></tr>
+<tr><td class="ic">🟥</td><td class="k">Red</td><td>3 or more grades below.</td></tr></table>
+<ul><li><b>Recommended</b> shows what this unit's strand pre-test suggests, for example “Grade level, support from G4” or “Intervention, start at G2”.</li>
+<li><b>Extra lower-grade check</b> (optional) never replaces the grade-level score.</li></ul>
+<h2>4. Decide, then type (light blue cells)</h2>
+<table><tr><td class="ic">🛤️</td><td class="k">Stream</td><td>Grade level stream or Intervention stream, decided with the grade band teacher leaders.</td></tr>
+<tr><td class="ic">🔤</td><td class="k">Group</td><td>A letter. Nearby Intervention students share a letter; a group starts at its lowest member's level.</td></tr>
+<tr><td class="ic">👩‍🏫</td><td class="k">Taught by</td><td>Teacher or instructional assistant.</td></tr></table>
+<h2>5. Plan the groups</h2>
+<ul><li><b>Groups</b> tab: pick the unit and the class at the top. It gives the planner lines: group, number of students, start level, level taught and who teaches it.</li>
+<li>Copy the lines into the website's group planner. Levels only: names stay in this Sheet.</li></ul>
+<h2>6. Last day, and the report card</h2>
+<ul><li>Give the post-tests the same way. <b>Unit Results</b> keeps every unit; at the next unit the stream, group and taught by move to <b>Stream Decisions</b> and clear for the new unit.</li>
+<li><b>Student Report</b>: pick a School ID to see one student's strand levels and units, with the report card line. Grade level units are marked; Intervention units are not marked, and the comment says what the student is learning and at which grade.</li>
+<li><b>Summary</b>: by grade and class.</li></ul>
+<div class="tips"><b>Keep it clean.</b> Type only in the light blue cells. An ID that does not match a student shows on <b>ID Check</b>: fix it there or ask the curriculum lead. Rows marked SAMPLE are examples. Student names and results stay in this Sheet, never on the website.</div>
+</div>"""))
+
+ORDER = ['b', 'c', 'g', 'a', 'f', 'd', 'e']
 NAMES = {'b': 'The two pathways and the decision points', 'c': 'Assessments', 'a': 'Navigating a lesson on the board',
-         'f': 'No writing access: teacher guide', 'd': 'Printing', 'e': 'For instructional assistants: leading a group'}
+         'f': 'No writing access: teacher guide', 'd': 'Printing', 'e': 'For instructional assistants: leading a group', 'g': 'Using the strand record (Google Sheet)'}
 
 def page(letter, emoji, title, sub, body):
     return (f'<h1>{emoji} {title}</h1><p class="sub">{sub}</p>{body}'
