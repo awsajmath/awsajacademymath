@@ -147,7 +147,12 @@
        "points": 1,
        "help": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-pre-1.png",
        "source_lesson": {
@@ -167,10 +172,15 @@
        "ccss": [
         "2.MD.C.8"
        ],
+<<<<<<< HEAD
        "prompt": "Write or =.",
        "form_prompt": "Write or =. A ___ B",
        "form": "as on paper",
        "kind": "number",
+=======
+       "prompt": "Write <, > or =.",
+       "kind": "text",
+>>>>>>> assess-check
        "choices": [],
        "answer": "55",
        "accept": [
@@ -179,9 +189,15 @@
        "paper_answer": "=",
        "answer_full": "= (both QR 10 and 55 dh)",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "answer_line": "A ___ B",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-pre-2.png",
        "source_lesson": {
@@ -201,9 +217,13 @@
        "ccss": [
         "2.MD.C.8"
        ],
+<<<<<<< HEAD
        "prompt": "Write or =.",
        "form_prompt": "Write or =. QR 40 and 7 dh ___ QR 40 and 3 dh",
        "form": "as on paper",
+=======
+       "prompt": "Write <, > or =.",
+>>>>>>> assess-check
        "kind": "text",
        "choices": [],
        "answer": ">",
@@ -213,11 +233,17 @@
        "paper_answer": ">",
        "answer_full": ">",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write or =.\" Read the answer line: \"QR 40 and 7 dh blank QR 40 and 3 dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"QR 40 and 7 dh blank QR 40 and 3 dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"QR 40 and 7 dh blank QR 40 and 3 dh\". Do not read out numbers that are only in the picture.",
+       "answer_line": "QR 40 and 7 dh ___ QR 40 and 3 dh",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Compare_amounts_of_money",
         "title": "Compare amounts of money",
@@ -244,9 +270,13 @@
        "ccss": [
         "2.MD.C.8"
        ],
+<<<<<<< HEAD
        "prompt": "Order from greatest to smallest. Write the letters.",
        "form_prompt": "Order from greatest to smallest. Write the letters. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
+=======
+       "prompt": "Write <, > or =.",
+>>>>>>> assess-check
        "kind": "text",
        "choices": [],
        "answer": "D; B; C; A",
@@ -258,9 +288,15 @@
        "paper_answer": "D, B, C, A",
        "answer_full": "D, B, C, A (QR 55 and 5 dh, QR 50 and 50 dh, QR 5 and 50 dh, QR 5 and 5 dh)",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Order from greatest to smallest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order from greatest to smallest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "answer_line": "A ___ B",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-post-1.png",
        "source_lesson": {
@@ -292,11 +328,19 @@
        "paper_answer": ">",
        "answer_full": ">",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write or =.\" Read the answer line: \"QR 7 and 43 dh blank QR 7 and 34 dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"QR 7 and 43 dh blank QR 7 and 34 dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-post-2.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G3_Compare_amounts_of_money",
         "title": "Compare amounts of money",
@@ -326,11 +370,19 @@
        "paper_answer": "<",
        "answer_full": "<",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write or =.\" Read the answer line: \"QR 4 and 7 dh blank QR 4 and 70 dh\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"QR 4 and 7 dh blank QR 4 and 70 dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-money/img/G3_MD_3-standard-post-3.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G3_Compare_amounts_of_money",
         "title": "Compare amounts of money",

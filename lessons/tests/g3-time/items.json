@@ -132,20 +132,33 @@
         "3.MD.A.1"
        ],
        "prompt": "Complete.",
+<<<<<<< HEAD
        "form_prompt": "Complete. 5 weeks = ___ days",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "35",
+=======
+       "kind": "number",
+       "choices": [],
+       "answer": "35",
+       "answer_full": "35",
+>>>>>>> assess-check
        "accept": [
         "35"
        ],
        "paper_answer": "35",
        "answer_full": "35",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5 weeks = ___ days",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-pre-1.png",
        "source_lesson": {
@@ -179,9 +192,14 @@
        "points": 1,
        "help": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "4 minutes = ___ seconds",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -213,7 +231,12 @@
        "points": 1,
        "help": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-pre-3.png",
        "source_lesson": {
@@ -250,7 +273,12 @@
        "points": 1,
        "help": "Say: \"Write 8:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 8:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -273,6 +301,7 @@
         "3.MD.A.1"
        ],
        "prompt": "Write 15:00 as a 12-hour time.",
+<<<<<<< HEAD
        "form_prompt": "Write 15:00 as a 12-hour time. ___ p.m.",
        "form": "as on paper",
        "kind": "time",
@@ -280,13 +309,27 @@
        "answer": "3:00",
        "accept": [
         "3:00"
+=======
+       "kind": "text",
+       "choices": [],
+       "answer": "3:00 p.m",
+       "answer_full": "3:00 p.m.",
+       "accept": [
+        "3:00 p.m"
+>>>>>>> assess-check
        ],
        "paper_answer": "3:00 p.m",
        "answer_full": "3:00 p.m.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write 15:00 as a 12-hour time.\" Point to the picture. Read the answer line: \"blank p.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 15:00 as a 12-hour time.\" Point to the picture. Read the answer line: \"blank p.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write 15:00 as a 12-hour time.\" Point to the picture. Read the answer line: \"blank p.m.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ p.m.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-pre-5.png",
        "source_lesson": {
@@ -316,11 +359,18 @@
         "3.MD.A.1"
        ],
        "prompt": "Write the days.",
+<<<<<<< HEAD
        "form_prompt": "Write the days.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "31; 30",
+=======
+       "kind": "text",
+       "choices": [],
+       "answer": "31; 30",
+       "answer_full": "31; 30",
+>>>>>>> assess-check
        "accept": [
         "31; 30",
         "31, 30"
@@ -328,9 +378,15 @@
        "paper_answer": "31; 30",
        "answer_full": "31; 30",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-post-1.png",
        "source_lesson": {
@@ -367,9 +423,14 @@
        "points": 1,
        "help": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "360 seconds 5 minutes",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -401,7 +462,12 @@
        "points": 1,
        "help": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-post-3.png",
        "source_lesson": {
@@ -438,7 +504,12 @@
        "points": 1,
        "help": "Say: \"Write 7:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 7:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -461,6 +532,7 @@
         "3.MD.A.1"
        ],
        "prompt": "Write 07:20 as a 12-hour time.",
+<<<<<<< HEAD
        "form_prompt": "Write 07:20 as a 12-hour time. ___ a.m.",
        "form": "as on paper",
        "kind": "time",
@@ -468,13 +540,27 @@
        "answer": "7:20",
        "accept": [
         "7:20"
+=======
+       "kind": "text",
+       "choices": [],
+       "answer": "7:20 a.m",
+       "answer_full": "7:20 a.m.",
+       "accept": [
+        "7:20 a.m"
+>>>>>>> assess-check
        ],
        "paper_answer": "7:20 a.m",
        "answer_full": "7:20 a.m.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write 07:20 as a 12-hour time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 07:20 as a 12-hour time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write 07:20 as a 12-hour time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-standard-post-5.png",
        "source_lesson": {
@@ -565,8 +651,17 @@
      {
       "level": "WARN",
       "where": "G3.MD.4 Priority post 1",
+<<<<<<< HEAD
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Years_months_weeks_and_days as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Priority post 2",
+=======
+>>>>>>> assess-check
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Years_months_weeks_and_days as the lesson has it"
      },
      {
       "level": "WARN",
@@ -616,7 +711,12 @@
        "points": 1,
        "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "5 weeks = ___ days",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-1.png",
        "source_lesson": {
@@ -637,21 +737,35 @@
         "3.MD.A.1"
        ],
        "prompt": "Write the days.",
+<<<<<<< HEAD
        "form_prompt": "Write the days.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "31; 30",
+=======
+       "kind": "text",
+       "choices": [],
+       "answer": "31; 30",
+       "answer_full": "31; 30",
+>>>>>>> assess-check
        "accept": [
         "31; 30",
         "31, 30"
        ],
+<<<<<<< HEAD
        "paper_answer": "31; 30",
        "answer_full": "31; 30",
        "points": 1,
        "help": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "points": 1,
+       "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-2.png",
        "source_lesson": {
@@ -685,9 +799,14 @@
        "points": 1,
        "help": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "4 minutes = ___ seconds",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -722,9 +841,14 @@
        "points": 1,
        "help": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "360 seconds 5 minutes",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -756,7 +880,12 @@
        "points": 1,
        "help": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-5.png",
        "source_lesson": {
@@ -793,7 +922,12 @@
        "points": 1,
        "help": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-pre-6.png",
        "source_lesson": {
@@ -829,7 +963,12 @@
        "points": 1,
        "help": "Say: \"Write 8:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 8:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -865,7 +1004,12 @@
        "points": 1,
        "help": "Say: \"Write 7:30 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 7:30 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -896,6 +1040,7 @@
        "ccss": [
         "3.MD.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "Complete.",
        "form_prompt": "Complete. 6 weeks = (a) ___ days 60 months = (b) ___ years Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -935,6 +1080,10 @@
        "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
+=======
+       "prompt": "Write the days.",
+       "kind": "text",
+>>>>>>> assess-check
        "choices": [],
        "answer": "1",
        "accept": [
@@ -943,9 +1092,46 @@
        "paper_answer": "14, 28, 42",
        "answer_full": "14, 28, 42",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-1.png",
+       "source_lesson": {
+        "id": "G3_Years_months_weeks_and_days",
+        "title": "Years, months, weeks and days",
+        "url": "/lessons/g3-years-months-weeks-and-days/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "ttable"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_4-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "kind": "text",
+       "choices": [],
+       "answer": "14, 28, 42",
+       "answer_full": "14, 28, 42",
+       "accept": [
+        "14, 28, 42"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-2.png",
        "source_lesson": {
@@ -977,11 +1163,17 @@
        "paper_answer": "120",
        "answer_full": "120",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert 2 minutes to seconds.\" Read the answer line: \"2 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 2 minutes to seconds.\" Read the answer line: \"2 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
+       "answer_line": "360 seconds 5 minutes",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -1011,11 +1203,17 @@
        "paper_answer": "72",
        "answer_full": "72",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert 3 days to hours.\" Read the answer line: \"3 days = blank hours\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 3 days to hours.\" Read the answer line: \"3 days = blank hours\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 minutes = ___ seconds",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -1047,7 +1245,12 @@
        "points": 1,
        "help": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-5.png",
        "source_lesson": {
@@ -1084,7 +1287,12 @@
        "points": 1,
        "help": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-6.png",
        "source_lesson": {
@@ -1120,7 +1328,12 @@
        "points": 1,
        "help": "Say: \"Write 7:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 7:10 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1156,7 +1369,12 @@
        "points": 1,
        "help": "Say: \"Write 8:30 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 8:30 a.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
        "image": null,
        "source_lesson": {
@@ -1240,8 +1458,17 @@
      {
       "level": "WARN",
       "where": "G3.MD.4 Essential post 1",
+<<<<<<< HEAD
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Years_months_weeks_and_days as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.4 Essential post 2",
+=======
+>>>>>>> assess-check
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Years_months_weeks_and_days as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1291,7 +1518,12 @@
        "points": 1,
        "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"5 weeks = blank days\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "5 weeks = ___ days",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-1.png",
        "source_lesson": {
@@ -1312,21 +1544,35 @@
         "3.MD.A.1"
        ],
        "prompt": "Write the days.",
+<<<<<<< HEAD
        "form_prompt": "Write the days.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "31; 30",
+=======
+       "kind": "text",
+       "choices": [],
+       "answer": "31; 30",
+       "answer_full": "31; 30",
+>>>>>>> assess-check
        "accept": [
         "31; 30",
         "31, 30"
        ],
+<<<<<<< HEAD
        "paper_answer": "31; 30",
        "answer_full": "31; 30",
        "points": 1,
        "help": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "points": 1,
+       "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-2.png",
        "source_lesson": {
@@ -1360,9 +1606,14 @@
        "points": 1,
        "help": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "4 minutes = ___ seconds",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -1397,9 +1648,14 @@
        "points": 1,
        "help": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "360 seconds 5 minutes",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -1431,7 +1687,12 @@
        "points": 1,
        "help": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-5.png",
        "source_lesson": {
@@ -1468,7 +1729,12 @@
        "points": 1,
        "help": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-pre-6.png",
        "source_lesson": {
@@ -1499,6 +1765,7 @@
        "ccss": [
         "3.MD.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "Complete.",
        "form_prompt": "Complete. 6 weeks = (a) ___ days 60 months = (b) ___ years Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1538,6 +1805,10 @@
        "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
+=======
+       "prompt": "Write the days.",
+       "kind": "text",
+>>>>>>> assess-check
        "choices": [],
        "answer": "1",
        "accept": [
@@ -1546,9 +1817,46 @@
        "paper_answer": "14, 28, 42",
        "answer_full": "14, 28, 42",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write the days.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-1.png",
+       "source_lesson": {
+        "id": "G3_Years_months_weeks_and_days",
+        "title": "Years, months, weeks and days",
+        "url": "/lessons/g3-years-months-weeks-and-days/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "ttable"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_4-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "kind": "text",
+       "choices": [],
+       "answer": "14, 28, 42",
+       "answer_full": "14, 28, 42",
+       "accept": [
+        "14, 28, 42"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-2.png",
        "source_lesson": {
@@ -1580,11 +1888,17 @@
        "paper_answer": "120",
        "answer_full": "120",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert 2 minutes to seconds.\" Read the answer line: \"2 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 2 minutes to seconds.\" Read the answer line: \"2 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
+       "answer_line": "360 seconds 5 minutes",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -1614,11 +1928,17 @@
        "paper_answer": "72",
        "answer_full": "72",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert 3 days to hours.\" Read the answer line: \"3 days = blank hours\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 3 days to hours.\" Read the answer line: \"3 days = blank hours\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 minutes = ___ seconds",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
@@ -1650,7 +1970,12 @@
        "points": 1,
        "help": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-5.png",
        "source_lesson": {
@@ -1687,7 +2012,12 @@
        "points": 1,
        "help": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"It is morning. Write the digital time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-6.png",
        "source_lesson": {

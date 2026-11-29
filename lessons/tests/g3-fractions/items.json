@@ -71,8 +71,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 16,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Understand_the_whole as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G3.NF.1 Standard pre 2",
@@ -117,9 +123,19 @@
      },
      {
       "level": "WARN",
-      "where": "G3.NF.1 Standard post 2",
+      "where": "G3.NF.1 Standard post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G3_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Standard post 2",
+      "rule": "numbers",
+<<<<<<< HEAD
+      "msg": "no number to change: You Do 4 of G3_Understand_the_whole as the lesson has it"
+=======
+      "msg": "no number to change: You Do 1 of G3_Understand_the_whole as the lesson has it"
+>>>>>>> assess-check
      },
      {
       "level": "WARN",
@@ -178,16 +194,28 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
+<<<<<<< HEAD
        "answer": "8 equal",
        "accept": [
         "8 equal"
+=======
+       "answer": "6 equal parts",
+       "answer_full": "6 equal parts. Each part is 1/6.",
+       "accept": [
+        "6 equal parts"
+>>>>>>> assess-check
        ],
        "paper_answer": "8 equal parts",
        "answer_full": "8 equal parts. Each part is 1/8.",
        "points": 1,
        "help": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ parts",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-1.png",
        "source_lesson": {
@@ -198,10 +226,8 @@
         "problem": "You Do 1",
         "helper": "BAR"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "8"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_NF_1-standard-pre-2",
@@ -227,9 +253,15 @@
        "paper_answer": "A and C",
        "answer_full": "A and C",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"All the parts are shaded. Write the fraction.\" Point to the picture. Read the answer line: \"blank blank = 1 whole\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ ___ = 1 whole",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-2.png",
        "source_lesson": {
@@ -264,7 +296,12 @@
        "points": 1,
        "help": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ quarters",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-3.png",
        "source_lesson": {
@@ -299,7 +336,12 @@
        "points": 1,
        "help": "Say: \"Circle the improper fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the improper fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-4.png",
        "source_lesson": {
@@ -334,7 +376,12 @@
        "points": 1,
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-5.png",
        "source_lesson": {
@@ -369,7 +416,12 @@
        "points": 1,
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-6.png",
        "source_lesson": {
@@ -403,7 +455,12 @@
        "points": 1,
        "help": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-7.png",
        "source_lesson": {
@@ -437,7 +494,12 @@
        "points": 1,
        "help": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-8.png",
        "source_lesson": {
@@ -466,6 +528,7 @@
        "ccss": [
         "3.NF.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "How many equal parts make 1 whole? Write each part.",
        "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
        "form": "as on paper",
@@ -474,13 +537,28 @@
        "answer": "4 equal",
        "accept": [
         "4 equal"
+=======
+       "prompt": "Shade more parts to make 1 whole.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
+       "accept": [
+        "1"
+>>>>>>> assess-check
        ],
        "paper_answer": "4 equal parts",
        "answer_full": "4 equal parts. Each part is 1/4.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank blank = 1\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5/8 + ___ ___ = 1",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-1.png",
        "source_lesson": {
@@ -488,13 +566,11 @@
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
         "week": "W07",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "BAR"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_NF_1-standard-post-2",
@@ -502,6 +578,7 @@
        "ccss": [
         "3.NF.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "Shade more parts to make 1 whole.",
        "form_prompt": "Shade more parts to make 1 whole. 5/8 + (a) ___ / = 1 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -511,13 +588,28 @@
        "accept": [
         "Shade 3 more",
         "shade 3 more"
+=======
+       "prompt": "How many equal parts make 1 whole? Write each part.",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 equal parts",
+       "answer_full": "6 equal parts. Each part is 1/6.",
+       "accept": [
+        "6 equal parts"
+>>>>>>> assess-check
        ],
        "paper_answer": "Shade 3 more",
        "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ parts",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-2.png",
        "source_lesson": {
@@ -525,7 +617,11 @@
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
         "week": "W07",
+<<<<<<< HEAD
         "problem": "You Do 4",
+=======
+        "problem": "You Do 1",
+>>>>>>> assess-check
         "helper": "BAR"
        },
        "how": "as in the lesson, no number to change",
@@ -550,9 +646,15 @@
        "paper_answer": "4/4 = 1 whole, 8/4 = 2 wholes",
        "answer_full": "4/4 = 1 whole, 8/4 = 2 wholes",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Circle the improper fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-3.png",
        "source_lesson": {
@@ -585,9 +687,15 @@
        "paper_answer": "6, 3, 2",
        "answer_full": "6, 3, 2",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ quarters",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-4.png",
        "source_lesson": {
@@ -622,7 +730,12 @@
        "points": 1,
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-5.png",
        "source_lesson": {
@@ -655,9 +768,15 @@
        "paper_answer": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
        "answer_full": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Count the equal divisions. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal divisions. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-6.png",
        "source_lesson": {
@@ -689,9 +808,15 @@
        "paper_answer": "3/6",
        "answer_full": "3/6",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-7.png",
        "source_lesson": {
@@ -723,9 +848,15 @@
        "paper_answer": "4/8",
        "answer_full": "4/8",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-8.png",
        "source_lesson": {
@@ -790,8 +921,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 16,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Understand_the_whole as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G3.NF.1 Priority pre 2",
@@ -836,9 +973,19 @@
      },
      {
       "level": "WARN",
-      "where": "G3.NF.1 Priority post 2",
+      "where": "G3.NF.1 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G3_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Priority post 2",
+      "rule": "numbers",
+<<<<<<< HEAD
+      "msg": "no number to change: You Do 4 of G3_Understand_the_whole as the lesson has it"
+=======
+      "msg": "no number to change: You Do 1 of G3_Understand_the_whole as the lesson has it"
+>>>>>>> assess-check
      },
      {
       "level": "WARN",
@@ -897,16 +1044,28 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
+<<<<<<< HEAD
        "answer": "8 equal",
        "accept": [
         "8 equal"
+=======
+       "answer": "6 equal parts",
+       "answer_full": "6 equal parts. Each part is 1/6.",
+       "accept": [
+        "6 equal parts"
+>>>>>>> assess-check
        ],
        "paper_answer": "8 equal parts",
        "answer_full": "8 equal parts. Each part is 1/8.",
        "points": 1,
        "help": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ parts",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-1.png",
        "source_lesson": {
@@ -917,10 +1076,8 @@
         "problem": "You Do 1",
         "helper": "BAR"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "8"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_NF_1-priority-pre-2",
@@ -946,9 +1103,15 @@
        "paper_answer": "A and C",
        "answer_full": "A and C",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"All the parts are shaded. Write the fraction.\" Point to the picture. Read the answer line: \"blank blank = 1 whole\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ ___ = 1 whole",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-2.png",
        "source_lesson": {
@@ -983,7 +1146,12 @@
        "points": 1,
        "help": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ quarters",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-3.png",
        "source_lesson": {
@@ -1018,7 +1186,12 @@
        "points": 1,
        "help": "Say: \"Circle the improper fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the improper fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-4.png",
        "source_lesson": {
@@ -1053,7 +1226,12 @@
        "points": 1,
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-5.png",
        "source_lesson": {
@@ -1088,7 +1266,12 @@
        "points": 1,
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-6.png",
        "source_lesson": {
@@ -1122,7 +1305,12 @@
        "points": 1,
        "help": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-7.png",
        "source_lesson": {
@@ -1156,7 +1344,12 @@
        "points": 1,
        "help": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-8.png",
        "source_lesson": {
@@ -1185,6 +1378,7 @@
        "ccss": [
         "3.NF.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "How many equal parts make 1 whole? Write each part.",
        "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
        "form": "as on paper",
@@ -1193,13 +1387,28 @@
        "answer": "4 equal",
        "accept": [
         "4 equal"
+=======
+       "prompt": "Shade more parts to make 1 whole.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
+       "accept": [
+        "1"
+>>>>>>> assess-check
        ],
        "paper_answer": "4 equal parts",
        "answer_full": "4 equal parts. Each part is 1/4.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank blank = 1\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5/8 + ___ ___ = 1",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-1.png",
        "source_lesson": {
@@ -1207,13 +1416,11 @@
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
         "week": "W07",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "BAR"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_NF_1-priority-post-2",
@@ -1221,6 +1428,7 @@
        "ccss": [
         "3.NF.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "Shade more parts to make 1 whole.",
        "form_prompt": "Shade more parts to make 1 whole. 5/8 + (a) ___ / = 1 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1230,13 +1438,28 @@
        "accept": [
         "Shade 3 more",
         "shade 3 more"
+=======
+       "prompt": "How many equal parts make 1 whole? Write each part.",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 equal parts",
+       "answer_full": "6 equal parts. Each part is 1/6.",
+       "accept": [
+        "6 equal parts"
+>>>>>>> assess-check
        ],
        "paper_answer": "Shade 3 more",
        "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ parts",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-2.png",
        "source_lesson": {
@@ -1244,7 +1467,11 @@
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
         "week": "W07",
+<<<<<<< HEAD
         "problem": "You Do 4",
+=======
+        "problem": "You Do 1",
+>>>>>>> assess-check
         "helper": "BAR"
        },
        "how": "as in the lesson, no number to change",
@@ -1269,9 +1496,15 @@
        "paper_answer": "4/4 = 1 whole, 8/4 = 2 wholes",
        "answer_full": "4/4 = 1 whole, 8/4 = 2 wholes",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Circle the improper fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-3.png",
        "source_lesson": {
@@ -1304,9 +1537,15 @@
        "paper_answer": "6, 3, 2",
        "answer_full": "6, 3, 2",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ quarters",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-4.png",
        "source_lesson": {
@@ -1341,7 +1580,12 @@
        "points": 1,
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-5.png",
        "source_lesson": {
@@ -1374,9 +1618,15 @@
        "paper_answer": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
        "answer_full": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Count the equal divisions. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal divisions. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-6.png",
        "source_lesson": {
@@ -1408,9 +1658,15 @@
        "paper_answer": "3/6",
        "answer_full": "3/6",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-7.png",
        "source_lesson": {
@@ -1442,9 +1698,15 @@
        "paper_answer": "4/8",
        "answer_full": "4/8",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-8.png",
        "source_lesson": {
@@ -1509,8 +1771,14 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 16,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Understand_the_whole as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G3.NF.1 Essential pre 2",
@@ -1555,9 +1823,19 @@
      },
      {
       "level": "WARN",
-      "where": "G3.NF.1 Essential post 2",
+      "where": "G3.NF.1 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G3_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Essential post 2",
+      "rule": "numbers",
+<<<<<<< HEAD
+      "msg": "no number to change: You Do 4 of G3_Understand_the_whole as the lesson has it"
+=======
+      "msg": "no number to change: You Do 1 of G3_Understand_the_whole as the lesson has it"
+>>>>>>> assess-check
      },
      {
       "level": "WARN",
@@ -1616,16 +1894,28 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
+<<<<<<< HEAD
        "answer": "8 equal",
        "accept": [
         "8 equal"
+=======
+       "answer": "6 equal parts",
+       "answer_full": "6 equal parts. Each part is 1/6.",
+       "accept": [
+        "6 equal parts"
+>>>>>>> assess-check
        ],
        "paper_answer": "8 equal parts",
        "answer_full": "8 equal parts. Each part is 1/8.",
        "points": 1,
        "help": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ parts",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-1.png",
        "source_lesson": {
@@ -1636,10 +1926,8 @@
         "problem": "You Do 1",
         "helper": "BAR"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "8"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_NF_1-essential-pre-2",
@@ -1665,9 +1953,15 @@
        "paper_answer": "A and C",
        "answer_full": "A and C",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"All the parts are shaded. Write the fraction.\" Point to the picture. Read the answer line: \"blank blank = 1 whole\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ ___ = 1 whole",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-2.png",
        "source_lesson": {
@@ -1702,7 +1996,12 @@
        "points": 1,
        "help": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ quarters",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-3.png",
        "source_lesson": {
@@ -1737,7 +2036,12 @@
        "points": 1,
        "help": "Say: \"Circle the improper fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the improper fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-4.png",
        "source_lesson": {
@@ -1772,7 +2076,12 @@
        "points": 1,
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-5.png",
        "source_lesson": {
@@ -1807,7 +2116,12 @@
        "points": 1,
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-6.png",
        "source_lesson": {
@@ -1841,7 +2155,12 @@
        "points": 1,
        "help": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-7.png",
        "source_lesson": {
@@ -1875,7 +2194,12 @@
        "points": 1,
        "help": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-8.png",
        "source_lesson": {
@@ -1904,6 +2228,7 @@
        "ccss": [
         "3.NF.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "How many equal parts make 1 whole? Write each part.",
        "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
        "form": "as on paper",
@@ -1912,13 +2237,28 @@
        "answer": "4 equal",
        "accept": [
         "4 equal"
+=======
+       "prompt": "Shade more parts to make 1 whole.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
+       "accept": [
+        "1"
+>>>>>>> assess-check
        ],
        "paper_answer": "4 equal parts",
        "answer_full": "4 equal parts. Each part is 1/4.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank blank = 1\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5/8 + ___ ___ = 1",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-1.png",
        "source_lesson": {
@@ -1926,13 +2266,11 @@
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
         "week": "W07",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "BAR"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_NF_1-essential-post-2",
@@ -1940,6 +2278,7 @@
        "ccss": [
         "3.NF.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "Shade more parts to make 1 whole.",
        "form_prompt": "Shade more parts to make 1 whole. 5/8 + (a) ___ / = 1 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1949,13 +2288,28 @@
        "accept": [
         "Shade 3 more",
         "shade 3 more"
+=======
+       "prompt": "How many equal parts make 1 whole? Write each part.",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 equal parts",
+       "answer_full": "6 equal parts. Each part is 1/6.",
+       "accept": [
+        "6 equal parts"
+>>>>>>> assess-check
        ],
        "paper_answer": "Shade 3 more",
        "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ parts",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-2.png",
        "source_lesson": {
@@ -1963,7 +2317,11 @@
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
         "week": "W07",
+<<<<<<< HEAD
         "problem": "You Do 4",
+=======
+        "problem": "You Do 1",
+>>>>>>> assess-check
         "helper": "BAR"
        },
        "how": "as in the lesson, no number to change",
@@ -1988,9 +2346,15 @@
        "paper_answer": "4/4 = 1 whole, 8/4 = 2 wholes",
        "answer_full": "4/4 = 1 whole, 8/4 = 2 wholes",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Circle the improper fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-3.png",
        "source_lesson": {
@@ -2023,9 +2387,15 @@
        "paper_answer": "6, 3, 2",
        "answer_full": "6, 3, 2",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ quarters",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-4.png",
        "source_lesson": {
@@ -2060,7 +2430,12 @@
        "points": 1,
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-5.png",
        "source_lesson": {
@@ -2093,9 +2468,15 @@
        "paper_answer": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
        "answer_full": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Count the equal divisions. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal divisions. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-6.png",
        "source_lesson": {
@@ -2127,9 +2508,15 @@
        "paper_answer": "3/6",
        "answer_full": "3/6",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-7.png",
        "source_lesson": {
@@ -2161,9 +2548,15 @@
        "paper_answer": "4/8",
        "answer_full": "4/8",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-8.png",
        "source_lesson": {

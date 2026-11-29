@@ -308,9 +308,13 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "Use the ten frames to find 13 × 10.",
        "form_prompt": "Each counter is worth 10. There are 13 counters. What is 13 × 10?",
        "help": "Each counter is 10. Use the ten frames. 13 times 10 equals what?",
+=======
+       "prompt": "Use the ten frames to find how many 13 tens are.",
+>>>>>>> assess-check
        "kind": "number",
        "choices": [],
        "answer": "130",
@@ -321,7 +325,7 @@
         "13 × 10 = 130",
         "13 x 10 = 130"
        ],
-       "read_aloud": "Each counter is 10. Use the ten frames. 13 times 10 equals what?",
+       "read_aloud": "Each counter is 10. There are 13 tens. How many is that?",
        "picture": "tf10(13, cell=34): yellow tens counters (each labeled 10), 1 full ten frame and 3 more",
        "image": "lessons/tests/strand-multiplication-division-operations/img/MDO-G2-A3.png",
        "source_lesson": "g2-multiples-of-10"
@@ -386,9 +390,13 @@
        "ccss": [
         "3.OA.D.8"
        ],
+<<<<<<< HEAD
        "prompt": "Find how many eggs are left after 5 are used.",
        "form_prompt": "Find how many eggs are left after 5 are used.",
        "help": "There are 4 boxes. Each box has 7 eggs. 5 eggs are used. How many eggs are left?",
+=======
+       "prompt": "Find how many eggs are left from 4 boxes of 7 after 5 are used.",
+>>>>>>> assess-check
        "kind": "number",
        "choices": [],
        "answer": "23",
@@ -412,7 +420,7 @@
        "id": "MDO-G4-A1",
        "n": 1,
        "ccss": [
-        "4.OA.B.4"
+        "4.NBT.B.5"
        ],
        "prompt": "Find 4 × 30 in 2 steps.",
        "form_prompt": "Find 4 × 30 in 2 steps.",
@@ -837,9 +845,13 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "Use the ten frames to find 21 × 10.",
        "form_prompt": "Each counter is worth 10. There are 21 counters. What is 21 × 10?",
        "help": "Each counter is 10. Use the ten frames. 21 times 10 equals what?",
+=======
+       "prompt": "Use the ten frames to find how many 21 tens are.",
+>>>>>>> assess-check
        "kind": "number",
        "choices": [],
        "answer": "210",
@@ -850,7 +862,7 @@
         "21 × 10 = 210",
         "21 x 10 = 210"
        ],
-       "read_aloud": "Each counter is 10. Use the ten frames. 21 times 10 equals what?",
+       "read_aloud": "Each counter is 10. There are 21 tens. How many is that?",
        "picture": "tf10(21, cell=30): yellow tens counters (each labeled 10), 2 full ten frames and 1 more",
        "image": "lessons/tests/strand-multiplication-division-operations/img/MDO-G2-B3.png",
        "source_lesson": "g2-multiples-of-10"
@@ -915,9 +927,13 @@
        "ccss": [
         "3.OA.D.8"
        ],
+<<<<<<< HEAD
        "prompt": "Find how many apples are left after 6 are eaten.",
        "form_prompt": "Find how many apples are left after 6 are eaten.",
        "help": "There are 3 bags. Each bag has 8 apples. 6 apples are eaten. How many apples are left?",
+=======
+       "prompt": "Find how many apples are left from 3 bags of 8 after 6 are eaten.",
+>>>>>>> assess-check
        "kind": "number",
        "choices": [],
        "answer": "18",
@@ -940,7 +956,7 @@
        "id": "MDO-G4-B1",
        "n": 1,
        "ccss": [
-        "4.OA.B.4"
+        "4.NBT.B.5"
        ],
        "prompt": "Find 6 × 50 in 2 steps.",
        "form_prompt": "Find 6 × 50 in 2 steps.",

@@ -151,9 +151,16 @@
        "points": 1,
        "help": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"30 − 3 × 2\", \"2 + 4 × 4\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"30 − 3 × 2\", \"2 + 4 × 4\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "30 − 3 × 2 2 + 4 × 4 48 ÷ (4 − 2) (2 + 4) × 4",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-1.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Consolidation_of_arithmetic",
         "title": "Consolidation of arithmetic",
@@ -186,9 +193,16 @@
        "points": 1,
        "help": "Say: \"5 tickets cost QR 5.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"5 tickets cost QR 5.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "QR ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-2.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -225,9 +239,16 @@
        "points": 1,
        "help": "Say: \"Ali has QR 40. He buys a pen for QR 4.45. How much is left?\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Ali has QR 40. He buys a pen for QR 4.45. How much is left?\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "QR ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-3.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -303,9 +324,16 @@
        "points": 1,
        "help": "Say: \"A garden bed is 6 m long and 4 m wide. Find the area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A garden bed is 6 m long and 4 m wide. Find the area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-5.png",
+=======
+       "answer_line": "___ m²",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-4.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -316,6 +344,42 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+<<<<<<< HEAD
+=======
+      },
+      {
+       "id": "G5_OA_3-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.NBT.B.7",
+        "5.MD.B.2"
+       ],
+       "prompt": "Find the perimeter of the garden bed.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "20 m",
+       "answer_full": "20 m",
+       "accept": [
+        "20 m",
+        "20"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the perimeter of the garden bed.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ m",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G5_Endofyear_investigation_projects",
+        "title": "End-of-year investigation projects",
+        "url": "/lessons/g5-end-of-year-investigation-projects/",
+        "week": "W38",
+        "problem": "You Do 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+>>>>>>> assess-check
       },
       {
        "id": "G5_OA_3-standard-pre-6",
@@ -337,11 +401,19 @@
        "paper_answer": "True",
        "answer_full": "True (0.80 > 0.68)",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"0.4 is greater than 0.38. Circle True or False.\" Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"0.4 is greater than 0.38. Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "read_aloud": "Say: \"0.8 is greater than 0.68. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-6.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
@@ -381,9 +453,16 @@
        "points": 1,
        "help": "Say: \"The sum of 3 odd numbers is odd. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The sum of 3 odd numbers is odd. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "always sometimes never",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-7.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
@@ -429,9 +508,16 @@
        "points": 1,
        "help": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"2 + 4 × 4\", \"30 − 3 × 2\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"2 + 4 × 4\", \"30 − 3 × 2\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "2 + 4 × 4 30 − 3 × 2 48 ÷ (4 − 2) (2 + 4) × 4",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-1.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Consolidation_of_arithmetic",
         "title": "Consolidation of arithmetic",
@@ -464,9 +550,16 @@
        "points": 1,
        "help": "Say: \"5 tickets cost QR 8.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"5 tickets cost QR 8.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "QR ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-2.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -503,9 +596,16 @@
        "points": 1,
        "help": "Say: \"Ali has QR 40. He buys a pen for QR 1.75. How much is left?\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Ali has QR 40. He buys a pen for QR 1.75. How much is left?\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "QR ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-3.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -581,9 +681,16 @@
        "points": 1,
        "help": "Say: \"Find the perimeter of the garden bed.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the perimeter of the garden bed.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-5.png",
+=======
+       "answer_line": "___ m",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-4.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -594,6 +701,42 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+<<<<<<< HEAD
+=======
+      },
+      {
+       "id": "G5_OA_3-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "5.NBT.B.7",
+        "5.MD.B.2"
+       ],
+       "prompt": "A garden bed is 6 m long and 4 m wide. Find the area.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "24 m²",
+       "answer_full": "24 m²",
+       "accept": [
+        "24 m²",
+        "24"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"A garden bed is 6 m long and 4 m wide. Find the area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ m²",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-5.png",
+       "source_lesson": {
+        "id": "G5_Endofyear_investigation_projects",
+        "title": "End-of-year investigation projects",
+        "url": "/lessons/g5-end-of-year-investigation-projects/",
+        "week": "W38",
+        "problem": "You Do 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+>>>>>>> assess-check
       },
       {
        "id": "G5_OA_3-standard-post-6",
@@ -615,11 +758,19 @@
        "paper_answer": "True",
        "answer_full": "True (0.40 > 0.28)",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"0.7 is greater than 0.68. Circle True or False.\" Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"0.7 is greater than 0.68. Circle True or False.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "read_aloud": "Say: \"0.4 is greater than 0.28. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-6.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
@@ -659,9 +810,16 @@
        "points": 1,
        "help": "Say: \"An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "always sometimes never",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-7.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",

@@ -5903,7 +5903,7 @@
         "paper": "g4-perimeter-and-area/priority-pre.pdf",
         "key": "g4-perimeter-and-area/priority-pre-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g4-perimeter-and-area/priority-post.pdf",
@@ -5925,7 +5925,7 @@
         "paper": "g4-perimeter-and-area/essential-pre.pdf",
         "key": "g4-perimeter-and-area/essential-pre-key.pdf",
         "items": 6,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g4-perimeter-and-area/essential-post.pdf",
@@ -6042,7 +6042,7 @@
         "paper": "g4-converting-units/standard-post.pdf",
         "key": "g4-converting-units/standard-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -6070,7 +6070,7 @@
         "paper": "g4-converting-units/priority-post.pdf",
         "key": "g4-converting-units/priority-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -9307,6 +9307,7 @@
    "geometry": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
    "statistics-data": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
   },
+<<<<<<< HEAD
   "about": "Strand tests (placement), one per strand, Forms A and B (alternate them from unit to unit), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json. units: the Strand Map units of each strand by grade (units.json), for the unit test links on the Intervention strand pages.",
   "generated": "2026-11-29",
   "units": {
@@ -9510,6 +9511,10 @@
     ]
    }
   },
+=======
+  "about": "Strand tests (placement), one per strand, Forms A (pre) and B (post), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json.",
+  "generated": "2026-11-29",
+>>>>>>> assess-check
   "strands": [
    {
     "slug": "counting-place-value",

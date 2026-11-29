@@ -374,7 +374,12 @@
        "points": 1,
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-1.png",
        "source_lesson": {
@@ -408,7 +413,12 @@
        "points": 1,
        "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-2.png",
        "source_lesson": {
@@ -444,9 +454,15 @@
        "paper_answer": "2/5, 1/2, 7/10, 4/5",
        "answer_full": "2/5, 1/2, 7/10, 4/5",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write 4/5, 1/2, 2/5, 7/10 in ascending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 4/5, 1/2, 2/5, 7/10 in ascending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Shade the bars. Then write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-3.png",
        "source_lesson": {
@@ -480,7 +496,12 @@
        "points": 1,
        "help": "Say: \"Which is greater: 5/2 or 9/4? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Which is greater: 5/2 or 9/4? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-4.png",
        "source_lesson": {
@@ -512,9 +533,15 @@
        "paper_answer": "15/9 = 1 6/9",
        "answer_full": "15/9 = 1 6/9",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 7/9 + 8/9. Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 7/9 + 8/9. Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write 4/6 as a sum in two different ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-5.png",
        "source_lesson": {
@@ -546,9 +573,15 @@
        "paper_answer": "5/8",
        "answer_full": "5/8 (3 1/4 = 3 2/8; 3 2/8 + 5/8 = 3 7/8)",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find the missing fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"A jug has 1/4 liter. Ali adds 5/8 liter. Find the total.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-6.png",
        "source_lesson": {
@@ -586,7 +619,12 @@
        "points": 1,
        "help": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"4 1/5\", \"3 1/5\", \"3 4/5\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"4 1/5\", \"3 1/5\", \"3 4/5\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "4 1/5 3 1/5 3 4/5",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-7.png",
        "source_lesson": {
@@ -618,9 +656,15 @@
        "paper_answer": "10/100 + 8/100 = 18/100",
        "answer_full": "10/100 + 8/100 = 18/100",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 1/10 + 8/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/10 + 8/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 3/100 + 5/10.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-pre-8.png",
        "source_lesson": {
@@ -666,7 +710,12 @@
        "points": 1,
        "help": "Say: \"Use the bars. Complete 2/3 = ?/9.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the bars. Complete 2/3 = ?/9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-1.png",
        "source_lesson": {
@@ -700,7 +749,12 @@
        "points": 1,
        "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-2.png",
        "source_lesson": {
@@ -736,9 +790,15 @@
        "paper_answer": "10/12, 2/6, 1/4, 5/24",
        "answer_full": "10/12, 2/6, 1/4, 5/24",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write 1/4, 2/6, 10/12, 5/24 in descending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 1/4, 2/6, 10/12, 5/24 in descending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Shade the bars. Then write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-3.png",
        "source_lesson": {
@@ -772,7 +832,12 @@
        "points": 1,
        "help": "Say: \"Which is greater: 2 3/7 or 2 9/14? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Which is greater: 2 3/7 or 2 9/14? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-4.png",
        "source_lesson": {
@@ -804,9 +869,15 @@
        "paper_answer": "3 − 5/7 = 2 2/7",
        "answer_full": "3 − 5/7 = 2 2/7",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 3 − 5/7. Use the bars.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3 − 5/7. Use the bars.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Complete the sum.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-5.png",
        "source_lesson": {
@@ -838,9 +909,15 @@
        "paper_answer": "5/8",
        "answer_full": "5/8 (3 1/4 = 3 2/8; 3 2/8 + 5/8 = 3 7/8)",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find the missing fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"A jug has 1/4 liter. Ali adds 5/8 liter. Find the total.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-6.png",
        "source_lesson": {
@@ -878,7 +955,12 @@
        "points": 1,
        "help": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"3 1/5\", \"4 1/5\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"3 1/5\", \"4 1/5\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "3 4/5 3 1/5 4 1/5",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-7.png",
        "source_lesson": {
@@ -910,9 +992,15 @@
        "paper_answer": "10/100 + 5/100 = 15/100",
        "answer_full": "10/100 + 5/100 = 15/100",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 1/10 + 5/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/10 + 5/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 4/100 + 5/10.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-8.png",
        "source_lesson": {
@@ -1268,7 +1356,12 @@
        "points": 1,
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-1.png",
        "source_lesson": {
@@ -1302,7 +1395,12 @@
        "points": 1,
        "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-2.png",
        "source_lesson": {
@@ -1338,9 +1436,15 @@
        "paper_answer": "2/5, 1/2, 7/10, 4/5",
        "answer_full": "2/5, 1/2, 7/10, 4/5",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write 4/5, 1/2, 2/5, 7/10 in ascending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 4/5, 1/2, 2/5, 7/10 in ascending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Shade the bars. Then write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-3.png",
        "source_lesson": {
@@ -1374,7 +1478,12 @@
        "points": 1,
        "help": "Say: \"Which is greater: 5/2 or 9/4? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Which is greater: 5/2 or 9/4? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-4.png",
        "source_lesson": {
@@ -1392,6 +1501,42 @@
        "id": "G4_NF_1-priority-pre-5",
        "n": 5,
        "ccss": [
+<<<<<<< HEAD
+=======
+        "4.NF.B.3.b",
+        "4.NF.B.3"
+       ],
+       "prompt": "Write 4/6 as a sum in two different ways.",
+       "kind": "text",
+       "choices": [],
+       "answer": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
+       "answer_full": "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
+       "accept": [
+        "For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6",
+        "for example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Write 4/6 as a sum in two different ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Decompose_a_fraction",
+        "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
+        "url": "/lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+>>>>>>> assess-check
         "4.NF.B.3"
        ],
        "prompt": "Find 7/9 + 8/9. Write the answer as a mixed number.",
@@ -1408,7 +1553,12 @@
        "points": 1,
        "help": "Say: \"Find 7/9 + 8/9. Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 7/9 + 8/9. Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-5.png",
        "source_lesson": {
@@ -1480,7 +1630,12 @@
        "points": 1,
        "help": "Say: \"Find 3 5/6 − 1 1/6. Circle the answer.\" Point to the picture. Read the choices: \"4 4/6\", \"2 4/6\", \"2 6/6\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3 5/6 − 1 1/6. Circle the answer.\" Point to the picture. Read the choices: \"4 4/6\", \"2 4/6\", \"2 6/6\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "4 4/6 2 4/6 2 6/6",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-7.png",
        "source_lesson": {
@@ -1512,9 +1667,15 @@
        "paper_answer": "10/100 + 8/100 = 18/100",
        "answer_full": "10/100 + 8/100 = 18/100",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 1/10 + 8/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/10 + 8/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 3/100 + 5/10.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-pre-8.png",
        "source_lesson": {
@@ -1560,7 +1721,12 @@
        "points": 1,
        "help": "Say: \"Use the bars. Complete 2/3 = ?/9.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the bars. Complete 2/3 = ?/9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-1.png",
        "source_lesson": {
@@ -1594,7 +1760,12 @@
        "points": 1,
        "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-2.png",
        "source_lesson": {
@@ -1630,9 +1801,15 @@
        "paper_answer": "10/12, 2/6, 1/4, 5/24",
        "answer_full": "10/12, 2/6, 1/4, 5/24",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write 1/4, 2/6, 10/12, 5/24 in descending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 1/4, 2/6, 10/12, 5/24 in descending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Shade the bars. Then write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-3.png",
        "source_lesson": {
@@ -1666,7 +1843,12 @@
        "points": 1,
        "help": "Say: \"Which is greater: 2 3/7 or 2 9/14? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Which is greater: 2 3/7 or 2 9/14? Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-4.png",
        "source_lesson": {
@@ -1684,6 +1866,41 @@
        "id": "G4_NF_1-priority-post-5",
        "n": 5,
        "ccss": [
+<<<<<<< HEAD
+=======
+        "4.NF.B.3.b",
+        "4.NF.B.3"
+       ],
+       "prompt": "Complete the sum.",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 2/5 = 5/5 + 2/5",
+       "answer_full": "1 2/5 = 5/5 + 2/5",
+       "accept": [
+        "1 2/5 = 5/5 + 2/5"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Complete the sum.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "G4_Decompose_a_fraction",
+        "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
+        "url": "/lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+>>>>>>> assess-check
         "4.NF.B.3"
        ],
        "prompt": "Find 3 − 5/7. Use the bars.",
@@ -1700,7 +1917,12 @@
        "points": 1,
        "help": "Say: \"Find 3 − 5/7. Use the bars.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3 − 5/7. Use the bars.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-5.png",
        "source_lesson": {
@@ -1772,7 +1994,12 @@
        "points": 1,
        "help": "Say: \"Find 3 5/6 − 1 1/6. Circle the answer.\" Point to the picture. Read the choices: \"4 4/6\", \"2 4/6\", \"2 6/6\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3 5/6 − 1 1/6. Circle the answer.\" Point to the picture. Read the choices: \"4 4/6\", \"2 4/6\", \"2 6/6\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "4 4/6 2 4/6 2 6/6",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-7.png",
        "source_lesson": {
@@ -1804,9 +2031,15 @@
        "paper_answer": "10/100 + 5/100 = 15/100",
        "answer_full": "10/100 + 5/100 = 15/100",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 1/10 + 5/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/10 + 5/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 4/100 + 5/10.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-8.png",
        "source_lesson": {
@@ -1963,9 +2196,15 @@
      },
      {
       "level": "WARN",
+<<<<<<< HEAD
       "where": "G4.NF.1 Essential pre 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Compare_fractions_less_than_1 as the lesson has it"
+=======
+      "where": "G4.NF.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Convert_improper_fractions_to_mixed_numbers as the lesson has it"
+>>>>>>> assess-check
      },
      {
       "level": "WARN",
@@ -1999,9 +2238,15 @@
      },
      {
       "level": "WARN",
+<<<<<<< HEAD
       "where": "G4.NF.1 Essential post 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Compare_fractions_less_than_1 as the lesson has it"
+=======
+      "where": "G4.NF.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Convert_improper_fractions_to_mixed_numbers as the lesson has it"
+>>>>>>> assess-check
      },
      {
       "level": "WARN",
@@ -2087,7 +2332,12 @@
        "points": 1,
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-1.png",
        "source_lesson": {
@@ -2107,6 +2357,7 @@
        "ccss": [
         "4.NF.B.3"
        ],
+<<<<<<< HEAD
        "prompt": "Convert 9/5 to a mixed number.",
        "form_prompt": "Convert 9/5 to a mixed number.",
        "form": "as on paper",
@@ -2115,13 +2366,28 @@
        "answer": "1 4/5",
        "accept": [
         "1 4/5"
+=======
+       "prompt": "Convert 31/8 by dividing. Did the denominator change?",
+       "kind": "text",
+       "choices": [],
+       "answer": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8",
+       "answer_full": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8. No, the denominator stays 8.",
+       "accept": [
+        "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8"
+>>>>>>> assess-check
        ],
        "paper_answer": "1 4/5",
        "answer_full": "1 4/5",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert 9/5 to a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 9/5 to a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Convert 31/8 by dividing. Did the denominator change?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": "Yes No",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-2.png",
        "source_lesson": {
@@ -2129,15 +2395,20 @@
         "title": "Convert improper fractions to mixed numbers",
         "url": "/lessons/g4-convert-improper-fractions-to-mixed-numbers/",
         "week": "W11",
-        "problem": "You Do 1",
-        "helper": "col"
+        "problem": "Exit ticket 2",
+        "helper": "by_dividing"
        },
+<<<<<<< HEAD
        "how": "numbers changed",
        "numbers_changed": {
         "4": "5",
         "3": "4",
         "7": "9"
        }
+=======
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+>>>>>>> assess-check
       },
       {
        "id": "G4_NF_1-essential-pre-3",
@@ -2157,9 +2428,15 @@
        "paper_answer": "3/4 = 6/8, so 3/4 > 5/8",
        "answer_full": "3/4 = 6/8, so 3/4 > 5/8",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Compare 3/4 and 5/8. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Compare 3/4 and 5/8. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Shade the bars. Then write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-3.png",
        "source_lesson": {
@@ -2193,7 +2470,12 @@
        "points": 1,
        "help": "Say: \"Write 4/5, 1/2, 2/5, 7/10 in ascending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 4/5, 1/2, 2/5, 7/10 in ascending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-4.png",
        "source_lesson": {
@@ -2229,7 +2511,12 @@
        "points": 1,
        "help": "Say: \"Write 4/6 as a sum in two different ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 4/6 as a sum in two different ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-5.png",
        "source_lesson": {
@@ -2263,7 +2550,12 @@
        "points": 1,
        "help": "Say: \"A jug has 1/4 liter. Ali adds 5/8 liter. Find the total.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A jug has 1/4 liter. Ali adds 5/8 liter. Find the total.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-6.png",
        "source_lesson": {
@@ -2299,9 +2591,15 @@
        "paper_answer": "False",
        "answer_full": "False. 5/7 = 15/21; 15/21 − 4/21 = 11/21",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"True or false?\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false?\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 4 5/6 − 2. Circle the answer.\" Point to the picture. Read the choices: \"2 3/6\", \"4 3/6\", \"2 5/6\". Do not read out numbers that are only in the picture.",
+       "answer_line": "2 3/6 4 3/6 2 5/6",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-7.png",
        "source_lesson": {
@@ -2333,9 +2631,15 @@
        "paper_answer": "10/100 + 8/100 = 18/100",
        "answer_full": "10/100 + 8/100 = 18/100",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 1/10 + 8/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/10 + 8/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 3/100 + 5/10.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-pre-8.png",
        "source_lesson": {
@@ -2381,7 +2685,12 @@
        "points": 1,
        "help": "Say: \"Use the bars. Complete 2/3 = ?/9.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use the bars. Complete 2/3 = ?/9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-1.png",
        "source_lesson": {
@@ -2401,6 +2710,7 @@
        "ccss": [
         "4.NF.B.3"
        ],
+<<<<<<< HEAD
        "prompt": "Convert 5/3 to a mixed number.",
        "form_prompt": "Convert 5/3 to a mixed number.",
        "form": "as on paper",
@@ -2409,13 +2719,28 @@
        "answer": "1 2/3",
        "accept": [
         "1 2/3"
+=======
+       "prompt": "Convert 7/4 to a mixed number.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "1 3/4",
+       "answer_full": "1 3/4",
+       "accept": [
+        "1 3/4"
+>>>>>>> assess-check
        ],
        "paper_answer": "1 2/3",
        "answer_full": "1 2/3",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert 5/3 to a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 5/3 to a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Convert 7/4 to a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-2.png",
        "source_lesson": {
@@ -2426,12 +2751,17 @@
         "problem": "You Do 1",
         "helper": "col"
        },
+<<<<<<< HEAD
        "how": "numbers changed",
        "numbers_changed": {
         "4": "3",
         "3": "2",
         "7": "5"
        }
+=======
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+>>>>>>> assess-check
       },
       {
        "id": "G4_NF_1-essential-post-3",
@@ -2451,9 +2781,15 @@
        "paper_answer": "3/10 > 3/23",
        "answer_full": "3/10 > 3/23",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Compare 3/10 and 3/23. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Compare 3/10 and 3/23. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Shade the bars. Then write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-3.png",
        "source_lesson": {
@@ -2487,7 +2823,12 @@
        "points": 1,
        "help": "Say: \"Write 1/4, 2/6, 10/12, 5/24 in descending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write 1/4, 2/6, 10/12, 5/24 in descending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-4.png",
        "source_lesson": {
@@ -2522,7 +2863,12 @@
        "points": 1,
        "help": "Say: \"Complete the sum.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the sum.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-5.png",
        "source_lesson": {
@@ -2556,7 +2902,12 @@
        "points": 1,
        "help": "Say: \"A jug has 1/4 liter. Ali adds 5/8 liter. Find the total.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A jug has 1/4 liter. Ali adds 5/8 liter. Find the total.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-6.png",
        "source_lesson": {
@@ -2589,11 +2940,19 @@
        "paper_answer": "The parts are different sizes",
        "answer_full": "The parts are different sizes. 3/5 = 6/10, so 6/10 − 1/10 = 5/10.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Explain why 3/5 − 1/10 is not 2/5.\" Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Explain why 3/5 − 1/10 is not 2/5.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "read_aloud": "Say: \"Find 4 5/6 − 2. Circle the answer.\" Point to the picture. Read the choices: \"4 3/6\", \"2 5/6\", \"2 3/6\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 3/6 2 5/6 2 3/6",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-7.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G4_Subtract_fractions",
         "title": "Subtract fractions",
@@ -2623,9 +2982,15 @@
        "paper_answer": "10/100 + 5/100 = 15/100",
        "answer_full": "10/100 + 5/100 = 15/100",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 1/10 + 5/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 1/10 + 5/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 4/100 + 5/10.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-8.png",
        "source_lesson": {

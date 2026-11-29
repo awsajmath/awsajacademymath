@@ -59,7 +59,11 @@
    ],
    "gate": {
     "fail": 0,
+<<<<<<< HEAD
     "warn": 12,
+=======
+    "warn": 14,
+>>>>>>> assess-check
     "findings": [
      {
       "level": "WARN",
@@ -93,9 +97,19 @@
      },
      {
       "level": "WARN",
+<<<<<<< HEAD
       "where": "G5.MD.3 Standard pre 6",
+=======
+      "where": "G5.MD.3 Standard pre 5",
+>>>>>>> assess-check
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
@@ -129,9 +143,21 @@
      },
      {
       "level": "WARN",
-      "where": "G5.MD.3 Standard post 6",
+      "where": "G5.MD.3 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
      }
     ]
    },
@@ -163,7 +189,12 @@
        "points": 1,
        "help": "Say: \"How many children had school lunch on Thursday?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many children had school lunch on Thursday?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ children",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-1.png",
        "source_lesson": {
@@ -197,7 +228,12 @@
        "points": 1,
        "help": "Say: \"Find the difference between adults and children in April.\" Point to the picture. Read the answer line: \"blank visitors\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between adults and children in April.\" Point to the picture. Read the answer line: \"blank visitors\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ visitors",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-2.png",
        "source_lesson": {
@@ -231,9 +267,16 @@
        "points": 1,
        "help": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "Total = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-3.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -256,6 +299,7 @@
         "5.MD.B.2"
        ],
        "prompt": "Find the mean of 6, 2 and 4.",
+<<<<<<< HEAD
        "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
        "form": "as on paper",
        "kind": "number",
@@ -270,6 +314,19 @@
        "help": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "answer_full": "4",
+       "accept": [
+        "4"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Mean = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-4.png",
        "source_lesson": {
@@ -289,6 +346,7 @@
        "ccss": [
         "5.G.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "Find how much the plant grew from week 1 to week 2.",
        "form_prompt": "Find how much the plant grew from week 1 to week 2. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -328,6 +386,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+=======
+>>>>>>> assess-check
        "prompt": "Find how far the bike has gone after 5 hours.",
        "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
        "form": "as on paper",
@@ -342,9 +402,16 @@
        "points": 1,
        "help": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-6.png",
+=======
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-5.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -355,6 +422,40 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+<<<<<<< HEAD
+=======
+      },
+      {
+       "id": "G5_MD_3-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much colder London is than Doha in March.",
+       "kind": "text",
+       "choices": [],
+       "answer": "22 − 8 = 14",
+       "answer_full": "22 − 8 = 14",
+       "accept": [
+        "22 − 8 = 14"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+>>>>>>> assess-check
       }
      ]
     },
@@ -383,9 +484,15 @@
        "paper_answer": "14",
        "answer_full": "14",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"How many Grade 4 students chose football?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many Grade 4 students chose football?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find the difference between adults and children in April.\" Point to the picture. Read the answer line: \"blank visitors\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ visitors",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-1.png",
        "source_lesson": {
@@ -417,9 +524,15 @@
        "paper_answer": "12",
        "answer_full": "12",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"How many Grade 5 students chose basketball?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many Grade 5 students chose basketball?\" Point to the picture. Read the answer line: \"blank students\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"How many children had school lunch on Thursday?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ children",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-2.png",
        "source_lesson": {
@@ -453,9 +566,16 @@
        "points": 1,
        "help": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "Total = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-3.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -478,8 +598,11 @@
         "5.MD.B.2"
        ],
        "prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+<<<<<<< HEAD
        "form_prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
        "form": "as on paper",
+=======
+>>>>>>> assess-check
        "kind": "choice",
        "choices": [
         "a) 16",
@@ -487,11 +610,16 @@
         "c) 5"
        ],
        "answer": "b) 4",
+<<<<<<< HEAD
+=======
+       "answer_full": "b) 4",
+>>>>>>> assess-check
        "accept": [
         "b) 4",
         "b",
         "4"
        ],
+<<<<<<< HEAD
        "paper_answer": "b) 4",
        "answer_full": "b) 4",
        "points": 1,
@@ -500,6 +628,14 @@
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "points": 1,
+       "read_aloud": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) 16 b) 4 c) 5",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-4.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -517,6 +653,7 @@
        "ccss": [
         "5.G.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "Find how much the plant grew from week 1 to week 3.",
        "form_prompt": "Find how much the plant grew from week 1 to week 3. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -556,6 +693,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+=======
+>>>>>>> assess-check
        "prompt": "Find how much colder London is than Doha in March.",
        "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -571,9 +710,16 @@
        "points": 1,
        "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-6.png",
+=======
+       "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-5.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -584,6 +730,40 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+<<<<<<< HEAD
+=======
+      },
+      {
+       "id": "G5_MD_3-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how far the bike has gone after 5 hours.",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "answer_full": "16",
+       "accept": [
+        "16"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-standard-post-6.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "BIKE"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+>>>>>>> assess-check
       }
      ]
     }
@@ -615,7 +795,11 @@
    ],
    "gate": {
     "fail": 0,
+<<<<<<< HEAD
     "warn": 4,
+=======
+    "warn": 6,
+>>>>>>> assess-check
     "findings": [
      {
       "level": "WARN",
@@ -625,9 +809,29 @@
      },
      {
       "level": "WARN",
+<<<<<<< HEAD
       "where": "G5.MD.3 Priority pre 4",
+=======
+      "where": "G5.MD.3 Priority pre 3",
+>>>>>>> assess-check
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+<<<<<<< HEAD
+      "where": "G5.MD.3 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Priority post 4",
+=======
+      "where": "G5.MD.3 Priority pre 4",
+>>>>>>> assess-check
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
@@ -637,9 +841,15 @@
      },
      {
       "level": "WARN",
-      "where": "G5.MD.3 Priority post 4",
+      "where": "G5.MD.3 Priority post 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
      }
     ]
    },
@@ -671,9 +881,16 @@
        "points": 1,
        "help": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "Total = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-1.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -696,6 +913,7 @@
         "5.MD.B.2"
        ],
        "prompt": "Find the mean of 6, 2 and 4.",
+<<<<<<< HEAD
        "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
        "form": "as on paper",
        "kind": "number",
@@ -710,6 +928,19 @@
        "help": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "answer_full": "4",
+       "accept": [
+        "4"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Mean = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-2.png",
        "source_lesson": {
@@ -729,6 +960,7 @@
        "ccss": [
         "5.G.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "Find how much the plant grew from week 1 to week 2.",
        "form_prompt": "Find how much the plant grew from week 1 to week 2. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -768,6 +1000,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+=======
+>>>>>>> assess-check
        "prompt": "Find how far the bike has gone after 5 hours.",
        "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
        "form": "as on paper",
@@ -782,9 +1016,16 @@
        "points": 1,
        "help": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-4.png",
+=======
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-3.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -795,6 +1036,40 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+<<<<<<< HEAD
+=======
+      },
+      {
+       "id": "G5_MD_3-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much colder London is than Doha in March.",
+       "kind": "text",
+       "choices": [],
+       "answer": "22 − 8 = 14",
+       "answer_full": "22 − 8 = 14",
+       "accept": [
+        "22 − 8 = 14"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+>>>>>>> assess-check
       }
      ]
     },
@@ -825,9 +1100,16 @@
        "points": 1,
        "help": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "Total = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-1.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -850,8 +1132,11 @@
         "5.MD.B.2"
        ],
        "prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+<<<<<<< HEAD
        "form_prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
        "form": "as on paper",
+=======
+>>>>>>> assess-check
        "kind": "choice",
        "choices": [
         "a) 16",
@@ -859,11 +1144,16 @@
         "c) 5"
        ],
        "answer": "b) 4",
+<<<<<<< HEAD
+=======
+       "answer_full": "b) 4",
+>>>>>>> assess-check
        "accept": [
         "b) 4",
         "b",
         "4"
        ],
+<<<<<<< HEAD
        "paper_answer": "b) 4",
        "answer_full": "b) 4",
        "points": 1,
@@ -872,6 +1162,14 @@
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "points": 1,
+       "read_aloud": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) 16 b) 4 c) 5",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-2.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -889,6 +1187,7 @@
        "ccss": [
         "5.G.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "Find how much the plant grew from week 1 to week 3.",
        "form_prompt": "Find how much the plant grew from week 1 to week 3. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -928,6 +1227,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+=======
+>>>>>>> assess-check
        "prompt": "Find how much colder London is than Doha in March.",
        "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -943,9 +1244,16 @@
        "points": 1,
        "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-4.png",
+=======
+       "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-3.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -956,6 +1264,40 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+<<<<<<< HEAD
+=======
+      },
+      {
+       "id": "G5_MD_3-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how far the bike has gone after 5 hours.",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "answer_full": "16",
+       "accept": [
+        "16"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-priority-post-4.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "BIKE"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+>>>>>>> assess-check
       }
      ]
     }
@@ -987,7 +1329,11 @@
    ],
    "gate": {
     "fail": 0,
+<<<<<<< HEAD
     "warn": 4,
+=======
+    "warn": 6,
+>>>>>>> assess-check
     "findings": [
      {
       "level": "WARN",
@@ -997,9 +1343,29 @@
      },
      {
       "level": "WARN",
+<<<<<<< HEAD
       "where": "G5.MD.3 Essential pre 4",
+=======
+      "where": "G5.MD.3 Essential pre 3",
+>>>>>>> assess-check
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+<<<<<<< HEAD
+      "where": "G5.MD.3 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Essential post 4",
+=======
+      "where": "G5.MD.3 Essential pre 4",
+>>>>>>> assess-check
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1009,9 +1375,15 @@
      },
      {
       "level": "WARN",
-      "where": "G5.MD.3 Essential post 4",
+      "where": "G5.MD.3 Essential post 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.3 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
      }
     ]
    },
@@ -1043,9 +1415,16 @@
        "points": 1,
        "help": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "Total = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-1.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -1068,6 +1447,7 @@
         "5.MD.B.2"
        ],
        "prompt": "Find the mean of 6, 2 and 4.",
+<<<<<<< HEAD
        "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
        "form": "as on paper",
        "kind": "number",
@@ -1082,6 +1462,19 @@
        "help": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "answer_full": "4",
+       "accept": [
+        "4"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Mean = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-2.png",
        "source_lesson": {
@@ -1101,6 +1494,7 @@
        "ccss": [
         "5.G.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "Find how much the plant grew from week 1 to week 2.",
        "form_prompt": "Find how much the plant grew from week 1 to week 2. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1140,6 +1534,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+=======
+>>>>>>> assess-check
        "prompt": "Find how far the bike has gone after 5 hours.",
        "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
        "form": "as on paper",
@@ -1154,9 +1550,16 @@
        "points": 1,
        "help": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-4.png",
+=======
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-3.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -1167,6 +1570,40 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+<<<<<<< HEAD
+=======
+      },
+      {
+       "id": "G5_MD_3-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much colder London is than Doha in March.",
+       "kind": "text",
+       "choices": [],
+       "answer": "22 − 8 = 14",
+       "answer_full": "22 − 8 = 14",
+       "accept": [
+        "22 − 8 = 14"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+>>>>>>> assess-check
       }
      ]
     },
@@ -1197,9 +1634,16 @@
        "points": 1,
        "help": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The mean of 2 numbers is 31. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "answer_line": "Total = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-1.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -1222,8 +1666,11 @@
         "5.MD.B.2"
        ],
        "prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+<<<<<<< HEAD
        "form_prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
        "form": "as on paper",
+=======
+>>>>>>> assess-check
        "kind": "choice",
        "choices": [
         "a) 16",
@@ -1231,11 +1678,16 @@
         "c) 5"
        ],
        "answer": "b) 4",
+<<<<<<< HEAD
+=======
+       "answer_full": "b) 4",
+>>>>>>> assess-check
        "accept": [
         "b) 4",
         "b",
         "4"
        ],
+<<<<<<< HEAD
        "paper_answer": "b) 4",
        "answer_full": "b) 4",
        "points": 1,
@@ -1244,6 +1696,14 @@
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "points": 1,
+       "read_aloud": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "answer_line": "a) 16 b) 4 c) 5",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-2.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_The_mean",
         "title": "The mean",
@@ -1261,6 +1721,7 @@
        "ccss": [
         "5.G.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "Find how much the plant grew from week 1 to week 3.",
        "form_prompt": "Find how much the plant grew from week 1 to week 3. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1300,6 +1761,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+=======
+>>>>>>> assess-check
        "prompt": "Find how much colder London is than Doha in March.",
        "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1315,9 +1778,16 @@
        "points": 1,
        "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-4.png",
+=======
+       "answer_line": "___ − ___ = ___ °C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-3.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G5_Line_graphs",
         "title": "Line graphs",
@@ -1328,6 +1798,40 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+<<<<<<< HEAD
+=======
+      },
+      {
+       "id": "G5_MD_3-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how far the bike has gone after 5 hours.",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "answer_full": "16",
+       "accept": [
+        "16"
+       ],
+       "points": 1,
+       "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-statistics/img/G5_MD_3-essential-post-4.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "BIKE"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+>>>>>>> assess-check
       }
      ]
     }

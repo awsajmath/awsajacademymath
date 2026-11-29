@@ -115,7 +115,11 @@
    ],
    "gate": {
     "fail": 0,
+<<<<<<< HEAD
     "warn": 17,
+=======
+    "warn": 11,
+>>>>>>> assess-check
     "findings": [
      {
       "level": "WARN",
@@ -155,12 +159,15 @@
      },
      {
       "level": "WARN",
+<<<<<<< HEAD
       "where": "G4.MD.3 Standard pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
+=======
+>>>>>>> assess-check
       "where": "G4.MD.3 Standard pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Calculate_with_timetables as the lesson has it"
@@ -203,12 +210,15 @@
      },
      {
       "level": "WARN",
+<<<<<<< HEAD
       "where": "G4.MD.3 Standard post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G4_Measurement_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
+=======
+>>>>>>> assess-check
       "where": "G4.MD.3 Standard post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Calculate_with_timetables as the lesson has it"
@@ -249,7 +259,12 @@
        "points": 1,
        "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-1.png",
        "source_lesson": {
@@ -284,9 +299,14 @@
        "points": 1,
        "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -319,7 +339,12 @@
        "points": 1,
        "help": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-3.png",
        "source_lesson": {
@@ -351,11 +376,17 @@
        "paper_answer": "420",
        "answer_full": "420",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Convert 5 hours to minutes.\" Read the answer line: \"5 hours = blank minutes\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5 hours = ___ minutes",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -387,7 +418,12 @@
        "points": 1,
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-5.png",
        "source_lesson": {
@@ -409,20 +445,35 @@
         "4.MD.A.2"
        ],
        "prompt": "1 inch ≈ 2.5 cm. Convert.",
+<<<<<<< HEAD
        "form_prompt": "1 inch ≈ 2.5 cm. Convert. 2 inches is about ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "5",
        "accept": [
+=======
+       "kind": "measure",
+       "choices": [],
+       "answer": "5 cm",
+       "answer_full": "5 cm",
+       "accept": [
+        "5 cm",
+>>>>>>> assess-check
         "5"
        ],
        "paper_answer": "5 cm",
        "answer_full": "5 cm",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
+       "answer_line": "2 inches is about ___ cm",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-6.png",
        "source_lesson": {
@@ -442,6 +493,7 @@
        "ccss": [
         "4.MD.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
        "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
        "form": "as on paper",
@@ -450,25 +502,54 @@
        "answer": "6:55",
        "accept": [
         "6:55"
+=======
+       "prompt": "A bus goes 35 km to the museum. Then it goes 35 km back. Find the total distance.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "70 km",
+       "answer_full": "70 km",
+       "accept": [
+        "70 km",
+        "70"
+>>>>>>> assess-check
        ],
        "paper_answer": "6:55 a.m",
        "answer_full": "6:55 a.m.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "read_aloud": "Say: \"A bus goes 35 km to the museum. Then it goes 35 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-7.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
         "week": "W31",
+<<<<<<< HEAD
         "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+=======
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "25": "35",
+        "50": "70"
+       }
+>>>>>>> assess-check
       },
       {
        "id": "G4_MD_3-standard-pre-8",
@@ -490,7 +571,12 @@
        "points": 1,
        "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-pre-8.png",
        "source_lesson": {
@@ -510,7 +596,7 @@
      "name": "Post-test",
      "paper": "g4-converting-units/standard-post.pdf",
      "key": "g4-converting-units/standard-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -533,7 +619,12 @@
        "points": 1,
        "help": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-1.png",
        "source_lesson": {
@@ -567,9 +658,14 @@
        "points": 1,
        "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -600,11 +696,19 @@
        "paper_answer": "1,650 cm",
        "answer_full": "1,650 cm",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-3.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -635,11 +739,17 @@
        "paper_answer": "6 weeks and 3 days",
        "answer_full": "6 weeks and 3 days",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Convert 4 hours to minutes.\" Read the answer line: \"4 hours = blank minutes\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 hours = ___ minutes",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -671,7 +781,12 @@
        "points": 1,
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-5.png",
        "source_lesson": {
@@ -693,20 +808,35 @@
         "4.MD.A.2"
        ],
        "prompt": "Convert cm to inches.",
+<<<<<<< HEAD
        "form_prompt": "Convert cm to inches. 20 cm is about ___ inches",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "8",
        "accept": [
+=======
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 inches",
+       "answer_full": "8 inches",
+       "accept": [
+        "8 inches",
+>>>>>>> assess-check
         "8"
        ],
        "paper_answer": "8 inches",
        "answer_full": "8 inches",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
+       "answer_line": "20 cm is about ___ inches",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-6.png",
        "source_lesson": {
@@ -726,6 +856,7 @@
        "ccss": [
         "4.MD.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks.",
        "form_prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks. QR ___",
        "form": "as on paper",
@@ -734,13 +865,29 @@
        "answer": "7",
        "accept": [
         "7"
+=======
+       "prompt": "A bus goes 45 km to the museum. Then it goes 45 km back. Find the total distance.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "90 km",
+       "answer_full": "90 km",
+       "accept": [
+        "90 km",
+        "90"
+>>>>>>> assess-check
        ],
        "paper_answer": "QR 7.50",
        "answer_full": "QR 7.50",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"1 notebook costs QR 2.50. Find the cost of 3 notebooks.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1 notebook costs QR 2.50. Find the cost of 3 notebooks.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"A bus goes 45 km to the museum. Then it goes 45 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ km",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-7.png",
        "source_lesson": {
@@ -748,11 +895,22 @@
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
         "week": "W31",
+<<<<<<< HEAD
         "problem": "You Do 5",
         "helper": "tag"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+=======
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "25": "45",
+        "50": "90"
+       }
+>>>>>>> assess-check
       },
       {
        "id": "G4_MD_3-standard-post-8",
@@ -774,7 +932,12 @@
        "points": 1,
        "help": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-standard-post-8.png",
        "source_lesson": {
@@ -883,7 +1046,11 @@
    ],
    "gate": {
     "fail": 0,
+<<<<<<< HEAD
     "warn": 17,
+=======
+    "warn": 11,
+>>>>>>> assess-check
     "findings": [
      {
       "level": "WARN",
@@ -923,12 +1090,15 @@
      },
      {
       "level": "WARN",
+<<<<<<< HEAD
       "where": "G4.MD.3 Priority pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
+=======
+>>>>>>> assess-check
       "where": "G4.MD.3 Priority pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Calculate_with_timetables as the lesson has it"
@@ -971,12 +1141,15 @@
      },
      {
       "level": "WARN",
+<<<<<<< HEAD
       "where": "G4.MD.3 Priority post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G4_Measurement_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
+=======
+>>>>>>> assess-check
       "where": "G4.MD.3 Priority post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Calculate_with_timetables as the lesson has it"
@@ -1017,7 +1190,12 @@
        "points": 1,
        "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-1.png",
        "source_lesson": {
@@ -1052,9 +1230,14 @@
        "points": 1,
        "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1087,7 +1270,12 @@
        "points": 1,
        "help": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-3.png",
        "source_lesson": {
@@ -1119,11 +1307,17 @@
        "paper_answer": "420",
        "answer_full": "420",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Convert 5 hours to minutes.\" Read the answer line: \"5 hours = blank minutes\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5 hours = ___ minutes",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1155,7 +1349,12 @@
        "points": 1,
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-5.png",
        "source_lesson": {
@@ -1177,20 +1376,35 @@
         "4.MD.A.2"
        ],
        "prompt": "1 inch ≈ 2.5 cm. Convert.",
+<<<<<<< HEAD
        "form_prompt": "1 inch ≈ 2.5 cm. Convert. 2 inches is about ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "5",
        "accept": [
+=======
+       "kind": "measure",
+       "choices": [],
+       "answer": "5 cm",
+       "answer_full": "5 cm",
+       "accept": [
+        "5 cm",
+>>>>>>> assess-check
         "5"
        ],
        "paper_answer": "5 cm",
        "answer_full": "5 cm",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
+       "answer_line": "2 inches is about ___ cm",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-6.png",
        "source_lesson": {
@@ -1210,6 +1424,7 @@
        "ccss": [
         "4.MD.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
        "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
        "form": "as on paper",
@@ -1218,25 +1433,54 @@
        "answer": "6:55",
        "accept": [
         "6:55"
+=======
+       "prompt": "A bus goes 35 km to the museum. Then it goes 35 km back. Find the total distance.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "70 km",
+       "answer_full": "70 km",
+       "accept": [
+        "70 km",
+        "70"
+>>>>>>> assess-check
        ],
        "paper_answer": "6:55 a.m",
        "answer_full": "6:55 a.m.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "read_aloud": "Say: \"A bus goes 35 km to the museum. Then it goes 35 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-7.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
         "week": "W32",
+<<<<<<< HEAD
         "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+=======
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "25": "35",
+        "50": "70"
+       }
+>>>>>>> assess-check
       },
       {
        "id": "G4_MD_3-priority-pre-8",
@@ -1258,7 +1502,12 @@
        "points": 1,
        "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-pre-8.png",
        "source_lesson": {
@@ -1278,7 +1527,7 @@
      "name": "Post-test",
      "paper": "g4-converting-units/priority-post.pdf",
      "key": "g4-converting-units/priority-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -1301,7 +1550,12 @@
        "points": 1,
        "help": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-1.png",
        "source_lesson": {
@@ -1335,9 +1589,14 @@
        "points": 1,
        "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1368,11 +1627,19 @@
        "paper_answer": "1,650 cm",
        "answer_full": "1,650 cm",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-3.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -1403,11 +1670,17 @@
        "paper_answer": "6 weeks and 3 days",
        "answer_full": "6 weeks and 3 days",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Convert 4 hours to minutes.\" Read the answer line: \"4 hours = blank minutes\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 hours = ___ minutes",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1439,7 +1712,12 @@
        "points": 1,
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-5.png",
        "source_lesson": {
@@ -1461,20 +1739,35 @@
         "4.MD.A.2"
        ],
        "prompt": "Convert cm to inches.",
+<<<<<<< HEAD
        "form_prompt": "Convert cm to inches. 20 cm is about ___ inches",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "8",
        "accept": [
+=======
+       "kind": "measure",
+       "choices": [],
+       "answer": "8 inches",
+       "answer_full": "8 inches",
+       "accept": [
+        "8 inches",
+>>>>>>> assess-check
         "8"
        ],
        "paper_answer": "8 inches",
        "answer_full": "8 inches",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
+       "answer_line": "20 cm is about ___ inches",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-6.png",
        "source_lesson": {
@@ -1494,6 +1787,7 @@
        "ccss": [
         "4.MD.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks.",
        "form_prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks. QR ___",
        "form": "as on paper",
@@ -1502,13 +1796,29 @@
        "answer": "7",
        "accept": [
         "7"
+=======
+       "prompt": "A bus goes 45 km to the museum. Then it goes 45 km back. Find the total distance.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "90 km",
+       "answer_full": "90 km",
+       "accept": [
+        "90 km",
+        "90"
+>>>>>>> assess-check
        ],
        "paper_answer": "QR 7.50",
        "answer_full": "QR 7.50",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"1 notebook costs QR 2.50. Find the cost of 3 notebooks.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1 notebook costs QR 2.50. Find the cost of 3 notebooks.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"A bus goes 45 km to the museum. Then it goes 45 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ km",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-7.png",
        "source_lesson": {
@@ -1516,11 +1826,22 @@
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
         "week": "W32",
+<<<<<<< HEAD
         "problem": "You Do 5",
         "helper": "tag"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+=======
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "25": "45",
+        "50": "90"
+       }
+>>>>>>> assess-check
       },
       {
        "id": "G4_MD_3-priority-post-8",
@@ -1542,7 +1863,12 @@
        "points": 1,
        "help": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-priority-post-8.png",
        "source_lesson": {
@@ -1769,7 +2095,12 @@
        "points": 1,
        "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-1.png",
        "source_lesson": {
@@ -1804,9 +2135,14 @@
        "points": 1,
        "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -1839,7 +2175,12 @@
        "points": 1,
        "help": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-3.png",
        "source_lesson": {
@@ -1871,11 +2212,17 @@
        "paper_answer": "420",
        "answer_full": "420",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Convert 5 hours to minutes.\" Read the answer line: \"5 hours = blank minutes\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5 hours = ___ minutes",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -1907,7 +2254,12 @@
        "points": 1,
        "help": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-5.png",
        "source_lesson": {
@@ -1941,7 +2293,12 @@
        "points": 1,
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-6.png",
        "source_lesson": {
@@ -1961,6 +2318,7 @@
        "ccss": [
         "4.MD.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
        "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
        "form": "as on paper",
@@ -1969,25 +2327,54 @@
        "answer": "6:55",
        "accept": [
         "6:55"
+=======
+       "prompt": "A bus goes 35 km to the museum. Then it goes 35 km back. Find the total distance.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "70 km",
+       "answer_full": "70 km",
+       "accept": [
+        "70 km",
+        "70"
+>>>>>>> assess-check
        ],
        "paper_answer": "6:55 a.m",
        "answer_full": "6:55 a.m.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "read_aloud": "Say: \"A bus goes 35 km to the museum. Then it goes 35 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-7.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
         "week": "W32",
+<<<<<<< HEAD
         "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+=======
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "25": "35",
+        "50": "70"
+       }
+>>>>>>> assess-check
       },
       {
        "id": "G4_MD_3-essential-pre-8",
@@ -2009,7 +2396,12 @@
        "points": 1,
        "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-pre-8.png",
        "source_lesson": {
@@ -2052,7 +2444,12 @@
        "points": 1,
        "help": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-1.png",
        "source_lesson": {
@@ -2086,9 +2483,14 @@
        "points": 1,
        "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Kilograms_and_kilometres",
         "title": "Kilograms and kilometers",
@@ -2119,11 +2521,19 @@
        "paper_answer": "1,650 cm",
        "answer_full": "1,650 cm",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": null,
+=======
+       "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-3.png",
+>>>>>>> assess-check
        "source_lesson": {
         "id": "G4_Convert_units_of_length",
         "title": "Convert units of length",
@@ -2154,11 +2564,17 @@
        "paper_answer": "6 weeks and 3 days",
        "answer_full": "6 weeks and 3 days",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Convert 4 hours to minutes.\" Read the answer line: \"4 hours = blank minutes\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4 hours = ___ minutes",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
@@ -2190,7 +2606,12 @@
        "points": 1,
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-5.png",
        "source_lesson": {
@@ -2224,7 +2645,12 @@
        "points": 1,
        "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-6.png",
        "source_lesson": {
@@ -2244,6 +2670,7 @@
        "ccss": [
         "4.MD.A.2"
        ],
+<<<<<<< HEAD
        "prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks.",
        "form_prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks. QR ___",
        "form": "as on paper",
@@ -2252,13 +2679,29 @@
        "answer": "7",
        "accept": [
         "7"
+=======
+       "prompt": "A bus goes 45 km to the museum. Then it goes 45 km back. Find the total distance.",
+       "kind": "measure",
+       "choices": [],
+       "answer": "90 km",
+       "answer_full": "90 km",
+       "accept": [
+        "90 km",
+        "90"
+>>>>>>> assess-check
        ],
        "paper_answer": "QR 7.50",
        "answer_full": "QR 7.50",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"1 notebook costs QR 2.50. Find the cost of 3 notebooks.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1 notebook costs QR 2.50. Find the cost of 3 notebooks.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"A bus goes 45 km to the museum. Then it goes 45 km back. Find the total distance.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "answer_line": "___ km",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-7.png",
        "source_lesson": {
@@ -2266,11 +2709,22 @@
         "title": "Measurement word problems: distance, time, mass, money and capacity",
         "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
         "week": "W32",
+<<<<<<< HEAD
         "problem": "You Do 5",
         "helper": "tag"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+=======
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "25": "45",
+        "50": "90"
+       }
+>>>>>>> assess-check
       },
       {
        "id": "G4_MD_3-essential-post-8",
@@ -2292,7 +2746,12 @@
        "points": 1,
        "help": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-converting-units/img/G4_MD_3-essential-post-8.png",
        "source_lesson": {

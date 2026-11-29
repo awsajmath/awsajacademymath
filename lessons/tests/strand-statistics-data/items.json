@@ -415,7 +415,7 @@
        "id": "STA-G4-A1",
        "n": 1,
        "ccss": [
-        "4.OA.A.3"
+        "3.MD.B.3"
        ],
        "prompt": "Find how many blue pencils there are.",
        "form_prompt": "Find how many blue pencils there are.",
@@ -787,9 +787,13 @@
        "ccss": [
         "1.MD.C.4"
        ],
+<<<<<<< HEAD
        "prompt": "Find how many more like yellow than red.",
        "form_prompt": "Find how many more like yellow than red.",
        "help": "Look at the block diagram. How many more children like yellow than red?",
+=======
+       "prompt": "Find how many more children like yellow than red.",
+>>>>>>> assess-check
        "kind": "number",
        "choices": [],
        "answer": "5",
@@ -957,7 +961,7 @@
        "id": "STA-G4-B1",
        "n": 1,
        "ccss": [
-        "4.OA.A.3"
+        "3.MD.B.3"
        ],
        "prompt": "Find how many red pencils there are.",
        "form_prompt": "Find how many red pencils there are.",

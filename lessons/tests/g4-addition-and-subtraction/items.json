@@ -180,9 +180,15 @@
        "paper_answer": "4,751",
        "answer_full": "4,751",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 3,435 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3,435 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 3,395 + 2,516. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-1.png",
        "source_lesson": {
@@ -221,7 +227,12 @@
        "points": 1,
        "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-2.png",
        "source_lesson": {
@@ -256,7 +267,12 @@
        "points": 1,
        "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-3.png",
        "source_lesson": {
@@ -277,37 +293,59 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?",
        "form_prompt": "Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7,000 + 3,000 = 10,000",
+=======
+       "prompt": "Circle True or False. Round to the nearest 1,000.",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "answer_full": "True. 4,000 + 3,000 = 7,000. (Actual 6,910.)",
+>>>>>>> assess-check
        "accept": [
-        "7,000 + 3,000 = 10,000",
-        "7000 + 3000 = 10000"
+        "True",
+        "true"
        ],
        "paper_answer": "7,000 + 3,000 = 10,000",
        "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,679 is close to 10,000.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Circle True or False. Round to the nearest 1,000.\" Do not read out numbers that are only in the picture.",
+       "answer_line": "3,821 + 3,089 is about 7,000 True False",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
         "url": "/lessons/g4-round-to-check-answers/",
         "week": "W04",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "2870": "2880",
         "6789": "6799",
         "9659": "9679"
+=======
+        "3109": "3089",
+        "4821": "3821",
+        "5000": "4000",
+        "7930": "6910",
+        "8000": "7000"
+>>>>>>> assess-check
        }
       },
       {
@@ -316,22 +354,36 @@
        "ccss": [
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Find the missing part.",
        "form_prompt": "Find the missing part.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "40,535",
+=======
+       "prompt": "Complete the fact family.",
+       "kind": "number",
+       "choices": [],
+       "answer": "4,100",
+       "answer_full": "4,100 · 2,800",
+>>>>>>> assess-check
        "accept": [
-        "40,535",
-        "40535"
+        "4,100",
+        "4100"
        ],
        "paper_answer": "40,535",
        "answer_full": "40,535",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"2,800 + 1,300 = blank 4,100 − 1,300 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "2,800 + 1,300 = ___ 4,100 − 1,300 = ___",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-5.png",
        "source_lesson": {
@@ -339,14 +391,14 @@
         "title": "Inverse operations (addition and subtraction)",
         "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
         "week": "W04",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": "bar"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4265": "4465",
-        "15000": "45000",
-        "10735": "40535"
+        "1200": "1300",
+        "1800": "2800",
+        "3000": "4100"
        }
       },
       {
@@ -368,9 +420,15 @@
        "paper_answer": "550",
        "answer_full": "550. Difference 200.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Ben = ___ Altogether = ___",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-6.png",
        "source_lesson": {
@@ -390,9 +448,13 @@
        "ccss": [
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Write or =.",
        "form_prompt": "Write or =. 5,560 − 927 ___ 5,560 − 1,370",
        "form": "as on paper",
+=======
+       "prompt": "Write <, > or =.",
+>>>>>>> assess-check
        "kind": "text",
        "choices": [],
        "answer": ">",
@@ -402,11 +464,17 @@
        "paper_answer": ">",
        "answer_full": ">",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write or =.\" Read the answer line: \"5,560 − 927 blank 5,560 − 1,370\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"5,560 − 927 blank 5,560 − 1,370\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"2,560 − 907 blank 2,560 − 1,410\". Do not read out numbers that are only in the picture.",
+       "answer_line": "2,560 − 907 ___ 2,560 − 1,410",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -428,6 +496,7 @@
        "ccss": [
         "4.OA.A.3"
        ],
+<<<<<<< HEAD
        "prompt": "26 + 35 = 25 + □",
        "form_prompt": "26 + 35 = 25 + □ The missing number is ___",
        "form": "as on paper",
@@ -436,13 +505,28 @@
        "answer": "36",
        "accept": [
         "36"
+=======
+       "prompt": "83 + 58 = 80 + □",
+       "kind": "number",
+       "choices": [],
+       "answer": "61",
+       "answer_full": "61",
+       "accept": [
+        "61"
+>>>>>>> assess-check
        ],
        "paper_answer": "36",
        "answer_full": "36",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"26 + 35 = 25 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"26 + 35 = 25 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"83 + 58 = 80 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "The missing number is ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-pre-8.png",
        "source_lesson": {
@@ -450,15 +534,22 @@
         "title": "Find missing numbers",
         "url": "/lessons/g4-find-missing-numbers/",
         "week": "W10",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "ADD"
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "35": "25",
         "45": "35",
         "36": "26",
         "46": "36"
+=======
+        "28": "58",
+        "50": "80",
+        "53": "83",
+        "31": "61"
+>>>>>>> assess-check
        }
       }
      ]
@@ -489,9 +580,15 @@
        "paper_answer": "5,931",
        "answer_full": "5,931",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 3,625 + 2,306. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3,625 + 2,306. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 6,425 + 2,336. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-1.png",
        "source_lesson": {
@@ -530,7 +627,12 @@
        "points": 1,
        "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-2.png",
        "source_lesson": {
@@ -565,7 +667,12 @@
        "points": 1,
        "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-3.png",
        "source_lesson": {
@@ -586,37 +693,57 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?",
        "form_prompt": "Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7,000 + 3,000 = 10,000",
+=======
+       "prompt": "Circle True or False. Round to the nearest 1,000.",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "answer_full": "True. 5,000 + 3,000 = 8,000. (Actual 7,950.)",
+>>>>>>> assess-check
        "accept": [
-        "7,000 + 3,000 = 10,000",
-        "7000 + 3000 = 10000"
+        "True",
+        "true"
        ],
        "paper_answer": "7,000 + 3,000 = 10,000",
        "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,549 is close to 10,000.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Circle True or False. Round to the nearest 1,000.\" Do not read out numbers that are only in the picture.",
+       "answer_line": "4,851 + 3,099 is about 8,000 True False",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
         "url": "/lessons/g4-round-to-check-answers/",
         "week": "W04",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "2870": "2860",
         "6789": "6689",
         "9659": "9549"
+=======
+        "3109": "3099",
+        "4821": "4851",
+        "7930": "7950"
+>>>>>>> assess-check
        }
       },
       {
@@ -625,6 +752,7 @@
        "ccss": [
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Find the missing part.",
        "form_prompt": "Find the missing part.",
        "form": "as on paper",
@@ -634,13 +762,29 @@
        "accept": [
         "20,725",
         "20725"
+=======
+       "prompt": "Complete the fact family.",
+       "kind": "number",
+       "choices": [],
+       "answer": "6,100",
+       "answer_full": "6,100 · 4,800",
+       "accept": [
+        "6,100",
+        "6100"
+>>>>>>> assess-check
        ],
        "paper_answer": "20,725",
        "answer_full": "20,725",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"4,800 + 1,300 = blank 6,100 − 1,300 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4,800 + 1,300 = ___ 6,100 − 1,300 = ___",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-5.png",
        "source_lesson": {
@@ -648,14 +792,20 @@
         "title": "Inverse operations (addition and subtraction)",
         "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
         "week": "W04",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": "bar"
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "4265": "4275",
         "15000": "25000",
         "10735": "20725"
+=======
+        "1200": "1300",
+        "1800": "4800",
+        "3000": "6100"
+>>>>>>> assess-check
        }
       },
       {
@@ -678,9 +828,15 @@
        "paper_answer": "82 pages read",
        "answer_full": "82 pages read. 41 pages left.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.\" Point to the picture. Read the answer line: \"Pages read = blank Pages left = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.\" Point to the picture. Read the answer line: \"Pages read = blank Pages left = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Ben = ___ Altogether = ___",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-6.png",
        "source_lesson": {
@@ -700,9 +856,13 @@
        "ccss": [
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Write or =.",
        "form_prompt": "Write or =. 5,560 − 717 ___ 5,560 − 2,380",
        "form": "as on paper",
+=======
+       "prompt": "Write <, > or =.",
+>>>>>>> assess-check
        "kind": "text",
        "choices": [],
        "answer": ">",
@@ -712,11 +872,17 @@
        "paper_answer": ">",
        "answer_full": ">",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5,560 − 717 ___ 5,560 − 2,380",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -738,6 +904,7 @@
        "ccss": [
         "4.OA.A.3"
        ],
+<<<<<<< HEAD
        "prompt": "16 + 25 = 15 + □",
        "form_prompt": "16 + 25 = 15 + □ The missing number is ___",
        "form": "as on paper",
@@ -746,13 +913,28 @@
        "answer": "26",
        "accept": [
         "26"
+=======
+       "prompt": "73 + 58 = 70 + □",
+       "kind": "number",
+       "choices": [],
+       "answer": "61",
+       "answer_full": "61",
+       "accept": [
+        "61"
+>>>>>>> assess-check
        ],
        "paper_answer": "26",
        "answer_full": "26",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"16 + 25 = 15 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"16 + 25 = 15 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"73 + 58 = 70 + □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "The missing number is ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-standard-post-8.png",
        "source_lesson": {
@@ -760,15 +942,22 @@
         "title": "Find missing numbers",
         "url": "/lessons/g4-find-missing-numbers/",
         "week": "W10",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "ADD"
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "35": "15",
         "45": "25",
         "36": "16",
         "46": "26"
+=======
+        "28": "58",
+        "50": "70",
+        "53": "73",
+        "31": "61"
+>>>>>>> assess-check
        }
       }
      ]
@@ -922,9 +1111,15 @@
        "paper_answer": "4,751",
        "answer_full": "4,751",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 3,435 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3,435 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 3,395 + 2,516. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-1.png",
        "source_lesson": {
@@ -963,7 +1158,12 @@
        "points": 1,
        "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-2.png",
        "source_lesson": {
@@ -998,7 +1198,12 @@
        "points": 1,
        "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-3.png",
        "source_lesson": {
@@ -1019,37 +1224,59 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?",
        "form_prompt": "Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7,000 + 3,000 = 10,000",
+=======
+       "prompt": "Circle True or False. Round to the nearest 1,000.",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "answer_full": "True. 4,000 + 3,000 = 7,000. (Actual 6,910.)",
+>>>>>>> assess-check
        "accept": [
-        "7,000 + 3,000 = 10,000",
-        "7000 + 3000 = 10000"
+        "True",
+        "true"
        ],
        "paper_answer": "7,000 + 3,000 = 10,000",
        "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,679 is close to 10,000.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Circle True or False. Round to the nearest 1,000.\" Do not read out numbers that are only in the picture.",
+       "answer_line": "3,821 + 3,089 is about 7,000 True False",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
         "url": "/lessons/g4-round-to-check-answers/",
         "week": "W05",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "2870": "2880",
         "6789": "6799",
         "9659": "9679"
+=======
+        "3109": "3089",
+        "4821": "3821",
+        "5000": "4000",
+        "7930": "6910",
+        "8000": "7000"
+>>>>>>> assess-check
        }
       },
       {
@@ -1058,22 +1285,36 @@
        "ccss": [
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Find the missing part.",
        "form_prompt": "Find the missing part.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "40,535",
+=======
+       "prompt": "Complete the fact family.",
+       "kind": "number",
+       "choices": [],
+       "answer": "4,100",
+       "answer_full": "4,100 · 2,800",
+>>>>>>> assess-check
        "accept": [
-        "40,535",
-        "40535"
+        "4,100",
+        "4100"
        ],
        "paper_answer": "40,535",
        "answer_full": "40,535",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"2,800 + 1,300 = blank 4,100 − 1,300 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "2,800 + 1,300 = ___ 4,100 − 1,300 = ___",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-5.png",
        "source_lesson": {
@@ -1081,14 +1322,14 @@
         "title": "Inverse operations (addition and subtraction)",
         "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
         "week": "W05",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": "bar"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4265": "4465",
-        "15000": "45000",
-        "10735": "40535"
+        "1200": "1300",
+        "1800": "2800",
+        "3000": "4100"
        }
       },
       {
@@ -1110,9 +1351,15 @@
        "paper_answer": "550",
        "answer_full": "550. Difference 200.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Ben = ___ Altogether = ___",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-6.png",
        "source_lesson": {
@@ -1132,9 +1379,13 @@
        "ccss": [
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Write or =.",
        "form_prompt": "Write or =. 5,560 − 927 ___ 5,560 − 1,370",
        "form": "as on paper",
+=======
+       "prompt": "Write <, > or =.",
+>>>>>>> assess-check
        "kind": "text",
        "choices": [],
        "answer": ">",
@@ -1144,11 +1395,17 @@
        "paper_answer": ">",
        "answer_full": ">",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write or =.\" Read the answer line: \"5,560 − 927 blank 5,560 − 1,370\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"5,560 − 927 blank 5,560 − 1,370\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"2,560 − 907 blank 2,560 − 1,410\". Do not read out numbers that are only in the picture.",
+       "answer_line": "2,560 − 907 ___ 2,560 − 1,410",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -1192,9 +1449,15 @@
        "paper_answer": "5,931",
        "answer_full": "5,931",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 3,625 + 2,306. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3,625 + 2,306. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 6,425 + 2,336. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-1.png",
        "source_lesson": {
@@ -1233,7 +1496,12 @@
        "points": 1,
        "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-2.png",
        "source_lesson": {
@@ -1268,7 +1536,12 @@
        "points": 1,
        "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-3.png",
        "source_lesson": {
@@ -1289,37 +1562,57 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?",
        "form_prompt": "Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7,000 + 3,000 = 10,000",
+=======
+       "prompt": "Circle True or False. Round to the nearest 1,000.",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "answer_full": "True. 5,000 + 3,000 = 8,000. (Actual 7,950.)",
+>>>>>>> assess-check
        "accept": [
-        "7,000 + 3,000 = 10,000",
-        "7000 + 3000 = 10000"
+        "True",
+        "true"
        ],
        "paper_answer": "7,000 + 3,000 = 10,000",
        "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,549 is close to 10,000.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Circle True or False. Round to the nearest 1,000.\" Do not read out numbers that are only in the picture.",
+       "answer_line": "4,851 + 3,099 is about 8,000 True False",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
         "url": "/lessons/g4-round-to-check-answers/",
         "week": "W05",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "2870": "2860",
         "6789": "6689",
         "9659": "9549"
+=======
+        "3109": "3099",
+        "4821": "4851",
+        "7930": "7950"
+>>>>>>> assess-check
        }
       },
       {
@@ -1328,6 +1621,7 @@
        "ccss": [
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Find the missing part.",
        "form_prompt": "Find the missing part.",
        "form": "as on paper",
@@ -1337,13 +1631,29 @@
        "accept": [
         "20,725",
         "20725"
+=======
+       "prompt": "Complete the fact family.",
+       "kind": "number",
+       "choices": [],
+       "answer": "6,100",
+       "answer_full": "6,100 · 4,800",
+       "accept": [
+        "6,100",
+        "6100"
+>>>>>>> assess-check
        ],
        "paper_answer": "20,725",
        "answer_full": "20,725",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Complete the fact family.\" Point to the picture. Read the answer line: \"4,800 + 1,300 = blank 6,100 − 1,300 = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "4,800 + 1,300 = ___ 6,100 − 1,300 = ___",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-5.png",
        "source_lesson": {
@@ -1351,14 +1661,20 @@
         "title": "Inverse operations (addition and subtraction)",
         "url": "/lessons/g4-inverse-operations-addition-and-subtraction/",
         "week": "W05",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": "bar"
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "4265": "4275",
         "15000": "25000",
         "10735": "20725"
+=======
+        "1200": "1300",
+        "1800": "4800",
+        "3000": "6100"
+>>>>>>> assess-check
        }
       },
       {
@@ -1381,9 +1697,15 @@
        "paper_answer": "82 pages read",
        "answer_full": "82 pages read. 41 pages left.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.\" Point to the picture. Read the answer line: \"Pages read = blank Pages left = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.\" Point to the picture. Read the answer line: \"Pages read = blank Pages left = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Ben = ___ Altogether = ___",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-6.png",
        "source_lesson": {
@@ -1403,9 +1725,13 @@
        "ccss": [
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Write or =.",
        "form_prompt": "Write or =. 5,560 − 717 ___ 5,560 − 2,380",
        "form": "as on paper",
+=======
+       "prompt": "Write <, > or =.",
+>>>>>>> assess-check
        "kind": "text",
        "choices": [],
        "answer": ">",
@@ -1415,11 +1741,17 @@
        "paper_answer": ">",
        "answer_full": ">",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Write or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"5,560 − 717 blank 5,560 − 2,380\". Do not read out numbers that are only in the picture.",
+       "answer_line": "5,560 − 717 ___ 5,560 − 2,380",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Compare_calculations",
         "title": "Compare calculations",
@@ -1568,9 +1900,15 @@
        "paper_answer": "4,751",
        "answer_full": "4,751",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 3,435 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3,435 + 1,316. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 3,395 + 2,516. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-1.png",
        "source_lesson": {
@@ -1609,7 +1947,12 @@
        "points": 1,
        "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-2.png",
        "source_lesson": {
@@ -1644,7 +1987,12 @@
        "points": 1,
        "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-3.png",
        "source_lesson": {
@@ -1665,37 +2013,59 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?",
        "form_prompt": "Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7,000 + 3,000 = 10,000",
+=======
+       "prompt": "Circle True or False. Round to the nearest 1,000.",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "answer_full": "True. 4,000 + 3,000 = 7,000. (Actual 6,910.)",
+>>>>>>> assess-check
        "accept": [
-        "7,000 + 3,000 = 10,000",
-        "7000 + 3000 = 10000"
+        "True",
+        "true"
        ],
        "paper_answer": "7,000 + 3,000 = 10,000",
        "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,679 is close to 10,000.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Estimate 6,799 + 2,880. Round to the nearest 1,000. The actual answer is 9,679. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Circle True or False. Round to the nearest 1,000.\" Do not read out numbers that are only in the picture.",
+       "answer_line": "3,821 + 3,089 is about 7,000 True False",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
         "url": "/lessons/g4-round-to-check-answers/",
         "week": "W05",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "2870": "2880",
         "6789": "6799",
         "9659": "9679"
+=======
+        "3109": "3089",
+        "4821": "3821",
+        "5000": "4000",
+        "7930": "6910",
+        "8000": "7000"
+>>>>>>> assess-check
        }
       },
       {
@@ -1717,9 +2087,15 @@
        "paper_answer": "550",
        "answer_full": "550. Difference 200.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Ali has 270 stickers. Ben has 95 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Ben = ___ Altogether = ___",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-pre-5.png",
        "source_lesson": {
@@ -1761,9 +2137,15 @@
        "paper_answer": "5,931",
        "answer_full": "5,931",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Find 3,625 + 2,306. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3,625 + 2,306. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Find 6,425 + 2,336. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-1.png",
        "source_lesson": {
@@ -1802,7 +2184,12 @@
        "points": 1,
        "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-2.png",
        "source_lesson": {
@@ -1837,7 +2224,12 @@
        "points": 1,
        "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-3.png",
        "source_lesson": {
@@ -1858,37 +2250,57 @@
         "4.NBT.A.3",
         "4.NBT.B.4"
        ],
+<<<<<<< HEAD
        "prompt": "Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?",
        "form_prompt": "Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable? (a) ___ + (b) ___ = (c) ___ Yes No Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "7,000 + 3,000 = 10,000",
+=======
+       "prompt": "Circle True or False. Round to the nearest 1,000.",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "answer_full": "True. 5,000 + 3,000 = 8,000. (Actual 7,950.)",
+>>>>>>> assess-check
        "accept": [
-        "7,000 + 3,000 = 10,000",
-        "7000 + 3000 = 10000"
+        "True",
+        "true"
        ],
        "paper_answer": "7,000 + 3,000 = 10,000",
        "answer_full": "7,000 + 3,000 = 10,000. Yes: 9,549 is close to 10,000.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Estimate 6,689 + 2,860. Round to the nearest 1,000. The actual answer is 9,549. Is it reasonable?\" Read the answer line: \"blank + blank = blank Yes No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Circle True or False. Round to the nearest 1,000.\" Do not read out numbers that are only in the picture.",
+       "answer_line": "4,851 + 3,099 is about 8,000 True False",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Round_to_check_answers",
         "title": "Round to check answers",
         "url": "/lessons/g4-round-to-check-answers/",
         "week": "W05",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "2870": "2860",
         "6789": "6689",
         "9659": "9549"
+=======
+        "3109": "3099",
+        "4821": "4851",
+        "7930": "7950"
+>>>>>>> assess-check
        }
       },
       {
@@ -1911,9 +2323,15 @@
        "paper_answer": "82 pages read",
        "answer_full": "82 pages read. 41 pages left.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.\" Point to the picture. Read the answer line: \"Pages read = blank Pages left = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.\" Point to the picture. Read the answer line: \"Pages read = blank Pages left = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Ali has 150 stickers. Ben has 45 more stickers than Ali. Find the stickers altogether.\" Point to the picture. Read the answer line: \"Ben = blank Altogether = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "Ben = ___ Altogether = ___",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-essential-post-5.png",
        "source_lesson": {

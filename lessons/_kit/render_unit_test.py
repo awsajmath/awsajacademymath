@@ -284,7 +284,7 @@ def plain(s):
     s = re.sub(r'<svg\b.*?</svg>', ' ', str(s or ''), flags=re.S)
     s = re.sub(r'<span class="fn">(.*?)</span>\s*<span class="fd">(.*?)</span>', r' \1/\2 ', s)     # a stacked fraction: 1/4
     s = re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ___ ', s)
-    s = re.sub(r'<[^>]+>', ' ', s)
+    s = re.sub(r'</?[A-Za-z][^>]*>', ' ', s)          # tags only: a bare "<, > or =" in a prompt stays
     return re.sub(r'\s+', ' ', H.unescape(s)).strip()
 
 
@@ -309,9 +309,13 @@ def accept_of(ans, kind):
     if re.search(r'\d,\d{3}', ans): out.append(re.sub(r'(?<=\d),(?=\d{3})', '', ans))
     m = re.fullmatch(r'(-?[\d,.]+)\s*(.*)', ans)
     if kind == 'measure' and m: out += [m.group(1), m.group(1).replace(',', '') + ' ' + m.group(2).strip()]
-    if kind == 'money':
-        n = re.search(r'[\d,.]+', ans)
-        if n: out += [n.group(0), f'{n.group(0)} QR', f'QR {n.group(0)}']
+    if kind == 'money':                 # the bare number only when the answer is one amount in one unit
+        qr = re.fullmatch(r'QR\s*([\d,.]+)|([\d,.]+)\s*QR', ans)
+        dh = re.fullmatch(r'([\d,]+)\s*dh', ans)
+        both = re.fullmatch(r'QR\s*([\d,]+)\s+and\s+([\d,]+)\s*dh', ans)
+        if qr: n = qr.group(1) or qr.group(2); out += [n, f'{n} QR', f'QR {n}']
+        elif dh: out += [dh.group(1), f'{dh.group(1)} dirhams']
+        elif both: out += [f'{both.group(1)} QR and {both.group(2)} dh', f'QR {both.group(1)} {both.group(2)} dh']
     if kind == 'choice':
         m = re.fullmatch(r'([a-d])\)\s*(.*)', ans)
         if m: out += [m.group(1), m.group(2)]
@@ -322,6 +326,28 @@ def accept_of(ans, kind):
         x = x.strip()
         if x and x not in seen: seen.add(x); res.append(x)
     return res
+
+
+def final_answer(a_full, work, prompt):
+    """the last answer of a problem with several blanks (curriculum lead, 29 Nov: the Form takes the final answer,
+    the steps stay on paper): "8. 32." -> "32"; "76 − 28 = 48 · 48 + 35 = 83" -> "83". None for one blank, a fact
+    family or a list of facts (every part is wanted), or when the last part is not a plain answer."""
+    blanks = len(re.findall(r'<span class="box', str(work or '')))
+    if blanks < 2 or re.search(r'fact family|facts\b|\bboth\b|each\b|all\b', plain(prompt), re.I): return None
+    parts = [p.strip() for p in re.split(r'\s+·\s+|(?<=[\w)])\.\s+|;\s*', a_full) if p.strip()]
+    if len(parts) < 2: return None
+    last = parts[-1].rstrip('.').strip()
+    if '=' in last: last = last.rsplit('=', 1)[1].strip()
+    last = re.sub(r'\s*\(.*\)$', '', last).strip()
+    return last if re.fullmatch(r'(QR\s*)?-?[\d,]+(\.\d+)?(\s+\d+/\d+|/\d+)?(\s*[A-Za-z²³°]+(\s[a-z]+)?)?', last) else None
+
+
+def answer_line(work):
+    """the printed answer line as text ("QR 5 and 70 dh − QR 3 and 30 dh = QR ___ and ___ dh"), or None. The Form
+    shows only the prompt and the picture: when the numbers or the sentence to complete are on this line, the Form
+    needs it too (as the question's help text)."""
+    w = plain(work)
+    return w if re.search(r'[A-Za-z0-9]', w.replace('___', '')) else None
 
 
 def read_aloud(d, g, ch):
@@ -392,6 +418,11 @@ def make_item(uid, tr, form, n, l, P, d, info, g, tw):
     a_full = plain(d.get('a'))
     ans = LI.main_answer(d.get('a'))
     ch = choices_of(d)
+    fin = final_answer(a_full, d.get('work'), d.get('prompt'))
+    if fin and not ch: ans = fin
+    multi = not ch and len(re.findall(r'<span class="box', str(d.get('work') or ''))) >= 2 and len(
+        [p for p in re.split(r'\s+·\s+|(?<=[\w)])\.\s+|;\s*', a_full) if p.strip()]) >= 2
+    scoring = 'teacher' if multi and not fin else 'auto'   # several answers and no single final one (29 Nov)
     kind = kind_of(ans, ch)
     how = ('numbers changed' if info['how'] == 'numbers' else
            'as in the lesson, no number to change' + (', choices in a new order' if 'new order' in info['how'] else ''))
@@ -410,7 +441,7 @@ def make_item(uid, tr, form, n, l, P, d, info, g, tw):
         equations=info.get('equations', 0), derived=info.get('derived', 0),
         prompt=d.get('prompt', ''), svg=d.get('svg'), work=d.get('work', ''), a=d.get('a', ''), wide=d.get('wide'),
         calc=d.get('calc'), h=d.get('h'), img=d.get('img'),
-        answer=ans, answer_full=a_full, kind=kind, choices=ch, accept=accept_of(ans, kind), read_aloud=read_aloud(d, g, ch))
+        answer=ans, answer_full=a_full, kind=kind, choices=ch, accept=accept_of(ans, kind), read_aloud=read_aloud(d, g, ch), scoring=scoring)
 
 
 # ------------------------------------------------------------------ gate
@@ -648,14 +679,17 @@ def export_images(uid, items_by_id, fc=None):
     out = {}
     for iid, it in items_by_id.items():
         sv = picture_svg(it)
-        if not sv: out[iid] = None; continue
+        al = answer_line(it.get('work'))           # the printed answer line, so the Form shows its numbers (29 Nov)
+        if not sv and not al: out[iid] = None; continue
         ids.append(iid)
-        pages.append(f'<div class="pg">{RH.stack_fracs(sv)}</div>')
+        line = f'<div class="al">{H.escape(al)}</div>' if al else ''
+        pages.append(f'<div class="pg">{RH.stack_fracs(RT.RW._paint_order(sv)) if sv else ""}{line}</div>')   # white-outlined labels as on paper
     if not ids: return out
     css = ('@page { size: 200mm 200mm; margin: 4mm; } body { margin: 0; background: #fff; font-family: Andika, sans-serif; } '
            '.pg { page-break-after: always; width: 192mm; height: 190mm; display: flex; flex-wrap: wrap; align-items: flex-start; } '
            '.pg svg { max-width: 190mm !important; max-height: 186mm !important; width: 190mm !important; height: auto !important; } '
-           '.pg svg + svg { width: 92mm !important; }')
+           '.pg svg + svg { width: 92mm !important; } '
+           '.al { width: 190mm; margin-top: 6mm; font: 700 22pt Andika, sans-serif; color: #111; text-align: center; }')
     doc = f'<!doctype html><html><head><meta charset="utf-8"><style>{RT._font_faces()}{css}</style></head><body>{"".join(pages)}</body></html>'
     with tempfile.TemporaryDirectory() as tmp:
         pdf = os.path.join(tmp, 'p.pdf')
@@ -714,7 +748,7 @@ def forms_json(uid, plans):
                                                 form_prompt=it['form_prompt'], form=it['form_how'] or 'as on paper', kind=it['form_kind'],
                                                 choices=it['choices'], answer=it['form_answer'], accept=it['form_accept'],
                                                 paper_answer=it['answer'], answer_full=it['answer_full'], points=1,
-                                                help=it['read_aloud'], read_aloud=it['read_aloud'], model_boxes=it['model_boxes'],
+                                                help=it['read_aloud'], read_aloud=it['read_aloud'], model_boxes=it['model_boxes'], answer_line=answer_line(it.get('work')), scoring=it.get('scoring', 'auto'),
                                                 picture=bool(picture_svg(it)), image=it.get('image'),
                                                 source_lesson=dict(id=it['lesson'], title=it['lesson_title'], url=f'/lessons/{it["lesson_slug"]}/',
                                                                    week=f'W{it["week"]:02d}', problem=it['source'], helper=it['helper']),

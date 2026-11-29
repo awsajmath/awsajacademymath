@@ -247,7 +247,12 @@
        "points": 1,
        "help": "Say: \"Find 4,500 ÷ 100.\" Point to the picture. Read the answer line: \"4,500 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 4,500 ÷ 100.\" Point to the picture. Read the answer line: \"4,500 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "4,500 ÷ 100 = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-1.png",
        "source_lesson": {
@@ -285,7 +290,12 @@
        "points": 1,
        "help": "Say: \"Look at the array. Complete.\" Point to the picture. Read the answer line: \"blank × blank = 15, so blank and blank are factors of 15.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Look at the array. Complete.\" Point to the picture. Read the answer line: \"blank × blank = 15, so blank and blank are factors of 15.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ × ___ = 15, so ___ and ___ are factors of 15.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-2.png",
        "source_lesson": {
@@ -319,7 +329,12 @@
        "points": 1,
        "help": "Say: \"Show the 2 steps for 13 × 300.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Show the 2 steps for 13 × 300.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-3.png",
        "source_lesson": {
@@ -353,7 +368,12 @@
        "points": 1,
        "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "The rule is ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-4.png",
        "source_lesson": {
@@ -397,7 +417,12 @@
        "points": 1,
        "help": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "Alternate All odd All even",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-5.png",
        "source_lesson": {
@@ -417,6 +442,7 @@
        "ccss": [
         "4.OA.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "12 = 3 × 4. Finish the sentence.",
        "form_prompt": "12 = 3 × 4. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -425,13 +451,28 @@
        "answer": "1",
        "accept": [
         "1"
+=======
+       "prompt": "Mia has 6 stickers. Leo has 5 times as many. Shade the bars. Write the equation.",
+       "kind": "text",
+       "choices": [],
+       "answer": "30 stickers",
+       "answer_full": "Mia: shade 1 box (6). Leo: shade 5 boxes (6 each). l = 5 × 6 = 30 stickers.",
+       "accept": [
+        "30 stickers"
+>>>>>>> assess-check
        ],
        "paper_answer": "12 is 3 times as many as 4",
        "answer_full": "12 is 3 times as many as 4.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"12 = 3 × 4. Finish the sentence.\" Point to the picture. Read the answer line: \"12 is blank times as many as 4.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"12 = 3 × 4. Finish the sentence.\" Point to the picture. Read the answer line: \"12 is blank times as many as 4.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Mia has 6 stickers. Leo has 5 times as many. Shade the bars. Write the equation.\" Point to the picture. Read the answer line: \"l = blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "l = ___ × ___ = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-6.png",
        "source_lesson": {
@@ -439,14 +480,20 @@
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
         "week": "W10",
-        "problem": "You Do 2",
-        "helper": "times_bars"
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "4": "3",
         "5": "4",
         "20": "12"
+=======
+        "3": "5",
+        "7": "6",
+        "21": "30"
+>>>>>>> assess-check
        }
       },
       {
@@ -470,7 +517,12 @@
        "points": 1,
        "help": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"21 ÷ 3 = blank 21 is blank times as many as 3.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"21 ÷ 3 = blank 21 is blank times as many as 3.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "21 ÷ 3 = ___ 21 is ___ times as many as 3.",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-7.png",
        "source_lesson": {
@@ -508,7 +560,12 @@
        "points": 1,
        "help": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-pre-8.png",
        "source_lesson": {
@@ -551,7 +608,12 @@
        "points": 1,
        "help": "Say: \"Find 3,700 ÷ 100.\" Point to the picture. Read the answer line: \"3,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3,700 ÷ 100.\" Point to the picture. Read the answer line: \"3,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "3,700 ÷ 100 = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-1.png",
        "source_lesson": {
@@ -588,7 +650,12 @@
        "points": 1,
        "help": "Say: \"Fill the factor bug for 26.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Fill the factor bug for 26.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-2.png",
        "source_lesson": {
@@ -622,7 +689,12 @@
        "points": 1,
        "help": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-3.png",
        "source_lesson": {
@@ -656,7 +728,12 @@
        "points": 1,
        "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "The rule is ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-4.png",
        "source_lesson": {
@@ -696,7 +773,12 @@
        "points": 1,
        "help": "Say: \"Start at 4. Add 4. Write the units digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Start at 4. Add 4. Write the units digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-5.png",
        "source_lesson": {
@@ -716,6 +798,7 @@
        "ccss": [
         "4.OA.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "42 = 6 × 7. Finish the sentence.",
        "form_prompt": "42 = 6 × 7. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -724,13 +807,28 @@
        "answer": "1",
        "accept": [
         "1"
+=======
+       "prompt": "Mia has 8 stickers. Leo has 5 times as many. Shade the bars. Write the equation.",
+       "kind": "text",
+       "choices": [],
+       "answer": "40 stickers",
+       "answer_full": "Mia: shade 1 box (8). Leo: shade 5 boxes (8 each). l = 5 × 8 = 40 stickers.",
+       "accept": [
+        "40 stickers"
+>>>>>>> assess-check
        ],
        "paper_answer": "42 is 6 times as many as 7",
        "answer_full": "42 is 6 times as many as 7.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"42 = 6 × 7. Finish the sentence.\" Point to the picture. Read the answer line: \"42 is blank times as many as 7.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"42 = 6 × 7. Finish the sentence.\" Point to the picture. Read the answer line: \"42 is blank times as many as 7.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Mia has 8 stickers. Leo has 5 times as many. Shade the bars. Write the equation.\" Point to the picture. Read the answer line: \"l = blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "l = ___ × ___ = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-6.png",
        "source_lesson": {
@@ -738,14 +836,20 @@
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
         "week": "W10",
-        "problem": "You Do 2",
-        "helper": "times_bars"
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "4": "6",
         "5": "7",
         "20": "42"
+=======
+        "3": "5",
+        "7": "8",
+        "21": "40"
+>>>>>>> assess-check
        }
       },
       {
@@ -769,7 +873,12 @@
        "points": 1,
        "help": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank 30 is blank times as many as 5.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank 30 is blank times as many as 5.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "30 ÷ 5 = ___ 30 is ___ times as many as 5.",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-7.png",
        "source_lesson": {
@@ -807,7 +916,12 @@
        "points": 1,
        "help": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "17 ÷ 3 = ___ Round up Drop it The answer Share it Answer: ___ tents",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-standard-post-8.png",
        "source_lesson": {
@@ -1048,7 +1162,12 @@
        "points": 1,
        "help": "Say: \"Find 4,500 ÷ 100.\" Point to the picture. Read the answer line: \"4,500 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 4,500 ÷ 100.\" Point to the picture. Read the answer line: \"4,500 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "4,500 ÷ 100 = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-1.png",
        "source_lesson": {
@@ -1086,7 +1205,12 @@
        "points": 1,
        "help": "Say: \"Look at the array. Complete.\" Point to the picture. Read the answer line: \"blank × blank = 15, so blank and blank are factors of 15.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Look at the array. Complete.\" Point to the picture. Read the answer line: \"blank × blank = 15, so blank and blank are factors of 15.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "___ × ___ = 15, so ___ and ___ are factors of 15.",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-2.png",
        "source_lesson": {
@@ -1120,7 +1244,12 @@
        "points": 1,
        "help": "Say: \"Show the 2 steps for 13 × 300.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Show the 2 steps for 13 × 300.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-3.png",
        "source_lesson": {
@@ -1154,7 +1283,12 @@
        "points": 1,
        "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "The rule is ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-4.png",
        "source_lesson": {
@@ -1198,7 +1332,12 @@
        "points": 1,
        "help": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "Alternate All odd All even",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-5.png",
        "source_lesson": {
@@ -1218,6 +1357,7 @@
        "ccss": [
         "4.OA.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "12 = 3 × 4. Finish the sentence.",
        "form_prompt": "12 = 3 × 4. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1226,13 +1366,28 @@
        "answer": "1",
        "accept": [
         "1"
+=======
+       "prompt": "Mia has 6 stickers. Leo has 5 times as many. Shade the bars. Write the equation.",
+       "kind": "text",
+       "choices": [],
+       "answer": "30 stickers",
+       "answer_full": "Mia: shade 1 box (6). Leo: shade 5 boxes (6 each). l = 5 × 6 = 30 stickers.",
+       "accept": [
+        "30 stickers"
+>>>>>>> assess-check
        ],
        "paper_answer": "12 is 3 times as many as 4",
        "answer_full": "12 is 3 times as many as 4.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"12 = 3 × 4. Finish the sentence.\" Point to the picture. Read the answer line: \"12 is blank times as many as 4.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"12 = 3 × 4. Finish the sentence.\" Point to the picture. Read the answer line: \"12 is blank times as many as 4.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Mia has 6 stickers. Leo has 5 times as many. Shade the bars. Write the equation.\" Point to the picture. Read the answer line: \"l = blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "l = ___ × ___ = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-6.png",
        "source_lesson": {
@@ -1240,14 +1395,20 @@
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
         "week": "W10",
-        "problem": "You Do 2",
-        "helper": "times_bars"
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "4": "3",
         "5": "4",
         "20": "12"
+=======
+        "3": "5",
+        "7": "6",
+        "21": "30"
+>>>>>>> assess-check
        }
       },
       {
@@ -1271,7 +1432,12 @@
        "points": 1,
        "help": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"21 ÷ 3 = blank 21 is blank times as many as 3.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"21 ÷ 3 = blank 21 is blank times as many as 3.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "21 ÷ 3 = ___ 21 is ___ times as many as 3.",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-7.png",
        "source_lesson": {
@@ -1309,7 +1475,12 @@
        "points": 1,
        "help": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-pre-8.png",
        "source_lesson": {
@@ -1352,7 +1523,12 @@
        "points": 1,
        "help": "Say: \"Find 3,700 ÷ 100.\" Point to the picture. Read the answer line: \"3,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3,700 ÷ 100.\" Point to the picture. Read the answer line: \"3,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "3,700 ÷ 100 = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-1.png",
        "source_lesson": {
@@ -1389,7 +1565,12 @@
        "points": 1,
        "help": "Say: \"Fill the factor bug for 26.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Fill the factor bug for 26.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-2.png",
        "source_lesson": {
@@ -1423,7 +1604,12 @@
        "points": 1,
        "help": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Show the 2 steps for 4,200 ÷ 70.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-3.png",
        "source_lesson": {
@@ -1457,7 +1643,12 @@
        "points": 1,
        "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "The rule is ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-4.png",
        "source_lesson": {
@@ -1497,7 +1688,12 @@
        "points": 1,
        "help": "Say: \"Start at 4. Add 4. Write the units digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Start at 4. Add 4. Write the units digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-5.png",
        "source_lesson": {
@@ -1517,6 +1713,7 @@
        "ccss": [
         "4.OA.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "42 = 6 × 7. Finish the sentence.",
        "form_prompt": "42 = 6 × 7. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1525,13 +1722,28 @@
        "answer": "1",
        "accept": [
         "1"
+=======
+       "prompt": "Mia has 8 stickers. Leo has 5 times as many. Shade the bars. Write the equation.",
+       "kind": "text",
+       "choices": [],
+       "answer": "40 stickers",
+       "answer_full": "Mia: shade 1 box (8). Leo: shade 5 boxes (8 each). l = 5 × 8 = 40 stickers.",
+       "accept": [
+        "40 stickers"
+>>>>>>> assess-check
        ],
        "paper_answer": "42 is 6 times as many as 7",
        "answer_full": "42 is 6 times as many as 7.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"42 = 6 × 7. Finish the sentence.\" Point to the picture. Read the answer line: \"42 is blank times as many as 7.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"42 = 6 × 7. Finish the sentence.\" Point to the picture. Read the answer line: \"42 is blank times as many as 7.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Mia has 8 stickers. Leo has 5 times as many. Shade the bars. Write the equation.\" Point to the picture. Read the answer line: \"l = blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "l = ___ × ___ = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-6.png",
        "source_lesson": {
@@ -1539,14 +1751,20 @@
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
         "week": "W10",
-        "problem": "You Do 2",
-        "helper": "times_bars"
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "4": "6",
         "5": "7",
         "20": "42"
+=======
+        "3": "5",
+        "7": "8",
+        "21": "40"
+>>>>>>> assess-check
        }
       },
       {
@@ -1570,7 +1788,12 @@
        "points": 1,
        "help": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank 30 is blank times as many as 5.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank 30 is blank times as many as 5.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "30 ÷ 5 = ___ 30 is ___ times as many as 5.",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-7.png",
        "source_lesson": {
@@ -1608,7 +1831,12 @@
        "points": 1,
        "help": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "17 ÷ 3 = ___ Round up Drop it The answer Share it Answer: ___ tents",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-priority-post-8.png",
        "source_lesson": {
@@ -1823,7 +2051,12 @@
        "points": 1,
        "help": "Say: \"Find 25 × 100.\" Point to the picture. Read the answer line: \"25 × 100 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 25 × 100.\" Point to the picture. Read the answer line: \"25 × 100 = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "25 × 100 = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-1.png",
        "source_lesson": {
@@ -1860,7 +2093,12 @@
        "points": 1,
        "help": "Say: \"Find 4,500 ÷ 100.\" Point to the picture. Read the answer line: \"4,500 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 4,500 ÷ 100.\" Point to the picture. Read the answer line: \"4,500 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "4,500 ÷ 100 = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-2.png",
        "source_lesson": {
@@ -1898,7 +2136,12 @@
        "points": 1,
        "help": "Say: \"Is 14 a prime number?\" Point to the picture. Read the answer line: \"Factors: blank blank blank blank Yes No\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is 14 a prime number?\" Point to the picture. Read the answer line: \"Factors: blank blank blank blank Yes No\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "Factors: ___ ___ ___ ___ Yes No",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-3.png",
        "source_lesson": {
@@ -1932,7 +2175,12 @@
        "points": 1,
        "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "The rule is ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-4.png",
        "source_lesson": {
@@ -1976,7 +2224,12 @@
        "points": 1,
        "help": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "Alternate All odd All even",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-5.png",
        "source_lesson": {
@@ -1996,6 +2249,7 @@
        "ccss": [
         "4.OA.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "12 = 3 × 4. Finish the sentence.",
        "form_prompt": "12 = 3 × 4. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2004,13 +2258,28 @@
        "answer": "1",
        "accept": [
         "1"
+=======
+       "prompt": "Mia has 6 stickers. Leo has 5 times as many. Shade the bars. Write the equation.",
+       "kind": "text",
+       "choices": [],
+       "answer": "30 stickers",
+       "answer_full": "Mia: shade 1 box (6). Leo: shade 5 boxes (6 each). l = 5 × 6 = 30 stickers.",
+       "accept": [
+        "30 stickers"
+>>>>>>> assess-check
        ],
        "paper_answer": "12 is 3 times as many as 4",
        "answer_full": "12 is 3 times as many as 4.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"12 = 3 × 4. Finish the sentence.\" Point to the picture. Read the answer line: \"12 is blank times as many as 4.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"12 = 3 × 4. Finish the sentence.\" Point to the picture. Read the answer line: \"12 is blank times as many as 4.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Mia has 6 stickers. Leo has 5 times as many. Shade the bars. Write the equation.\" Point to the picture. Read the answer line: \"l = blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "l = ___ × ___ = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-6.png",
        "source_lesson": {
@@ -2018,14 +2287,20 @@
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
         "week": "W10",
-        "problem": "You Do 2",
-        "helper": "times_bars"
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "4": "3",
         "5": "4",
         "20": "12"
+=======
+        "3": "5",
+        "7": "6",
+        "21": "30"
+>>>>>>> assess-check
        }
       },
       {
@@ -2049,7 +2324,12 @@
        "points": 1,
        "help": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"21 ÷ 3 = blank 21 is blank times as many as 3.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"21 ÷ 3 = blank 21 is blank times as many as 3.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "21 ÷ 3 = ___ 21 is ___ times as many as 3.",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-7.png",
        "source_lesson": {
@@ -2087,7 +2367,12 @@
        "points": 1,
        "help": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-pre-8.png",
        "source_lesson": {
@@ -2131,7 +2416,12 @@
        "points": 1,
        "help": "Say: \"Find 35 × 100.\" Point to the picture. Read the answer line: \"35 × 100 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 35 × 100.\" Point to the picture. Read the answer line: \"35 × 100 = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "35 × 100 = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-1.png",
        "source_lesson": {
@@ -2168,7 +2458,12 @@
        "points": 1,
        "help": "Say: \"Find 3,700 ÷ 100.\" Point to the picture. Read the answer line: \"3,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3,700 ÷ 100.\" Point to the picture. Read the answer line: \"3,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "3,700 ÷ 100 = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-2.png",
        "source_lesson": {
@@ -2205,7 +2500,12 @@
        "points": 1,
        "help": "Say: \"These are prime numbers in order. Complete them.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"These are prime numbers in order. Complete them.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-3.png",
        "source_lesson": {
@@ -2239,7 +2539,12 @@
        "points": 1,
        "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "The rule is ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-4.png",
        "source_lesson": {
@@ -2279,7 +2584,12 @@
        "points": 1,
        "help": "Say: \"Start at 4. Add 4. Write the units digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Start at 4. Add 4. Write the units digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": null,
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-5.png",
        "source_lesson": {
@@ -2299,6 +2609,7 @@
        "ccss": [
         "4.OA.A.1"
        ],
+<<<<<<< HEAD
        "prompt": "42 = 6 × 7. Finish the sentence.",
        "form_prompt": "42 = 6 × 7. Finish the sentence. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2307,13 +2618,28 @@
        "answer": "1",
        "accept": [
         "1"
+=======
+       "prompt": "Mia has 8 stickers. Leo has 5 times as many. Shade the bars. Write the equation.",
+       "kind": "text",
+       "choices": [],
+       "answer": "40 stickers",
+       "answer_full": "Mia: shade 1 box (8). Leo: shade 5 boxes (8 each). l = 5 × 8 = 40 stickers.",
+       "accept": [
+        "40 stickers"
+>>>>>>> assess-check
        ],
        "paper_answer": "42 is 6 times as many as 7",
        "answer_full": "42 is 6 times as many as 7.",
        "points": 1,
+<<<<<<< HEAD
        "help": "Say: \"42 = 6 × 7. Finish the sentence.\" Point to the picture. Read the answer line: \"42 is blank times as many as 7.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"42 = 6 × 7. Finish the sentence.\" Point to the picture. Read the answer line: \"42 is blank times as many as 7.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+=======
+       "read_aloud": "Say: \"Mia has 8 stickers. Leo has 5 times as many. Shade the bars. Write the equation.\" Point to the picture. Read the answer line: \"l = blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "answer_line": "l = ___ × ___ = ___",
+       "scoring": "auto",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-6.png",
        "source_lesson": {
@@ -2321,14 +2647,20 @@
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
         "week": "W10",
-        "problem": "You Do 2",
-        "helper": "times_bars"
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
        },
        "how": "numbers changed",
        "numbers_changed": {
+<<<<<<< HEAD
         "4": "6",
         "5": "7",
         "20": "42"
+=======
+        "3": "5",
+        "7": "8",
+        "21": "40"
+>>>>>>> assess-check
        }
       },
       {
@@ -2352,7 +2684,12 @@
        "points": 1,
        "help": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank 30 is blank times as many as 5.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many times as many?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank 30 is blank times as many as 5.\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "30 ÷ 5 = ___ 30 is ___ times as many as 5.",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-7.png",
        "source_lesson": {
@@ -2390,7 +2727,12 @@
        "points": 1,
        "help": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
+<<<<<<< HEAD
        "model_boxes": false,
+=======
+       "answer_line": "17 ÷ 3 = ___ Round up Drop it The answer Share it Answer: ___ tents",
+       "scoring": "teacher",
+>>>>>>> assess-check
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/img/G4_OA_1-essential-post-8.png",
        "source_lesson": {

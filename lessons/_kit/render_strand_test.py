@@ -201,7 +201,7 @@ def export_pngs(slug, items, d, fc):
     for f in glob.glob(os.path.join(idir, '*.png')): os.remove(f)
     css = ('@page { size: 190mm 270mm; margin: 10mm; } body { margin: 0; background: #fff; font-family: Lexend, sans-serif; } '
            '.p { page-break-after: always; } svg { display: block; }')
-    body = ''.join(f'<div class="p">{RH.stack_fracs(_svg_mm(s))}</div>' for _, s in pics)
+    body = ''.join(f'<div class="p">{RH.stack_fracs(_svg_mm(RT.RW._paint_order(s)))}</div>' for _, s in pics)   # white-outlined labels as on paper
     with tempfile.TemporaryDirectory() as tmp:
         pdf = os.path.join(tmp, 'p.pdf')
         HTML(string=f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>{body}</body></html>',
