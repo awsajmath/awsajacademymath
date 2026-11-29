@@ -168,6 +168,7 @@ def lesson_candidates(l, uid):
         dB, iB = LI.variant(P, g, u['strand'], l.L['title'], sB, avoid=avoid)
         if dB is None: continue
         if any(not isinstance(d.get(k) or '', str) for d in (dA, dB) for k in ('prompt', 'work', 'svg', 'a')): continue
+        if not text_ok(dA, g) or not text_ok(dB, g): continue
         num = iA['how'] == 'numbers' and iB['how'] == 'numbers'
         if not num and (iA['how'] == 'numbers') != (iB['how'] == 'numbers'): continue
         if num and LI.visible_numbers(dA) == LI.visible_numbers(dB) and LI.svg_numbers(dA) == LI.svg_numbers(dB): continue
@@ -189,6 +190,18 @@ def lesson_candidates(l, uid):
         else: fixed.append(x)
     _CAND[key] = fixed
     return fixed
+
+
+def text_ok(d, g):
+    """the gate's text rules, checked before a problem is chosen (a lesson problem that breaks them is never used)."""
+    gn = gnum(g)
+    txt = ' '.join(plain(d.get(k)) for k in ('prompt', 'work', 'a'))
+    if '—' in txt or MONEY_US.search(txt) or BANNED.search(txt) or NOT_FOR_TEXT.search(txt): return False
+    if '%' in txt or re.search(r'\bpercent', txt, re.I): return False
+    decs = re.findall(r'(?<![\d,])\d+\.\d+', plain(d.get('prompt')) + ' ' + plain(d.get('work')) + ' ' + plain(d.get('a')))
+    if decs and gn <= 3: return False
+    if decs and gn == 4 and max(len(x.split('.')[1]) for x in decs) > 2: return False
+    return True
 
 
 def per_lesson(n):
@@ -263,6 +276,7 @@ def build_items(uid, tr, by, tw):
 # ------------------------------------------------------------------ one item as data
 def plain(s):
     s = re.sub(r'<svg\b.*?</svg>', ' ', str(s or ''), flags=re.S)
+    s = re.sub(r'<span class="fn">(.*?)</span>\s*<span class="fd">(.*?)</span>', r' \1/\2 ', s)     # a stacked fraction: 1/4
     s = re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ___ ', s)
     s = re.sub(r'<[^>]+>', ' ', s)
     return re.sub(r'\s+', ' ', H.unescape(s)).strip()
@@ -446,7 +460,9 @@ def gate(uid, tr, forms, by, tw, untested):
             words = re.findall(r"[A-Za-z][A-Za-z'-]*", plain(it.get('prompt')))
             if len(words) > 16: add('WARN', w, 'language', f'prompt has {len(words)} words (the lesson\'s own wording)')
             if it['how'].startswith('as in the lesson'): add('WARN', w, 'numbers', f'no number to change: {it["source"]} of {L["id"]} as the lesson has it')
-        need = {RT.base_code(c) for l in by[tr] for c in item_codes(l, g, uid) if on_grade(c, g)}
+        need = {RT.base_code(c) for l in by[tr] for c in item_codes(l, g, uid) if on_grade(c, g) and lesson_candidates(l, uid)}
+        for c in sorted({RT.base_code(c) for l in by[tr] for c in item_codes(l, g, uid) if on_grade(c, g)} - need):
+            if form == 'pre': add('WARN', name, 'coverage', f'{c}: its lessons have no problem that makes a test item (not tested)')
         got = {RT.base_code(c) for it in its for c in it['ccss']}
         miss = sorted(need - got)
         if miss: add('FAIL', f'{name} {form}', 'coverage', f'misses {", ".join(miss)} (taught by this version\'s lessons)')
@@ -910,6 +926,36 @@ def plan_print(uid):
         for l in P['untested']: print('   sampled:', l.L['id'])
 
 
+def items_only(uids, args):
+    """rewrite the Form fields of built units' items.json (form_prompt, answer, accept, kind, help) from the plans made
+    again (same seeds, same items; checked item by item), without printing PDFs or pictures again."""
+    if '--grade' in args:
+        g = args[args.index('--grade') + 1]
+        uids = [u for u in uids if u != g] + [u['unit'] for u in units_list() if u['grade'] == g]
+    load_lessons()
+    bad = 0
+    for uid in uids:
+        p = os.path.join(OUT, slug(uid) if uid in T.unit_map() else '_none_', 'items.json')
+        if not os.path.isfile(p): continue
+        data = json.load(open(p, encoding='utf-8'))
+        plans, why = plan_unit(uid)
+        new = {it['id']: it for P in plans.values() for f in ('pre', 'post') for it in P['forms'][f]}
+        n = 0
+        for v in data['versions'].values():
+            for f in v['forms'].values():
+                for it in f['items']:
+                    m = new.get(it['id'])
+                    if not m or m['answer'] != it['paper_answer']: bad += 1; continue
+                    it.update(prompt=plain(m['prompt']), form_prompt=m['form_prompt'], form=m['form_how'] or 'as on paper', kind=m['form_kind'],
+                              answer=m['form_answer'], accept=m['form_accept'], help=m['read_aloud'], read_aloud=m['read_aloud'], choices=m['choices'])
+                    n += 1
+        json.dump(data, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print(f'{uid}: {n} items rewritten', flush=True)
+    print('mismatches:', bad)
+    write_form_list()
+    return 1 if bad else 0
+
+
 def images_only(uids, args):
     """pictures for units already built: the plans are made again (the same seeds, the same items), checked against the
     built items.json item by item, then the PNGs are written and items.json gets the image paths."""
@@ -945,6 +991,8 @@ def main(argv):
         for u in args[args.index('--plan') + 1:]: plan_print(u)
         return 0
     check_only = '--check-only' in args
+    if '--items-only' in args:
+        return items_only([a for a in args if not a.startswith('--')], args)
     if '--images-only' in args:
         return images_only([a for a in args if not a.startswith('--')], args)
     want, gs = [], []
