@@ -7688,15 +7688,291 @@
       "pages": 2
      }
     }
+   },
+   {
+    "kind": "rung",
+    "strand": "addition-subtraction",
+    "strand_name": "Addition and Subtraction",
+    "grade": "PK",
+    "items": "rung-addition-subtraction-pk/items.json",
+    "critical_steps": [
+     "pk-add-more",
+     "pk-how-many-did-i-add",
+     "pk-take-away",
+     "pk-how-many-did-i-take-away"
+    ],
+    "lessons": [
+     "PK_Add_more",
+     "PK_How_many_did_I_add",
+     "PK_Take_away",
+     "PK_How_many_did_I_take_away"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-addition-subtraction-pk/rung-pre.pdf",
+      "key": "rung-addition-subtraction-pk/rung-pre-key.pdf",
+      "items": 6,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-addition-subtraction-pk/rung-post.pdf",
+      "key": "rung-addition-subtraction-pk/rung-post-key.pdf",
+      "items": 6,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "addition-subtraction",
+    "strand_name": "Addition and Subtraction",
+    "grade": "K",
+    "items": "rung-addition-subtraction-k/items.json",
+    "critical_steps": [
+     "k-number-bonds-to-10",
+     "k-fact-families-the-eight-facts",
+     "k-subtraction-on-a-number-line",
+     "k-add-and-subtract-within-5-written-vertically-column-form",
+     "k-add-or-subtract-1-or-2",
+     "k-add-by-counting-on-within-20",
+     "k-doubles",
+     "k-subtraction-finding-the-difference",
+     "k-missing-number-problems"
+    ],
+    "lessons": [
+     "K_Number_bonds_to_10",
+     "K_Fact_families_the_eight_facts",
+     "K_Subtraction_on_a_number_line",
+     "K_Add_subtract_within_5_column",
+     "K_Add_or_subtract_1_or_2",
+     "K_Add_by_counting_on_within_20",
+     "K_Doubles",
+     "K_Subtraction_finding_the_difference",
+     "K_Missing_number_problems"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-addition-subtraction-k/rung-pre.pdf",
+      "key": "rung-addition-subtraction-k/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 4
+     },
+     "post": {
+      "paper": "rung-addition-subtraction-k/rung-post.pdf",
+      "key": "rung-addition-subtraction-k/rung-post-key.pdf",
+      "items": 8,
+      "pages": 4
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "addition-subtraction",
+    "strand_name": "Addition and Subtraction",
+    "grade": "G1",
+    "items": "rung-addition-subtraction-g1/items.json",
+    "critical_steps": [
+     "g1-bonds-to-10",
+     "g1-fact-families-addition-and-subtraction-bonds-within-20",
+     "g1-related-facts",
+     "g1-add-and-subtract-1s",
+     "g1-add-by-making-10",
+     "g1-add-three-1-digit-numbers",
+     "g1-solve-one-step-word-problems-within-20-using-bar-models",
+     "g1-subtract-across-10",
+     "g1-missing-number-problems",
+     "g1-bonds-to-100-tens",
+     "g1-add-to-the-next-10",
+     "g1-add-across-a-10",
+     "g1-10-more-10-less",
+     "g1-add-and-subtract-10s",
+     "g1-add-two-2-digit-numbers-not-across-a-10",
+     "g1-add-two-2-digit-numbers-across-a-10",
+     "g1-mixed-addition-and-subtraction"
+    ],
+    "lessons": [
+     "G1_Bonds_to_10",
+     "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+     "G1_Related_facts",
+     "G1_Add_and_subtract_1s",
+     "G1_Add_by_making_10",
+     "G1_Add_three_1digit_numbers",
+     "G1_Word_problems_within_20_bar_models",
+     "G1_Subtract_across_10",
+     "G1_Missing_number_problems",
+     "G1_Bonds_to_100_tens",
+     "G1_Add_to_the_next_10",
+     "G1_Add_across_a_10",
+     "G1_10_more_10_less",
+     "G1_Add_and_subtract_10s",
+     "G1_Add_two_2digit_not_across_10",
+     "G1_Add_two_2digit_across_10",
+     "G1_Mixed_addition_and_subtraction"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-addition-subtraction-g1/rung-pre.pdf",
+      "key": "rung-addition-subtraction-g1/rung-pre-key.pdf",
+      "items": 9,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-addition-subtraction-g1/rung-post.pdf",
+      "key": "rung-addition-subtraction-g1/rung-post-key.pdf",
+      "items": 9,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "addition-subtraction",
+    "strand_name": "Addition and Subtraction",
+    "grade": "G2",
+    "items": "rung-addition-subtraction-g2/items.json",
+    "critical_steps": [
+     "g2-add-and-subtract-1s",
+     "g2-add-and-subtract-10s",
+     "g2-add-and-subtract-100s",
+     "g2-spot-the-pattern",
+     "g2-add-1s-across-a-10",
+     "g2-add-10s-across-a-100",
+     "g2-subtract-1s-across-a-10",
+     "g2-subtract-10s-across-a-100",
+     "g2-make-connections",
+     "g2-add-two-numbers-no-exchange",
+     "g2-subtract-two-numbers-no-exchange",
+     "g2-add-two-numbers-across-a-10",
+     "g2-add-two-numbers-across-a-100",
+     "g2-subtract-two-numbers-across-a-10",
+     "g2-subtract-two-numbers-across-a-100",
+     "g2-add-2-digit-and-3-digit-numbers",
+     "g2-subtract-a-2-digit-number-from-a-3-digit-number",
+     "g2-complements-to-100",
+     "g2-estimate-answers",
+     "g2-inverse-operations",
+     "g2-make-decisions",
+     "g2-add-up-to-four-two-digit-numbers",
+     "g2-apply-number-bonds-within-10"
+    ],
+    "lessons": [
+     "G2_Add_and_subtract_1s",
+     "G2_Add_and_subtract_10s",
+     "G2_Add_and_subtract_100s",
+     "G2_Spot_the_pattern",
+     "G2_Add_1s_across_a_10",
+     "G2_Add_10s_across_a_100",
+     "G2_Subtract_1s_across_a_10",
+     "G2_Subtract_10s_across_a_100",
+     "G2_Make_connections",
+     "G2_Add_two_numbers_no_exchange",
+     "G2_Subtract_two_numbers_no_exchange",
+     "G2_Add_two_numbers_across_a_10",
+     "G2_Add_two_numbers_across_a_100",
+     "G2_Subtract_two_numbers_across_a_10",
+     "G2_Subtract_two_numbers_across_a_100",
+     "G2_Add_2digit_and_3digit_numbers",
+     "G2_Subtract_2digit_from_3digit",
+     "G2_Complements_to_100",
+     "G2_Estimate_answers",
+     "G2_Inverse_operations",
+     "G2_Make_decisions",
+     "G2_Add_up_to_four_two_digit_numbers",
+     "G2_Apply_number_bonds_within_10"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-addition-subtraction-g2/rung-pre.pdf",
+      "key": "rung-addition-subtraction-g2/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-addition-subtraction-g2/rung-post.pdf",
+      "key": "rung-addition-subtraction-g2/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "addition-subtraction",
+    "strand_name": "Addition and Subtraction",
+    "grade": "G3",
+    "items": "rung-addition-subtraction-g3/items.json",
+    "critical_steps": [
+     "g3-add-two-4-digit-numbers-one-exchange",
+     "g3-add-two-4-digit-numbers-more-than-one-exchange",
+     "g3-subtract-two-4-digit-numbers-one-exchange",
+     "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+     "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+    ],
+    "lessons": [
+     "G3_Add_two_4digit_numbers_one_exchange",
+     "G3_Add_two_4digit_numbers_more_than_one_exchange",
+     "G3_Subtract_two_4digit_numbers_one_exchange",
+     "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+     "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-addition-subtraction-g3/rung-pre.pdf",
+      "key": "rung-addition-subtraction-g3/rung-pre-key.pdf",
+      "items": 5,
+      "pages": 2
+     },
+     "post": {
+      "paper": "rung-addition-subtraction-g3/rung-post.pdf",
+      "key": "rung-addition-subtraction-g3/rung-post-key.pdf",
+      "items": 5,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "addition-subtraction",
+    "strand_name": "Addition and Subtraction",
+    "grade": "G4",
+    "items": "rung-addition-subtraction-g4/items.json",
+    "critical_steps": [
+     "g4-mental-strategies",
+     "g4-add-whole-numbers-with-more-than-four-digits",
+     "g4-subtract-whole-numbers-with-more-than-four-digits",
+     "g4-round-to-check-answers",
+     "g4-inverse-operations-addition-and-subtraction",
+     "g4-multi-step-addition-and-subtraction-problems",
+     "g4-compare-calculations",
+     "g4-find-missing-numbers"
+    ],
+    "lessons": [
+     "G4_Mental_strategies",
+     "G4_Add_whole_numbers_more_than_four_digits",
+     "G4_Subtract_whole_numbers_more_than_four_digits",
+     "G4_Round_to_check_answers",
+     "G4_Inverse_operations_add_sub",
+     "G4_Multi_step_addition_and_subtraction_problems",
+     "G4_Compare_calculations",
+     "G4_Find_missing_numbers"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-addition-subtraction-g4/rung-pre.pdf",
+      "key": "rung-addition-subtraction-g4/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-addition-subtraction-g4/rung-post.pdf",
+      "key": "rung-addition-subtraction-g4/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
    }
   ],
   "no_test": [
-   "Addition and Subtraction PK",
-   "Addition and Subtraction K",
-   "Addition and Subtraction G1",
-   "Addition and Subtraction G2",
-   "Addition and Subtraction G3",
-   "Addition and Subtraction G4",
    "Multiplication, Division, Operations PK",
    "Multiplication, Division, Operations K",
    "Multiplication, Division, Operations G1",

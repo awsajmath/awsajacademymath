@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (798)
+## Rephrased (815)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -776,6 +776,23 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-sharing-grouping-doubles | priority-pre 5 | Draw 2 sheep in each field. Count the fields you use. | Draw 2 sheep in each field. Count the fields you use. How many do you draw? Type the number. | 3 |
 | pk-sharing-grouping-doubles | priority-post 2 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 | pk-sharing-grouping-doubles | essential-post 3 | 1. Circle groups of 3. 2. Color the one left over. | 1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right. | left |
+| rung-addition-subtraction-g1 | rung-pre 9 | Use base 10. Add and subtract the tens. | Use base 10. Add and subtract the tens. 24 + 20 = (a) ___ 57 − 20 = (b) ___ Type the answers in order, with a ; between them. | 44; 37 |
+| rung-addition-subtraction-g1 | rung-post 5 | Find 15 − 7. Get to 10 first. | Find 15 − 7. Get to 10 first. 15 − 5 = (a) ___ 10 − 2 = (b) ___ Type the answers in order, with a ; between them. | 10; 8 |
+| rung-addition-subtraction-g1 | rung-post 9 | Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now. | Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Kim has (b) ___ marbles. Type the answers in order, with a ; between them. | 70; 70 |
+| rung-addition-subtraction-g2 | rung-pre 4 | I know 6 + 4 = 10. Complete. | I know 6 + 4 = 10. Complete. 60 + 40 = (a) ___ 600 + 400 = (b) ___ Type the answers in order, with a ; between them. | 100; 1,000 |
+| rung-addition-subtraction-g2 | rung-pre 7 | Find 12 + 23 + 31. | Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 60; 6; 66 |
+| rung-addition-subtraction-g2 | rung-post 4 | Use 13 − 6 = 7. Find 130 − 60. | Use 13 − 6 = 7. Find 130 − 60. 130 − 60 = (a) ___ I know because 13 tens − 6 tens = (b) ___ tens. Type the answers in order, with a ; between them. | 70; 7 |
+| rung-addition-subtraction-g3 | rung-pre 1 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 782 |
+| rung-addition-subtraction-g3 | rung-pre 2 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 822 |
+| rung-addition-subtraction-g3 | rung-pre 3 | Complete the column subtraction. | Complete the column subtraction. How many do you complete? Type the number. | 318 |
+| rung-addition-subtraction-g3 | rung-post 1 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 437 |
+| rung-addition-subtraction-g3 | rung-post 2 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 927 |
+| rung-addition-subtraction-g3 | rung-post 3 | Complete the column subtraction. | Complete the column subtraction. How many do you complete? Type the number. | 157 |
+| rung-addition-subtraction-g4 | rung-pre 6 | Ali has 250 stickers. Ben has 75 more stickers than Ali. Find the stickers altogether. | Ali has 250 stickers. Ben has 75 more stickers than Ali. Find the stickers altogether. Ben = (a) ___ Altogether = (b) ___ Type the answers in order, with a ; between them. | 325; 575 |
+| rung-addition-subtraction-k | rung-pre 2 | The whole is 7. The parts are 2 and 5. Finish the subtract facts. | The whole is 7. The parts are 2 and 5. Finish the subtract facts. 7 − 2 = (a) ___ 7 − 5 = (b) ___ Type the answers in order, with a ; between them. | 5,; 2 |
+| rung-addition-subtraction-k | rung-pre 6 | Complete the sentences. | Complete the sentences. Double 3 is (a) ___ . 3 + 3 = (b) ___ Type the answers in order, with a ; between them. | 6; 6 |
+| rung-addition-subtraction-k | rung-post 1 | Find the bond to 10. | Find the bond to 10. (a) ___ + (b) ___ = 10 Type the answers in order, with a ; between them. | 9; 1 |
+| rung-addition-subtraction-pk | rung-post 5 | Draw an X on 1 apple. Circle how many are left. | Draw an X on 1 apple. Circle how many are left. Which one? Type left, middle or right. | left |
 | rung-counting-place-value-g1 | rung-pre 4 | Draw an arrow to estimate 65. | Draw an arrow to estimate 65. 65 is between (a) ___ and (b) ___ . Type the answers in order, with a ; between them. | 60; 70 |
 | rung-counting-place-value-g1 | rung-pre 7 | Write from greatest to smallest: 83, 27, 80 | Write from greatest to smallest: 83, 27, 80 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 83; 80; 27 |
 | rung-counting-place-value-g1 | rung-post 7 | Write from greatest to smallest: 93, 57, 90 | Write from greatest to smallest: 93, 57, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 93; 90; 57 |
@@ -805,7 +822,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-counting-place-value-pk | rung-post 6 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
 | rung-counting-place-value-pk | rung-post 8 | Circle the number that comes after 39. | Circle the number that comes after 39. How many do you circle? Type the number. | 40 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (445)
+## Paper only: the teacher marks the paper copy and enters right / wrong (448)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -1240,6 +1257,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-sharing-grouping-doubles | essential-pre 3 | Draw 2 raisins on each biscuit. | 2 raisins on each of the 3 biscuits |
 | pk-sharing-grouping-doubles | essential-pre 4 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |
 | pk-sharing-grouping-doubles | essential-post 4 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |
+| rung-addition-subtraction-g1 | rung-pre 8 | Complete the table. | 14, 34 |
+| rung-addition-subtraction-g1 | rung-post 8 | Complete the table. | 38, 48, 58 |
+| rung-addition-subtraction-g2 | rung-post 7 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
 | rung-counting-place-value-g2 | rung-post 4 | Complete the part-whole model. | 50 and 7 |
 | rung-counting-place-value-g3 | rung-post 1 | Complete the part-whole model. | 491 = 400 + 90 + 1 |
 | rung-counting-place-value-k | rung-pre 2 | Circle the box with fewer balls. | A |
