@@ -157,6 +157,7 @@
     if (scroll && g && g.classList.contains('gpick')) g.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     bestTop();                          // the picked problem's best tools, on top of the guide
     toolOffers();
+    try { if (window.AwsajTK && window.AwsajTK.problemChanged) window.AwsajTK.problemChanged(); } catch (e) { }
   }
   // an open tool that was set up for one problem, after the teacher moves on to another: it does not silently keep the old
   // numbers; a strip under its title says which problem it shows and offers the new problem's numbers (one tap)

@@ -240,10 +240,31 @@
     if (opts.chrome) chromeRow(ctx);
     if (def.mount) def.mount(ctx);
     ctx.draw();
-    LIVE.add(ctx); syncPlayerPen();
+    ctx.pk = pkey; LIVE.add(ctx); syncPlayerPen();
     window.AwsajTK.last = ctx;
     coach(ctx, false);
     return ctx;
+  }
+  /* a new problem (Tim, 29 Nov): every open tool starts again for it: blank, or with the new problem's numbers when the
+     "Open tools with this problem's numbers" setting is on. The last problem's work is kept, and comes back with that problem. */
+  function problemChanged() {
+    const pk = probKey(); if (pk === 'none') return;
+    LIVE.forEach(ctx => {
+      if (!ctx.root.isConnected || ctx.opts.problem != null || ctx.opts.store || ctx.pk === pk) return;
+      try {
+        clearTimeout(ctx._saveT); persist(ctx, true);
+        let cfg = { k: ctx.key };
+        if (loadProblem()) { const su = setupFor(ctx.key); if (su) cfg = norm(su); }
+        const def = ctx.def, store = K_STATE + lessonId() + ':' + pk + ':' + def.key + ':' + hash(cfg);
+        const s0 = def.init(cfg, ctx) || {}; s0.rev = s0.rev || {}; s0.all = !!s0.all; s0.col = s0.col || (def.col0 ? def.col0(s0) : {}); s0.ink = [];
+        ctx.cfg = cfg; ctx.store = store; ctx.pk = pk; ctx.hist = []; ctx.sel = null;
+        restore(ctx, JSON.parse(snap(s0))); ctx.s.ink = []; ctx.start = snap(ctx.s);
+        const saved = LS.get(store, null);
+        if (saved && saved.v === 1 && saved.s && typeof saved.s === 'object') { restore(ctx, saved.s); ctx.s.ink = Array.isArray(saved.s.ink) ? saved.s.ink : []; }
+        else if (def.load) def.load(ctx);
+        closePops(); ctx.draw();
+      } catch (e) { }
+    });
   }
   function restore(ctx, o) { const s = ctx.s; Object.keys(s).forEach(x => delete s[x]); Object.assign(s, o); s.rev = s.rev || {}; s.col = s.col || {}; s.ink = s.ink || []; if (ctx.def.fix) ctx.def.fix(ctx); }
   let saveT = 0;
@@ -790,7 +811,7 @@
     define: AwsajTool.define, defs: DEFS, open: openWin, mount, wants, beta, setBeta: on => LS.set(K_BETA, on ? 1 : 0),
     live: () => [...LIVE], closePops, popup, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
     // for tool defs
-    setupFor, loadProblem, setLoadProblem,
+    setupFor, loadProblem, setLoadProblem, problemChanged,
     util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
   };
 })();
