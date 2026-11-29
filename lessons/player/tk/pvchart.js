@@ -109,14 +109,13 @@
     summary: ctx => { const s = ctx.s; return { cols: s.cols.map(p => INFO(p)[1]), counts: s.cols.map(p => cnt(s, p)), number: valueTxt(s), mode: s.mode, coloured: Object.values(s.col.c).reduce((a, x) => a + x.filter(Boolean).length, 0) + Object.keys(s.col.d).length + Object.keys(s.col.k).length, ink: s.ink.length }; },
     draw(ctx) {
       const { s, v } = ctx; this.sync(s);
-      // text grows with A− / A+ (tz) up to what the heading and the counters hold; the kit keeps it readable (minFs)
-      const G = geo(s), sel = ctx.sel || {}, selIds = new Set(sel.ids || []), tz = ctx.z || 1;
-      let g = '', mf = 99;
+      const G = geo(s), sel = ctx.sel || {}, selIds = new Set(sel.ids || []);
+      let g = '';
       s.cols.forEach(p => {
-        const [, sh, name, lab, col] = INFO(p), x = G.X(p), c = cnt(s, p), kc = s.col.k[p], nf = Math.min(26, 22 * tz, (G.cw - 10) / (name.length * 0.54)); mf = Math.min(mf, nf);
+        const [, sh, name, lab, col] = INFO(p), x = G.X(p), c = cnt(s, p), kc = s.col.k[p];
         g += `<g class="pv-head" pointer-events="none"><rect class="pv-hbg" x="${x + 3}" y="4" width="${G.cw - 6}" height="80" rx="14" style="fill:${kc || col}"/>` +
-          `<text x="${x + G.cw / 2}" y="32" font-size="${Math.min(40, 34 * tz)}" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="t-ink">${sh}</text>` +
-          `<text x="${x + G.cw / 2}" y="66" font-size="${nf}" text-anchor="middle" dominant-baseline="middle" class="t-muted">${name}</text></g>`;
+          `<text x="${x + G.cw / 2}" y="34" font-size="34" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="t-ink">${sh}</text>` +
+          `<text x="${x + G.cw / 2}" y="66" font-size="${Math.min(17, (G.cw - 12) / (name.length * 0.52))}" text-anchor="middle" dominant-baseline="middle" class="t-muted">${name}</text></g>`;
         g += `<rect class="pv-col${sel.col === p ? ' hi' : ''}" data-col="${p}" x="${x + 3}" y="${G.by}" width="${G.cw - 6}" height="${G.bodyH}" rx="14"${kc ? ` style="fill:${kc};fill-opacity:.18"` : ''}/>`;
         if (s.mode === 'digits') {
           const on = ctx.shown('d' + p), dc = s.col.d[p];
@@ -124,7 +123,7 @@
             `<text x="${x + G.cw / 2}" y="${G.by + G.bodyH / 2 + 4}" font-size="${c > 9 ? 64 : 86}" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="${on ? 't-ink' : 'qtxt'}"${on && dc ? ` style="fill:${dc}"` : ''}>${on ? c : '?'}</text></g>`;
         } else {
           for (let k = 0; k < c; k++) {
-            const [cx, cy] = G.at(p, k), cc = s.col.c[p][k], fs = Math.min(26, 23 * tz, (2 * G.r - 5) / (lab.length * 0.56)); mf = Math.min(mf, fs);
+            const [cx, cy] = G.at(p, k), cc = s.col.c[p][k], fs = Math.min(18, (2 * G.r - 8) / (lab.length * 0.58));
             g += `<g class="pv-ctr${selIds.has(p + '_' + k) ? ' sel' : ''}" data-ctr="${p}_${k}"><circle class="pv-ring" cx="${cx}" cy="${cy}" r="${G.r + 4}"/><circle cx="${cx}" cy="${cy}" r="${G.r}" class="pv-disc" style="fill:${cc || col}"/>` +
               `<circle cx="${cx}" cy="${cy}" r="${G.r - 4}" class="pv-in"/><text x="${cx}" y="${cy + 1}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="${(cc || col) === '#f2b705' || cc === '#FDD835' ? 'pv-lab dk' : 'pv-lab'}" pointer-events="none">${lab}</text></g>`;
           }
@@ -135,20 +134,17 @@
       });
       if (G.hasPt) { const x = G.X(-1) - G.PT / 2; g += `<circle cx="${x}" cy="${G.by + G.bodyH - 18}" r="9" class="pv-pt"/>` + (s.mode === 'counters' ? `<circle cx="${x}" cy="${G.dy + 62}" r="7" class="pv-pt"/>` : ''); }
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Place value chart">${g}</svg>`;
+      size(ctx, G.W, G.H);
       this.heads(ctx, G);
-      ctx.minFs = mf < 99 ? mf : 0; size(ctx, G.W, G.H);
     },
     heads(ctx, G) {        // + / − on each heading (hidden when a column is too narrow for them: the column bubble has Add / Take)
       const { v, s } = ctx; G = G || geo(s);
-      // the coloured headings in the drawing name the columns, so this row has only the steppers (44 px when narrow);
-      // a column too narrow even for those: no row at all (the column bubble has Add / Take)
-      const px = Math.min(ctx.room().w || 9999, v.pic.clientWidth || 800) * G.cw / G.W, steps = px >= 96, tight = px < 124, key = s.cols.join(',') + ':' + steps + tight;
-      const h0 = ctx.headH; ctx.headH = steps ? null : 0; if (h0 !== ctx.headH && ctx.W > 1) requestAnimationFrame(() => size(ctx, ctx.W, ctx.H)); v.head.style.height = (steps ? def.headH : 0) + 'px'; v.head.classList.toggle('tight', steps && tight);
+      const px = (v.pic.clientWidth || 800) * G.cw / G.W, steps = px >= 124, key = s.cols.join(',') + ':' + steps;
       if (v.head.dataset.cols === key) return; v.head.dataset.cols = key;
-      v.head.innerHTML = !steps ? '' : s.cols.map(p => {
-        const x = G.X(p);
-        return `<div class="wy-colh w1-colh" style="left:${x / G.W * 100}%;width:${G.cw / G.W * 100}%"><button type="button" class="wy-step" data-c="${p}" data-d="-1" title="Take away 1 ${one(p, 1)}" aria-label="Take away 1 ${one(p, 1)}">${icon('minus')}</button>` +
-          `<button type="button" class="wy-step" data-c="${p}" data-d="1" title="Add 1 ${one(p, 1)}" aria-label="Add 1 ${one(p, 1)}">${icon('plus')}</button></div>`;
+      v.head.innerHTML = s.cols.map(p => {
+        const x = G.X(p), [, sh, name] = INFO(p);
+        return `<div class="wy-colh w1-colh" style="left:${x / G.W * 100}%;width:${G.cw / G.W * 100}%">` + (steps ? `<button type="button" class="wy-step" data-c="${p}" data-d="-1" title="Take away 1 ${one(p, 1)}" aria-label="Take away 1 ${one(p, 1)}">${icon('minus')}</button>` +
+          `<button type="button" class="wy-step" data-c="${p}" data-d="1" title="Add 1 ${one(p, 1)}" aria-label="Add 1 ${one(p, 1)}">${icon('plus')}</button>` : `<span title="${name}">${sh}</span>`) + '</div>';
       }).join('');
     },
     step(ctx, p, d) {

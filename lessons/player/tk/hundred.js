@@ -37,14 +37,13 @@
     extras(ctx) { const s = ctx.s, l = RANGES.find(r => r[0] === (s.rows === 12 ? '120' : String(s.start))); return `<span class="wy-set">Chart <button type="button" data-f="rng" aria-label="Chart: ${l[1]}">${l[1]}</button></span>`; },
     summary: ctx => { const s = ctx.s; return { start: s.start, rows: s.rows, window: [s.r0, s.r1], shaded: Object.keys(s.sh).map(Number).sort((a, b) => a - b), mult: s.mult, hidden: s.hid.filter(v => !ctx.shown('q' + v)), jumps: s.jumps.map(j => j.slice(0, 2)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      // every number the same size (100 too), growing with A− / A+ up to what a cell holds; the title is a readable caption
-      const { s, v } = ctx, G = geo(s), sel = ctx.sel || {}, tz = ctx.z || 1, NF = Math.min(40, 36 * tz), TF = Math.min(36, 29 * tz);
-      let g = `<g data-title="1"><rect class="w2-tray${sel.title ? ' hi' : ''}" x="${P}" y="6" width="${10 * Q}" height="${TT - 12}" rx="12"/><text class="w2-ink" x="${P + 5 * Q}" y="${TT / 2 + 1}" font-size="${TF}" text-anchor="middle" dominant-baseline="middle">${name(s)}${s.r0 > 0 || s.r1 < s.rows - 1 ? ` · rows ${s.start + s.r0 * 10} to ${s.start + s.r1 * 10 + 9}` : ''}</text></g>`;
+      const { s, v } = ctx, G = geo(s), sel = ctx.sel || {};
+      let g = `<g data-title="1"><rect class="w2-tray${sel.title ? ' hi' : ''}" x="${P}" y="6" width="${10 * Q}" height="${TT - 12}" rx="12"/><text class="w2-ink" x="${P + 5 * Q}" y="${TT / 2 + 1}" font-size="24" text-anchor="middle" dominant-baseline="middle">${name(s)}${s.r0 > 0 || s.r1 < s.rows - 1 ? ` · rows ${s.start + s.r0 * 10} to ${s.start + s.r1 * 10 + 9}` : ''}</text></g>`;
       for (let r = s.r0; r <= s.r1; r++) for (let c = 0; c < 10; c++) {
         const val = s.start + r * 10 + c, [x, y] = G.at(val), hid = s.hid.includes(val) && !ctx.shown('q' + val), sh = s.sh[val], mult = s.mult > 0 && val > 0 && val % s.mult === 0;
         const cls = 'hs-c' + (hid ? ' hid' : sh === 1 ? ' on' : mult && !sh ? ' mult' : '') + (sel.v === val ? ' hi' : '');
         g += `<g data-v="${val}"><rect class="${cls}" x="${x}" y="${y}" width="${Q}" height="${Q}"${!hid && sh && sh !== 1 ? ` style="fill:${sh}"` : ''}/>` +
-          `<text class="${hid ? 'hs-q' : sh || mult ? 'hs-n' : 'hs-n dk'}" x="${x + Q / 2}" y="${y + Q / 2 + 1}" font-size="${NF}" text-anchor="middle" dominant-baseline="middle">${hid ? '?' : val}</text></g>`;
+          `<text class="${hid ? 'hs-q' : sh || mult ? 'hs-n' : 'hs-n dk'}" x="${x + Q / 2}" y="${y + Q / 2 + 1}" font-size="${String(val).length > 2 ? 26 : 30}" text-anchor="middle" dominant-baseline="middle">${hid ? '?' : val}</text></g>`;
       }
       s.jumps.forEach((j, i) => {
         const [a, b] = j; if (!onChart(s, a) || !onChart(s, b)) return;
@@ -57,7 +56,7 @@
           W2.arrow(x1, y1, x2, y2, { bend, head: 16, w: sel.j === i ? 7 : 5, c, cls: b < a ? 'neg' : '' }) + '</g>';
       });
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${name(s)}">${g}</svg>`;
-      ctx.minFs = NF; size(ctx, G.W, G.H);      // the numbers; the title (a caption) is 0.8 of them
+      size(ctx, G.W, G.H);
     },
     shade(s, v, on) { if (on) s.sh[v] = s.sh[v] || 1; else { delete s.sh[v]; } },
     parts: '[data-v], [data-j]',
