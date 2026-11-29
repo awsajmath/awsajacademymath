@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (773)
+## Rephrased (770)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -382,9 +382,6 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-decimals-tenths-and-hundredths | essential-post 5 | Write 2/100 as a decimal. Write 0.04 as a fraction. | Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ (c) ___ Type the answers in order, with a ; between them. | 0.02 and 4/100 |
 | g4-decimals-tenths-and-hundredths | essential-post 7 | Complete. | Complete. 2/5 = (a) ___ 10 = (b) ___ Type the answers in order, with a ; between them. | 4/10 = 0.4 |
 | g4-decimals-tenths-and-hundredths | essential-post 8 | Complete. | Complete. 4/5 = (a) ___ 100 = (b) ___ Type the answers in order, with a ; between them. | 80/100 = 0.8 |
-| g4-fractions-a | standard-post 6 | Complete the sum. | Complete the sum. How many do you complete? Type the number. | 1 |
-| g4-fractions-a | priority-post 6 | Complete the sum. | Complete the sum. How many do you complete? Type the number. | 1 |
-| g4-fractions-a | essential-pre 1 | Complete. Show the × arrows. | Complete. Show the × arrows. How many do you complete? Type the number. | 3 |
 | g4-fractions-a | essential-post 5 | Complete the sum. | Complete the sum. How many do you complete? Type the number. | 1 |
 | g4-fractions-b | standard-pre 2 | Use the bar. Complete. | Use the bar. Complete. 2/7 × 3 = (a) ___ (b) ___ Type the answers in order, with a ; between them. | 6/7 |
 | g4-fractions-b | standard-pre 3 | Multiply 1 1/4 × 3. Partition first. | Multiply 1 1/4 × 3. Partition first. 1 1/4 × 3 = (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them. | 3 3/4 |
@@ -878,7 +875,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-decimals-tenths-and-hundredths | essential-pre 7 | Complete the number line. | 2/4; 0.5 and 0.75 |
 | g4-fractions-a | standard-pre 1 | Complete the equivalent fractions. | 3/4 = 6/8 and 4/9 = 20/45 |
 | g4-fractions-a | priority-pre 1 | Complete the equivalent fractions. | 3/4 = 6/8 and 4/9 = 20/45 |
-| g4-fractions-a | essential-pre 2 | Complete the equivalent fractions. | 3/4 = 6/8 and 4/9 = 20/45 |
+| g4-fractions-a | essential-pre 1 | Complete the equivalent fractions. | 3/4 = 6/8 and 4/9 = 20/45 |
 | g4-multiplication-and-division-a | standard-pre 3 | Show the 2 steps for 13 × 300. | 1,300, then 3,900 |
 | g4-multiplication-and-division-a | standard-post 2 | Fill the factor bug for 26. | 1 × 26, 2 × 13 |
 | g4-multiplication-and-division-a | standard-post 3 | Show the 2 steps for 4,200 ÷ 70. | 420, then 60 |

@@ -11,7 +11,7 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 | G1 | 9 | 54 | 346 | 150 (43%) | 0 |
 | G2 | 10 | 60 | 398 | 158 (39%) | 0 |
 | G3 | 11 | 62 | 394 | 98 (24%) | 0 |
-| G4 | 13 | 74 | 496 | 182 (36%) | 0 |
+| G4 | 13 | 74 | 496 | 184 (37%) | 0 |
 | G5 | 14 | 76 | 470 | 226 (48%) | 0 |
 
 No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Patterns & Relationships, K.G.2 Fractions, K.MD.3 Money, K.MD.4 Time, G1.MD.1 Money, G1.OA.2 Multiplication and Division, G2.MD.2 Mass and Capacity, G2.NF.1 Fractions B, G3.G.2 Position and Direction, G4.NBT.5 Negative Numbers.
@@ -2927,7 +2927,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 |---|---|---|---|---|---|---|
 | Standard pacing | 19 | 8 | 8 / 8 | 4 of 16 | W19 | 0 FAIL, 23 WARN |
 | Priority pacing | 18 | 8 | 8 / 8 | 4 of 16 | W19 | 0 FAIL, 22 WARN |
-| Essential pacing | 13 | 8 | 8 / 8 | 2 of 16 | W19 | 0 FAIL, 19 WARN |
+| Essential pacing | 13 | 8 | 8 / 8 | 4 of 16 | W19 | 0 FAIL, 17 WARN |
 
 ### Standard pacing
 
@@ -2937,19 +2937,19 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Find fractions equivalent to a non-unit fraction | `G4_Equivalent_to_a_non_unit_fraction` | W11 | 4.NF.A.1 | 1 (4.NF.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Recognize equivalent fractions | `G4_Recognise_equivalent_fractions` | W12 | 4.NF.A.1 | 2 (4.NF.A.1; You Do 5; numbers changed) | 2 (You Do 5) |
 | Convert improper fractions to mixed numbers | `G4_Convert_improper_fractions_to_mixed_numbers` | W12 | 4.NF.B.3 | sampled | sampled |
-| Convert mixed numbers to improper fractions | `G4_Convert_mixed_numbers_to_improper_fractions` | W12 | 4.NF.B.3 | 3 (4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Convert mixed numbers to improper fractions | `G4_Convert_mixed_numbers_to_improper_fractions` | W12 | 4.NF.B.3 | sampled | sampled |
 | Compare fractions less than 1 | `G4_Compare_fractions_less_than_1` | W13 | 4.NF.A.2 | sampled | sampled |
-| Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W13 | 4.NF.A.2 | 4 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Compare and order fractions greater than 1 | `G4_Compare_and_order_fractions_greater_than_1` | W13 | 4.NF.A.2 | 5 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
-| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.b, 4.NF.B.3 | 6 (4.NF.B.3.b, 4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
-| Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W13 | 4.NF.B.3 | sampled | sampled |
-| Add fractions within 1 | `G4_Add_fractions_within_1` | W14 | 4.NF.B.3 | 7 (4.NF.B.3; You Do 6; as in the lesson, no number to change) | 7 (You Do 6) |
+| Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W13 | 4.NF.A.2 | 3 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
+| Compare and order fractions greater than 1 | `G4_Compare_and_order_fractions_greater_than_1` | W13 | 4.NF.A.2 | 4 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
+| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.b, 4.NF.B.3 | sampled | sampled |
+| Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W13 | 4.NF.B.3 | 5 (4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Add fractions within 1 | `G4_Add_fractions_within_1` | W14 | 4.NF.B.3 | sampled | sampled |
 | Add fractions with total greater than 1 | `G4_Add_fractions_with_total_greater_than_1` | W14 | 4.NF.B.3 | sampled | sampled |
-| Add to a mixed number | `G4_Add_to_a_mixed_number` | W14 | 4.NF.B.3 | sampled | sampled |
+| Add to a mixed number | `G4_Add_to_a_mixed_number` | W14 | 4.NF.B.3 | 6 (4.NF.B.3; You Do 8; as in the lesson, no number to change) | 6 (You Do 8) |
 | Add two mixed numbers | `G4_Add_two_mixed_numbers` | W14 | 4.NF.B.3 | sampled | sampled |
 | Subtract fractions | `G4_Subtract_fractions` | W15 | 4.NF.B.3 | sampled | sampled |
 | Subtract two mixed numbers | `G4_Subtract_two_mixed_numbers` | W15 | 4.NF.B.3 | sampled | sampled |
-| Subtract from a mixed number - breaking the whole | `G4_Subtract_from_a_mixed_number_breaking_the_whole` | W15 | 4.NF.B.3 | sampled | sampled |
+| Subtract from a mixed number - breaking the whole | `G4_Subtract_from_a_mixed_number_breaking_the_whole` | W15 | 4.NF.B.3 | 7 (4.NF.B.3; You Do 3; as in the lesson, no number to change, choices in a new order) | 7 (You Do 3) |
 | Subtract from a mixed number | `G4_Subtract_from_a_mixed_number` | W15 | 4.NF.B.3 | sampled | sampled |
 | Add tenths and hundredths (rename tenths as hundredths) | `G4_Add_tenths_and_hundredths` | W19 | 4.NF.C.5 | 8 (4.NF.C.5; You Do 1; numbers changed) | 8 (You Do 1) |
 
@@ -2961,18 +2961,18 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Find fractions equivalent to a non-unit fraction | `G4_Equivalent_to_a_non_unit_fraction` | W11 | 4.NF.A.1 | 1 (4.NF.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Recognize equivalent fractions | `G4_Recognise_equivalent_fractions` | W11 | 4.NF.A.1 | 2 (4.NF.A.1; You Do 5; numbers changed) | 2 (You Do 5) |
 | Convert improper fractions to mixed numbers | `G4_Convert_improper_fractions_to_mixed_numbers` | W12 | 4.NF.B.3 | sampled | sampled |
-| Convert mixed numbers to improper fractions | `G4_Convert_mixed_numbers_to_improper_fractions` | W12 | 4.NF.B.3 | 3 (4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Convert mixed numbers to improper fractions | `G4_Convert_mixed_numbers_to_improper_fractions` | W12 | 4.NF.B.3 | sampled | sampled |
 | Compare fractions less than 1 | `G4_Compare_fractions_less_than_1` | W12 | 4.NF.A.2 | sampled | sampled |
-| Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W13 | 4.NF.A.2 | 4 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Compare and order fractions greater than 1 | `G4_Compare_and_order_fractions_greater_than_1` | W13 | 4.NF.A.2 | 5 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
-| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.b, 4.NF.B.3 | 6 (4.NF.B.3.b, 4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
-| Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W14 | 4.NF.B.3 | sampled | sampled |
-| Add fractions within 1 | `G4_Add_fractions_within_1` | W14 | 4.NF.B.3 | 7 (4.NF.B.3; You Do 6; as in the lesson, no number to change) | 7 (You Do 6) |
-| Add fractions with total greater than 1 | `G4_Add_fractions_with_total_greater_than_1` | W14 | 4.NF.B.3 | sampled | sampled |
+| Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W13 | 4.NF.A.2 | 3 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
+| Compare and order fractions greater than 1 | `G4_Compare_and_order_fractions_greater_than_1` | W13 | 4.NF.A.2 | 4 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
+| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.b, 4.NF.B.3 | sampled | sampled |
+| Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W14 | 4.NF.B.3 | 5 (4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Add fractions within 1 | `G4_Add_fractions_within_1` | W14 | 4.NF.B.3 | sampled | sampled |
+| Add fractions with total greater than 1 | `G4_Add_fractions_with_total_greater_than_1` | W14 | 4.NF.B.3 | 6 (4.NF.B.3; You Do 7; as in the lesson, no number to change) | 6 (You Do 8) |
 | Add to a mixed number | `G4_Add_to_a_mixed_number` | W15 | 4.NF.B.3 | sampled | sampled |
 | Add two mixed numbers | `G4_Add_two_mixed_numbers` | W15 | 4.NF.B.3 | sampled | sampled |
 | Subtract fractions | `G4_Subtract_fractions` | W15 | 4.NF.B.3 | sampled | sampled |
-| Subtract two mixed numbers | `G4_Subtract_two_mixed_numbers` | W16 | 4.NF.B.3 | sampled | sampled |
+| Subtract two mixed numbers | `G4_Subtract_two_mixed_numbers` | W16 | 4.NF.B.3 | 7 (4.NF.B.3; You Do 3; as in the lesson, no number to change, choices in a new order) | 7 (You Do 3) |
 | Subtract from a mixed number | `G4_Subtract_from_a_mixed_number` | W16 | 4.NF.B.3 | sampled | sampled |
 | Add tenths and hundredths (rename tenths as hundredths) | `G4_Add_tenths_and_hundredths` | W19 | 4.NF.C.5 | 8 (4.NF.C.5; You Do 1; numbers changed) | 8 (You Do 1) |
 
@@ -2980,15 +2980,15 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Find fractions equivalent to a unit fraction | `G4_Equivalent_to_a_unit_fraction` | W11 | 4.NF.A.1 | 1 (4.NF.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
-| Find fractions equivalent to a non-unit fraction | `G4_Equivalent_to_a_non_unit_fraction` | W11 | 4.NF.A.1 | 2 (4.NF.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
-| Convert improper fractions to mixed numbers | `G4_Convert_improper_fractions_to_mixed_numbers` | W11 | 4.NF.B.3 | sampled | sampled |
-| Convert mixed numbers to improper fractions | `G4_Convert_mixed_numbers_to_improper_fractions` | W12 | 4.NF.B.3 | 3 (4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| Compare fractions less than 1 | `G4_Compare_fractions_less_than_1` | W12 | 4.NF.A.2 | sampled | sampled |
+| Find fractions equivalent to a unit fraction | `G4_Equivalent_to_a_unit_fraction` | W11 | 4.NF.A.1 | sampled | sampled |
+| Find fractions equivalent to a non-unit fraction | `G4_Equivalent_to_a_non_unit_fraction` | W11 | 4.NF.A.1 | 1 (4.NF.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Convert improper fractions to mixed numbers | `G4_Convert_improper_fractions_to_mixed_numbers` | W11 | 4.NF.B.3 | 2 (4.NF.B.3; You Do 1; numbers changed) | 2 (You Do 1) |
+| Convert mixed numbers to improper fractions | `G4_Convert_mixed_numbers_to_improper_fractions` | W12 | 4.NF.B.3 | sampled | sampled |
+| Compare fractions less than 1 | `G4_Compare_fractions_less_than_1` | W12 | 4.NF.A.2 | 3 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
 | Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W13 | 4.NF.A.2 | 4 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
 | Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.b, 4.NF.B.3 | 5 (4.NF.B.3.b, 4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
-| Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W14 | 4.NF.B.3 | 6 (4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
-| Add fractions within 1 | `G4_Add_fractions_within_1` | W14 | 4.NF.B.3 | sampled | sampled |
+| Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W14 | 4.NF.B.3 | sampled | sampled |
+| Add fractions within 1 | `G4_Add_fractions_within_1` | W14 | 4.NF.B.3 | 6 (4.NF.B.3; You Do 6; as in the lesson, no number to change) | 6 (You Do 6) |
 | Add fractions with total greater than 1 | `G4_Add_fractions_with_total_greater_than_1` | W14 | 4.NF.B.3 | sampled | sampled |
 | Subtract fractions | `G4_Subtract_fractions` | W15 | 4.NF.B.3 | 7 (4.NF.B.3; You Do 5; as in the lesson, no number to change) | 7 (Exit ticket 2) |
 | Subtract from a mixed number | `G4_Subtract_from_a_mixed_number` | W15 | 4.NF.B.3 | sampled | sampled |

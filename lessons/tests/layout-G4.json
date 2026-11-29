@@ -146,13 +146,13 @@
  "G4.NF.1 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 0,
+  "warn": 1,
   "findings": []
  },
  "G4.NF.1 standard-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "G4.NF.1 priority-pre": {
@@ -164,7 +164,7 @@
  "G4.NF.1 priority-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "G4.NF.1 essential-pre": {
