@@ -338,7 +338,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the missing month.', correct_when='Points to June', tool={'k': 'calendar', 'mode': 'year', 'year': 2026}),
         dict(mode='point', prompt='Point to the month before October.', correct_when='Points to September', tool={'k': 'calendar', 'mode': 'year', 'year': 2026}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for how many days.', choices=[29, 30, 31], answer=30, correct_when='Shows the 30 card: 30', tool={'k': 'calendar', 'month': 'April', 'year': 2026, 'start': 'Wednesday', 'days': 30, 'highlight': [30]}),
-        dict(mode='point', prompt='Point to all the months between April and August.', correct_when='Points to May, June, July', tool={'k': 'calendar', 'mode': 'year', 'year': 2026}),
+        dict(mode='tap', card='word', prompt='Point to all the months between April and August.', choices=['May', 'June', 'July', 'September'], answers=['May', 'June', 'July'], correct_when='Points to May, June, July', tool={'k': 'calendar', 'mode': 'year', 'year': 2026}),
         dict(mode='point', prompt='Point to the day.', correct_when='Points to Tuesday', tool={'k': 'calendar', 'month': 'March', 'year': 2026, 'start': 'Sunday', 'highlight': [3]}),
     ],
     "exit": [

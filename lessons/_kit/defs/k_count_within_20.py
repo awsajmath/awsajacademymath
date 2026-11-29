@@ -358,7 +358,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the answer.', frame='13, ___.', correct_when='Says it (or points while the adult says it): 13, 14. 18, 17, 16.', tool={'k': 'numbertrack', 'from': 10, 'to': 14, 'hide': [13, 14]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for how many frogs.', choices=[10, 11, 12], answer=11, correct_when='Shows the 11 card: 11', tool={'k': 'countmat', 'n': 11, 'kind': 'frog', 'layout': 'scatter'}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[15, 16, 17], answer=16, correct_when='Points to or taps 16: 16. 19.', tool={'k': 'numbertrack', 'from': 10, 'to': 20, 'marker': 15}),
-        dict(mode='point', prompt='Point to all the numbers Jo says.', correct_when='Points to 15, 13 and 12', tool={'k': 'numbertrack', 'from': 16, 'to': 10}),
+        dict(mode='tap', card='number', prompt='Point to all the numbers Jo says.', choices=[15, 19, 13, 17, 12], answers=[15, 13, 12], correct_when='Points to 15, 13 and 12', tool={'k': 'numbertrack', 'from': 16, 'to': 10}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for how many counters.', choices=[17, 18, 19], answer=18, correct_when='Shows the 18 card: 18 (not 81)', tool={'k': 'tenframe', 'count': 10, 'count2': 8, 'frames': 2}),
     ],
     "exit": [

@@ -447,6 +447,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='3 is ___ 8.', correct_when='Says it: 3 < 8 · 7 = 7 (3 is less than 8)', tool={'k': 'compare', 'a': 3, 'b': 8}),
-        dict(mode='point', prompt='Point to the numbers it could be.', correct_when='Points to 7 and 2', tool={'k': 'numbertrack', 'from': 0, 'to': 10, 'marker': 8}),
+        dict(mode='tap', card='number', prompt='Point to the numbers it could be.', choices=[9, 7, 8, 2], answers=[7, 2], correct_when='Points to 7 and 2', tool={'k': 'numbertrack', 'from': 0, 'to': 10, 'marker': 8}),
     ],
 })

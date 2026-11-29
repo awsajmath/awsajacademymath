@@ -454,7 +454,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the sentence.', frame='The number before 70 is ___.', correct_when='Says it (or points while the adult says it): 68, 69, 70, 71, 72, 73, 74. The number before 70 is 69.', tool={'k': 'numbertrack', 'from': 68, 'to': 74, 'hide': [68, 69, 72, 73, 74]}),
     ],
     "wedo": [
-        dict(mode='point', prompt='Point to the numbers Kim will say.', correct_when='Points to 99, 80, 85, 76', tool={'k': 'hundred', 'end': 100, 'shade': [71]}),
+        dict(mode='tap', card='number', prompt='Point to the numbers Kim will say.', choices=[58, 99, 17, 80, 70, 85, 76, 64], answers=[99, 80, 85, 76], correct_when='Points to 99, 80, 85, 76', tool={'k': 'hundred', 'end': 100, 'shade': [71]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[69, 70, 71], answer=70, correct_when='Shows the 70 card: 70, seventy', tool={'k': 'numbertrack', 'from': 67, 'to': 70, 'hide': [70], 'marker': 67}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[89, 90, 91], answer=90, correct_when='Shows the 90 card: 90', tool={'k': 'numbertrack', 'from': 87, 'to': 92, 'hide': [90], 'marker': 87}),
         dict(mode='say', prompt='Count out loud.', frame='72, 71, ___', correct_when='Says it (or points while the adult says it): 72, 71, 70', tool={'k': 'numbertrack', 'from': 70, 'to': 75, 'hide': [70, 71, 72], 'marker': 75}),
@@ -465,7 +465,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the numbers.', frame='67, ___', correct_when='Says it (or points while the adult says it): 67, 68', tool={'k': 'numbertrack', 'from': 65, 'to': 70, 'hide': [67, 68], 'marker': 65}),
         dict(mode='say', prompt='Say the numbers.', frame='81, 82, 83, ___', correct_when='Says it (or points while the adult says it): 81, 82, 83, 85', tool={'k': 'numbertrack', 'from': 80, 'to': 86, 'hide': [81, 82, 83, 85], 'marker': 80}),
         dict(mode='say', prompt='Say the answer.', frame='92, 91, ___', correct_when='Says it (or points while the adult says it): 92, 91, 90', tool={'k': 'numbertrack', 'from': 90, 'to': 95, 'hide': [90, 91, 92], 'marker': 95}),
-        dict(mode='point', prompt='Point to the numbers Tiny will say.', correct_when='Points to 59, 84, 60, 100', tool={'k': 'hundred', 'end': 100, 'shade': [57]}),
+        dict(mode='tap', card='number', prompt='Point to the numbers Tiny will say.', choices=[50, 59, 16, 84, 48, 60, 56, 100], answers=[59, 84, 60, 100], correct_when='Points to 59, 84, 60, 100', tool={'k': 'hundred', 'end': 100, 'shade': [57]}),
         dict(mode='say', prompt='Say the answer.', frame='67, 70 · 76, 79 · ___', correct_when='Says it (or points while the adult says it): 67, 70 · 76, 79 · 88', tool={'k': 'hundred', 'end': 100, 'window': [61, 90], 'hide': [67, 70, 76, 79, 88]}),
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 78, 79, 80, 81, 82, 83', tool={'k': 'numbertrack', 'from': 78, 'to': 83, 'hide': [79, 80, 81, 82, 83], 'marker': 78}),
     ],

@@ -418,7 +418,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='say', prompt='Say the numbers.', frame='20, ___', correct_when='Says it (or points while the adult says it): 20, 30', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),
         dict(mode='say', prompt='Count out loud.', frame='20, ___', correct_when='Says it (or points while the adult says it): 20, 10', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40]}),
-        dict(mode='point', prompt='Point to the numbers Tiny will say.', correct_when='Points to 40, 30, 20, 10, 0', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),
+        dict(mode='tap', card='number', prompt='Point to the numbers Tiny will say.', choices=[12, 40, 30, 28, 20, 45, 10, 0], answers=[40, 30, 20, 10, 0], correct_when='Points to 40, 30, 20, 10, 0', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many muffins with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 trays. 30 muffins.', tool={'k': 'equalgroups', 'groups': 3, 'each': 10, 'total': '?', 'answer': 30, 'item': 'muffins'}),

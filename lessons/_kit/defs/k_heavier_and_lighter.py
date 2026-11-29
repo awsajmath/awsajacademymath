@@ -390,7 +390,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the heavier one.', correct_when='Points to the melon', tool={'k': 'scale', 'mode': 'balance', 'left': ['cube'], 'right': ['apple']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The can side went down: the can is heavier.', tool={'k': 'scale', 'mode': 'balance', 'left': ['cube'], 'right': ['apple']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The ball is higher, so it is lighter.', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['ball']}),
-        dict(mode='point', prompt='Point to all the words for the car.', correct_when='Points to heavy, large', tool={'k': 'scale', 'mode': 'balance', 'left': ['car'], 'right': ['ball']}),
+        dict(mode='tap', card='word', prompt='Point to all the words for the car.', choices=['heavy', 'light', 'large', 'small'], answers=['heavy', 'large'], correct_when='Points to heavy, large', tool={'k': 'scale', 'mode': 'balance', 'left': ['car'], 'right': ['ball']}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the heavier one.', correct_when='Points to the book', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['cube']}),
@@ -399,11 +399,11 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the heavier card or the lighter card.', choices=['heavier', 'lighter'], answer='heavier', correct_when='Shows heavier: heavier', tool={'k': 'scale', 'mode': 'balance', 'left': ['car'], 'right': ['ball']}),
         dict(mode='point', prompt='Point to the picture that shows this.', at=1, correct_when='Points to A (the ball side is up)', tool={'k': 'scale', 'mode': 'balance', 'left': ['ball'], 'right': ['apple']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The can side went down: the can is heavier.', tool={'k': 'scale', 'mode': 'balance', 'left': ['cube'], 'right': ['apple']}),
-        dict(mode='point', prompt='Point to all the words for the paper clip.', correct_when='Points to light, small', tool={'k': 'scale', 'mode': 'balance', 'left': ['cube'], 'right': ['apple']}),
+        dict(mode='tap', card='word', prompt='Point to all the words for the paper clip.', choices=['heavy', 'light', 'large', 'small'], answers=['light', 'small'], correct_when='Points to light, small', tool={'k': 'scale', 'mode': 'balance', 'left': ['cube'], 'right': ['apple']}),
         dict(mode='point', prompt='Point to the picture that is right.', at=1, correct_when='Points to A (the heavier book goes down)', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['cube']}),
     ],
     "exit": [
         dict(mode='hold_up', card='word', prompt='Show the heavier card or the lighter card.', choices=['heavier', 'lighter'], answer='heavier', correct_when='Shows heavier: heavier', tool={'k': 'scale', 'mode': 'balance', 'left': ['cup', 'cup'], 'right': ['ball']}),
-        dict(mode='point', prompt='Point to all the words for the melon.', correct_when='Points to heavy, large', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple', 'apple'], 'right': ['leaf']}),
+        dict(mode='tap', card='word', prompt='Point to all the words for the melon.', choices=['heavy', 'light', 'large', 'small'], answers=['heavy', 'large'], correct_when='Points to heavy, large', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple', 'apple'], 'right': ['leaf']}),
     ],
 })

@@ -369,7 +369,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='point', prompt='Point to yesterday.', correct_when='Points to Sunday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [2, 1], 'weekStart': 'Sunday', 'label': 'Calendar: Monday, Sunday'}),
-        dict(mode='point', prompt='Point to all the weekend days.', correct_when='Points to Friday and Saturday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [6, 7], 'weekStart': 'Sunday', 'label': 'Calendar: weekend'}),
+        dict(mode='tap', card='word', prompt='Point to all the weekend days.', choices=['Sunday', 'Friday', 'Monday', 'Saturday'], answers=['Friday', 'Saturday'], correct_when='Points to Friday and Saturday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [6, 7], 'weekStart': 'Sunday', 'label': 'Calendar: weekend'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. After Saturday comes Sunday again.', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [7, 8], 'weekStart': 'Sunday', 'label': 'Calendar: Saturday, Sunday'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many days with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [1, 2, 3, 4, 5, 6, 7], 'weekStart': 'Sunday', 'label': 'Calendar: 1 week'}),
     ],
@@ -379,12 +379,12 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [1, 2, 3, 4, 5], 'weekStart': 'Sunday', 'label': 'Calendar: school days'}),
         dict(mode='point', prompt='Point to the day that is missing.', correct_when='Points to Friday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [6], 'weekStart': 'Sunday', 'label': 'Calendar: Friday'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Tuesday comes before Wednesday.', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [3, 4], 'weekStart': 'Sunday', 'label': 'Calendar: Tuesday, Wednesday'}),
-        dict(mode='point', prompt='Point to all the school days.', correct_when='Points to Sunday, Tuesday, Thursday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [1, 2, 3, 4, 5], 'weekStart': 'Sunday', 'label': 'Calendar: school days'}),
+        dict(mode='tap', card='word', prompt='Point to all the school days.', choices=['Sunday', 'Friday', 'Tuesday', 'Saturday', 'Thursday'], answers=['Sunday', 'Tuesday', 'Thursday'], correct_when='Points to Sunday, Tuesday, Thursday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [1, 2, 3, 4, 5], 'weekStart': 'Sunday', 'label': 'Calendar: school days'}),
         dict(mode='point', prompt='Point to today.', correct_when='Points to Sunday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [1, 2], 'weekStart': 'Sunday', 'label': 'Calendar: Sunday, Monday'}),
         dict(mode='point', prompt='Point to tomorrow.', correct_when='Points to Sunday (the week starts again)', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [7, 8], 'weekStart': 'Sunday', 'label': 'Calendar: Saturday, Sunday'}),
     ],
     "exit": [
         dict(mode='point', prompt='Point to tomorrow.', correct_when='Points to Tuesday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [2, 3], 'weekStart': 'Sunday', 'label': 'Calendar: Monday, Tuesday'}),
-        dict(mode='point', prompt='Point to the 2 weekend days.', correct_when='Points to Friday and Saturday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [6, 7], 'weekStart': 'Sunday', 'label': 'Calendar: weekend'}),
+        dict(mode='tap', card='word', prompt='Point to the 2 weekend days.', choices=['Sunday', 'Friday', 'Monday', 'Saturday'], answers=['Friday', 'Saturday'], correct_when='Points to Friday and Saturday', tool={'k': 'calendar', 'month': 'November', 'start': 'Sunday', 'days': 30, 'highlight': [6, 7], 'weekStart': 'Sunday', 'label': 'Calendar: weekend'}),
     ],
 })
