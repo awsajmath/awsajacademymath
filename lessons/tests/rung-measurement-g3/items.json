@@ -1,0 +1,1043 @@
+{
+ "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.measurement.G3",
+ "name": "Measurement, Grade 3",
+ "grade": "G3",
+ "strand": "Measurement",
+ "slug": "rung-measurement-g3",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "G3_Partition_shapes_into_equal_areas",
+     "title": "Partition shapes into equal areas",
+     "week": "W07",
+     "codes": [
+      "3.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_What_is_area",
+     "title": "What is area?",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.5"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G3_Count_squares",
+     "title": "Count squares",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.6",
+      "2.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Make_shapes",
+     "title": "Make shapes",
+     "week": "W19",
+     "codes": [
+      "3.MD.C.5",
+      "3.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Perimeter_of_polygons",
+     "title": "Perimeter of polygons",
+     "week": "W22",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Years_months_weeks_and_days",
+     "title": "Years, months, weeks and days",
+     "week": "W24",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G3_Hours_minutes_and_seconds",
+     "title": "Hours, minutes and seconds",
+     "week": "W25",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Convert_between_analogue_and_digital_times",
+     "title": "Convert between analogue and digital times",
+     "week": "W25",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G3_Convert_to_the_24_hour_clock",
+     "title": "Convert to the 24 hour clock",
+     "week": "W25",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Convert_from_the_24_hour_clock",
+     "title": "Convert from the 24 hour clock",
+     "week": "W25",
+     "codes": [
+      "3.MD.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G3_Measure_to_the_half_and_quarter_inch",
+     "title": "Measure to the half and quarter inch",
+     "week": "W27",
+     "codes": [
+      "3.MD.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Build_a_line_plot_from_inch_measurements",
+     "title": "Build a line plot from inch measurements",
+     "week": "W28",
+     "codes": [
+      "3.MD.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Convert_between_pounds_and_pence",
+     "title": "Convert between pounds and pence",
+     "week": "W23",
+     "codes": [
+      "2.MD.C.8",
+      "4.MD.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G3_Calculate_with_money",
+     "title": "Calculate with money (US: dollars & cents)",
+     "week": "W23",
+     "codes": [
+      "3.OA.D.8",
+      "4.MD.A.2"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G3_Solve_problems_with_money",
+     "title": "Solve problems with money (US: dollars & cents)",
+     "week": "W23",
+     "codes": [
+      "2.MD.C.8",
+      "4.MD.A.2"
+     ],
+     "tested": false
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 22,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Partition_shapes_into_equal_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Make_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Perimeter_of_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Hours_minutes_and_seconds as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Convert_to_the_24_hour_clock as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung",
+      "rule": "coverage",
+      "msg": "3.OA.D.8: its lessons have no problem that makes a test item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Partition_shapes_into_equal_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Count_squares as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Make_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Perimeter_of_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Hours_minutes_and_seconds as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Convert_to_the_24_hour_clock as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung",
+      "rule": "sampled",
+      "msg": "\"What is area?\" (G3_What_is_area, W19) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung",
+      "rule": "sampled",
+      "msg": "\"Years, months, weeks and days\" (G3_Years_months_weeks_and_days, W24) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung",
+      "rule": "sampled",
+      "msg": "\"Convert between analogue and digital times\" (G3_Convert_between_analogue_and_digital_times, W25) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung",
+      "rule": "sampled",
+      "msg": "\"Convert from the 24 hour clock\" (G3_Convert_from_the_24_hour_clock, W25) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung",
+      "rule": "sampled",
+      "msg": "\"Convert between pounds and pence\" (G3_Convert_between_pounds_and_pence, W23) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung",
+      "rule": "sampled",
+      "msg": "\"Calculate with money (US: dollars & cents)\" (G3_Calculate_with_money, W23) has no problem that makes a test item"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G3 Rung",
+      "rule": "sampled",
+      "msg": "\"Solve problems with money (US: dollars & cents)\" (G3_Solve_problems_with_money, W23) has no problem that makes a test item"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "rung-measurement-g3/rung-pre.pdf",
+     "key": "rung-measurement-g3/rung-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_measurement_G3-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.G.A.2"
+       ],
+       "prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 equal parts",
+       "accept": [
+        "6 equal parts"
+       ],
+       "paper_answer": "6 equal parts",
+       "answer_full": "6 equal parts. The shaded part is 1/6 of the area.",
+       "points": 1,
+       "help": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Partition_shapes_into_equal_areas",
+        "title": "Partition shapes into equal areas",
+        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "rparts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find the area of the shape.",
+       "form_prompt": "Find the area of the shape. The area is ___ squares.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11 squares",
+       "answer_full": "11 squares",
+       "points": 1,
+       "help": "Say: \"Find the area of the shape.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of the shape.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.5",
+        "3.MD.C.6"
+       ],
+       "prompt": "Draw a shape with an area of 5 square units.",
+       "form_prompt": "Draw a shape with an area of 5 square units. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "Any 5 whole squares joined side to side",
+       "answer_full": "Any 5 whole squares joined side to side.",
+       "points": 1,
+       "help": "Say: \"Draw a shape with an area of 5 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a shape with an area of 5 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Make_shapes",
+        "title": "Make shapes",
+        "url": "/lessons/g3-make-shapes/",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": "blank"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Find the perimeter of the triangle.",
+       "form_prompt": "Find the perimeter of the triangle. Perimeter = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "22",
+       "accept": [
+        "22"
+       ],
+       "paper_answer": "6 + 8 + 8 = 22 cm",
+       "answer_full": "6 + 8 + 8 = 22 cm",
+       "points": 1,
+       "help": "Say: \"Find the perimeter of the triangle.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter of the triangle.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_polygons",
+        "title": "Perimeter of polygons",
+        "url": "/lessons/g3-perimeter-of-polygons/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "Convert 4 minutes to seconds.",
+       "form_prompt": "Convert 4 minutes to seconds. 4 minutes = ___ seconds",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "240",
+       "accept": [
+        "240"
+       ],
+       "paper_answer": "240",
+       "answer_full": "240",
+       "points": 1,
+       "help": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 4 minutes to seconds.\" Read the answer line: \"4 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Hours_minutes_and_seconds",
+        "title": "Hours, minutes and seconds",
+        "url": "/lessons/g3-hours-minutes-and-seconds/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "It is evening. Write the time on the 24-hour clock.",
+       "form_prompt": "It is evening. Write the time on the 24-hour clock.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "18:20",
+       "accept": [
+        "18:20"
+       ],
+       "paper_answer": "18:20",
+       "answer_full": "18:20",
+       "points": 1,
+       "help": "Say: \"It is evening. Write the time on the 24-hour clock.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is evening. Write the time on the 24-hour clock.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G3_Convert_to_the_24_hour_clock",
+        "title": "Convert to the 24 hour clock",
+        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
+        "week": "W25",
+        "problem": "You Do 3",
+        "helper": "hstack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "prompt": "Measure the pencil to the nearest half inch.",
+       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "7 1/2",
+       "accept": [
+        "7 1/2"
+       ],
+       "paper_answer": "7 1/2 inches",
+       "answer_full": "7 1/2 inches",
+       "points": 1,
+       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-7.png",
+       "source_lesson": {
+        "id": "G3_Measure_to_the_half_and_quarter_inch",
+        "title": "Measure to the half and quarter inch",
+        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "R"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5.5": "7.5",
+        "5": "7"
+       }
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "prompt": "Find how many sticks are 1 3/4 inches long.",
+       "form_prompt": "Find how many sticks are 1 3/4 inches long. ___ sticks",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 sticks",
+       "answer_full": "2 sticks",
+       "points": 1,
+       "help": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-pre-8.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "lplot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "rung-measurement-g3/rung-post.pdf",
+     "key": "rung-measurement-g3/rung-post-key.pdf",
+     "pages": 2,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "RUNG_measurement_G3-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "3.G.A.2"
+       ],
+       "prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "8 equal parts",
+       "accept": [
+        "8 equal parts"
+       ],
+       "paper_answer": "8 equal parts",
+       "answer_full": "8 equal parts. The shaded part is 1/8 of the area.",
+       "points": 1,
+       "help": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-1.png",
+       "source_lesson": {
+        "id": "G3_Partition_shapes_into_equal_areas",
+        "title": "Partition shapes into equal areas",
+        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
+        "week": "W07",
+        "problem": "You Do 2",
+        "helper": "cparts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "form_prompt": "Find the area of the rectangle. The area is ___ squares.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12 squares",
+       "answer_full": "12 squares",
+       "points": 1,
+       "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"The area is blank squares.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-2.png",
+       "source_lesson": {
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.C.5",
+        "3.MD.C.6"
+       ],
+       "prompt": "Draw a shape with an area of 6 square units.",
+       "form_prompt": "Draw a shape with an area of 6 square units. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "Any 6 whole squares joined side to side",
+       "answer_full": "Any 6 whole squares joined side to side.",
+       "points": 1,
+       "help": "Say: \"Draw a shape with an area of 6 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a shape with an area of 6 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-3.png",
+       "source_lesson": {
+        "id": "G3_Make_shapes",
+        "title": "Make shapes",
+        "url": "/lessons/g3-make-shapes/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "blank"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "Find the perimeter of the triangle.",
+       "form_prompt": "Find the perimeter of the triangle. Perimeter = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "19",
+       "accept": [
+        "19"
+       ],
+       "paper_answer": "5 + 7 + 7 = 19 cm",
+       "answer_full": "5 + 7 + 7 = 19 cm",
+       "points": 1,
+       "help": "Say: \"Find the perimeter of the triangle.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter of the triangle.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-4.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_polygons",
+        "title": "Perimeter of polygons",
+        "url": "/lessons/g3-perimeter-of-polygons/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "Circle the longer time.",
+       "form_prompt": "Circle the longer time.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "360 seconds",
+        "5 minutes"
+       ],
+       "answer": "360 seconds",
+       "accept": [
+        "360 seconds"
+       ],
+       "paper_answer": "360 seconds",
+       "answer_full": "360 seconds (6 minutes)",
+       "points": 1,
+       "help": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the longer time.\" Read the choices: \"360 seconds\", \"5 minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Hours_minutes_and_seconds",
+        "title": "Hours, minutes and seconds",
+        "url": "/lessons/g3-hours-minutes-and-seconds/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "prompt": "Write 5:50 p.m. on the 24-hour clock.",
+       "form_prompt": "Write 5:50 p.m. on the 24-hour clock.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "17:50",
+       "accept": [
+        "17:50"
+       ],
+       "paper_answer": "17:50",
+       "answer_full": "17:50",
+       "points": 1,
+       "help": "Say: \"Write 5:50 p.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 5:50 p.m. on the 24-hour clock.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Convert_to_the_24_hour_clock",
+        "title": "Convert to the 24 hour clock",
+        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "prompt": "Measure the pencil to the nearest half inch.",
+       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "8 1/2",
+       "accept": [
+        "8 1/2"
+       ],
+       "paper_answer": "8 1/2 inches",
+       "answer_full": "8 1/2 inches",
+       "points": 1,
+       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-7.png",
+       "source_lesson": {
+        "id": "G3_Measure_to_the_half_and_quarter_inch",
+        "title": "Measure to the half and quarter inch",
+        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "R"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5.5": "8.5",
+        "5": "8"
+       }
+      },
+      {
+       "id": "RUNG_measurement_G3-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "prompt": "Find how many crayons are 3 inches long.",
+       "form_prompt": "Find how many crayons are 3 inches long. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 crayons",
+       "answer_full": "4 crayons",
+       "points": 1,
+       "help": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g3/img/RUNG_measurement_G3-rung-post-8.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "lplot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "measurement",
+ "rung": "G3",
+ "critical_steps": [
+  {
+   "step": "g3-partition-shapes-into-equal-areas",
+   "title": "Partition shapes into equal areas",
+   "ccss": "3.G.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Partition_shapes_into_equal_areas"
+   ]
+  },
+  {
+   "step": "g3-what-is-area",
+   "title": "What is area?",
+   "ccss": "3.MD.C.5",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_What_is_area"
+   ]
+  },
+  {
+   "step": "g3-count-squares",
+   "title": "Count squares",
+   "ccss": "3.MD.C.6, 2.G.A.2",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G3_Count_squares"
+   ]
+  },
+  {
+   "step": "g3-make-shapes",
+   "title": "Make shapes",
+   "ccss": "3.MD.C.5, 3.MD.C.6",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Make_shapes"
+   ]
+  },
+  {
+   "step": "g3-perimeter-of-polygons",
+   "title": "Perimeter of polygons",
+   "ccss": "3.MD.D.8",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G3_Perimeter_of_polygons"
+   ]
+  },
+  {
+   "step": "g3-years-months-weeks-and-days",
+   "title": "Years, months, weeks and days",
+   "ccss": "3.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Years_months_weeks_and_days"
+   ]
+  },
+  {
+   "step": "g3-hours-minutes-and-seconds",
+   "title": "Hours, minutes and seconds",
+   "ccss": "3.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Hours_minutes_and_seconds"
+   ]
+  },
+  {
+   "step": "g3-convert-between-analogue-and-digital-times",
+   "title": "Convert between analogue and digital times",
+   "ccss": "3.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Convert_between_analogue_and_digital_times"
+   ]
+  },
+  {
+   "step": "g3-convert-to-the-24-hour-clock",
+   "title": "Convert to the 24 hour clock",
+   "ccss": "3.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Convert_to_the_24_hour_clock"
+   ]
+  },
+  {
+   "step": "g3-convert-from-the-24-hour-clock",
+   "title": "Convert from the 24 hour clock",
+   "ccss": "3.MD.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Convert_from_the_24_hour_clock"
+   ]
+  },
+  {
+   "step": "g3-measure-to-the-half-and-quarter-inch",
+   "title": "Measure to the half and quarter inch",
+   "ccss": "3.MD.B.4",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Measure_to_the_half_and_quarter_inch"
+   ]
+  },
+  {
+   "step": "g3-build-a-line-plot-from-inch-measurements",
+   "title": "Build a line plot from inch measurements",
+   "ccss": "3.MD.B.4",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Build_a_line_plot_from_inch_measurements"
+   ]
+  },
+  {
+   "step": "g3-convert-between-pounds-and-pence",
+   "title": "Convert between pounds and pence",
+   "ccss": "2.MD.C.8, 4.MD.A.1",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G3_Convert_between_pounds_and_pence"
+   ]
+  },
+  {
+   "step": "g3-calculate-with-money-us-dollars-cents",
+   "title": "Calculate with money (US: dollars & cents)",
+   "ccss": "3.OA.D.8, 4.MD.A.2",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G3_Calculate_with_money"
+   ]
+  },
+  {
+   "step": "g3-solve-problems-with-money-us-dollars-cents",
+   "title": "Solve problems with money (US: dollars & cents)",
+   "ccss": "2.MD.C.8, 4.MD.A.2",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G3_Solve_problems_with_money"
+   ]
+  }
+ ],
+ "left_out": []
+}

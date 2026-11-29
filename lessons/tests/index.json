@@ -8504,17 +8504,349 @@
       "pages": 3
      }
     }
+   },
+   {
+    "kind": "rung",
+    "strand": "measurement",
+    "strand_name": "Measurement",
+    "grade": "PK",
+    "items": "rung-measurement-pk/items.json",
+    "critical_steps": [
+     "pk-compare-size",
+     "pk-compare-mass",
+     "pk-compare-capacity",
+     "pk-explore-simple-patterns",
+     "pk-compare-mass-spring",
+     "pk-copy-and-continue-simple-patterns",
+     "pk-find-a-balance",
+     "pk-explore-capacity",
+     "pk-explore-length",
+     "pk-compare-length",
+     "pk-compare-height"
+    ],
+    "lessons": [
+     "PK_Compare_size",
+     "PK_Compare_mass",
+     "PK_Compare_capacity",
+     "PK_Explore_simple_patterns",
+     "PK_Compare_mass_spring",
+     "PK_Copy_and_continue_simple_patterns",
+     "PK_Find_a_balance",
+     "PK_Explore_capacity",
+     "PK_Explore_length",
+     "PK_Compare_length",
+     "PK_Compare_height"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-measurement-pk/rung-pre.pdf",
+      "key": "rung-measurement-pk/rung-pre-key.pdf",
+      "items": 6,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-measurement-pk/rung-post.pdf",
+      "key": "rung-measurement-pk/rung-post-key.pdf",
+      "items": 6,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "measurement",
+    "strand_name": "Measurement",
+    "grade": "K",
+    "items": "rung-measurement-k/items.json",
+    "critical_steps": [
+     "k-sort-into-categories-count-each-group-and-find-the-total",
+     "k-compare-lengths-and-heights",
+     "k-heavier-and-lighter",
+     "k-measure-mass",
+     "k-compare-mass",
+     "k-full-and-empty",
+     "k-compare-volume",
+     "k-measure-capacity",
+     "k-months-of-the-year"
+    ],
+    "lessons": [
+     "K_Sort_count_find_total",
+     "K_Compare_lengths_and_heights",
+     "K_Heavier_and_lighter",
+     "K_Measure_mass",
+     "K_Compare_mass",
+     "K_Full_and_empty",
+     "K_Compare_volume",
+     "K_Measure_capacity",
+     "K_Months_of_the_year"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-measurement-k/rung-pre.pdf",
+      "key": "rung-measurement-k/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 4
+     },
+     "post": {
+      "paper": "rung-measurement-k/rung-post.pdf",
+      "key": "rung-measurement-k/rung-post-key.pdf",
+      "items": 8,
+      "pages": 4
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "measurement",
+    "strand_name": "Measurement",
+    "grade": "G1",
+    "items": "rung-measurement-g1/items.json",
+    "critical_steps": [
+     "g1-measure-in-centimetres",
+     "g1-compare-lengths-and-heights",
+     "g1-order-lengths-and-heights",
+     "g1-o-clock-and-half-past",
+     "g1-hours-in-a-day",
+     "g1-minutes-in-an-hour"
+    ],
+    "lessons": [
+     "G1_Measure_in_centimetres",
+     "G1_Compare_lengths_and_heights",
+     "G1_Order_lengths_and_heights",
+     "G1_Oclock_and_half_past",
+     "G1_Hours_in_a_day",
+     "G1_Minutes_in_an_hour"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-measurement-g1/rung-pre.pdf",
+      "key": "rung-measurement-g1/rung-pre-key.pdf",
+      "items": 6,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-measurement-g1/rung-post.pdf",
+      "key": "rung-measurement-g1/rung-post-key.pdf",
+      "items": 6,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "measurement",
+    "strand_name": "Measurement",
+    "grade": "G2",
+    "items": "rung-measurement-g2/items.json",
+    "critical_steps": [
+     "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+     "g2-measure-in-metres-and-centimetres",
+     "g2-measure-in-millimetres",
+     "g2-measure-in-centimetres-and-millimetres",
+     "g2-metres-centimetres-and-millimetres",
+     "g2-compare-lengths",
+     "g2-add-lengths",
+     "g2-subtract-lengths",
+     "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+     "g2-show-measurement-data-on-a-line-plot",
+     "g2-solve-longer-by-problems-using-bar-models",
+     "g2-solve-shorter-by-problems-using-bar-models",
+     "g2-pounds-and-pence-us-dollars-cents",
+     "g2-convert-pounds-and-pence-us-dollars-cents",
+     "g2-add-money-us-dollars-cents",
+     "g2-subtract-money-us-dollars-cents",
+     "g2-find-change-us-dollars-cents",
+     "g2-read-time-on-a-digital-clock",
+     "g2-years-months-and-days",
+     "g2-days-and-hours",
+     "g2-minutes-and-seconds"
+    ],
+    "lessons": [
+     "G2_Add_and_subtract_on_a_number_line",
+     "G2_Measure_in_metres_and_centimetres",
+     "G2_Measure_in_millimetres",
+     "G2_Measure_in_centimetres_and_millimetres",
+     "G2_Metres_centimetres_and_millimetres",
+     "G2_Compare_lengths",
+     "G2_Add_lengths",
+     "G2_Subtract_lengths",
+     "G2_Measure_set_of_objects_nearest_unit",
+     "G2_Show_measurement_data_on_a_line_plot",
+     "G2_Solve_longer_by_problems_bar_models",
+     "G2_Solve_shorter_by_problems_bar_models",
+     "G2_Pounds_and_pence",
+     "G2_Convert_pounds_and_pence",
+     "G2_Add_money",
+     "G2_Subtract_money",
+     "G2_Find_change",
+     "G2_Read_time_on_a_digital_clock",
+     "G2_Years_months_and_days",
+     "G2_Days_and_hours",
+     "G2_Minutes_and_seconds"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-measurement-g2/rung-pre.pdf",
+      "key": "rung-measurement-g2/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-measurement-g2/rung-post.pdf",
+      "key": "rung-measurement-g2/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "measurement",
+    "strand_name": "Measurement",
+    "grade": "G3",
+    "items": "rung-measurement-g3/items.json",
+    "critical_steps": [
+     "g3-partition-shapes-into-equal-areas",
+     "g3-what-is-area",
+     "g3-count-squares",
+     "g3-make-shapes",
+     "g3-perimeter-of-polygons",
+     "g3-years-months-weeks-and-days",
+     "g3-hours-minutes-and-seconds",
+     "g3-convert-between-analogue-and-digital-times",
+     "g3-convert-to-the-24-hour-clock",
+     "g3-convert-from-the-24-hour-clock",
+     "g3-measure-to-the-half-and-quarter-inch",
+     "g3-build-a-line-plot-from-inch-measurements",
+     "g3-convert-between-pounds-and-pence",
+     "g3-calculate-with-money-us-dollars-cents",
+     "g3-solve-problems-with-money-us-dollars-cents"
+    ],
+    "lessons": [
+     "G3_Partition_shapes_into_equal_areas",
+     "G3_What_is_area",
+     "G3_Count_squares",
+     "G3_Make_shapes",
+     "G3_Perimeter_of_polygons",
+     "G3_Years_months_weeks_and_days",
+     "G3_Hours_minutes_and_seconds",
+     "G3_Convert_between_analogue_and_digital_times",
+     "G3_Convert_to_the_24_hour_clock",
+     "G3_Convert_from_the_24_hour_clock",
+     "G3_Measure_to_the_half_and_quarter_inch",
+     "G3_Build_a_line_plot_from_inch_measurements",
+     "G3_Convert_between_pounds_and_pence",
+     "G3_Calculate_with_money",
+     "G3_Solve_problems_with_money"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-measurement-g3/rung-pre.pdf",
+      "key": "rung-measurement-g3/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-measurement-g3/rung-post.pdf",
+      "key": "rung-measurement-g3/rung-post-key.pdf",
+      "items": 8,
+      "pages": 2
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "measurement",
+    "strand_name": "Measurement",
+    "grade": "G4",
+    "items": "rung-measurement-g4/items.json",
+    "critical_steps": [
+     "g4-line-plots-with-fractions",
+     "g4-kilograms-and-kilometres",
+     "g4-millimetres-and-millilitres",
+     "g4-customary-capacity-cups-pints-quarts-and-gallons",
+     "g4-convert-units-of-length",
+     "g4-convert-units-of-time",
+     "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+     "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+     "g4-convert-between-metric-and-imperial-units",
+     "g4-calculate-with-timetables",
+     "g4-estimate-capacity"
+    ],
+    "lessons": [
+     "G4_Line_plots_with_fractions",
+     "G4_Kilograms_and_kilometres",
+     "G4_Millimetres_and_millilitres",
+     "G4_Customary_capacity",
+     "G4_Convert_units_of_length",
+     "G4_Convert_units_of_time",
+     "G4_Customary_length_and_weight",
+     "G4_Measurement_word_problems",
+     "G4_Convert_between_metric_and_imperial_units",
+     "G4_Calculate_with_timetables",
+     "G4_Estimate_capacity"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-measurement-g4/rung-pre.pdf",
+      "key": "rung-measurement-g4/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-measurement-g4/rung-post.pdf",
+      "key": "rung-measurement-g4/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "measurement",
+    "strand_name": "Measurement",
+    "grade": "G5",
+    "items": "rung-measurement-g5/items.json",
+    "critical_steps": [
+     "g5-metric-measures",
+     "g5-convert-metric-measures",
+     "g5-calculate-with-metric-measures",
+     "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+     "g5-miles-and-kilometres",
+     "g5-imperial-measures",
+     "g5-volume-counting-cubes",
+     "g5-volume-of-a-cuboid",
+     "g5-volume-of-composite-solids"
+    ],
+    "lessons": [
+     "G5_Metric_measures",
+     "G5_Convert_metric_measures",
+     "G5_Calculate_with_metric_measures",
+     "G5_Convert_customary_units_of_length",
+     "G5_Miles_and_kilometres",
+     "G5_Imperial_measures",
+     "G5_Volume_counting_cubes",
+     "G5_Volume_of_a_cuboid",
+     "G5_Volume_of_composite_solids"
+    ],
+    "files": {
+     "pre": {
+      "paper": "rung-measurement-g5/rung-pre.pdf",
+      "key": "rung-measurement-g5/rung-pre-key.pdf",
+      "items": 8,
+      "pages": 3
+     },
+     "post": {
+      "paper": "rung-measurement-g5/rung-post.pdf",
+      "key": "rung-measurement-g5/rung-post-key.pdf",
+      "items": 8,
+      "pages": 3
+     }
+    }
    }
   ],
   "no_test": [
    "Multiplication, Division, Operations G1",
-   "Measurement PK",
-   "Measurement K",
-   "Measurement G1",
-   "Measurement G2",
-   "Measurement G3",
-   "Measurement G4",
-   "Measurement G5",
    "Geometry PK",
    "Geometry K",
    "Geometry G1",

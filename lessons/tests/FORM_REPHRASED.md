@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (858)
+## Rephrased (882)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -833,6 +833,30 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-fractions-decimals-percentages-g5 | rung-post 4 | Work out 1.4 × 0.2. | Work out 1.4 × 0.2. 14 × 2 = (a) ___ 1.4 × 0.2 = (b) ___ Type the answers in order, with a ; between them. | 28; 0.28 |
 | rung-fractions-decimals-percentages-g5 | rung-post 6 | Find the answer. | Find the answer. 4/8 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them. | 4/40 |
 | rung-fractions-decimals-percentages-g5 | rung-post 8 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.5 = (a) ___ / 0.05 = (b) ___ / Type the answers in order, with a ; between them. | 5/10 |
+| rung-measurement-g1 | rung-pre 3 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 4 cm · 7 cm · 2 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 2; 4; 7 |
+| rung-measurement-g1 | rung-post 2 | Order the lengths. Start with the shortest. | Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them. | C; ,; A |
+| rung-measurement-g1 | rung-post 3 | Order the heights. Start with the shortest. | Order the heights. Start with the shortest. 7 cm · 8 cm · 3 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 3; 7; 8 |
+| rung-measurement-g1 | rung-post 6 | Complete. | Complete. 1 hour: (a) ___ minutes A quarter of an hour: (b) ___ minutes Type the answers in order, with a ; between them. | 60; 15 |
+| rung-measurement-g2 | rung-pre 2 | Find the lengths that the arrows point to. | Find the lengths that the arrows point to. A = (a) ___ mm B = (b) ___ mm Type the answers in order, with a ; between them. | 9; 33 |
+| rung-measurement-g2 | rung-pre 3 | Find the length of the straw. | Find the length of the straw. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them. | 3; 5 |
+| rung-measurement-g2 | rung-pre 7 | Count the money. | Count the money. (a) ___ riyals and (b) ___ dirhams Type the answers in order, with a ; between them. | 7; 65 |
+| rung-measurement-g2 | rung-pre 8 | Write the time on the digital clock. | Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them. | 1; 07 |
+| rung-measurement-g2 | rung-post 2 | Find the lengths that the arrows point to. | Find the lengths that the arrows point to. A = (a) ___ mm B = (b) ___ mm Type the answers in order, with a ; between them. | 7; 23 |
+| rung-measurement-g2 | rung-post 3 | Find the length of the pencil. | Find the length of the pencil. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them. | 8; 5 |
+| rung-measurement-g2 | rung-post 4 | Order the lengths. Start with the longest. | Order the lengths. Start with the longest. 60 mm · 8 cm · 7 cm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 8; 7; 60 |
+| rung-measurement-g2 | rung-post 8 | Write the time on the digital clock. | Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them. | 1; 06 |
+| rung-measurement-g3 | rung-pre 3 | Draw a shape with an area of 5 square units. | Draw a shape with an area of 5 square units. How many do you draw? Type the number. | 5 |
+| rung-measurement-g3 | rung-post 3 | Draw a shape with an area of 6 square units. | Draw a shape with an area of 6 square units. How many do you draw? Type the number. | 6 |
+| rung-measurement-g4 | rung-pre 1 | Show the data on the line plot. | Show the data on the line plot. How many do you show? Type the number. | 1 |
+| rung-measurement-g4 | rung-pre 4 | Write the length of the pencil. | Write the length of the pencil. (a) ___ cm = (b) ___ mm Type the answers in order, with a ; between them. | 6; 60 |
+| rung-measurement-g4 | rung-pre 5 | Complete the table. | Complete the table. How many do you complete? Type the number. | 24 |
+| rung-measurement-g4 | rung-pre 8 | Read the jug. The jug holds 1,000 mL when full. | Read the jug. The jug holds 1,000 mL when full. Volume: (a) ___ mL Capacity: (b) ___ mL Type the answers in order, with a ; between them. | 700; 1,000 |
+| rung-measurement-g4 | rung-post 5 | Complete the table. | Complete the table. How many do you complete? Type the number. | 64 |
+| rung-measurement-g4 | rung-post 8 | Read the jug. The jug holds 1,000 mL when full. | Read the jug. The jug holds 1,000 mL when full. Volume: (a) ___ mL Capacity: (b) ___ mL Type the answers in order, with a ; between them. | 800; 1,000 |
+| rung-measurement-g5 | rung-pre 2 | Convert. | Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them. | 4,000; 900 |
+| rung-measurement-g5 | rung-pre 7 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 5; 4; 6; 120 |
+| rung-measurement-g5 | rung-post 2 | Which is greater: 15 cm or 1.5 m? Show how you know. | Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them. | 150; . 1.5 m |
+| rung-measurement-g5 | rung-post 7 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 3; 2; 5; 30 |
 | rung-multiplication-division-operations-g2 | rung-pre 2 | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them. | 35 |
 | rung-multiplication-division-operations-g2 | rung-pre 4 | Write two multiplications for the array: 3 rows of 10. | Write two multiplications for the array: 3 rows of 10. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them. | 3; 10; 3; 0 and 10; 3; 30 |
 | rung-multiplication-division-operations-g2 | rung-pre 6 | An array has 4 rows of 5. Write two × facts. | An array has 4 rows of 5. Write two × facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them. | 4; 5; 2; 0, 5; 4; 20 |
@@ -865,7 +889,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-pk | rung-pre 4 | Draw the 4 counters on the 2 plates. | Draw the 4 counters on the 2 plates. How many do you draw? Type the number. | 2 |
 | rung-multiplication-division-operations-pk | rung-post 1 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (458)
+## Paper only: the teacher marks the paper copy and enters right / wrong (470)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -1323,6 +1347,18 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-fractions-decimals-percentages-g3 | rung-post 3 | Complete the equivalent fractions. | 4/5 = 8/10 and 2/5 = 4/10 |
 | rung-fractions-decimals-percentages-g4 | rung-pre 1 | Complete the equivalent fractions. | 3/4 = 6/8 and 4/9 = 20/45 |
 | rung-fractions-decimals-percentages-g4 | rung-pre 7 | Complete the number line. | 2/4; 0.5 and 0.75 |
+| rung-measurement-g1 | rung-pre 4 | Draw the hands. Show 6:30. | minute hand to 6; hour hand halfway between 6 and 7 |
+| rung-measurement-g4 | rung-post 3 | Complete the table. | 2 gallons = 8 quarts; 3 gallons = 12 quarts |
+| rung-measurement-k | rung-pre 2 | Circle all the words for the butterfly. | light, small, short |
+| rung-measurement-k | rung-pre 6 | Draw the water. Make the glass half full. | water halfway up |
+| rung-measurement-k | rung-post 3 | Circle all the words for the melon. | heavy, large |
+| rung-measurement-pk | rung-pre 2 | Show a pattern. Say: “This is a ___ pattern.” | any shirt named: stripy, spotty or flower pattern |
+| rung-measurement-pk | rung-pre 6 | Circle the taller one. | the tree |
+| rung-measurement-pk | rung-post 1 | Circle the heavier one. | the melon |
+| rung-measurement-pk | rung-post 2 | Circle the spotty T-shirt. | the spotty T-shirt |
+| rung-measurement-pk | rung-post 3 | Color the next cube. | red |
+| rung-measurement-pk | rung-post 5 | Circle the long one. | the snake |
+| rung-measurement-pk | rung-post 6 | Circle the shorter tower. | the blue tower |
 | rung-multiplication-division-operations-g4 | rung-post 4 | Fill the factor bug for 26. | 1 × 26, 2 × 13 |
 | rung-multiplication-division-operations-k | rung-pre 1 | Fill the track. Count back in 10s. | 30, 20 |
 | rung-multiplication-division-operations-k | rung-post 3 | Complete the number track. | 30, 40, 50 |
