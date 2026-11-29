@@ -83,8 +83,9 @@ const PAN = process.env.APLUS === '1' ? '.panel' : 'body > .panel'; const ok = (
     let ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }), q = await ctx.newPage(); const errs = []; q.on('pageerror', e => errs.push(e.message));
     await q.route(/workers\.dev/, r => r.abort());
     await q.goto(U + '#slide=1'); await q.waitForTimeout(900);
-    const sw = await q.evaluate(() => [...document.querySelectorAll('#bar .modeseg button')].map(x => x.textContent.trim()).concat(document.documentElement.classList.contains('aplus') ? ['A+'] : []));
-    ok(sw.join('|') === '🖥 Slides|📄 Sheet', `classic: the switch is Slides | Sheet ${JSON.stringify(sw)}`);
+    // each button: a Lucide icon (presentation / file-text, lessons/_kit/handoff/ICONS.md) and its word
+    const sw = await q.evaluate(() => [...document.querySelectorAll('#bar .modeseg button')].map(x => (x.querySelector('svg[data-lu]') ? x.querySelector('svg[data-lu]').dataset.lu + ' ' : '') + x.textContent.trim()).concat(document.documentElement.classList.contains('aplus') ? ['A+'] : []));
+    ok(sw.join('|') === 'presentation Slides|file-text Sheet', `classic: the switch is Slides | Sheet ${JSON.stringify(sw)}`);
     await q.screenshot({ path: SH + 'classic-1366-slides.png' });
     await q.click('#modeSheet'); await q.waitForTimeout(2500);
     const sh = await q.evaluate(() => ({ mode: AwsajPlayer.nav.mode(), html: document.querySelectorAll('#sheet iframe.hframe').length, link: (() => { const a = document.getElementById('pdfLink'); return { href: a.href, t: a.target, txt: a.textContent.trim(), dl: a.hasAttribute('download'), vis: getComputedStyle(document.getElementById('sheetBtns')).display !== 'none' }; })() }));

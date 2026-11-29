@@ -65,7 +65,7 @@
     },
     extras(ctx) {
       return `<button type="button" class="wy-tb" data-f="split" title="Split the array after a column" aria-label="Split after column ${ctx.s.split || 'none'}">${icon('split')}<span>Split ${ctx.s.split || '–'}</span></button>` +
-        `<button type="button" class="wy-tb" data-turn="1" title="Turn around: swap rows and columns" aria-label="Turn around"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg><span>Turn around</span></button>`;
+        `<button type="button" class="wy-tb" data-turn="1" title="Turn around: swap rows and columns" aria-label="Turn around">${icon('turn')}<span>Turn around</span></button>`;
     },
     headClick(ctx, b) {
       if (!b.dataset.turn) return;

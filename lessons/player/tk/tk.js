@@ -56,29 +56,17 @@
   const COLORS = [['#E53935', 'Red'], ['#FB8C00', 'Orange'], ['#FDD835', 'Yellow'], ['#43A047', 'Green'], ['#1E88E5', 'Blue'], ['#D81B60', 'Pink']];
   const INKC = [['ink', 'Black']].concat(COLORS);
 
-  /* ---------- icons (inline SVG, currentColor) ---------- */
+  /* ---------- icons: Lucide (vendor/lucide.js, ISC), one set for the whole player; the keys tools use -> the Lucide name ---------- */
+  if (!window.AwsajIcons && DIR && document.readyState === 'loading') document.write('<script src="' + DIR + '../vendor/lucide.js"><\/script>');
   const P = {
-    chat: '<path d="M4 5h16v11H9l-5 4z"/>', close: '<path d="M6 6l12 12M18 6L6 18"/>',
-    eye: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
-    eyeoff: '<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6 0 10 7 10 7a17 17 0 0 1-3.2 4M6.6 6.6C3.8 8.4 2 12 2 12s4 7 10 7c1.6 0 3-.4 4.3-1"/>',
-    plus: '<path d="M12 5v14M5 12h14"/>', minus: '<path d="M5 12h14"/>',
-    undo: '<path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>',
-    reset: '<path d="M4 4v6h6"/><path d="M20 12a8 8 0 1 1-2.3-5.7L20 8"/>',
-    make: '<path d="M7 3v13M10 3v13M13 3v13M16 3v13"/><path d="M5 10h13"/><path d="M12 22v-3"/>',
-    brk: '<path d="M5 3v8M9 3v8M15 13v8M19 13v8"/><path d="M3 7h8M13 17h8"/>',
-    split: '<rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>',
-    join: '<rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18"/>',
-    jump: '<path d="M3 18c3-10 15-10 18 0"/><path d="M17 14l4 4-5 1"/>', next: '<path d="M5 12h12M13 6l6 6-6 6"/>',
-    tap: '<path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 9a2 2 0 0 1 4 0v2a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-3-5a2 2 0 0 1 3-2l2 2"/>',
-    pencil: '<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/>', mark: '<path d="M12 3l7 9h-14z"/><path d="M12 12v9"/>',
-    hi: '<path d="M9 15l-4 5h6l1-2"/><path d="M9 15l7-11 4 3-7 11z"/>',
-    eraser: '<path d="M8 20h12"/><path d="M4 15l9-9 6 6-8 8H8z"/><path d="M9 10l6 6"/>',
-    wand: '<path d="M4 20L15 9"/><path d="M15 3v3M19 5l-2 2M21 9h-3M13 5l1 2"/>', check: '<path d="M5 12l5 5 9-10"/>',
-    trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>', back: '<path d="M15 6l-6 6 6 6"/>', fwd: '<path d="M9 6l6 6-6 6"/>',
-    palette: '<path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15 15h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/>',
-    none: '<circle cx="12" cy="12" r="8"/><path d="M6.5 17.5l11-11"/>', fill: '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 14l6-6 10 10"/>',
+    chat: 'message-square', close: 'x', eye: 'eye', eyeoff: 'eye-off', plus: 'plus', minus: 'minus', undo: 'undo-2', reset: 'rotate-ccw',
+    make: 'group', brk: 'ungroup', split: 'grid-2x2', join: 'columns-3', jump: 'redo', next: 'arrow-right', tap: 'pointer',
+    pencil: 'pen-line', mark: 'map-pin', hi: 'highlighter', eraser: 'eraser', wand: 'paintbrush', check: 'check', trash: 'trash-2',
+    back: 'chevron-left', fwd: 'chevron-right', palette: 'palette', none: 'ban', fill: 'paint-bucket',
+    help: 'circle-help', resize: 'move-diagonal-2', del: 'delete', speak: 'volume-2', mute: 'volume-x',
+    turn: 'rotate-cw', play: 'play', down: 'chevron-down', up: 'chevron-up',
   };
-  const icon = n => `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n] || ''}</svg>`;
+  const icon = n => `<svg class="ic" data-lu="${P[n] || n}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${window.AwsajIcons ? window.AwsajIcons.inner(P[n] || n) : ''}</svg>`;
   const HAND = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" stroke="#1f4f9f" stroke-width="1.6" stroke-linejoin="round" d="M9 11V5a2 2 0 0 1 4 0v4a2 2 0 0 1 4 .5 2 2 0 0 1 4 .5v4a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-3-5a2 2 0 0 1 3-2l1 1z"/></svg>';
   const pt = e => ({ left: e.clientX - 4, top: e.clientY - 4, right: e.clientX + 4, bottom: e.clientY + 4, width: 8, height: 8 });
   const rectAt = el => el.getBoundingClientRect();
@@ -124,8 +112,8 @@
     const r = anchor.getBoundingClientRect ? anchor.getBoundingClientRect() : anchor;
     const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', dot ? '.' : neg ? '−' : 'C', '0', '⌫'];
     const el = popup(`<div class="kp-title">${esc(title)}</div><div class="kp-disp" aria-live="polite"></div><div class="kp-keys">` +
-      keys.map(k => `<button type="button" data-k="${k}" aria-label="${k === '⌫' ? 'Delete' : k === 'C' ? 'Clear' : k}">${k}</button>`).join('') +
-      `<button type="button" class="cx" data-k="x">Cancel</button><button type="button" class="ok" data-k="ok" style="grid-column:span 2">OK ✓</button></div>`, r, 'wy-kp', pref);
+      keys.map(k => `<button type="button" data-k="${k}" aria-label="${k === '⌫' ? 'Delete' : k === 'C' ? 'Clear' : k}">${k === '⌫' ? icon('del') : k}</button>`).join('') +
+      `<button type="button" class="cx" data-k="x">Cancel</button><button type="button" class="ok" data-k="ok" style="grid-column:span 2">${icon('check')}OK</button></div>`, r, 'wy-kp', pref);
     el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', title);
     const disp = el.querySelector('.kp-disp'), show = () => { disp.textContent = v || ' '; };
     let fresh = true; show();
@@ -185,9 +173,9 @@
     const cfg = norm(cfgRaw);
     const root = document.createElement('div');
     root.className = 'wy wyt' + (opts.win ? '' : ' mounted'); root.dataset.tool = def.key;
-    root.innerHTML = (opts.chrome ? `<div class="wy-mbar"><button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">?</button>` +
+    root.innerHTML = (opts.chrome ? `<div class="wy-mbar"><button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">${icon('help')}</button>` +
       `<button type="button" class="wyink" title="Draw on this tool" aria-label="Draw on this tool" aria-pressed="false">${icon('pencil')}</button>` +
-      `<button type="button" class="wyfb" title="Tell us about this tool" aria-label="Tell us about this tool">💬</button>` +
+      `<button type="button" class="wyfb" title="Tell us about this tool" aria-label="Tell us about this tool">${icon('chat')}</button>` +
       `<button type="button" class="wyzo" title="Smaller writing" aria-label="Smaller writing">A−</button><button type="button" class="wyzi" title="Bigger writing" aria-label="Bigger writing">A+</button></div>` : '') +
       `<div class="wy-top"><div class="wy-vals"></div><div class="wy-inkbar" hidden></div></div><div class="wy-note" aria-live="polite"></div>` +
       `<div class="wy-main"><div class="wy-host"><div class="wy-pic"><div class="wy-head" style="height:${def.headH || 0}px"></div>` +
@@ -583,7 +571,7 @@
       Object.assign(ringEl.style, { left: r.left - 8 + 'px', top: r.top - 8 + 'px', width: r.width + 16 + 'px', height: r.height + 16 + 'px' });
       coachEl = document.createElement('div'); coachEl.className = 'wy wy-coach'; coachEl.setAttribute('role', 'dialog'); coachEl.setAttribute('aria-live', 'polite'); coachEl.setAttribute('aria-label', 'Tip ' + (i + 1) + ' of ' + n);
       coachEl.innerHTML = `<p><span class="wy-cn">Tip ${i + 1} of ${n}</span>${esc(m.say)}</p><div><button type="button" data-c="skip">Skip tips</button>` +
-        `<button type="button" class="pri" data-c="ok">${i < n - 1 ? 'Next tip' : 'Got it'} ✓</button></div>`;
+        `<button type="button" class="pri" data-c="ok">${i < n - 1 ? 'Next tip' : 'Got it'}${icon('check')}</button></div>`;
       document.body.append(ringEl, coachEl);
       place(coachEl, { left: r.left - 8, top: r.top - 8, right: r.right + 8, bottom: r.bottom + 8, width: r.width + 16, height: r.height + 16 }, m.side || 'below');
       coachEl.addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (!b) return; if (b.dataset.c === 'skip') return done(); i++; if (i < n) show(); else done(); });
@@ -664,20 +652,21 @@
     p.style.setProperty('--z', ctx.z);
     if (pt && ctx.def.icon && !pt.querySelector('.wyico')) pt.insertAdjacentHTML('afterbegin', `<span class="wyico" aria-hidden="true">${ctx.def.icon}</span>`);
     const extra = document.createElement('span'); extra.className = 'wybtns pbx';
-    extra.innerHTML = `<button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">?</button>` +
+    extra.innerHTML = `<button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">${icon('help')}</button>` +
       `<button type="button" class="wyink" title="Draw on this tool" aria-label="Draw on this tool" aria-pressed="false">${icon('pencil')}</button>`;
     ph.insertBefore(extra, btns);
     extra.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; e.stopPropagation();
       if (b.classList.contains('wyhelp')) help(ctx, 0, 'use', b); if (b.classList.contains('wyink')) setInk(ctx, !ctx.ink.on); });
     const lab = (sel, t) => { const b = p.querySelector(sel); if (b) { b.title = t; b.setAttribute('aria-label', t); } return b; };
     lab('.ph .pfb', 'Tell us about this tool').onclick = e => { e.stopPropagation(); feedback(ctx, e.currentTarget); };
+    [['.ph .pfb', 'chat'], ['.ph .sm', 'down']].forEach(([s, n]) => { const b = p.querySelector(s); if (b) b.innerHTML = icon(n); });   // A− / A+ stay text (the curriculum lead)
     lab('.ph .zm', 'Smaller writing').onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z - 0.15); };
     lab('.ph .zp', 'Bigger writing').onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z + 0.15); };
     const x = lab('.ph .x', 'Close');
     x.innerHTML = icon('close');
     x.onclick = e => { e.stopPropagation(); closeWin(p, true); };
     // resize: the round ⇲ handle sets the window's size (the tool is redrawn to fit, never scaled)
-    const rz = document.createElement('b'); rz.className = 'wyrz'; rz.title = 'Drag to make the tool bigger or smaller'; rz.textContent = '⇲'; p.appendChild(rz);
+    const rz = document.createElement('b'); rz.className = 'wyrz'; rz.title = 'Drag to make the tool bigger or smaller'; rz.innerHTML = icon('resize'); p.appendChild(rz);
     let r0 = null;
     rz.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); rz.setPointerCapture(e.pointerId); if (p.dataset.docked === '1' && window.AwsajDock) window.AwsajDock.undock(p); r0 = { x: e.clientX, y: e.clientY, w: p.offsetWidth, h: p.offsetHeight }; });
     rz.addEventListener('pointermove', e => { if (!r0) return; e.stopPropagation(); const A = area();

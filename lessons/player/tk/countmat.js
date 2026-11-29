@@ -89,7 +89,7 @@
     extras(ctx) {
       const s = ctx.s;
       return `<span class="wy-set small">In <button type="button" data-f="lay" title="How the objects are laid out" aria-label="Layout: ${esc(s.lay)}">${esc({ line: 'a line', array: 'rows', ring: 'a ring', scatter: 'a scatter' }[s.lay])}</button></span>` +
-        `<button type="button" class="wy-tb" data-spk="1" aria-pressed="${s.speak}" title="${s.speak ? 'Numbers are spoken: tap to turn off' : 'Speech is off: tap to turn on'}" aria-label="Speak the numbers">${s.speak ? '🔊' : '🔇'}<span>${s.speak ? 'Speak' : 'Quiet'}</span></button>`;
+        `<button type="button" class="wy-tb" data-spk="1" aria-pressed="${s.speak}" title="${s.speak ? 'Numbers are spoken: tap to turn off' : 'Speech is off: tap to turn on'}" aria-label="Speak the numbers">${TK.util.icon(s.speak ? 'speak' : 'mute')}<span>${s.speak ? 'Speak' : 'Quiet'}</span></button>`;
     },
     headClick(ctx, b) { if (b.dataset.spk) { ctx.s.speak = !ctx.s.speak; ctx.draw(); } },
     setN(ctx, v) { const s = ctx.s; while (s.it.length < v) s.it.push({ id: s.nid++, n: 0 }); while (s.it.length > v) { const x = s.it.pop(); delete s.col[x.id]; } },

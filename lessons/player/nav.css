@@ -135,3 +135,19 @@ body.navprint #printBtn{display:none}
 @keyframes gsiflash{0%,40%{box-shadow:0 0 0 4px #F2B705}100%{box-shadow:0 0 0 0 transparent}}
 .gbnp{font:600 14px Lexend,sans-serif;min-height:52px;padding:4px 14px;border-radius:10px;border:2px solid #1f6b4a;background:#eef8f2;color:#1f6b4a;cursor:pointer;white-space:nowrap}
 .gbnp:hover{background:#1f6b4a;color:#fff}
+
+/* Lucide icons (vendor/lucide.js): one size per bar, centered */
+.lu{width:1.25em;height:1.25em;flex:none;vertical-align:-.25em;display:inline-block}
+#navbar .nb .ni{display:inline-flex}
+#navbar .nb .ni .lu{width:22px;height:22px}
+.navpop .nph b{display:inline-flex;align-items:center;gap:8px}
+.navpop .npx{display:inline-flex;align-items:center;justify-content:center}
+.navpop .npx .lu{width:22px;height:22px}
+.navpop .seg button .lu{width:18px;height:18px}
+.npi .ic .lu,.pp-row .ic .lu{width:24px;height:24px;vertical-align:middle}
+.twlay button b .lu{width:18px;height:18px}
+.pp-go .lu{width:20px;height:20px}
+.npo .lu.lu-s{width:14px;height:14px}
+#guide .tws-chip .car .lu{width:14px;height:14px;vertical-align:-2px}
+#guide .tws-moreb .lu,#guide .tws-all .lu{width:16px;height:16px;vertical-align:-3px}
+#guide .gsp-t .lu{width:20px;height:20px;vertical-align:-4px}

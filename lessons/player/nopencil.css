@@ -88,3 +88,7 @@ html.aplus[data-theme=dark] .np-strip .np-sb .np-board{background:#7a5cc4;color:
 /* the Lesson menu row "No-pencil answer cards" lines up with the other rows: the hand is the icon, the words are not a link style */
 html.aplus #apLessonMenu a.ap-mm.np-mm{text-decoration:none;color:var(--c-ink)}
 html.aplus #apLessonMenu .ap-mm.np-mm>.np-hand{flex:0 0 24px;width:24px;font-size:20px;line-height:1;text-align:center;display:block}
+/* Lucide icons (vendor/lucide.js) */
+.np-sb .lu,.np-adultrow .lu,.np-banner .lu,#npCardsBtn .lu{width:20px;height:20px;vertical-align:-4px;flex:none}
+.np-top .np-x .lu{width:24px;height:24px;vertical-align:middle}
+.np-sb button,.np-sb a,.np-yes,.np-x{gap:6px}

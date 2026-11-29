@@ -214,7 +214,7 @@
     settings: { _pa: ctx => PA.edit(ctx) },
     extras(ctx) {
       const s = ctx.s; if (!s.T) return '';
-      return `<div class="wy-seg" role="group" aria-label="Check"><button type="button" data-bb="chk" aria-pressed="${!!s.chk}" title="Check my model against the problem">✓ Check</button>` +
+      return `<div class="wy-seg" role="group" aria-label="Check"><button type="button" data-bb="chk" aria-pressed="${!!s.chk}" title="Check my model against the problem">${TK.util.icon('check')}<span>Check</span></button>` +
         `<button type="button" data-bb="show" aria-pressed="${s.show > 0}" title="Build the problem's model step by step under yours">${s.show > 0 ? 'Hide model' : 'Show model'}</button></div>`;
     },
     headClick(ctx, b) {

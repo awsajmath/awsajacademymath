@@ -35,14 +35,18 @@
     const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'aplus.css'; document.head.appendChild(l);
   }
 
+  /* ---------- icons: Lucide (vendor/lucide.js, loaded by tools.js; ISC), the one set for every button (lessons/_kit/handoff/ICONS.md) ---------- */
+  const LU = (n, cls) => window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' + (cls ? ' ' + cls : '') }) : '';
+  const LUW = (n, word) => LU(n) + (word ? `<span class="luw">${word}</span>` : '');      // an icon and its word
+
   /* ---------- page furniture (toolbar, panels) ---------- */
   document.body.insertAdjacentHTML('beforeend', `
 <div id="sheet"></div>
 <div id="notes"></div>
 <div id="more"></div>
-<div id="guide"><div class="gh"><span id="guideTitle">Guide D</span><span class="gpos" title="Where the guide goes"><button data-p="side" title="Guide at the side">◧</button><button data-p="top" title="Guide at the top">⬒</button><button data-p="bottom" title="Guide at the bottom">⬓</button></span><button id="guideX" title="Hide Guide D (G)">✕</button></div><div class="gb" id="guideBody"></div><div class="gsrc" id="guideSrc"></div></div>
+<div id="guide"><div class="gh"><span id="guideTitle">Guide D</span><span class="gpos" title="Where the guide goes"><button data-p="side" title="Guide at the side">${LU('panel-right')}</button><button data-p="top" title="Guide at the top">${LU('panel-top')}</button><button data-p="bottom" title="Guide at the bottom">${LU('panel-bottom')}</button></span><button id="guideX" title="Hide Guide D (G)">${LU('x')}</button></div><div class="gb" id="guideBody"></div><div class="gsrc" id="guideSrc"></div></div>
 <div id="fbm"><div class="box">
-  <h3>💬 Feedback</h3>
+  <h3>${LU('message-square')} Feedback</h3>
   <div class="fbscope" id="fbScope" role="tablist" aria-label="What is this feedback about?"><button type="button" data-s="problem">This problem</button><button type="button" data-s="tool">This tool</button><button type="button" data-s="slide">This slide</button><button type="button" data-s="general">General</button></div>
   <div class="where" id="fbWhere"></div>
   <div id="fbOn"><div class="fbon"><span>Feedback on: <b id="fbOnLabel"></b></span></div><div id="fbOnText"></div><div id="fbOnTool"></div></div>
@@ -54,33 +58,33 @@
 </div></div>
 <div id="toast"></div>
 <div id="bar">
-  <button id="fs" title="Full screen (F)">⛶</button>
+  <button id="fs" title="Full screen (F)">${LU('maximize')}</button>
   <span class="sep"></span>
-  <button id="prev" title="Previous (←)">◀</button><span id="count"></span><button id="next" title="Next (→)">▶</button>
-  <span class="pick" title="Pick a problem, even with the pen on (arrow keys)"><button id="pkUp" title="Previous problem (↑)">▲</button><button id="pkDn" title="Next problem (↓)">▼</button><button id="pkBig" title="Show the picked You Do problem big (Enter)">⤢</button></span>
+  <button id="prev" title="Previous (←)">${LU('chevron-left')}</button><span id="count"></span><button id="next" title="Next (→)">${LU('chevron-right')}</button>
+  <span class="pick" title="Pick a problem, even with the pen on (arrow keys)"><button id="pkUp" title="Previous problem (↑)">${LU('chevron-up')}</button><button id="pkDn" title="Next problem (↓)">${LU('chevron-down')}</button><button id="pkBig" title="Show the picked You Do problem big (Enter)">${LU('maximize-2')}</button></span>
   <span class="sep"></span>
-  <span class="modeseg" title="Switch between the slides and the student sheet (S)"><button id="modeSlides" class="on">🖥 Slides</button><button id="modeSheet" title="Sheet: the student sheet, to write on (S)">📄 Sheet</button></span><button id="modeBtn" hidden></button>
+  <span class="modeseg" title="Switch between the slides and the student sheet (S)"><button id="modeSlides" class="on">${LUW('presentation', 'Slides')}</button><button id="modeSheet" title="Sheet: the student sheet, to write on (S)">${LUW('file-text', 'Sheet')}</button></span><button id="modeBtn" hidden></button>
   <span class="sep"></span>
-  <button data-tool="point" class="on" title="Pointer (Esc)">👆</button>
-  <button data-tool="pen" title="Pen (P)">✏️</button>
+  <button data-tool="point" class="on" title="Pointer (Esc)">${LU('pointer')}</button>
+  <button data-tool="pen" title="Pen (P)">${LU('pen-line')}</button>
   <button class="sw on" data-col="#111111" style="background:#111"></button>
   <button class="sw" data-col="#1F5FA8" style="background:#1F5FA8"></button>
   <button class="sw" data-col="#C0392B" style="background:#C0392B"></button>
   <button class="sw" data-col="#2E7D32" style="background:#2E7D32"></button>
   <span class="sizes" title="Pencil size ([ and ] keys)"><button class="sz" data-sz="0" title="Thin pencil"><i style="width:4px;height:4px"></i></button><button class="sz" data-sz="1" title="Medium pencil"><i style="width:9px;height:9px"></i></button><button class="sz" data-sz="2" title="Thick pencil"><i style="width:16px;height:16px"></i></button></span>
-  <button data-tool="hl" title="Highlighter (H)">🖍</button>
-  <button data-tool="eraser" title="Eraser (E)">🧽</button>
-  <button id="undo" title="Undo (Ctrl+Z)">↶</button>
-  <button id="clear" title="Clear ink on this slide or page">🗑</button>
+  <button data-tool="hl" title="Highlighter (H)">${LU('highlighter')}</button>
+  <button data-tool="eraser" title="Eraser (E)">${LU('eraser')}</button>
+  <button id="undo" title="Undo (Ctrl+Z)">${LU('undo-2')}</button>
+  <button id="clear" title="Clear ink on this slide or page">${LU('trash-2')}</button>
   <span class="sep"></span>
   <span id="lessonTools" hidden></span>
-  <button id="moreBtn" class="toolsbtn" title="Math tools for this lesson and the tool library">🧰 Tools ▾</button>
+  <button id="moreBtn" class="toolsbtn" title="Math tools for this lesson and the tool library">${LUW('toolbox', 'Tools')}${LU('chevron-down', 'lu-s')}</button>
   <span class="sep"></span>
-  <span class="grp" id="slideBtns"><button id="ansBtn">👁 Answer</button><button id="notesBtn" title="Teacher notes (N)">📝</button></span>
-  <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">🖨 Print</button><a id="pdfLink" target="_blank" rel="noopener" title="Open the PDF: the blank student sheet, in a new tab"><button>↗ Open the PDF</button></a></span>
-  <button id="xpBtn" hidden title="Extra Practice: the problems that did not fit on the sheet (X)">➕<span class="xl"> Extra</span></button>
-  <button id="guideBtn" title="Guide D teaching notes (G)">📘 Guide</button>
-  <button id="fbBtn" class="fb" title="Feedback on this slide or page (K)">💬<span id="fbCt"></span></button>
+  <span class="grp" id="slideBtns"><button id="ansBtn">${LUW('eye', 'Answer')}</button><button id="notesBtn" title="Teacher notes (N)">${LU('notepad-text')}</button></span>
+  <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">${LUW('printer', 'Print')}</button><a id="pdfLink" target="_blank" rel="noopener" title="Open the PDF: the blank student sheet, in a new tab"><button>${LUW('file-down', 'Open the PDF')}</button></a></span>
+  <button id="xpBtn" hidden title="Extra Practice: the problems that did not fit on the sheet (X)">${LU('plus')}<span class="xl"> Extra</span></button>
+  <button id="guideBtn" title="Guide D teaching notes (G)">${LUW('notebook-text', 'Guide')}</button>
+  <button id="fbBtn" class="fb" title="Feedback on this slide or page (K)">${LU('message-square')}<span id="fbCt"></span></button>
 </div>`);
 
   const slides = [...document.querySelectorAll('#stage section')];
@@ -170,7 +174,7 @@
       bar.innerHTML = '';
       const msg = document.createElement('span'); msg.textContent = `This shows ${t.q.label || 'the last problem'}.` + (nc ? '' : ` ${P.label || 'This problem'} has no set-up for this tool.`);
       bar.appendChild(msg);
-      if (nc) { const go = document.createElement('button'); go.type = 'button'; go.textContent = `↻ Use ${P.label || 'this problem'}`; go.onclick = e => { e.stopPropagation(); TOOLS[k][1](nc); }; bar.appendChild(go); }
+      if (nc) { const go = document.createElement('button'); go.type = 'button'; go.innerHTML = LU('rotate-ccw'); go.append(` Use ${P.label || 'this problem'}`); go.onclick = e => { e.stopPropagation(); TOOLS[k][1](nc); }; bar.appendChild(go); }
       if (!old) { const ph = pn.querySelector('.ph'); ph.parentNode.insertBefore(bar, ph.nextSibling); }
     });
   }
@@ -200,7 +204,7 @@
     if (!slides[cur].dataset.unclip) { slides[cur].dataset.unclip = '1'; unclipSvgs(slides[cur]); fitSvgs(slides[cur]); }
     $('count').textContent = (cur + 1) + ' / ' + slides.length;
     const a = slides[cur].querySelector('.answer');
-    const ab = $('ansBtn'); ab.style.display = a ? '' : 'none'; ab.textContent = '👁 Answer';
+    const ab = $('ansBtn'); ab.style.display = a ? '' : 'none'; ab.innerHTML = LUW('eye', 'Answer');
     if (a) a.hidden = true;
     $('notes').innerHTML = NOTES[cur] || '';   // notes are HTML (stacked fractions)
     pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked')));
@@ -253,7 +257,7 @@
   popEl.innerHTML = '<div class="ypb"><div class="ypi"></div></div>';
   // the title bar sits above the ink, so ✕ Close works with the pen on
   const popHead = document.createElement('div'); popHead.id = 'ydhead'; popHead.hidden = true;
-  popHead.innerHTML = '<span class="ypt"></span><span class="ypn"><button class="ypp" title="Previous problem (↑ or ←)">◀ Back</button><button class="ypf" title="Next problem (↓ or →)">Next ▶</button><button class="ypx" title="Close (Esc)">✕ Close</button></span>';
+  popHead.innerHTML = `<span class="ypt"></span><span class="ypn"><button class="ypp" title="Previous problem (↑ or ←)">${LUW('chevron-left', 'Back')}</button><button class="ypf" title="Next problem (↓ or →)"><span class="luw">Next</span>${LU('chevron-right')}</button><button class="ypx" title="Close (Esc)">${LUW('x', 'Close')}</button></span>`;
   ink.before(popEl); ink.after(popHead);
   const popTpl = () => [...slides[cur].querySelectorAll('template.ypop')];
   function openPop(n) {
@@ -422,11 +426,11 @@
      the pointer is on); with a mouse it shows while a pen tool is on. ⇆ moves it to the other side (remembered). */
   var pal = document.createElement('div'); pal.id = 'penpal';
   const PCOL = ['#111111', '#1F5FA8', '#C0392B', '#2E7D32'];
-  pal.innerHTML = `<button data-p="point" title="Pointer: stop drawing (Esc)">👆</button><button data-p="pen" title="Pen (P)">✏️</button>
-<button data-p="hl" title="Highlighter (H)">🖍</button><button data-p="eraser" title="Eraser (E)">🧽</button>` +
+  pal.innerHTML = `<button data-p="point" title="Pointer: stop drawing (Esc)">${LU('pointer')}</button><button data-p="pen" title="Pen (P)">${LU('pen-line')}</button>
+<button data-p="hl" title="Highlighter (H)">${LU('highlighter')}</button><button data-p="eraser" title="Eraser (E)">${LU('eraser')}</button>` +
     PCOL.map(c => `<button class="pc" data-c="${c}" title="Pen color" style="--c:${c}"><i></i></button>`).join('') +
-    `<button data-p="size" title="Pen size: thin, medium, thick ([ and ])"><i class="psz"></i></button><button data-p="undo" title="Undo (Ctrl+Z)">↶</button>
-<button data-p="clear" title="Clear the ink here">🗑</button><button data-p="flip" title="Move this palette to the other side">⇆</button>`;
+    `<button data-p="size" title="Pen size: thin, medium, thick ([ and ])"><i class="psz"></i></button><button data-p="undo" title="Undo (Ctrl+Z)">${LU('undo-2')}</button>
+<button data-p="clear" title="Clear the ink here">${LU('trash-2')}</button><button data-p="flip" title="Move this palette to the other side">${LU('arrow-left-right')}</button>`;
   document.body.appendChild(pal);
   const touchy = () => { try { return matchMedia('(any-pointer: coarse)').matches || navigator.maxTouchPoints > 0; } catch (e) { return false; } };
   var palSide = (() => { try { return localStorage.getItem('awsajPlayer:palSide') === 'r' ? 'r' : 'l'; } catch (e) { return 'l'; } })();
@@ -476,7 +480,7 @@
   $('pkBig').onclick = () => { if (pop >= 0) return closePop(); if (!openPop(pick >= 0 ? pick : 0)) toast('The big view is for the You Do problems. Go to the You Do slide first.'); };
   $('ansBtn').onclick = () => {
     const a = slides[cur].querySelector('.answer'); if (!a) return;
-    a.hidden = !a.hidden; $('ansBtn').textContent = a.hidden ? '👁 Answer' : '🙈 Hide';
+    a.hidden = !a.hidden; $('ansBtn').innerHTML = a.hidden ? LUW('eye', 'Answer') : LUW('eye-off', 'Hide');
   };
   const notesEl = $('notes');
   $('notesBtn').onclick = () => notesEl.style.display = notesEl.style.display === 'block' ? 'none' : 'block';
@@ -634,7 +638,7 @@
     if (p) { p.remove(); return; }
     p = document.createElement('div'); p.className = 'panel'; p.id = id;
     p.style.left = ((x || 80) + 30 * (pz % 5)) + 'px'; p.style.top = ((y || 70) + 30 * (pz % 5)) + 'px'; p.style.zIndex = 45 + (++pz);
-    p.innerHTML = `<div class="ph"><span class="pt">${title}</span><span class="pbtns"><button class="pfb" title="Feedback on this tool and problem">💬</button><button class="zm" title="Smaller">A−</button><button class="zp" title="Bigger">A+</button><button class="sm" title="Fold">▾</button><button class="x" title="Close">✕</button></span></div><div class="pb2"></div><b class="rz" title="Drag to make the tool bigger or smaller">⇲</b>`;
+    p.innerHTML = `<div class="ph"><span class="pt">${title}</span><span class="pbtns"><button class="pfb" title="Feedback on this tool and problem">${LU('message-square')}</button><button class="zm" title="Smaller">A−</button><button class="zp" title="Bigger">A+</button><button class="sm" title="Fold">${LU('chevron-down')}</button><button class="x" title="Close">${LU('x')}</button></span></div><div class="pb2"></div><b class="rz" title="Drag to make the tool bigger or smaller">${LU('move-diagonal-2')}</b>`;
     if (toolCtx) { p.dataset.tool = toolCtx.k; p._tool = toolCtx; }
     document.body.appendChild(p);
     const body = p.querySelector('.pb2');
@@ -1291,7 +1295,7 @@
   window.addEventListener('resize', fitHtmlPages);
   window.addEventListener('beforeprint', () => document.querySelectorAll('.hframe').forEach(f => f.style.transform = 'none'));
   window.addEventListener('afterprint', fitHtmlPages);
-  if (L.sheet && /\.html?$/i.test(L.sheet)) { loadSheet(); const a = $('pdfLink'); a.removeAttribute('download'); a.target = '_blank'; a.title = 'Open the student sheet in a new tab (print it from there)'; a.querySelector('button').textContent = '↗ Open the sheet'; }
+  if (L.sheet && /\.html?$/i.test(L.sheet)) { loadSheet(); const a = $('pdfLink'); a.removeAttribute('download'); a.target = '_blank'; a.title = 'Open the student sheet in a new tab (print it from there)'; a.querySelector('button').innerHTML = LUW('external-link', 'Open the sheet'); }
   function setMode(m) {
     if (m === 'pdf') m = 'sheet';          // the PDF is part of the Sheet view now
     closePop(true); mode = m; document.body.classList.toggle('sheetmode', m === 'sheet');
@@ -1487,7 +1491,7 @@
     const h = document.createElement('b'); h.textContent = (m.name || cfg.k) + ': coming soon'; p.appendChild(h);
     const t = document.createElement('p'); t.textContent = m.why || 'This tool is planned and not built yet.'; p.appendChild(t);
     const fb = window.AwsajPlayer && window.AwsajPlayer.feedback;
-    if (fb) { const f = document.createElement('button'); f.type = 'button'; f.className = 'gbfb'; f.textContent = '💬 We need this tool (feedback)';
+    if (fb) { const f = document.createElement('button'); f.type = 'button'; f.className = 'gbfb'; f.innerHTML = LUW('message-square', 'We need this tool (feedback)');
       f.onclick = () => fb({ type: 'tool', planned: true, tool: { k: cfg.k, cfg: Object.assign({}, cfg), q: currentProblem() }, title: (m.name || cfg.k) + ' (planned, not built yet)' }); p.appendChild(f); }
     const x = document.createElement('button'); x.type = 'button'; x.className = 'gbx'; x.textContent = 'Close'; x.onclick = () => p.remove(); p.appendChild(x);
     el.appendChild(p);
@@ -1561,7 +1565,7 @@
   function renderGuide() {
     if (!$('guide').classList.contains('open')) return;
     const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';
-    const btn = `<button id="gWhole" class="gw">${guideWhole ? '◀ Back to this slide' : '📖 Whole guide'}</button>`;
+    const btn = `<button id="gWhole" class="gw">${guideWhole ? LUW('chevron-left', 'Back to this slide') : LUW('book-open', 'Whole guide')}</button>`;
     let html = '';
     if (guideWhole) {
       $('guideTitle').textContent = 'Guide D · whole lesson';
@@ -1744,7 +1748,7 @@
   // the small 💬 ✕ chip on a piece: feedback on its tool, or take the whole set off the slide
   function pieceChip(pc) {
     const c = document.createElement('span'); c.className = 'pcchip';
-    c.innerHTML = '<button type="button" class="pcfb" title="Feedback on this tool">💬</button><button type="button" class="pcx" title="Take this tool off the slide">✕</button>';
+    c.innerHTML = `<button type="button" class="pcfb" title="Feedback on this tool">${LU('message-square')}</button><button type="button" class="pcx" title="Take this tool off the slide">${LU('x')}</button>`;
     ['pointerdown', 'pointerup', 'dblclick'].forEach(t => c.addEventListener(t, e => e.stopPropagation()));
     c.querySelector('.pcfb').onclick = e => { e.stopPropagation(); const t = pieceTool(pc); openFb({ type: 'tool', tool: t, title: toolName(t.k) }); };
     c.querySelector('.pcx').onclick = e => { e.stopPropagation();
@@ -1842,7 +1846,7 @@
   // 💬 on each problem's heading in the guide (slides: "This problem", or each problem's own card; sheet: "This problem: ...")
   function fbMark(host, getP, label) {
     if (!host || host.querySelector(':scope > .gqfb')) return;
-    const b = document.createElement('button'); b.type = 'button'; b.className = 'gqfb'; b.textContent = '💬';
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'gqfb'; b.innerHTML = LU('message-square'); b.setAttribute('aria-label', 'Feedback');
     b.title = 'Feedback on ' + (label || 'this problem');
     b.onclick = e => { e.stopPropagation(); const P = getP(); openFb(P ? { type: 'problem', problem: P } : { type: 'slide' }); };
     host.appendChild(b);
@@ -1863,7 +1867,7 @@
       const pg = sheetPages[m.p], id = m.p + '|' + m.q; if (!pg || !pg.el || seen.has(id)) return; seen.add(id);
       const was = [...pg.el.querySelectorAll('.sqfb')].find(x => x.dataset.id === id);
       if (was) { was.style.top = (m.b * 100) + '%'; was.style.left = (m.r * 100) + '%'; return; }   // follow the re-measured cell (remapHtmlPage)
-      const b = document.createElement('button'); b.type = 'button'; b.className = 'sqfb'; b.dataset.id = id; b.dataset.q = m.q; b.textContent = '💬';
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'sqfb'; b.dataset.id = id; b.dataset.q = m.q; b.innerHTML = LU('message-square'); b.setAttribute('aria-label', 'Feedback');
       b.title = 'Feedback on ' + probOf(m.q).label;
       b.style.top = (m.b * 100) + '%'; b.style.left = (m.r * 100) + '%';   // inside the cell's bottom-right corner (css)
       ['pointerdown', 'pointerup'].forEach(t => b.addEventListener(t, e => e.stopPropagation()));
@@ -1873,7 +1877,7 @@
   }
   // while a magic pen (🪄 colour, ✨ answer) is on: a 💬 for it, above the toolbar
   const mgFb = document.createElement('button'); mgFb.type = 'button'; mgFb.id = 'mgFb'; mgFb.hidden = true;
-  mgFb.textContent = '💬 Magic pen'; mgFb.title = 'Feedback on the magic pen';
+  mgFb.innerHTML = LUW('message-square', 'Magic pen'); mgFb.title = 'Feedback on the magic pen';
   ['pointerdown', 'pointerup'].forEach(t => mgFb.addEventListener(t, e => e.stopPropagation()));
   mgFb.onclick = e => { e.stopPropagation(); const t = openTool(); openFb(t && /^magic-/.test(t.tool.k) ? { type: 'tool', tool: t.tool, title: t.title } : {}); };
   $('bar').appendChild(mgFb);                // in the toolbar (fixed above it), so the magic pens leave it alone
