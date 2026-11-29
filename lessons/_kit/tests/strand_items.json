@@ -7434,7 +7434,7 @@
    "lesson_visual": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern, I Do 3; defs/g5_powers_of_10_with_exponents.py, pv_shift(\"52\", -3, op=\"÷ 10³\", show=False): a place value chart, the number in the top row, arrows moving every digit to the right, the answer row empty",
    "changed_in_rework": "Prompt tweak: written with an exponent (÷ 10²) as the lesson does; picture is the lesson's pv_shift chart",
    "render": {
-    "svg": "pv_shift('36.5', -2, op='÷ 10²', show=False)",
+    "svg": "pv_shift('36.5', -2, op='÷ 10²', show=False, model=True)",
     "work": "frame(B(A))"
    },
    "gform": {
@@ -7561,7 +7561,7 @@
    "lesson_visual": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern, I Do 3; defs/g5_powers_of_10_with_exponents.py, pv_shift(\"52\", -3, op=\"÷ 10³\", show=False): a place value chart, the number in the top row, arrows moving every digit to the right, the answer row empty",
    "changed_in_rework": "Prompt tweak: written with an exponent (÷ 10²) as the lesson does; picture is the lesson's pv_shift chart",
    "render": {
-    "svg": "pv_shift('82.4', -2, op='÷ 10²', show=False)",
+    "svg": "pv_shift('82.4', -2, op='÷ 10²', show=False, model=True)",
     "work": "frame(B(A))"
    },
    "gform": {

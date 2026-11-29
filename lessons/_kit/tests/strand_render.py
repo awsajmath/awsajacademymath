@@ -186,10 +186,10 @@ RENDER = {
     'FDPG4B3': dict(svg="pvrows(['0.73', '0.7'], zeros={1: ['h']}, cols=('O', 't', 'h'))"),
     'FDPG5A1': dict(svg="fbars([R(8, 6, fill=C1, lab=(6, 8)), R(4, 3, fill=C2, lab=('?', '?'))], unit=300, h=44, fs=30)", work="big(frac('6', '8'), ' = ', frac(B('3'), B('4')))"),
     'FDPG5A2': dict(svg="mults(3, 5, ring=15)", work="big(frac('1', '3'), ' + ', frac('1', '5'), ' = ', frac(B('8'), B('15')))"),
-    'FDPG5A3': dict(svg="pv_shift('36.5', -2, op='÷ 10²', show=False)", work="frame(B(A))"),
+    'FDPG5A3': dict(svg="pv_shift('36.5', -2, op='÷ 10²', show=False, model=True)", work="frame(B(A))"),
     'FDPG5B1': dict(svg="fbars([R(6, 4, fill=C1, lab=(4, 6)), R(3, 2, fill=C2, lab=('?', '?'))], unit=300, h=44, fs=30)", work="big(frac('4', '6'), ' = ', frac(B('2'), B('3')))"),
     'FDPG5B2': dict(svg="mults(3, 4, ring=12)", work="big(frac('2', '3'), ' + ', frac('1', '4'), ' = ', frac(B('11'), B('12')))"),
-    'FDPG5B3': dict(svg="pv_shift('82.4', -2, op='÷ 10²', show=False)", work="frame(B(A))"),
+    'FDPG5B3': dict(svg="pv_shift('82.4', -2, op='÷ 10²', show=False, model=True)", work="frame(B(A))"),
     # ------------------------------------------------------------ Measurement
     'MEAPKA1': dict(svg="lettered(one('ball', 60), one('ball', 140), gap=60)", pre="from tests.strand_pics import lettered, letters_left"),
     'MEAPKA2': dict(svg="_w(bal('strawberry', 'melon', heavy='right', s=100))"),
