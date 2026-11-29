@@ -109,7 +109,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 20,
+    "warn": 22,
     "findings": [
      {
       "level": "WARN",
@@ -151,13 +151,19 @@
       "level": "WARN",
       "where": "G5.MD.2 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Area_of_a_triangle_counting_squares as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Area_of_a_triangle_counting_squares as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.2 Standard pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Volume_counting_cubes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.2 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Volume_of_a_cuboid as the lesson has it"
      },
      {
       "level": "WARN",
@@ -211,13 +217,19 @@
       "level": "WARN",
       "where": "G5.MD.2 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Area_of_a_triangle_counting_squares as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Area_of_a_triangle_counting_squares as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.2 Standard post 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Volume_counting_cubes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.2 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Volume_of_a_cuboid as the lesson has it"
      },
      {
       "level": "WARN",
@@ -248,16 +260,22 @@
         "5.MD.A.1"
        ],
        "prompt": "Convert feet to inches.",
+       "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "24",
-       "answer_full": "24",
        "accept": [
         "24"
        ],
+       "paper_answer": "24",
+       "answer_full": "24",
        "points": 1,
+       "help": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -267,8 +285,7 @@
         "helper": "conv_table"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-standard-pre-2",
@@ -276,33 +293,37 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Find the area. Each square is 1 cm².",
-       "kind": "measure",
+       "prompt": "A rectangle is 5 cm by 2 cm. Find its area.",
+       "form_prompt": "A rectangle is 5 cm by 2 cm. Find its area. ___ cm²",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "30 cm²",
-       "answer_full": "30 cm²",
+       "answer": "10",
        "accept": [
-        "30 cm²",
-        "30"
+        "10"
        ],
+       "paper_answer": "10 cm²",
+       "answer_full": "10 cm²",
        "points": 1,
-       "read_aloud": "Say: \"Find the area. Each square is 1 cm².\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
-       "picture": true,
+       "help": "Say: \"A rectangle is 5 cm by 2 cm. Find its area.\" Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rectangle is 5 cm by 2 cm. Find its area.\" Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Shapes_same_area",
         "title": "Shapes - same area",
         "url": "/lessons/g5-shapes-same-area/",
         "week": "W21",
-        "problem": "You Do 1",
-        "helper": "RECT"
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "5",
-        "4": "6",
-        "12": "30"
-       },
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-2.png"
+        "3": "2",
+        "7": "5",
+        "21": "10"
+       }
       },
       {
        "id": "G5_MD_2-standard-pre-3",
@@ -312,17 +333,23 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area and the perimeter.",
+       "form_prompt": "Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Area: 28 square cm",
-       "answer_full": "Area: 28 square cm. Perimeter: 22 cm.",
+       "answer": "28; 22",
        "accept": [
-        "Area: 28 square cm",
-        "area: 28 square cm"
+        "28; 22",
+        "28, 22"
        ],
+       "paper_answer": "Area: 28 square cm",
+       "answer_full": "Area: 28 square cm. Perimeter: 22 cm.",
        "points": 1,
+       "help": "Say: \"Find the area and the perimeter.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area and the perimeter.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Area_and_perimeter",
         "title": "Area and perimeter",
@@ -332,8 +359,7 @@
         "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-3.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-standard-pre-4",
@@ -342,27 +368,33 @@
         "3.MD.C.6"
        ],
        "prompt": "Count the squares. Find the area.",
+       "form_prompt": "Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 full and 6 half squares",
-       "answer_full": "6 full and 6 half squares. 9 square cm.",
+       "answer": "6; 4; 8",
        "accept": [
-        "6 full and 6 half squares"
+        "6; 4; 8",
+        "6, 4, 8"
        ],
+       "paper_answer": "6 full and 4 half squares",
+       "answer_full": "6 full and 4 half squares. 8 square cm.",
        "points": 1,
+       "help": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Area_of_a_triangle_counting_squares",
         "title": "Area of a triangle (counting squares)",
         "url": "/lessons/g5-area-of-a-triangle-counting-squares/",
         "week": "W22",
-        "problem": "Exit ticket 2",
+        "problem": "Exit ticket 1",
         "helper": "G"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-standard-pre-5",
@@ -372,17 +404,22 @@
         "5.MD.C.4"
        ],
        "prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume.",
-       "kind": "measure",
+       "form_prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "7 cm³",
-       "answer_full": "7 cm³",
+       "answer": "7",
        "accept": [
-        "7 cm³",
         "7"
        ],
+       "paper_answer": "7 cm³",
+       "answer_full": "7 cm³",
        "points": 1,
+       "help": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -392,8 +429,7 @@
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-5.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-standard-pre-6",
@@ -403,32 +439,33 @@
         "5.MD.C.5.A"
        ],
        "prompt": "Find the volume.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 × 5 × 8 = 240 cm³",
-       "answer_full": "6 × 5 × 8 = 240 cm³",
+       "answer": "3; 2; 5; 30",
        "accept": [
-        "6 × 5 × 8 = 240 cm³"
+        "3; 2; 5; 30",
+        "3, 2, 5, 30"
        ],
+       "paper_answer": "3 × 2 × 5 = 30 cm³",
+       "answer_full": "3 × 2 × 5 = 30 cm³",
        "points": 1,
+       "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
         "week": "W23",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "box"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "5",
-        "5": "6",
-        "6": "8",
-        "120": "240"
-       },
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-6.png"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-standard-pre-7",
@@ -438,17 +475,23 @@
         "5.MD.C.5.C"
        ],
        "prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "A: 3 × 2 × 4 = 24 cm³",
-       "answer_full": "A: 3 × 2 × 4 = 24 cm³ · B: 2 × 2 × 2 = 8 cm³ · Total: 32 cm³",
        "accept": [
         "A: 3 × 2 × 4 = 24 cm³",
         "a: 3 × 2 × 4 = 24 cm³"
        ],
+       "paper_answer": "A: 3 × 2 × 4 = 24 cm³",
+       "answer_full": "A: 3 × 2 × 4 = 24 cm³ · B: 2 × 2 × 2 = 8 cm³ · Total: 32 cm³",
        "points": 1,
+       "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -458,8 +501,7 @@
         "helper": "with_col"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-7.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-standard-pre-8",
@@ -468,16 +510,22 @@
         "5.MD.B.2"
        ],
        "prompt": "Count the bead strings that are ¾ inch long.",
-       "kind": "text",
+       "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3 strings",
-       "answer_full": "3 strings",
+       "answer": "3",
        "accept": [
-        "3 strings"
+        "3"
        ],
+       "paper_answer": "3 strings",
+       "answer_full": "3 strings",
        "points": 1,
+       "help": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
@@ -487,8 +535,7 @@
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-pre-8.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -506,16 +553,22 @@
         "5.MD.A.1"
        ],
        "prompt": "Convert yards to feet.",
+       "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "9",
-       "answer_full": "9",
        "accept": [
         "9"
        ],
+       "paper_answer": "9",
+       "answer_full": "9",
        "points": 1,
+       "help": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -525,8 +578,7 @@
         "helper": "conv_table"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-standard-post-2",
@@ -534,33 +586,37 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Find the area. Each square is 1 cm².",
-       "kind": "measure",
+       "prompt": "A rectangle is 8 cm by 5 cm. Find its area.",
+       "form_prompt": "A rectangle is 8 cm by 5 cm. Find its area. ___ cm²",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "20 cm²",
-       "answer_full": "20 cm²",
+       "answer": "40",
        "accept": [
-        "20 cm²",
-        "20"
+        "40"
        ],
+       "paper_answer": "40 cm²",
+       "answer_full": "40 cm²",
        "points": 1,
-       "read_aloud": "Say: \"Find the area. Each square is 1 cm².\" Point to the picture. Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
-       "picture": true,
+       "help": "Say: \"A rectangle is 8 cm by 5 cm. Find its area.\" Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rectangle is 8 cm by 5 cm. Find its area.\" Read the answer line: \"blank cm²\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Shapes_same_area",
         "title": "Shapes - same area",
         "url": "/lessons/g5-shapes-same-area/",
         "week": "W21",
-        "problem": "You Do 1",
-        "helper": "RECT"
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "4",
-        "4": "5",
-        "12": "20"
-       },
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-2.png"
+        "3": "5",
+        "7": "8",
+        "21": "40"
+       }
       },
       {
        "id": "G5_MD_2-standard-post-3",
@@ -570,17 +626,23 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area and the perimeter of the rectilinear shape.",
+       "form_prompt": "Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
-       "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
        "accept": [
         "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
         "area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm"
        ],
+       "paper_answer": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
+       "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
        "points": 1,
+       "help": "Say: \"Find the area and the perimeter of the rectilinear shape.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area and the perimeter of the rectilinear shape.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Area_and_perimeter",
         "title": "Area and perimeter",
@@ -590,8 +652,7 @@
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-3.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-standard-post-4",
@@ -600,27 +661,33 @@
         "3.MD.C.6"
        ],
        "prompt": "Count the squares. Find the area.",
+       "form_prompt": "Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2 full and 4 half squares",
-       "answer_full": "2 full and 4 half squares. 4 square cm.",
+       "answer": "6; 6; 9",
        "accept": [
-        "2 full and 4 half squares"
+        "6; 6; 9",
+        "6, 6, 9"
        ],
+       "paper_answer": "6 full and 6 half squares",
+       "answer_full": "6 full and 6 half squares. 9 square cm.",
        "points": 1,
+       "help": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Area_of_a_triangle_counting_squares",
         "title": "Area of a triangle (counting squares)",
         "url": "/lessons/g5-area-of-a-triangle-counting-squares/",
         "week": "W22",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 2",
         "helper": "G"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-standard-post-5",
@@ -630,17 +697,22 @@
         "5.MD.C.4"
        ],
        "prompt": "Each cube is 1 cm³. Find the volume.",
-       "kind": "measure",
+       "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8 cm³",
-       "answer_full": "8 cm³",
+       "answer": "8",
        "accept": [
-        "8 cm³",
         "8"
        ],
+       "paper_answer": "8 cm³",
+       "answer_full": "8 cm³",
        "points": 1,
+       "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -650,8 +722,7 @@
         "helper": "cuboid"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-5.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-standard-post-6",
@@ -661,32 +732,33 @@
         "5.MD.C.5.A"
        ],
        "prompt": "Find the volume.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 × 5 × 7 = 210 cm³",
-       "answer_full": "6 × 5 × 7 = 210 cm³",
+       "answer": "10; 4; 2; 80",
        "accept": [
-        "6 × 5 × 7 = 210 cm³"
+        "10; 4; 2; 80",
+        "10, 4, 2, 80"
        ],
+       "paper_answer": "10 × 4 × 2 = 80 cm³",
+       "answer_full": "10 × 4 × 2 = 80 cm³",
        "points": 1,
+       "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
         "week": "W23",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "box"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "5",
-        "5": "6",
-        "6": "7",
-        "120": "210"
-       },
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-6.png"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-standard-post-7",
@@ -696,17 +768,23 @@
         "5.MD.C.5.C"
        ],
        "prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "A: 5 × 3 × 2 = 30 cm³",
-       "answer_full": "A: 5 × 3 × 2 = 30 cm³ · B: 3 × 3 × 2 = 18 cm³ · Total: 48 cm³",
        "accept": [
         "A: 5 × 3 × 2 = 30 cm³",
         "a: 5 × 3 × 2 = 30 cm³"
        ],
+       "paper_answer": "A: 5 × 3 × 2 = 30 cm³",
+       "answer_full": "A: 5 × 3 × 2 = 30 cm³ · B: 3 × 3 × 2 = 18 cm³ · Total: 48 cm³",
        "points": 1,
+       "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-7.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -716,8 +794,7 @@
         "helper": "with_col"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-7.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-standard-post-8",
@@ -726,16 +803,22 @@
         "5.MD.B.2"
        ],
        "prompt": "Find the difference between the longest lace and the shortest lace.",
+       "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½ feet",
-       "answer_full": "1¾ − ¼ = 1½ feet",
+       "answer": "1¾ − ¼ = 1½",
        "accept": [
-        "1¾ − ¼ = 1½ feet"
+        "1¾ − ¼ = 1½"
        ],
+       "paper_answer": "1¾ − ¼ = 1½ feet",
+       "answer_full": "1¾ − ¼ = 1½ feet",
        "points": 1,
+       "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-8.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
@@ -745,8 +828,7 @@
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-standard-post-8.png"
+       "numbers_changed": {}
       }
      ]
     }
@@ -828,7 +910,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 20,
     "findings": [
      {
       "level": "WARN",
@@ -864,13 +946,19 @@
       "level": "WARN",
       "where": "G5.MD.2 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Area_of_a_triangle_counting_squares as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Area_of_a_triangle_counting_squares as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.2 Priority pre 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Volume_counting_cubes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.2 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Volume_of_a_cuboid as the lesson has it"
      },
      {
       "level": "WARN",
@@ -918,13 +1006,19 @@
       "level": "WARN",
       "where": "G5.MD.2 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Area_of_a_triangle_counting_squares as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Area_of_a_triangle_counting_squares as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.2 Priority post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Volume_counting_cubes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.2 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Volume_of_a_cuboid as the lesson has it"
      },
      {
       "level": "WARN",
@@ -955,16 +1049,22 @@
         "5.MD.A.1"
        ],
        "prompt": "Convert feet to inches.",
+       "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "24",
-       "answer_full": "24",
        "accept": [
         "24"
        ],
+       "paper_answer": "24",
+       "answer_full": "24",
        "points": 1,
+       "help": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -974,8 +1074,7 @@
         "helper": "conv_table"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-priority-pre-2",
@@ -985,17 +1084,23 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area and the perimeter.",
+       "form_prompt": "Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Area: 28 square cm",
-       "answer_full": "Area: 28 square cm. Perimeter: 22 cm.",
+       "answer": "28; 22",
        "accept": [
-        "Area: 28 square cm",
-        "area: 28 square cm"
+        "28; 22",
+        "28, 22"
        ],
+       "paper_answer": "Area: 28 square cm",
+       "answer_full": "Area: 28 square cm. Perimeter: 22 cm.",
        "points": 1,
+       "help": "Say: \"Find the area and the perimeter.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area and the perimeter.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Area_and_perimeter",
         "title": "Area and perimeter",
@@ -1005,8 +1110,7 @@
         "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-priority-pre-3",
@@ -1015,27 +1119,33 @@
         "3.MD.C.6"
        ],
        "prompt": "Count the squares. Find the area.",
+       "form_prompt": "Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 full and 6 half squares",
-       "answer_full": "6 full and 6 half squares. 9 square cm.",
+       "answer": "6; 4; 8",
        "accept": [
-        "6 full and 6 half squares"
+        "6; 4; 8",
+        "6, 4, 8"
        ],
+       "paper_answer": "6 full and 4 half squares",
+       "answer_full": "6 full and 4 half squares. 8 square cm.",
        "points": 1,
+       "help": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Area_of_a_triangle_counting_squares",
         "title": "Area of a triangle (counting squares)",
         "url": "/lessons/g5-area-of-a-triangle-counting-squares/",
         "week": "W22",
-        "problem": "Exit ticket 2",
+        "problem": "Exit ticket 1",
         "helper": "G"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-3.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-priority-pre-4",
@@ -1045,17 +1155,22 @@
         "5.MD.C.4"
        ],
        "prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume.",
-       "kind": "measure",
+       "form_prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "7 cm³",
-       "answer_full": "7 cm³",
+       "answer": "7",
        "accept": [
-        "7 cm³",
         "7"
        ],
+       "paper_answer": "7 cm³",
+       "answer_full": "7 cm³",
        "points": 1,
+       "help": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -1065,8 +1180,7 @@
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-priority-pre-5",
@@ -1076,32 +1190,33 @@
         "5.MD.C.5.A"
        ],
        "prompt": "Find the volume.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 × 5 × 8 = 240 cm³",
-       "answer_full": "6 × 5 × 8 = 240 cm³",
+       "answer": "3; 2; 5; 30",
        "accept": [
-        "6 × 5 × 8 = 240 cm³"
+        "3; 2; 5; 30",
+        "3, 2, 5, 30"
        ],
+       "paper_answer": "3 × 2 × 5 = 30 cm³",
+       "answer_full": "3 × 2 × 5 = 30 cm³",
        "points": 1,
+       "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
         "week": "W25",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "box"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "5",
-        "5": "6",
-        "6": "8",
-        "120": "240"
-       },
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-5.png"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-priority-pre-6",
@@ -1111,17 +1226,23 @@
         "5.MD.C.5.C"
        ],
        "prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "A: 3 × 2 × 4 = 24 cm³",
-       "answer_full": "A: 3 × 2 × 4 = 24 cm³ · B: 2 × 2 × 2 = 8 cm³ · Total: 32 cm³",
        "accept": [
         "A: 3 × 2 × 4 = 24 cm³",
         "a: 3 × 2 × 4 = 24 cm³"
        ],
+       "paper_answer": "A: 3 × 2 × 4 = 24 cm³",
+       "answer_full": "A: 3 × 2 × 4 = 24 cm³ · B: 2 × 2 × 2 = 8 cm³ · Total: 32 cm³",
        "points": 1,
+       "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -1131,8 +1252,7 @@
         "helper": "with_col"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-6.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-priority-pre-7",
@@ -1141,16 +1261,22 @@
         "5.MD.B.2"
        ],
        "prompt": "Count the bead strings that are ¾ inch long.",
-       "kind": "text",
+       "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3 strings",
-       "answer_full": "3 strings",
+       "answer": "3",
        "accept": [
-        "3 strings"
+        "3"
        ],
+       "paper_answer": "3 strings",
+       "answer_full": "3 strings",
        "points": 1,
+       "help": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
@@ -1160,8 +1286,7 @@
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-pre-7.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -1179,16 +1304,22 @@
         "5.MD.A.1"
        ],
        "prompt": "Convert yards to feet.",
+       "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "9",
-       "answer_full": "9",
        "accept": [
         "9"
        ],
+       "paper_answer": "9",
+       "answer_full": "9",
        "points": 1,
+       "help": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -1198,8 +1329,7 @@
         "helper": "conv_table"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-priority-post-2",
@@ -1209,17 +1339,23 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area and the perimeter of the rectilinear shape.",
+       "form_prompt": "Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
-       "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
        "accept": [
         "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
         "area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm"
        ],
+       "paper_answer": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
+       "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
        "points": 1,
+       "help": "Say: \"Find the area and the perimeter of the rectilinear shape.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area and the perimeter of the rectilinear shape.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Area_and_perimeter",
         "title": "Area and perimeter",
@@ -1229,8 +1365,7 @@
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-priority-post-3",
@@ -1239,27 +1374,33 @@
         "3.MD.C.6"
        ],
        "prompt": "Count the squares. Find the area.",
+       "form_prompt": "Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2 full and 4 half squares",
-       "answer_full": "2 full and 4 half squares. 4 square cm.",
+       "answer": "6; 6; 9",
        "accept": [
-        "2 full and 4 half squares"
+        "6; 6; 9",
+        "6, 6, 9"
        ],
+       "paper_answer": "6 full and 6 half squares",
+       "answer_full": "6 full and 6 half squares. 9 square cm.",
        "points": 1,
+       "help": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the squares. Find the area.\" Point to the picture. Read the answer line: \"blank full squares blank half squares Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Area_of_a_triangle_counting_squares",
         "title": "Area of a triangle (counting squares)",
         "url": "/lessons/g5-area-of-a-triangle-counting-squares/",
         "week": "W22",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 2",
         "helper": "G"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-3.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-priority-post-4",
@@ -1269,17 +1410,22 @@
         "5.MD.C.4"
        ],
        "prompt": "Each cube is 1 cm³. Find the volume.",
-       "kind": "measure",
+       "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8 cm³",
-       "answer_full": "8 cm³",
+       "answer": "8",
        "accept": [
-        "8 cm³",
         "8"
        ],
+       "paper_answer": "8 cm³",
+       "answer_full": "8 cm³",
        "points": 1,
+       "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -1289,8 +1435,7 @@
         "helper": "cuboid"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-priority-post-5",
@@ -1300,32 +1445,33 @@
         "5.MD.C.5.A"
        ],
        "prompt": "Find the volume.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 × 5 × 7 = 210 cm³",
-       "answer_full": "6 × 5 × 7 = 210 cm³",
+       "answer": "10; 4; 2; 80",
        "accept": [
-        "6 × 5 × 7 = 210 cm³"
+        "10; 4; 2; 80",
+        "10, 4, 2, 80"
        ],
+       "paper_answer": "10 × 4 × 2 = 80 cm³",
+       "answer_full": "10 × 4 × 2 = 80 cm³",
        "points": 1,
+       "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
         "week": "W25",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "box"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "5",
-        "5": "6",
-        "6": "7",
-        "120": "210"
-       },
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-5.png"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-priority-post-6",
@@ -1335,17 +1481,23 @@
         "5.MD.C.5.C"
        ],
        "prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "A: 5 × 3 × 2 = 30 cm³",
-       "answer_full": "A: 5 × 3 × 2 = 30 cm³ · B: 3 × 3 × 2 = 18 cm³ · Total: 48 cm³",
        "accept": [
         "A: 5 × 3 × 2 = 30 cm³",
         "a: 5 × 3 × 2 = 30 cm³"
        ],
+       "paper_answer": "A: 5 × 3 × 2 = 30 cm³",
+       "answer_full": "A: 5 × 3 × 2 = 30 cm³ · B: 3 × 3 × 2 = 18 cm³ · Total: 48 cm³",
        "points": 1,
+       "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -1355,8 +1507,7 @@
         "helper": "with_col"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-6.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-priority-post-7",
@@ -1365,16 +1516,22 @@
         "5.MD.B.2"
        ],
        "prompt": "Find the difference between the longest lace and the shortest lace.",
+       "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½ feet",
-       "answer_full": "1¾ − ¼ = 1½ feet",
+       "answer": "1¾ − ¼ = 1½",
        "accept": [
-        "1¾ − ¼ = 1½ feet"
+        "1¾ − ¼ = 1½"
        ],
+       "paper_answer": "1¾ − ¼ = 1½ feet",
+       "answer_full": "1¾ − ¼ = 1½ feet",
        "points": 1,
+       "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-7.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
@@ -1384,8 +1541,7 @@
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-priority-post-7.png"
+       "numbers_changed": {}
       }
      ]
     }
@@ -1458,7 +1614,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
@@ -1489,6 +1645,12 @@
       "where": "G5.MD.2 Essential pre 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Volume_counting_cubes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.2 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Volume_of_a_cuboid as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1534,6 +1696,12 @@
      },
      {
       "level": "WARN",
+      "where": "G5.MD.2 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Volume_of_a_cuboid as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.MD.2 Essential post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Volume_of_composite_solids as the lesson has it"
@@ -1561,16 +1729,22 @@
         "5.MD.A.1"
        ],
        "prompt": "Convert feet to inches.",
+       "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "24",
-       "answer_full": "24",
        "accept": [
         "24"
        ],
+       "paper_answer": "24",
+       "answer_full": "24",
        "points": 1,
+       "help": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert feet to inches.\" Point to the picture. Read the answer line: \"2 feet = blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -1580,8 +1754,7 @@
         "helper": "conv_table"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-essential-pre-2",
@@ -1591,17 +1764,23 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area and the perimeter.",
+       "form_prompt": "Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Area: 28 square cm",
-       "answer_full": "Area: 28 square cm. Perimeter: 22 cm.",
+       "answer": "28; 22",
        "accept": [
-        "Area: 28 square cm",
-        "area: 28 square cm"
+        "28; 22",
+        "28, 22"
        ],
+       "paper_answer": "Area: 28 square cm",
+       "answer_full": "Area: 28 square cm. Perimeter: 22 cm.",
        "points": 1,
+       "help": "Say: \"Find the area and the perimeter.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area and the perimeter.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Area_and_perimeter",
         "title": "Area and perimeter",
@@ -1611,8 +1790,7 @@
         "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-essential-pre-3",
@@ -1622,17 +1800,22 @@
         "5.MD.C.4"
        ],
        "prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume.",
-       "kind": "measure",
+       "form_prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "7 cm³",
-       "answer_full": "7 cm³",
+       "answer": "7",
        "accept": [
-        "7 cm³",
         "7"
        ],
+       "paper_answer": "7 cm³",
+       "answer_full": "7 cm³",
        "points": 1,
+       "help": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -1642,8 +1825,7 @@
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-3.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-essential-pre-4",
@@ -1653,32 +1835,33 @@
         "5.MD.C.5.A"
        ],
        "prompt": "Find the volume.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 × 5 × 8 = 240 cm³",
-       "answer_full": "6 × 5 × 8 = 240 cm³",
+       "answer": "3; 2; 5; 30",
        "accept": [
-        "6 × 5 × 8 = 240 cm³"
+        "3; 2; 5; 30",
+        "3, 2, 5, 30"
        ],
+       "paper_answer": "3 × 2 × 5 = 30 cm³",
+       "answer_full": "3 × 2 × 5 = 30 cm³",
        "points": 1,
+       "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
         "week": "W25",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "box"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "5",
-        "5": "6",
-        "6": "8",
-        "120": "240"
-       },
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-4.png"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-essential-pre-5",
@@ -1688,17 +1871,23 @@
         "5.MD.C.5.C"
        ],
        "prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "A: 3 × 2 × 4 = 24 cm³",
-       "answer_full": "A: 3 × 2 × 4 = 24 cm³ · B: 2 × 2 × 2 = 8 cm³ · Total: 32 cm³",
        "accept": [
         "A: 3 × 2 × 4 = 24 cm³",
         "a: 3 × 2 × 4 = 24 cm³"
        ],
+       "paper_answer": "A: 3 × 2 × 4 = 24 cm³",
+       "answer_full": "A: 3 × 2 × 4 = 24 cm³ · B: 2 × 2 × 2 = 8 cm³ · Total: 32 cm³",
        "points": 1,
+       "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -1708,8 +1897,7 @@
         "helper": "with_col"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-5.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-essential-pre-6",
@@ -1718,16 +1906,22 @@
         "5.MD.B.2"
        ],
        "prompt": "Count the bead strings that are ¾ inch long.",
-       "kind": "text",
+       "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3 strings",
-       "answer_full": "3 strings",
+       "answer": "3",
        "accept": [
-        "3 strings"
+        "3"
        ],
+       "paper_answer": "3 strings",
+       "answer_full": "3 strings",
        "points": 1,
+       "help": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture. Read the answer line: \"blank strings\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
@@ -1737,8 +1931,7 @@
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-pre-6.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -1756,16 +1949,22 @@
         "5.MD.A.1"
        ],
        "prompt": "Convert yards to feet.",
+       "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "9",
-       "answer_full": "9",
        "accept": [
         "9"
        ],
+       "paper_answer": "9",
+       "answer_full": "9",
        "points": 1,
+       "help": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Convert yards to feet.\" Point to the picture. Read the answer line: \"3 yards = blank feet\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
         "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -1775,8 +1974,7 @@
         "helper": "conv_table"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-1.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-essential-post-2",
@@ -1786,17 +1984,23 @@
         "4.MD.A.3"
        ],
        "prompt": "Find the area and the perimeter of the rectilinear shape.",
+       "form_prompt": "Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
-       "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
        "accept": [
         "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
         "area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm"
        ],
+       "paper_answer": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm",
+       "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
        "points": 1,
+       "help": "Say: \"Find the area and the perimeter of the rectilinear shape.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the area and the perimeter of the rectilinear shape.\" Point to the picture. Read the answer line: \"Area = blank square cm Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Area_and_perimeter",
         "title": "Area and perimeter",
@@ -1806,8 +2010,7 @@
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-essential-post-3",
@@ -1817,17 +2020,22 @@
         "5.MD.C.4"
        ],
        "prompt": "Each cube is 1 cm³. Find the volume.",
-       "kind": "measure",
+       "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8 cm³",
-       "answer_full": "8 cm³",
+       "answer": "8",
        "accept": [
-        "8 cm³",
         "8"
        ],
+       "paper_answer": "8 cm³",
+       "answer_full": "8 cm³",
        "points": 1,
+       "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Volume_counting_cubes",
         "title": "Volume - counting cubes",
@@ -1837,8 +2045,7 @@
         "helper": "cuboid"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-3.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-essential-post-4",
@@ -1848,32 +2055,33 @@
         "5.MD.C.5.A"
        ],
        "prompt": "Find the volume.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 × 5 × 7 = 210 cm³",
-       "answer_full": "6 × 5 × 7 = 210 cm³",
+       "answer": "10; 4; 2; 80",
        "accept": [
-        "6 × 5 × 7 = 210 cm³"
+        "10; 4; 2; 80",
+        "10, 4, 2, 80"
        ],
+       "paper_answer": "10 × 4 × 2 = 80 cm³",
+       "answer_full": "10 × 4 × 2 = 80 cm³",
        "points": 1,
+       "help": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume.\" Point to the picture. Read the answer line: \"blank × blank × blank = blank cm³\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
         "title": "Volume of a cuboid",
         "url": "/lessons/g5-volume-of-a-cuboid/",
         "week": "W25",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "box"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "5",
-        "5": "6",
-        "6": "7",
-        "120": "210"
-       },
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-4.png"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-essential-post-5",
@@ -1883,17 +2091,23 @@
         "5.MD.C.5.C"
        ],
        "prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "A: 5 × 3 × 2 = 30 cm³",
-       "answer_full": "A: 5 × 3 × 2 = 30 cm³ · B: 3 × 3 × 2 = 18 cm³ · Total: 48 cm³",
        "accept": [
         "A: 5 × 3 × 2 = 30 cm³",
         "a: 5 × 3 × 2 = 30 cm³"
        ],
+       "paper_answer": "A: 5 × 3 × 2 = 30 cm³",
+       "answer_full": "A: 5 × 3 × 2 = 30 cm³ · B: 3 × 3 × 2 = 18 cm³ · Total: 48 cm³",
        "points": 1,
+       "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Volume_of_composite_solids",
         "title": "Volume of composite solids",
@@ -1903,8 +2117,7 @@
         "helper": "with_col"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-5.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_MD_2-essential-post-6",
@@ -1913,16 +2126,22 @@
         "5.MD.B.2"
        ],
        "prompt": "Find the difference between the longest lace and the shortest lace.",
+       "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1¾ − ¼ = 1½ feet",
-       "answer_full": "1¾ − ¼ = 1½ feet",
+       "answer": "1¾ − ¼ = 1½",
        "accept": [
-        "1¾ − ¼ = 1½ feet"
+        "1¾ − ¼ = 1½"
        ],
+       "paper_answer": "1¾ − ¼ = 1½ feet",
+       "answer_full": "1¾ − ¼ = 1½ feet",
        "points": 1,
+       "help": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture. Read the answer line: \"blank feet\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-6.png",
        "source_lesson": {
         "id": "G5_Fraction_line_plots",
         "title": "Fraction line plots",
@@ -1932,8 +2151,7 @@
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-area-perimeter-and-volume/img/G5_MD_2-essential-post-6.png"
+       "numbers_changed": {}
       }
      ]
     }

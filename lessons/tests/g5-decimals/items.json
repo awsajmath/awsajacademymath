@@ -65,7 +65,7 @@
      "codes": [
       "5.NBT.A.3.A"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G5_Round_decimals",
@@ -83,7 +83,7 @@
      "codes": [
       "5.NBT.B.7"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Multiply_by_10_100_and_1000",
@@ -185,7 +185,7 @@
       "level": "WARN",
       "where": "G5.NBT.3 Standard",
       "rule": "sampled",
-      "msg": "\"Add and subtract decimals\" (G5_Add_and_subtract_decimals, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Read and write decimals to thousandths in word form and expanded form\" (G5_Read_write_decimals_thousandths, W06) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -228,37 +228,36 @@
         "5.NBT.A.1",
         "5.NBT.A.3"
        ],
-       "prompt": "Circle all that have 4 hundredths.",
-       "kind": "text",
-       "choices": [
-        "a) 0.135",
-        "b) 0.04",
-        "c) 0.4",
-        "d) 0.703"
-       ],
-       "answer": "a) and b)",
-       "answer_full": "a) and b). 0.4 has 4 tenths. 0.703 has 4 thousandths.",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "a) and b)"
+        "1"
        ],
+       "paper_answer": "False",
+       "answer_full": "False (8 hundredths). True. True.",
        "points": 1,
-       "read_aloud": "Say: \"Circle all that have 4 hundredths.\" Read the choices: \"a) 0.135\", \"b) 0.04\", \"c) 0.4\", \"d) 0.703\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
         "week": "W05",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "0.03": "0.04",
-        "0.3": "0.4",
-        "3": "4"
-       },
-       "image": null
+        "0.07": "0.08",
+        "7": "8"
+       }
       },
       {
        "id": "G5_NBT_3-standard-pre-2",
@@ -268,16 +267,23 @@
         "5.NBT.A.3"
        ],
        "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. (a) ___ tens, (b) ___ ones, (c) ___ tenths, (d) ___ hundredths, (e) ___ thousandths The number is (f) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1, 4, 0, 6, 2",
-       "answer_full": "1, 4, 0, 6, 2. 14.062.",
+       "answer": "1; 4; 0; 6; 2; 14.062",
        "accept": [
-        "1, 4, 0, 6, 2"
+        "1; 4; 0; 6; 2; 14.062",
+        "1, 4, 0, 6, 2, 14.062"
        ],
+       "paper_answer": "1, 4, 0, 6, 2",
+       "answer_full": "1, 4, 0, 6, 2. 14.062.",
        "points": 1,
+       "help": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank tens, blank ones, blank tenths, blank hundredths, blank thousandths The number is blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank tens, blank ones, blank tenths, blank hundredths, blank thousandths The number is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -287,61 +293,31 @@
         "helper": "ch"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_3-standard-pre-3",
        "n": 3,
        "ccss": [
-        "5.NBT.A.3.A"
-       ],
-       "prompt": "Circle the word form of 0.8.",
-       "kind": "choice",
-       "choices": [
-        "8 tenths",
-        "8 hundredths"
-       ],
-       "answer": "8 tenths",
-       "answer_full": "8 tenths",
-       "accept": [
-        "8 tenths"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Circle the word form of 0.8.\" Point to the picture. Read the choices: \"8 tenths\", \"8 hundredths\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_Read_write_decimals_thousandths",
-        "title": "Read and write decimals to thousandths in word form and expanded form",
-        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
-        "week": "W06",
-        "problem": "You Do 1",
-        "helper": "pv"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.7": "0.8",
-        "7": "8"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-3.png"
-      },
-      {
-       "id": "G5_NBT_3-standard-pre-4",
-       "n": 4,
-       "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Round 6.3 to the nearest whole number.",
+       "prompt": "Round 2.3 to the nearest whole number.",
+       "form_prompt": "Round 2.3 to the nearest whole number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
-       "answer_full": "5",
+       "answer": "2",
        "accept": [
-        "5"
+        "2"
        ],
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "read_aloud": "Say: \"Round 6.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 2.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 2.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
@@ -352,10 +328,48 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3.3": "6.3",
-        "3": "5"
+        "3.3": "2.3",
+        "3": "2",
+        "4": "3"
+       }
+      },
+      {
+       "id": "G5_NBT_3-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Use the place value chart. 42.35 + 3.12 = ?",
+       "form_prompt": "Use the place value chart. 42.35 + 3.12 = ? 42.35 + 3.12 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45.47",
+       "accept": [
+        "45.47"
+       ],
+       "paper_answer": "45.47",
+       "answer_full": "45.47",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. 42.35 + 3.12 = ?\" Point to the picture. Read the answer line: \"42.35 + 3.12 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. 42.35 + 3.12 = ?\" Point to the picture. Read the answer line: \"42.35 + 3.12 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Add_and_subtract_decimals",
+        "title": "Add and subtract decimals",
+        "url": "/lessons/g5-add-and-subtract-decimals/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "pv_calc"
        },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-4.png"
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4.12": "3.12",
+        "12.35": "42.35",
+        "16.47": "45.47"
+       }
       },
       {
        "id": "G5_NBT_3-standard-pre-5",
@@ -364,16 +378,22 @@
         "5.NBT.A.2"
        ],
        "prompt": "Follow the arrows. 6.7 × 10 = ?",
+       "form_prompt": "Follow the arrows. 6.7 × 10 = ? 6.7 × 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "67",
-       "answer_full": "67",
        "accept": [
         "67"
        ],
+       "paper_answer": "67",
+       "answer_full": "67",
        "points": 1,
+       "help": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -386,8 +406,7 @@
        "numbers_changed": {
         "5.7": "6.7",
         "57": "67"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-5.png"
+       }
       },
       {
        "id": "G5_NBT_3-standard-pre-6",
@@ -396,17 +415,23 @@
         "5.NBT.A.2",
         "5.NBT.B.7"
        ],
-       "prompt": "Follow the arrows. 94 ÷ 10 = ?",
+       "prompt": "Follow the arrows. 54 ÷ 10 = ?",
+       "form_prompt": "Follow the arrows. 54 ÷ 10 = ? 54 ÷ 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "9.4",
-       "answer_full": "9.4",
+       "answer": "5.4",
        "accept": [
-        "9.4"
+        "5.4"
        ],
+       "paper_answer": "5.4",
+       "answer_full": "5.4",
        "points": 1,
-       "read_aloud": "Say: \"Follow the arrows. 94 ÷ 10 = ?\" Point to the picture. Read the answer line: \"94 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -417,10 +442,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "64": "94",
-        "6.4": "9.4"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-6.png"
+        "64": "54",
+        "6.4": "5.4"
+       }
       },
       {
        "id": "G5_NBT_3-standard-pre-7",
@@ -428,17 +452,23 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "Use the column method. Work out 5.3 × 2.",
+       "prompt": "Use the column method. Work out 5.3 × 5.",
+       "form_prompt": "Use the column method. Work out 5.3 × 5. 5.3 × 5 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "10.6",
-       "answer_full": "10.6",
+       "answer": "26.5",
        "accept": [
-        "10.6"
+        "26.5"
        ],
+       "paper_answer": "26.5",
+       "answer_full": "26.5",
        "points": 1,
-       "read_aloud": "Say: \"Use the column method. Work out 5.3 × 2.\" Point to the picture. Read the answer line: \"5.3 × 2 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the column method. Work out 5.3 × 5.\" Point to the picture. Read the answer line: \"5.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 5.3 × 5.\" Point to the picture. Read the answer line: \"5.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -449,11 +479,10 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2",
+        "4": "5",
         "4.3": "5.3",
-        "17.2": "10.6"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-7.png"
+        "17.2": "26.5"
+       }
       },
       {
        "id": "G5_NBT_3-standard-pre-8",
@@ -462,17 +491,22 @@
         "5.NBT.B.7"
        ],
        "prompt": "A cake has a mass of 0.5 kg. What is the mass of 5 cakes?",
-       "kind": "measure",
+       "form_prompt": "A cake has a mass of 0.5 kg. What is the mass of 5 cakes? 0.5 × 5 = ___ kg",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2.5 kg",
-       "answer_full": "2.5 kg",
+       "answer": "2.5",
        "accept": [
-        "2.5 kg",
         "2.5"
        ],
+       "paper_answer": "2.5 kg",
+       "answer_full": "2.5 kg",
        "points": 1,
+       "help": "Say: \"A cake has a mass of 0.5 kg. What is the mass of 5 cakes?\" Point to the picture. Read the answer line: \"0.5 × 5 = blank kg\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A cake has a mass of 0.5 kg. What is the mass of 5 cakes?\" Point to the picture. Read the answer line: \"0.5 × 5 = blank kg\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-8.png",
        "source_lesson": {
         "id": "G5_Multiply_and_divide_decimals_in_context",
         "title": "Multiply and divide decimals in context",
@@ -486,8 +520,7 @@
         "0.3": "0.5",
         "6": "5",
         "1.8": "2.5"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-pre-8.png"
+       }
       }
      ]
     },
@@ -495,7 +528,7 @@
      "name": "Post-test",
      "paper": "g5-decimals/standard-post.pdf",
      "key": "g5-decimals/standard-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -505,37 +538,36 @@
         "5.NBT.A.1",
         "5.NBT.A.3"
        ],
-       "prompt": "Circle all that have 2 hundredths.",
-       "kind": "text",
-       "choices": [
-        "a) 0.135",
-        "b) 0.02",
-        "c) 0.2",
-        "d) 0.703"
-       ],
-       "answer": "a) and b)",
-       "answer_full": "a) and b). 0.2 has 2 tenths. 0.703 has 2 thousandths.",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "a) and b)"
+        "1"
        ],
+       "paper_answer": "False",
+       "answer_full": "False (6 hundredths). True. True.",
        "points": 1,
-       "read_aloud": "Say: \"Circle all that have 2 hundredths.\" Read the choices: \"a) 0.135\", \"b) 0.02\", \"c) 0.2\", \"d) 0.703\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
         "week": "W05",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "0.03": "0.02",
-        "0.3": "0.2",
-        "3": "2"
-       },
-       "image": null
+        "0.07": "0.06",
+        "7": "6"
+       }
       },
       {
        "id": "G5_NBT_3-standard-post-2",
@@ -545,17 +577,23 @@
         "5.NBT.A.3"
        ],
        "prompt": "Write the value of the 3 in each number.",
+       "form_prompt": "Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "3; 0.3; 0.003",
-       "answer_full": "3; 0.3; 0.003",
        "accept": [
         "3; 0.3; 0.003",
         "3, 0.3, 0.003"
        ],
+       "paper_answer": "3; 0.3; 0.003",
+       "answer_full": "3; 0.3; 0.003",
        "points": 1,
+       "help": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -565,61 +603,31 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_3-standard-post-3",
        "n": 3,
        "ccss": [
-        "5.NBT.A.3.A"
-       ],
-       "prompt": "Circle the word form of 0.6.",
-       "kind": "choice",
-       "choices": [
-        "6 tenths",
-        "6 hundredths"
-       ],
-       "answer": "6 tenths",
-       "answer_full": "6 tenths",
-       "accept": [
-        "6 tenths"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Circle the word form of 0.6.\" Point to the picture. Read the choices: \"6 tenths\", \"6 hundredths\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_Read_write_decimals_thousandths",
-        "title": "Read and write decimals to thousandths in word form and expanded form",
-        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
-        "week": "W06",
-        "problem": "You Do 1",
-        "helper": "pv"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.7": "0.6",
-        "7": "6"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-3.png"
-      },
-      {
-       "id": "G5_NBT_3-standard-post-4",
-       "n": 4,
-       "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Round 2.3 to the nearest whole number.",
+       "prompt": "Round 5.3 to the nearest whole number.",
+       "form_prompt": "Round 5.3 to the nearest whole number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
-       "answer_full": "2",
+       "answer": "5",
        "accept": [
-        "2"
+        "5"
        ],
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "read_aloud": "Say: \"Round 2.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 5.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 5.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
@@ -630,10 +638,48 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3.3": "2.3",
-        "3": "2"
+        "3.3": "5.3",
+        "3": "5",
+        "4": "6"
+       }
+      },
+      {
+       "id": "G5_NBT_3-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Use the place value chart. 22.35 + 3.82 = ?",
+       "form_prompt": "Use the place value chart. 22.35 + 3.82 = ? 22.35 + 3.82 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "26.17",
+       "accept": [
+        "26.17"
+       ],
+       "paper_answer": "26.17",
+       "answer_full": "26.17",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. 22.35 + 3.82 = ?\" Point to the picture. Read the answer line: \"22.35 + 3.82 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. 22.35 + 3.82 = ?\" Point to the picture. Read the answer line: \"22.35 + 3.82 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-4.png",
+       "source_lesson": {
+        "id": "G5_Add_and_subtract_decimals",
+        "title": "Add and subtract decimals",
+        "url": "/lessons/g5-add-and-subtract-decimals/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "pv_calc"
        },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-4.png"
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4.12": "3.82",
+        "12.35": "22.35",
+        "16.47": "26.17"
+       }
       },
       {
        "id": "G5_NBT_3-standard-post-5",
@@ -642,16 +688,22 @@
         "5.NBT.A.2"
        ],
        "prompt": "Follow the arrows. 8.7 × 10 = ?",
+       "form_prompt": "Follow the arrows. 8.7 × 10 = ? 8.7 × 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "87",
-       "answer_full": "87",
        "accept": [
         "87"
        ],
+       "paper_answer": "87",
+       "answer_full": "87",
        "points": 1,
+       "help": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -664,8 +716,7 @@
        "numbers_changed": {
         "5.7": "8.7",
         "57": "87"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-5.png"
+       }
       },
       {
        "id": "G5_NBT_3-standard-post-6",
@@ -675,16 +726,22 @@
         "5.NBT.B.7"
        ],
        "prompt": "Follow the arrows. 74 ÷ 10 = ?",
+       "form_prompt": "Follow the arrows. 74 ÷ 10 = ? 74 ÷ 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "7.4",
-       "answer_full": "7.4",
        "accept": [
         "7.4"
        ],
+       "paper_answer": "7.4",
+       "answer_full": "7.4",
        "points": 1,
+       "help": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -697,8 +754,7 @@
        "numbers_changed": {
         "64": "74",
         "6.4": "7.4"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-6.png"
+       }
       },
       {
        "id": "G5_NBT_3-standard-post-7",
@@ -706,17 +762,23 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "Use the column method. Work out 6.3 × 5.",
+       "prompt": "Use the column method. Work out 6.3 × 6.",
+       "form_prompt": "Use the column method. Work out 6.3 × 6. 6.3 × 6 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "31.5",
-       "answer_full": "31.5",
+       "answer": "37.8",
        "accept": [
-        "31.5"
+        "37.8"
        ],
+       "paper_answer": "37.8",
+       "answer_full": "37.8",
        "points": 1,
-       "read_aloud": "Say: \"Use the column method. Work out 6.3 × 5.\" Point to the picture. Read the answer line: \"6.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the column method. Work out 6.3 × 6.\" Point to the picture. Read the answer line: \"6.3 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 6.3 × 6.\" Point to the picture. Read the answer line: \"6.3 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-7.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -727,11 +789,10 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "5",
+        "4": "6",
         "4.3": "6.3",
-        "17.2": "31.5"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-7.png"
+        "17.2": "37.8"
+       }
       },
       {
        "id": "G5_NBT_3-standard-post-8",
@@ -740,17 +801,22 @@
         "5.NBT.B.7"
        ],
        "prompt": "A cake has a mass of 0.2 kg. What is the mass of 7 cakes?",
-       "kind": "measure",
+       "form_prompt": "A cake has a mass of 0.2 kg. What is the mass of 7 cakes? 0.2 × 7 = ___ kg",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1.4 kg",
-       "answer_full": "1.4 kg",
+       "answer": "1.4",
        "accept": [
-        "1.4 kg",
         "1.4"
        ],
+       "paper_answer": "1.4 kg",
+       "answer_full": "1.4 kg",
        "points": 1,
+       "help": "Say: \"A cake has a mass of 0.2 kg. What is the mass of 7 cakes?\" Point to the picture. Read the answer line: \"0.2 × 7 = blank kg\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A cake has a mass of 0.2 kg. What is the mass of 7 cakes?\" Point to the picture. Read the answer line: \"0.2 × 7 = blank kg\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-8.png",
        "source_lesson": {
         "id": "G5_Multiply_and_divide_decimals_in_context",
         "title": "Multiply and divide decimals in context",
@@ -764,8 +830,7 @@
         "0.3": "0.2",
         "6": "7",
         "1.8": "1.4"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-standard-post-8.png"
+       }
       }
      ]
     }
@@ -812,7 +877,7 @@
      "codes": [
       "5.NBT.A.3.A"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G5_Round_decimals",
@@ -830,7 +895,7 @@
      "codes": [
       "5.NBT.B.7"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Multiply_by_10_100_and_1000",
@@ -932,7 +997,7 @@
       "level": "WARN",
       "where": "G5.NBT.3 Priority",
       "rule": "sampled",
-      "msg": "\"Add and subtract decimals\" (G5_Add_and_subtract_decimals, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Read and write decimals to thousandths in word form and expanded form\" (G5_Read_write_decimals_thousandths, W06) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -975,37 +1040,36 @@
         "5.NBT.A.1",
         "5.NBT.A.3"
        ],
-       "prompt": "Circle all that have 4 hundredths.",
-       "kind": "text",
-       "choices": [
-        "a) 0.135",
-        "b) 0.04",
-        "c) 0.4",
-        "d) 0.703"
-       ],
-       "answer": "a) and b)",
-       "answer_full": "a) and b). 0.4 has 4 tenths. 0.703 has 4 thousandths.",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "a) and b)"
+        "1"
        ],
+       "paper_answer": "False",
+       "answer_full": "False (8 hundredths). True. True.",
        "points": 1,
-       "read_aloud": "Say: \"Circle all that have 4 hundredths.\" Read the choices: \"a) 0.135\", \"b) 0.04\", \"c) 0.4\", \"d) 0.703\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
         "week": "W05",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "0.03": "0.04",
-        "0.3": "0.4",
-        "3": "4"
-       },
-       "image": null
+        "0.07": "0.08",
+        "7": "8"
+       }
       },
       {
        "id": "G5_NBT_3-priority-pre-2",
@@ -1015,16 +1079,23 @@
         "5.NBT.A.3"
        ],
        "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. (a) ___ tens, (b) ___ ones, (c) ___ tenths, (d) ___ hundredths, (e) ___ thousandths The number is (f) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1, 4, 0, 6, 2",
-       "answer_full": "1, 4, 0, 6, 2. 14.062.",
+       "answer": "1; 4; 0; 6; 2; 14.062",
        "accept": [
-        "1, 4, 0, 6, 2"
+        "1; 4; 0; 6; 2; 14.062",
+        "1, 4, 0, 6, 2, 14.062"
        ],
+       "paper_answer": "1, 4, 0, 6, 2",
+       "answer_full": "1, 4, 0, 6, 2. 14.062.",
        "points": 1,
+       "help": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank tens, blank ones, blank tenths, blank hundredths, blank thousandths The number is blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank tens, blank ones, blank tenths, blank hundredths, blank thousandths The number is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -1034,61 +1105,31 @@
         "helper": "ch"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_3-priority-pre-3",
        "n": 3,
        "ccss": [
-        "5.NBT.A.3.A"
-       ],
-       "prompt": "Circle the word form of 0.8.",
-       "kind": "choice",
-       "choices": [
-        "8 tenths",
-        "8 hundredths"
-       ],
-       "answer": "8 tenths",
-       "answer_full": "8 tenths",
-       "accept": [
-        "8 tenths"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Circle the word form of 0.8.\" Point to the picture. Read the choices: \"8 tenths\", \"8 hundredths\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_Read_write_decimals_thousandths",
-        "title": "Read and write decimals to thousandths in word form and expanded form",
-        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
-        "week": "W06",
-        "problem": "You Do 1",
-        "helper": "pv"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.7": "0.8",
-        "7": "8"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-3.png"
-      },
-      {
-       "id": "G5_NBT_3-priority-pre-4",
-       "n": 4,
-       "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Round 6.3 to the nearest whole number.",
+       "prompt": "Round 2.3 to the nearest whole number.",
+       "form_prompt": "Round 2.3 to the nearest whole number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
-       "answer_full": "5",
+       "answer": "2",
        "accept": [
-        "5"
+        "2"
        ],
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "read_aloud": "Say: \"Round 6.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 2.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 2.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
@@ -1099,10 +1140,48 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3.3": "6.3",
-        "3": "5"
+        "3.3": "2.3",
+        "3": "2",
+        "4": "3"
+       }
+      },
+      {
+       "id": "G5_NBT_3-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Use the place value chart. 42.35 + 3.12 = ?",
+       "form_prompt": "Use the place value chart. 42.35 + 3.12 = ? 42.35 + 3.12 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45.47",
+       "accept": [
+        "45.47"
+       ],
+       "paper_answer": "45.47",
+       "answer_full": "45.47",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. 42.35 + 3.12 = ?\" Point to the picture. Read the answer line: \"42.35 + 3.12 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. 42.35 + 3.12 = ?\" Point to the picture. Read the answer line: \"42.35 + 3.12 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Add_and_subtract_decimals",
+        "title": "Add and subtract decimals",
+        "url": "/lessons/g5-add-and-subtract-decimals/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "pv_calc"
        },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-4.png"
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4.12": "3.12",
+        "12.35": "42.35",
+        "16.47": "45.47"
+       }
       },
       {
        "id": "G5_NBT_3-priority-pre-5",
@@ -1111,16 +1190,22 @@
         "5.NBT.A.2"
        ],
        "prompt": "Follow the arrows. 6.7 × 10 = ?",
+       "form_prompt": "Follow the arrows. 6.7 × 10 = ? 6.7 × 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "67",
-       "answer_full": "67",
        "accept": [
         "67"
        ],
+       "paper_answer": "67",
+       "answer_full": "67",
        "points": 1,
+       "help": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1133,8 +1218,7 @@
        "numbers_changed": {
         "5.7": "6.7",
         "57": "67"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-5.png"
+       }
       },
       {
        "id": "G5_NBT_3-priority-pre-6",
@@ -1143,17 +1227,23 @@
         "5.NBT.A.2",
         "5.NBT.B.7"
        ],
-       "prompt": "Follow the arrows. 94 ÷ 10 = ?",
+       "prompt": "Follow the arrows. 54 ÷ 10 = ?",
+       "form_prompt": "Follow the arrows. 54 ÷ 10 = ? 54 ÷ 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "9.4",
-       "answer_full": "9.4",
+       "answer": "5.4",
        "accept": [
-        "9.4"
+        "5.4"
        ],
+       "paper_answer": "5.4",
+       "answer_full": "5.4",
        "points": 1,
-       "read_aloud": "Say: \"Follow the arrows. 94 ÷ 10 = ?\" Point to the picture. Read the answer line: \"94 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1164,10 +1254,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "64": "94",
-        "6.4": "9.4"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-6.png"
+        "64": "54",
+        "6.4": "5.4"
+       }
       },
       {
        "id": "G5_NBT_3-priority-pre-7",
@@ -1175,17 +1264,23 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "Use the column method. Work out 5.3 × 2.",
+       "prompt": "Use the column method. Work out 5.3 × 5.",
+       "form_prompt": "Use the column method. Work out 5.3 × 5. 5.3 × 5 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "10.6",
-       "answer_full": "10.6",
+       "answer": "26.5",
        "accept": [
-        "10.6"
+        "26.5"
        ],
+       "paper_answer": "26.5",
+       "answer_full": "26.5",
        "points": 1,
-       "read_aloud": "Say: \"Use the column method. Work out 5.3 × 2.\" Point to the picture. Read the answer line: \"5.3 × 2 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the column method. Work out 5.3 × 5.\" Point to the picture. Read the answer line: \"5.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 5.3 × 5.\" Point to the picture. Read the answer line: \"5.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-7.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -1196,11 +1291,10 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2",
+        "4": "5",
         "4.3": "5.3",
-        "17.2": "10.6"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-7.png"
+        "17.2": "26.5"
+       }
       },
       {
        "id": "G5_NBT_3-priority-pre-8",
@@ -1209,17 +1303,22 @@
         "5.NBT.B.7"
        ],
        "prompt": "A cake has a mass of 0.5 kg. What is the mass of 5 cakes?",
-       "kind": "measure",
+       "form_prompt": "A cake has a mass of 0.5 kg. What is the mass of 5 cakes? 0.5 × 5 = ___ kg",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2.5 kg",
-       "answer_full": "2.5 kg",
+       "answer": "2.5",
        "accept": [
-        "2.5 kg",
         "2.5"
        ],
+       "paper_answer": "2.5 kg",
+       "answer_full": "2.5 kg",
        "points": 1,
+       "help": "Say: \"A cake has a mass of 0.5 kg. What is the mass of 5 cakes?\" Point to the picture. Read the answer line: \"0.5 × 5 = blank kg\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A cake has a mass of 0.5 kg. What is the mass of 5 cakes?\" Point to the picture. Read the answer line: \"0.5 × 5 = blank kg\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-8.png",
        "source_lesson": {
         "id": "G5_Multiply_and_divide_decimals_in_context",
         "title": "Multiply and divide decimals in context",
@@ -1233,8 +1332,7 @@
         "0.3": "0.5",
         "6": "5",
         "1.8": "2.5"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-pre-8.png"
+       }
       }
      ]
     },
@@ -1242,7 +1340,7 @@
      "name": "Post-test",
      "paper": "g5-decimals/priority-post.pdf",
      "key": "g5-decimals/priority-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -1252,37 +1350,36 @@
         "5.NBT.A.1",
         "5.NBT.A.3"
        ],
-       "prompt": "Circle all that have 2 hundredths.",
-       "kind": "text",
-       "choices": [
-        "a) 0.135",
-        "b) 0.02",
-        "c) 0.2",
-        "d) 0.703"
-       ],
-       "answer": "a) and b)",
-       "answer_full": "a) and b). 0.2 has 2 tenths. 0.703 has 2 thousandths.",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "a) and b)"
+        "1"
        ],
+       "paper_answer": "False",
+       "answer_full": "False (6 hundredths). True. True.",
        "points": 1,
-       "read_aloud": "Say: \"Circle all that have 2 hundredths.\" Read the choices: \"a) 0.135\", \"b) 0.02\", \"c) 0.2\", \"d) 0.703\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
         "week": "W05",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "0.03": "0.02",
-        "0.3": "0.2",
-        "3": "2"
-       },
-       "image": null
+        "0.07": "0.06",
+        "7": "6"
+       }
       },
       {
        "id": "G5_NBT_3-priority-post-2",
@@ -1292,17 +1389,23 @@
         "5.NBT.A.3"
        ],
        "prompt": "Write the value of the 3 in each number.",
+       "form_prompt": "Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "3; 0.3; 0.003",
-       "answer_full": "3; 0.3; 0.003",
        "accept": [
         "3; 0.3; 0.003",
         "3, 0.3, 0.003"
        ],
+       "paper_answer": "3; 0.3; 0.003",
+       "answer_full": "3; 0.3; 0.003",
        "points": 1,
+       "help": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -1312,61 +1415,31 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_3-priority-post-3",
        "n": 3,
        "ccss": [
-        "5.NBT.A.3.A"
-       ],
-       "prompt": "Circle the word form of 0.6.",
-       "kind": "choice",
-       "choices": [
-        "6 tenths",
-        "6 hundredths"
-       ],
-       "answer": "6 tenths",
-       "answer_full": "6 tenths",
-       "accept": [
-        "6 tenths"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Circle the word form of 0.6.\" Point to the picture. Read the choices: \"6 tenths\", \"6 hundredths\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_Read_write_decimals_thousandths",
-        "title": "Read and write decimals to thousandths in word form and expanded form",
-        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
-        "week": "W06",
-        "problem": "You Do 1",
-        "helper": "pv"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.7": "0.6",
-        "7": "6"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-3.png"
-      },
-      {
-       "id": "G5_NBT_3-priority-post-4",
-       "n": 4,
-       "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Round 2.3 to the nearest whole number.",
+       "prompt": "Round 5.3 to the nearest whole number.",
+       "form_prompt": "Round 5.3 to the nearest whole number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
-       "answer_full": "2",
+       "answer": "5",
        "accept": [
-        "2"
+        "5"
        ],
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "read_aloud": "Say: \"Round 2.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 5.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 5.3 to the nearest whole number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Round_decimals",
         "title": "Round decimals",
@@ -1377,10 +1450,48 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3.3": "2.3",
-        "3": "2"
+        "3.3": "5.3",
+        "3": "5",
+        "4": "6"
+       }
+      },
+      {
+       "id": "G5_NBT_3-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Use the place value chart. 22.35 + 3.82 = ?",
+       "form_prompt": "Use the place value chart. 22.35 + 3.82 = ? 22.35 + 3.82 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "26.17",
+       "accept": [
+        "26.17"
+       ],
+       "paper_answer": "26.17",
+       "answer_full": "26.17",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. 22.35 + 3.82 = ?\" Point to the picture. Read the answer line: \"22.35 + 3.82 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. 22.35 + 3.82 = ?\" Point to the picture. Read the answer line: \"22.35 + 3.82 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-4.png",
+       "source_lesson": {
+        "id": "G5_Add_and_subtract_decimals",
+        "title": "Add and subtract decimals",
+        "url": "/lessons/g5-add-and-subtract-decimals/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "pv_calc"
        },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-4.png"
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4.12": "3.82",
+        "12.35": "22.35",
+        "16.47": "26.17"
+       }
       },
       {
        "id": "G5_NBT_3-priority-post-5",
@@ -1389,16 +1500,22 @@
         "5.NBT.A.2"
        ],
        "prompt": "Follow the arrows. 8.7 × 10 = ?",
+       "form_prompt": "Follow the arrows. 8.7 × 10 = ? 8.7 × 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "87",
-       "answer_full": "87",
        "accept": [
         "87"
        ],
+       "paper_answer": "87",
+       "answer_full": "87",
        "points": 1,
+       "help": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1411,8 +1528,7 @@
        "numbers_changed": {
         "5.7": "8.7",
         "57": "87"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-5.png"
+       }
       },
       {
        "id": "G5_NBT_3-priority-post-6",
@@ -1422,16 +1538,22 @@
         "5.NBT.B.7"
        ],
        "prompt": "Follow the arrows. 74 ÷ 10 = ?",
+       "form_prompt": "Follow the arrows. 74 ÷ 10 = ? 74 ÷ 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "7.4",
-       "answer_full": "7.4",
        "accept": [
         "7.4"
        ],
+       "paper_answer": "7.4",
+       "answer_full": "7.4",
        "points": 1,
+       "help": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1444,8 +1566,7 @@
        "numbers_changed": {
         "64": "74",
         "6.4": "7.4"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-6.png"
+       }
       },
       {
        "id": "G5_NBT_3-priority-post-7",
@@ -1453,17 +1574,23 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "Use the column method. Work out 6.3 × 5.",
+       "prompt": "Use the column method. Work out 6.3 × 6.",
+       "form_prompt": "Use the column method. Work out 6.3 × 6. 6.3 × 6 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "31.5",
-       "answer_full": "31.5",
+       "answer": "37.8",
        "accept": [
-        "31.5"
+        "37.8"
        ],
+       "paper_answer": "37.8",
+       "answer_full": "37.8",
        "points": 1,
-       "read_aloud": "Say: \"Use the column method. Work out 6.3 × 5.\" Point to the picture. Read the answer line: \"6.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the column method. Work out 6.3 × 6.\" Point to the picture. Read the answer line: \"6.3 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 6.3 × 6.\" Point to the picture. Read the answer line: \"6.3 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-7.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -1474,11 +1601,10 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "5",
+        "4": "6",
         "4.3": "6.3",
-        "17.2": "31.5"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-7.png"
+        "17.2": "37.8"
+       }
       },
       {
        "id": "G5_NBT_3-priority-post-8",
@@ -1487,17 +1613,22 @@
         "5.NBT.B.7"
        ],
        "prompt": "A cake has a mass of 0.2 kg. What is the mass of 7 cakes?",
-       "kind": "measure",
+       "form_prompt": "A cake has a mass of 0.2 kg. What is the mass of 7 cakes? 0.2 × 7 = ___ kg",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1.4 kg",
-       "answer_full": "1.4 kg",
+       "answer": "1.4",
        "accept": [
-        "1.4 kg",
         "1.4"
        ],
+       "paper_answer": "1.4 kg",
+       "answer_full": "1.4 kg",
        "points": 1,
+       "help": "Say: \"A cake has a mass of 0.2 kg. What is the mass of 7 cakes?\" Point to the picture. Read the answer line: \"0.2 × 7 = blank kg\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"A cake has a mass of 0.2 kg. What is the mass of 7 cakes?\" Point to the picture. Read the answer line: \"0.2 × 7 = blank kg\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-8.png",
        "source_lesson": {
         "id": "G5_Multiply_and_divide_decimals_in_context",
         "title": "Multiply and divide decimals in context",
@@ -1511,8 +1642,7 @@
         "0.3": "0.2",
         "6": "7",
         "1.8": "1.4"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-priority-post-8.png"
+       }
       }
      ]
     }
@@ -1550,7 +1680,7 @@
      "codes": [
       "5.NBT.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G5_Read_write_decimals_thousandths",
@@ -1568,7 +1698,7 @@
      "codes": [
       "5.NBT.B.7"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G5_Multiply_by_10_100_and_1000",
@@ -1655,7 +1785,7 @@
       "level": "WARN",
       "where": "G5.NBT.3 Essential",
       "rule": "sampled",
-      "msg": "\"Add and subtract decimals\" (G5_Add_and_subtract_decimals, W07) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left\" (G5_Compare_digit_values, W06) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1692,37 +1822,36 @@
         "5.NBT.A.1",
         "5.NBT.A.3"
        ],
-       "prompt": "Circle all that have 4 hundredths.",
-       "kind": "text",
-       "choices": [
-        "a) 0.135",
-        "b) 0.04",
-        "c) 0.4",
-        "d) 0.703"
-       ],
-       "answer": "a) and b)",
-       "answer_full": "a) and b). 0.4 has 4 tenths. 0.703 has 4 thousandths.",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "a) and b)"
+        "1"
        ],
+       "paper_answer": "False",
+       "answer_full": "False (8 hundredths). True. True.",
        "points": 1,
-       "read_aloud": "Say: \"Circle all that have 4 hundredths.\" Read the choices: \"a) 0.135\", \"b) 0.04\", \"c) 0.4\", \"d) 0.703\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
         "week": "W06",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "0.03": "0.04",
-        "0.3": "0.4",
-        "3": "4"
-       },
-       "image": null
+        "0.07": "0.08",
+        "7": "8"
+       }
       },
       {
        "id": "G5_NBT_3-essential-pre-2",
@@ -1732,16 +1861,23 @@
         "5.NBT.A.3"
        ],
        "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. (a) ___ tens, (b) ___ ones, (c) ___ tenths, (d) ___ hundredths, (e) ___ thousandths The number is (f) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1, 4, 0, 6, 2",
-       "answer_full": "1, 4, 0, 6, 2. 14.062.",
+       "answer": "1; 4; 0; 6; 2; 14.062",
        "accept": [
-        "1, 4, 0, 6, 2"
+        "1; 4; 0; 6; 2; 14.062",
+        "1, 4, 0, 6, 2, 14.062"
        ],
+       "paper_answer": "1, 4, 0, 6, 2",
+       "answer_full": "1, 4, 0, 6, 2. 14.062.",
        "points": 1,
+       "help": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank tens, blank ones, blank tenths, blank hundredths, blank thousandths The number is blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Read the answer line: \"blank tens, blank ones, blank tenths, blank hundredths, blank thousandths The number is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -1751,61 +1887,34 @@
         "helper": "ch"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_3-essential-pre-3",
        "n": 3,
        "ccss": [
-        "5.NBT.A.1"
-       ],
-       "prompt": "Compare the 3 in the ones place and the 3 in the tenths place.",
-       "kind": "number",
-       "choices": [],
-       "answer": "10",
-       "answer_full": "10 (3 is 10 times 0.3)",
-       "accept": [
-        "10"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Compare the 3 in the ones place and the 3 in the tenths place.\" Point to the picture. Read the answer line: \"3 = blank × 0.3\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_Compare_digit_values",
-        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
-        "week": "W06",
-        "problem": "Exit ticket 2",
-        "helper": "pv"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.4": "0.3",
-        "4": "3"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-3.png"
-      },
-      {
-       "id": "G5_NBT_3-essential-pre-4",
-       "n": 4,
-       "ccss": [
         "5.NBT.A.3.A"
        ],
        "prompt": "Circle the word form of 0.8.",
+       "form_prompt": "Circle the word form of 0.8.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
         "8 tenths",
         "8 hundredths"
        ],
        "answer": "8 tenths",
-       "answer_full": "8 tenths",
        "accept": [
         "8 tenths"
        ],
+       "paper_answer": "8 tenths",
+       "answer_full": "8 tenths",
        "points": 1,
+       "help": "Say: \"Circle the word form of 0.8.\" Point to the picture. Read the choices: \"8 tenths\", \"8 hundredths\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the word form of 0.8.\" Point to the picture. Read the choices: \"8 tenths\", \"8 hundredths\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Read_write_decimals_thousandths",
         "title": "Read and write decimals to thousandths in word form and expanded form",
@@ -1818,8 +1927,45 @@
        "numbers_changed": {
         "0.7": "0.8",
         "7": "8"
+       }
+      },
+      {
+       "id": "G5_NBT_3-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Use the place value chart. 42.35 + 3.12 = ?",
+       "form_prompt": "Use the place value chart. 42.35 + 3.12 = ? 42.35 + 3.12 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45.47",
+       "accept": [
+        "45.47"
+       ],
+       "paper_answer": "45.47",
+       "answer_full": "45.47",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. 42.35 + 3.12 = ?\" Point to the picture. Read the answer line: \"42.35 + 3.12 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. 42.35 + 3.12 = ?\" Point to the picture. Read the answer line: \"42.35 + 3.12 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Add_and_subtract_decimals",
+        "title": "Add and subtract decimals",
+        "url": "/lessons/g5-add-and-subtract-decimals/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "pv_calc"
        },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-4.png"
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4.12": "3.12",
+        "12.35": "42.35",
+        "16.47": "45.47"
+       }
       },
       {
        "id": "G5_NBT_3-essential-pre-5",
@@ -1828,16 +1974,22 @@
         "5.NBT.A.2"
        ],
        "prompt": "Follow the arrows. 6.7 × 10 = ?",
+       "form_prompt": "Follow the arrows. 6.7 × 10 = ? 6.7 × 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "67",
-       "answer_full": "67",
        "accept": [
         "67"
        ],
+       "paper_answer": "67",
+       "answer_full": "67",
        "points": 1,
+       "help": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1850,8 +2002,7 @@
        "numbers_changed": {
         "5.7": "6.7",
         "57": "67"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-5.png"
+       }
       },
       {
        "id": "G5_NBT_3-essential-pre-6",
@@ -1860,17 +2011,23 @@
         "5.NBT.A.2",
         "5.NBT.B.7"
        ],
-       "prompt": "Follow the arrows. 94 ÷ 10 = ?",
+       "prompt": "Follow the arrows. 54 ÷ 10 = ?",
+       "form_prompt": "Follow the arrows. 54 ÷ 10 = ? 54 ÷ 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "9.4",
-       "answer_full": "9.4",
+       "answer": "5.4",
        "accept": [
-        "9.4"
+        "5.4"
        ],
+       "paper_answer": "5.4",
+       "answer_full": "5.4",
        "points": 1,
-       "read_aloud": "Say: \"Follow the arrows. 94 ÷ 10 = ?\" Point to the picture. Read the answer line: \"94 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -1881,10 +2038,9 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "64": "94",
-        "6.4": "9.4"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-6.png"
+        "64": "54",
+        "6.4": "5.4"
+       }
       },
       {
        "id": "G5_NBT_3-essential-pre-7",
@@ -1892,17 +2048,23 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "Use the column method. Work out 5.3 × 2.",
+       "prompt": "Use the column method. Work out 5.3 × 5.",
+       "form_prompt": "Use the column method. Work out 5.3 × 5. 5.3 × 5 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "10.6",
-       "answer_full": "10.6",
+       "answer": "26.5",
        "accept": [
-        "10.6"
+        "26.5"
        ],
+       "paper_answer": "26.5",
+       "answer_full": "26.5",
        "points": 1,
-       "read_aloud": "Say: \"Use the column method. Work out 5.3 × 2.\" Point to the picture. Read the answer line: \"5.3 × 2 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the column method. Work out 5.3 × 5.\" Point to the picture. Read the answer line: \"5.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 5.3 × 5.\" Point to the picture. Read the answer line: \"5.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-7.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -1913,11 +2075,10 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2",
+        "4": "5",
         "4.3": "5.3",
-        "17.2": "10.6"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-7.png"
+        "17.2": "26.5"
+       }
       },
       {
        "id": "G5_NBT_3-essential-pre-8",
@@ -1925,32 +2086,37 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "Work out 6.32 ÷ 4 using short division.",
+       "prompt": "Use short division: 15.2 ÷ 4",
+       "form_prompt": "Use short division: 15.2 ÷ 4 15.2 ÷ 4 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1.58",
-       "answer_full": "1.58",
+       "answer": "3.8",
        "accept": [
-        "1.58"
+        "3.8"
        ],
+       "paper_answer": "3.8",
+       "answer_full": "3.8",
        "points": 1,
-       "read_aloud": "Say: \"Work out 6.32 ÷ 4 using short division.\" Point to the picture. Read the answer line: \"6.32 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use short division: 15.2 ÷ 4\" Point to the picture. Read the answer line: \"15.2 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use short division: 15.2 ÷ 4\" Point to the picture. Read the answer line: \"15.2 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-8.png",
        "source_lesson": {
         "id": "G5_Divide_decimals_by_integers",
         "title": "Divide decimals by integers",
         "url": "/lessons/g5-divide-decimals-by-integers/",
         "week": "W09",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": "bus"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "4",
-        "7.32": "6.32",
-        "2.44": "1.58"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-pre-8.png"
+        "6": "4",
+        "13.2": "15.2",
+        "2.2": "3.8"
+       }
       }
      ]
     },
@@ -1968,37 +2134,36 @@
         "5.NBT.A.1",
         "5.NBT.A.3"
        ],
-       "prompt": "Circle all that have 2 hundredths.",
-       "kind": "text",
-       "choices": [
-        "a) 0.135",
-        "b) 0.02",
-        "c) 0.2",
-        "d) 0.703"
-       ],
-       "answer": "a) and b)",
-       "answer_full": "a) and b). 0.2 has 2 tenths. 0.703 has 2 thousandths.",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "a) and b)"
+        "1"
        ],
+       "paper_answer": "False",
+       "answer_full": "False (6 hundredths). True. True.",
        "points": 1,
-       "read_aloud": "Say: \"Circle all that have 2 hundredths.\" Read the choices: \"a) 0.135\", \"b) 0.02\", \"c) 0.2\", \"d) 0.703\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Place_value_within_1",
         "title": "Place value within 1",
         "url": "/lessons/g5-place-value-within-1/",
         "week": "W06",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "0.03": "0.02",
-        "0.3": "0.2",
-        "3": "2"
-       },
-       "image": null
+        "0.07": "0.06",
+        "7": "6"
+       }
       },
       {
        "id": "G5_NBT_3-essential-post-2",
@@ -2008,17 +2173,23 @@
         "5.NBT.A.3"
        ],
        "prompt": "Write the value of the 3 in each number.",
+       "form_prompt": "Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "3; 0.3; 0.003",
-       "answer_full": "3; 0.3; 0.003",
        "accept": [
         "3; 0.3; 0.003",
         "3, 0.3, 0.003"
        ],
+       "paper_answer": "3; 0.3; 0.003",
+       "answer_full": "3; 0.3; 0.003",
        "points": 1,
+       "help": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the value of the 3 in each number.\" Read the answer line: \"3.041: blank 70.36: blank 0.003: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Place_value_integers_and_decimals",
         "title": "Place value - integers and decimals",
@@ -2028,61 +2199,34 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": null
+       "numbers_changed": {}
       },
       {
        "id": "G5_NBT_3-essential-post-3",
        "n": 3,
        "ccss": [
-        "5.NBT.A.1"
-       ],
-       "prompt": "Compare the 6 in the ones place and the 6 in the tenths place.",
-       "kind": "number",
-       "choices": [],
-       "answer": "10",
-       "answer_full": "10 (6 is 10 times 0.6)",
-       "accept": [
-        "10"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Compare the 6 in the ones place and the 6 in the tenths place.\" Point to the picture. Read the answer line: \"6 = blank × 0.6\". Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_Compare_digit_values",
-        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
-        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
-        "week": "W06",
-        "problem": "Exit ticket 2",
-        "helper": "pv"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "0.4": "0.6",
-        "4": "6"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-3.png"
-      },
-      {
-       "id": "G5_NBT_3-essential-post-4",
-       "n": 4,
-       "ccss": [
         "5.NBT.A.3.A"
        ],
        "prompt": "Circle the word form of 0.6.",
+       "form_prompt": "Circle the word form of 0.6.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
         "6 tenths",
         "6 hundredths"
        ],
        "answer": "6 tenths",
-       "answer_full": "6 tenths",
        "accept": [
         "6 tenths"
        ],
+       "paper_answer": "6 tenths",
+       "answer_full": "6 tenths",
        "points": 1,
+       "help": "Say: \"Circle the word form of 0.6.\" Point to the picture. Read the choices: \"6 tenths\", \"6 hundredths\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the word form of 0.6.\" Point to the picture. Read the choices: \"6 tenths\", \"6 hundredths\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Read_write_decimals_thousandths",
         "title": "Read and write decimals to thousandths in word form and expanded form",
@@ -2095,8 +2239,45 @@
        "numbers_changed": {
         "0.7": "0.6",
         "7": "6"
+       }
+      },
+      {
+       "id": "G5_NBT_3-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Use the place value chart. 22.35 + 3.82 = ?",
+       "form_prompt": "Use the place value chart. 22.35 + 3.82 = ? 22.35 + 3.82 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "26.17",
+       "accept": [
+        "26.17"
+       ],
+       "paper_answer": "26.17",
+       "answer_full": "26.17",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. 22.35 + 3.82 = ?\" Point to the picture. Read the answer line: \"22.35 + 3.82 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. 22.35 + 3.82 = ?\" Point to the picture. Read the answer line: \"22.35 + 3.82 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-4.png",
+       "source_lesson": {
+        "id": "G5_Add_and_subtract_decimals",
+        "title": "Add and subtract decimals",
+        "url": "/lessons/g5-add-and-subtract-decimals/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "pv_calc"
        },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-4.png"
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4.12": "3.82",
+        "12.35": "22.35",
+        "16.47": "26.17"
+       }
       },
       {
        "id": "G5_NBT_3-essential-post-5",
@@ -2105,16 +2286,22 @@
         "5.NBT.A.2"
        ],
        "prompt": "Follow the arrows. 8.7 × 10 = ?",
+       "form_prompt": "Follow the arrows. 8.7 × 10 = ? 8.7 × 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "87",
-       "answer_full": "87",
        "accept": [
         "87"
        ],
+       "paper_answer": "87",
+       "answer_full": "87",
        "points": 1,
+       "help": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -2127,8 +2314,7 @@
        "numbers_changed": {
         "5.7": "8.7",
         "57": "87"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-5.png"
+       }
       },
       {
        "id": "G5_NBT_3-essential-post-6",
@@ -2138,16 +2324,22 @@
         "5.NBT.B.7"
        ],
        "prompt": "Follow the arrows. 74 ÷ 10 = ?",
+       "form_prompt": "Follow the arrows. 74 ÷ 10 = ? 74 ÷ 10 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "7.4",
-       "answer_full": "7.4",
        "accept": [
         "7.4"
        ],
+       "paper_answer": "7.4",
+       "answer_full": "7.4",
        "points": 1,
+       "help": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Follow the arrows. 74 ÷ 10 = ?\" Point to the picture. Read the answer line: \"74 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-6.png",
        "source_lesson": {
         "id": "G5_Divide_by_10_100_and_1000",
         "title": "Divide by 10, 100 and 1,000",
@@ -2160,8 +2352,7 @@
        "numbers_changed": {
         "64": "74",
         "6.4": "7.4"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-6.png"
+       }
       },
       {
        "id": "G5_NBT_3-essential-post-7",
@@ -2169,17 +2360,23 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "Use the column method. Work out 6.3 × 5.",
+       "prompt": "Use the column method. Work out 6.3 × 6.",
+       "form_prompt": "Use the column method. Work out 6.3 × 6. 6.3 × 6 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "31.5",
-       "answer_full": "31.5",
+       "answer": "37.8",
        "accept": [
-        "31.5"
+        "37.8"
        ],
+       "paper_answer": "37.8",
+       "answer_full": "37.8",
        "points": 1,
-       "read_aloud": "Say: \"Use the column method. Work out 6.3 × 5.\" Point to the picture. Read the answer line: \"6.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the column method. Work out 6.3 × 6.\" Point to the picture. Read the answer line: \"6.3 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the column method. Work out 6.3 × 6.\" Point to the picture. Read the answer line: \"6.3 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-7.png",
        "source_lesson": {
         "id": "G5_Multiply_decimals_by_integers",
         "title": "Multiply decimals by integers",
@@ -2190,11 +2387,10 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "5",
+        "4": "6",
         "4.3": "6.3",
-        "17.2": "31.5"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-7.png"
+        "17.2": "37.8"
+       }
       },
       {
        "id": "G5_NBT_3-essential-post-8",
@@ -2202,32 +2398,37 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "Work out 8.32 ÷ 4 using short division.",
+       "prompt": "Use short division: 15.2 ÷ 8",
+       "form_prompt": "Use short division: 15.2 ÷ 8 15.2 ÷ 8 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2.08",
-       "answer_full": "2.08",
+       "answer": "1.9",
        "accept": [
-        "2.08"
+        "1.9"
        ],
+       "paper_answer": "1.9",
+       "answer_full": "1.9",
        "points": 1,
-       "read_aloud": "Say: \"Work out 8.32 ÷ 4 using short division.\" Point to the picture. Read the answer line: \"8.32 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use short division: 15.2 ÷ 8\" Point to the picture. Read the answer line: \"15.2 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use short division: 15.2 ÷ 8\" Point to the picture. Read the answer line: \"15.2 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-8.png",
        "source_lesson": {
         "id": "G5_Divide_decimals_by_integers",
         "title": "Divide decimals by integers",
         "url": "/lessons/g5-divide-decimals-by-integers/",
         "week": "W09",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": "bus"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "3": "4",
-        "7.32": "8.32",
-        "2.44": "2.08"
-       },
-       "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-essential-post-8.png"
+        "6": "8",
+        "13.2": "15.2",
+        "2.2": "1.9"
+       }
       }
      ]
     }

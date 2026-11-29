@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (558)
+## Rephrased (669)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -379,6 +379,117 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-statistics | essential-pre 1 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
 | g4-volume | standard-pre 2 | Read the jug. The jug holds 1,000 mL when full. | Read the jug. The jug holds 1,000 mL when full. Volume: (a) ___ mL Capacity: (b) ___ mL Type the answers in order, with a ; between them. | 500; 1,000 |
 | g4-volume | standard-post 2 | Read the jug. The jug holds 1,000 mL when full. | Read the jug. The jug holds 1,000 mL when full. Volume: (a) ___ mL Capacity: (b) ___ mL Type the answers in order, with a ; between them. | 900; 1,000 |
+| g5-area-perimeter-and-volume | standard-pre 3 | Find the area and the perimeter. | Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them. | 28; 22 |
+| g5-area-perimeter-and-volume | standard-pre 4 | Count the squares. Find the area. | Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them. | 6; 4; 8 |
+| g5-area-perimeter-and-volume | standard-pre 6 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 3; 2; 5; 30 |
+| g5-area-perimeter-and-volume | standard-post 3 | Find the area and the perimeter of the rectilinear shape. | Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them. | Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm |
+| g5-area-perimeter-and-volume | standard-post 4 | Count the squares. Find the area. | Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them. | 6; 6; 9 |
+| g5-area-perimeter-and-volume | standard-post 6 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 10; 4; 2; 80 |
+| g5-area-perimeter-and-volume | priority-pre 2 | Find the area and the perimeter. | Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them. | 28; 22 |
+| g5-area-perimeter-and-volume | priority-pre 3 | Count the squares. Find the area. | Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them. | 6; 4; 8 |
+| g5-area-perimeter-and-volume | priority-pre 5 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 3; 2; 5; 30 |
+| g5-area-perimeter-and-volume | priority-post 2 | Find the area and the perimeter of the rectilinear shape. | Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them. | Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm |
+| g5-area-perimeter-and-volume | priority-post 3 | Count the squares. Find the area. | Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them. | 6; 6; 9 |
+| g5-area-perimeter-and-volume | priority-post 5 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 10; 4; 2; 80 |
+| g5-area-perimeter-and-volume | essential-pre 2 | Find the area and the perimeter. | Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them. | 28; 22 |
+| g5-area-perimeter-and-volume | essential-pre 4 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 3; 2; 5; 30 |
+| g5-area-perimeter-and-volume | essential-post 2 | Find the area and the perimeter of the rectilinear shape. | Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them. | Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm |
+| g5-area-perimeter-and-volume | essential-post 4 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 10; 4; 2; 80 |
+| g5-converting-units | standard-pre 2 | Convert. | Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them. | 4,000; 900 |
+| g5-converting-units | standard-post 2 | Which is greater: 15 cm or 1.5 m? Show how you know. | Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them. | 150; . 1.5 m |
+| g5-converting-units | priority-pre 3 | Convert. | Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them. | 4,000; 900 |
+| g5-converting-units | priority-pre 4 | Which is greater: 15 cm or 1.5 m? Show how you know. | Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them. | 150; . 1.5 m |
+| g5-converting-units | priority-post 3 | Convert. | Convert. 2 km = (a) ___ m 7 m = (b) ___ cm Type the answers in order, with a ; between them. | 2,000; 700 |
+| g5-converting-units | priority-post 4 | Convert. | Convert. 5 kg = (a) ___ g 3 L = (b) ___ mL Type the answers in order, with a ; between them. | 5,000; 3,000 |
+| g5-converting-units | essential-pre 1 | Convert. | Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them. | 4,000; 900 |
+| g5-converting-units | essential-pre 2 | Which is greater: 15 cm or 1.5 m? Show how you know. | Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them. | 150; . 1.5 m |
+| g5-converting-units | essential-post 1 | Convert. | Convert. 2 km = (a) ___ m 7 m = (b) ___ cm Type the answers in order, with a ; between them. | 2,000; 700 |
+| g5-converting-units | essential-post 2 | Convert. | Convert. 5 kg = (a) ___ g 3 L = (b) ___ mL Type the answers in order, with a ; between them. | 5,000; 3,000 |
+| g5-decimals | standard-pre 2 | Complete the sentences. | Complete the sentences. (a) ___ tens, (b) ___ ones, (c) ___ tenths, (d) ___ hundredths, (e) ___ thousandths The number is (f) ___ . Type the answers in order, with a ; between them. | 1; 4; 0; 6; 2; 14.062 |
+| g5-decimals | standard-post 2 | Write the value of the 3 in each number. | Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them. | 3; 0.3; 0.003 |
+| g5-decimals | priority-pre 2 | Complete the sentences. | Complete the sentences. (a) ___ tens, (b) ___ ones, (c) ___ tenths, (d) ___ hundredths, (e) ___ thousandths The number is (f) ___ . Type the answers in order, with a ; between them. | 1; 4; 0; 6; 2; 14.062 |
+| g5-decimals | priority-post 2 | Write the value of the 3 in each number. | Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them. | 3; 0.3; 0.003 |
+| g5-decimals | essential-pre 2 | Complete the sentences. | Complete the sentences. (a) ___ tens, (b) ___ ones, (c) ___ tenths, (d) ___ hundredths, (e) ___ thousandths The number is (f) ___ . Type the answers in order, with a ; between them. | 1; 4; 0; 6; 2; 14.062 |
+| g5-decimals | essential-post 2 | Write the value of the 3 in each number. | Write the value of the 3 in each number. 3.041: (a) ___ 70.36: (b) ___ 0.003: (c) ___ Type the answers in order, with a ; between them. | 3; 0.3; 0.003 |
+| g5-four-operations | standard-pre 1 | Find 83 × 99. Use 83 × 100, then adjust. | Find 83 × 99. Use 83 × 100, then adjust. 83 × 100 = (a) ___ (b) ___ − 83 = (c) ___ Type the answers in order, with a ; between them. | 8,300; 8,217 |
+| g5-four-operations | standard-pre 2 | Use a part-whole model: 868 ÷ 4. | Use a part-whole model: 868 ÷ 4. 800 ÷ 4 = (a) ___ 68 ÷ 4 = (b) ___ 868 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 200; 17; 217 |
+| g5-four-operations | standard-pre 6 | Work out QR 10 − QR 6.99. Count on. | Work out QR 10 − QR 6.99. Count on. QR 6.99 → QR 7 is (a) ___ QR 7 → QR 10 is (b) ___ QR 10 − QR 6.99 = (c) ___ Type the answers in order, with a ; between them. | 0.01; 3; 3.01 |
+| g5-four-operations | standard-pre 7 | List the factors of 43. Is 43 prime? Circle. | List the factors of 43. Is 43 prime? Circle. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them. | 1; 43 |
+| g5-four-operations | standard-post 1 | Find 73 × 99. Use 73 × 100, then adjust. | Find 73 × 99. Use 73 × 100, then adjust. 73 × 100 = (a) ___ (b) ___ − 73 = (c) ___ Type the answers in order, with a ; between them. | 7,300; 7,227 |
+| g5-four-operations | standard-post 2 | Use a part-whole model: 636 ÷ 6. | Use a part-whole model: 636 ÷ 6. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them. | 100; 6; 106 |
+| g5-four-operations | standard-post 6 | Work out QR 10 − QR 7.99. Count on. | Work out QR 10 − QR 7.99. Count on. QR 7.99 → QR 8 is (a) ___ QR 8 → QR 10 is (b) ___ QR 10 − QR 7.99 = (c) ___ Type the answers in order, with a ; between them. | 0.01; 2; 2.01 |
+| g5-four-operations | standard-post 7 | List the factors of 23. Is 23 prime? Circle. | List the factors of 23. Is 23 prime? Circle. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them. | 1; 23 |
+| g5-four-operations | priority-pre 1 | Find 83 × 99. Use 83 × 100, then adjust. | Find 83 × 99. Use 83 × 100, then adjust. 83 × 100 = (a) ___ (b) ___ − 83 = (c) ___ Type the answers in order, with a ; between them. | 8,300; 8,217 |
+| g5-four-operations | priority-pre 2 | Use a part-whole model: 868 ÷ 4. | Use a part-whole model: 868 ÷ 4. 800 ÷ 4 = (a) ___ 68 ÷ 4 = (b) ___ 868 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 200; 17; 217 |
+| g5-four-operations | priority-pre 6 | Work out QR 10 − QR 6.99. Count on. | Work out QR 10 − QR 6.99. Count on. QR 6.99 → QR 7 is (a) ___ QR 7 → QR 10 is (b) ___ QR 10 − QR 6.99 = (c) ___ Type the answers in order, with a ; between them. | 0.01; 3; 3.01 |
+| g5-four-operations | priority-pre 7 | List the factors of 43. Is 43 prime? Circle. | List the factors of 43. Is 43 prime? Circle. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them. | 1; 43 |
+| g5-four-operations | priority-post 1 | Find 73 × 99. Use 73 × 100, then adjust. | Find 73 × 99. Use 73 × 100, then adjust. 73 × 100 = (a) ___ (b) ___ − 73 = (c) ___ Type the answers in order, with a ; between them. | 7,300; 7,227 |
+| g5-four-operations | priority-post 2 | Use a part-whole model: 636 ÷ 6. | Use a part-whole model: 636 ÷ 6. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them. | 100; 6; 106 |
+| g5-four-operations | priority-post 6 | Work out QR 10 − QR 7.99. Count on. | Work out QR 10 − QR 7.99. Count on. QR 7.99 → QR 8 is (a) ___ QR 8 → QR 10 is (b) ___ QR 10 − QR 7.99 = (c) ___ Type the answers in order, with a ; between them. | 0.01; 2; 2.01 |
+| g5-four-operations | priority-post 7 | List the factors of 23. Is 23 prime? Circle. | List the factors of 23. Is 23 prime? Circle. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them. | 1; 23 |
+| g5-four-operations | essential-pre 2 | Find 83 × 99. Use 83 × 100, then adjust. | Find 83 × 99. Use 83 × 100, then adjust. 83 × 100 = (a) ___ (b) ___ − 83 = (c) ___ Type the answers in order, with a ; between them. | 8,300; 8,217 |
+| g5-four-operations | essential-pre 5 | Use a part-whole model: 868 ÷ 4. | Use a part-whole model: 868 ÷ 4. 800 ÷ 4 = (a) ___ 68 ÷ 4 = (b) ___ 868 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 200; 17; 217 |
+| g5-four-operations | essential-pre 7 | List the factors of 43. Is 43 prime? Circle. | List the factors of 43. Is 43 prime? Circle. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them. | 1; 43 |
+| g5-four-operations | essential-post 2 | Find 73 × 99. Use 73 × 100, then adjust. | Find 73 × 99. Use 73 × 100, then adjust. 73 × 100 = (a) ___ (b) ___ − 73 = (c) ___ Type the answers in order, with a ; between them. | 7,300; 7,227 |
+| g5-four-operations | essential-post 5 | Use a part-whole model: 636 ÷ 6. | Use a part-whole model: 636 ÷ 6. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them. | 100; 6; 106 |
+| g5-four-operations | essential-post 7 | List the factors of 23. Is 23 prime? Circle. | List the factors of 23. Is 23 prime? Circle. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them. | 1; 23 |
+| g5-fractions-and-decimals | standard-pre 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.8 = (a) ___ (b) ___ 0.08 = (c) ___ (d) ___ Type the answers in order, with a ; between them. | 8/10 |
+| g5-fractions-and-decimals | standard-pre 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 5; 3/100; 0 |
+| g5-fractions-and-decimals | standard-pre 3 | Write each division as a fraction. | Write each division as a fraction. 3 ÷ 9 = (a) ___ (b) ___ 6 ÷ 10 = (c) ___ (d) ___ Type the answers in order, with a ; between them. | 3/9 |
+| g5-fractions-and-decimals | standard-post 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.6 = (a) ___ (b) ___ 0.06 = (c) ___ (d) ___ Type the answers in order, with a ; between them. | 6/10 |
+| g5-fractions-and-decimals | standard-post 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 3/100; 0 |
+| g5-fractions-and-decimals | standard-post 3 | Write each division as a fraction. | Write each division as a fraction. 4 ÷ 9 = (a) ___ (b) ___ 5 ÷ 10 = (c) ___ (d) ___ Type the answers in order, with a ; between them. | 4/9 |
+| g5-fractions-and-decimals | priority-pre 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.8 = (a) ___ (b) ___ 0.08 = (c) ___ (d) ___ Type the answers in order, with a ; between them. | 8/10 |
+| g5-fractions-and-decimals | priority-pre 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 5; 3/100; 0 |
+| g5-fractions-and-decimals | priority-pre 3 | Write each division as a fraction. | Write each division as a fraction. 3 ÷ 9 = (a) ___ (b) ___ 6 ÷ 10 = (c) ___ (d) ___ Type the answers in order, with a ; between them. | 3/9 |
+| g5-fractions-and-decimals | priority-post 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.6 = (a) ___ (b) ___ 0.06 = (c) ___ (d) ___ Type the answers in order, with a ; between them. | 6/10 |
+| g5-fractions-and-decimals | priority-post 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 3/100; 0 |
+| g5-fractions-and-decimals | priority-post 3 | Write each division as a fraction. | Write each division as a fraction. 4 ÷ 9 = (a) ___ (b) ___ 5 ÷ 10 = (c) ___ (d) ___ Type the answers in order, with a ; between them. | 4/9 |
+| g5-fractions-and-decimals | essential-pre 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.8 = (a) ___ (b) ___ 0.08 = (c) ___ (d) ___ Type the answers in order, with a ; between them. | 8/10 |
+| g5-fractions-and-decimals | essential-pre 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 5; 3/100; 0 |
+| g5-fractions-and-decimals | essential-pre 3 | Write each division as a fraction. | Write each division as a fraction. 3 ÷ 9 = (a) ___ (b) ___ 6 ÷ 10 = (c) ___ (d) ___ Type the answers in order, with a ; between them. | 3/9 |
+| g5-fractions-and-decimals | essential-post 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.6 = (a) ___ (b) ___ 0.06 = (c) ___ (d) ___ Type the answers in order, with a ; between them. | 6/10 |
+| g5-fractions-and-decimals | essential-post 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 1; 3/100; 0 |
+| g5-fractions-and-decimals | essential-post 3 | Write each division as a fraction. | Write each division as a fraction. 4 ÷ 9 = (a) ___ (b) ___ 5 ÷ 10 = (c) ___ (d) ___ Type the answers in order, with a ; between them. | 4/9 |
+| g5-fractions-b | standard-pre 4 | Find the answer. | Find the answer. 8/41 ÷ 4 = (a) ___ (b) ___ Type the answers in order, with a ; between them. | 2/41 |
+| g5-fractions-b | standard-pre 5 | Find the answer. | Find the answer. 3/5 ÷ 4 = (a) ___ (b) ___ Type the answers in order, with a ; between them. | 3/20 |
+| g5-fractions-b | standard-post 4 | Find the answer. | Find the answer. 8/31 ÷ 4 = (a) ___ (b) ___ Type the answers in order, with a ; between them. | 2/31 |
+| g5-fractions-b | standard-post 5 | Find the answer. | Find the answer. 3/6 ÷ 5 = (a) ___ (b) ___ Type the answers in order, with a ; between them. | 3/30 |
+| g5-fractions-b | priority-pre 4 | Find the answer. | Find the answer. 8/41 ÷ 4 = (a) ___ (b) ___ Type the answers in order, with a ; between them. | 2/41 |
+| g5-fractions-b | priority-pre 5 | Find the answer. | Find the answer. 3/5 ÷ 4 = (a) ___ (b) ___ Type the answers in order, with a ; between them. | 3/20 |
+| g5-fractions-b | priority-post 4 | Find the answer. | Find the answer. 8/31 ÷ 4 = (a) ___ (b) ___ Type the answers in order, with a ; between them. | 2/31 |
+| g5-fractions-b | priority-post 5 | Find the answer. | Find the answer. 3/6 ÷ 5 = (a) ___ (b) ___ Type the answers in order, with a ; between them. | 3/30 |
+| g5-fractions-b | essential-pre 5 | Find the answer. | Find the answer. 8/41 ÷ 4 = (a) ___ (b) ___ Type the answers in order, with a ; between them. | 2/41 |
+| g5-fractions-b | essential-post 5 | Find the answer. | Find the answer. 8/31 ÷ 4 = (a) ___ (b) ___ Type the answers in order, with a ; between them. | 2/31 |
+| g5-position-and-direction | standard-pre 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 6; 3; 0 |
+| g5-position-and-direction | standard-pre 2 | Write the coordinates of a point 4 across and 7 up. | Write the coordinates of a point 4 across and 7 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 4; 7 |
+| g5-position-and-direction | standard-pre 3 | A point is on the y-axis, 7 up. Write its coordinates. | A point is on the y-axis, 7 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 7 |
+| g5-position-and-direction | standard-post 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 9; 6; 0 |
+| g5-position-and-direction | standard-post 2 | Write the coordinates of a point 4 across and 6 up. | Write the coordinates of a point 4 across and 6 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 4; 6 |
+| g5-position-and-direction | standard-post 3 | A point is on the y-axis, 4 up. Write its coordinates. | A point is on the y-axis, 4 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 4 |
+| g5-position-and-direction | priority-pre 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 6; 3; 0 |
+| g5-position-and-direction | priority-pre 2 | Write the coordinates of a point 4 across and 7 up. | Write the coordinates of a point 4 across and 7 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 4; 7 |
+| g5-position-and-direction | priority-pre 3 | A point is on the y-axis, 7 up. Write its coordinates. | A point is on the y-axis, 7 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 7 |
+| g5-position-and-direction | priority-post 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 9; 6; 0 |
+| g5-position-and-direction | priority-post 2 | Write the coordinates of a point 4 across and 6 up. | Write the coordinates of a point 4 across and 6 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 4; 6 |
+| g5-position-and-direction | priority-post 3 | A point is on the y-axis, 4 up. Write its coordinates. | A point is on the y-axis, 4 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 4 |
+| g5-position-and-direction | essential-pre 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 6; 3; 0 |
+| g5-position-and-direction | essential-pre 2 | Write the coordinates of a point 4 across and 7 up. | Write the coordinates of a point 4 across and 7 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 4; 7 |
+| g5-position-and-direction | essential-pre 3 | A point is on the y-axis, 7 up. Write its coordinates. | A point is on the y-axis, 7 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 7 |
+| g5-position-and-direction | essential-post 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 9; 6; 0 |
+| g5-position-and-direction | essential-post 2 | Write the coordinates of a point 4 across and 6 up. | Write the coordinates of a point 4 across and 6 up. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 4; 6 |
+| g5-position-and-direction | essential-post 3 | A point is on the y-axis, 4 up. Write its coordinates. | A point is on the y-axis, 4 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 4 |
+| g5-ratio | standard-pre 2 | Link 3 and 9 in 2 ways. | Link 3 and 9 in 2 ways. 9 is (a) ___ more than 3. 9 is (b) ___ times the size of 3. Type the answers in order, with a ; between them. | 6; 3 |
+| g5-ratio | standard-post 3 | Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. | Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them. | 35; 63 |
+| g5-statistics | standard-pre 5 | Find how much the plant grew from week 1 to week 2. | Find how much the plant grew from week 1 to week 2. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them. | 5; 2; 3 |
+| g5-statistics | standard-post 5 | Find how much the plant grew from week 1 to week 3. | Find how much the plant grew from week 1 to week 3. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them. | 7; 3; 4 |
+| g5-statistics | standard-post 6 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 22; 8; 14 |
+| g5-statistics | priority-pre 3 | Find how much the plant grew from week 1 to week 2. | Find how much the plant grew from week 1 to week 2. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them. | 5; 2; 3 |
+| g5-statistics | priority-post 3 | Find how much the plant grew from week 1 to week 3. | Find how much the plant grew from week 1 to week 3. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them. | 7; 3; 4 |
+| g5-statistics | priority-post 4 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 22; 8; 14 |
+| g5-statistics | essential-pre 3 | Find how much the plant grew from week 1 to week 2. | Find how much the plant grew from week 1 to week 2. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them. | 5; 2; 3 |
+| g5-statistics | essential-post 3 | Find how much the plant grew from week 1 to week 3. | Find how much the plant grew from week 1 to week 3. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them. | 7; 3; 4 |
+| g5-statistics | essential-post 4 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 22; 8; 14 |
 | k-addition-and-subtraction-within-10 | standard-pre 1 | The parts are 2 and 5. Write the number sentence. | The parts are 2 and 5. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 5; 7 |
 | k-addition-and-subtraction-within-10 | standard-pre 6 | Finish the subtract facts. | Finish the subtract facts. 7 − 4 = (a) ___ 7 − 3 = (b) ___ Type the answers in order, with a ; between them. | 3,; 4 |
 | k-addition-and-subtraction-within-10 | standard-pre 7 | 7 counters. 3 are taken away. Write the subtraction. | 7 counters. 3 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 3; 4 |
@@ -565,7 +676,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-sharing-grouping-doubles | priority-post 2 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 | pk-sharing-grouping-doubles | essential-post 3 | 1. Circle groups of 3. 2. Color the one left over. | 1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right. | left |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (378)
+## Paper only: the teacher marks the paper copy and enters right / wrong (386)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -640,6 +751,14 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-shape | essential-pre 6 | Circle regular or irregular for this hexagon. | regular |
 | g4-shape | essential-post 1 | Draw a line segment from R to S. | A straight segment from R to S, no arrows |
 | g4-shape | essential-post 4 | Circle the name of each angle. | 45° acute, 130° obtuse, 200° reflex |
+| g5-decimals | standard-pre 1 | Circle True or False. | False |
+| g5-decimals | standard-post 1 | Circle True or False. | False |
+| g5-decimals | priority-pre 1 | Circle True or False. | False |
+| g5-decimals | priority-post 1 | Circle True or False. | False |
+| g5-decimals | essential-pre 1 | Circle True or False. | False |
+| g5-decimals | essential-post 1 | Circle True or False. | False |
+| g5-shape | standard-pre 5 | Draw a line 6 cm long. Draw an angle of 60° at one end. | A 6 cm line with a 60° angle at one end |
+| g5-shape | standard-post 5 | Draw a line 8 cm long. Draw an angle of 80° at one end. | A 8 cm line with a 80° angle at one end |
 | k-length-and-height | standard-pre 3 | Circle all the words for the butterfly. | light, small, short |
 | k-length-and-height | priority-pre 3 | Circle all the words for the butterfly. | light, small, short |
 | k-length-and-height | essential-pre 3 | Circle all the words for the butterfly. | light, small, short |

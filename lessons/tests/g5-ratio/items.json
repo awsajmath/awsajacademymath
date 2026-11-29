@@ -60,13 +60,13 @@
       "level": "WARN",
       "where": "G5.OA.1 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Add_or_multiply as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Add_or_multiply as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.OA.1 Standard post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Add_or_multiply as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Add_or_multiply as the lesson has it"
      }
     ]
    },
@@ -85,16 +85,22 @@
         "5.NF.B.5"
        ],
        "prompt": "Complete.",
+       "form_prompt": "Complete. B is ___ times the size of A.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "5",
-       "answer_full": "5",
        "accept": [
         "5"
        ],
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -108,8 +114,7 @@
         "3": "2",
         "4": "5",
         "12": "10"
-       },
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-1.png"
+       }
       },
       {
        "id": "G5_OA_1-standard-pre-2",
@@ -118,16 +123,23 @@
         "5.NF.B.5"
        ],
        "prompt": "Link 3 and 9 in 2 ways.",
+       "form_prompt": "Link 3 and 9 in 2 ways. 9 is (a) ___ more than 3. 9 is (b) ___ times the size of 3. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 and 3",
-       "answer_full": "6 and 3",
+       "answer": "6; 3",
        "accept": [
-        "6 and 3"
+        "6; 3",
+        "6, 3"
        ],
+       "paper_answer": "6 and 3",
+       "answer_full": "6 and 3",
        "points": 1,
+       "help": "Say: \"Link 3 and 9 in 2 ways.\" Point to the picture. Read the answer line: \"9 is blank more than 3. 9 is blank times the size of 3.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Link 3 and 9 in 2 ways.\" Point to the picture. Read the answer line: \"9 is blank more than 3. 9 is blank times the size of 3.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -137,8 +149,7 @@
         "helper": "arrows2"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-2.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_1-standard-pre-3",
@@ -147,16 +158,22 @@
         "5.NF.B.5"
        ],
        "prompt": "Link 5 and 15 by adding. Fill the boxes.",
+       "form_prompt": "Link 5 and 15 by adding. Fill the boxes.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "+ 10 and − 10",
-       "answer_full": "+ 10 and − 10",
        "accept": [
         "+ 10 and − 10"
        ],
+       "paper_answer": "+ 10 and − 10",
+       "answer_full": "+ 10 and − 10",
        "points": 1,
+       "help": "Say: \"Link 5 and 15 by adding. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Link 5 and 15 by adding. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -166,8 +183,7 @@
         "helper": "arrows2"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-pre-3.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -185,16 +201,22 @@
         "5.NF.B.5"
        ],
        "prompt": "Complete.",
+       "form_prompt": "Complete. B is ___ times the size of A.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "6",
-       "answer_full": "6",
        "accept": [
         "6"
        ],
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"B is blank times the size of A.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -208,8 +230,7 @@
         "3": "5",
         "4": "6",
         "12": "30"
-       },
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-1.png"
+       }
       },
       {
        "id": "G5_OA_1-standard-post-2",
@@ -217,46 +238,23 @@
        "ccss": [
         "5.NF.B.5"
        ],
-       "prompt": "Link 5 and 15 by adding. Fill the boxes.",
-       "kind": "text",
-       "choices": [],
-       "answer": "+ 10 and − 10",
-       "answer_full": "+ 10 and − 10",
-       "accept": [
-        "+ 10 and − 10"
-       ],
-       "points": 1,
-       "read_aloud": "Say: \"Link 5 and 15 by adding. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "picture": true,
-       "source_lesson": {
-        "id": "G5_Add_or_multiply",
-        "title": "Add or multiply?",
-        "url": "/lessons/g5-add-or-multiply/",
-        "week": "W18",
-        "problem": "You Do 1",
-        "helper": "arrows2"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-2.png"
-      },
-      {
-       "id": "G5_OA_1-standard-post-3",
-       "n": 3,
-       "ccss": [
-        "5.NF.B.5"
-       ],
        "prompt": "Link 5 and 15 by multiplying. Fill the boxes.",
+       "form_prompt": "Link 5 and 15 by multiplying. Fill the boxes.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "× 3 and ÷ 3",
-       "answer_full": "× 3 and ÷ 3",
        "accept": [
         "× 3 and ÷ 3"
        ],
+       "paper_answer": "× 3 and ÷ 3",
+       "answer_full": "× 3 and ÷ 3",
        "points": 1,
+       "help": "Say: \"Link 5 and 15 by multiplying. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Link 5 and 15 by multiplying. Fill the boxes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
@@ -266,8 +264,42 @@
         "helper": "arrows2"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-ratio/img/G5_OA_1-standard-post-3.png"
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_OA_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "5.NF.B.5"
+       ],
+       "prompt": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
+       "form_prompt": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "35; 63",
+       "accept": [
+        "35; 63",
+        "35, 63"
+       ],
+       "paper_answer": "35 and 63",
+       "answer_full": "35 and 63",
+       "points": 1,
+       "help": "Say: \"Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.\" Read the answer line: \"Add 14: blank Multiply by 3: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.\" Read the answer line: \"Add 14: blank Multiply by 3: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Add_or_multiply",
+        "title": "Add or multiply?",
+        "url": "/lessons/g5-add-or-multiply/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }

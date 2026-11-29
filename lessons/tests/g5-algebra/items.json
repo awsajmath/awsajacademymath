@@ -119,7 +119,7 @@
      "name": "Pre-test",
      "paper": "g5-algebra/standard-pre.pdf",
      "key": "g5-algebra/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 6,
      "items": [
       {
@@ -128,33 +128,37 @@
        "ccss": [
         "5.OA.A.1"
        ],
-       "prompt": "Work from the inside out: [(7 + 3) × 4] − 5",
+       "prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 10",
-       "answer_full": "( ) = 10 · [ ] = 40 · Answer 35",
+       "answer": "( ) = 11",
        "accept": [
-        "( ) = 10"
+        "( ) = 11"
        ],
+       "paper_answer": "( ) = 11",
+       "answer_full": "( ) = 11 · Answer 33",
        "points": 1,
-       "read_aloud": "Say: \"Work from the inside out: [(7 + 3) × 4] − 5\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
         "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
         "week": "W11",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "LAD"
        },
        "how": "numbers changed",
        "numbers_changed": {
         "2": "3",
         "3": "4",
-        "8": "7",
-        "4": "5"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-1.png"
+        "5": "7"
+       }
       },
       {
        "id": "G5_OA_2-standard-pre-2",
@@ -163,16 +167,22 @@
         "5.OA.A.2"
        ],
        "prompt": "Write an expression: add 8 and 5, then multiply by 4.",
-       "kind": "text",
+       "form_prompt": "Write an expression: add 8 and 5, then multiply by 4. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4 ×",
-       "answer_full": "4 × (8 + 5)",
+       "answer": "4",
        "accept": [
-        "4 ×"
+        "4"
        ],
+       "paper_answer": "4 ×",
+       "answer_full": "4 × (8 + 5)",
        "points": 1,
+       "help": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -186,8 +196,7 @@
         "5": "4",
         "6": "5",
         "9": "8"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-2.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-pre-3",
@@ -196,16 +205,22 @@
         "5.OA.A.2"
        ],
        "prompt": "Find the input. Rule + 8, output 25.",
+       "form_prompt": "Find the input. Rule + 8, output 25. The input is ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "17",
-       "answer_full": "17 (25 − 8)",
        "accept": [
         "17"
        ],
+       "paper_answer": "17",
+       "answer_full": "17 (25 − 8)",
        "points": 1,
+       "help": "Say: \"Find the input. Rule + 8, output 25.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the input. Rule + 8, output 25.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -219,8 +234,7 @@
         "9": "8",
         "45": "25",
         "36": "17"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-3.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-pre-4",
@@ -229,16 +243,22 @@
         "5.OA.A.2"
        ],
        "prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "30 ÷ 3 = 10, 10 + 2 = 12",
-       "answer_full": "30 ÷ 3 = 10, 10 + 2 = 12. The input is 12.",
        "accept": [
         "30 ÷ 3 = 10, 10 + 2 = 12"
        ],
+       "paper_answer": "30 ÷ 3 = 10, 10 + 2 = 12",
+       "answer_full": "30 ÷ 3 = 10, 10 + 2 = 12. The input is 12.",
        "points": 1,
+       "help": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
@@ -253,8 +273,7 @@
         "4": "3",
         "40": "30",
         "13": "12"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-4.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-pre-5",
@@ -263,16 +282,22 @@
         "5.OA.B.3"
        ],
        "prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
+       "form_prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "0, 4, 8, 12",
-       "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
        "accept": [
         "0, 4, 8, 12"
        ],
+       "paper_answer": "0, 4, 8, 12",
+       "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
        "points": 1,
+       "help": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -282,8 +307,7 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-5.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_2-standard-pre-6",
@@ -292,16 +316,22 @@
         "5.OA.B.3"
        ],
        "prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
+       "form_prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "(0, 0),",
-       "answer_full": "(0, 0), (2, 6), (4, 12), (6, 18)",
        "accept": [
         "(0, 0),"
        ],
+       "paper_answer": "(0, 0),",
+       "answer_full": "(0, 0), (2, 6), (4, 12), (6, 18)",
        "points": 1,
+       "help": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -311,8 +341,7 @@
         "helper": "big"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-pre-6.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -320,7 +349,7 @@
      "name": "Post-test",
      "paper": "g5-algebra/standard-post.pdf",
      "key": "g5-algebra/standard-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 6,
      "items": [
       {
@@ -329,33 +358,37 @@
        "ccss": [
         "5.OA.A.1"
        ],
-       "prompt": "Work from the inside out: [(7 + 3) × 5] − 6",
+       "prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 10",
-       "answer_full": "( ) = 10 · [ ] = 50 · Answer 44",
+       "answer": "( ) = 14",
        "accept": [
-        "( ) = 10"
+        "( ) = 14"
        ],
+       "paper_answer": "( ) = 14",
+       "answer_full": "( ) = 14 · Answer 56",
        "points": 1,
-       "read_aloud": "Say: \"Work from the inside out: [(7 + 3) × 5] − 6\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
         "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
         "week": "W11",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "LAD"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2": "3",
+        "2": "4",
         "3": "5",
-        "8": "7",
-        "4": "6"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-1.png"
+        "5": "9"
+       }
       },
       {
        "id": "G5_OA_2-standard-post-2",
@@ -364,16 +397,22 @@
         "5.OA.A.2"
        ],
        "prompt": "Write an expression: add 8 and 7, then multiply by 6.",
-       "kind": "text",
+       "form_prompt": "Write an expression: add 8 and 7, then multiply by 6. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6 ×",
-       "answer_full": "6 × (8 + 7)",
+       "answer": "6",
        "accept": [
-        "6 ×"
+        "6"
        ],
+       "paper_answer": "6 ×",
+       "answer_full": "6 × (8 + 7)",
        "points": 1,
+       "help": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -387,8 +426,7 @@
         "5": "6",
         "6": "7",
         "9": "8"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-2.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-post-3",
@@ -396,17 +434,23 @@
        "ccss": [
         "5.OA.A.2"
        ],
-       "prompt": "Find the input. Rule + 8, output 65.",
+       "prompt": "Find the input. Rule + 8, output 35.",
+       "form_prompt": "Find the input. Rule + 8, output 35. The input is ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "57",
-       "answer_full": "57 (65 − 8)",
+       "answer": "27",
        "accept": [
-        "57"
+        "27"
        ],
+       "paper_answer": "27",
+       "answer_full": "27 (35 − 8)",
        "points": 1,
-       "read_aloud": "Say: \"Find the input. Rule + 8, output 65.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the input. Rule + 8, output 35.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the input. Rule + 8, output 35.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -418,10 +462,9 @@
        "how": "numbers changed",
        "numbers_changed": {
         "9": "8",
-        "45": "65",
-        "36": "57"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-3.png"
+        "45": "35",
+        "36": "27"
+       }
       },
       {
        "id": "G5_OA_2-standard-post-4",
@@ -430,16 +473,22 @@
         "5.OA.A.2"
        ],
        "prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "50 ÷ 5 = 10, 10 + 2 = 12",
-       "answer_full": "50 ÷ 5 = 10, 10 + 2 = 12. The input is 12.",
        "accept": [
         "50 ÷ 5 = 10, 10 + 2 = 12"
        ],
+       "paper_answer": "50 ÷ 5 = 10, 10 + 2 = 12",
+       "answer_full": "50 ÷ 5 = 10, 10 + 2 = 12. The input is 12.",
        "points": 1,
+       "help": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-4.png",
        "source_lesson": {
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
@@ -454,8 +503,7 @@
         "4": "5",
         "40": "50",
         "13": "12"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-4.png"
+       }
       },
       {
        "id": "G5_OA_2-standard-post-5",
@@ -464,16 +512,22 @@
         "5.OA.B.3"
        ],
        "prompt": "Start at 0. The rule is Add 5. Write the next terms.",
+       "form_prompt": "Start at 0. The rule is Add 5. Write the next terms.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "15, 20",
-       "answer_full": "15, 20",
        "accept": [
         "15, 20"
        ],
+       "paper_answer": "15, 20",
+       "answer_full": "15, 20",
        "points": 1,
+       "help": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -483,8 +537,7 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-5.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_2-standard-post-6",
@@ -493,16 +546,22 @@
         "5.OA.B.3"
        ],
        "prompt": "Look at the pairs. Complete the sentence.",
-       "kind": "text",
+       "form_prompt": "Look at the pairs. Complete the sentence. Each y is ___ times x.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3 times",
-       "answer_full": "3 times",
+       "answer": "3",
        "accept": [
-        "3 times"
+        "3"
        ],
+       "paper_answer": "3 times",
+       "answer_full": "3 times",
        "points": 1,
+       "help": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -512,8 +571,7 @@
         "helper": "big"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-standard-post-6.png"
+       "numbers_changed": {}
       }
      ]
     }
@@ -614,33 +672,37 @@
        "ccss": [
         "5.OA.A.1"
        ],
-       "prompt": "Work from the inside out: [(7 + 3) × 4] − 5",
+       "prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 10",
-       "answer_full": "( ) = 10 · [ ] = 40 · Answer 35",
+       "answer": "( ) = 11",
        "accept": [
-        "( ) = 10"
+        "( ) = 11"
        ],
+       "paper_answer": "( ) = 11",
+       "answer_full": "( ) = 11 · Answer 33",
        "points": 1,
-       "read_aloud": "Say: \"Work from the inside out: [(7 + 3) × 4] − 5\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
         "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
         "week": "W11",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "LAD"
        },
        "how": "numbers changed",
        "numbers_changed": {
         "2": "3",
         "3": "4",
-        "8": "7",
-        "4": "5"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-1.png"
+        "5": "7"
+       }
       },
       {
        "id": "G5_OA_2-priority-pre-2",
@@ -649,16 +711,22 @@
         "5.OA.A.2"
        ],
        "prompt": "Write an expression: add 8 and 5, then multiply by 4.",
-       "kind": "text",
+       "form_prompt": "Write an expression: add 8 and 5, then multiply by 4. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4 ×",
-       "answer_full": "4 × (8 + 5)",
+       "answer": "4",
        "accept": [
-        "4 ×"
+        "4"
        ],
+       "paper_answer": "4 ×",
+       "answer_full": "4 × (8 + 5)",
        "points": 1,
+       "help": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -672,8 +740,7 @@
         "5": "4",
         "6": "5",
         "9": "8"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-2.png"
+       }
       },
       {
        "id": "G5_OA_2-priority-pre-3",
@@ -682,16 +749,22 @@
         "5.OA.A.2"
        ],
        "prompt": "Find the input. Rule + 8, output 25.",
+       "form_prompt": "Find the input. Rule + 8, output 25. The input is ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "17",
-       "answer_full": "17 (25 − 8)",
        "accept": [
         "17"
        ],
+       "paper_answer": "17",
+       "answer_full": "17 (25 − 8)",
        "points": 1,
+       "help": "Say: \"Find the input. Rule + 8, output 25.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the input. Rule + 8, output 25.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -705,8 +778,7 @@
         "9": "8",
         "45": "25",
         "36": "17"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-3.png"
+       }
       },
       {
        "id": "G5_OA_2-priority-pre-4",
@@ -715,16 +787,22 @@
         "5.OA.B.3"
        ],
        "prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
+       "form_prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "0, 4, 8, 12",
-       "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
        "accept": [
         "0, 4, 8, 12"
        ],
+       "paper_answer": "0, 4, 8, 12",
+       "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
        "points": 1,
+       "help": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -734,8 +812,7 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_2-priority-pre-5",
@@ -744,16 +821,22 @@
         "5.OA.B.3"
        ],
        "prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
+       "form_prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "(0, 0),",
-       "answer_full": "(0, 0), (2, 6), (4, 12), (6, 18)",
        "accept": [
         "(0, 0),"
        ],
+       "paper_answer": "(0, 0),",
+       "answer_full": "(0, 0), (2, 6), (4, 12), (6, 18)",
        "points": 1,
+       "help": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -763,8 +846,7 @@
         "helper": "big"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-pre-5.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -781,33 +863,37 @@
        "ccss": [
         "5.OA.A.1"
        ],
-       "prompt": "Work from the inside out: [(7 + 3) × 5] − 6",
+       "prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 10",
-       "answer_full": "( ) = 10 · [ ] = 50 · Answer 44",
+       "answer": "( ) = 14",
        "accept": [
-        "( ) = 10"
+        "( ) = 14"
        ],
+       "paper_answer": "( ) = 14",
+       "answer_full": "( ) = 14 · Answer 56",
        "points": 1,
-       "read_aloud": "Say: \"Work from the inside out: [(7 + 3) × 5] − 6\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
         "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
         "week": "W11",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "LAD"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2": "3",
+        "2": "4",
         "3": "5",
-        "8": "7",
-        "4": "6"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-1.png"
+        "5": "9"
+       }
       },
       {
        "id": "G5_OA_2-priority-post-2",
@@ -816,16 +902,22 @@
         "5.OA.A.2"
        ],
        "prompt": "Write an expression: add 8 and 7, then multiply by 6.",
-       "kind": "text",
+       "form_prompt": "Write an expression: add 8 and 7, then multiply by 6. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6 ×",
-       "answer_full": "6 × (8 + 7)",
+       "answer": "6",
        "accept": [
-        "6 ×"
+        "6"
        ],
+       "paper_answer": "6 ×",
+       "answer_full": "6 × (8 + 7)",
        "points": 1,
+       "help": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -839,8 +931,7 @@
         "5": "6",
         "6": "7",
         "9": "8"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-2.png"
+       }
       },
       {
        "id": "G5_OA_2-priority-post-3",
@@ -848,17 +939,23 @@
        "ccss": [
         "5.OA.A.2"
        ],
-       "prompt": "Find the input. Rule + 8, output 65.",
+       "prompt": "Find the input. Rule + 8, output 35.",
+       "form_prompt": "Find the input. Rule + 8, output 35. The input is ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "57",
-       "answer_full": "57 (65 − 8)",
+       "answer": "27",
        "accept": [
-        "57"
+        "27"
        ],
+       "paper_answer": "27",
+       "answer_full": "27 (35 − 8)",
        "points": 1,
-       "read_aloud": "Say: \"Find the input. Rule + 8, output 65.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the input. Rule + 8, output 35.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the input. Rule + 8, output 35.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -870,10 +967,9 @@
        "how": "numbers changed",
        "numbers_changed": {
         "9": "8",
-        "45": "65",
-        "36": "57"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-3.png"
+        "45": "35",
+        "36": "27"
+       }
       },
       {
        "id": "G5_OA_2-priority-post-4",
@@ -882,16 +978,22 @@
         "5.OA.B.3"
        ],
        "prompt": "Start at 0. The rule is Add 5. Write the next terms.",
+       "form_prompt": "Start at 0. The rule is Add 5. Write the next terms.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "15, 20",
-       "answer_full": "15, 20",
        "accept": [
         "15, 20"
        ],
+       "paper_answer": "15, 20",
+       "answer_full": "15, 20",
        "points": 1,
+       "help": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -901,8 +1003,7 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_2-priority-post-5",
@@ -911,16 +1012,22 @@
         "5.OA.B.3"
        ],
        "prompt": "Look at the pairs. Complete the sentence.",
-       "kind": "text",
+       "form_prompt": "Look at the pairs. Complete the sentence. Each y is ___ times x.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3 times",
-       "answer_full": "3 times",
+       "answer": "3",
        "accept": [
-        "3 times"
+        "3"
        ],
+       "paper_answer": "3 times",
+       "answer_full": "3 times",
        "points": 1,
+       "help": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -930,8 +1037,7 @@
         "helper": "big"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-priority-post-5.png"
+       "numbers_changed": {}
       }
      ]
     }
@@ -1032,33 +1138,37 @@
        "ccss": [
         "5.OA.A.1"
        ],
-       "prompt": "Work from the inside out: [(7 + 3) × 4] − 5",
+       "prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 10",
-       "answer_full": "( ) = 10 · [ ] = 40 · Answer 35",
+       "answer": "( ) = 11",
        "accept": [
-        "( ) = 10"
+        "( ) = 11"
        ],
+       "paper_answer": "( ) = 11",
+       "answer_full": "( ) = 11 · Answer 33",
        "points": 1,
-       "read_aloud": "Say: \"Work from the inside out: [(7 + 3) × 4] − 5\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
         "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
         "week": "W11",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "LAD"
        },
        "how": "numbers changed",
        "numbers_changed": {
         "2": "3",
         "3": "4",
-        "8": "7",
-        "4": "5"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-1.png"
+        "5": "7"
+       }
       },
       {
        "id": "G5_OA_2-essential-pre-2",
@@ -1067,16 +1177,22 @@
         "5.OA.A.2"
        ],
        "prompt": "Write an expression: add 8 and 5, then multiply by 4.",
-       "kind": "text",
+       "form_prompt": "Write an expression: add 8 and 5, then multiply by 4. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4 ×",
-       "answer_full": "4 × (8 + 5)",
+       "answer": "4",
        "accept": [
-        "4 ×"
+        "4"
        ],
+       "paper_answer": "4 ×",
+       "answer_full": "4 × (8 + 5)",
        "points": 1,
+       "help": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write an expression: add 8 and 5, then multiply by 4.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -1090,8 +1206,7 @@
         "5": "4",
         "6": "5",
         "9": "8"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-2.png"
+       }
       },
       {
        "id": "G5_OA_2-essential-pre-3",
@@ -1100,16 +1215,22 @@
         "5.OA.A.2"
        ],
        "prompt": "Find the input. Rule + 8, output 25.",
+       "form_prompt": "Find the input. Rule + 8, output 25. The input is ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "17",
-       "answer_full": "17 (25 − 8)",
        "accept": [
         "17"
        ],
+       "paper_answer": "17",
+       "answer_full": "17 (25 − 8)",
        "points": 1,
+       "help": "Say: \"Find the input. Rule + 8, output 25.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the input. Rule + 8, output 25.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -1123,8 +1244,7 @@
         "9": "8",
         "45": "25",
         "36": "17"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-3.png"
+       }
       },
       {
        "id": "G5_OA_2-essential-pre-4",
@@ -1133,16 +1253,22 @@
         "5.OA.B.3"
        ],
        "prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
+       "form_prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "0, 4, 8, 12",
-       "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
        "accept": [
         "0, 4, 8, 12"
        ],
+       "paper_answer": "0, 4, 8, 12",
+       "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
        "points": 1,
+       "help": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -1152,8 +1278,7 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_2-essential-pre-5",
@@ -1162,16 +1287,22 @@
         "5.OA.B.3"
        ],
        "prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
+       "form_prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "(0, 0),",
-       "answer_full": "(0, 0), (2, 6), (4, 12), (6, 18)",
        "accept": [
         "(0, 0),"
        ],
+       "paper_answer": "(0, 0),",
+       "answer_full": "(0, 0), (2, 6), (4, 12), (6, 18)",
        "points": 1,
+       "help": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -1181,8 +1312,7 @@
         "helper": "big"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-pre-5.png"
+       "numbers_changed": {}
       }
      ]
     },
@@ -1199,33 +1329,37 @@
        "ccss": [
         "5.OA.A.1"
        ],
-       "prompt": "Work from the inside out: [(7 + 3) × 5] − 6",
+       "prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 10",
-       "answer_full": "( ) = 10 · [ ] = 50 · Answer 44",
+       "answer": "( ) = 14",
        "accept": [
-        "( ) = 10"
+        "( ) = 14"
        ],
+       "paper_answer": "( ) = 14",
+       "answer_full": "( ) = 14 · Answer 56",
        "points": 1,
-       "read_aloud": "Say: \"Work from the inside out: [(7 + 3) × 5] − 6\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
         "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
         "week": "W11",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "LAD"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "2": "3",
+        "2": "4",
         "3": "5",
-        "8": "7",
-        "4": "6"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-1.png"
+        "5": "9"
+       }
       },
       {
        "id": "G5_OA_2-essential-post-2",
@@ -1234,16 +1368,22 @@
         "5.OA.A.2"
        ],
        "prompt": "Write an expression: add 8 and 7, then multiply by 6.",
-       "kind": "text",
+       "form_prompt": "Write an expression: add 8 and 7, then multiply by 6. Expression: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6 ×",
-       "answer_full": "6 × (8 + 7)",
+       "answer": "6",
        "accept": [
-        "6 ×"
+        "6"
        ],
+       "paper_answer": "6 ×",
+       "answer_full": "6 × (8 + 7)",
        "points": 1,
+       "help": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write an expression: add 8 and 7, then multiply by 6.\" Point to the picture. Read the answer line: \"Expression: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -1257,8 +1397,7 @@
         "5": "6",
         "6": "7",
         "9": "8"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-2.png"
+       }
       },
       {
        "id": "G5_OA_2-essential-post-3",
@@ -1266,17 +1405,23 @@
        "ccss": [
         "5.OA.A.2"
        ],
-       "prompt": "Find the input. Rule + 8, output 65.",
+       "prompt": "Find the input. Rule + 8, output 35.",
+       "form_prompt": "Find the input. Rule + 8, output 35. The input is ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "57",
-       "answer_full": "57 (65 − 8)",
+       "answer": "27",
        "accept": [
-        "57"
+        "27"
        ],
+       "paper_answer": "27",
+       "answer_full": "27 (35 − 8)",
        "points": 1,
-       "read_aloud": "Say: \"Find the input. Rule + 8, output 65.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the input. Rule + 8, output 35.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the input. Rule + 8, output 35.\" Point to the picture. Read the answer line: \"The input is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-3.png",
        "source_lesson": {
         "id": "G5_1_step_function_machines",
         "title": "1-step function machines",
@@ -1288,10 +1433,9 @@
        "how": "numbers changed",
        "numbers_changed": {
         "9": "8",
-        "45": "65",
-        "36": "57"
-       },
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-3.png"
+        "45": "35",
+        "36": "27"
+       }
       },
       {
        "id": "G5_OA_2-essential-post-4",
@@ -1300,16 +1444,22 @@
         "5.OA.B.3"
        ],
        "prompt": "Start at 0. The rule is Add 5. Write the next terms.",
+       "form_prompt": "Start at 0. The rule is Add 5. Write the next terms.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "15, 20",
-       "answer_full": "15, 20",
        "accept": [
         "15, 20"
        ],
+       "paper_answer": "15, 20",
+       "answer_full": "15, 20",
        "points": 1,
+       "help": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Start at 0. The rule is Add 5. Write the next terms.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -1319,8 +1469,7 @@
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-4.png"
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_2-essential-post-5",
@@ -1329,16 +1478,22 @@
         "5.OA.B.3"
        ],
        "prompt": "Look at the pairs. Complete the sentence.",
-       "kind": "text",
+       "form_prompt": "Look at the pairs. Complete the sentence. Each y is ___ times x.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3 times",
-       "answer_full": "3 times",
+       "answer": "3",
        "accept": [
-        "3 times"
+        "3"
        ],
+       "paper_answer": "3 times",
+       "answer_full": "3 times",
        "points": 1,
+       "help": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
        "picture": true,
+       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -1348,8 +1503,7 @@
         "helper": "big"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "image": "/lessons/tests/g5-algebra/img/G5_OA_2-essential-post-5.png"
+       "numbers_changed": {}
       }
      ]
     }

@@ -6257,7 +6257,7 @@
         "paper": "g5-four-operations/standard-post.pdf",
         "key": "g5-four-operations/standard-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -6292,7 +6292,7 @@
         "paper": "g5-four-operations/priority-post.pdf",
         "key": "g5-four-operations/priority-post-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -6364,7 +6364,7 @@
         "paper": "g5-decimals/standard-post.pdf",
         "key": "g5-decimals/standard-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -6397,7 +6397,7 @@
         "paper": "g5-decimals/priority-post.pdf",
         "key": "g5-decimals/priority-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -6456,13 +6456,13 @@
         "paper": "g5-algebra/standard-pre.pdf",
         "key": "g5-algebra/standard-pre-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "g5-algebra/standard-post.pdf",
         "key": "g5-algebra/standard-post-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -6540,14 +6540,14 @@
        "pre": {
         "paper": "g5-fractions-a/standard-pre.pdf",
         "key": "g5-fractions-a/standard-pre-key.pdf",
-        "items": 7,
+        "items": 8,
         "pages": 2
        },
        "post": {
         "paper": "g5-fractions-a/standard-post.pdf",
         "key": "g5-fractions-a/standard-post-key.pdf",
-        "items": 7,
-        "pages": 2
+        "items": 8,
+        "pages": 3
        }
       }
      },
@@ -6567,13 +6567,13 @@
        "pre": {
         "paper": "g5-fractions-a/priority-pre.pdf",
         "key": "g5-fractions-a/priority-pre-key.pdf",
-        "items": 6,
+        "items": 8,
         "pages": 2
        },
        "post": {
         "paper": "g5-fractions-a/priority-post.pdf",
         "key": "g5-fractions-a/priority-post-key.pdf",
-        "items": 6,
+        "items": 8,
         "pages": 2
        }
       }
@@ -6593,13 +6593,13 @@
        "pre": {
         "paper": "g5-fractions-a/essential-pre.pdf",
         "key": "g5-fractions-a/essential-pre-key.pdf",
-        "items": 5,
+        "items": 7,
         "pages": 2
        },
        "post": {
         "paper": "g5-fractions-a/essential-post.pdf",
         "key": "g5-fractions-a/essential-post-key.pdf",
-        "items": 5,
+        "items": 7,
         "pages": 2
        }
       }
@@ -6799,7 +6799,7 @@
         "paper": "g5-converting-units/standard-post.pdf",
         "key": "g5-converting-units/standard-post-key.pdf",
         "items": 5,
-        "pages": 1
+        "pages": 2
        }
       }
      },
@@ -6844,7 +6844,7 @@
         "paper": "g5-converting-units/essential-post.pdf",
         "key": "g5-converting-units/essential-post-key.pdf",
         "items": 5,
-        "pages": 1
+        "pages": 2
        }
       }
      }
@@ -6956,13 +6956,13 @@
         "paper": "g5-statistics/standard-pre.pdf",
         "key": "g5-statistics/standard-pre-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "g5-statistics/standard-post.pdf",
         "key": "g5-statistics/standard-post-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -7052,13 +7052,13 @@
         "paper": "g5-shape/priority-pre.pdf",
         "key": "g5-shape/priority-pre-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "g5-shape/priority-post.pdf",
         "key": "g5-shape/priority-post-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        }
       }
      },
@@ -7074,13 +7074,13 @@
         "paper": "g5-shape/essential-pre.pdf",
         "key": "g5-shape/essential-pre-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        },
        "post": {
         "paper": "g5-shape/essential-post.pdf",
         "key": "g5-shape/essential-post-key.pdf",
         "items": 6,
-        "pages": 3
+        "pages": 2
        }
       }
      }
