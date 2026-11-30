@@ -20,6 +20,8 @@
 .ma-chev{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;transition:transform .15s}
 li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
 .ma-lr{display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:100%}
+/* phone: the unit list and the lessons stack, no sideways scroll */
+@media (max-width:700px){#maUnits{grid-template-columns:1fr !important;padding:14px 12px 30px !important}#maLessonList [data-lesson-row]{padding:8px !important}}
 </style>
 </head>
 <body><div id="pvbar" style="position:sticky;top:0;z-index:9990;background:#5B2A86;color:#fff;font:600 12px/1.4 system-ui,sans-serif;padding:7px 14px;text-align:center">UPDATED · Kindergarten to Grade 5 resequenced to CCSS Domains · Now with MW4K resources too · <a href="old/" style="color:#FFD84D;margin-left:10px">view the old site</a></div>
