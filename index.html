@@ -589,7 +589,7 @@ function MaIntervention() {
   const nSteps = x => x.rungs.reduce((a, r) => a + r.steps.length, 0);
   return React.createElement("div", { id: "maIntervention" },
     React.createElement("p", { id: "maBanner", style: { display: "flex", alignItems: "center", gap: 10, margin: "0 0 12px", padding: "10px 14px", borderRadius: 12, background: "#FFF4DC", color: "#5A3D00", fontSize: 17, border: "1px solid #E8D2A8" } },
-      React.createElement(MaIc, { n: "info", s: 20 }), React.createElement("span", null, React.createElement("b", null, "Give the strand test at the start of each unit."), " The result tells you where to start each student."),
+      React.createElement(MaIc, { n: "info", s: 20 }), React.createElement("span", null, React.createElement("b", null, "Give the strand assessment at the start of each unit."), " The result tells you where to start each student."),
       React.createElement("a", { href: "lessons/intervention/", "data-act": "allstrands", style: Object.assign({}, MA_B, { marginLeft: "auto", fontSize: 15 }) }, "All strands as a page")),
     React.createElement("div", { id: "maStrands", style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 10 } },
       strands.map(x => React.createElement("button", { key: x.id, "data-strand": x.id, "aria-pressed": x.id === sid, onClick: () => choose(x.id), title: x.about || x.name,
@@ -657,19 +657,16 @@ function MaStrand({ s, by, draft }) {
   const when = a && A ? React.createElement("section", { id: "maStrandWhen", style: MA_WHEN_BOX }, React.createElement(MaWhenHead, null),
     React.createElement("p", { style: { fontSize: 15.5, margin: "4px 0" } }, React.createElement("b", null, "Intervention pathway: "), A.WHEN.intervention.join(" ")),
     React.createElement("p", { style: { fontSize: 15.5, margin: "4px 0" } }, React.createElement("b", null, "Grade level pathway: "), A.WHEN.grade.join(" "))) : null;
-  const stL = a && A ? A.strandTest(T, s.id) : [];
-  const stPanel = a && A ? React.createElement("section", { id: "maStrandTest", "data-strand-test": s.id, className: "ma-stest" },
-    React.createElement("h4", null, React.createElement(MaIc, { n: "sheet", s: 26 }), "Strand test: ", s.name),
-    React.createElement("p", null, "Give it at the ", React.createElement("b", null, "start of each unit"), ". It shows where each student starts on this pathway."),
-    React.createElement("div", { className: "ma-tl" }, stL.length ? stL.map(l => React.createElement("a", { key: l.href, href: l.href, target: "_blank", rel: "noreferrer" }, l.label)) : React.createElement("span", null, "not published yet"))) : null;
-  const rungTests = r => { if (!a || !A) return null;
+  const stPanel = a && A && A.strandPanel ? React.createElement("div", { id: "maStrandTest", "data-strand-test": s.id, dangerouslySetInnerHTML: { __html: A.strandPanel(T, s.id, s.name, "Give it <b>at the start of each unit</b>. It shows where each student starts on this pathway.") } }) : null;
+  const sf = a && A && A.pick ? A.pick(A.strandTest(T, s.id)) : {};
+  const rungTests = r => { if (!a || !A || !A.strip) return null;
+    const rt = A.rungTests(T, s.id, r.grade, s.name), f = A.pick(rt);
     const ut = A.unitIds(T, s.id, r.grade).map(id => A.unitTests(T, id, "Standard")[0]).filter(Boolean);
-    const rt = A.rungTests(T, s.id, r.grade, s.name);
-    return { bar: React.createElement("div", { "data-rung-tests": r.grade, className: "ma-rtest" }, React.createElement("b", null, React.createElement(MaIc, { n: "sheet", s: 22 }), "Rung test"),
-        rt.length ? rt.map(l => React.createElement("a", { key: l.href, href: l.href, target: "_blank", rel: "noreferrer" }, l.label)) : React.createElement("span", null, "coming")),
-      opt: ut.length ? React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", margin: "6px 0" } }, React.createElement("b", { style: { fontSize: 15, marginRight: 4 } }, "Grade-level unit tests (optional)"),
-        ut.map(u => React.createElement("span", { key: u.unit, "data-unit-tests": u.unit, style: { display: "inline-flex", alignItems: "center", gap: 6, flexWrap: "wrap", marginRight: 10 } }, React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, u.unit, u.name ? " · " + u.name : ""),
-          u.links.map(l => React.createElement("a", { key: l.href, href: l.href, target: "_blank", rel: "noreferrer", style: MA_TB }, l.label))))) : null }; };
+    const ck = { key: "rung:" + s.id + ":" + r.grade, items: [{ label: "Strand assessment", when: "Before the unit (Form A or Form B)", href: sf.A || sf.B, kind: "strand" },
+      { label: "Rung pre-assessment", when: "First day", href: f.pre, kind: "unit" }, { label: "Rung post-assessment", when: "Last day", href: f.post, kind: "stop" }] };
+    return { bar: React.createElement("div", { dangerouslySetInnerHTML: { __html: A.strip(A.prePostSteps(rt, "Rung"), ck, ' data-rung-tests="' + r.grade + '"') } }),
+      opt: ut.length ? React.createElement("div", { dangerouslySetInnerHTML: { __html: '<details class="as-more" data-more-tests="' + r.grade + '"><summary>More assessments: grade level rung assessments (' + ut.length + ')</summary>' +
+        ut.map(u => { const g = A.pick(u.links); return '<div class="as-mrow"><b>' + u.unit + (u.name ? " · " + u.name : "") + '</b>' + A.btn("Pre-assessment", g.pre) + A.btn("Post-assessment", g.post) + A.keys([["Pre-assessment key", g.preKey], ["Post-assessment key", g.postKey]]) + '</div>'; }).join("") + '</details>' } }) : null }; };
   const vb = (f, t, sub) => React.createElement("button", { type: "button", "data-view": f ? "full" : "crit", "aria-pressed": full === f, onClick: () => pick(f), style: { font: "inherit", border: 0, borderLeft: f ? "2px solid var(--ink)" : 0, background: full === f ? "var(--ink)" : "var(--paper)", color: full === f ? "var(--paper)" : "var(--ink)", padding: "8px 16px", minHeight: 56, textAlign: "left", cursor: "pointer", display: "flex", flexDirection: "column", gap: 2 } }, React.createElement("b", { style: { fontSize: 16 } }, t), React.createElement("span", { style: { fontSize: 13, opacity: .85 } }, sub));
   return React.createElement("div", { id: "maStrand", "data-strand-view": s.id, "data-view": full ? "full" : "crit", style: { marginTop: 18 } },
     React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", margin: "0 0 4px" } },
@@ -786,6 +783,8 @@ function maStepsOf(pg, b) {
     if (u && u.kind ? wn(u.a) <= wn(w.wk) && wn(w.wk) <= wn(u.z) && (u.kind === "enrich") === (st.e != null) : String(st.b) === String(b)) out.push(Object.assign({}, st, { wk: w.wk }));
   return out;
 }
+// strandlib.norm (build_intervention_units.py): a lesson title -> its Strand Map unit (intervention_units.json lesson_unit)
+const maNorm = t => String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().replace(/([a-z])i[sz](e|es|ed|ing|ation)\b/g, "$1is$2").replace(/\b(centi|milli|kilo|)met(er|re)(s?)\b/g, "$1metre$3").replace(/colour/g, "color");
 function MaGradeLessons({ grade }) {
   const pg = PAC.grades[grade.id];
   const units = pg ? Object.entries(pg.units || {}).sort((x, y) => parseInt(x[1].a.slice(1), 10) - parseInt(y[1].a.slice(1), 10)) : [];
@@ -795,6 +794,18 @@ function MaGradeLessons({ grade }) {
   const choose = b => { setSel(b); maSet("awsaj_unit_" + grade.id, b); };
   if (!pg || !units.length) return React.createElement("p", { style: { padding: "28px 40px", fontSize: 16 } }, "No units planned for this grade yet.");
   const u = pg.units[sel] || units[0][1], steps = maStepsOf(pg, sel);
+  // Tim, 30 Nov: the domain blocks stay in teaching order; inside a block the lessons are grouped by math strand, each
+  // group with its assessment strip (strand, pre, post), one pacing switch, and the CCSS assessment as the block's STOP
+  const [pace, setPace] = React.useState(() => maGet("awsajAssess:pace", "Standard"));
+  const setP = v => { setPace(v); maSet("awsajAssess:pace", v); };
+  const asA = maUseAssess(), A = window.AwsajAssess, T = asA ? asA.T : {}, IU = asA ? asA.IU : {};
+  const LU = ((IU && IU.lesson_unit) || {})[grade.id] || {}, UN = (IU && IU.units) || {};
+  const groups = []; steps.forEach((st, i) => { const id = LU[maNorm(st.n)] || "", key = id || "other";
+    let gp = groups.find(x => x.key === key); if (!gp) { gp = { key, id, u: UN[id] || null, rows: [] }; groups.push(gp); } gp.rows.push([st, i]); });
+  const wnum = x => parseInt(String(x).slice(1), 10), wkNow = typeof trkCurrentWeek === "function" ? trkCurrentWeek() : "W01";
+  const exW = (pg.weeks || []).filter(w => w.exam && w.exam.t && wnum(w.wk) >= wnum(u.a) && wnum(w.wk) <= wnum(u.z) + 1);
+  const ex = exW.find(w => (DOMAINS[u.dom] || {}).name && String(w.exam.n).indexOf((DOMAINS[u.dom] || {}).name) >= 0) || exW[exW.length - 1];
+  const exHref = ex ? "https://drive.google.com/file/d/" + ex.exam.t[1] + "/view" : "";
   const code = (b, x) => (x.kind === "enrich" ? "E" : "D" + (units.filter(([, y]) => y.kind !== "enrich").findIndex(([c]) => c === b) + 1));
   return React.createElement("div", { id: "maUnits", style: { display: "grid", gridTemplateColumns: "minmax(260px, 360px) minmax(0, 1fr)", gap: 20, padding: "22px 40px 40px", alignItems: "start" } },
     React.createElement("div", { style: { display: "grid", gap: 8 } },
@@ -810,7 +821,8 @@ function MaGradeLessons({ grade }) {
           on && React.createElement(MaIc, { n: "right", s: 18 })); })),
     React.createElement("div", { id: "maLessonList", style: { display: "grid", gap: 8, minWidth: 0 } },
       React.createElement("p", { style: { fontSize: 15, fontWeight: 700, color: "var(--ink-2)", margin: "0 0 2px" } }, code(sel, u), " · ", u.n, " · ", u.a, "–", u.z),
-      steps.map((st, i) => { const cl = typeof customLesson === "function" ? customLesson(st.g || grade.id, st.n, u.kind ? (st.b == null ? undefined : st.b) : sel, st.s, st.wk) : null;
+      (() => {
+      const row = (st, i) => { const cl = typeof customLesson === "function" ? customLesson(st.g || grade.id, st.n, u.kind ? (st.b == null ? undefined : st.b) : sel, st.s, st.wk) : null;
         return React.createElement("div", { key: i, "data-lesson-row": i, style: { display: "flex", flexWrap: "wrap", alignItems: "center", gap: 12, minHeight: 60, padding: "8px 12px", border: "1px solid var(--line)", borderRadius: 14, background: "var(--paper)" } },
           React.createElement("span", { className: "mono", style: { minWidth: 28, fontSize: 15, fontWeight: 700, color: "var(--ink-2)", textAlign: "right" } }, i + 1),
           React.createElement("span", { style: { flex: "1 1 200px", minWidth: 0 } }, React.createElement("b", { style: { display: "block", fontSize: 16.5, fontWeight: 600 } }, st.n),
@@ -820,8 +832,29 @@ function MaGradeLessons({ grade }) {
             React.createElement("a", { href: cl.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": cl.path, title: "The lesson slides, with pens, tools and teacher notes", style: MA_PRI }, React.createElement(MaIc, { n: "play", s: 18 }), "Slides"),
             React.createElement("a", { href: cl.path + "#print", target: "_blank", rel: "noreferrer", "data-print-lesson": cl.path, title: "Print: tick the parts you want, then print or save as PDF", style: MA_B }, React.createElement(MaIc, { n: "print", s: 18 }), "Print"),
             React.createElement("a", { href: cl.path + "group.html", target: "_blank", rel: "noreferrer", "data-group-view": cl.path, title: "Group view: one page for the adult leading one group", style: MA_B }, React.createElement(MaIc, { n: "group", s: 18 }), "Group"))
-            : React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, "Not built yet")); }),
-      React.createElement(MaAssessWhen, { key: "aw" + grade.id + sel, grade: grade.id, b: sel }),
+            : React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, "Not built yet")); };
+      if (u.kind === "enrich" || !A || !A.strip) return steps.map(row);
+      return React.createElement(React.Fragment, null,
+        React.createElement("div", { "data-pace": pace, style: { display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", margin: "2px 0 4px" } },
+          React.createElement("b", { style: { fontSize: 15 } }, "Pacing for the unit assessments"),
+          React.createElement("span", { role: "group", "aria-label": "Pacing", style: { display: "inline-flex", border: "2px solid #0F7C7A", borderRadius: 10, overflow: "hidden" } },
+            ["Standard", "Priority", "Essential"].map(v => React.createElement("button", { key: v, type: "button", "data-pace-btn": v, "aria-pressed": pace === v, onClick: () => setP(v),
+              style: { font: "inherit", fontSize: 14, fontWeight: 700, border: 0, minHeight: 40, padding: "0 12px", cursor: "pointer", background: pace === v ? "#0F7C7A" : "var(--paper)", color: pace === v ? "#fff" : "#0F7C7A" } }, v)))),
+        groups.map(gp => { const uu = gp.u, sl = uu ? uu.strand_slug : "", ut = gp.id ? A.unitTests(T, gp.id, pace)[0] : null, f = A.pick(ut ? ut.links : []), sfm = sl ? A.pick(A.strandTest(T, sl)) : {};
+          const now = gp.rows.some(([st]) => st.wk === wkNow);
+          const steps3 = sl ? [A.strandStep(T, sl), ...A.prePostSteps(ut ? ut.links : [], "Unit")] : [];
+          const ck = { key: "unit:" + grade.id + ":" + (gp.id || sel) + ":" + pace, items: [{ label: "Strand assessment", when: "Before the unit (Form A or Form B)", href: sfm.A || sfm.B, kind: "strand" },
+            { label: "Unit pre-assessment (" + pace + ")", when: "First day", href: f.pre, kind: "unit" }, { label: "Unit post-assessment (" + pace + ")", when: "Last day", href: f.post, kind: "stop" },
+            { label: "CCSS assessment (domain exam)", when: "End of the domain", href: exHref, kind: "ccss" }] };
+          return React.createElement("details", { key: gp.key, "data-strand-group": sl || "other", open: now || groups.length === 1 || undefined, style: { border: "1px solid var(--line)", borderRadius: 14, background: "var(--paper)", padding: "8px 12px" } },
+            React.createElement("summary", { style: { cursor: "pointer", display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", minHeight: 48, listStyle: "none" } },
+              React.createElement("b", { style: { fontSize: 17.5 } }, uu ? uu.strand : "Other lessons in this unit"),
+              uu && React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, gp.id, " · ", uu.name, " · ", uu.weeks),
+              React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)", marginLeft: "auto" } }, gp.rows.length, gp.rows.length === 1 ? " lesson" : " lessons", now ? " · this week" : "")),
+            steps3.length ? React.createElement("div", { dangerouslySetInnerHTML: { __html: A.strip(steps3, ck, ' data-unit-assess="' + gp.id + '"') } }) : null,
+            React.createElement("div", { style: { display: "grid", gap: 8 } }, gp.rows.map(([st, i]) => row(st, i)))); }),
+        React.createElement("div", { className: "as-stopline", "data-block-stop": sel, dangerouslySetInnerHTML: { __html: "■ STOP: before the next domain, give the unit post-assessments and the CCSS assessment." + (exHref ? '<span class="as-btns">' + A.ccssBtn(exHref, "CCSS assessment: " + (ex.exam.n || "")) + "</span>" : "") } }));
+      })(),
       React.createElement(MaIvPanel, { key: grade.id + sel, grade: grade.id, b: sel }),
       React.createElement(MaGroupPlanner, { key: "gp" + grade.id, grade: grade.id })));
 }

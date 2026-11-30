@@ -18,7 +18,7 @@
   const assess = new Promise(res => { const sc = document.createElement('script'); sc.src = ROOT + 'lessons/tests/assess.js'; sc.onload = () => res(window.AwsajAssess.load(ROOT)); sc.onerror = () => res({ T: {}, IU: {} }); document.head.appendChild(sc); });
   Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] })), assess]).then(([pw, ix, AT]) => {
     const by = {}; (ix.lessons || []).forEach(l => { by[l.id] = l; });
-    const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the strand test${slug ? '' : ' (on each strand page)'}.</b> The result tells you where to start each student.${slug ? ' <a href="#pw-when">When to give each test</a>' : ''}</span></p>`;
+    const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the strand assessment${slug ? '' : ' (on each strand page)'}.</b> The result tells you where to start each student.${slug ? ' <a href="#pw-when">When to give each assessment</a>' : ''}</span></p>`;
     const draft = '';
     const s = slug && pw.strands.find(x => x.id === slug);
     if (!s) {
@@ -42,19 +42,25 @@
         lb(p + 'group.html', 'group', 'Group', 'Group view: one page for the adult leading one group', '', d) + `</div>`; };
     // assessments: the strand test (top), and on each rung its rung tests and the grade-level unit tests (optional)
     const A = window.AwsajAssess, T = AT.T || {};
-    const tl = l => `<a class="pw-btn pw-tb" href="${ROOT}${esc(l.href)}" target="_blank" rel="noreferrer">${esc(l.label)}</a>`;
-    const st0 = A ? A.strandTest(T, s.id) : [];
-    const stPanel = `<section class="pw-stest" id="pw-stest"><h2>${ic('file-check', 28)} Strand test: ${esc(s.name)}</h2><p>Give it at the <b>start of each unit</b>. It shows where each student starts on this pathway.</p>
-      <div class="pw-tl">${st0.length ? st0.map(tl).join('') : '<span class="pw-nb">coming</span>'}</div></section>`;
+    if (A && A.setPrefix) A.setPrefix(ROOT);              // the assessment links are site-relative
+    // the strand assessment once at the top (violet); every rung: its own strip and checklist (Tim, 30 Nov: layout E + F)
+    const stPanel = A && A.strandPanel ? `<div id="pw-stest">${A.strandPanel(T, s.id, s.name, 'Give it <b>at the start of each unit</b>. It shows where each student starts on this pathway.')}</div>` : '';
+    const sf = A && A.pick ? A.pick(A.strandTest(T, s.id)) : {};
     const when = `<section class="pw-when" id="pw-when"><h2>${ic('info', 20)} When to give the assessments</h2>
       <p><b>Intervention pathway</b> (this page): ${A ? A.WHEN.intervention.map(esc).join(' ') : ''}</p>
       <p><b>Grade level pathway</b>: ${A ? A.WHEN.grade.map(esc).join(' ') : ''}</p>
       </section>`;
-    const rungTests = r => { if (!A) return '';
-      const rt = A.rungTests(T, s.id, r.grade, s.name);
+    const rungTests = r => { if (!A || !A.strip) return '';
+      const rt = A.rungTests(T, s.id, r.grade, s.name), f = A.pick(rt);
       const ut = A.unitIds(T, s.id, r.grade).map(id => A.unitTests(T, id, 'Standard')[0]).filter(Boolean);
-      return { bar: `<div class="pw-rtest" data-rung-tests="${r.grade}"><b class="pw-rtl">${ic('file-check', 22)} Rung test</b>${rt.length ? rt.map(tl).join('') : '<span class="pw-nb">coming</span>'}</div>`,
-        opt: ut.length ? `<div class="pw-tests"><div class="pw-tl pw-opt-tests"><b>Grade-level unit tests (optional)</b>${ut.map(u => `<span class="pw-ut"><span>${esc(u.unit)}${u.name ? ' · ' + esc(u.name) : ''}</span>${u.links.map(tl).join('')}</span>`).join('')}</div></div>` : '' }; };
+      const ck = { key: 'rung:' + s.id + ':' + r.grade, items: [
+        { label: 'Strand assessment', when: 'Before the unit (Form A or Form B)', href: sf.A || sf.B, kind: 'strand' },
+        { label: 'Rung pre-assessment', when: 'First day', href: f.pre, kind: 'unit' },
+        { label: 'Rung post-assessment', when: 'Last day', href: f.post, kind: 'stop' }] };
+      return { bar: A.strip(A.prePostSteps(rt, 'Rung'), ck, ` data-rung-tests="${r.grade}"`),
+        opt: ut.length ? `<details class="as-more" data-more-tests="${r.grade}"><summary>More assessments: grade level rung assessments (${ut.length})</summary>` +
+          ut.map(u => { const g = A.pick(u.links);
+            return `<div class="as-mrow"><b>${esc(u.unit)}${u.name ? ' · ' + esc(u.name) : ''}</b>${A.btn('Pre-assessment', g.pre)}${A.btn('Post-assessment', g.post)}${A.keys([['Pre-assessment key', g.preKey], ['Post-assessment key', g.postKey]])}</div>`; }).join('') + '</details>' : '' }; };
     // Critical path (the power standards on the pacing guide) or the full chain; remembered on this device
     let full = false; try { full = localStorage.getItem('awsajPathway:view') === 'full'; } catch (e) { }
     const nX = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.connection).length, 0), nC = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical).length, 0), nA = s.rungs.reduce((a, r) => a + r.steps.length, 0);

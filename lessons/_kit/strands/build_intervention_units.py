@@ -91,6 +91,10 @@ def main():
     P = S.site_data()['PACING']['grades']
     by_title = {(x['grade'], S.norm(x['title'])): x['unit'] for x in pre if x['unit']}
     site = {}
+    lesson_unit = {}
+    for (gg0, t0), uid0 in sorted(by_title.items()):
+        gk0 = next((k for k, v in S.GID.items() if v == gg0), gg0)
+        lesson_unit.setdefault(gg0, {})[t0] = uid0
     for gk, G in P.items():
         gg = S.GID.get(gk, gk)
         for b, su in (G.get('units') or {}).items():
@@ -117,6 +121,9 @@ def main():
         'days_per_step': DAYS_PER_STEP,
         'strand_tests': {s['slug']: tests(s['slug']) for s in units['strands']},
         'site_units': site,
+        # each lesson's Strand Map unit (grade -> normalized title, strandlib.norm -> unit), so the site groups a domain block's
+        # lessons by strand (Tim, 30 Nov: domains in teaching order, strands inside)
+        'lesson_unit': lesson_unit,
         'units': out_units,
     }
     for d in (HERE, os.path.join(ROOT, 'lessons', 'intervention')):   # the site copy: lessons/intervention/ is published to main

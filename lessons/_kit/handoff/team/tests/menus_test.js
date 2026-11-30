@@ -131,7 +131,7 @@ async function site(b, W, H) {
   const labels = await p.evaluate(() => [...document.querySelectorAll('[data-pathway]')].map(b => b.textContent));
   ok(/^Grade level pathway/.test(labels[0]) && /^Intervention pathway/.test(labels[1]), `${L}: "Grade level pathway" | "Intervention pathway" ${JSON.stringify(labels)}`);
   await p.click('[data-pathway=intervention]'); await p.waitForSelector('#maStrands [data-strand]');
-  ok(await p.evaluate(() => /Give the strand test at the start of each unit\. The result tells you where to start each student\./.test((document.querySelector('#maBanner') || {}).textContent || '') && !/to be confirmed/i.test(document.body.innerText)), `${L}: the strand test banner, no "to be confirmed"`);
+  ok(await p.evaluate(() => /Give the strand assessment at the start of each unit\. The result tells you where to start each student\./.test((document.querySelector('#maBanner') || {}).textContent || '') && !/to be confirmed/i.test(document.body.innerText)), `${L}: the strand test banner, no "to be confirmed"`);
   const names = await p.evaluate(() => [...document.querySelectorAll('#maStrands [data-strand]')].map(b => b.dataset.strand + '=' + b.querySelector('b').textContent));
   ok(names.join('|') === STRANDS.map(([id, n]) => id + '=' + n).join('|'), `${L}: the 7 strands, names and slugs ${JSON.stringify(names)}`);
   await inv(p, `${L} intervention`);
@@ -177,7 +177,7 @@ async function site(b, W, H) {
   await inv(p, `${L} reload`);
   // ---- the static pages
   await p.goto(BASE + 'lessons/intervention/'); await p.waitForSelector('.pw-tile', { timeout: 10000 });
-  ok(await p.evaluate(n => document.querySelectorAll('.pw-tile').length === 7 && [...document.querySelectorAll('.pw-tile b')].map(b => b.textContent).join('|') === n && /Give the strand test/.test(document.body.innerText), STRANDS.map(x => x[1]).join('|')), `${L}: /lessons/intervention/ lists the 7 strands with the banner`);
+  ok(await p.evaluate(n => document.querySelectorAll('.pw-tile').length === 7 && [...document.querySelectorAll('.pw-tile b')].map(b => b.textContent).join('|') === n && /Give the strand assessment/.test(document.body.innerText), STRANDS.map(x => x[1]).join('|')), `${L}: /lessons/intervention/ lists the 7 strands with the banner`);
   await inv(p, `${L} intervention page`);
   await shot(p, `page-intervention-${W}`);
   await p.click('.pw-tile[data-strand=measurement]'); await p.waitForSelector('.pw-rung', { timeout: 10000 });
@@ -188,7 +188,7 @@ async function site(b, W, H) {
   ok(!miss2.length, `${L}: ladder page links are real lessons (${miss2.slice(0, 2).join(', ')})`);
   // strand tests (Phase 3): "When to give the assessments", Form A / B and keys, each a real file; a test row on every rung
   await p.waitForSelector('#pw-when', { timeout: 10000 });
-  const stl = await p.evaluate(() => ({ t: [...document.querySelectorAll('#pw-stest a.pw-btn, #pw-when a.pw-btn')].map(a => a.textContent + '=' + new URL(a.href).pathname), rungs: document.querySelectorAll('.pw-rung [data-rung-tests]').length }));
+  const stl = await p.evaluate(() => ({ t: [...document.querySelectorAll('#pw-stest a')].map(a => a.textContent + '=' + new URL(a.href).pathname), rungs: document.querySelectorAll('.pw-rung [data-rung-tests]').length }));
   ok(stl.t.length === 4 && stl.t.every(x => /^Form [AB]( key)?=\/lessons\/tests\/strand-measurement\/[AB](-key)?\.pdf$/.test(x) && fs.existsSync(path.join(ROOT, x.split('=')[1]))) && stl.rungs === 7, `${L}: ladder page strand test links and rung test rows ${JSON.stringify(stl)}`);
   await inv(p, `${L} ladder page`);
   await shot(p, `page-ladder-measurement-${W}`);

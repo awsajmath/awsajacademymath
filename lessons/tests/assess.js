@@ -13,7 +13,7 @@
   const gname = g => GNAME[g] || 'Grade ' + String(g).replace(/^G/, '');
   const href = p => (/^(lessons\/|https?:)/.test(p) ? p : T0 + p);
   const normG = g => { g = String(g == null ? '' : g).toUpperCase().replace(/^GRADE\s*/, ''); return g === 'PK4' ? 'PK' : /^\d$/.test(g) ? 'G' + g : g; };
-  const WORD = { pre: 'Pre-test', post: 'Post-test', paper: '', key: 'key', A: 'Form A', B: 'Form B' };
+  const WORD = { pre: 'Pre-assessment', post: 'Post-assessment', paper: '', key: 'key', A: 'Form A', B: 'Form B' };   // Tim, 30 Nov: "assessment", never "test"
 
   // every PDF in a files object, labeled from its keys: {pre: {paper, key}} or {pre, pre_key, post, post_key}
   function links(files, base) {
@@ -62,7 +62,7 @@
       }
     } else if (e && e.files) {
       for (const v of VORDER) if (e.files[v] && (!only || VER[v] === only)) {
-        const L = [{ label: 'Test', href: href(e.files[v]) }]; if (e.files[v + '_key']) L.push({ label: 'Key', href: href(e.files[v + '_key']) });
+        const L = [{ label: 'Assessment', href: href(e.files[v]) }]; if (e.files[v + '_key']) L.push({ label: 'Key', href: href(e.files[v + '_key']) });
         out.push({ version: VER[v], links: L });
       }
     }
@@ -99,11 +99,95 @@
   }
 
   const WHEN = {
-    grade: ['Day 1: the lesson pre-test for the unit, in the version that matches the student\'s pacing (Standard, Priority or Essential).',
-            'Last day: the lesson post-test, in the same version.'],
-    intervention: ['Day 1: the strand test for this unit\'s strand (alternate Form A and Form B from unit to unit), then the rung pre-test at the grade where the strand test places the student.',
-                   'Last day: the rung post-test.']
+    grade: ['Day 1: the unit pre-assessment, in the version that matches the student\'s pacing (Standard, Priority or Essential).',
+            'Last day: the unit post-assessment, in the same version, and at the end of the domain the CCSS assessment.'],
+    intervention: ['Day 1: the strand assessment for this unit\'s strand (alternate Form A and Form B from unit to unit), then the rung pre-assessment at the grade where the strand assessment places the student.',
+                   'Last day: the rung post-assessment.']
   };
 
-  window.AwsajAssess = { load, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN };
+  /* ---------- one look for every assessment on the site (Tim, 30 Nov: layout E with F's checklist) ----------
+     A strip of steps in teaching order (Before the unit: strand assessment, violet; First day: pre-assessment, teal;
+     Last day · STOP: post-assessment and the CCSS assessment, red), a Keys menu instead of key chips, and a Checklist
+     pop-up whose ticks are kept on this device only (no names, no records). Used by index.html and pathway.js. */
+  const esc = x => String(x == null ? '' : x).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  let PREFIX = '';                                        // a page under lessons/ sets it (../../) so site-relative links work
+  const url = h => (/^https?:/.test(h) ? h : PREFIX + h);
+  // a files list -> {pre, preKey, post, postKey, A, AKey, B, BKey, one, oneKey}
+  function pick(L) {
+    const o = {};
+    (L || []).forEach(l => { const t = l.label.toLowerCase(), k = / key$|^key$/.test(t);
+      const w = /^pre/.test(t) ? 'pre' : /^post/.test(t) ? 'post' : /^form a/.test(t) ? 'A' : /^form b/.test(t) ? 'B' : 'one';
+      o[w + (k ? 'Key' : '')] = l.href; });
+    return o;
+  }
+  const btn = (label, h, cls) => h ? `<a class="as-b${cls ? ' ' + cls : ''}" href="${esc(url(h))}" target="_blank" rel="noreferrer">${esc(label)}</a>` : '';
+  const keys = list => { list = list.filter(x => x[1]); return list.length ? `<details class="as-keys"><summary>Keys</summary><span class="as-menu">${list.map(([l, h]) => btn(l, h)).join('')}</span></details>` : ''; };
+  function ckDone(key) { try { return JSON.parse(localStorage.getItem('awsajAssess:ck:' + key) || '[]'); } catch (e) { return []; } }
+  function ckBtn(key, items) {
+    items = items.filter(x => x.href || x.note);
+    if (!items.length) return '';
+    const d = ckDone(key), n = items.filter(x => d.includes(x.label)).length;
+    return `<button type="button" class="as-ck" data-ck="${esc(key)}" data-ck-items="${esc(JSON.stringify(items))}" aria-haspopup="dialog" aria-expanded="false">Checklist <b>${n}/${items.length}</b></button>`;
+  }
+  // steps: [{kind: 'strand'|'unit'|'stop', when, what, html}]; ck: {key, items: [{label, href}]}
+  function strip(steps, ck, attrs) {
+    steps = steps.filter(Boolean);
+    if (!steps.length) return '';
+    return `<div class="as-strip"${attrs || ''}>` + steps.map((s, i) => `<div class="as-step as-${s.kind}"><div class="as-when"><span class="as-num">${i + 1}</span>${esc(s.when)}</div>` +
+      (s.what ? `<div class="as-what">${esc(s.what)}</div>` : '') + `<div class="as-btns">${s.html || '<span class="as-none">coming</span>'}</div></div>`).join('') +
+      (ck ? `<div class="as-ckwrap">${ckBtn(ck.key, ck.items)}</div>` : '') + '</div>';
+  }
+  // the strand assessment panel (violet), once at the top of a strand
+  function strandPanel(T, slug, name, note) {
+    const f = pick(strandTest(T, slug));
+    return `<section class="as-spanel" data-strand-assessment="${esc(slug)}"><h3>Strand assessment: ${esc(name)}</h3><p>${note || 'Give it <b>before each unit</b> of this strand. It shows where each student starts.'}</p>` +
+      `<div class="as-btns">${(f.A || f.B) ? btn('Form A', f.A, 'as-v') + btn('Form B', f.B, 'as-v') + keys([['Form A key', f.AKey], ['Form B key', f.BKey]]) : '<span class="as-none">coming</span>'}</div></section>`;
+  }
+  const strandStep = (T, slug, when) => { const f = pick(strandTest(T, slug));
+    return { kind: 'strand', when: when || 'Before the unit', what: 'Strand assessment', html: (f.A || f.B) ? btn('Form A', f.A, 'as-v') + btn('Form B', f.B, 'as-v') + keys([['Form A key', f.AKey], ['Form B key', f.BKey]]) : '' }; };
+  const prePostSteps = (L, what, ccss) => { const f = pick(L);
+    return [{ kind: 'unit', when: 'First day', what: 'Pre-assessment', html: f.pre ? btn(what + ' pre-assessment', f.pre) + keys([['Key', f.preKey]]) : '' },
+      { kind: 'stop', when: 'Last day · STOP', what: 'Before the next unit', html: (f.post ? btn(what + ' post-assessment', f.post) + keys([['Key', f.postKey]]) : '') + (ccss || '') }]; };
+  const ccssBtn = (h, label) => h ? `<a class="as-b as-r" href="${esc(h)}" target="_blank" rel="noreferrer">${esc(label || 'CCSS assessment')}</a>` : '';
+
+  // the checklist pop-up: anchored to its button (the site is shown inside a Google Site frame, so never fixed or centered)
+  let pop = null, popBtn = null;
+  function closePop() { if (pop) { pop.remove(); pop = null; } if (popBtn) { popBtn.setAttribute('aria-expanded', 'false'); popBtn = null; } }
+  function openPop(b) {
+    closePop();
+    let items = []; try { items = JSON.parse(b.dataset.ckItems || '[]'); } catch (e) { }
+    const key = b.dataset.ck, done = ckDone(key);
+    pop = document.createElement('div'); pop.className = 'as-pop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Assessment checklist');
+    pop.innerHTML = `<b class="as-ph">Assess this unit</b>` + items.map((x, i) => `<label class="as-pi as-${esc(x.kind || 'unit')}"><input type="checkbox" data-i="${i}"${done.includes(x.label) ? ' checked' : ''}><span>${esc(x.label)}${x.when ? `<small>${esc(x.when)}</small>` : ''}</span>` +
+      (x.href ? `<a href="${esc(url(x.href))}" target="_blank" rel="noreferrer">Open</a>` : '') + '</label>').join('') + '<p class="as-pn">Ticks are saved on this device only.</p>';
+    document.body.appendChild(pop);
+    const r = b.getBoundingClientRect(), W = pop.offsetWidth, sx = window.scrollX || 0, sy = window.scrollY || 0;
+    pop.style.left = Math.max(8 + sx, Math.min(r.left + sx, sx + document.documentElement.clientWidth - W - 8)) + 'px';
+    pop.style.top = (r.bottom + sy + 6) + 'px';
+    popBtn = b; b.setAttribute('aria-expanded', 'true');
+    pop.addEventListener('change', e => {
+      const c = e.target.closest('input[data-i]'); if (!c) return;
+      const it = items[+c.dataset.i], d = ckDone(key).filter(x => x !== it.label); if (c.checked) d.push(it.label);
+      try { localStorage.setItem('awsajAssess:ck:' + key, JSON.stringify(d)); } catch (er) { }
+      document.querySelectorAll('.as-ck[data-ck="' + (window.CSS && CSS.escape ? CSS.escape(key) : key) + '"] b').forEach(x => { x.textContent = items.filter(y => d.includes(y.label)).length + '/' + items.length; });
+    });
+    const f = pop.querySelector('input'); if (f) f.focus({ preventScroll: true });
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('.as-ck');
+    if (b) { e.preventDefault(); if (popBtn === b) closePop(); else openPop(b); return; }
+    if (pop && !pop.contains(e.target)) closePop();
+    const k = e.target.closest && e.target.closest('.as-keys');   // one Keys menu open at a time
+    document.querySelectorAll('.as-keys[open]').forEach(d => { if (d !== k) d.open = false; });
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) { const b = popBtn; closePop(); if (b) b.focus(); } });
+  // the stylesheet beside this script
+  (function css() {
+    const me = document.currentScript || [...document.scripts].find(x => /tests\/assess\.js/.test(x.src));
+    if (!me || document.querySelector('link[data-assess-css]')) return;
+    const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = me.src.replace(/assess\.js(\?.*)?$/, 'assess.css'); l.dataset.assessCss = '1'; document.head.appendChild(l);
+  })();
+
+  window.AwsajAssess = { load, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
+    pick, strip, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, setPrefix: p => { PREFIX = p || ''; } };
 })();
