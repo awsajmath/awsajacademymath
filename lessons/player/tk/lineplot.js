@@ -70,6 +70,7 @@
       if (s.title) g += W4.txt(W / 2, 444, s.title, W4.fitSize(s.title, W - 40, 24), 'w4-t');
       const H = this.Hh(s);
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Line plot">${g}</svg>`;
+      ctx.minFs = G < 36 ? 18 : 24;  // the number labels stay readable: the band asks for the height they need (tool audit D15)
       size(ctx, W, H);
     },
     add(ctx, k, d) {

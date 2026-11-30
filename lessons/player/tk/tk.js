@@ -290,6 +290,8 @@
       ctx._rq = requestAnimationFrame(() => { ctx._rq = 0; if (LIVE.has(ctx) && ctx.root.isConnected) ctx.draw(); });
     }
     let w = Math.max(10, Math.min(aw, Math.max(40, ah) * ctx.W / ctx.H));
+    // A+ grows every picture (tool audit A8): a tool with no text size of its own is drawn z times bigger, up to the room's width
+    if (!ctx.minFs && (ctx.z || 1) > 1) w = Math.min(aw, w * ctx.z);
     // readable: the picture is at least wide enough for its smallest text to show at txtPx (up to the room's width)
     const wMin = ctx.minFs > 0 ? Math.min(aw, ctx.W * txtPx(ctx) / ctx.minFs) : 0;
     // a little under (up to 15%) still fits the room: text a touch smaller beats a scrolling picture
