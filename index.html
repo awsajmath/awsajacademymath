@@ -21,7 +21,7 @@
 li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
 .ma-lr{display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:100%}
 /* phone: the unit list and the lessons stack, no sideways scroll */
-@media (max-width:700px){#maUnits{grid-template-columns:1fr !important;padding:14px 12px 30px !important}#maLessonList [data-lesson-row]{padding:8px !important}}
+@media (max-width:700px){.ma-toppw{flex:1 1 100%;order:5}.ma-toppw button{font-size:14px !important;padding:0 6px !important}#maUnits{grid-template-columns:1fr !important;padding:14px 12px 30px !important}#maLessonList [data-lesson-row]{padding:8px !important}}
 </style>
 </head>
 <body><div id="pvbar" style="position:sticky;top:0;z-index:9990;background:#5B2A86;color:#fff;font:600 12px/1.4 system-ui,sans-serif;padding:7px 14px;text-align:center">UPDATED · Kindergarten to Grade 5 resequenced to CCSS Domains · Now with MW4K resources too · <a href="old/" style="color:#FFD84D;margin-left:10px">view the old site</a></div>
@@ -541,8 +541,29 @@ function MaTopBar({ route, onGo }) {
           style: Object.assign({}, MA_B, { width: "100%", justifyContent: "flex-start", border: 0, minHeight: 48, background: curP === p ? "var(--bg)" : "transparent" }) }, React.createElement(MaIc, { n: icon }), label)),
         React.createElement("a", { role: "menuitem", href: "lessons/pd/", "data-act": "pd", onClick: () => setOpen(false),
           style: Object.assign({}, MA_B, { width: "100%", justifyContent: "flex-start", border: 0, borderTop: "1px solid var(--line)", borderRadius: 0, minHeight: 48, background: "transparent" }) }, React.createElement(MaIc, { n: "teach" }), "PD guides"))),
+    React.createElement(MaTopPathway, { onGo }),
     React.createElement("span", { style: { flex: 1 } }),
     React.createElement(TextSize, null));
+}
+// the two pathways, always at the top of every page (Tim, 30 Nov)
+function MaTopPathway({ onGo }) {
+  const rd = () => (maGet("awsaj_pathway", "grade") === "intervention" ? "intervention" : "grade");
+  const [pw, setPw] = React.useState(rd);
+  // shown only when the big switch is not in view (Tim, 30 Nov: "once they are not visible")
+  const [show, setShow] = React.useState(true);
+  React.useEffect(() => { const top = () => { const t = document.getElementById("maTop"); return t ? t.getBoundingClientRect().bottom : 0; };
+    const chk = () => { const b = document.querySelector("[data-pathway]"); let v = false;
+      if (b) { const r = b.getBoundingClientRect(); v = r.width > 0 && r.bottom > top() && r.top < innerHeight; } setShow(!v); };
+    chk(); addEventListener("scroll", chk, { passive: true }); addEventListener("resize", chk); const iv = setInterval(chk, 600);
+    return () => { removeEventListener("scroll", chk); removeEventListener("resize", chk); clearInterval(iv); }; }, []);
+  React.useEffect(() => { const f = () => setPw(rd()); window.addEventListener("awsaj-pathway", f); return () => window.removeEventListener("awsaj-pathway", f); }, []);
+  const go = v => { maSet("awsaj_pathway", v); setPw(v); window.dispatchEvent(new Event("awsaj-pathway")); onGo(null);
+    setTimeout(() => { const e = document.getElementById("maLessons"); if (e) e.scrollIntoView({ block: "start" }); }, 80); };
+  const B = (v, label, col) => React.createElement("button", { type: "button", "data-top-pathway": v, "aria-pressed": pw === v, onClick: () => go(v), title: "Show the " + label,
+    style: { flex: "1 1 0", fontFamily: "inherit", fontSize: 15, fontWeight: 700, minHeight: 44, padding: "0 14px", border: 0, borderRadius: 10, cursor: "pointer", whiteSpace: "nowrap",
+      background: pw === v ? col : "transparent", color: pw === v ? "#fff" : "var(--ink)" } }, label);
+  return React.createElement("div", { role: "group", "aria-label": "Pathway", className: "ma-toppw", hidden: !show, style: { display: show ? "inline-flex" : "none", gap: 4, padding: 3, border: "3px solid " + (pw === "intervention" ? "#6B4FBB" : "#1A1614"), borderRadius: 14, background: "var(--paper)" } },
+    B("grade", "Grade level pathway", "#1A1614"), B("intervention", "Intervention pathway", "#6B4FBB"));
 }
 
 // ---------- the home page: Lessons, with the Pathway switch
@@ -561,12 +582,13 @@ function MaPathwaySwitch({ value, onChange }) {
     React.createElement(MaIc, { n: icon, s: 28 }), React.createElement("span", { style: { display: "flex", flexDirection: "column" } },
       React.createElement("b", { style: { fontSize: 20 } }, label, value === id ? " ✓" : ""), React.createElement("small", { style: { fontSize: 14, opacity: 0.9 } }, value === id ? "You are viewing this pathway" : sub)));
   return React.createElement("div", { role: "group", "aria-label": "Pathway", id: "maPathway",
-      style: { position: "sticky", top: 0, zIndex: 20, display: "flex", gap: 6, flexWrap: "wrap", padding: 6, borderRadius: 18, background: "var(--paper)", border: "2px solid var(--ink)", boxShadow: "0 2px 10px rgba(0,0,0,.08)", margin: "0 0 12px", flex: "1 1 100%" } },
+      style: { display: "flex", gap: 6, flexWrap: "wrap", padding: 6, borderRadius: 18, background: "var(--paper)", border: "2px solid var(--ink)", boxShadow: "0 2px 10px rgba(0,0,0,.08)", margin: "0 0 12px", flex: "1 1 100%" } },
     B("grade", "Grade level pathway", "Switch to: today's curriculum, grade by grade", "grade", "#1A1614"), B("intervention", "Intervention pathway", "Switch to: 7 math strands, PK4 to Grade 5", "path", "#6B4FBB"));
 }
 function MaLessonNav({ onGo }) {
   const [pw, setPw] = React.useState(() => (maGet("awsaj_pathway", "grade") === "intervention" ? "intervention" : "grade"));
-  const pick = v => { setPw(v); maSet("awsaj_pathway", v); };
+  const pick = v => { setPw(v); maSet("awsaj_pathway", v); window.dispatchEvent(new Event("awsaj-pathway")); };
+  React.useEffect(() => { const f = () => setPw(maGet("awsaj_pathway", "grade") === "intervention" ? "intervention" : "grade"); window.addEventListener("awsaj-pathway", f); return () => window.removeEventListener("awsaj-pathway", f); }, []);
   return React.createElement("section", { id: "maLessons", "aria-label": "Lessons", style: { padding: "24px 40px 28px", background: "var(--paper)", borderBottom: "1px solid var(--line)" } },
     React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 16, flexWrap: "wrap", marginBottom: 18 } },
       React.createElement("h2", { className: "serif", style: { fontSize: 32, margin: 0, marginRight: "auto" } }, "Lessons"),

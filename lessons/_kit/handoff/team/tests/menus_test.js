@@ -287,7 +287,7 @@ async function streams(b, W, H) {
   await p.evaluate(() => { localStorage.setItem('awsaj_route', JSON.stringify({ g: 'G5' })); localStorage.setItem('awsaj_grade_sub_G5', JSON.stringify('weekly')); });
   await p.reload(); await p.waitForTimeout(2000);
   // (the "When to give the assessments" panels name both pathways on purpose: the curriculum lead, 28 Nov; the pacing labels must not)
-  const pg = await p.evaluate(() => { const c = document.body.cloneNode(true); c.querySelectorAll('[data-assess-when]').forEach(x => x.remove()); document.body.appendChild(c); c.style.position = 'absolute'; const t = c.innerText; c.remove(); return t; });
+  const pg = await p.evaluate(() => { const c = document.body.cloneNode(true); c.querySelectorAll('[data-assess-when], .ma-toppw').forEach(x => x.remove()); document.body.appendChild(c); c.style.position = 'absolute'; const t = c.innerText; c.remove(); return t; });
   ok(await p.evaluate(() => document.querySelectorAll('[data-assess-when]').length > 0), `${L}: pacing guide: "When to give the assessments" under each unit`);
   ok(/ESSENTIAL/.test(pg) && /ESSENTIAL \d+ · PICK ONE/.test(pg) && !/intervention/i.test(pg) && !/\bTA\b/.test(pg), `${L}: pacing guide: Essential labels, no "Intervention", no "TA"`);
   await shot5(p, `pacing-essential-${W}`);
