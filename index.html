@@ -777,9 +777,9 @@ function MaGroupPlanner({ grade }) {
 }
 
 // ---------- a grade: units and their lessons side by side
-function maStepsOf(pg, b) {
+function maStepsOf(pg, b, track) {        // track: standard (default), priority or essential pacing
   const wn = x => parseInt(String(x).slice(1), 10), u = pg.units[b], out = [];
-  for (const w of pg.weeks || []) for (const st of ((w.t || {}).standard || {}).st || [])
+  for (const w of pg.weeks || []) for (const st of ((w.t || {})[track || "standard"] || {}).st || [])
     if (u && u.kind ? wn(u.a) <= wn(w.wk) && wn(w.wk) <= wn(u.z) && (u.kind === "enrich") === (st.e != null) : String(st.b) === String(b)) out.push(Object.assign({}, st, { wk: w.wk }));
   return out;
 }
@@ -793,15 +793,21 @@ function MaGradeLessons({ grade }) {
   const [sel, setSel] = React.useState(() => { const v = maGet("awsaj_unit_" + grade.id, null); return v && pg && pg.units[v] ? v : cur; });
   const choose = b => { setSel(b); maSet("awsaj_unit_" + grade.id, b); };
   if (!pg || !units.length) return React.createElement("p", { style: { padding: "28px 40px", fontSize: 16 } }, "No units planned for this grade yet.");
-  const u = pg.units[sel] || units[0][1], steps = maStepsOf(pg, sel);
-  // Tim, 30 Nov: the domain blocks stay in teaching order; inside a block the lessons are grouped by math strand, each
-  // group with its assessment strip (strand, pre, post), one pacing switch, and the CCSS assessment as the block's STOP
   const [pace, setPace] = React.useState(() => maGet("awsajAssess:pace", "Standard"));
   const setP = v => { setPace(v); maSet("awsajAssess:pace", v); };
+  const trk = pace.toLowerCase();
+  const u = pg.units[sel] || units[0][1], steps = maStepsOf(pg, sel, trk);
+  // Tim, 30 Nov: the domain blocks stay in teaching order; inside a block the lessons are grouped by math strand, each
+  // group with its assessment strip (strand, pre, post), one pacing switch, and the CCSS assessment as the block's STOP
   const asA = maUseAssess(), A = window.AwsajAssess, T = asA ? asA.T : {}, IU = asA ? asA.IU : {};
   const LU = ((IU && IU.lesson_unit) || {})[grade.id] || {}, UN = (IU && IU.units) || {};
-  const groups = []; steps.forEach((st, i) => { const id = LU[maNorm(st.n)] || "", key = id || "other";
-    let gp = groups.find(x => x.key === key); if (!gp) { gp = { key, id, u: UN[id] || null, rows: [] }; groups.push(gp); } gp.rows.push([st, i]); });
+  const maGroups = list => { const gs = [];
+    list.forEach((st, i) => { if (st.f === "exam" || st.f === "map" || /^domain exam/i.test(st.n || "")) return; const id = LU[maNorm(st.n)] || "", key = id || "other";
+      let gp = gs.find(x => x.key === key); if (!gp) { gp = { key, id, u: UN[id] || null, rows: [] }; gs.push(gp); } gp.rows.push([st, i]); });
+    const main = gs.filter(g => g.id && g.rows.length >= 3), rest = gs.filter(g => !(g.id && g.rows.length >= 3));
+    if (rest.length) main.push({ key: "other", id: "", u: null, rows: rest.flatMap(g => g.rows).sort((x, y) => x[1] - y[1]) });
+    return main; };
+  const groups = maGroups(steps);
   const wnum = x => parseInt(String(x).slice(1), 10), wkNow = typeof trkCurrentWeek === "function" ? trkCurrentWeek() : "W01";
   const exW = (pg.weeks || []).filter(w => w.exam && w.exam.t && wnum(w.wk) >= wnum(u.a) && wnum(w.wk) <= wnum(u.z) + 1);
   const ex = exW.find(w => (DOMAINS[u.dom] || {}).name && String(w.exam.n).indexOf((DOMAINS[u.dom] || {}).name) >= 0) || exW[exW.length - 1];
@@ -816,15 +822,18 @@ function MaGradeLessons({ grade }) {
             border: on ? "2px solid var(--ink)" : "1px solid var(--line)", background: on ? "var(--bg)" : "var(--paper)" } },
           React.createElement("span", { className: "mono", style: { minWidth: 34, height: 30, borderRadius: 8, display: "grid", placeItems: "center", background: grade.color, color: grade.tone, fontSize: 13, fontWeight: 700 } }, code(b, x)),
           React.createElement("span", { style: { flex: 1, minWidth: 0 } }, React.createElement("b", { style: { display: "block", fontSize: 16, lineHeight: 1.2 } }, x.n),
-            React.createElement("span", { style: { fontSize: 13.5, color: "var(--ink-2)" } }, x.a, "–", x.z, " · ", maStepsOf(pg, b).length, " lessons")),
+            React.createElement("span", { style: { fontSize: 13.5, color: "var(--ink-2)" } }, x.a, "–", x.z, " · ", maStepsOf(pg, b, trk).length, " lessons"),
+            x.kind !== "enrich" && (() => { const sn = [...new Set(maGroups(maStepsOf(pg, b, trk)).filter(g => g.u).map(g => g.u.strand))];
+              return sn.length ? React.createElement("span", { "data-block-strands": b, style: { display: "block", fontSize: 13, color: "#0F7C7A", fontWeight: 600, marginTop: 2 } }, sn.join(" · ")) : null; })()),
           now && React.createElement("span", { style: { fontSize: 13, fontWeight: 700, background: "var(--yellow)", color: "#1A1614", borderRadius: 8, padding: "3px 8px" } }, "This week"),
           on && React.createElement(MaIc, { n: "right", s: 18 })); })),
     React.createElement("div", { id: "maLessonList", style: { display: "grid", gap: 8, minWidth: 0 } },
       React.createElement("p", { style: { fontSize: 15, fontWeight: 700, color: "var(--ink-2)", margin: "0 0 2px" } }, code(sel, u), " · ", u.n, " · ", u.a, "–", u.z),
       (() => {
-      const row = (st, i) => { const cl = typeof customLesson === "function" ? customLesson(st.g || grade.id, st.n, u.kind ? (st.b == null ? undefined : st.b) : sel, st.s, st.wk) : null;
+      let nRow = 0;
+      const row = (st, i, num) => { const cl = typeof customLesson === "function" ? customLesson(st.g || grade.id, st.n, u.kind ? (st.b == null ? undefined : st.b) : sel, st.s, st.wk) : null;
         return React.createElement("div", { key: i, "data-lesson-row": i, style: { display: "flex", flexWrap: "wrap", alignItems: "center", gap: 12, minHeight: 60, padding: "8px 12px", border: "1px solid var(--line)", borderRadius: 14, background: "var(--paper)" } },
-          React.createElement("span", { className: "mono", style: { minWidth: 28, fontSize: 15, fontWeight: 700, color: "var(--ink-2)", textAlign: "right" } }, i + 1),
+          React.createElement("span", { className: "mono", style: { minWidth: 28, fontSize: 15, fontWeight: 700, color: "var(--ink-2)", textAlign: "right" } }, num || i + 1),
           React.createElement("span", { style: { flex: "1 1 200px", minWidth: 0 } }, React.createElement("b", { style: { display: "block", fontSize: 16.5, fontWeight: 600 } }, st.n),
             React.createElement("span", { style: { fontSize: 13.5, color: "var(--ink-2)" } }, st.wk, (st.c || []).length ? " · " + st.c.join(" · ") : "", st.f === "committee" ? " · Common Core lesson to build" : "")),
           cl ? React.createElement(React.Fragment, null,
@@ -835,11 +844,11 @@ function MaGradeLessons({ grade }) {
             : React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, "Not built yet")); };
       if (u.kind === "enrich" || !A || !A.strip) return steps.map(row);
       return React.createElement(React.Fragment, null,
-        React.createElement("div", { "data-pace": pace, style: { display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", margin: "2px 0 4px" } },
-          React.createElement("b", { style: { fontSize: 15 } }, "Pacing for the unit assessments"),
-          React.createElement("span", { role: "group", "aria-label": "Pacing", style: { display: "inline-flex", border: "2px solid #0F7C7A", borderRadius: 10, overflow: "hidden" } },
-            ["Standard", "Priority", "Essential"].map(v => React.createElement("button", { key: v, type: "button", "data-pace-btn": v, "aria-pressed": pace === v, onClick: () => setP(v),
-              style: { font: "inherit", fontSize: 14, fontWeight: 700, border: 0, minHeight: 40, padding: "0 12px", cursor: "pointer", background: pace === v ? "#0F7C7A" : "var(--paper)", color: pace === v ? "#fff" : "#0F7C7A" } }, v)))),
+        React.createElement("div", { role: "tablist", "aria-label": "Pacing", "data-pace": pace, style: { display: "flex", gap: 4, borderBottom: "3px solid #0F7C7A", margin: "2px 0 6px", flexWrap: "wrap" } },
+          ["Standard", "Priority", "Essential"].map(v => React.createElement("button", { key: v, type: "button", role: "tab", "data-pace-btn": v, "aria-selected": pace === v, onClick: () => setP(v),
+            style: { font: "inherit", fontSize: 16, fontWeight: 700, border: "2px solid #0F7C7A", borderBottom: 0, borderRadius: "12px 12px 0 0", minHeight: 48, padding: "0 18px", cursor: "pointer",
+              background: pace === v ? "#0F7C7A" : "var(--paper)", color: pace === v ? "#fff" : "#0F7C7A" } }, v, " pacing ", React.createElement("span", { style: { fontWeight: 400, fontSize: 14 } }, "· ", maStepsOf(pg, sel, v.toLowerCase()).length, " lessons")))),
+        (() => { nRow = 0; return null; })(),
         groups.map(gp => { const uu = gp.u, sl = uu ? uu.strand_slug : "", ut = gp.id ? A.unitTests(T, gp.id, pace)[0] : null, f = A.pick(ut ? ut.links : []), sfm = sl ? A.pick(A.strandTest(T, sl)) : {};
           const now = gp.rows.some(([st]) => st.wk === wkNow);
           const steps3 = sl ? [A.strandStep(T, sl), ...A.prePostSteps(ut ? ut.links : [], "Unit")] : [];
@@ -848,11 +857,11 @@ function MaGradeLessons({ grade }) {
             { label: "CCSS assessment (domain exam)", when: "End of the domain", href: exHref, kind: "ccss" }] };
           return React.createElement("details", { key: gp.key, "data-strand-group": sl || "other", open: now || groups.length === 1 || undefined, style: { border: "1px solid var(--line)", borderRadius: 14, background: "var(--paper)", padding: "8px 12px" } },
             React.createElement("summary", { style: { cursor: "pointer", display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", minHeight: 48, listStyle: "none" } },
-              React.createElement("b", { style: { fontSize: 17.5 } }, uu ? uu.strand : "Other lessons in this unit"),
+              React.createElement("b", { style: { fontSize: 17.5 } }, uu ? uu.strand : "Review and support lessons"),
               uu && React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, gp.id, " · ", uu.name, " · ", uu.weeks),
               React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)", marginLeft: "auto" } }, gp.rows.length, gp.rows.length === 1 ? " lesson" : " lessons", now ? " · this week" : "")),
             steps3.length ? React.createElement("div", { dangerouslySetInnerHTML: { __html: A.strip(steps3, ck, ' data-unit-assess="' + gp.id + '"') } }) : null,
-            React.createElement("div", { style: { display: "grid", gap: 8 } }, gp.rows.map(([st, i]) => row(st, i)))); }),
+            React.createElement("div", { style: { display: "grid", gap: 8 } }, gp.rows.map(([st, i]) => row(st, i, ++nRow)))); }),
         React.createElement("div", { className: "as-stopline", "data-block-stop": sel, dangerouslySetInnerHTML: { __html: "■ STOP: before the next domain, give the unit post-assessments and the CCSS assessment." + (exHref ? '<span class="as-btns">' + A.ccssBtn(exHref, "CCSS assessment: " + (ex.exam.n || "")) + "</span>" : "") } }));
       })(),
       React.createElement(MaIvPanel, { key: grade.id + sel, grade: grade.id, b: sel }),
