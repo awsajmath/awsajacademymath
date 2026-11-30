@@ -4,7 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Awsaj Math Curriculum</title>
-<style>body{margin:0;padding:0}img{max-width:100%}</style>
+<style>body{margin:0;padding:0}img{max-width:100%}
+/* Intervention pathway on the home page (Tim, 29 Nov): the strand test and the rung tests stand out; rungs open and close */
+.ma-stest{background:#FFF1D6;border:3px solid #C98A12;border-radius:16px;padding:14px 16px;margin:10px 0 12px}
+.ma-stest h4{display:flex;align-items:center;gap:10px;font-size:22px;margin:0 0 4px;color:#6B4500}
+.ma-stest p{margin:0 0 10px;font-size:16px;color:#5A3D00}
+.ma-tl{display:flex;gap:10px;flex-wrap:wrap}
+.ma-stest .ma-tl a{display:inline-flex;align-items:center;min-height:52px;padding:0 18px;border-radius:12px;border:2px solid #C98A12;background:#fff;color:#6B4500;font-weight:700;font-size:17px;text-decoration:none}
+.ma-stest .ma-tl a:hover{background:#C98A12;color:#fff}
+.ma-rtest{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#E8F1FD;border:2px solid #2F6FCB;border-radius:12px;padding:8px 12px;margin:6px 0 8px}
+.ma-rtest b{display:inline-flex;align-items:center;gap:8px;font-size:18px;color:#1D4E9A;margin-right:4px}
+.ma-rtest a{display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border-radius:12px;border:2px solid #2F6FCB;background:#fff;color:#1D4E9A;font-weight:700;font-size:16px;text-decoration:none}
+.ma-rtest a:hover{background:#2F6FCB;color:#fff}
+.ma-rh{display:flex;align-items:center;gap:12px;width:100%;margin:0 0 4px;padding:0;border:0;background:none;font:inherit;color:inherit;cursor:pointer;text-align:left}
+.ma-chev{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;transition:transform .15s}
+li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
+.ma-lr{display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:100%}
+</style>
 </head>
 <body><div id="pvbar" style="position:sticky;top:0;z-index:9990;background:#5B2A86;color:#fff;font:600 12px/1.4 system-ui,sans-serif;padding:7px 14px;text-align:center">UPDATED · Kindergarten to Grade 5 resequenced to CCSS Domains · Now with MW4K resources too · <a href="old/" style="color:#FFD84D;margin-left:10px">view the old site</a></div>
 
@@ -625,40 +641,57 @@ function MaAssessWhen({ grade, b, compact }) {
   return React.createElement("section", { "data-assess-when": b, style: MA_WHEN_BOX }, React.createElement(MaWhenHead, null),
     gl, files[0], iv, files[1]);
 }
+const maUS = t => String(t).replace(/\b(R|r)ecognis/g, "$1ecogniz").replace(/\b(O|o)rganis/g, "$1rganiz").replace(/\b(C|c)olour/g, "$1olor").replace(/metre/g, "meter").replace(/Metre/g, "Meter").replace(/litre/g, "liter").replace(/Litre/g, "Liter");
 function MaStrand({ s, by, draft }) {
   // Critical path (the power standards on the pacing guide, Tim 28 Nov) or the full chain; remembered on this device
   const [full, setFull] = React.useState(() => { try { return localStorage.getItem("awsajPathway:view") === "full"; } catch (e) { return false; } });
   const pick = f => { setFull(f); try { localStorage.setItem("awsajPathway:view", f ? "full" : "crit"); } catch (e) { } };
+  // rungs closed by default (Tim, 29 Nov); the open ones are remembered on this device, the same list as the strand's own page
+  const OK = "awsajPathway:open:" + s.id, readOpen = () => { try { return JSON.parse(localStorage.getItem(OK) || "[]"); } catch (e) { return []; } };
+  const [openG, setOpenG] = React.useState(readOpen);
+  React.useEffect(() => { setOpenG(readOpen()); }, [s.id]);
+  const saveG = l => { setOpenG(l); try { localStorage.setItem(OK, JSON.stringify(l)); } catch (e) { } };
+  const tog = g => saveG(openG.includes(g) ? openG.filter(x => x !== g) : openG.concat([g]));
   const nX = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.connection).length, 0), nC = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical).length, 0), nA = s.rungs.reduce((a, r) => a + r.steps.length, 0);
   const a = maUseAssess(), A = window.AwsajAssess, T = a ? a.T : {};
   const when = a && A ? React.createElement("section", { id: "maStrandWhen", style: MA_WHEN_BOX }, React.createElement(MaWhenHead, null),
     React.createElement("p", { style: { fontSize: 15.5, margin: "4px 0" } }, React.createElement("b", null, "Intervention pathway: "), A.WHEN.intervention.join(" ")),
-    React.createElement("p", { style: { fontSize: 15.5, margin: "4px 0" } }, React.createElement("b", null, "Grade level pathway: "), A.WHEN.grade.join(" ")),
-    React.createElement(MaTestRow, { label: "Strand test · " + s.name, links: A.strandTest(T, s.id), empty: "not published yet" })) : null;
+    React.createElement("p", { style: { fontSize: 15.5, margin: "4px 0" } }, React.createElement("b", null, "Grade level pathway: "), A.WHEN.grade.join(" "))) : null;
+  const stL = a && A ? A.strandTest(T, s.id) : [];
+  const stPanel = a && A ? React.createElement("section", { id: "maStrandTest", "data-strand-test": s.id, className: "ma-stest" },
+    React.createElement("h4", null, React.createElement(MaIc, { n: "sheet", s: 26 }), "Strand test: ", s.name),
+    React.createElement("p", null, "Give it at the ", React.createElement("b", null, "start of each unit"), ". It shows where each student starts on this pathway."),
+    React.createElement("div", { className: "ma-tl" }, stL.length ? stL.map(l => React.createElement("a", { key: l.href, href: l.href, target: "_blank", rel: "noreferrer" }, l.label)) : React.createElement("span", null, "not published yet"))) : null;
   const rungTests = r => { if (!a || !A) return null;
     const ut = A.unitIds(T, s.id, r.grade).map(id => A.unitTests(T, id, "Standard")[0]).filter(Boolean);
-    return React.createElement("div", { "data-rung-tests": r.grade, style: { background: "var(--bg)", borderRadius: 10, padding: "2px 10px", margin: "4px 0 6px" } },
-      React.createElement(MaTestRow, { label: "Rung tests", links: A.rungTests(T, s.id, r.grade, s.name) }),
-      ut.length ? React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", margin: "6px 0" } }, React.createElement("b", { style: { fontSize: 15, marginRight: 4 } }, "Grade-level unit tests (optional)"),
+    const rt = A.rungTests(T, s.id, r.grade, s.name);
+    return { bar: React.createElement("div", { "data-rung-tests": r.grade, className: "ma-rtest" }, React.createElement("b", null, React.createElement(MaIc, { n: "sheet", s: 22 }), "Rung test"),
+        rt.length ? rt.map(l => React.createElement("a", { key: l.href, href: l.href, target: "_blank", rel: "noreferrer" }, l.label)) : React.createElement("span", null, "coming")),
+      opt: ut.length ? React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", margin: "6px 0" } }, React.createElement("b", { style: { fontSize: 15, marginRight: 4 } }, "Grade-level unit tests (optional)"),
         ut.map(u => React.createElement("span", { key: u.unit, "data-unit-tests": u.unit, style: { display: "inline-flex", alignItems: "center", gap: 6, flexWrap: "wrap", marginRight: 10 } }, React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, u.unit, u.name ? " · " + u.name : ""),
-          u.links.map(l => React.createElement("a", { key: l.href, href: l.href, target: "_blank", rel: "noreferrer", style: MA_TB }, l.label))))) : null); };
+          u.links.map(l => React.createElement("a", { key: l.href, href: l.href, target: "_blank", rel: "noreferrer", style: MA_TB }, l.label))))) : null }; };
   const vb = (f, t, sub) => React.createElement("button", { type: "button", "data-view": f ? "full" : "crit", "aria-pressed": full === f, onClick: () => pick(f), style: { font: "inherit", border: 0, borderLeft: f ? "2px solid var(--ink)" : 0, background: full === f ? "var(--ink)" : "var(--paper)", color: full === f ? "var(--paper)" : "var(--ink)", padding: "8px 16px", minHeight: 56, textAlign: "left", cursor: "pointer", display: "flex", flexDirection: "column", gap: 2 } }, React.createElement("b", { style: { fontSize: 16 } }, t), React.createElement("span", { style: { fontSize: 13, opacity: .85 } }, sub));
   return React.createElement("div", { id: "maStrand", "data-strand-view": s.id, "data-view": full ? "full" : "crit", style: { marginTop: 18 } },
     React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", margin: "0 0 4px" } },
       React.createElement("h3", { style: { fontSize: 22, margin: 0, display: "flex", alignItems: "center", gap: 10 } }, React.createElement(MaIc, { n: s.icon, s: 24 }), s.name),
       React.createElement("span", { style: { fontSize: 15, color: "var(--ink-2)", marginRight: "auto" } }, "PK4 to Grade 5, low to high"),
       React.createElement("a", { href: "lessons/intervention/" + s.id + "/", "data-act": "strandpage", style: Object.assign({}, MA_B, { fontSize: 15 }) }, "Open this ladder as a page")),
-    s.about && React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)", margin: "0 0 6px" } }, s.about), when,
+    s.about && React.createElement("p", { style: { fontSize: 15, color: "var(--ink-2)", margin: "0 0 6px" } }, s.about), stPanel, when,
     React.createElement("div", { role: "group", "aria-label": "Which steps", style: { display: "inline-flex", border: "2px solid var(--ink)", borderRadius: 14, overflow: "hidden", margin: "4px 0 12px" } }, vb(false, "Critical path", nC + " power standards + " + nX + " connections"), vb(true, "Full chain", "all " + nA + " steps")),
+    React.createElement("span", { style: { display: "inline-flex", gap: 8, margin: "4px 0 12px 10px", verticalAlign: "top" } },
+      React.createElement("button", { type: "button", "data-oc": "1", onClick: () => saveG(s.rungs.map(r => r.grade)), style: MA_TB }, "Open all"),
+      React.createElement("button", { type: "button", "data-oc": "0", onClick: () => saveG([]), style: MA_TB }, "Close all")),
     draft && React.createElement("p", { id: "maDraft", style: { fontSize: 14, color: "var(--ink-2)", margin: "0 0 10px" } }, React.createElement("b", null, "Draft:"), " chains being built. The steps will be ordered into prerequisite chains in a later phase."),
     React.createElement("ol", { style: { listStyle: "none", margin: 0, padding: 0, display: "grid", gap: 10 } },
-      s.rungs.map(r => { const g = GRADE_BY_ID[r.grade];
-        return React.createElement("li", { key: r.grade, "data-rung": r.grade, style: { border: "1px solid var(--line)", borderRadius: 14, background: "var(--paper)", padding: "10px 12px" } },
-          React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 12, marginBottom: 4 } },
+      s.rungs.map(r => { const g = GRADE_BY_ID[r.grade], on = openG.includes(r.grade), RT = rungTests(r) || { bar: null, opt: null };
+        return React.createElement("li", { key: r.grade, "data-rung": r.grade, "data-open": on ? "1" : "0", style: { border: "1px solid var(--line)", borderRadius: 14, background: "var(--paper)", padding: "10px 12px" } },
+          React.createElement("button", { type: "button", className: "ma-rh", "aria-expanded": on, onClick: () => tog(r.grade), title: on ? "Close this grade" : "Open this grade: its steps and lessons" },
             React.createElement("span", { style: { minWidth: 46, height: 46, borderRadius: 12, display: "grid", placeItems: "center", padding: "0 6px", background: g ? g.color : "var(--bg)", color: g ? g.tone : "var(--ink)", fontWeight: 800, fontSize: 18 } }, g ? maShort(g) : r.grade),
             React.createElement("b", { style: { fontSize: 18 } }, r.name),
-            React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, r.steps.filter(x => x.critical).length, " critical + ", r.steps.filter(x => x.connection).length, " connections · ", r.steps.length, " in the full chain")),
-          rungTests(r),
+            React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)", marginRight: "auto", textAlign: "left" } }, r.steps.filter(x => x.critical).length, " critical + ", r.steps.filter(x => x.connection).length, " connections · ", r.steps.length, " in the full chain"),
+            React.createElement("span", { className: "ma-chev", "aria-hidden": "true" }, React.createElement(MaIc, { n: "down", s: 22 }))),
+          RT.bar,
+          React.createElement("div", { hidden: !on }, RT.opt,
           React.createElement("ol", { style: { listStyle: "none", margin: 0, padding: 0 } },
             r.steps.filter(st => full || st.critical || st.connection).map(st => React.createElement("li", { key: st.level, "data-step": st.level, "data-kind": st.kind, "data-critical": st.critical ? 1 : 0, style: { borderTop: "1px solid var(--line)", padding: "8px 0" } },
               React.createElement("div", { style: { display: "flex", gap: 10, alignItems: "baseline", flexWrap: "wrap", marginBottom: 6 } },
@@ -670,8 +703,12 @@ function MaStrand({ s, by, draft }) {
                 l.map(x => React.createElement("a", { key: x.step, href: "lessons/intervention/" + x.strand + "/#step-" + x.step, target: "_blank", rel: "noreferrer", style: { display: "inline-block", margin: "2px 6px 2px 0", padding: "2px 8px", border: "1px solid var(--line)", borderRadius: 8, color: "var(--ink)", textDecoration: "none" } }, x.title, x.strand !== s.id ? " (another strand)" : "")))),
               React.createElement("div", { style: { display: "flex", gap: 8, flexWrap: "wrap" } },
                 st.lessons.map(id => { const l = by[id];
-                  return l ? React.createElement("a", { key: id, href: l.path + "#slides", target: "_blank", rel: "noreferrer", "data-lesson": id, title: "Open the lesson: " + l.title, style: Object.assign({}, MA_B, { fontSize: 15, minHeight: 50, padding: "0 12px", whiteSpace: "normal", textAlign: "left" }) }, React.createElement(MaIc, { n: "play", s: 16 }), l.title)
-                    : React.createElement("span", { key: id, style: { fontSize: 14, color: "var(--ink-2)" } }, id.replace(/_/g, " "), " (not built yet)"); }))))));
+                  return l ? React.createElement("span", { key: id, className: "ma-lr" }, st.lessons.length > 1 && React.createElement("b", { style: { flex: "1 1 100%", fontSize: 15 } }, maUS(l.title)),
+                      l.sheet && React.createElement("a", { href: l.path + "#sheet", target: "_blank", rel: "noreferrer", title: "The student sheet, in the lesson (Sheet view)", style: MA_B }, React.createElement(MaIc, { n: "sheet", s: 18 }), "Sheet"),
+                      React.createElement("a", { href: l.path + "#slides", target: "_blank", rel: "noreferrer", "data-lesson": id, title: "The lesson slides, with pens, tools and teacher notes", style: MA_PRI }, React.createElement(MaIc, { n: "play", s: 18 }), "Slides"),
+                      React.createElement("a", { href: l.path + "#print", target: "_blank", rel: "noreferrer", title: "Print: tick the parts you want, then print or save as PDF", style: MA_B }, React.createElement(MaIc, { n: "print", s: 18 }), "Print"),
+                      React.createElement("a", { href: l.path + "group.html", target: "_blank", rel: "noreferrer", title: "Group view: one page for the adult leading one group", style: MA_B }, React.createElement(MaIc, { n: "group", s: 18 }), "Group"))
+                    : React.createElement("span", { key: id, style: { fontSize: 14, color: "var(--ink-2)" } }, maUS(id.replace(/_/g, " ")), " (not built yet)"); })))))));
       })));
 }
 
