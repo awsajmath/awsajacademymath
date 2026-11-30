@@ -13,7 +13,9 @@
   };
   const ic = (n, s = 22) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${P[n] || P.dots}"/></svg>`;
   const GC = { PK: ['#F2C8A0', '#1A1614'], K: ['#F6C96A', '#1A1614'], G1: ['#E86A5C', '#FFF7F3'], G2: ['#9AB88B', '#0F1C10'], G3: ['#7A9AC2', '#0B1A2E'], G4: ['#C291B8', '#1A0F18'], G5: ['#8B7FC0', '#F5F3FB'] };
-  const top = `<nav class="pw-top"><a class="pw-btn" href="${ROOT}index.html">${ic('home')}Awsaj Math</a>${slug ? `<a class="pw-btn" href="${up}index.html">${ic('prev')}All strands</a>` : ''}</nav>`;
+  // the two pathways, always one tap apart (Tim, 30 Nov); this page is the Intervention pathway
+  const sw = `<div class="pw-switch" role="group" aria-label="Pathway"><a href="${ROOT}index.html#grade" data-pathway="grade" onclick="try{localStorage.setItem('awsaj_pathway','grade')}catch(e){}"><b>Grade level pathway</b><small>Switch to: today's curriculum, grade by grade</small></a><a aria-current="page" data-pathway="intervention"><b>Intervention pathway ✓</b><small>You are viewing this pathway</small></a></div>`;
+  const top = sw + `<nav class="pw-top"><a class="pw-btn" href="${ROOT}index.html">${ic('home')}Awsaj Math</a>${slug ? `<a class="pw-btn" href="${up}index.html">${ic('prev')}All strands</a>` : ''}</nav>`;
   // lessons/tests/assess.js: which assessment when, and the test files that exist (lessons/tests/index.json)
   const assess = new Promise(res => { const sc = document.createElement('script'); sc.src = ROOT + 'lessons/tests/assess.js'; sc.onload = () => res(window.AwsajAssess.load(ROOT)); sc.onerror = () => res({ T: {}, IU: {} }); document.head.appendChild(sc); });
   Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] })), assess]).then(([pw, ix, AT]) => {

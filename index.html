@@ -552,11 +552,15 @@ function maLoadPathways() {
   return MA_PW;
 }
 function MaPathwaySwitch({ value, onChange }) {
-  const B = (id, label, sub, icon) => React.createElement("button", { onClick: () => onChange(id), "data-pathway": id, "aria-pressed": value === id,
-    style: Object.assign({}, MA_B, { minHeight: 56, borderRadius: 14, padding: "0 20px", fontSize: 17, border: value === id ? "2px solid var(--ink)" : "1px solid var(--line-2)", background: value === id ? "var(--ink)" : "var(--paper)", color: value === id ? "#FBF7EF" : "var(--ink)" }) },
-    React.createElement(MaIc, { n: icon, s: 22 }), React.createElement("span", { style: { display: "flex", flexDirection: "column", alignItems: "flex-start" } }, label, React.createElement("small", { style: { fontSize: 13, fontWeight: 400, opacity: 0.85 } }, sub)));
-  return React.createElement("div", { role: "group", "aria-label": "Pathway", id: "maPathway", style: { display: "flex", gap: 8, flexWrap: "wrap" } },
-    B("grade", "Grade level pathway", "Today's curriculum, grade by grade", "grade"), B("intervention", "Intervention pathway", "7 strands, PK4 to Grade 5", "path"));
+  // Tim, 30 Nov: the two pathways always clear and one tap apart: a big two-part switch that stays at the top while scrolling
+  const B = (id, label, sub, icon, col) => React.createElement("button", { onClick: () => onChange(id), "data-pathway": id, "aria-pressed": value === id,
+    style: { flex: "1 1 260px", display: "flex", alignItems: "center", gap: 12, minHeight: 72, padding: "8px 18px", border: 0, borderRadius: 14, cursor: "pointer", fontFamily: "inherit", textAlign: "left",
+      background: value === id ? col : "transparent", color: value === id ? "#fff" : "var(--ink)", boxShadow: value === id ? "0 4px 14px rgba(0,0,0,.18)" : "none" } },
+    React.createElement(MaIc, { n: icon, s: 28 }), React.createElement("span", { style: { display: "flex", flexDirection: "column" } },
+      React.createElement("b", { style: { fontSize: 20 } }, label, value === id ? " ✓" : ""), React.createElement("small", { style: { fontSize: 14, opacity: 0.9 } }, value === id ? "You are viewing this pathway" : sub)));
+  return React.createElement("div", { role: "group", "aria-label": "Pathway", id: "maPathway",
+      style: { position: "sticky", top: 0, zIndex: 20, display: "flex", gap: 6, flexWrap: "wrap", padding: 6, borderRadius: 18, background: "var(--paper)", border: "2px solid var(--ink)", boxShadow: "0 2px 10px rgba(0,0,0,.08)", margin: "0 0 12px", flex: "1 1 100%" } },
+    B("grade", "Grade level pathway", "Switch to: today's curriculum, grade by grade", "grade", "#1A1614"), B("intervention", "Intervention pathway", "Switch to: 7 math strands, PK4 to Grade 5", "path", "#6B4FBB"));
 }
 function MaLessonNav({ onGo }) {
   const [pw, setPw] = React.useState(() => (maGet("awsaj_pathway", "grade") === "intervention" ? "intervention" : "grade"));
