@@ -131,11 +131,13 @@
     draw(ctx) {
       const { s, v } = ctx, L = lay(s), P = posOf(s, L), sel = ctx.sel || {}, np = pileOf(s).length;
       let g = `<rect class="eg-pile${sel.pile ? ' hi' : ''}" data-pile="1" x="${PILE.x}" y="${PILE.y}" width="${PILE.w}" height="${L.pileH}" rx="22"/>`;
-      g += T(PILE.x + 24, PILE.y + 22, done(s) && s.mode !== 'show' || s.mode === 'show' ? (np ? `Left over: ${ctx.shown('r') || !s.hasR ? np : '?'}` : 'Left over: none') : `To share: ${np}`, 22, 't-muted', 'start', 700);
+      const egRm = ctx.room ? ctx.room() : { w: 0 }, egS = egRm.w > 0 ? Math.max(1, Math.min(1.5, 16 / (20 * egRm.w / W))) : 1;   // labels grow in a small room (tool audit D15)
+      g += T(PILE.x + 24, PILE.y + 22, done(s) && s.mode !== 'show' || s.mode === 'show' ? (np ? `Left over: ${ctx.shown('r') || !s.hasR ? np : '?'}` : 'Left over: none') : `To share: ${np}`, Math.round(22 * egS), 't-muted', 'start', 700);
+      const rmE = ctx.room ? ctx.room() : { w: 0 }, nfs = rmE.w > 0 ? Math.max(20, Math.min(38, 16 / (rmE.w / W))) : 20;
       for (let k = 0; k < s.G; k++) {
         const [cx, cy] = L.plate(k), c = s.col['g' + k];
         g += `<g data-g="${k}"><circle class="eg-plate${sel.g === k ? ' sel' : ''}" cx="${cx}" cy="${cy}" r="${L.R}"${c ? ` style="fill:${esc(c)};fill-opacity:.35"` : ''}/><circle class="eg-rim" cx="${cx}" cy="${cy}" r="${L.R - 14}"/></g>`;
-        g += T(cx, cy + L.R + 18, String(inG(s, k).length), 20, 'eg-n');
+        g += T(cx, cy + L.R + 8 + nfs * 0.5, String(inG(s, k).length), nfs, 'eg-n');   // the count grows with a small room (tool audit D15)
       }
       s.items.forEach(it => {
         const [x, y] = P[it.id], c = s.col['i' + it.id] || RED, r = it.g < 0 ? IR : Math.min(IR, L.isp * 0.4);
