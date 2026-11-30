@@ -868,7 +868,7 @@ function MaGradeLessons({ grade }) {
             React.createElement("div", { style: { display: "grid", gap: 8 } }, gp.rows.map(([st, i]) => row(st, i, ++nRow)))); }),
         React.createElement("div", { className: "as-stopline", "data-block-stop": sel, dangerouslySetInnerHTML: { __html: "■ STOP: before the next domain, give the unit post-assessments and the CCSS assessment." + (exHref ? '<span class="as-btns">' + A.ccssBtn(exHref, "CCSS assessment: " + (ex.exam.n || "")) + "</span>" : "") } }));
       })(),
-      React.createElement(MaIvPanel, { key: grade.id + sel, grade: grade.id, b: sel }),
+      // the Intervention stream lives only on the Intervention pathway (Tim, 30 Nov)
       React.createElement(MaGroupPlanner, { key: "gp" + grade.id, grade: grade.id })));
 }
 

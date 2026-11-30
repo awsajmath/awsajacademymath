@@ -249,15 +249,10 @@ async function streams(b, W, H) {
   let { ctx, p } = await open(b, W, H);
   await home(p);
   await p.click('#maTop [data-grade=G5]'); await p.waitForSelector('#maUnits'); await p.waitForTimeout(300);
-  // the unit panel
-  await p.waitForSelector('#maIvPanel [data-iv-unit]', { timeout: 10000 });
+  // the Intervention stream is only on the Intervention pathway (Tim, 30 Nov): none on the Grade level pathway
+  await p.waitForSelector('[data-lesson-row]', { timeout: 10000, state: 'attached' });
+  ok(!(await p.$('#maIvPanel')), `${L}: no Intervention stream panel on the Grade level pathway`);
   const iu = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/intervention/intervention_units.json'), 'utf8'));
-  const pv = await p.evaluate(() => { const e = document.querySelector('#maIvPanel'); return { h: (e.querySelector('h3') || {}).textContent, units: e.dataset.units.split(' '),
-    strand: !!e.querySelector('[data-strand-link]'), tests: [...e.querySelector('[data-iv-unit]').querySelectorAll('[data-test]')].map(x => x.dataset.test + ':' + x.textContent),
-    rungs: [...e.querySelectorAll('[data-iv-unit] [data-iv-rung]')].map(x => x.dataset.ivRung) }; });
-  ok(/Intervention stream for this unit/.test(pv.h) && pv.units.length >= 1 && pv.units.every(u => iu.units[u] && iu.units[u].grade === 'G5'), `${L}: unit panel for G5 Sheet units ${pv.units.join(',')}`);
-  ok(pv.strand && pv.tests.filter(t => /^Paper/.test(t)).length === 2 && pv.tests.filter(t => /^Key/.test(t)).length === 2 && pv.tests.filter(t => /^Form:.*from the school Drive/.test(t)).length === 2, `${L}: strand link, pre/post paper + key, Form from the school Drive ${JSON.stringify(pv.tests)}`);
-  ok(pv.rungs.length > 0 && pv.rungs.every(g => ['PK', 'K', 'G1', 'G2', 'G3', 'G4'].includes(g)), `${L}: only lower grade rungs (${pv.rungs.length})`);
   // intervention units: same length, core first, 2 days a step
   const badU = [];
   Object.entries(iu.units).forEach(([id, u]) => u.rungs.forEach(r => {
@@ -267,7 +262,6 @@ async function streams(b, W, H) {
     if (r.steps.some(x => x.kind === 'optional') && r.next_unit.some(x => x.kind === 'core')) badU.push(id + ' ' + r.grade + ' optional taught before core');
   }));
   ok(Object.keys(iu.units).length >= 90 && !badU.length, `${L}: intervention_units.json: same length, core first, 2 days a step (${badU.slice(0, 3).join('; ')})`);
-  await p.click('#maIvPanel [data-iv-rung] summary'); await shot5(p, `unit-panel-${W}`, '#maIvPanel');
   await inv(p, `${L} unit panel`);
   // the group planner: levels, stream and taught by only; 1 to 4 groups; no name field
   await p.click('#maPlanner summary'); await p.waitForTimeout(150);
