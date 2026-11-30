@@ -21,6 +21,9 @@
   font-weight: 700; font-size: 15px; text-decoration: none; line-height: 1.15; }
 .as-b:hover { filter: brightness(1.12); }
 .as-b.as-v { background: var(--as-v); } .as-b.as-r { background: var(--as-r); }
+.as-b.as-key { background: var(--as-card); color: var(--as-t) !important; border: 2px solid currentColor; padding: 0 12px; }
+.as-strand .as-b.as-key, .as-spanel .as-b.as-key { color: var(--as-v) !important; }
+.as-stop .as-b.as-key { color: var(--as-r) !important; }
 .as-none { font-size: 14px; color: var(--as-ink2); }
 /* Keys: one small menu instead of key chips */
 .as-keys { position: relative; display: inline-block; }

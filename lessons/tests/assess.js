@@ -121,7 +121,8 @@
     return o;
   }
   const btn = (label, h, cls) => h ? `<a class="as-b${cls ? ' ' + cls : ''}" href="${esc(url(h))}" target="_blank" rel="noreferrer">${esc(label)}</a>` : '';
-  const keys = list => { list = list.filter(x => x[1]); return list.length ? `<details class="as-keys"><summary>Keys</summary><span class="as-menu">${list.map(([l, h]) => btn(l, h)).join('')}</span></details>` : ''; };
+  // keys show right on the cell as outline pills (Tim, 30 Nov: the Keys menu was hidden behind the cell)
+  const keys = list => list.filter(x => x[1]).map(([l, h]) => btn(l, h, 'as-key')).join('');
   function ckDone(key) { try { return JSON.parse(localStorage.getItem('awsajAssess:ck:' + key) || '[]'); } catch (e) { return []; } }
   function ckBtn(key, items) {
     items = items.filter(x => x.href || x.note);
