@@ -2941,7 +2941,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Compare fractions less than 1 | `G4_Compare_fractions_less_than_1` | W13 | 4.NF.A.2 | sampled | sampled |
 | Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W13 | 4.NF.A.2 | 3 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
 | Compare and order fractions greater than 1 | `G4_Compare_and_order_fractions_greater_than_1` | W13 | 4.NF.A.2 | 4 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.b, 4.NF.B.3 | sampled | sampled |
+| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.B, 4.NF.B.3 | sampled | sampled |
 | Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W13 | 4.NF.B.3 | 5 (4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Add fractions within 1 | `G4_Add_fractions_within_1` | W14 | 4.NF.B.3 | sampled | sampled |
 | Add fractions with total greater than 1 | `G4_Add_fractions_with_total_greater_than_1` | W14 | 4.NF.B.3 | sampled | sampled |
@@ -2965,7 +2965,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Compare fractions less than 1 | `G4_Compare_fractions_less_than_1` | W12 | 4.NF.A.2 | sampled | sampled |
 | Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W13 | 4.NF.A.2 | 3 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
 | Compare and order fractions greater than 1 | `G4_Compare_and_order_fractions_greater_than_1` | W13 | 4.NF.A.2 | 4 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.b, 4.NF.B.3 | sampled | sampled |
+| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.B, 4.NF.B.3 | sampled | sampled |
 | Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W14 | 4.NF.B.3 | 5 (4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Add fractions within 1 | `G4_Add_fractions_within_1` | W14 | 4.NF.B.3 | sampled | sampled |
 | Add fractions with total greater than 1 | `G4_Add_fractions_with_total_greater_than_1` | W14 | 4.NF.B.3 | 6 (4.NF.B.3; You Do 7; as in the lesson, no number to change) | 6 (You Do 8) |
@@ -2986,7 +2986,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Convert mixed numbers to improper fractions | `G4_Convert_mixed_numbers_to_improper_fractions` | W12 | 4.NF.B.3 | sampled | sampled |
 | Compare fractions less than 1 | `G4_Compare_fractions_less_than_1` | W12 | 4.NF.A.2 | 3 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
 | Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W13 | 4.NF.A.2 | 4 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.b, 4.NF.B.3 | 5 (4.NF.B.3.b, 4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.B, 4.NF.B.3 | 5 (4.NF.B.3.B, 4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W14 | 4.NF.B.3 | sampled | sampled |
 | Add fractions within 1 | `G4_Add_fractions_within_1` | W14 | 4.NF.B.3 | 6 (4.NF.B.3; You Do 6; as in the lesson, no number to change) | 6 (You Do 6) |
 | Add fractions with total greater than 1 | `G4_Add_fractions_with_total_greater_than_1` | W14 | 4.NF.B.3 | sampled | sampled |

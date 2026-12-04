@@ -106,7 +106,7 @@
      "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
      "week": "W13",
      "codes": [
-      "4.NF.B.3.b",
+      "4.NF.B.3.B",
       "4.NF.B.3"
      ],
      "tested": false
@@ -1054,7 +1054,7 @@
      "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
      "week": "W13",
      "codes": [
-      "4.NF.B.3.b",
+      "4.NF.B.3.B",
       "4.NF.B.3"
      ],
      "tested": false
@@ -1971,7 +1971,7 @@
      "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
      "week": "W13",
      "codes": [
-      "4.NF.B.3.b",
+      "4.NF.B.3.B",
       "4.NF.B.3"
      ],
      "tested": true
@@ -2308,7 +2308,7 @@
        "id": "G4_NF_1-essential-pre-5",
        "n": 5,
        "ccss": [
-        "4.NF.B.3.b",
+        "4.NF.B.3.B",
         "4.NF.B.3"
        ],
        "prompt": "Write 4/6 as a sum in two different ways.",
@@ -2617,7 +2617,7 @@
        "id": "G4_NF_1-essential-post-5",
        "n": 5,
        "ccss": [
-        "4.NF.B.3.b",
+        "4.NF.B.3.B",
         "4.NF.B.3"
        ],
        "prompt": "Complete the sum.",
