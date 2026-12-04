@@ -1,0 +1,10 @@
+G4 | W23 | none | - | Estimate area | wrm B8 S6 | ccss  | kind support_block
+G4 | W23 | none | - | Cubic centimetres | wrm B15 S1 | ccss 5.MD.C.3,5.MD.C.4 | kind standard
+G5 | W23 | none | - | Area of a parallelogram | wrm B10 S6 | ccss 3.MD.C.7 | kind standard
+G5 | W23 | none | - | Volume - counting cubes | wrm B10 S7 | ccss 5.MD.C.4 | kind standard
+G5 | W23 | none | - | Volume of a cuboid | wrm B10 S8 | ccss 5.MD.C.5 | kind standard
+K | W24 | none | - | Represent objects | wrm B1 S4 | ccss  | kind support_block
+G2 | W24 | none | - | Interpret bar charts | wrm B12 S3 | ccss 2.MD.D.10 | kind standard
+G2 | W24 | none | - | Turns and angles | wrm B11 S1 | ccss  | kind support_block
+G2 | W24 | none | - | Compare angles | wrm B11 S3 | ccss  | kind support_block
+G2 | W24 | none | - | Right angles | wrm B11 S2 | ccss  | kind support_block

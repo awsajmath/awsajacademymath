@@ -1,0 +1,10 @@
+G1 | W15 | none | - | Introduction to parts and whole | wrm B8 S1 | ccss 1.G.A.3 | kind intervention
+G1 | W15 | none | - | Use lines of symmetry to complete shapes | wrm B3 S6 | ccss 1.G.A.1,4.G.A.3 | kind standard
+G1 | W15 | none | - | Order lengths and heights | wrm B6 S4 | ccss  | kind support_block
+G1 | W15 | none | - | Four operations with lengths and heights | wrm B6 S5 | ccss  | kind support_block
+G2 | W15 | none | - | Subtract 10s across a 100 | wrm B2 S9 | ccss  | kind support_block
+G2 | W15 | none | - | Subtract two numbers (no exchange) | wrm B2 S12 | ccss  | kind support_block
+G2 | W15 | none | - | Compare lengths | wrm B5 S7 | ccss 2.MD.A.4 | kind standard
+G2 | W15 | none | - | Equivalent lengths (centimetres and millimetres) | wrm B5 S6 | ccss 2.MD.A.1,4.MD.A.1 | kind standard
+G2 | W15 | none | - | Equivalent lengths (metres and centimetres) | wrm B5 S5 | ccss 2.MD.A.1,4.MD.A.1 | kind standard
+G4 | W15 | none | - | Subtract fractions | wrm B4 S14 | ccss 4.NF.B.3 | kind standard

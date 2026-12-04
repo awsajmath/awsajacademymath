@@ -1,0 +1,10 @@
+G4 | W36 | none | - | Subtract decimals with different numbers of decimal places | wrm B12 S7 | ccss 4.NBT.B.4,5.NBT.B.7 | kind standard
+G5 | W36 | none | - | Percentage of an amount – multi-step | wrm B9 S8 | ccss 6.RP.A.3 | kind standard
+G5 | W36 | none | - | Percentage of an amount – one step | wrm B9 S7 | ccss 6.RP.A.3 | kind standard
+G5 | W36 | none | - | Percentages - missing values | wrm B9 S9 | ccss 6.RP.A.3 | kind standard
+G5 | W36 | none | - | Read and interpret pie charts | wrm B11 S3 | ccss 6.RP.A.3 | kind standard
+K | W37 | none | - | The number line | wrm B1 S15 | ccss  | kind support_block
+G3 | W37 | none | - | Write money using decimals | wrm B10 S1 | ccss 4.MD.A.2,4.NF.C.6 | kind standard
+G4 | W37 | none | - | Count through zero in multiples | wrm B13 S3 | ccss 6.NS.C.6 | kind standard
+G5 | W37 | none | - | Circles | wrm B12 S9 | ccss  | kind standard
+G5 | W37 | none | - | Draw pie charts | wrm B11 S5 | ccss 4.MD.C.6,6.RP.A.3 | kind standard

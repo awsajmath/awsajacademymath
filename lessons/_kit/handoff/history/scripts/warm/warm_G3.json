@@ -1,0 +1,1704 @@
+[
+ {
+  "id": "G3_Compare_and_order_non_unit_fractions",
+  "grade": "Grade 3",
+  "title": "Compare and order non-unit fractions",
+  "ccss": "3.NF.A.1, 3.NF.A.3.D",
+  "wrm": "WRM Year 3 · Spring Block 3 · Step 5",
+  "ican": "I can compare and order fractions with the same denominator or the same numerator.",
+  "prereq": "[{'q': 'What fraction is shaded? [picture] out of ', 'a': '2/7', 'slide': 'What fraction is shaded?', 'guide': ' Teaching point Name a shaded fraction. Teacher words “How many equal parts? How many shaded?” ELL access Frame: “___ out of ___ are shaded.” Tier 2 access Touch and count each part. Watch for Writing 2/5 (shaded over unshaded). Response: “The bottom is ALL the parts: 7.” If stuck Gate: if this is not secure, run the TA pre-teach first. '}, {'q': 'What fraction is NOT shaded? [picture] out of ', 'a': '5/7', 'slide': 'What fraction is not shaded?', 'guide': ' Teaching point Name the part not shaded. Teacher words “Count the white parts.” ELL access Pre-teach “not shaded” = white. Tier 2 access Cover the shaded parts. Watch for Writing 2/7 again. Response: “Count the white parts only.” '}, {'q': 'Which is the numerator? [picture] 3 8 ', 'a': '3 (the top number)', 'slide': 'In 3/8, which number is the numerator?', 'guide': ' Teaching point The numerator is the top number. Teacher words “Top is how many we have.” ELL access Point top: numerator. Point bottom: denominator. Chorus. Tier 2 access Forced choice: top or bottom? Watch for Choosing 8. Response: “The numerator is on top.” '}]",
+  "files": [
+   "defs/g3_compare_order_non_unit_fractions.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Add and subtract",
+   "Times",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "Write < or >. [picture]",
+     "a": "1/2 > 1/3",
+     "slide": "Write < or >: 1/2 ○ 1/3"
+    },
+    "high": {
+     "q": "Write < or >. [picture]",
+     "a": "1/8 < 1/5",
+     "slide": "Write < or >: 1/8 ○ 1/5"
+    }
+   },
+   {
+    "domain": "Add and subtract",
+    "low": {
+     "q": "45 + 30 =",
+     "a": "75",
+     "slide": "45 + 30 = ___"
+    },
+    "high": {
+     "q": "83 − 47 =",
+     "a": "36",
+     "slide": "83 − 47 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "5 × 4 =",
+     "a": "20",
+     "slide": "5 × 4 = ___"
+    },
+    "high": {
+     "q": "8 × 4 =",
+     "a": "32",
+     "slide": "8 × 4 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "5 nickels. ¢",
+     "a": "25¢",
+     "slide": "5 nickels = ___ cents"
+    },
+    "high": {
+     "q": "2 quarters and 3 nickels. ¢",
+     "a": "65¢",
+     "slide": "2 quarters and 3 nickels = ___ cents"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W08"
+ },
+ {
+  "id": "G3_Compare_and_order_mixed_numbers",
+  "grade": "Grade 3",
+  "title": "Compare and order mixed numbers",
+  "ccss": "3.NF.A.3, 4.NF.A.2",
+  "wrm": "WRM Year 4 · Spring Block 3 · Step 5",
+  "ican": "I can compare the wholes first, then the fractions, to compare and order mixed numbers.",
+  "prereq": "[{'q': 'Write < or >. [picture] ', 'a': '3/8 : 3/8 ○ 5/8', 'guide': ' Teaching point Same denominator: the greater numerator is greater. Teacher words “Same size parts. Which has more?” ELL access Frame: “5/8 is greater than 3/8.” Tier 2 access Shade 3/8 and 5/8 on two strips and compare. Watch for Writing 3/8 > 5/8. Response: “The open mouth eats the bigger number.” If stuck Gate: run the TA pre-teach (3/8 and 5/8 on bars) before the lesson. '}, {'q': 'Write < or >. 7 ◯ 4 ', 'a': '7 > 4', 'slide': 'Write : 7 ○ 4', 'guide': ' Teaching point Read and write < and >. Teacher words “Read it: 7 is greater than 4.” ELL access Chorus: “greater than”, “less than”, with a hand mouth. Tier 2 access Forced choice: point to the bigger number, then open the mouth to it. Watch for Writing 7 < 4. Response: “Which is bigger? The open side faces it.” '}, {'q': ' [picture] wholes and quarter ', 'a': '2 wholes and 1 quarter: 2 1/4', 'slide': 'What mixed number is shown?', 'guide': ' Teaching point A mixed number is wholes and a fraction. Teacher words “How many full bars? How many quarters more?” ELL access Frame: “___ wholes and ___ quarter.” Tier 2 access Touch each full bar and count: 1, 2. Then the part. Watch for Writing 9/4 or 2 1/3. Response: “Count the full bars, then the shaded parts of the last bar.” '}]",
+  "files": [
+   "defs/g3_compare_order_mixed_numbers.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Add",
+   "Times",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "What fraction is shaded? [picture] out of",
+     "a": "3/5",
+     "slide": "What fraction is shaded?"
+    },
+    "high": {
+     "q": "How many fifths make 1 whole? fifths",
+     "a": "5",
+     "slide": "How many fifths make 1 whole?"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "46 + 38 =",
+     "a": "84",
+     "slide": "46 + 38 = ___"
+    },
+    "high": {
+     "q": "345 + 278 =",
+     "a": "623",
+     "slide": "345 + 278 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 4 =",
+     "a": "24",
+     "slide": "6 × 4 = ___"
+    },
+    "high": {
+     "q": "8 × 7 =",
+     "a": "56",
+     "slide": "8 × 7 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "2 quarters. ¢",
+     "a": "50¢",
+     "slide": "2 quarters = ___ cents"
+    },
+    "high": {
+     "q": "3 quarters and 2 dimes. ¢",
+     "a": "95¢",
+     "slide": "3 quarters and 2 dimes = ___ cents"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G3_Convert_mixed_numbers_to_improper_fractions",
+  "grade": "Grade 3",
+  "title": "Convert mixed numbers to improper fractions",
+  "ccss": "3.NF.A.1, 4.NF.B.3.B",
+  "wrm": "WRM Year 4 · Spring Block 3 · Step 7",
+  "ican": "I can count all the equal parts to change a mixed number into an improper fraction.",
+  "prereq": "[{'q': 'How many fifths in 1 whole? [picture] fifths ', 'a': '5', 'slide': 'How many fifths in 1 whole?', 'guide': ' Teaching point The denominator is the parts in 1 whole. Teacher words “How many equal parts in this whole?” ELL access Frame: “There are 5 fifths in 1 whole.” Chorus it. Tier 2 access Touch and count each part. Watch for Saying 1 (one bar). Response: “Count the parts, not the bar.” '}, {'q': 'Count in 3s. [picture] ', 'a': '12, 15', 'slide': 'Count in 3s: 3, 6, 9, ___, ___', 'guide': ' Teaching point Count in the denominator to find the parts in the wholes. Teacher words “3, 6, 9… what comes next?” ELL access Choral count with a clap on each 3. Tier 2 access Times table square: read down the 3 column. Watch for Counting on by 1 (10, 11). Response: “Jump 3 each time.” If stuck Gate: if counting in 3s, 4s and 5s is not secure, give the times table square for the whole lesson. '}, {'q': 'Circle the mixed number. 7/4 1 3/4 ', 'a': '1 3/4', 'slide': 'Which is the mixed number: 7/4 or 1 3/4?', 'guide': ' Teaching point Know which is the mixed number. Teacher words “Which one has a whole number and a fraction?” ELL access Point to the whole number and say “whole”, the fraction and say “part”. Tier 2 access Forced choice: hold up each card, thumbs up or down. Watch for Circling 7/4 because the top is big. Response: “A mixed number has a whole number in front.” '}]",
+  "files": [
+   "defs/g3_convert_mixed_to_improper.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Add and subtract",
+   "Times",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "[picture]",
+     "a": "1",
+     "slide": "6/6 = ___ whole"
+    },
+    "high": {
+     "q": "[picture]",
+     "a": "2",
+     "slide": "10/5 = ___ wholes"
+    }
+   },
+   {
+    "domain": "Add and subtract",
+    "low": {
+     "q": "46 + 37 =",
+     "a": "83",
+     "slide": "46 + 37 = ___"
+    },
+    "high": {
+     "q": "412 − 175 =",
+     "a": "237",
+     "slide": "412 − 175 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "4 × 5 =",
+     "a": "20",
+     "slide": "4 × 5 = ___"
+    },
+    "high": {
+     "q": "7 × 8 =",
+     "a": "56",
+     "slide": "7 × 8 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "3 quarters (25¢ each). ¢",
+     "a": "75¢",
+     "slide": "3 quarters = ___ cents"
+    },
+    "high": {
+     "q": "How many quarters make $2? quarters",
+     "a": "8 quarters",
+     "slide": "$2 = ___ quarters"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G3_Equivalent_fractions_on_a_number_line",
+  "grade": "Grade 3",
+  "title": "Equivalent fractions on a number line",
+  "ccss": "3.NF.A.2, 3.NF.A.3.A",
+  "wrm": "WRM Year 4 · Spring Block 3 · Step 9",
+  "ican": "I can find equivalent fractions at the same point on two number lines.",
+  "prereq": "[{'q': 'Count in fifths. [picture] ', 'a': '2/5 and 4/5', 'slide': 'Complete the number line in fifths.', 'guide': ' Teaching point Count in unit fractions on a line. Teacher words “1 fifth, 2 fifths…” ELL access Choral count with a finger on each jump. Tier 2 access Count jumps, not ticks, with a finger. Watch for Writing 2/4. Response: “The bottom stays 5. Count on the top.” If stuck Gate: if students count ticks not jumps, practise on a 0 to 1 line first. '}, {'q': 'Equivalent means… the same value the same numbers ', 'a': 'the same value', 'slide': 'What does equivalent mean?', 'guide': ' Teaching point Equivalent means the same value. Teacher words “3 + 3 is equivalent to 5 + 1. Same value.” ELL access Pre-teach “value”: how much. Gesture equal with flat hands. Tier 2 access Forced choice: two options read aloud. Watch for Choosing “same numbers”. Response: “1/2 and 2/4: different numbers, same value.” '}, {'q': 'Count in quarters. [picture] ', 'a': '1 1/4 and 1 3/4', 'slide': 'Complete the number line from 1 to 2 in quarters.', 'guide': ' Teaching point Mixed numbers on a line from 1 to 2. Teacher words “After 1, count on in quarters.” ELL access Frame: “1 and ___ quarters.” Tier 2 access Count jumps from 1 aloud. Watch for Writing 1/4 under 1 1/4. Response: “We are past 1. Write the whole too.” '}]",
+  "files": [
+   "defs/g3_equivalent_fractions_on_a_number_line.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Add and subtract",
+   "Times",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "[picture]",
+     "a": "2/4",
+     "slide": "1/2 = ___/4"
+    },
+    "high": {
+     "q": "[picture]",
+     "a": "1 1/4",
+     "slide": "5/4 = 1 ___/4"
+    }
+   },
+   {
+    "domain": "Add and subtract",
+    "low": {
+     "q": "68 + 25 =",
+     "a": "93",
+     "slide": "68 + 25 = ___"
+    },
+    "high": {
+     "q": "632 − 457 =",
+     "a": "175",
+     "slide": "632 − 457 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "7 × 3 =",
+     "a": "21",
+     "slide": "7 × 3 = ___"
+    },
+    "high": {
+     "q": "6 × 8 =",
+     "a": "48",
+     "slide": "6 × 8 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "3 dimes. ¢",
+     "a": "30¢",
+     "slide": "3 dimes = ___ cents"
+    },
+    "high": {
+     "q": "4 quarters. $",
+     "a": "$1",
+     "slide": "4 quarters = $___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G3_Understand_improper_fractions",
+  "grade": "Grade 3",
+  "title": "Understand improper fractions",
+  "ccss": "3.NF.A.1, 3.NF.A.3.C",
+  "wrm": "WRM Year 4 · Spring Block 3 · Step 6",
+  "ican": "I can count equal parts past 1 whole and name an improper fraction.",
+  "prereq": "[{'q': 'How many thirds in 1 whole? [picture] thirds ', 'a': '3', 'slide': 'How many thirds in 1 whole?', 'guide': ' Teaching point The denominator is the parts in 1 whole. Teacher words “How many equal parts in this whole?” ELL access Frame: “There are 3 thirds in 1 whole.” Tier 2 access Touch and count each part. Watch for Saying 1 (one bar). Response: “Count the parts, not the bars.” '}, {'q': ' [picture] ', 'a': '1 whole', 'slide': '4/4 = ___ whole', 'guide': ' Teaching point n/n is 1 whole. Teacher words “4 out of 4 quarters. Is the whole shaded?” ELL access Chorus: “4 quarters is 1 whole.” Tier 2 access Shade 4/4 of a strip. Watch for Writing 4. Response: “All 4 parts make one whole: 1.” If stuck Gate: if n/n = 1 is not secure, run the TA pre-teach before the lesson. '}, {'q': 'Count in quarters. [picture] ', 'a': '3/4, 4/4', 'slide': 'Count in quarters: 1/4, 2/4, ___, ___', 'guide': ' Teaching point Count in unit fractions past 1. Teacher words “1 quarter, 2 quarters, 3 quarters…” ELL access Choral count with a clap on each quarter. Tier 2 access Count jumps along a 0 to 1 line with a finger. Watch for Writing 4/5 for the next one. Response: “The bottom stays 4. Only the top counts on.” '}]",
+  "files": [
+   "defs/g3_understand_improper_fractions.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Add and subtract",
+   "Times",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "[picture]",
+     "a": "1",
+     "slide": "3/3 = ___ whole"
+    },
+    "high": {
+     "q": "Write < or >. [picture]",
+     "a": "2 3/5 > 2 1/5",
+     "slide": "Write < or >: 2 3/5 ○ 2 1/5"
+    }
+   },
+   {
+    "domain": "Add and subtract",
+    "low": {
+     "q": "57 + 26 =",
+     "a": "83",
+     "slide": "57 + 26 = ___"
+    },
+    "high": {
+     "q": "506 − 248 =",
+     "a": "258",
+     "slide": "506 − 248 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "3 × 4 =",
+     "a": "12",
+     "slide": "3 × 4 = ___"
+    },
+    "high": {
+     "q": "9 × 6 =",
+     "a": "54",
+     "slide": "9 × 6 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "1 dollar. ¢",
+     "a": "100¢",
+     "slide": "1 dollar = ___ cents"
+    },
+    "high": {
+     "q": "$1 take away 35¢. ¢",
+     "a": "65¢",
+     "slide": "$1 − 35¢ = ___ cents"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G3_Add_fractions_and_mixed_numbers",
+  "grade": "Grade 3",
+  "title": "Add fractions and mixed numbers",
+  "ccss": "3.NF.A.1, 4.NF.B.3",
+  "wrm": "WRM Year 4 · Spring Block 3 · Step 12",
+  "ican": "I can add a fraction to a whole number or a mixed number.",
+  "prereq": "[{'q': 'Split it into a whole and a fraction. [picture] ', 'a': '3 and 2/5', 'slide': 'Split 3 2/5 into a whole and a fraction.', 'guide': ' Teaching point A mixed number is a whole and a fraction. Teacher words “Split 3 2/5 into a whole and a fraction.” ELL access Point to the 3 and say “whole”, point to 2/5 and say “fraction”. Frame: “3 2/5 is 3 and 2/5.” Tier 2 access Give 3 whole fraction strips and 2 fifth pieces; students push the wholes to one side and the fifths to the other. Watch for Writing 3 and 5, or 32 and 5. Response: “The whole is the big number. The fraction keeps its top and bottom.” If stuck Gate: run the TA pre-teach part-whole model before the lesson. '}, {'q': ' [picture] ', 'a': '4/5', 'slide': '2/5 + 2/5 = ___', 'guide': ' Teaching point Add same-denominator fractions (Step 11). Teacher words “Which number stays the same?” ELL access Pre-teach “numerator” (top) and “denominator” (bottom) with a point. Frame: “2 fifths + 2 fifths = 4 fifths.” Tier 2 access Shade 2 then 2 more on one fifths strip and count the shaded parts. Watch for Writing 4/10 (adding the denominators). Response: “The parts are still fifths. Only count how many.” '}, {'q': 'Write as a mixed number. [picture] ', 'a': '1 2/5', 'slide': '7/5 = ___ (as a mixed number)', 'guide': ' Teaching point Improper to mixed: 7/5 = 1 2/5. Teacher words “5 fifths make 1 whole. 2 fifths more.” ELL access Teach the gesture: hands round a circle for “1 whole”. Frame: “7 fifths is 1 whole and 2 fifths.” Tier 2 access Count fifths on a number line past 1, or fill one fifths strip and put the extra 2 on a second strip. Watch for Writing 1 7/5 or 2/5. Response: “Take 5 fifths out to make the whole. What is left?” '}]",
+  "files": [
+   "defs/g3_add_fractions_and_mixed_numbers.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "[picture]",
+     "a": "5/6",
+     "slide": "2/6 + 3/6 = ___"
+    },
+    "high": {
+     "q": "[picture]",
+     "a": "9/10",
+     "slide": "4/10 + 5/10 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "25 + 10 =",
+     "a": "35",
+     "slide": "25 + 10 = ___"
+    },
+    "high": {
+     "q": "345 + 30 =",
+     "a": "375",
+     "slide": "345 + 30 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "4 × 5 =",
+     "a": "20",
+     "slide": "4 × 5 = ___"
+    },
+    "high": {
+     "q": "8 × 3 =",
+     "a": "24",
+     "slide": "8 × 3 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "1 kg = g",
+     "a": "1,000",
+     "slide": "1 kg = ___ g"
+    },
+    "high": {
+     "q": "Half of 1 kg. g",
+     "a": "500",
+     "slide": "Half of 1 kg = ___ g"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G3_Add_two_or_more_fractions",
+  "grade": "Grade 3",
+  "title": "Add two or more fractions",
+  "ccss": "3.NF.A.1, 4.NF.B.3",
+  "wrm": "WRM Year 4 · Spring Block 3 · Step 11",
+  "ican": "I can add fractions with the same denominator.",
+  "prereq": "[{'q': 'Count in fifths. [picture] ', 'a': '3/5, 4/5', 'slide': 'Count in fifths: 1/5, 2/5, ___, ___', 'guide': ' Teaching point Count in unit fractions. Teacher words “1 fifth, 2 fifths, 3 fifths…” ELL access Choral count with a clap on each fifth. Frame: “After 2 fifths comes ___ fifths.” Tier 2 access Count along a fifths strip, pointing. Watch for Writing 3/6, 4/7 (changing the denominator). Response: “We are counting fifths. The bottom stays 5.” '}, {'q': ' [picture] equal parts. shaded. ', 'a': '7 equal parts, 2 shaded (2/7)', 'slide': 'How many equal parts? How many are shaded?', 'guide': ' Teaching point The denominator is the number of equal parts in one whole. Teacher words “How many equal parts? How many shaded?” ELL access Point: “denominator = bottom = parts in the whole.” Tier 2 access Give a strip folded into 7; students touch and count every part, then the shaded ones. Watch for Writing 2/5 (counting only the unshaded parts as the bottom). Response: “Count all the parts for the bottom number.” If stuck Gate: fold a strip into 7; shade 2; name it 2/7. '}, {'q': 'Is this more than 1 whole? [picture] Yes No ', 'a': 'Yes (5/5 = 1, then 1/5 more)', 'slide': 'Is 6/5 more than 1 whole?', 'guide': ' Teaching point An improper fraction is more than 1. Teacher words “How many fifths make 1? So is 6/5 more than 1?” ELL access Pre-teach “more than” and “whole” with a gesture: hands wide for more. Frame: “6/5 is more than 1 because ___.” Tier 2 access Show 5/5 = 1 whole bar, then 1 fifth more. Watch for Saying No because 6 and 5 are close. Response: “5 fifths fill one bar. Is there any left over?” '}]",
+  "files": [
+   "defs/g3_add_two_or_more_fractions.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "What fraction is shaded? [picture] out of",
+     "a": "1/4 (1 out of 4)",
+     "slide": "What fraction is shaded?"
+    },
+    "high": {
+     "q": "Circle the bigger fraction. 1/2 1/4",
+     "a": "1/2",
+     "slide": "Which is bigger: 1/2 or 1/4?"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "3 + 4 =",
+     "a": "7",
+     "slide": "3 + 4 = ___"
+    },
+    "high": {
+     "q": "230 + 40 =",
+     "a": "270",
+     "slide": "230 + 40 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "3 × 4 =",
+     "a": "12",
+     "slide": "3 × 4 = ___"
+    },
+    "high": {
+     "q": "6 × 5 =",
+     "a": "30",
+     "slide": "6 × 5 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "1 m = cm",
+     "a": "100",
+     "slide": "1 m = ___ cm"
+    },
+    "high": {
+     "q": "Half of 1 m. cm",
+     "a": "50",
+     "slide": "Half of 1 m = ___ cm"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G3_Equivalent_fraction_families",
+  "grade": "Grade 3",
+  "title": "Equivalent fraction families",
+  "ccss": "3.NF.A.3.B, 4.NF.A.1",
+  "wrm": "WRM Year 4 · Spring Block 3 · Step 10",
+  "ican": "I can split every part equally to find a family of equivalent fractions.",
+  "prereq": "[{'q': 'Same amount shaded? [picture] [picture] Yes No ', 'a': 'Yes: 1/2 = 2/4', 'slide': '1/2 and 2/4: same amount shaded?', 'guide': ' Teaching point Equivalent means the same amount. Teacher words “Does the shading end in the same place?” ELL access Frame: “1/2 and 2/4 are the same amount.” Run a finger along both bars. Tier 2 access Lay one paper strip on top of the other to compare. Watch for Saying no because 2/4 has more parts. Response: “More parts, but is the shaded amount the same?” If stuck Gate: if equivalent is not secure, run the TA pre-teach (1/2 to 2/4 to 3/6) before the lesson. '}, {'q': ' [picture] equal parts. shaded. ', 'a': '6 equal parts, 2 shaded (2/6)', 'slide': 'How many equal parts? How many are shaded?', 'guide': ' Teaching point Count all the equal parts, then the shaded parts. Teacher words “How many equal parts? How many shaded?” ELL access Frame: “There are ___ equal parts. ___ are shaded.” Tier 2 access Touch and count each part; tick each shaded part. Watch for Counting only the white parts (4). Response: “All the parts first: 6. Then the shaded: 2.” '}, {'q': 'Which number is the denominator? [picture] 3 5 ', 'a': '5 (the number of equal parts)', 'slide': 'In 3/5, which number is the denominator?', 'guide': ' Teaching point The denominator is the bottom number: how many equal parts. Teacher words “Top is shaded, bottom is all the parts.” ELL access Point: top = numerator, bottom = denominator. Chorus both words. Tier 2 access Forced choice: “Is the denominator on the top or the bottom?” Watch for Choosing 3. Response: “The denominator is the bottom number. It tells all the parts.” '}]",
+  "files": [
+   "defs/g3_equivalent_fraction_families.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "What fraction is shaded? [picture] out of",
+     "a": "2/5 (2 out of 5)",
+     "slide": "What fraction is shaded?"
+    },
+    "high": {
+     "q": "How many sevenths make 1 whole? sevenths",
+     "a": "7",
+     "slide": "How many sevenths make 1 whole?"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "6 + 6 =",
+     "a": "12",
+     "slide": "6 + 6 = ___"
+    },
+    "high": {
+     "q": "460 + 300 =",
+     "a": "760",
+     "slide": "460 + 300 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "4 × 2 =",
+     "a": "8",
+     "slide": "4 × 2 = ___"
+    },
+    "high": {
+     "q": "4 × 3 =",
+     "a": "12",
+     "slide": "4 × 3 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "1 hour = minutes",
+     "a": "60",
+     "slide": "1 hour = ___ minutes"
+    },
+    "high": {
+     "q": "Half an hour. minutes",
+     "a": "30",
+     "slide": "Half an hour = ___ minutes"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G3_Subtract_two_fractions",
+  "grade": "Grade 3",
+  "title": "Subtract two fractions",
+  "ccss": "3.NF.A.1, 4.NF.B.3",
+  "wrm": "WRM Year 4 · Spring Block 3 · Step 13",
+  "ican": "I can subtract fractions with the same denominator.",
+  "prereq": "[{'q': ' [picture] ', 'a': '5/7', 'slide': '3/7 + 2/7 = ___', 'guide': ' Teaching point Add same-denominator fractions: add the numerators. Teacher words “What do we add? What stays the same?” ELL access Say it in unit words: “3 sevenths plus 2 sevenths is 5 sevenths.” Students echo. Tier 2 access Shade 3 then 2 more parts on one sevenths strip and count. Watch for Writing 5/14. Response: “Are there 14 parts in the bar? The parts are still sevenths.” '}, {'q': '3 parts are crossed out. How many are left? [picture] ', 'a': '1', 'slide': '4 parts. Cross out 3. How many are left?', 'guide': ' Teaching point Subtraction as take away. Teacher words “Cross out 3. How many are left?” ELL access Teach “cross out” with an X gesture. Frame: “___ are left.” Tier 2 access Fold a strip into 4 and cross out parts. Watch for Answering 3 (the crossed-out parts). Response: “Count only the parts with no cross.” If stuck Gate: if students subtract denominators, run the TA pre-teach first. '}, {'q': 'Which number tells how many parts we have? [picture] 3 5 ', 'a': '3 (the numerator)', 'slide': 'In 3/5, which number tells how many parts we have?', 'guide': ' Teaching point Numerator = how many parts; denominator = part size. Teacher words “Which number tells how many we have?” ELL access Point: top = how many, bottom = size of the part. Tier 2 access Show 3/5 on a fifths strip; point to the 3 shaded parts, then to all 5. Watch for Choosing 5. Response: “5 tells the size. How many parts are shaded?” '}]",
+  "files": [
+   "defs/g3_subtract_two_fractions.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Subtract",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "[picture]",
+     "a": "3/5",
+     "slide": "1/5 + 2/5 = ___"
+    },
+    "high": {
+     "q": "[picture]",
+     "a": "7/8",
+     "slide": "5/8 + 2/8 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "9 − 3 =",
+     "a": "6",
+     "slide": "9 − 3 = ___"
+    },
+    "high": {
+     "q": "75 − 20 =",
+     "a": "55",
+     "slide": "75 − 20 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "5 × 3 =",
+     "a": "15",
+     "slide": "5 × 3 = ___"
+    },
+    "high": {
+     "q": "7 × 4 =",
+     "a": "28",
+     "slide": "7 × 4 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "1 l = ml",
+     "a": "1,000",
+     "slide": "1 litre = ___ ml"
+    },
+    "high": {
+     "q": "Half of 1 litre. ml",
+     "a": "500",
+     "slide": "Half of 1 litre = ___ ml"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G3_Represent_numbers_to_1000",
+  "grade": "Grade 3",
+  "title": "Represent numbers to 1,000",
+  "ccss": "2.NBT.A.1, 2.NBT.A.3",
+  "wrm": "WRM Year 4 · Autumn Block 1 · Step 1",
+  "ican": "I can show a 3-digit number with base 10 and counters and write the number.",
+  "prereq": "[{'q': 'What is a flat worth? [picture] 10 100 ', 'a': '100', 'slide': 'What is one flat worth? 10 or 100?', 'guide': ' Teaching point A flat is worth 100. Teacher words “What is this piece worth?” ELL access Forced choice: “10 or 100?” Tier 2 access Lay 10 rods on top of a flat so students see it covers 100. Watch for Choosing 10 (confusing flat and rod). Response: “A rod is a line of 10. A flat is 10 rods.” If stuck Gate: if students cannot name flat, rod and cube values, run the TA pre-teach first. '}, {'q': ' 100 + 100 + 100 + 100 = ', 'a': '400', 'slide': '100 + 100 + 100 + 100 = ___', 'guide': ' Teaching point Count in 100s. Teacher words “100, 200, 300, 400.” ELL access Choral count in 100s with one clap per hundred. Frame: “4 hundreds is ___.” Tier 2 access Touch a flat for each hundred. Watch for Writing 4 or 1004. Response: “Count them: 100, 200, 300 … What did you stop on?” '}, {'q': 'What number is shown? [picture] ', 'a': '35', 'slide': 'What number is shown?', 'guide': ' Teaching point Read counters by value: 3 tens and 5 ones. Teacher words “What is a yellow counter worth?” ELL access Point to the number on each counter and say it aloud: “ten, ten, ten, one…”. Tier 2 access Move the counters into a T | O chart before counting. Watch for Writing 8 (counting the counters). Response: “Read each counter. What is it worth?” '}]",
+  "files": [
+   "defs/g3_represent_numbers_to_1000.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Time"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 10s. 10, 20, 30,",
+     "a": "40",
+     "slide": "Count in 10s: 10, 20, 30, ___"
+    },
+    "high": {
+     "q": "Count in 100s. 100, 200, 300,",
+     "a": "400",
+     "slide": "Count in 100s: 100, 200, 300, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "7 + 3 =",
+     "a": "10",
+     "slide": "7 + 3 = ___"
+    },
+    "high": {
+     "q": "40 + 40 =",
+     "a": "80",
+     "slide": "40 + 40 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "2 × 5 =",
+     "a": "10",
+     "slide": "2 × 5 = ___"
+    },
+    "high": {
+     "q": "5 × 10 =",
+     "a": "50",
+     "slide": "5 × 10 = ___"
+    }
+   },
+   {
+    "domain": "Time",
+    "low": {
+     "q": "1 hour = minutes",
+     "a": "60",
+     "slide": "1 hour = ___ minutes"
+    },
+    "high": {
+     "q": "Half past 3 3:",
+     "a": "30",
+     "slide": "Half past 3 = 3:___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G3_Subtract_from_mixed_numbers",
+  "grade": "Grade 3",
+  "title": "Subtract from mixed numbers",
+  "ccss": "3.NF.A.1, 4.NF.B.3",
+  "wrm": "WRM Year 4 · Spring Block 3 · Step 15",
+  "ican": "I can subtract a whole number or a fraction from a mixed number.",
+  "prereq": "[{'q': 'Split it into a whole and a fraction. [picture] ', 'a': '3 and 2/6', 'slide': 'Split 3 2/6 into a whole and a fraction.', 'guide': ' Teaching point A mixed number is wholes and a fraction. Teacher words “3 2/6: what is the whole? The fraction?” ELL access Point and say: “whole”, “fraction”. Tier 2 access Give 3 whole strips and 2 sixth pieces to split into two piles. Watch for Writing 3 and 6, or 32 and 6. Response: “The fraction keeps its top and bottom: 2/6.” If stuck Gate: run the TA pre-teach before the lesson. '}, {'q': 'Write as an improper fraction. [picture] ', 'a': '8/3', 'slide': '2 2/3 = ___ thirds', 'guide': ' Teaching point Mixed to improper: 2 2/3 = 8/3. Teacher words “How many thirds in 1 whole? In 2 wholes?” ELL access Frame: “2 wholes is ___ thirds. 2 more thirds makes ___ thirds.” Tier 2 access Count the thirds in 2 full bars and 2 more. Watch for Writing 4/3. Response: “Each whole is 3 thirds. Count them all.” '}, {'q': ' [picture] ', 'a': '1/6', 'slide': '5/6 − 4/6 = ___', 'guide': ' Teaching point Subtract same-denominator fractions. Teacher words “5 sixths take away 4 sixths.” ELL access Say it in unit words: “5 sixths minus 4 sixths is 1 sixth.” Students echo. Tier 2 access Shade 5 parts on a sixths strip and cross out 4. Watch for Writing 1/0. Response: “The parts are still sixths. Keep the 6.” '}]",
+  "files": [
+   "defs/g3_subtract_from_mixed_numbers.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Subtract",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "[picture]",
+     "a": "3/4",
+     "slide": "1 − 1/4 = ___"
+    },
+    "high": {
+     "q": "[picture]",
+     "a": "1 2/5",
+     "slide": "2 − 3/5 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "15 − 5 =",
+     "a": "10",
+     "slide": "15 − 5 = ___"
+    },
+    "high": {
+     "q": "64 − 30 =",
+     "a": "34",
+     "slide": "64 − 30 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "10 × 4 =",
+     "a": "40",
+     "slide": "10 × 4 = ___"
+    },
+    "high": {
+     "q": "6 × 6 =",
+     "a": "36",
+     "slide": "6 × 6 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "1 m = cm",
+     "a": "100",
+     "slide": "1 m = ___ cm"
+    },
+    "high": {
+     "q": "1 km = m",
+     "a": "1,000",
+     "slide": "1 km = ___ m"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G3_Subtract_from_whole_amounts",
+  "grade": "Grade 3",
+  "title": "Subtract from whole amounts",
+  "ccss": "3.NF.A.1, 4.NF.B.3",
+  "wrm": "WRM Year 4 · Spring Block 3 · Step 14",
+  "ican": "I can subtract a fraction from a whole number.",
+  "prereq": "[{'q': '1 whole = how many fifths? [picture] ', 'a': '5/5', 'slide': '1 whole = ___ fifths', 'guide': ' Teaching point 1 whole = n/n. Teacher words “How many fifths make 1 whole?” ELL access Frame: “1 whole is ___ fifths.” Gesture a circle for “whole”. Tier 2 access Fold a strip into 5. Watch for Writing 1/5. Response: “Count all the fifths in the whole strip.” If stuck Gate: if this is not secure, run the TA pre-teach (6/6 = 1, 8/4 = 2). '}, {'q': ' [picture] ', 'a': '6/8', 'slide': '8/8 − 2/8 = ___', 'guide': ' Teaching point Subtract same-denominator fractions (Step 13). Teacher words “Cross off 2 eighths. How many are left?” ELL access Say it in unit words: “8 eighths minus 2 eighths is 6 eighths.” Students echo. Tier 2 access Cross out 2 parts on an eighths strip and count the rest. Watch for Writing 6/0. Response: “The parts are still eighths. Keep the 8.” '}, {'q': 'How many wholes? [picture] ', 'a': '2 (8 quarters = 2 wholes)', 'slide': '8/4 = ___ wholes', 'guide': ' Teaching point An improper fraction can be whole numbers: 8/4 = 2. Teacher words “4 quarters make 1 whole. How many wholes in 8 quarters?” ELL access Frame: “8 quarters is ___ wholes.” Tier 2 access Two full bars of 4 parts. Watch for Writing 4 or 1/2. Response: “Fill a bar with 4 quarters. How many bars do 8 fill?” '}]",
+  "files": [
+   "defs/g3_subtract_from_whole_amounts.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Subtract",
+   "Times",
+   "Time"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "[picture]",
+     "a": "3/6",
+     "slide": "4/6 − 1/6 = ___"
+    },
+    "high": {
+     "q": "[picture]",
+     "a": "5/10",
+     "slide": "9/10 − 4/10 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "10 − 4 =",
+     "a": "6",
+     "slide": "10 − 4 = ___"
+    },
+    "high": {
+     "q": "100 − 35 =",
+     "a": "65",
+     "slide": "100 − 35 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "2 × 6 =",
+     "a": "12",
+     "slide": "2 × 6 = ___"
+    },
+    "high": {
+     "q": "9 × 3 =",
+     "a": "27",
+     "slide": "9 × 3 = ___"
+    }
+   },
+   {
+    "domain": "Time",
+    "low": {
+     "q": "1 hour = minutes",
+     "a": "60",
+     "slide": "1 hour = ___ minutes"
+    },
+    "high": {
+     "q": "Half an hour. minutes",
+     "a": "30",
+     "slide": "Half an hour = ___ minutes"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G3_Number_line_to_1000",
+  "grade": "Grade 3",
+  "title": "Number line to 1,000",
+  "ccss": "2.MD.B.6, 2.NBT.A.1",
+  "wrm": "WRM Year 4 · Autumn Block 1 · Step 3",
+  "ican": "I can find the value of each interval and read numbers on a number line to 1,000.",
+  "prereq": "[{'q': 'Count back in 100s. 900, 800, 700, ', 'a': '600', 'slide': 'Count back in 100s: 900, 800, 700, ___', 'guide': ' Teaching point Count back in 100s. Teacher words “900, 800, 700… what comes next?” ELL access Choral count back with a hand stepping down. Frame: “After 700 comes ___.” Tier 2 access Count back on fingers, one finger for each hundred. Watch for Saying 690 (counting back in 10s). Response: “We take away a whole hundred each time.” '}, {'q': '10 groups of 100 make 1,000. 1,000 ÷ 10 = ', 'a': '100', 'slide': '1,000 ÷ 10 = ___', 'guide': ' Teaching point Divide to share equally: 1,000 ÷ 10. Teacher words “10 groups of 100 make 1,000. So 1,000 ÷ 10 is…?” ELL access Pre-teach “groups of” with a circling gesture. Frame: “10 groups of ___ make 1,000.” Tier 2 access Show 10 hundred flats. Share them into 10 groups. Watch for Answering 10 or 1,000. Response: “How many are in each group?” If stuck Gate: if this is not secure, use the bar model 100 ÷ 5 = 20 before any number line work. '}, {'q': 'How many intervals (gaps)? [picture] ', 'a': '5', 'slide': 'How many intervals (gaps) from 0 to 100?', 'guide': ' Teaching point Count intervals (gaps), not marks. Teacher words “Point to each gap. How many gaps?” ELL access Teach: “interval = gap”. Students point and say “gap” for each one. Tier 2 access Students draw a small arc over each gap and count the arcs. Watch for Counting 6 marks instead of 5 gaps. Response: “Count the jumps, not the ticks.” '}]",
+  "files": [
+   "defs/g3_number_line_to_1000.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "352 = 300 + + 2",
+     "a": "50",
+     "slide": "352 = 300 + ___ + 2"
+    },
+    "high": {
+     "q": "6 hundreds, 0 tens, 8 ones.",
+     "a": "608",
+     "slide": "6 hundreds, 0 tens, 8 ones = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "40 + 30 =",
+     "a": "70",
+     "slide": "40 + 30 = ___"
+    },
+    "high": {
+     "q": "250 + 100 =",
+     "a": "350",
+     "slide": "250 + 100 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "5 × 2 =",
+     "a": "10",
+     "slide": "5 × 2 = ___"
+    },
+    "high": {
+     "q": "60 ÷ 10 =",
+     "a": "6",
+     "slide": "60 ÷ 10 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the heavier one. 1 g 1 kg",
+     "a": "1 kg",
+     "slide": "Which is heavier: 1 g or 1 kg?"
+    },
+    "high": {
+     "q": "1 kg = g",
+     "a": "1,000",
+     "slide": "1 kg = ___ g"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G3_Partition_numbers_to_1000",
+  "grade": "Grade 3",
+  "title": "Partition numbers to 1,000",
+  "ccss": "2.NBT.A.1, 2.NBT.A.3",
+  "wrm": "WRM Year 4 · Autumn Block 1 · Step 2",
+  "ican": "I can partition a 3-digit number into hundreds, tens and ones.",
+  "prereq": "[{'q': ' 47 = + 40 ', 'a': '7', 'slide': '47 = ___ + 40', 'guide': ' Teaching point Partition a 2-digit number into tens and ones. Teacher words “47 is 4 tens and 7 ones. 40 and what?” ELL access Frame: “47 is 40 and ___.” Point to the tens digit, then the ones digit. Tier 2 access Build 47 with 4 rods and 7 cubes. Watch for Writing 4 (the tens digit). Response: “40 is already there. How many ones are left?” If stuck Gate: if this is not secure, run the TA pre-teach (build 542 and 301 in base-10) before the main lesson. '}, {'q': 'Complete. [picture] ', 'a': '3', 'slide': '93 = 90 + ___', 'guide': ' Teaching point A part-whole model splits the whole into its parts. Teacher words “The whole is 93. One part is 90. What is the other part?” ELL access Point: “whole” (top), “part” (bottom). Students point and repeat. Tier 2 access Build 93 with rods and cubes; move 9 rods to one circle, the cubes to the other. Watch for Writing 93 in a part circle. Response: “93 is the whole. The parts are smaller.” '}, {'q': 'What is the 3 worth in 38? 3 30 ', 'a': '30', 'slide': 'What is the 3 worth in 38? 3 or 30?', 'guide': \" Teaching point A digit's value depends on its place. Teacher words “Is the 3 worth 3 or 30?” ELL access Forced choice first, then the reason: “The 3 is in the tens place.” Tier 2 access Show 38 with 3 rods and 8 cubes; point to the rods for the 3. Watch for Choosing 3 (reading the digit, not its value). Response: “The 3 is in the tens place. 3 tens is…?” \"}]",
+  "files": [
+   "defs/g3_partition_numbers_to_1000.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 10s. 40, 50, 60,",
+     "a": "70",
+     "slide": "Count in 10s: 40, 50, 60, ___"
+    },
+    "high": {
+     "q": "Count in 100s. 200, 300, 400,",
+     "a": "500",
+     "slide": "Count in 100s: 200, 300, 400, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "6 + 4 =",
+     "a": "10",
+     "slide": "6 + 4 = ___"
+    },
+    "high": {
+     "q": "35 + 10 =",
+     "a": "45",
+     "slide": "35 + 10 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "2 × 5 =",
+     "a": "10",
+     "slide": "2 × 5 = ___"
+    },
+    "high": {
+     "q": "7 × 10 =",
+     "a": "70",
+     "slide": "7 × 10 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer one. 1 cm 1 m",
+     "a": "1 m",
+     "slide": "Which is longer: 1 cm or 1 m?"
+    },
+    "high": {
+     "q": "1 m = cm",
+     "a": "100",
+     "slide": "1 m = ___ cm"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G3_Represent_numbers_to_10000",
+  "grade": "Grade 3",
+  "title": "Represent numbers to 10,000",
+  "ccss": "4.NBT.A.2",
+  "wrm": "WRM Year 4 · Autumn Block 1 · Step 5",
+  "ican": "I can show and read a 4-digit number in a place value chart.",
+  "prereq": "[{'q': 'How many hundreds make 1,000? ', 'a': '10', 'slide': 'How many hundreds make 1,000?', 'guide': \" Teaching point 10 hundreds make 1,000 (yesterday's lesson). Teacher words “How many hundreds make one thousand?” ELL access Choral count in 100s to 1,000 with a finger for each hundred. Frame: “___ hundreds make 1,000.” Tier 2 access Show the ten frame of ten 100-counters. Watch for Answering 100. Response: “Count the hundreds: 100, 200 … 1,000. How many fingers?” If stuck Gate: if this is not secure, recap the ten frame model before the lesson. \"}, {'q': 'What number is shown? [picture] ', 'a': '413', 'slide': 'What number is shown in the place value chart?', 'guide': ' Teaching point Read a 3-digit chart: count each column. Teacher words “How many hundreds? Tens? Ones?” ELL access Point and chorus: hundreds, tens, ones. Tier 2 access Cover all but one column; count it, then uncover the next. Watch for Writing 8 (counting all the counters). Response: “Count each column on its own.” '}, {'q': 'What digit is in the tens column of 807? ', 'a': '0', 'slide': 'What digit is in the tens column of 807?', 'guide': ' Teaching point Zero as a place holder. Teacher words “What digit is in the tens column of 807?” ELL access Forced choice: “0 or 8?” Tier 2 access Write 807 in an H | T | O chart and point to the middle box. Watch for Answering 8 or 7. Response: “Which column is the tens? Put your finger on it.” '}]",
+  "files": [
+   "defs/g3_represent_numbers_to_10000.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What is the 5 worth in 352? 5 50",
+     "a": "50",
+     "slide": "What is the 5 worth in 352?  5 or 50?"
+    },
+    "high": {
+     "q": "Count back in 1,000s. 6,000, 5,000,",
+     "a": "4,000",
+     "slide": "Count back in 1,000s: 6,000, 5,000, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "600 + 300 =",
+     "a": "900",
+     "slide": "600 + 300 = ___"
+    },
+    "high": {
+     "q": "2,000 + 3,000 =",
+     "a": "5,000",
+     "slide": "2,000 + 3,000 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 10 =",
+     "a": "60",
+     "slide": "6 × 10 = ___"
+    },
+    "high": {
+     "q": "8 × 100 =",
+     "a": "800",
+     "slide": "8 × 100 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the heavier one. 1 g 1 kg",
+     "a": "1 kg",
+     "slide": "Which is heavier: 1 g or 1 kg?"
+    },
+    "high": {
+     "q": "1 kg = g",
+     "a": "1,000",
+     "slide": "1 kg = ___ g"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G3_Thousands",
+  "grade": "Grade 3",
+  "title": "Thousands",
+  "ccss": "4.NBT.A.1, 4.NBT.A.2",
+  "wrm": "WRM Year 4 · Autumn Block 1 · Step 4",
+  "ican": "I can count in 1,000s and say how many hundreds make a thousand.",
+  "prereq": "[{'q': 'How many tens make 100? [picture] tens', 'a': '10', 'slide': 'How many tens make 100?', 'guide': ' Teaching point 10 tens make 1 hundred. Teacher words “How many tens? Count them: 10, 20 … 100.” ELL access Choral count in 10s with a finger for each ten. Frame: “___ tens make 100.” Tier 2 access Fill a ten frame with real 10-counters. Watch for Writing 100 (the total, not the number of tens). Response: “How many counters? Each one is a ten.” If stuck Gate: if this is not secure, stay here. Run the TA pre-teach before the main lesson. '}, {'q': 'Count in 100s. 700, 800, ', 'a': '900', 'slide': 'Count in 100s: 700, 800, ___', 'guide': ' Teaching point Count in 100s. Teacher words “700, 800… keep going.” ELL access Choral count in 100s with a clap. Frame: “After 800 comes ___.” Tier 2 access Count along a 100s number track. Watch for Saying 810 (counting in 10s). Response: “We add a whole hundred each time.” '}, {'q': 'How many hundreds? [picture] ', 'a': '4 (400)', 'slide': 'How many hundreds in 400?', 'guide': ' Teaching point Hundreds in a number: 400 is 4 hundreds. Teacher words “How many hundreds are in 400?” ELL access Forced choice: “4 or 40?” Tier 2 access Touch each flat in the picture and count: 1 hundred, 2 hundreds… Watch for Writing 400 (the value, not the count of hundreds). Response: “Count the flats. How many?” '}]",
+  "files": [
+   "defs/g3_thousands.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 100s. 300, 400, 500,",
+     "a": "600",
+     "slide": "Count in 100s: 300, 400, 500, ___"
+    },
+    "high": {
+     "q": "What is 100 more than 800?",
+     "a": "900",
+     "slide": "What is 100 more than 800?"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "50 + 50 =",
+     "a": "100",
+     "slide": "50 + 50 = ___"
+    },
+    "high": {
+     "q": "300 + 400 =",
+     "a": "700",
+     "slide": "300 + 400 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "4 × 10 =",
+     "a": "40",
+     "slide": "4 × 10 = ___"
+    },
+    "high": {
+     "q": "10 × 10 =",
+     "a": "100",
+     "slide": "10 × 10 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer one. 1 cm 1 m",
+     "a": "1 m",
+     "slide": "Which is longer: 1 cm or 1 m?"
+    },
+    "high": {
+     "q": "1 m = cm",
+     "a": "100",
+     "slide": "1 m = ___ cm"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G3_Estimate_on_a_number_line_to_10000",
+  "grade": "Grade 3",
+  "title": "Estimate on a number line to 10,000",
+  "ccss": "3.NBT.A.1",
+  "wrm": "WRM Year 4 · Autumn Block 1 · Step 10",
+  "ican": "I can use the midpoint to estimate numbers on a number line to 10,000.",
+  "prereq": "[{'q': ' 1,000 ÷ 2 = ', 'a': '500', 'slide': '1,000 ÷ 2 = ___', 'guide': ' Teaching point Halve 1,000: 500. Teacher words “Half of 1,000?” ELL access Teach “half = 2 equal parts”. Gesture: cut the air in two. Tier 2 access Share 10 hundred flats into 2 groups. Watch for Answering 50. Response: “500 + 500 = 1,000.” '}, {'q': ' 10,000 ÷ 2 = ', 'a': '5,000', 'slide': '10,000 ÷ 2 = ___', 'guide': ' Teaching point Halve 10,000: 5,000. Teacher words “Half of 10 thousands is 5 thousands.” ELL access Frame: “Half of ___ is ___.” Tier 2 access Use 10 thousand cubes shared into 2 groups. Watch for Answering 500. Response: “How many thousands in each half?” If stuck Gate: secure 10,000 ÷ 2 and 5,000 ÷ 2 before estimating. '}, {'q': ' ¼ of 100 = ', 'a': '25', 'slide': '¼ of 100 = ___', 'guide': ' Teaching point A quarter: ¼ of 100 = 25. Teacher words “Halve, then halve again.” ELL access Teach “quarter = 4 equal parts”. Tier 2 access Fold a 0 to 100 strip twice. Watch for Answering 4 or 50. Response: “Half of 100 is 50. Half of 50 is…?” '}]",
+  "files": [
+   "defs/g3_estimate_number_line_to_10000.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 100s. 7,700, 7,800,",
+     "a": "7,900",
+     "slide": "Count in 100s: 7,700, 7,800, ___"
+    },
+    "high": {
+     "q": "10 less than 4,302 =",
+     "a": "4,292",
+     "slide": "10 less than 4,302 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "250 + 250 =",
+     "a": "500",
+     "slide": "250 + 250 = ___"
+    },
+    "high": {
+     "q": "2,500 + 2,500 =",
+     "a": "5,000",
+     "slide": "2,500 + 2,500 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 100 =",
+     "a": "600",
+     "slide": "6 × 100 = ___"
+    },
+    "high": {
+     "q": "30 × 10 =",
+     "a": "300",
+     "slide": "30 × 10 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "1 m = 100 cm. Half of 1 m = cm",
+     "a": "50",
+     "slide": "Half of 1 m = ___ cm"
+    },
+    "high": {
+     "q": "1 kg = 1,000 g. Half of 1 kg = g",
+     "a": "500",
+     "slide": "Half of 1 kg = ___ g"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G3_Find_1_10_100_1000_more_or_less",
+  "grade": "Grade 3",
+  "title": "Find 1, 10, 100, 1,000 more or less",
+  "ccss": "2.NBT.B.8, 4.NBT.A.1",
+  "wrm": "WRM Year 4 · Autumn Block 1 · Step 8",
+  "ican": "I can find 1, 10, 100 or 1,000 more or less than a number.",
+  "prereq": "[{'q': 'How many hundreds are in 3,615? ', 'a': '6', 'slide': 'How many hundreds are in 3,615?', 'guide': ' Teaching point Read a 4-digit number: 3,615 has 6 hundreds. Teacher words “How many thousands, hundreds, tens and ones in 3,615?” ELL access Point to each digit and say its column name: “thousands, hundreds, tens, ones”. Tier 2 access Build 3,615 with counters on a chart, column by column. Watch for Answering 600 or 36. Response: “How many hundred counters? Just count them: 6.” If stuck Gate: if this is not secure, run the TA pre-teach and build numbers in the chart before more or less. '}, {'q': ' 10 more than 132 = ', 'a': '142', 'slide': '10 more than 132 = ___', 'guide': ' Teaching point 10 more to 1,000 (Y3). Teacher words “10 more: which column changes?” ELL access Frame: “10 more than ___ is ___.” Tier 2 access Base 10: add one rod to 1 flat, 3 rods, 2 cubes. Watch for Writing 133 (changing the ones). Response: “10 lives in the tens column.” '}, {'q': 'Ten tens make one… ten hundred ', 'a': 'hundred', 'slide': 'Ten tens make one ten or one hundred?', 'guide': ' Teaching point Exchange: ten tens make one hundred. Teacher words “Ten tens make one…?” ELL access Teach “exchange = swap”. Gesture: hand over 10, take back 1. Tier 2 access Lay 10 rods next to 1 flat: they are the same size. Watch for Saying “ten” or “one thousand”. Response: “Count the rods in 10s: 10, 20 … 100.” '}]",
+  "files": [
+   "defs/g3_find_more_or_less.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 1,000s. 2,000, 3,000,",
+     "a": "4,000",
+     "slide": "Count in 1,000s: 2,000, 3,000, ___"
+    },
+    "high": {
+     "q": "What is the 7 worth in 3,724? 7 70 700",
+     "a": "700",
+     "slide": "What is the 7 worth in 3,724?  7, 70 or 700?"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "70 + 20 =",
+     "a": "90",
+     "slide": "70 + 20 = ___"
+    },
+    "high": {
+     "q": "340 + 200 =",
+     "a": "540",
+     "slide": "340 + 200 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "3 × 10 =",
+     "a": "30",
+     "slide": "3 × 10 = ___"
+    },
+    "high": {
+     "q": "4 × 100 =",
+     "a": "400",
+     "slide": "4 × 100 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer one. 1 m 1 km",
+     "a": "1 km",
+     "slide": "Which is longer: 1 m or 1 km?"
+    },
+    "high": {
+     "q": "1 km = m",
+     "a": "1,000",
+     "slide": "1 km = ___ m"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G3_Number_line_to_10000",
+  "grade": "Grade 3",
+  "title": "Number line to 10,000",
+  "ccss": "3.NBT.A.1",
+  "wrm": "WRM Year 4 · Autumn Block 1 · Step 9",
+  "ican": "I can find the value of each interval and read numbers on a number line to 10,000.",
+  "prereq": "[{'q': 'What is halfway between 0 and 1,000? ', 'a': '500', 'slide': 'What is halfway between 0 and 1,000?', 'guide': ' Teaching point Halfway on a line to 1,000 is 500. Teacher words “What is halfway between 0 and 1,000?” ELL access Teach “halfway = in the middle”. Point to the middle of a ruler. Tier 2 access Fold a paper strip labelled 0 and 1,000 in half. Watch for Saying 50. Response: “Half of 1,000. 500 + 500 = 1,000.” '}, {'q': ' 1,000 ÷ 5 = ', 'a': '200', 'slide': '1,000 ÷ 5 = ___', 'guide': ' Teaching point Divide to share equally: 1,000 ÷ 5. Teacher words “Share 1,000 into 5 equal parts.” ELL access Frame: “1,000 shared into 5 is ___.” Tier 2 access Use 10 hundred flats shared into 5 groups. Watch for Answering 500 or 5. Response: “5 groups of what make 1,000?” If stuck Gate: if this is not secure, practise 1,000 ÷ 10, 10,000 ÷ 10, 1,000 ÷ 2 first. '}, {'q': 'How many intervals (gaps)? [picture] ', 'a': '5', 'slide': 'How many intervals (gaps) from 0 to 1,000?', 'guide': ' Teaching point Count intervals (gaps), not marks. Teacher words “Point to each gap. How many gaps?” ELL access Teach “interval = gap”. Students point and say “gap” for each one. Tier 2 access Draw a jump arc over each gap, then count the arcs. Watch for Counting 6 marks. Response: “Count the jumps, not the ticks.” '}]",
+  "files": [
+   "defs/g3_number_line_to_10000.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 1,000s. 3,000, 4,000,",
+     "a": "5,000",
+     "slide": "Count in 1,000s: 3,000, 4,000, ___"
+    },
+    "high": {
+     "q": "1,000 more than 2,450 =",
+     "a": "3,450",
+     "slide": "1,000 more than 2,450 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "500 + 500 =",
+     "a": "1,000",
+     "slide": "500 + 500 = ___"
+    },
+    "high": {
+     "q": "2,000 + 3,000 =",
+     "a": "5,000",
+     "slide": "2,000 + 3,000 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "10 × 10 =",
+     "a": "100",
+     "slide": "10 × 10 = ___"
+    },
+    "high": {
+     "q": "1,000 ÷ 10 =",
+     "a": "100",
+     "slide": "1,000 ÷ 10 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "1 m = cm",
+     "a": "100",
+     "slide": "1 m = ___ cm"
+    },
+    "high": {
+     "q": "3 m = cm",
+     "a": "300",
+     "slide": "3 m = ___ cm"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G3_Roman_numerals",
+  "grade": "Grade 3",
+  "title": "Roman numerals",
+  "ccss": "Enrichment (UK curriculum, no CCSS)",
+  "wrm": "WRM Year 4 · Autumn Block 1 · Step 13",
+  "ican": "I can read and write Roman numerals to 100.",
+  "prereq": "[{'q': 'What number is IV ? 4 6 ', 'a': '4', 'slide': 'What number is IV? 4 or 6?', 'guide': ' Teaching point 4 is IV: one before five, so 5 − 1. Teacher words “Why is 4 written IV?” ELL access Teach “before” and “after” with two cards and a gesture. Tier 2 access Show a Roman numeral clock: find IV. Watch for Choosing 6. Response: “The I is before the V. One before five is 4.” If stuck Gate: if IV and IX are not secure, rebuild them before L and C. '}, {'q': 'What number is IX ? 9 11 ', 'a': '9', 'slide': 'What number is IX? 9 or 11?', 'guide': ' Teaching point 9 is IX: one before ten. Teacher words “One before ten is…?” ELL access Frame: “I is before X, so I subtract.” Tier 2 access Use the clock: IX is next to X. Watch for Choosing 11. Response: “XI would be 11. The I is after.” '}, {'q': 'What number is VII ? 7 3 ', 'a': '7', 'slide': 'What number is VII? 7 or 3?', 'guide': \" Teaching point Roman numerals to XII on a clock. Teacher words “Point to III. Point to IX.” ELL access Say each numeral and its number as you point. Tier 2 access Count round the clock face together. Watch for Reading IIII. Response: “Count the I's: 3.” \"}]",
+  "files": [
+   "defs/g3_roman_numerals.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "72 = 70 +",
+     "a": "2",
+     "slide": "72 = 70 + ___"
+    },
+    "high": {
+     "q": "100 − 10 =",
+     "a": "90",
+     "slide": "100 − 10 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "50 + 10 + 10 =",
+     "a": "70",
+     "slide": "50 + 10 + 10 = ___"
+    },
+    "high": {
+     "q": "50 + 10 + 10 + 5 + 1 =",
+     "a": "76",
+     "slide": "50 + 10 + 10 + 5 + 1 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "5 × 2 =",
+     "a": "10",
+     "slide": "5 × 2 = ___"
+    },
+    "high": {
+     "q": "5 × 10 =",
+     "a": "50",
+     "slide": "5 × 10 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "1 hour = min",
+     "a": "60",
+     "slide": "1 hour = ___ minutes"
+    },
+    "high": {
+     "q": "½ hour = min",
+     "a": "30",
+     "slide": "Half an hour = ___ minutes"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G3_Round_to_the_nearest_10",
+  "grade": "Grade 3",
+  "title": "Round to the nearest 10",
+  "ccss": "3.NBT.A.1",
+  "wrm": "WRM Year 4 · Autumn Block 1 · Step 14",
+  "ican": "I can round a number to the nearest 10.",
+  "prereq": "[{'q': 'What is the ones digit in 73? ', 'a': '3', 'slide': 'What is the ones digit in 73?', 'guide': ' Teaching point Find the ones digit. Teacher words “Which digit is in the ones?” ELL access Point and say: “tens, ones”. Tier 2 access Write 73 in a tens | ones chart. Watch for Saying 7. Response: “The ones is the last digit.” '}, {'q': ' 73 is between 70 and ', 'a': '80', 'slide': '73 is between 70 and ___', 'guide': ' Teaching point The multiple of 10 after 73 is 80. Teacher words “Count on in 10s from 70.” ELL access Frame: “___ is between ___ and ___.” Tier 2 access Use the hundred square: find 73, look along the row. Watch for Saying 74. Response: “A multiple of 10 ends in 0.” If stuck Gate: if this is not secure, practise the ten before and after on a 0 to 100 line first. '}, {'q': 'Circle the multiples of 10. 35 40 300 304 ', 'a': '40 and 300', 'slide': 'Which are multiples of 10: 35, 40, 300, 304?', 'guide': ' Teaching point Multiples of 10 end in 0, including 300. Teacher words “Does it end in 0?” ELL access Teach “multiple of 10 = ends in 0”. Tier 2 access Count in 10s to check 40. Watch for Leaving out 300. Response: “300 ends in 0, so it is a multiple of 10.” '}]",
+  "files": [
+   "defs/g3_round_to_nearest_10.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 10s. 40, 50, 60,",
+     "a": "70",
+     "slide": "Count in 10s: 40, 50, 60, ___"
+    },
+    "high": {
+     "q": "The next multiple of 10 after 370:",
+     "a": "380",
+     "slide": "What is the next multiple of 10 after 370?"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "4 + = 10",
+     "a": "6",
+     "slide": "4 + ___ = 10"
+    },
+    "high": {
+     "q": "204 + = 210",
+     "a": "6",
+     "slide": "204 + ___ = 210"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "3 × 10 =",
+     "a": "30",
+     "slide": "3 × 10 = ___"
+    },
+    "high": {
+     "q": "7 × 10 =",
+     "a": "70",
+     "slide": "7 × 10 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "1 cm = mm",
+     "a": "10",
+     "slide": "1 cm = ___ mm"
+    },
+    "high": {
+     "q": "5 cm = mm",
+     "a": "50",
+     "slide": "5 cm = ___ mm"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W14"
+ },
+ {
+  "id": "G3_Round_to_the_nearest_100",
+  "grade": "Grade 3",
+  "title": "Round to the nearest 100",
+  "ccss": "3.NBT.A.1",
+  "wrm": "WRM Year 4 · Autumn Block 1 · Step 15",
+  "ican": "I can round a number to the nearest 100.",
+  "prereq": "[{'q': ' 270 is between 200 and ', 'a': '300', 'slide': '270 is between 200 and ___', 'guide': ' Teaching point The two hundreds either side: 200 and 300. Teacher words “Count in 100s. Which hundred comes after 270?” ELL access Frame: “___ is between ___ and ___.” Tier 2 access Count along a counting stick in 100s. Watch for Saying 280. Response: “A hundred ends in 00.” If stuck Gate: run the TA pre-teach before the lesson if this is not secure. '}, {'q': 'What is the tens digit in 384? ', 'a': '8', 'slide': 'What is the tens digit in 384?', 'guide': ' Teaching point Find the tens digit: it decides the rounding. Teacher words “Which digit is in the tens?” ELL access Point and say: “hundreds, tens, ones”. Tier 2 access Write 384 in a place value chart. Watch for Saying 4 (the ones). Response: “Tens is the middle digit.” '}, {'q': 'A multiple of 100 ends in… 0 00 ', 'a': '00', 'slide': 'A multiple of 100 ends in 0 or 00?', 'guide': ' Teaching point A multiple of 100 ends in 00. Teacher words “100, 200, 300: what do they end in?” ELL access Teach “multiple of 100 = ends in 00”. Tier 2 access Show 3 hundred flats: 300. Watch for Choosing 0. Response: “340 ends in 0, but is it a hundred?” '}]",
+  "files": [
+   "defs/g3_round_to_nearest_100.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 100s. 100, 200, , 400",
+     "a": "300",
+     "slide": "Count in 100s: 100, 200, ___, 400"
+    },
+    "high": {
+     "q": "Round 47 to the nearest 10.",
+     "a": "50",
+     "slide": "Round 47 to the nearest 10."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "30 + 70 =",
+     "a": "100",
+     "slide": "30 + 70 = ___"
+    },
+    "high": {
+     "q": "45 + = 100",
+     "a": "55",
+     "slide": "45 + ___ = 100"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "4 × 100 =",
+     "a": "400",
+     "slide": "4 × 100 = ___"
+    },
+    "high": {
+     "q": "800 ÷ 100 =",
+     "a": "8",
+     "slide": "800 ÷ 100 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "1 m = cm",
+     "a": "100",
+     "slide": "1 m = ___ cm"
+    },
+    "high": {
+     "q": "250 cm = 2 m cm",
+     "a": "50",
+     "slide": "250 cm = 2 m ___ cm"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W14"
+ },
+ {
+  "id": "G3_Round_to_nearest_10_100_or_1000",
+  "grade": "Grade 3",
+  "title": "Round to the nearest 10, 100 or 1,000",
+  "ccss": "3.NBT.A.1, 4.NBT.A.3",
+  "wrm": "WRM Year 4 · Autumn Block 1 · Step 17",
+  "ican": "I can round a 4-digit number to the nearest 10, 100 or 1,000.",
+  "prereq": "[{'q': ' 2,478 is between 2,000 and ', 'a': '3,000', 'slide': '2,478 is between 2,000 and ___', 'guide': ' Teaching point The two thousands either side of 2,478. Teacher words “Count in 1,000s: which thousand comes after 2,478?” ELL access Frame: “___ is between ___ and ___.” Tier 2 access Use thousand cubes: 2 cubes, then 3 cubes. Watch for Saying 2,500. Response: “A thousand ends in 000.” If stuck Gate: run the TA pre-teach (18 on 10 to 20, 230 on 200 to 300). '}, {'q': 'Round 628 to the nearest 10. ', 'a': '630', 'slide': 'Round 628 to the nearest 10.', 'guide': ' Teaching point Round to the nearest 10: 628 → 630. Teacher words “628 is between 620 and 630.” ELL access Frame: “___ rounds to ___.” Tier 2 access Draw a 620 to 630 line. Watch for Answering 600. Response: “Nearest 10: the tens either side.” '}, {'q': 'What is the hundreds digit in 3,851? ', 'a': '8', 'slide': 'What is the hundreds digit in 3,851?', 'guide': ' Teaching point Name the columns: the hundreds digit is 8. Teacher words “Thousands, hundreds, tens, ones.” ELL access Point and say each column name. Tier 2 access Write 3,851 in a place value chart. Watch for Saying 3. Response: “3 is the thousands. Next column.” '}]",
+  "files": [
+   "defs/g3_round_to_nearest_10_100_1000.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Round 46 to the nearest 10.",
+     "a": "50",
+     "slide": "Round 46 to the nearest 10."
+    },
+    "high": {
+     "q": "Round 380 to the nearest 100.",
+     "a": "400",
+     "slide": "Round 380 to the nearest 100."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "600 + 400 =",
+     "a": "1,000",
+     "slide": "600 + 400 = ___"
+    },
+    "high": {
+     "q": "2,500 + 500 =",
+     "a": "3,000",
+     "slide": "2,500 + 500 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "9 × 10 =",
+     "a": "90",
+     "slide": "9 × 10 = ___"
+    },
+    "high": {
+     "q": "3 × 1,000 =",
+     "a": "3,000",
+     "slide": "3 × 1,000 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "1 kg = g",
+     "a": "1,000",
+     "slide": "1 kg = ___ g"
+    },
+    "high": {
+     "q": "2,500 g = 2 kg g",
+     "a": "500",
+     "slide": "2,500 g = 2 kg ___ g"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W14"
+ }
+]

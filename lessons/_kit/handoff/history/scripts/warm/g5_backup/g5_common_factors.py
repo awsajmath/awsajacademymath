@@ -1,0 +1,227 @@
+"""G5 · Common factors.
+Sources: WRM Y6 Autumn Block 2 Step 2 teaching slides, worksheet, TA pre-teach, true or false and its Guide D
+teaching guide (Curriculum Hub). Pictures are redrawn: factor lists in boxes with common factors ringed green,
+and Venn diagrams (factors of each number, the overlap = common factors)."""
+from lessons import BOX, SBOX, choices, yes_no, lines, _gd
+from defs._g4_problems import S
+from defs._g5_w09 import venn, num_rows, LIST, W
+
+L = dict(
+    id="G5_Common_factors", warm_h=30, check_h=44,
+    tools=["counters", "multchart", "grid", "hundred"],
+    grade="Grade 5",
+    title="Common factors",
+    ican="I can find the common factors of two numbers: the factors that are in both lists.",
+    ccss="4.OA.B.4, 6.NS.B.4",
+    wrm="WRM Year 6 · Autumn Block 2 · Step 2",
+    warm_domains=["Times", "Divide", "Factors", "Place value"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">{BOX} × 7 = 56</p>', a="8", slide="___ × 7 = 56"),
+             high=dict(q=f'<p class="big">9 × {BOX} = 108</p>', a="12", slide="9 × ___ = 108")),
+        dict(low=dict(q=f'<p class="big">48 ÷ 6 = {BOX}</p>', a="8", slide="48 ÷ 6 = ___"),
+             high=dict(q=f'<p class="big">96 ÷ 8 = {BOX}</p>', a="12", slide="96 ÷ 8 = ___")),
+        dict(low=dict(q=f'Is 3 a factor of 15?{choices(["Yes", "No"])}', a="Yes: 3 × 5 = 15", slide="Is 3 a factor of 15?"),
+             high=dict(q=f'Is 6 a factor of 40?{choices(["Yes", "No"])}', a="No: 40 ÷ 6 = 6 r 4", slide="Is 6 a factor of 40?")),
+        dict(low=dict(q=f'<p class="frame">The value of the 7 in 4,725 is {SBOX}</p>', a="700", slide="The value of the 7 in 4,725 is ___"),
+             high=dict(q=f'<p class="frame">The value of the 7 in 37,081 is {SBOX}</p>', a="7,000", slide="The value of the 7 in 37,081 is ___")),
+    ],
+    prereq=[
+        dict(q=f'List all the factors of 24.{LIST("", 18)}', a="1, 2, 3, 4, 6, 8, 12, 24", slide="List all the factors of 24."),
+        dict(q=f'Is 7 a factor of 21?{choices(["Yes", "No"])}', a="Yes: 7 × 3 = 21", slide="Is 7 a factor of 21?"),
+        dict(q=f'List all the factors of 11.<p class="frame">{SBOX} {SBOX}</p>', a="1, 11", slide="List all the factors of 11."),
+    ],
+    intro=dict(
+        vocab=[("factor", "a whole number that divides exactly"), ("common factor", "a factor of both numbers"),
+               ("overlap", "the middle part of a Venn: in both")],
+        svg=venn("factors of 12", "factors of 8", left=[3, 6, 12], both=[1, 2, 4], right=[8]),
+        rule="List the factors of each number in order. The numbers in both lists are the common factors.",
+        stem="___ is a common factor of ___ and ___ because it is a factor of both.",
+    ),
+    ido=[
+        dict(prompt="Find the common factors of 10 and 20.",
+             svg=num_rows([("10", [1, 2, 5, 10]), ("20", [1, 2, 4, 5, 10, 20])], ring={1, 2, 5, 10}),
+             work=S("Common: □ □ □ □"), a="1, 2, 5, 10",
+             notes="DO: List the factors of 10 in order, then 20. SAY: “Which numbers are in both lists?” Ring 1, 2, 5, 10. “These are the common factors. Common means in both.”"),
+        dict(prompt="Sort the factors of 12 and 8 into the Venn diagram.",
+             svg=venn("factors of 12", "factors of 8", left=[3, 6, 12], both=[1, 2, 4], right=[8], write=True),
+             work=S("Common factors of 12 and 8: □ □ □"), a="1, 2, 4",
+             notes="SAY: “3: a factor of 12? Yes. Of 8? No. So it goes in the 12 side only.” “2 is a factor of both, so it goes in the middle.” Point to the overlap: “The overlap shows the common factors.”"),
+        dict(prompt="What is the greatest common factor of 18 and 24?",
+             svg=num_rows([("18", [1, 2, 3, 6, 9, 18]), ("24", [1, 2, 3, 4, 6, 8, 12, 24])], ring={1, 2, 3, 6}, lw=50, gapx=3),
+             work=S("Greatest common factor: □"), a="Common: 1, 2, 3, 6. Greatest: 6.",
+             notes="THINK ALOUD: “List 18 in order, then 24. Ring the numbers in both: 1, 2, 3, 6.” “The greatest is the biggest one: 6.” Note 9 and 8 are not common."),
+    ],
+    wedo=[
+        dict(prompt="Sort into the Venn: <b>1, 2, 3, 4, 5, 6, 8, 12, 15, 24</b>",
+             svg=venn("factors of 15", "factors of 24", write=True),
+             work=S("Common factors: □ and □"), a="15 only: 5, 15. Both: 1, 3. 24 only: 2, 4, 6, 8, 12, 24. Common: 1 and 3.",
+             notes="Partners test each number: “Is it a factor of 15? Of 24?” Both yes: middle. Cross each number off as it is placed."),
+        dict(prompt="Find the common factors of 12 and 20.",
+             svg=num_rows([("12", [None] * 6), ("20", [None] * 6)]),
+             work=S("Common factors: □ □ □"), a="12: 1, 2, 3, 4, 6, 12. 20: 1, 2, 4, 5, 10, 20. Common: 1, 2, 4.",
+             notes="ASK: “Start at 1. What pairs with it?” Fill 12, then 20. “Ring the numbers in both rows.” 1, 2, 4."),
+        dict(prompt="Alex has 35 sweets and 25 balloons. She shares them into party bags. Every bag is the same. How many bags can she make?",
+             work=S("Bags: □", "Each bag: □ sweets", "and □ balloons"),
+             a="Common factors: 1 and 5. 5 bags, each with 7 sweets and 5 balloons.",
+             notes="SAY: “The number of bags must divide 35 and 25 exactly: a common factor.” 5 bags: 35 ÷ 5 = 7 sweets, 25 ÷ 5 = 5 balloons. “1 bag works too, but it is not much of a party!”"),
+        dict(prompt="Is 1 a common factor of every pair of numbers? Explain.",
+             work=yes_no() + lines(1), a="Yes. 1 is a factor of every number (1 × n = n).",
+             notes="ASK: “What is 1 × 17? 1 × 50?” “1 is in every factor list, so it is always a common factor.”"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Ring the common factors of 6 and 9.",
+             svg=num_rows([("6", [1, 2, 3, 6]), ("9", [1, 3, 9])]),
+             work=S("Common factors: □ and □"), a="1 and 3"),
+        dict(stars=1, prompt="Sort into the Venn: <b>1, 2, 3, 6, 9</b>",
+             svg=venn("factors of 6", "factors of 9", write=True),
+             work="", a="6 only: 2, 6. Both: 1, 3. 9 only: 9."),
+        dict(stars=1, prompt="Is 4 a common factor of 12 and 20?",
+             work=yes_no() + S("12 ÷ 4 = □ &nbsp; 20 ÷ 4 = □"), a="Yes. 12 ÷ 4 = 3 and 20 ÷ 4 = 5."),
+        dict(stars=2, prompt="Find the common factors of 20 and 50.",
+             svg=num_rows([("20", [None] * 6), ("50", [None] * 6)]),
+             work=LIST("Common:"), a="20: 1, 2, 4, 5, 10, 20. 50: 1, 2, 5, 10, 25, 50. Common: 1, 2, 5, 10."),
+        dict(stars=2, prompt="Find the common factors of 20 and 60.",
+             work=LIST("20:") + LIST("Common:"), a="1, 2, 4, 5, 10, 20 (every factor of 20 is a factor of 60)."),
+        dict(stars=2, prompt="Find the common factors of 50 and 75.",
+             svg=num_rows([("50", [1, 2, 5, 10, 25, 50]), ("75", [1, 3, 5, 15, 25, 75])]),
+             work=S("Common factors: □ □ □"), a="1, 5, 25"),
+        dict(stars=3, prompt="What is the greatest common factor of 24 and 36?",
+             work=LIST("24:") + LIST("36:") + S("Greatest common factor: □"),
+             a="24: 1, 2, 3, 4, 6, 8, 12, 24. 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. Greatest common factor: 12."),
+        dict(stars=3, prompt="24 pencils and 18 erasers go into bags. Every bag is the same, with none left over. What is the greatest number of bags?",
+             work=S("Bags: □", "Each bag: □ pencils, □ erasers"), a="6 bags (the greatest common factor of 24 and 18). Each has 4 pencils and 3 erasers."),
+    ],
+    exit=[
+        dict(wide=True, prompt="List all the factors of 24.",
+             work=LIST("24:"), a="1, 2, 3, 4, 6, 8, 12, 24"),
+        dict(wide=True, prompt="What are the common factors of 24 and 30?",
+             work=LIST("30:") + LIST("Common:"), a="30: 1, 2, 3, 5, 6, 10, 15, 30. Common: 1, 2, 3, 6."),
+    ],
+)
+
+# ---------- Guide D (Y6 Aut B2 Step 2), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 2 · Step 2 · Common factors"
+L["guide_url"] = "https://drive.google.com/file/d/15_nPA7SNJY92kex_Z_16aWjxSUTUQi71/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A common factor is a factor of both numbers: list each number's factors in order, then ring the numbers in both lists (the Venn overlap). “___ is a common factor of ___ and ___.”</p>
+<div class="dnm"><b>Do not miss:</b> a full, ordered factor list first. A missed factor means a missed common factor. 1 is always a common factor.</div>
+<h4>Key model</h4><p>Two factor lists, one above the other, common factors ringed → Venn diagram, overlap = common.</p>
+<h4>Avoid</h4><p>Listing multiples instead of factors. Guessing without a full list.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: missing factor, divide, is it a factor, place value.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24.</li><li>7 is a factor of 21.</li><li>Factors of 11: 1, 11.</li></ul>
+<div class="dnm"><b>Gate:</b> students must list all factors in order. If not, re-teach the factor rainbow (Factors lesson) first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>factor</b> = divides exactly</li><li><b>common factor</b> = a factor of both numbers</li><li><b>overlap</b> = the middle of the Venn: in both</li></ul>
+<h4>Routine</h4><p>List the first number's factors → list the second → ring what is in both → say the stem.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>10 and 20: two lists, ring 1, 2, 5, 10.</li><li>12 and 8 in a Venn: the overlap is 1, 2, 4.</li><li>Greatest common factor of 18 and 24: 6.</li></ol>
+<h4>Watch for</h4><ul><li><b>Lists multiples:</b> “A factor goes INTO the number.”</li><li><b>Misses 1 or the number:</b> “Start at 1, end at the number.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A asks “A factor of 15?” Partner B asks “A factor of 24?” Place it together.</p>
+<h4>Watch for</h4><ul><li><b>“Common” unclear:</b> point to the overlap: “Common means in both.”</li><li><b>Party bags:</b> the common factor is the number of bags.</li></ul>
+<h4>If stuck</h4><p>Forced choice: “Is 3 a factor of 15? Of 24? So where does it go?”</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Times table square and counters on every desk.</p>
+<h4>Skip if overloaded</h4><p>Protect: full factor lists and ringing the common ones. Leave ★★★ (greatest common factor, bags) until lists are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24. Shows: a full list.</li><li>Common factors of 24 and 30: 1, 2, 3, 6. Shows: finds the shared factors.</li></ul>
+<h4>Show call</h4><p>A Venn with 8 in the middle for 12 and 8: “Is 8 a factor of 12?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“The factors of ___ are ___.” “___ is a common factor of ___ and ___ because ___.”</p><h4>Support</h4><p>Times table square, counters, Venn mat.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square.")
+for p, g in zip(L["prereq"], [
+    _gd(point="List all factors in order.", say="“Start with 1 × 24. What comes next?”",
+        ell="Frame: “The factors of 24 are ___.”", tier2="Give the rainbow with 1 and 24 written.",
+        watch="Missing 3 × 8. “Test 1, 2, 3, 4 in order.”",
+        stuck="Gate: if lists are incomplete, re-teach the factor rainbow first."),
+    _gd(point="Test one factor.", say="“Is 21 in the 7 times table?”",
+        ell="Frame: “7 is a factor of 21 because 7 × 3 = 21.”", tier2="Count in 7s on fingers.",
+        watch="Saying no because 21 is odd. “Count in 7s: 7, 14, 21.”"),
+    _gd(point="Some numbers have only 1 and themselves.", say="“What are the factor pairs of 11?”",
+        ell="Frame: “The factors of 11 are 1 and 11.”", tier2="11 counters: can you make 2 equal rows?",
+        watch="Writing “none”. “What is 1 × 11?”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="A common factor is in both factor lists. The Venn overlap shows them.",
+                       ell="Pre-teach 3 words: factor, common factor, overlap. Interlock fingers for “common: in both”.",
+                       student="“___ is a common factor of ___ and ___ because it is a factor of both.” Choral, partner, alone.",
+                       tier2="Times table square on the desk. List one number at a time; cover the other.")
+for p, g in zip(L["ido"], [
+    _gd(point="Two lists, ring what is in both.", say="“Which numbers are in both lists?”",
+        student="“The common factors of 10 and 20 are 1, 2, 5 and 10.”",
+        steps="1. List 10. 2. List 20. 3. Ring each number in both.",
+        ell="Teach “common” = in both. Point to the top list, then the bottom.", tier2="Use two colours: one per number.",
+        watch="Ringing 4 and 20. “Is 4 a factor of 10?”"),
+    _gd(point="Venn: one side, other side, or the overlap.", say="“A factor of 12? A factor of 8? Both: middle.”",
+        student="“2 goes in the middle because it is a factor of 12 and 8.”",
+        steps="1. Take a number. 2. Ask: factor of 12? of 8? 3. Place it. 4. Read the overlap.",
+        ell="Point to each part: “12 only”, “both”, “8 only”.", tier2="Hula hoops on the floor with number cards.",
+        watch="Putting 8 in the middle. “Is 8 a factor of 12?”"),
+    _gd(point="The greatest common factor is the biggest ringed number.", say="“Which common factor is the greatest?”",
+        student="“The greatest common factor of 18 and 24 is 6.”",
+        steps="1. List 18. 2. List 24. 3. Ring 1, 2, 3, 6. 4. Pick the biggest: 6.",
+        ell="Teach “greatest” = biggest.", tier2="Give both lists; students only ring.",
+        watch="Choosing 24 or 18. “Is 24 a factor of 18?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Sort ten numbers into the Venn.", say="“Test each number for 15, then for 24.”",
+        ell="Frame: “___ is a factor of 15 but not 24.”", tier2="Number cards to move; cross off when placed.",
+        watch="Putting 5 in the middle. “24 ÷ 5: any left over?”"),
+    _gd(point="List both, then ring: 1, 2, 4.", say="“Fill 12, then 20. Ring the numbers in both.”",
+        ell="Partners read each row aloud.", tier2="Give 12 and 20 counters to build arrays.",
+        watch="Ringing 10 and 6. “Is 10 in the 12 row?”"),
+    _gd(point="A common factor tells how many equal bags.", say="“The number of bags must divide 35 and 25.”",
+        student="“5 bags, with 7 sweets and 5 balloons in each.”",
+        ell="Teach “share equally” with a gesture.", tier2="Act it out with 7 sweets and 5 balloons per bag drawn.",
+        watch="Saying 5 sweets in each bag. “35 ÷ 5 = 7 sweets in each of 5 bags.”"),
+    _gd(point="1 is a factor of every number.", say="“What is 1 × 17?”",
+        student="“Yes, because 1 × any number = that number.”",
+        ell="Frame: “Yes, because ___.”", tier2="Test 3 pairs: 4 and 9, 5 and 7, 10 and 12.",
+        watch="Saying 1 is not a factor. “Does 1 divide 7 exactly?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Ring numbers in both lists.",
+        steps="1. Look at each number in the 6 row. 2. Is it in the 9 row? 3. Ring it in both.",
+        tell="“Common means in both rows.”",
+        ell="Frame: “3 is a common factor of 6 and 9.”", tier2="Point to each box with a finger.",
+        watch="Ringing 9. “Is 9 in the 6 row?”"),
+    _gd(point="Sort five numbers into a Venn.",
+        steps="1. Factor of 6? 2. Factor of 9? 3. Both: middle. 4. Cross it off the list.",
+        tell="“Ask two questions for every number.”",
+        ell="Point to “6 only”, “both”, “9 only” before writing.", tier2="Number cards to place.",
+        watch="Putting 2 in the middle. “Is 2 a factor of 9?”"),
+    _gd(point="Test one common factor by dividing both.",
+        steps="1. 12 ÷ 4. 2. 20 ÷ 4. 3. Both exact? Yes.",
+        tell="“It must divide BOTH numbers.”",
+        ell="Frame: “4 is a common factor because ___.”", tier2="12 and 20 counters in rows of 4.",
+        watch="Checking only 12. “Did you test 20 too?”"),
+    _gd(point="★★ Fill both lists, then ring.",
+        steps="1. Pairs of 20 in order. 2. Pairs of 50 in order. 3. Ring 1, 2, 5, 10.",
+        tell="“Go 1, 2, 3, 4 … in order. Look out: 4 is a factor of 20 but not 50.”",
+        ell="Read each row aloud.", tier2="Times table square: rows 2, 5, 10.",
+        watch="Ringing 25. “Is 25 a factor of 20?”"),
+    _gd(point="★★ Every factor of 20 is a factor of 60.",
+        steps="1. List 20. 2. Test each in 60. 3. All work: write them all.",
+        tell="“60 = 20 × 3, so every factor of 20 goes into 60.”",
+        ell="Frame: “Every factor of 20 is a common factor.”", tier2="Test with 60 ÷ ___ on a calculator.",
+        watch="Listing all factors of 60. “Common means in both lists.”"),
+    _gd(point="★★ Ring numbers in both lists: 1, 5, 25.",
+        steps="1. Read the 50 row. 2. Is each in the 75 row? 3. Ring 1, 5, 25.",
+        tell="“Look out: 2 and 10 are only in one row.”",
+        ell="Frame: “The common factors are ___.”", tier2="Cover all but one number in the top row at a time.",
+        watch="Missing 25. “Is 25 in both rows?”"),
+    _gd(point="★★★ Greatest common factor: 12.",
+        steps="1. List 24. 2. List 36. 3. Ring the common ones. 4. Pick the greatest.",
+        tell="“Full lists first. Then the biggest ringed number.”",
+        ell="Teach “greatest” = biggest.", tier2="Give the 24 list; students list 36.",
+        watch="Answering 6 (missed 12). “Is 12 a factor of 24 and 36?”", reveals="Finds a GCF. Skip if overloaded."),
+    _gd(point="★★★ Greatest number of equal bags = GCF of 24 and 18.",
+        steps="1. Common factors of 24 and 18. 2. Pick the greatest: 6. 3. 24 ÷ 6 and 18 ÷ 6.",
+        tell="“Bags must share both items with none left over.”",
+        ell="Teach “none left over” with empty hands.", tier2="Try 2, 3, 6 bags with counters.",
+        watch="Answering 42 (adding). “We share, so we use factors.”", reveals="Applies GCF in context. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Full ordered list of 24.", reveals="Systematic factor listing.",
+        ell="Read it aloud. Point to the stem strip.", tier2="Times table square allowed. No other help.",
+        watch="Missing 3 or 8. Note it: practise the rainbow tomorrow."),
+    _gd(point="Common factors of 24 and 30: 1, 2, 3, 6.", reveals="Finds the shared factors.",
+        ell="Read it aloud. Point to the word “common”.", tier2="Allow the 24 list from question 1.",
+        watch="Listing 5 or 8. Note it: re-teach “in both”."),
+]): p["guide"] = g

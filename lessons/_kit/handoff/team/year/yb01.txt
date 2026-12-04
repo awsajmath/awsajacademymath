@@ -1,0 +1,10 @@
+K | W11 | old | K_Write_number_sentences | Write number sentences | wrm B2 S3 | ccss  | kind support_block
+K | W11 | old | K_Fact_families_addition_facts | Fact families - addition facts | wrm B2 S4 | ccss K.OA.A.1,K.OA.A.3,1.OA.B.3 | kind standard
+K | W11 | old | K_Number_bonds_within_10 | Number bonds within 10 | wrm B2 S5 | ccss K.OA.A.3 | kind standard
+K | W11 | old | K_Systematic_number_bonds_within_10 | Systematic number bonds within 10 | wrm B2 S6 | ccss K.OA.A.3 | kind standard
+K | W11 | old | K_Find_a_part | Find a part | wrm B2 S11 | ccss  | kind support_block
+K | W11 | none | - | Subtraction - take away cross out (How many left ) | wrm B2 S14 | ccss  | kind support_block
+K | W11 | none | - | Subtraction on a number line | wrm B2 S16 | ccss  | kind support_block
+K | W11 | none | - | Doubles | wrm B5 S4 | ccss  | kind support_block
+K | W11 | none | - | Missing number problems | wrm B5 S10 | ccss  | kind support_block
+K | W11 | none | - | Groups of tens and ones | wrm B6 S4 | ccss  | kind support_block

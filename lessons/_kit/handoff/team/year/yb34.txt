@@ -1,0 +1,10 @@
+G2 | W16 | none | - | Make connections | wrm B2 S10 | ccss  | kind support_block
+G2 | W16 | none | - | Add lengths | wrm B5 S8 | ccss 2.MD.B.5 | kind standard
+G2 | W16 | none | - | Calculate perimeter | wrm B5 S12 | ccss 2.MD.B.5,3.MD.D.8 | kind standard
+G2 | W16 | none | - | Measure perimeter | wrm B5 S11 | ccss 2.MD.A.1,3.MD.D.8 | kind standard
+G2 | W16 | none | - | Subtract lengths | wrm B5 S9 | ccss 2.MD.B.5 | kind standard
+G2 | W16 | none | - | What is perimeter? | wrm B5 S10 | ccss 2.MD.A.1,3.MD.D.8 | kind standard
+G3 | W16 | none | - | Estimate answers | wrm B2 S9 | ccss 3.NBT.A.1,3.NBT.A.2 | kind standard
+G4 | W16 | none | - | Calculate a fraction of a quantity | wrm B6 S4 | ccss 4.NF.B.4 | kind standard
+G4 | W16 | none | - | Multiply a mixed number by an integer | wrm B6 S3 | ccss 4.NF.B.4 | kind standard
+G4 | W16 | none | - | Multiply a non-unit fraction by an integer | wrm B6 S2 | ccss 4.NF.B.4 | kind standard

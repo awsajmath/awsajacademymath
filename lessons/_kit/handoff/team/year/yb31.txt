@@ -1,0 +1,10 @@
+G4 | W10 | none | - | Round to check answers | wrm B2 S4 | ccss  | kind support_block
+G4 | W10 | old | G4_Multiplicative_comparison_word_problems | Multiplicative comparison word problems: how many times as many? (unknown multiplier) | wrm None | ccss 4.OA.A.2 | kind ccss_build
+G4 | W10 | old | G4_Multiplicative_comparison_times_as_many | Multiplicative comparison: times as many | wrm None | ccss 4.OA.A.1 | kind ccss_build
+G4 | W10 | old | G4_Solve_problems_with_multiplication | Solve problems with multiplication | wrm B5 S6 | ccss 4.OA.A.3 | kind standard
+G5 | W10 | old | G5_Order_of_operations | Order of operations | wrm B2 S15 | ccss 5.OA.A.1 | kind intervention
+G5 | W10 | old | G5_Primes_to_100 | Primes to 100 | wrm B2 S5 | ccss 4.OA.B.4 | kind standard
+G5 | W10 | old | G5_Rules_of_divisibility | Rules of divisibility | wrm B2 S4 | ccss 4.OA.B.4 | kind standard
+K | W15 | none | - | Add by counting on within 20 | wrm B5 S1 | ccss K.OA.A.1,1.OA.C.6 | kind standard
+K | W15 | none | - | Compare lengths and heights | wrm B7 S1 | ccss  | kind support_block
+K | W15 | none | - | Patterns with 2D and 3D shapes | wrm B3 S5 | ccss  | kind support_block
