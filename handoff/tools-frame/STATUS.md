@@ -65,9 +65,9 @@ lines), `base10-style-b.png` soft 3D (shaded faces, a soft shadow), `base10-styl
 tens blue, pale fill and bold outline: clear on paper and in gray). Made by `mockups/base10-style.js` (extra CSS only).
 
 ## Batches (latest first)
-**29 of 67 tools converted** (inventory order). Last full run, after batch 4: tools_touch_test 0 failed (sections 1-6;
-the screenshot step crashed once in the long run and now retries), tools_aplus_test 256 / 0, toolfb_test 247 / 0,
-menus_test 110 / 0. Helper agents convert two tools each from `handoff/tools-frame/CONVERT.md`; I review, test and push.
+**35 of 67 tools converted** (inventory order). Last full run, after batch 5: tools_touch_test 1664 / 0,
+tools_aplus_test 256 / 0, toolfb_test 247 / 0, menus_test 110 / 0. Batch 6 (16 tools, 4 helpers) in progress.
+- Batch 5: double number line, objects, mixed fractions, compare, fraction lines, grid map. Base-ten style A built. Helper agents convert two tools each from `handoff/tools-frame/CONVERT.md`; I review, test and push.
 - Batch 4: geoboard, clock, paper fold, coins, bar builder, convert.
 - Batch 3: fraction wall (fractionstrips), dot cards, hundred square, decimal grid, counting stick, arrow cards.
 - Batch 2: number track, grid paper / area tiles, cubes, 2D shapes, bundles, counters.
