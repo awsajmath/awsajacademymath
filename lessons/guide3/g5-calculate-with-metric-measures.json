@@ -28,24 +28,8 @@
     "mistake": "Writing 416 or 46."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many meters are in 1.5 km?",
-   "look_for": {
-    "right": "A: 1,500 · B: 2.4 · C: 500",
-    "mistake": "Writing 150 m or 15 m."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "How many mL are in half a liter?",
-   "look_for": {
-    "right": "A: 1,500 · B: 2.4 · C: 500",
-    "mistake": "Writing 50 mL."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many meters are in 1.5 km?", "look_for": {"right": "5: 1,500 · 6: 2.4 · 7: 500", "mistake": "Writing 150 m or 15 m."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How many mL are in half a liter?", "look_for": {"right": "5: 1,500 · 6: 2.4 · 7: 500", "mistake": "Writing 50 mL."}},
   {
    "n": 6,
    "say": "Use the same unit before you calculate, then answer in the unit asked for.",

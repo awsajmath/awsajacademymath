@@ -28,24 +28,8 @@
     "mistake": "Writing 4,343 by taking the smaller digit from the bigger."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 0 − 4?",
-   "look_for": {
-    "right": "A: −3 · B: −4 · C: (−2, 1)",
-    "mistake": "Writing 4."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What are the coordinates of B?",
-   "look_for": {
-    "right": "A: −3 · B: −4 · C: (−2, 1)",
-    "mistake": "Writing (1, −2)."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 0 − 4?", "look_for": {"right": "5: −3 · 6: −4 · 7: (−2, 1)", "mistake": "Writing 4."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What are the coordinates of B?", "look_for": {"right": "5: −3 · 6: −4 · 7: (−2, 1)", "mistake": "Writing (1, −2)."}},
   {
    "n": 6,
    "say": "Each vertex stays the same distance from the mirror line.",

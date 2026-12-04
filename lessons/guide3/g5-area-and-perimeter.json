@@ -28,24 +28,8 @@
     "mistake": "Writing 30 inches."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is the perimeter of a 5 cm by 4 cm rectangle?",
-   "look_for": {
-    "right": "A: 20 · B: 18 · C: perimeter",
-    "mistake": "Adding only 2 sides: 9 cm."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "Is the distance around a shape the area or the perimeter?",
-   "look_for": {
-    "right": "A: 20 · B: 18 · C: perimeter",
-    "mistake": "Saying area."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the perimeter of a 5 cm by 4 cm rectangle?", "look_for": {"right": "5: 20 · 6: 18 · 7: perimeter", "mistake": "Adding only 2 sides: 9 cm."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Is the distance around a shape the area or the perimeter?", "look_for": {"right": "5: 20 · 6: 18 · 7: perimeter", "mistake": "Saying area."}},
   {
    "n": 6,
    "say": "Area is length × width, and perimeter adds every side.",

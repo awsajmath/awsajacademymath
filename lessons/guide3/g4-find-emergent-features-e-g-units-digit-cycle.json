@@ -28,24 +28,8 @@
     "mistake": "Writes 3,740: rounds down when the ones digit is 9."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What comes after 1, 4, 7?",
-   "look_for": {
-    "right": "A: Even (ends in 6) · B: 4 · C: 10",
-    "mistake": "Writes 8: adds 1, not 3."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What comes after 1, 4, 7?",
-   "look_for": {
-    "right": "A: Even (ends in 6) · B: 4 · C: 10",
-    "mistake": "Writes 8: adds 1, not 3."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What comes after 1, 4, 7?", "look_for": {"right": "5: Even (ends in 6) · 6: 4 · 7: 10", "mistake": "Writes 8: adds 1, not 3."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What comes after 1, 4, 7?", "look_for": {"right": "5: Even (ends in 6) · 6: 4 · 7: 10", "mistake": "Writes 8: adds 1, not 3."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

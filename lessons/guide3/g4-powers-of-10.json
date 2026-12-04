@@ -28,24 +28,8 @@
     "mistake": "Writes 7 or 9 in box 1: uses the wrong fact."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many ones make 1 ten?",
-   "look_for": {
-    "right": "A: 10 · B: 60 · C: H",
-    "mistake": "Writes 1 in box A: mixes up ones and tens."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How many ones make 1 ten?",
-   "look_for": {
-    "right": "A: 10 · B: 60 · C: H",
-    "mistake": "Writes 1 in box A: mixes up ones and tens."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many ones make 1 ten?", "look_for": {"right": "5: 10 · 6: 60 · 7: H", "mistake": "Writes 1 in box A: mixes up ones and tens."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many ones make 1 ten?", "look_for": {"right": "5: 10 · 6: 60 · 7: H", "mistake": "Writes 1 in box A: mixes up ones and tens."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

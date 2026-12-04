@@ -28,24 +28,8 @@
     "mistake": "Writes 256,401: adds to the hundreds."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is the 3 worth in 231,465?",
-   "look_for": {
-    "right": "A: 30,000 · B: 789 · C: 1,000",
-    "mistake": "Writes 3,000: counts the places wrong."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is the 3 worth in 231,465?",
-   "look_for": {
-    "right": "A: 30,000 · B: 789 · C: 1,000",
-    "mistake": "Writes 3,000: counts the places wrong."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the 3 worth in 231,465?", "look_for": {"right": "5: 30,000 · 6: 789 · 7: 1,000", "mistake": "Writes 3,000: counts the places wrong."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the 3 worth in 231,465?", "look_for": {"right": "5: 30,000 · 6: 789 · 7: 1,000", "mistake": "Writes 3,000: counts the places wrong."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

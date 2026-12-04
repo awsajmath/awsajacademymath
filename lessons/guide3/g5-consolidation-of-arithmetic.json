@@ -28,24 +28,8 @@
     "mistake": "Writing 3/8."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "Which part of 3 + 4 × 2 do we do first?",
-   "look_for": {
-    "right": "A: 42 · B: 275 · C: 4 × 2",
-    "mistake": "Saying 3 + 4."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 400 − 125?",
-   "look_for": {
-    "right": "A: 42 · B: 275 · C: 4 × 2",
-    "mistake": "Writing 325."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Which part of 3 + 4 × 2 do we do first?", "look_for": {"right": "5: 42 · 6: 275 · 7: 4 × 2", "mistake": "Saying 3 + 4."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 400 − 125?", "look_for": {"right": "5: 42 · 6: 275 · 7: 4 × 2", "mistake": "Writing 325."}},
   {
    "n": 6,
    "say": "Parentheses first, then × and ÷, then + and −.",

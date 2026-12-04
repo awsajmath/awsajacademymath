@@ -28,24 +28,8 @@
     "mistake": "Circles 7,050: compares the ones, 0 and 5."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is the value of the 5 in 2,050?",
-   "look_for": {
-    "right": "A: 6 · B: 10 · C: 50 (5 tens)",
-    "mistake": "Writes 5: gives the digit, not its value."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is the value of the 5 in 2,050?",
-   "look_for": {
-    "right": "A: 6 · B: 10 · C: 50 (5 tens)",
-    "mistake": "Writes 5: gives the digit, not its value."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the value of the 5 in 2,050?", "look_for": {"right": "5: 6 · 6: 10 · 7: 50 (5 tens)", "mistake": "Writes 5: gives the digit, not its value."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the value of the 5 in 2,050?", "look_for": {"right": "5: 6 · 6: 10 · 7: 50 (5 tens)", "mistake": "Writes 5: gives the digit, not its value."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

@@ -28,24 +28,8 @@
     "mistake": "Writing 36 for box 4: loses a digit."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many quarters are in 1 whole?",
-   "look_for": {
-    "right": "A: 2 5/4 · B: 7/12 · C: No ( 1/2 = 4/8 )",
-    "mistake": "Writing 2 1/4 for A: forgets to add the 4 quarters."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "How many eighths is 1/2?",
-   "look_for": {
-    "right": "A: 2 5/4 · B: 7/12 · C: No ( 1/2 = 4/8 )",
-    "mistake": "Writing 4/2 for B: subtracts tops and bottoms."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many quarters are in 1 whole?", "look_for": {"right": "5: 2 5/4 · 6: 7/12 · 7: No ( 1/2 = 4/8 )", "mistake": "Writing 2 1/4 for 5: forgets to add the 4 quarters."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How many eighths is 1/2?", "look_for": {"right": "5: 2 5/4 · 6: 7/12 · 7: No ( 1/2 = 4/8 )", "mistake": "Writing 4/2 for 6: subtracts tops and bottoms."}},
   {
    "n": 6,
    "say": "Use a common denominator, break a whole if needed, then subtract.",

@@ -28,24 +28,8 @@
     "mistake": "Writes 1/12: changes only the bottom."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 1/5 in twentieths?",
-   "look_for": {
-    "right": "A: 9/12 · B: 4/20 · C: smallest",
-    "mistake": "Writes 1/20: changes only the bottom."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 1/5 in twentieths?",
-   "look_for": {
-    "right": "A: 9/12 · B: 4/20 · C: smallest",
-    "mistake": "Writes 1/20: changes only the bottom."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 1/5 in twentieths?", "look_for": {"right": "5: 9/12 · 6: 4/20 · 7: smallest", "mistake": "Writes 1/20: changes only the bottom."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 1/5 in twentieths?", "look_for": {"right": "5: 9/12 · 6: 4/20 · 7: smallest", "mistake": "Writes 1/20: changes only the bottom."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

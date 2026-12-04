@@ -28,24 +28,8 @@
     "mistake": "Writes 54 or 63 in box 1: uses the wrong fact."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many fifths make 1 whole?",
-   "look_for": {
-    "right": "A: 5/5 · B: 12/3 · C: 3/6 ( 2/3 = 4/6 )",
-    "mistake": "Writes 1/5 in box A: thinks 1 whole is 1 part."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How many fifths make 1 whole?",
-   "look_for": {
-    "right": "A: 5/5 · B: 12/3 · C: 3/6 ( 2/3 = 4/6 )",
-    "mistake": "Writes 1/5 in box A: thinks 1 whole is 1 part."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many fifths make 1 whole?", "look_for": {"right": "5: 5/5 · 6: 12/3 · 7: 3/6 ( 2/3 = 4/6 )", "mistake": "Writes 1/5 in box A: thinks 1 whole is 1 part."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many fifths make 1 whole?", "look_for": {"right": "5: 5/5 · 6: 12/3 · 7: 3/6 ( 2/3 = 4/6 )", "mistake": "Writes 1/5 in box A: thinks 1 whole is 1 part."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

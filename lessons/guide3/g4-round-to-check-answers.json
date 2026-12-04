@@ -28,24 +28,8 @@
     "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 3,845 to the nearest 1,000?",
-   "look_for": {
-    "right": "A: 4,000 · B: 3,800 · C: b) 12,000",
-    "mistake": "Writes 3,000 in box A: looks only at the 3."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 3,845 to the nearest 1,000?",
-   "look_for": {
-    "right": "A: 4,000 · B: 3,800 · C: b) 12,000",
-    "mistake": "Writes 3,000 in box A: looks only at the 3."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 3,845 to the nearest 1,000?", "look_for": {"right": "5: 4,000 · 6: 3,800 · 7: b) 12,000", "mistake": "Writes 3,000 in box A: looks only at the 3."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 3,845 to the nearest 1,000?", "look_for": {"right": "5: 4,000 · 6: 3,800 · 7: b) 12,000", "mistake": "Writes 3,000 in box A: looks only at the 3."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

@@ -28,24 +28,8 @@
     "mistake": "Writes 3.10 or 0.03."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many X marks are above 2/4?",
-   "look_for": {
-    "right": "A: 5/8 · B: 3 · C: 4/8",
-    "mistake": "Counts the X marks above another value."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How many X marks are above 2/4?",
-   "look_for": {
-    "right": "A: 5/8 · B: 3 · C: 4/8",
-    "mistake": "Counts the X marks above another value."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many X marks are above 2/4?", "look_for": {"right": "5: 5/8 · 6: 3 · 7: 4/8", "mistake": "Counts the X marks above another value."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many X marks are above 2/4?", "look_for": {"right": "5: 5/8 · 6: 3 · 7: 4/8", "mistake": "Counts the X marks above another value."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

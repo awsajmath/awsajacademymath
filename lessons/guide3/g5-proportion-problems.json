@@ -28,24 +28,8 @@
     "mistake": "Writing 55 by taking the smaller digit from the bigger."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many pens are in 3 packs?",
-   "look_for": {
-    "right": "A: 30 · B: 3 · C: 8.04",
-    "mistake": "Writing 13 by adding."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 2.68 × 3?",
-   "look_for": {
-    "right": "A: 30 · B: 3 · C: 8.04",
-    "mistake": "Writing 6.84 by forgetting to carry."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many pens are in 3 packs?", "look_for": {"right": "5: 30 · 6: 3 · 7: 8.04", "mistake": "Writing 13 by adding."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 2.68 × 3?", "look_for": {"right": "5: 30 · 6: 3 · 7: 8.04", "mistake": "Writing 6.84 by forgetting to carry."}},
   {
    "n": 6,
    "say": "Do the same × to both lines.",

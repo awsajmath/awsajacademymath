@@ -28,24 +28,8 @@
     "mistake": "Writes 6,400: rounds down when the tens digit is 8."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 480 ÷ 10?",
-   "look_for": {
-    "right": "A: 240 · B: 48 · C: 24",
-    "mistake": "Writes 4,800: multiplies instead of dividing."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 480 ÷ 10?",
-   "look_for": {
-    "right": "A: 240 · B: 48 · C: 24",
-    "mistake": "Writes 4,800: multiplies instead of dividing."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 480 ÷ 10?", "look_for": {"right": "5: 240 · 6: 48 · 7: 24", "mistake": "Writes 4,800: multiplies instead of dividing."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 480 ÷ 10?", "look_for": {"right": "5: 240 · 6: 48 · 7: 24", "mistake": "Writes 4,800: multiplies instead of dividing."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

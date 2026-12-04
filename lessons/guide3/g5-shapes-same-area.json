@@ -28,24 +28,8 @@
     "mistake": "Writing 4,000 for box 4."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "Which factor pairs make 8?",
-   "look_for": {
-    "right": "A: 6 · B: 24 · C: 1 × 8 and 2 × 4",
-    "mistake": "Circling 3 × 3 for 8."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 3 × 3?",
-   "look_for": {
-    "right": "A: 6 · B: 24 · C: 1 × 8 and 2 × 4",
-    "mistake": "Writing 5 for A: adds 2 + 3."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Which factor pairs make 8?", "look_for": {"right": "5: 6 · 6: 24 · 7: 1 × 8 and 2 × 4", "mistake": "Circling 3 × 3 for 8."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 3 × 3?", "look_for": {"right": "5: 6 · 6: 24 · 7: 1 × 8 and 2 × 4", "mistake": "Writing 5 for 5: adds 2 + 3."}},
   {
    "n": 6,
    "say": "Count the squares, or multiply length by width for a rectangle.",

@@ -28,24 +28,8 @@
     "mistake": "Writes 4,000: rounds down when the hundreds digit is 6."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What are the next 2 numbers?",
-   "look_for": {
-    "right": "A: 25, 30 · B: 53 · C: 52",
-    "mistake": "Writes 21, 22: counts in 1s."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What are the next 2 numbers?",
-   "look_for": {
-    "right": "A: 25, 30 · B: 53 · C: 52",
-    "mistake": "Writes 21, 22: counts in 1s."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What are the next 2 numbers?", "look_for": {"right": "5: 25, 30 · 6: 53 · 7: 52", "mistake": "Writes 21, 22: counts in 1s."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What are the next 2 numbers?", "look_for": {"right": "5: 25, 30 · 6: 53 · 7: 52", "mistake": "Writes 21, 22: counts in 1s."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

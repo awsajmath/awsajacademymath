@@ -28,24 +28,8 @@
     "mistake": "Writes 75: subtracts like whole numbers."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 6/5 as a mixed number?",
-   "look_for": {
-    "right": "A: 6/5 · B: 12 · C: 1 1/5",
-    "mistake": "Writes 6 1/5: keeps the 6."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 6/5 as a mixed number?",
-   "look_for": {
-    "right": "A: 6/5 · B: 12 · C: 1 1/5",
-    "mistake": "Writes 6 1/5: keeps the 6."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 6/5 as a mixed number?", "look_for": {"right": "5: 6/5 · 6: 12 · 7: 1 1/5", "mistake": "Writes 6 1/5: keeps the 6."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 6/5 as a mixed number?", "look_for": {"right": "5: 6/5 · 6: 12 · 7: 1 1/5", "mistake": "Writes 6 1/5: keeps the 6."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

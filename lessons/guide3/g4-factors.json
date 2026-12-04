@@ -28,24 +28,8 @@
     "mistake": "Writes 56: mixes up 9 × 6 and 8 × 7."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "Which is a factor pair of 14?",
-   "look_for": {
-    "right": "A: 27 · B: a) 2 × 7 · C: Yes: 18 ÷ 4 = 4 r 2",
-    "mistake": "Picks 3 × 5: 3 + 5 is 8, and 3 × 5 is 15."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "Which is a factor pair of 14?",
-   "look_for": {
-    "right": "A: 27 · B: a) 2 × 7 · C: Yes: 18 ÷ 4 = 4 r 2",
-    "mistake": "Picks 3 × 5: 3 + 5 is 8, and 3 × 5 is 15."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Which is a factor pair of 14?", "look_for": {"right": "5: 27 · 6: a) 2 × 7 · 7: Yes: 18 ÷ 4 = 4 r 2", "mistake": "Picks 3 × 5: 3 + 5 is 8, and 3 × 5 is 15."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "Which is a factor pair of 14?", "look_for": {"right": "5: 27 · 6: a) 2 × 7 · 7: Yes: 18 ÷ 4 = 4 r 2", "mistake": "Picks 3 × 5: 3 + 5 is 8, and 3 × 5 is 15."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

@@ -28,24 +28,8 @@
     "mistake": "Writing 52: forgetting the exchange."
    }
   },
-  {
-   "n": 4,
-   "say": "Show me what you already know.",
-   "ask": "What is 200 + 50?",
-   "look_for": {
-    "right": "A: 250 · B: 80 · C: 5",
-    "mistake": "Writing 2050."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's check A, B and C.",
-   "ask": "What is the 8 in 384 worth?",
-   "look_for": {
-    "right": "A: 250 · B: 80 · C: 5",
-    "mistake": "Writing 8, not 80."
-   }
-  },
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 200 + 50?", "look_for": {"right": "5: 250 · 6: 80 · 7: 5", "mistake": "Writing 2050."}},
+  {"n": 5, "say": "Let's check A, B and C.", "ask": "What is the 8 in 384 worth?", "look_for": {"right": "5: 250 · 6: 80 · 7: 5", "mistake": "Writing 8, not 80."}},
   {
    "n": 6,
    "say": "The column tells the value of each digit.",
@@ -136,24 +120,8 @@
     "mistake": "Writing 9: counting the counters."
    }
   },
-  {
-   "n": 16,
-   "say": "Work alone, then tick how you feel.",
-   "ask": "What number is shown?",
-   "look_for": {
-    "right": "5 hundreds 2 tens 8 ones. The number is 528",
-    "mistake": "Writing 15: counting the counters."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Draw 4 hundreds, 7 tens and 6 ones.",
-   "ask": "How many tens do you draw?",
-   "look_for": {
-    "right": "4 hundreds, 7 tens, 6 ones",
-    "mistake": "Drawing 6 tens."
-   }
-  },
+  {"n": 16, "say": "Work alone, then tick how you feel.", "ask": "What number is shown?", "look_for": {"right": "5 hundreds 2 tens 8 ones. The number is 528", "mistake": "Writing 15: counting the counters."}},
+  {"n": 17, "say": "Draw 4 hundreds, 7 tens and 6 ones.", "ask": "How many tens do you draw?", "look_for": {"right": "4 hundreds, 7 tens, 6 ones", "mistake": "Drawing 6 tens."}},
   {
    "n": 18,
    "say": "Look at the tens digit, then the hundreds digit.",

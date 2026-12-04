@@ -28,24 +28,8 @@
     "mistake": "Writing 240° by adding to 360."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "For every 2 red beads, how many blue?",
-   "look_for": {
-    "right": "A: 3 · B: 5 · C: 35",
-    "mistake": "Counting all the blue beads."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 20 ÷ 4?",
-   "look_for": {
-    "right": "A: 3 · B: 5 · C: 35",
-    "mistake": "Writing 4 or 80."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "For every 2 red beads, how many blue?", "look_for": {"right": "5: 3 · 6: 5 · 7: 35", "mistake": "Counting all the blue beads."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 20 ÷ 4?", "look_for": {"right": "5: 3 · 6: 5 · 7: 35", "mistake": "Writing 4 or 80."}},
   {
    "n": 6,
    "say": "Multiply both amounts by the same number.",

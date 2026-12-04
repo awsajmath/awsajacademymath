@@ -28,24 +28,8 @@
     "mistake": "Writes 4,700: rounds up when the tens digit is 2."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 8/7 as a mixed number?",
-   "look_for": {
-    "right": "A: 3/5 · B: 3 · C: 1 1/7",
-    "mistake": "Writes 8 1/7: keeps the 8."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 8/7 as a mixed number?",
-   "look_for": {
-    "right": "A: 3/5 · B: 3 · C: 1 1/7",
-    "mistake": "Writes 8 1/7: keeps the 8."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 8/7 as a mixed number?", "look_for": {"right": "5: 3/5 · 6: 3 · 7: 1 1/7", "mistake": "Writes 8 1/7: keeps the 8."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 8/7 as a mixed number?", "look_for": {"right": "5: 3/5 · 6: 3 · 7: 1 1/7", "mistake": "Writes 8 1/7: keeps the 8."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

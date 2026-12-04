@@ -28,24 +28,8 @@
     "mistake": "Writes 2:65: does not change 60 minutes to 1 hour."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is your estimate for 5,993 + 4,011?",
-   "look_for": {
-    "right": "A: 6,200 · B: 6,000 + 4,000 = 10,000 · C: 300",
-    "mistake": "Rounds to the nearest 10, not the nearest 1,000."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is your estimate for 5,993 + 4,011?",
-   "look_for": {
-    "right": "A: 6,200 · B: 6,000 + 4,000 = 10,000 · C: 300",
-    "mistake": "Rounds to the nearest 10, not the nearest 1,000."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is your estimate for 5,993 + 4,011?", "look_for": {"right": "5: 6,200 · 6: 6,000 + 4,000 = 10,000 · 7: 300", "mistake": "Rounds to the nearest 10, not the nearest 1,000."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is your estimate for 5,993 + 4,011?", "look_for": {"right": "5: 6,200 · 6: 6,000 + 4,000 = 10,000 · 7: 300", "mistake": "Rounds to the nearest 10, not the nearest 1,000."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

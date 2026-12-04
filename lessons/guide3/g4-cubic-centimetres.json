@@ -28,24 +28,8 @@
     "mistake": "Writes 513: forgets the exchanged 1s."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many cubes are there?",
-   "look_for": {
-    "right": "A: 4 cubes · B: 12 · C: 6 cm²",
-    "mistake": "Counts only the cubes it can see."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How many cubes are there?",
-   "look_for": {
-    "right": "A: 4 cubes · B: 12 · C: 6 cm²",
-    "mistake": "Counts only the cubes it can see."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many cubes are there?", "look_for": {"right": "5: 4 cubes · 6: 12 · 7: 6 cm²", "mistake": "Counts only the cubes it can see."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many cubes are there?", "look_for": {"right": "5: 4 cubes · 6: 12 · 7: 6 cm²", "mistake": "Counts only the cubes it can see."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

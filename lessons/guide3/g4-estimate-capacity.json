@@ -28,24 +28,8 @@
     "mistake": "Writes 7: adds 3 + 4."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many mL are in 1 L?",
-   "look_for": {
-    "right": "A: c) 1,000 · B: 500 · C: 1,000",
-    "mistake": "Picks 100: mixes up mL and cL."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How many mL are in 1 L?",
-   "look_for": {
-    "right": "A: c) 1,000 · B: 500 · C: 1,000",
-    "mistake": "Picks 100: mixes up mL and cL."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many mL are in 1 L?", "look_for": {"right": "5: c) 1,000 · 6: 500 · 7: 1,000", "mistake": "Picks 100: mixes up mL and cL."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many mL are in 1 L?", "look_for": {"right": "5: c) 1,000 · 6: 500 · 7: 1,000", "mistake": "Picks 100: mixes up mL and cL."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

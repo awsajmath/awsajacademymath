@@ -28,24 +28,8 @@
     "mistake": "Writes <: thinks 0.40 is bigger."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many mm are in 1 cm?",
-   "look_for": {
-    "right": "A: 3,000 · B: 9 · C: 10",
-    "mistake": "Writes 100: mixes up mm and cm."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How many mm are in 1 cm?",
-   "look_for": {
-    "right": "A: 3,000 · B: 9 · C: 10",
-    "mistake": "Writes 100: mixes up mm and cm."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many mm are in 1 cm?", "look_for": {"right": "5: 3,000 · 6: 9 · 7: 10", "mistake": "Writes 100: mixes up mm and cm."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many mm are in 1 cm?", "look_for": {"right": "5: 3,000 · 6: 9 · 7: 10", "mistake": "Writes 100: mixes up mm and cm."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

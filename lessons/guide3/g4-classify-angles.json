@@ -28,24 +28,8 @@
     "mistake": "Writes 433: takes the smaller digit from the bigger in each column."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "Is the angle less than or greater than a right angle?",
-   "look_for": {
-    "right": "A: 90° · B: 180° · C: less than",
-    "mistake": "Says greater than: looks at the length of the arms."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "Is the angle less than or greater than a right angle?",
-   "look_for": {
-    "right": "A: 90° · B: 180° · C: less than",
-    "mistake": "Says greater than: looks at the length of the arms."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Is the angle less than or greater than a right angle?", "look_for": {"right": "5: 90° · 6: 180° · 7: less than", "mistake": "Says greater than: looks at the length of the arms."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "Is the angle less than or greater than a right angle?", "look_for": {"right": "5: 90° · 6: 180° · 7: less than", "mistake": "Says greater than: looks at the length of the arms."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

@@ -28,24 +28,8 @@
     "mistake": "Writing 2,005 or 250."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many apples go with 12 lemons?",
-   "look_for": {
-    "right": "A: 3 · B: 2 · C: 300 g",
-    "mistake": "Writing 48 by multiplying."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is double 150 g?",
-   "look_for": {
-    "right": "A: 3 · B: 2 · C: 300 g",
-    "mistake": "Writing 250 g."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many apples go with 12 lemons?", "look_for": {"right": "5: 3 · 6: 2 · 7: 300 g", "mistake": "Writing 48 by multiplying."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is double 150 g?", "look_for": {"right": "5: 3 · 6: 2 · 7: 300 g", "mistake": "Writing 250 g."}},
   {
    "n": 6,
    "say": "Multiply or divide every amount by the same number.",

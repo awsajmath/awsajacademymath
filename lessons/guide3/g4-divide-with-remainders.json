@@ -28,24 +28,8 @@
     "mistake": "Writes 700: rounds down when the tens digit is 8."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is the missing number in 13 ÷ 4 = ___ r ___?",
-   "look_for": {
-    "right": "A: 3 remainder 1 · B: True · C: 5",
-    "mistake": "Writes 2 r 5: the remainder is bigger than 4."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is the missing number in 13 ÷ 4 = ___ r ___?",
-   "look_for": {
-    "right": "A: 3 remainder 1 · B: True · C: 5",
-    "mistake": "Writes 2 r 5: the remainder is bigger than 4."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 13 ÷ 4 = ___ r ___?", "look_for": {"right": "5: 3 remainder 1 · 6: True · 7: 5", "mistake": "Writes 2 r 5: the remainder is bigger than 4."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 13 ÷ 4 = ___ r ___?", "look_for": {"right": "5: 3 remainder 1 · 6: True · 7: 5", "mistake": "Writes 2 r 5: the remainder is bigger than 4."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

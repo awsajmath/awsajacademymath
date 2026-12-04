@@ -28,24 +28,8 @@
     "mistake": "Looking at the wrong digit and rounding down."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "30 is how many times the size of 5?",
-   "look_for": {
-    "right": "A: 6 · B: ÷ 4 · C: 16 (+ 4)",
-    "mistake": "Choosing 25 (30 − 5)."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is the inverse of × 4?",
-   "look_for": {
-    "right": "A: 6 · B: ÷ 4 · C: 16 (+ 4)",
-    "mistake": "Saying − 4."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "30 is how many times the size of 5?", "look_for": {"right": "5: 6 · 6: ÷ 4 · 7: 16 (+ 4)", "mistake": "Choosing 25 (30 − 5)."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is the inverse of × 4?", "look_for": {"right": "5: 6 · 6: ÷ 4 · 7: 16 (+ 4)", "mistake": "Saying − 4."}},
   {
    "n": 6,
    "say": "One pair has two links: how much more and how many times the size.",

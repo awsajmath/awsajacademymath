@@ -28,24 +28,8 @@
     "mistake": "Writes 7: adds 4 + 3."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 120 − 80?",
-   "look_for": {
-    "right": "A: 40 · B: 20 · C: 527",
-    "mistake": "Writes 80: copies the number."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 120 − 80?",
-   "look_for": {
-    "right": "A: 40 · B: 20 · C: 527",
-    "mistake": "Writes 80: copies the number."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 120 − 80?", "look_for": {"right": "5: 40 · 6: 20 · 7: 527", "mistake": "Writes 80: copies the number."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 120 − 80?", "look_for": {"right": "5: 40 · 6: 20 · 7: 527", "mistake": "Writes 80: copies the number."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

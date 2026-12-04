@@ -28,24 +28,8 @@
     "mistake": "Writes 150: multiplies 30 by 5."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 23 hundredths as a fraction?",
-   "look_for": {
-    "right": "A: 23/100 · B: 10/100 · C: 7/10",
-    "mistake": "Writes 23/10: uses tenths, not hundredths."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 23 hundredths as a fraction?",
-   "look_for": {
-    "right": "A: 23/100 · B: 10/100 · C: 7/10",
-    "mistake": "Writes 23/10: uses tenths, not hundredths."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 23 hundredths as a fraction?", "look_for": {"right": "5: 23/100 · 6: 10/100 · 7: 7/10", "mistake": "Writes 23/10: uses tenths, not hundredths."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 23 hundredths as a fraction?", "look_for": {"right": "5: 23/100 · 6: 10/100 · 7: 7/10", "mistake": "Writes 23/10: uses tenths, not hundredths."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

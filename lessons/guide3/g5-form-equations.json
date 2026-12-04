@@ -28,24 +28,8 @@
     "mistake": "Writing 4,800."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is x + x + x?",
-   "look_for": {
-    "right": "A: 2x + 3 · B: 3 · C: 23",
-    "mistake": "Writing x³."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 3 × 7 + 2?",
-   "look_for": {
-    "right": "A: 2x + 3 · B: 3 · C: 23",
-    "mistake": "Writing 27 by adding first."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is x + x + x?", "look_for": {"right": "5: 2x + 3 · 6: 3 · 7: 23", "mistake": "Writing x³."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 3 × 7 + 2?", "look_for": {"right": "5: 2x + 3 · 6: 3 · 7: 23", "mistake": "Writing 27 by adding first."}},
   {
    "n": 6,
    "say": "2 cubes and 3 counters equal 11.",

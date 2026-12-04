@@ -28,24 +28,8 @@
     "mistake": "Circles 1 fifth: thinks 1 fifth is bigger because 5 is bigger."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "0.6 is how many tenths?",
-   "look_for": {
-    "right": "A: 1 · B: 4/10 · C: 6 tenths",
-    "mistake": "Says 60: mixes up tenths and hundredths."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "0.6 is how many tenths?",
-   "look_for": {
-    "right": "A: 1 · B: 4/10 · C: 6 tenths",
-    "mistake": "Says 60: mixes up tenths and hundredths."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "0.6 is how many tenths?", "look_for": {"right": "5: 1 · 6: 4/10 · 7: 6 tenths", "mistake": "Says 60: mixes up tenths and hundredths."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "0.6 is how many tenths?", "look_for": {"right": "5: 1 · 6: 4/10 · 7: 6 tenths", "mistake": "Says 60: mixes up tenths and hundredths."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

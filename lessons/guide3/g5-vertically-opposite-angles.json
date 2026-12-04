@@ -28,24 +28,8 @@
     "mistake": "Writing 11 cubic cm for box 3: adds."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What do angles on a straight line add up to?",
-   "look_for": {
-    "right": "A: 48 · B: 110° · C: Yes",
-    "mistake": "Writing 20° for B: takes 70 from 90."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 180 − 70?",
-   "look_for": {
-    "right": "A: 48 · B: 110° · C: Yes",
-    "mistake": "Writing 58 for A."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What do angles on a straight line add up to?", "look_for": {"right": "5: 48 · 6: 110° · 7: Yes", "mistake": "Writing 20° for 6: takes 70 from 90."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 180 − 70?", "look_for": {"right": "5: 48 · 6: 110° · 7: Yes", "mistake": "Writing 58 for 5."}},
   {
    "n": 6,
    "say": "When 2 straight lines cross, opposite angles are equal.",

@@ -28,24 +28,8 @@
     "mistake": "Writing 300 by using 100 minutes in an hour."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 39 to the nearest 10?",
-   "look_for": {
-    "right": "A: 40 · B: 36 · C: 53",
-    "mistake": "Writing 30."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is double 18?",
-   "look_for": {
-    "right": "A: 40 · B: 36 · C: 53",
-    "mistake": "Writing 26 or 316."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 39 to the nearest 10?", "look_for": {"right": "5: 40 · 6: 36 · 7: 53", "mistake": "Writing 30."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is double 18?", "look_for": {"right": "5: 40 · 6: 36 · 7: 53", "mistake": "Writing 26 or 316."}},
   {
    "n": 6,
    "say": "Choose a strategy: partition, round and adjust, same difference, or double and halve.",

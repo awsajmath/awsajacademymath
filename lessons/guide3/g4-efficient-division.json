@@ -28,24 +28,8 @@
     "mistake": "Circles 508: compares the ones, 8 and 0."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 852 ÷ 4?",
-   "look_for": {
-    "right": "A: 20 · B: 4 · C: 213",
-    "mistake": "Forgets to exchange the remainder ten."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 852 ÷ 4?",
-   "look_for": {
-    "right": "A: 20 · B: 4 · C: 213",
-    "mistake": "Forgets to exchange the remainder ten."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 852 ÷ 4?", "look_for": {"right": "5: 20 · 6: 4 · 7: 213", "mistake": "Forgets to exchange the remainder ten."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 852 ÷ 4?", "look_for": {"right": "5: 20 · 6: 4 · 7: 213", "mistake": "Forgets to exchange the remainder ten."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

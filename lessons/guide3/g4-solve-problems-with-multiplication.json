@@ -28,24 +28,8 @@
     "mistake": "Writes 54 or 48 in box 1: uses the wrong fact."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 100 × 35?",
-   "look_for": {
-    "right": "A: 3,500 · B: 1, 2, 3, 4, 6, 12 · C: ×",
-    "mistake": "Writes 350 in box A: multiplies by 10, not 100."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 100 × 35?",
-   "look_for": {
-    "right": "A: 3,500 · B: 1, 2, 3, 4, 6, 12 · C: ×",
-    "mistake": "Writes 350 in box A: multiplies by 10, not 100."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 100 × 35?", "look_for": {"right": "5: 3,500 · 6: 1, 2, 3, 4, 6, 12 · 7: ×", "mistake": "Writes 350 in box A: multiplies by 10, not 100."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 100 × 35?", "look_for": {"right": "5: 3,500 · 6: 1, 2, 3, 4, 6, 12 · 7: ×", "mistake": "Writes 350 in box A: multiplies by 10, not 100."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

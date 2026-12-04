@@ -28,24 +28,8 @@
     "mistake": "Choosing 0.45 because 45 is bigger."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "Is 24 a multiple of 6?",
-   "look_for": {
-    "right": "A: 21 · B: Yes: 6 × 4 = 24 · C: multiple",
-    "mistake": "Saying no."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "Is 12 a factor or a multiple of 3?",
-   "look_for": {
-    "right": "A: 21 · B: Yes: 6 × 4 = 24 · C: multiple",
-    "mistake": "Saying factor."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Is 24 a multiple of 6?", "look_for": {"right": "5: 21 · 6: Yes: 6 × 4 = 24 · 7: multiple", "mistake": "Saying no."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Is 12 a factor or a multiple of 3?", "look_for": {"right": "5: 21 · 6: Yes: 6 × 4 = 24 · 7: multiple", "mistake": "Saying factor."}},
   {
    "n": 6,
    "say": "List the multiples of each number and find the ones in both lists.",

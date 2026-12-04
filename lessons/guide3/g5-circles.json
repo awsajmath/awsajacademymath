@@ -28,24 +28,8 @@
     "mistake": "Writing 3.4."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 74 ÷ 2?",
-   "look_for": {
-    "right": "A: 308 · B: 37 · C: 10",
-    "mistake": "Writing 32 or 47."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "How far did Eva run?",
-   "look_for": {
-    "right": "A: 308 · B: 37 · C: 10",
-    "mistake": "Writing 7 km by adding."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 74 ÷ 2?", "look_for": {"right": "5: 308 · 6: 37 · 7: 10", "mistake": "Writing 32 or 47."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How far did Eva run?", "look_for": {"right": "5: 308 · 6: 37 · 7: 10", "mistake": "Writing 7 km by adding."}},
   {
    "n": 6,
    "say": "The diameter is 2 radii.",

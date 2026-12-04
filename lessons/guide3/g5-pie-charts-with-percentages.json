@@ -28,24 +28,8 @@
     "mistake": "Saying acute."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What percent is the whole circle?",
-   "look_for": {
-    "right": "A: 100 · B: 20 · C: 20",
-    "mistake": "Saying 360."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 25% of 80?",
-   "look_for": {
-    "right": "A: 100 · B: 20 · C: 20",
-    "mistake": "Writing 3.2 by dividing by 25."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What percent is the whole circle?", "look_for": {"right": "5: 100 · 6: 20 · 7: 20", "mistake": "Saying 360."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 25% of 80?", "look_for": {"right": "5: 100 · 6: 20 · 7: 20", "mistake": "Writing 3.2 by dividing by 25."}},
   {
    "n": 6,
    "say": "Find 10% of the total first.",

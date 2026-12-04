@@ -28,24 +28,8 @@
     "mistake": "Writes (7, 2): moves across, not up."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "About how many students are in a class?",
-   "look_for": {
-    "right": "A: 6 · B: 24 · C: 25",
-    "mistake": "Picks 500: does not picture the size."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "About how many students are in a class?",
-   "look_for": {
-    "right": "A: 6 · B: 24 · C: 25",
-    "mistake": "Picks 500: does not picture the size."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "About how many students are in a class?", "look_for": {"right": "5: 6 · 6: 24 · 7: 25", "mistake": "Picks 500: does not picture the size."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "About how many students are in a class?", "look_for": {"right": "5: 6 · 6: 24 · 7: 25", "mistake": "Picks 500: does not picture the size."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

@@ -28,24 +28,8 @@
     "mistake": "Writes 54 in box 1: uses the wrong fact."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What number is on the chart?",
-   "look_for": {
-    "right": "A: 0.42 · B: 10 · C: 0.07",
-    "mistake": "Writes 42 in box A: leaves out the 0 ones and the point."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What number is on the chart?",
-   "look_for": {
-    "right": "A: 0.42 · B: 10 · C: 0.07",
-    "mistake": "Writes 42 in box A: leaves out the 0 ones and the point."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What number is on the chart?", "look_for": {"right": "5: 0.42 · 6: 10 · 7: 0.07", "mistake": "Writes 42 in box A: leaves out the 0 ones and the point."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What number is on the chart?", "look_for": {"right": "5: 0.42 · 6: 10 · 7: 0.07", "mistake": "Writes 42 in box A: leaves out the 0 ones and the point."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

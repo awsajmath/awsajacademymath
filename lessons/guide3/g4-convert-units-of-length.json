@@ -28,24 +28,8 @@
     "mistake": "Writes >: thinks 0.63 is bigger because 63 is bigger than 7."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is the missing number in 1 km = ___ m?",
-   "look_for": {
-    "right": "A: 70 · B: 600 · C: 1,000",
-    "mistake": "Writes 100: mixes up the km fact with the m and cm fact."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is the missing number in 1 km = ___ m?",
-   "look_for": {
-    "right": "A: 70 · B: 600 · C: 1,000",
-    "mistake": "Writes 100: mixes up the km fact with the m and cm fact."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 1 km = ___ m?", "look_for": {"right": "5: 70 · 6: 600 · 7: 1,000", "mistake": "Writes 100: mixes up the km fact with the m and cm fact."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 1 km = ___ m?", "look_for": {"right": "5: 70 · 6: 600 · 7: 1,000", "mistake": "Writes 100: mixes up the km fact with the m and cm fact."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

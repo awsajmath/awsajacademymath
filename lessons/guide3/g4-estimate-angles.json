@@ -28,24 +28,8 @@
     "mistake": "Writes 600: rounds down when the tens digit is 8."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "Is the angle acute, obtuse or reflex?",
-   "look_for": {
-    "right": "A: obtuse · B: 45 · C: 135",
-    "mistake": "Says acute: does not compare it with a right angle."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "Is the angle acute, obtuse or reflex?",
-   "look_for": {
-    "right": "A: obtuse · B: 45 · C: 135",
-    "mistake": "Says acute: does not compare it with a right angle."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Is the angle acute, obtuse or reflex?", "look_for": {"right": "5: obtuse · 6: 45 · 7: 135", "mistake": "Says acute: does not compare it with a right angle."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "Is the angle acute, obtuse or reflex?", "look_for": {"right": "5: obtuse · 6: 45 · 7: 135", "mistake": "Says acute: does not compare it with a right angle."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

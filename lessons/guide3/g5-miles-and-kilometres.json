@@ -28,24 +28,8 @@
     "mistake": "Choosing 0.46 because 46 > 6."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 8 × 4?",
-   "look_for": {
-    "right": "A: 20 · B: 32 · C: approximately equal to",
-    "mistake": "Writing 24 or 36."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What does ≈ mean?",
-   "look_for": {
-    "right": "A: 20 · B: 32 · C: approximately equal to",
-    "mistake": "Saying exactly equal."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 8 × 4?", "look_for": {"right": "5: 20 · 6: 32 · 7: approximately equal to", "mistake": "Writing 24 or 36."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What does ≈ mean?", "look_for": {"right": "5: 20 · 6: 32 · 7: approximately equal to", "mistake": "Saying exactly equal."}},
   {
    "n": 6,
    "say": "5 miles is about 8 km, so multiply or divide both numbers.",

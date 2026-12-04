@@ -28,24 +28,8 @@
     "mistake": "Writing QR 4.75 by taking the smaller digit from the bigger."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 30 × 4?",
-   "look_for": {
-    "right": "A: 12 · B: 120 · C: 3",
-    "mistake": "Writing 12 or 1,200."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 12 ÷ 4?",
-   "look_for": {
-    "right": "A: 12 · B: 120 · C: 3",
-    "mistake": "Writing 48 by multiplying."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 30 × 4?", "look_for": {"right": "5: 12 · 6: 120 · 7: 3", "mistake": "Writing 12 or 1,200."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 12 ÷ 4?", "look_for": {"right": "5: 12 · 6: 120 · 7: 3", "mistake": "Writing 48 by multiplying."}},
   {
    "n": 6,
    "say": "Use a fact you know, then adjust.",

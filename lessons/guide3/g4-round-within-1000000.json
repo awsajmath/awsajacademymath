@@ -28,24 +28,8 @@
     "mistake": "Writes 300 in box 1: thinks a kilogram is 100 grams."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 23,000 to the nearest 10,000?",
-   "look_for": {
-    "right": "A: 20,000 · B: 500,000 · C: 25,000",
-    "mistake": "Writes 30,000 in box A: always rounds up."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 23,000 to the nearest 10,000?",
-   "look_for": {
-    "right": "A: 20,000 · B: 500,000 · C: 25,000",
-    "mistake": "Writes 30,000 in box A: always rounds up."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 23,000 to the nearest 10,000?", "look_for": {"right": "5: 20,000 · 6: 500,000 · 7: 25,000", "mistake": "Writes 30,000 in box A: always rounds up."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 23,000 to the nearest 10,000?", "look_for": {"right": "5: 20,000 · 6: 500,000 · 7: 25,000", "mistake": "Writes 30,000 in box A: always rounds up."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

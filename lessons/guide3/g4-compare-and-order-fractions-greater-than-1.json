@@ -28,24 +28,8 @@
     "mistake": "Writes 815: forgets the exchanged 1 ten."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many wholes in 9/4?",
-   "look_for": {
-    "right": "A: 14/10 · B: 2 (9/4 = 2 1/4) · C: 9/7 < 11/7",
-    "mistake": "Says 1: stops after the first 4 quarters."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How many wholes in 9/4?",
-   "look_for": {
-    "right": "A: 14/10 · B: 2 (9/4 = 2 1/4) · C: 9/7 < 11/7",
-    "mistake": "Says 1: stops after the first 4 quarters."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many wholes in 9/4?", "look_for": {"right": "5: 14/10 · 6: 2 (9/4 = 2 1/4) · 7: 9/7 < 11/7", "mistake": "Says 1: stops after the first 4 quarters."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many wholes in 9/4?", "look_for": {"right": "5: 14/10 · 6: 2 (9/4 = 2 1/4) · 7: 9/7 < 11/7", "mistake": "Says 1: stops after the first 4 quarters."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

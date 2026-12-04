@@ -28,24 +28,8 @@
     "mistake": "Taking from 90°."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 3 more than 10?",
-   "look_for": {
-    "right": "A: 17 · B: 13 · C: 4",
-    "mistake": "Writing 30 by multiplying."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 4 + 4 + 4 as 3 × something?",
-   "look_for": {
-    "right": "A: 17 · B: 13 · C: 4",
-    "mistake": "Writing 12."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 3 more than 10?", "look_for": {"right": "5: 17 · 6: 13 · 7: 4", "mistake": "Writing 30 by multiplying."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 4 + 4 + 4 as 3 × something?", "look_for": {"right": "5: 17 · 6: 13 · 7: 4", "mistake": "Writing 12."}},
   {
    "n": 6,
    "say": "Count the cubes, then the ones.",

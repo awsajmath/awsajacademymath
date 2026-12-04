@@ -28,24 +28,8 @@
     "mistake": "Writes 30,000 + 4,000 + 60 + 5: puts the 6 in the tens."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many hundreds are in 10 tens?",
-   "look_for": {
-    "right": "A: 729 · B: 1 · C: 800",
-    "mistake": "Writes 10: mixes up tens and hundreds."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How many hundreds are in 10 tens?",
-   "look_for": {
-    "right": "A: 729 · B: 1 · C: 800",
-    "mistake": "Writes 10: mixes up tens and hundreds."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many hundreds are in 10 tens?", "look_for": {"right": "5: 729 · 6: 1 · 7: 800", "mistake": "Writes 10: mixes up tens and hundreds."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many hundreds are in 10 tens?", "look_for": {"right": "5: 729 · 6: 1 · 7: 800", "mistake": "Writes 10: mixes up tens and hundreds."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

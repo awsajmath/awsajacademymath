@@ -28,24 +28,8 @@
     "mistake": "Writing 3,400 for box 2."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 4 × 5 × 3?",
-   "look_for": {
-    "right": "A: 12 cm³ · B: 24 cm² · C: 60",
-    "mistake": "Writing 12 for C: adds."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is the area of a 6 cm by 4 cm rectangle?",
-   "look_for": {
-    "right": "A: 12 cm³ · B: 24 cm² · C: 60",
-    "mistake": "Writing 20 cm² for B: finds the perimeter."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 4 × 5 × 3?", "look_for": {"right": "5: 12 cm³ · 6: 24 cm² · 7: 60", "mistake": "Writing 12 for 7: adds."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is the area of a 6 cm by 4 cm rectangle?", "look_for": {"right": "5: 12 cm³ · 6: 24 cm² · 7: 60", "mistake": "Writing 20 cm² for 6: finds the perimeter."}},
   {
    "n": 6,
    "say": "Volume = length × width × height.",

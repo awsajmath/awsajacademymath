@@ -28,24 +28,8 @@
     "mistake": "Writes 90 or 360."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 369 + 2,460?",
-   "look_for": {
-    "right": "A: 369 · B: 480 · C: 2,829",
-    "mistake": "Lines up the first digits, not the ones."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 369 + 2,460?",
-   "look_for": {
-    "right": "A: 369 · B: 480 · C: 2,829",
-    "mistake": "Lines up the first digits, not the ones."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 369 + 2,460?", "look_for": {"right": "5: 369 · 6: 480 · 7: 2,829", "mistake": "Lines up the first digits, not the ones."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 369 + 2,460?", "look_for": {"right": "5: 369 · 6: 480 · 7: 2,829", "mistake": "Lines up the first digits, not the ones."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

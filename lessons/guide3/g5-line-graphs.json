@@ -28,24 +28,8 @@
     "mistake": "Writing 71 or 18."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What are the coordinates of P?",
-   "look_for": {
-    "right": "A: (2, 5) · B: 4 · C: 14",
-    "mistake": "Writing (5, 2)."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 32 − 18?",
-   "look_for": {
-    "right": "A: (2, 5) · B: 4 · C: 14",
-    "mistake": "Writing 26 by taking the smaller digit from the bigger."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What are the coordinates of P?", "look_for": {"right": "5: (2, 5) · 6: 4 · 7: 14", "mistake": "Writing (5, 2)."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 32 − 18?", "look_for": {"right": "5: (2, 5) · 6: 4 · 7: 14", "mistake": "Writing 26 by taking the smaller digit from the bigger."}},
   {
    "n": 6,
    "say": "Go across, up to the line, then across to the scale.",

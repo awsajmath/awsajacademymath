@@ -28,24 +28,8 @@
     "mistake": "Writes 36 or 48 in box 1: uses the wrong fact."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How long is it from 8:15 to 8:50?",
-   "look_for": {
-    "right": "A: 60 · B: 35 · C: Break",
-    "mistake": "Writes 100 in box A: thinks an hour is 100 minutes."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How long is it from 8:15 to 8:50?",
-   "look_for": {
-    "right": "A: 60 · B: 35 · C: Break",
-    "mistake": "Writes 100 in box A: thinks an hour is 100 minutes."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How long is it from 8:15 to 8:50?", "look_for": {"right": "5: 60 · 6: 35 · 7: Break", "mistake": "Writes 100 in box A: thinks an hour is 100 minutes."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How long is it from 8:15 to 8:50?", "look_for": {"right": "5: 60 · 6: 35 · 7: Break", "mistake": "Writes 100 in box A: thinks an hour is 100 minutes."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

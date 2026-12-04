@@ -28,24 +28,8 @@
     "mistake": "Writing 250 by using 360."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "Where does the arrow point?",
-   "look_for": {
-    "right": "A: −3 · B: (4, 2) · C: −2",
-    "mistake": "Writing 3 without the minus sign."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 3 − 5?",
-   "look_for": {
-    "right": "A: −3 · B: (4, 2) · C: −2",
-    "mistake": "Writing 2."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Where does the arrow point?", "look_for": {"right": "5: −3 · 6: (4, 2) · 7: −2", "mistake": "Writing 3 without the minus sign."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 3 − 5?", "look_for": {"right": "5: −3 · 6: (4, 2) · 7: −2", "mistake": "Writing 2."}},
   {
    "n": 6,
    "say": "Go across first, then up or down.",

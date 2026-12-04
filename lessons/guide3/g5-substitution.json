@@ -28,24 +28,8 @@
     "mistake": "Writing 3.5 for box 4."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What does 4x mean?",
-   "look_for": {
-    "right": "A: 15 · B: b) 4 × x · C: 16",
-    "mistake": "Choosing 44 for B."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 3 × 5 + 1?",
-   "look_for": {
-    "right": "A: 15 · B: b) 4 × x · C: 16",
-    "mistake": "Writing 18 for C: does 5 + 1 first."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What does 4x mean?", "look_for": {"right": "5: 15 · 6: b) 4 × x · 7: 16", "mistake": "Choosing 44 for 6."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 3 × 5 + 1?", "look_for": {"right": "5: 15 · 6: b) 4 × x · 7: 16", "mistake": "Writing 18 for 7: does 5 + 1 first."}},
   {
    "n": 6,
    "say": "Cover the letter and write its value, then calculate.",

@@ -28,24 +28,8 @@
     "mistake": "Reading up first and writing (4, 2)."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 7/9 − 4/9?",
-   "look_for": {
-    "right": "A: 3/9 · B: 3/12 · C: Yes (4 × 3 = 12)",
-    "mistake": "Subtracting the denominators too: 3/0."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "Why is 1/4 equal to 3/12?",
-   "look_for": {
-    "right": "A: 3/9 · B: 3/12 · C: Yes (4 × 3 = 12)",
-    "mistake": "Multiplying only the bottom: 1/12."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 7/9 − 4/9?", "look_for": {"right": "5: 3/9 · 6: 3/12 · 7: Yes (4 × 3 = 12)", "mistake": "Subtracting the denominators too: 3/0."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Why is 1/4 equal to 3/12?", "look_for": {"right": "5: 3/9 · 6: 3/12 · 7: Yes (4 × 3 = 12)", "mistake": "Multiplying only the bottom: 1/12."}},
   {
    "n": 6,
    "say": "Make the denominators the same, add or subtract the tops, and simplify.",

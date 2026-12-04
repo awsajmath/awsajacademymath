@@ -28,24 +28,8 @@
     "mistake": "Forgetting to carry: 11,039."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "Which is greatest: 96,211, 96,121 or 92,611?",
-   "look_for": {
-    "right": "A: < · B: 96,211 · C: M",
-    "mistake": "Choosing 96,121."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "Which column is the 7 in for 7,021,340?",
-   "look_for": {
-    "right": "A: < · B: 96,211 · C: M",
-    "mistake": "Saying hundred thousands."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Which is greatest: 96,211, 96,121 or 92,611?", "look_for": {"right": "5: < · 6: 96,211 · 7: M", "mistake": "Choosing 96,121."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Which column is the 7 in for 7,021,340?", "look_for": {"right": "5: < · 6: 96,211 · 7: M", "mistake": "Saying hundred thousands."}},
   {
    "n": 6,
    "say": "Line up the ones, then compare from the greatest place.",

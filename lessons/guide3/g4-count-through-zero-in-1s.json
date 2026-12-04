@@ -28,24 +28,8 @@
     "mistake": "Writes 423: takes the smaller digit from the bigger in each column."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is the missing number in 1 less than 1 is ___?",
-   "look_for": {
-    "right": "A: 1 · B: 2 · C: 0",
-    "mistake": "Writes −1: counts one step too far."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is the missing number in 1 less than 1 is ___?",
-   "look_for": {
-    "right": "A: 1 · B: 2 · C: 0",
-    "mistake": "Writes −1: counts one step too far."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 1 less than 1 is ___?", "look_for": {"right": "5: 1 · 6: 2 · 7: 0", "mistake": "Writes −1: counts one step too far."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 1 less than 1 is ___?", "look_for": {"right": "5: 1 · 6: 2 · 7: 0", "mistake": "Writes −1: counts one step too far."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

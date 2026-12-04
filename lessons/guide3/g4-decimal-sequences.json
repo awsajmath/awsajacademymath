@@ -28,24 +28,8 @@
     "mistake": "Circles 26 or 32: thinks every even number is a multiple of 6."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 8.9 + 0.4?",
-   "look_for": {
-    "right": "A: 15 · B: 9.3 · C: 70/100",
-    "mistake": "Writes 8.13: does not exchange 10 tenths."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 8.9 + 0.4?",
-   "look_for": {
-    "right": "A: 15 · B: 9.3 · C: 70/100",
-    "mistake": "Writes 8.13: does not exchange 10 tenths."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 8.9 + 0.4?", "look_for": {"right": "5: 15 · 6: 9.3 · 7: 70/100", "mistake": "Writes 8.13: does not exchange 10 tenths."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 8.9 + 0.4?", "look_for": {"right": "5: 15 · 6: 9.3 · 7: 70/100", "mistake": "Writes 8.13: does not exchange 10 tenths."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

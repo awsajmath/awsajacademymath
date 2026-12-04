@@ -118,24 +118,8 @@
     "mistake": "Writing > because 3 ones is more than 0."
    }
   },
-  {
-   "n": 14,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "Which sign goes between 295 and 372?",
-   "look_for": {
-    "right": "1: 295 < 372 · 2: 757 > 747 · 3: 614 < 641",
-    "mistake": "Writing > because of the 9 tens."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "Which sign goes between 614 and 641?",
-   "look_for": {
-    "right": "1: 295 < 372 · 2: 757 > 747 · 3: 614 < 641",
-    "mistake": "Writing = because the digits are the same."
-   }
-  },
+  {"n": 14, "say": "Start at the first star and go as far as you can.", "ask": "Which sign goes between 295 and 372?", "look_for": {"right": "1: 295 < 372 · 2: 757 > 747 · 3: 614 < 641", "mistake": "Writing > because of the 9 tens."}},
+  {"n": 15, "say": "Let's check your You Do answers.", "ask": "Which sign goes between 614 and 641?", "look_for": {"right": "1: 295 < 372 · 2: 757 > 747 · 3: 614 < 641", "mistake": "Writing = because the digits are the same."}},
   {
    "n": 16,
    "say": "Work alone, then tick how you feel.",

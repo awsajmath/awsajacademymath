@@ -28,24 +28,8 @@
     "mistake": "Writes 4,300: rounds down when the tens digit is 7."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is the missing number in 47 ___ 74?",
-   "look_for": {
-    "right": "A: < · B: 361 · C: 75",
-    "mistake": "Writes >: thinks 47 is greater because 7 is greater than 4."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is the missing number in 47 ___ 74?",
-   "look_for": {
-    "right": "A: < · B: 361 · C: 75",
-    "mistake": "Writes >: thinks 47 is greater because 7 is greater than 4."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 47 ___ 74?", "look_for": {"right": "5: < · 6: 361 · 7: 75", "mistake": "Writes >: thinks 47 is greater because 7 is greater than 4."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 47 ___ 74?", "look_for": {"right": "5: < · 6: 361 · 7: 75", "mistake": "Writes >: thinks 47 is greater because 7 is greater than 4."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

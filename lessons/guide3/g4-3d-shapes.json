@@ -28,24 +28,8 @@
     "mistake": "Says acute: mixes up acute and obtuse."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many sides does a pentagon have?",
-   "look_for": {
-    "right": "A: cube · B: 5 · C: square",
-    "mistake": "Says 6: mixes up a pentagon and a hexagon."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How many sides does a pentagon have?",
-   "look_for": {
-    "right": "A: cube · B: 5 · C: square",
-    "mistake": "Says 6: mixes up a pentagon and a hexagon."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many sides does a pentagon have?", "look_for": {"right": "5: cube · 6: 5 · 7: square", "mistake": "Says 6: mixes up a pentagon and a hexagon."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many sides does a pentagon have?", "look_for": {"right": "5: cube · 6: 5 · 7: square", "mistake": "Says 6: mixes up a pentagon and a hexagon."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

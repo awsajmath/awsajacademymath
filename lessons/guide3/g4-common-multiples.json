@@ -28,24 +28,8 @@
     "mistake": "Writes 630: rounds down when the ones digit is 8."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "Which is the multiples of 6: 12, 16, 24, 32, 36?",
-   "look_for": {
-    "right": "A: 27, 36, 45 · B: 12, 24 and 36 · C: 4, 8, 12, 16, 20",
-    "mistake": "Circles 16 or 32: they are not in the 6 times table."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "Which is the multiples of 6: 12, 16, 24, 32, 36?",
-   "look_for": {
-    "right": "A: 27, 36, 45 · B: 12, 24 and 36 · C: 4, 8, 12, 16, 20",
-    "mistake": "Circles 16 or 32: they are not in the 6 times table."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Which is the multiples of 6: 12, 16, 24, 32, 36?", "look_for": {"right": "5: 27, 36, 45 · 6: 12, 24 and 36 · 7: 4, 8, 12, 16, 20", "mistake": "Circles 16 or 32: they are not in the 6 times table."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "Which is the multiples of 6: 12, 16, 24, 32, 36?", "look_for": {"right": "5: 27, 36, 45 · 6: 12, 24 and 36 · 7: 4, 8, 12, 16, 20", "mistake": "Circles 16 or 32: they are not in the 6 times table."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

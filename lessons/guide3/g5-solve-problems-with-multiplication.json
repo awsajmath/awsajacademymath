@@ -28,24 +28,8 @@
     "mistake": "Writing 3,800,000 for box 3."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What times 4 makes 28?",
-   "look_for": {
-    "right": "A: 340 · B: 600 · C: 7",
-    "mistake": "Writing 3,400 for A: adds two zeros."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 6 × 100?",
-   "look_for": {
-    "right": "A: 340 · B: 600 · C: 7",
-    "mistake": "Writing 60 for B."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What times 4 makes 28?", "look_for": {"right": "5: 340 · 6: 600 · 7: 7", "mistake": "Writing 3,400 for 5: adds two zeros."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 6 × 100?", "look_for": {"right": "5: 340 · 6: 600 · 7: 7", "mistake": "Writing 60 for 6."}},
   {
    "n": 6,
    "say": "Look at the numbers first, then pick the quickest way.",

@@ -28,24 +28,8 @@
     "mistake": "Writing 11 by doing 3 × 2 first."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 1/2 × 1/3?",
-   "look_for": {
-    "right": "A: 12 cm² · B: 1/6 · C: 6/20",
-    "mistake": "Writing 2/5 by adding."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 3/4 × 2/5?",
-   "look_for": {
-    "right": "A: 12 cm² · B: 1/6 · C: 6/20",
-    "mistake": "Writing 5/9 by adding."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 1/2 × 1/3?", "look_for": {"right": "5: 12 cm² · 6: 1/6 · 7: 6/20", "mistake": "Writing 2/5 by adding."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 3/4 × 2/5?", "look_for": {"right": "5: 12 cm² · 6: 1/6 · 7: 6/20", "mistake": "Writing 5/9 by adding."}},
   {
    "n": 6,
    "say": "Area = length × width, and we count the parts of 1 unit square.",

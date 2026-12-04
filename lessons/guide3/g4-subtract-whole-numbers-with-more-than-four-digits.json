@@ -28,24 +28,8 @@
     "mistake": "Writes 9 or 49 in box 1: uses the wrong fact."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 5,841 − 1,920?",
-   "look_for": {
-    "right": "A: 3,921 · B: 10 · C: 4",
-    "mistake": "Writes 4,121 in box A: takes the top digit from the bottom."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 5,841 − 1,920?",
-   "look_for": {
-    "right": "A: 3,921 · B: 10 · C: 4",
-    "mistake": "Writes 4,121 in box A: takes the top digit from the bottom."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 5,841 − 1,920?", "look_for": {"right": "5: 3,921 · 6: 10 · 7: 4", "mistake": "Writes 4,121 in box A: takes the top digit from the bottom."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 5,841 − 1,920?", "look_for": {"right": "5: 3,921 · 6: 10 · 7: 4", "mistake": "Writes 4,121 in box A: takes the top digit from the bottom."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

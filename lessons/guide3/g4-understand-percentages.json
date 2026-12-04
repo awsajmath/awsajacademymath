@@ -28,24 +28,8 @@
     "mistake": "Writes 56 in box 1: uses the wrong fact."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many small squares are shaded?",
-   "look_for": {
-    "right": "A: 23 · B: 10 · C: 30/100 (or 3/10 )",
-    "mistake": "Counts one by one and loses track."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How many small squares are shaded?",
-   "look_for": {
-    "right": "A: 23 · B: 10 · C: 30/100 (or 3/10 )",
-    "mistake": "Counts one by one and loses track."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many small squares are shaded?", "look_for": {"right": "5: 23 · 6: 10 · 7: 30/100 (or 3/10 )", "mistake": "Counts one by one and loses track."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many small squares are shaded?", "look_for": {"right": "5: 23 · 6: 10 · 7: 30/100 (or 3/10 )", "mistake": "Counts one by one and loses track."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

@@ -28,24 +28,8 @@
     "mistake": "Writes 601: forgets the exchanged 1 hundred."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 10 − 0.5?",
-   "look_for": {
-    "right": "A: 0.3 · B: 9.4 · C: 9.5",
-    "mistake": "Writes 5: takes 5 from 10."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 10 − 0.5?",
-   "look_for": {
-    "right": "A: 0.3 · B: 9.4 · C: 9.5",
-    "mistake": "Writes 5: takes 5 from 10."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 10 − 0.5?", "look_for": {"right": "5: 0.3 · 6: 9.4 · 7: 9.5", "mistake": "Writes 5: takes 5 from 10."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 10 − 0.5?", "look_for": {"right": "5: 0.3 · 6: 9.4 · 7: 9.5", "mistake": "Writes 5: takes 5 from 10."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

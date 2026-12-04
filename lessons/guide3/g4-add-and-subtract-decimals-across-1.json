@@ -28,24 +28,8 @@
     "mistake": "Writes 335: takes the smaller digit from the bigger in each column."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is the missing number in 0.8 + ___ = 1?",
-   "look_for": {
-    "right": "A: 0.2 · B: 13 · C: 0.3",
-    "mistake": "Writes 2: thinks 8 + 2 = 10, not 0.8 + 0.2 = 1."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is the missing number in 0.8 + ___ = 1?",
-   "look_for": {
-    "right": "A: 0.2 · B: 13 · C: 0.3",
-    "mistake": "Writes 2: thinks 8 + 2 = 10, not 0.8 + 0.2 = 1."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 0.8 + ___ = 1?", "look_for": {"right": "5: 0.2 · 6: 13 · 7: 0.3", "mistake": "Writes 2: thinks 8 + 2 = 10, not 0.8 + 0.2 = 1."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 0.8 + ___ = 1?", "look_for": {"right": "5: 0.2 · 6: 13 · 7: 0.3", "mistake": "Writes 2: thinks 8 + 2 = 10, not 0.8 + 0.2 = 1."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

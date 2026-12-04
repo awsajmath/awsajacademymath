@@ -28,24 +28,8 @@
     "mistake": "Writes 14: adds the sides."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What place comes after ten thousands?",
-   "look_for": {
-    "right": "A: 42,305 · B: hundred thousands · C: 60,020",
-    "mistake": "Says millions: skips a place."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What place comes after ten thousands?",
-   "look_for": {
-    "right": "A: 42,305 · B: hundred thousands · C: 60,020",
-    "mistake": "Says millions: skips a place."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What place comes after ten thousands?", "look_for": {"right": "5: 42,305 · 6: hundred thousands · 7: 60,020", "mistake": "Says millions: skips a place."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What place comes after ten thousands?", "look_for": {"right": "5: 42,305 · 6: hundred thousands · 7: 60,020", "mistake": "Says millions: skips a place."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

@@ -28,24 +28,8 @@
     "mistake": "Writing 18 or 63."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What times 5 makes 100?",
-   "look_for": {
-    "right": "A: 20 · B: 17% · C: 6",
-    "mistake": "Writing 95."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "How many eighths are in 3 fourths?",
-   "look_for": {
-    "right": "A: 20 · B: 17% · C: 6",
-    "mistake": "Writing 3 or 8."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What times 5 makes 100?", "look_for": {"right": "5: 20 · 6: 17% · 7: 6", "mistake": "Writing 95."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How many eighths are in 3 fourths?", "look_for": {"right": "5: 20 · 6: 17% · 7: 6", "mistake": "Writing 3 or 8."}},
   {
    "n": 6,
    "say": "Make the denominator 100, and do the same to the numerator.",

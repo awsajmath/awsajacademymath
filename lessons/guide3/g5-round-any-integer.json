@@ -28,24 +28,8 @@
     "mistake": "Writing 40 for box 4."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What comes after 420,000 when we count in 10,000s?",
-   "look_for": {
-    "right": "A: 430,000 · B: 3,400 · C: 5,000",
-    "mistake": "Writing 421,000: counts in 1,000s."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "Is 3,404 past 3,450?",
-   "look_for": {
-    "right": "A: 430,000 · B: 3,400 · C: 5,000",
-    "mistake": "Writing 3,500 for B."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What comes after 420,000 when we count in 10,000s?", "look_for": {"right": "5: 430,000 · 6: 3,400 · 7: 5,000", "mistake": "Writing 421,000: counts in 1,000s."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "Is 3,404 past 3,450?", "look_for": {"right": "5: 430,000 · 6: 3,400 · 7: 5,000", "mistake": "Writing 3,500 for 6."}},
   {
    "n": 6,
    "say": "Find the two multiples, then the midpoint, then the closer one.",

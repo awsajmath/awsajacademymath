@@ -28,24 +28,8 @@
     "mistake": "Writing 6,000."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 1/4 + 1/4 + 1/4?",
-   "look_for": {
-    "right": "A: 3/4 inch · B: 3/4 · C: 4 (4 eighths)",
-    "mistake": "Writing 3/12."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "How many eighths make 1/2?",
-   "look_for": {
-    "right": "A: 3/4 inch · B: 3/4 · C: 4 (4 eighths)",
-    "mistake": "Saying 2 eighths."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 1/4 + 1/4 + 1/4?", "look_for": {"right": "5: 3/4 inch · 6: 3/4 · 7: 4 (4 eighths)", "mistake": "Writing 3/12."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "How many eighths make 1/2?", "look_for": {"right": "5: 3/4 inch · 6: 3/4 · 7: 4 (4 eighths)", "mistake": "Saying 2 eighths."}},
   {
    "n": 6,
    "say": "Count the X's above a fraction to find how many.",

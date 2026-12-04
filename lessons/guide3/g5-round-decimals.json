@@ -28,24 +28,8 @@
     "mistake": "Writing 6: finds only 1 quarter."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many decimal places does 5.213 have?",
-   "look_for": {
-    "right": "A: 4,400 · B: 2.7 · C: 3",
-    "mistake": "Writing 4: counts every digit."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 4,372 to the nearest 100?",
-   "look_for": {
-    "right": "A: 4,400 · B: 2.7 · C: 3",
-    "mistake": "Writing 4,300 for A."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many decimal places does 5.213 have?", "look_for": {"right": "5: 4,400 · 6: 2.7 · 7: 3", "mistake": "Writing 4: counts every digit."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 4,372 to the nearest 100?", "look_for": {"right": "5: 4,400 · 6: 2.7 · 7: 3", "mistake": "Writing 4,300 for 5."}},
   {
    "n": 6,
    "say": "Find the 2 ends, mark halfway, and round to the nearer end.",

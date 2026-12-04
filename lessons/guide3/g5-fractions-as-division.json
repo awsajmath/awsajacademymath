@@ -28,24 +28,8 @@
     "mistake": "Writing 4 or 3."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many tenths are in 1 one?",
-   "look_for": {
-    "right": "A: 3 · B: 10 · C: 0.75",
-    "mistake": "Saying 100."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is 3/4 as a decimal?",
-   "look_for": {
-    "right": "A: 3 · B: 10 · C: 0.75",
-    "mistake": "Writing 3.4 or 0.34."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many tenths are in 1 one?", "look_for": {"right": "5: 3 · 6: 10 · 7: 0.75", "mistake": "Saying 100."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is 3/4 as a decimal?", "look_for": {"right": "5: 3 · 6: 10 · 7: 0.75", "mistake": "Writing 3.4 or 0.34."}},
   {
    "n": 6,
    "say": "The numerator is divided by the denominator.",

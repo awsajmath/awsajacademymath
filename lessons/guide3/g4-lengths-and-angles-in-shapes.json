@@ -28,24 +28,8 @@
     "mistake": "Picks 2/6: thinks the smaller top number is bigger."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many degrees are on a straight line?",
-   "look_for": {
-    "right": "A: 90 · B: 180 · C: 55",
-    "mistake": "Writes 360: mixes up a line and a full turn."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How many degrees are on a straight line?",
-   "look_for": {
-    "right": "A: 90 · B: 180 · C: 55",
-    "mistake": "Writes 360: mixes up a line and a full turn."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many degrees are on a straight line?", "look_for": {"right": "5: 90 · 6: 180 · 7: 55", "mistake": "Writes 360: mixes up a line and a full turn."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many degrees are on a straight line?", "look_for": {"right": "5: 90 · 6: 180 · 7: 55", "mistake": "Writes 360: mixes up a line and a full turn."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

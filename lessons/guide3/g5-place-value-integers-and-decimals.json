@@ -28,24 +28,8 @@
     "mistake": "Writing 6,460,000."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many hundredths are in 0.6?",
-   "look_for": {
-    "right": "A: 60 · B: 0.007 · C: 40",
-    "mistake": "Saying 6."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is the 7 worth in 0.307?",
-   "look_for": {
-    "right": "A: 60 · B: 0.007 · C: 40",
-    "mistake": "Saying 0.7 or 7."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many hundredths are in 0.6?", "look_for": {"right": "5: 60 · 6: 0.007 · 7: 40", "mistake": "Saying 6."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is the 7 worth in 0.307?", "look_for": {"right": "5: 60 · 6: 0.007 · 7: 40", "mistake": "Saying 0.7 or 7."}},
   {
    "n": 6,
    "say": "Each place is 10 times the place to its right.",

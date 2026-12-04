@@ -28,24 +28,8 @@
     "mistake": "Writes 41: moves both numbers up."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 29 ÷ 6?",
-   "look_for": {
-    "right": "A: 3 r 2 · B: 4 r 5 · C: 1/4",
-    "mistake": "Writes 4 r 5 as 5: rounds up."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 29 ÷ 6?",
-   "look_for": {
-    "right": "A: 3 r 2 · B: 4 r 5 · C: 1/4",
-    "mistake": "Writes 4 r 5 as 5: rounds up."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 29 ÷ 6?", "look_for": {"right": "5: 3 r 2 · 6: 4 r 5 · 7: 1/4", "mistake": "Writes 4 r 5 as 5: rounds up."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 29 ÷ 6?", "look_for": {"right": "5: 3 r 2 · 6: 4 r 5 · 7: 1/4", "mistake": "Writes 4 r 5 as 5: rounds up."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

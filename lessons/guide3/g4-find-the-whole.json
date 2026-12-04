@@ -28,24 +28,8 @@
     "mistake": "Picks 5 or 7: does not check the times tables."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 1/4 of 20?",
-   "look_for": {
-    "right": "A: 30 · B: 10 · C: 5",
-    "mistake": "Writes 80: multiplies instead of dividing."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is 1/4 of 20?",
-   "look_for": {
-    "right": "A: 30 · B: 10 · C: 5",
-    "mistake": "Writes 80: multiplies instead of dividing."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is 1/4 of 20?", "look_for": {"right": "5: 30 · 6: 10 · 7: 5", "mistake": "Writes 80: multiplies instead of dividing."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is 1/4 of 20?", "look_for": {"right": "5: 30 · 6: 10 · 7: 5", "mistake": "Writes 80: multiplies instead of dividing."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

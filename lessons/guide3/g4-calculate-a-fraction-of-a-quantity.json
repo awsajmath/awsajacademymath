@@ -28,24 +28,8 @@
     "mistake": "Writes 480: rounds to the nearest 10, not 100."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "In 3 fifths, which number is the denominator?",
-   "look_for": {
-    "right": "A: 4 · B: 5 · C: 24",
-    "mistake": "Says 3: mixes up the numerator and the denominator."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "In 3 fifths, which number is the denominator?",
-   "look_for": {
-    "right": "A: 4 · B: 5 · C: 24",
-    "mistake": "Says 3: mixes up the numerator and the denominator."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "In 3 fifths, which number is the denominator?", "look_for": {"right": "5: 4 · 6: 5 · 7: 24", "mistake": "Says 3: mixes up the numerator and the denominator."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "In 3 fifths, which number is the denominator?", "look_for": {"right": "5: 4 · 6: 5 · 7: 24", "mistake": "Says 3: mixes up the numerator and the denominator."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

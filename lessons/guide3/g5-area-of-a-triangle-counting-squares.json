@@ -28,24 +28,8 @@
     "mistake": "Writing 302, missing the 1 in the tens."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many squares are in the rectangle?",
-   "look_for": {
-    "right": "A: 12 · B: 1 · C: 8",
-    "mistake": "Counting the lines, not the squares."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Check your answers and tick the ones you got right.",
-   "ask": "What is half of 16?",
-   "look_for": {
-    "right": "A: 12 · B: 1 · C: 8",
-    "mistake": "Writing 32."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many squares are in the rectangle?", "look_for": {"right": "5: 12 · 6: 1 · 7: 8", "mistake": "Counting the lines, not the squares."}},
+  {"n": 5, "say": "Check your answers and tick the ones you got right.", "ask": "What is half of 16?", "look_for": {"right": "5: 12 · 6: 1 · 7: 8", "mistake": "Writing 32."}},
   {
    "n": 6,
    "say": "Count full squares, then half squares, then add.",

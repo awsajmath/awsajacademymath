@@ -28,24 +28,8 @@
     "mistake": "Writes 9:15: adds instead of going back."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many times as many as 5 is 15?",
-   "look_for": {
-    "right": "A: 4 · B: 6 · C: 3",
-    "mistake": "Writes 10: subtracts."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "How many times as many as 5 is 15?",
-   "look_for": {
-    "right": "A: 4 · B: 6 · C: 3",
-    "mistake": "Writes 10: subtracts."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "How many times as many as 5 is 15?", "look_for": {"right": "5: 4 · 6: 6 · 7: 3", "mistake": "Writes 10: subtracts."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "How many times as many as 5 is 15?", "look_for": {"right": "5: 4 · 6: 6 · 7: 3", "mistake": "Writes 10: subtracts."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

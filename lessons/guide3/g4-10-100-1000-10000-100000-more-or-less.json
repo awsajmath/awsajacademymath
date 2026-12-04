@@ -28,24 +28,8 @@
     "mistake": "Says 5 or 5,000: does not look at the place of the 5."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is the missing number in 10 more than 3,684 is ___?",
-   "look_for": {
-    "right": "A: 3,694 · B: 4,210 · C: 8,240",
-    "mistake": "Writes 3,685: adds 1 to the ones, not the tens."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is the missing number in 10 more than 3,684 is ___?",
-   "look_for": {
-    "right": "A: 3,694 · B: 4,210 · C: 8,240",
-    "mistake": "Writes 3,685: adds 1 to the ones, not the tens."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 10 more than 3,684 is ___?", "look_for": {"right": "5: 3,694 · 6: 4,210 · 7: 8,240", "mistake": "Writes 3,685: adds 1 to the ones, not the tens."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 10 more than 3,684 is ___?", "look_for": {"right": "5: 3,694 · 6: 4,210 · 7: 8,240", "mistake": "Writes 3,685: adds 1 to the ones, not the tens."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

@@ -28,24 +28,8 @@
     "mistake": "Writes 343: takes the smaller digit from the bigger in each column."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "Is 4 a factor of 30?",
-   "look_for": {
-    "right": "A: 1, 3, 5, 15 · B: No: 30 ÷ 4 = 7 r 2 · C: Yes: 1 × 13 = 13",
-    "mistake": "Says yes: thinks every even number is a factor of 30."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "Is 4 a factor of 30?",
-   "look_for": {
-    "right": "A: 1, 3, 5, 15 · B: No: 30 ÷ 4 = 7 r 2 · C: Yes: 1 × 13 = 13",
-    "mistake": "Says yes: thinks every even number is a factor of 30."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "Is 4 a factor of 30?", "look_for": {"right": "5: 1, 3, 5, 15 · 6: No: 30 ÷ 4 = 7 r 2 · 7: Yes: 1 × 13 = 13", "mistake": "Says yes: thinks every even number is a factor of 30."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "Is 4 a factor of 30?", "look_for": {"right": "5: 1, 3, 5, 15 · 6: No: 30 ÷ 4 = 7 r 2 · 7: Yes: 1 × 13 = 13", "mistake": "Says yes: thinks every even number is a factor of 30."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",

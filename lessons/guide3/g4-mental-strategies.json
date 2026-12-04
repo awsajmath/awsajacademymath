@@ -28,24 +28,8 @@
     "mistake": "Picks 700: reads the wrong place."
    }
   },
-  {
-   "n": 4,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is the missing number in 8,030 = ___ + 30?",
-   "look_for": {
-    "right": "A: 16 · B: 999 · C: 8,000",
-    "mistake": "Picks 800: loses a 0."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Tick each answer you got right.",
-   "ask": "What is the missing number in 8,030 = ___ + 30?",
-   "look_for": {
-    "right": "A: 16 · B: 999 · C: 8,000",
-    "mistake": "Picks 800: loses a 0."
-   }
-  },
+  {"n": 4, "say": "Answer the 3 checks on your own.", "ask": "What is the missing number in 8,030 = ___ + 30?", "look_for": {"right": "5: 16 · 6: 999 · 7: 8,000", "mistake": "Picks 800: loses a 0."}},
+  {"n": 5, "say": "Tick each answer you got right.", "ask": "What is the missing number in 8,030 = ___ + 30?", "look_for": {"right": "5: 16 · 6: 999 · 7: 8,000", "mistake": "Picks 800: loses a 0."}},
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",
