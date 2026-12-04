@@ -76,7 +76,7 @@ L = dict(
              a="3 loops of 4 children; circle 3"),
     ],
     exit=[
-        dict(wide=True, prompt="Show 3 raisins on each cookie. How many cookies have 3 raisins?", svg=stack(raisins(9, s=44, gap=18), cookies(0, 0, s=130, gap=30, empty=4), gap=26), work="",
+        dict(wide=True, prompt="Show 3 raisins on each cookie. How many cookies have 3 raisins?", svg=stack(raisins(9, s=44, gap=18), biscuits(0, 0, s=130, gap=30, empty=4), gap=26), work="",
              a="3 cookies (3 groups of 3); 1 cookie has none"),
     ],
 )
