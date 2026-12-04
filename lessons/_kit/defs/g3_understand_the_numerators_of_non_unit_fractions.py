@@ -14,6 +14,8 @@ FR = lambda fs=40: xeq([(None, None)], fs=fs, write=True)
 BAR = lambda d, k, w=260, h=112, write=False: barsm(d, k, n=1, w=w, h=h, write=write) if write else NC(barsm(d, k, n=1, w=w, h=h))
 PIE = lambda d, k, r=64: pies(d, k, n=1, r=r)
 GRID = lambda rows, cols, k, s=50: NC(gshape([[(r, c)] for r in range(rows) for c in range(cols)], s=s, shade=range(k)))
+# the same sentence as text, for a problem that also has a picture (the slide drops a picture-style sentence)
+LOTF = lambda n, d: fr(f"<span style=\"white-space:nowrap\">{n}/{d} is {BOX} lots of 1/{d}</span>")
 LOTS = lambda n, d, k=None: xeq([(n, d), "is", "box" if k is None else str(k), "lots of", (1, d)], fs=34, write=k is None)
 FB = lambda d, k: {"k": "fractionbar", "den": d, "shaded": k}
 FC = lambda d, k: {"k": "fractioncircles", "den": d, "shaded": k}
@@ -58,14 +60,14 @@ L = dict(
     ),
     ido=[
         dict(prompt="Write the fraction that is shaded.", svg=PIE(3, 2), work=FR(), a="3 equal parts. 2 are shaded. 2/3"),
-        dict(prompt="Write the fraction that is shaded. Complete the sentence.", svg=BAR(5, 2), work=FR() + LOTS(2, 5), a="2/5. 2/5 is 2 lots of 1/5."),
+        dict(prompt="Write the fraction that is shaded. Complete the sentence.", svg=BAR(5, 2), work=FR() + LOTF(2, 5), a="2/5. 2/5 is 2 lots of 1/5."),
         dict(prompt="Circle the non-unit fractions.", svg=cards2([(1, 6), (4, 6), (1, 3), (5, 8)], fs=44, write=False, ch=130),
              work="", a="4/6 and 5/8"),
     ],
     wedo=[
         dict(prompt="Write the fraction that is shaded.", svg=GRID(2, 2, 3, s=64), work=FR(), a="4 equal parts. 3 are shaded. 3/4"),
         dict(prompt="Shade 3/8 of the bar.", svg=BAR(8, 0, w=300, h=130, write=True), work="", a="Any 3 of the 8 parts shaded."),
-        dict(prompt="Complete the sentence.", svg=BAR(4, 3), work=LOTS(3, 4), a="3"),
+        dict(prompt="Complete the sentence.", svg=BAR(4, 3), work=LOTF(3, 4), a="3"),
         dict(prompt="Circle the non-unit fraction in each pair.", svg="",
              work=choices(["1/3", "2/3"]) + choices(["5/9", "1/9"]) + choices(["1/2", "7/10"]), a="2/3, 5/9 and 7/10"),
     ],
@@ -89,7 +91,7 @@ L = dict(
     ],
     exit=[
         dict(prompt="A shape has 7 equal parts. 5 parts are shaded. Write the fraction that is shaded.", svg=BAR(7, 5, w=300, h=120), work=FR(), a="5/7"),
-        dict(prompt="Complete.", svg=BAR(6, 5, w=280, h=110), work=LOTS(5, 6), a="5"),
+        dict(prompt="Complete.", svg=BAR(6, 5, w=280, h=110), work=LOTF(5, 6), a="5"),
     ],
 )
 
