@@ -20,14 +20,33 @@ Branch `simplify-player` (off main, with `origin/tools-frame` merged in).
    - Fits 1366 px with room for about 4 pins; past that the pinned buttons drop their words.
    - Screenshots: `handoff/simplify-player/03-toolbar-<pk4|g3>-<aplus|classic>-<before|after|after-more>.png`.
    - Test: `lessons/_kit/handoff/team/tests/simplify_bar_test.js` (both layouts, 3 lessons).
+   - Fix (coordinator): the A+ top bar is now Back, the lesson title and Print (No writing access goes up there when a
+     teacher pins it). Answer, Extra, Full screen, Lesson and Settings are in More.
+3. **Stems (item 9)**: `lessons/player/stems.js` + `stems.css`. "I can" (the lesson's own line from its Title slide) under
+   the title bar; "Say it" strip at the bottom: "I know ___ because ___." plus this problem's ELL frame from the Guide
+   (only a frame with a blank, so it never gives the answer). One layer over the slide (taps go through to the pens).
+   The slide's fill area leaves their room through CSS variables (fillSlide is untouched), so the problem still fills
+   the rest, large and centered (test: at least 60% of its size without stems, centered, never touching the stems).
+   Grid slides (warm-up, check, exit boxes) get no stems. More > Stems hides or shows them (localStorage awsajPlayer:stems).
+   Test `simplify_stems_test.js`. Screenshots `09-stems-<pk4|g3>-<aplus|classic>-<before|after>.png`.
+4. **Part bar (item 6, Tim's option B)**: `lessons/player/partbar.js` + `partbar.css`, in the top bar so the slide keeps
+   its full size. LESSON track Warm-up, I Do, We Do, You Do, Exit (Check folded into Warm-up, Learn into I Do; no dots
+   for the Title and Extra Practice), a dot per slide (done filled, current ringed, "slide k of n"); tap a part or a dot to
+   go there. Pills Homework, Practice, Assessment (Assessment only when parts.json says today: "Today · 5 slides"), each
+   opening the paper player (lessons/paper/?src=<levels.core>&back=lessons/<slug>/). Decks from LESSON.partsNav or
+   lessons/papers/<slug>/parts.json (format agreed with the papers session); no deck = "coming". The warm-up paper is a
+   small paper icon on the Warm-up part. It replaces Contents (classic button and the A+ Contents tab).
+   Test `simplify_partbar_test.js`. Screenshots `06-partbar-<pk4|g3>-<aplus|classic>-<before|after>.png` (after = with a
+   sample parts.json: Homework 15 slides, Assessment today).
 
 ## Left
-2. Guide (item 2): in progress.
-3. Stems (item 9).
-4. Part bar (item 6): WAITING for Tim's choice of the 3 mockups (coordinator sends it).
+2. Guide (item 2) with Tim's supports design C (tools at the top, SAY / ASK / LOOK FOR, No writing access switch,
+   one line per group from Class setup, More fold): in progress.
 
 ## Tests (step 1)
 See the table at the end (updated after each step).
 
 ## Questions for Tim
-- None yet.
+- Grid slides (warm-up, check, exit boxes): no room for the Say it strip without shrinking the boxes. I recommend no
+  stems there (they stay on Learn, I Do, We Do, You Do).
+- Practice pill: shows "coming" until the Regenerate pilot gives each lesson a Practice deck. OK?

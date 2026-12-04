@@ -1,0 +1,78 @@
+// Lesson part bar (Tim, 4 Dec, Simplify item 6, option B; lessons/player/partbar.js): in the top bar a LESSON track
+// (Warm-up, I Do, We Do, You Do, Exit; Check folded into Warm-up, Learn into I Do), one dot per slide (done filled, current
+// ringed, "slide k of n"), pills Homework / Practice / Assessment (Today only) from lessons/papers/<slug>/parts.json
+// ("coming" without a deck); it replaces Contents; the slide keeps its size; nothing cut off at 1366 px.
+//   node lessons/_kit/handoff/team/tests/simplify_partbar_test.js PORT
+const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
+const { chromium } = require(PW);
+const PORT = +(process.argv[2] || 8977);
+let fails = 0, passes = 0;
+const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
+const FOLD = { Check: 'Warm-up', Learn: 'I Do' };
+const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, parts: [
+  { key: 'warmup', name: 'Warm-up', slides: 11, levels: { core: `lessons/papers/${slug}/warmup-core.json` } },
+  { key: 'homework', name: 'Homework', slides: 9, levels: { core: `lessons/papers/${slug}/homework-core.json` } }]
+  .concat(today ? [{ key: 'assessment', name: 'Assessment', today: true, slides: 5, levels: { core: `lessons/papers/${slug}/assessment-core.json` } }] : []) });
+
+(async () => {
+  const b = await chromium.launch();
+  for (const slug of ['pk-compare-mass', 'g3-add-and-subtract-1s-10s-100s-and-1000s', 'g5-multiply-fractions-by-fractions']) for (const lay of ['aplus', 'classic']) for (const mf of ['none', 'homework', 'today']) {
+    const tag = `${slug} ${lay} ${mf}`;
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];
+    p.on('pageerror', e => errs.push(e.message));
+    await p.route('**/lessons/papers/*/parts.json', r => mf === 'none' ? r.fulfill({ status: 404, body: '' }) : r.fulfill({ contentType: 'application/json', body: JSON.stringify(manifest(slug, mf === 'today')) }));
+    await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple`); await p.waitForTimeout(2800);
+    const st = await p.evaluate(() => {
+      const secs = window.AwsajPlayer.slides.map(s => ({ sec: s.dataset.sec, xp: /Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '') }));
+      const parts = [...document.querySelectorAll('#partbar .pb-part')].map(x => ({ n: x.querySelector('.pb-name').textContent, dots: x.querySelectorAll('.pb-dot').length }));
+      const r = document.querySelector('#partbar').getBoundingClientRect(), hdr = document.querySelector(document.documentElement.classList.contains('aplus') ? '#aphdr' : '#navbar').getBoundingClientRect();
+      const kids = [...document.querySelectorAll('#partbar .pb-part, #partbar .pb-pill')].map(x => x.getBoundingClientRect());
+      const toc = document.querySelector('#navToc'), ctab = [...document.querySelectorAll('#apTabs .ap-tab')].filter(t => /Contents/.test(t.textContent) && t.offsetParent);
+      const print = document.querySelector(document.documentElement.classList.contains('aplus') ? '#apHdrPrint' : '#navPrint').getBoundingClientRect();
+      return { secs, parts, r: [r.left, r.right, r.top, r.bottom], hdr: [hdr.top, hdr.bottom], over: kids.some((a, i) => kids.some((c, j) => j > i && a.left < c.right - 1 && c.left < a.right - 1 && a.top < c.bottom && c.top < a.bottom)),
+        tocShown: !!(toc && toc.offsetParent), ctab: ctab.length, printR: print.left,
+        pills: [...document.querySelectorAll('#partbar .pb-pill')].map(x => ({ t: x.textContent.replace(/\s+/g, ' ').trim(), a: x.tagName === 'A', href: x.href || '' })),
+        stageH: document.querySelector('#stage').getBoundingClientRect().height };
+    });
+    // the track: the 5 parts in order with one dot per slide (Check -> Warm-up, Learn -> I Do; no title, no Extra Practice)
+    const want = {}; st.secs.forEach(s => { if (s.xp) return; const k = FOLD[s.sec] || s.sec; if (['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'].includes(k)) want[k] = (want[k] || 0) + 1; });
+    ok(st.parts.map(x => x.n).join() === Object.keys(want).join() && Object.keys(want).join() === 'Warm-up,I Do,We Do,You Do,Exit', `${tag}: parts ${st.parts.map(x => x.n)}`);
+    ok(st.parts.every(x => x.dots === want[x.n]), `${tag}: one dot per slide ${JSON.stringify(st.parts)} vs ${JSON.stringify(want)}`);
+    ok(st.r[0] >= 0 && st.r[1] <= st.printR + 1 && st.r[2] >= st.hdr[0] - 1 && st.r[3] <= st.hdr[1] + 1, `${tag}: inside the top bar, before Print ${st.r}`);
+    ok(!st.over, `${tag}: no part or pill overlaps another`);
+    ok(!st.tocShown && st.ctab === 0, `${tag}: Contents is replaced (button ${st.tocShown}, tab ${st.ctab})`);
+    // pills
+    const names = st.pills.map(x => (x.t.match(/^(Homework|Practice|Assessment)/) || [])[1]);
+    ok(names.join() === (mf === 'today' ? 'Homework,Practice,Assessment' : 'Homework,Practice'), `${tag}: pills ${names}`);
+    const hw = st.pills.find(x => /^Homework/.test(x.t)), pr = st.pills.find(x => /^Practice/.test(x.t));
+    if (mf === 'none') ok(!hw.a && /coming/.test(hw.t), `${tag}: Homework coming (${hw.t})`);
+    else ok(hw.a && /9 slides/.test(hw.t) && hw.href.includes('lessons/paper/?src=') && hw.href.includes(encodeURIComponent(`lessons/papers/${slug}/homework-core.json`)) && hw.href.includes('back=' + encodeURIComponent(`lessons/${slug}/`)), `${tag}: Homework opens its deck (${hw.t} ${hw.href})`);
+    ok(!pr.a && /coming/.test(pr.t), `${tag}: Practice coming`);
+    if (mf === 'today') ok(/Today/.test(st.pills[2].t) && /5 slides/.test(st.pills[2].t), `${tag}: Assessment Today (${st.pills[2].t})`);
+    if (mf !== 'none') ok(await p.$('#partbar .pb-paper') !== null, `${tag}: Paper warm-up link`);
+    // dots follow the slide; a part name and a dot go there
+    await p.click('#partbar .pb-part:nth-child(4) .pb-name'); await p.waitForTimeout(400);       // We Do (child 1 is the label)
+    const w = await p.evaluate(() => ({ cur: window.AwsajPlayer.nav.cur(), sec: window.AwsajPlayer.slides[window.AwsajPlayer.nav.cur()].dataset.sec,
+      here: (document.querySelector('#partbar .pb-part.here .pb-name') || {}).textContent, badge: (document.querySelector('#partbar .pb-badge') || {}).textContent,
+      ring: [...document.querySelectorAll('#partbar .pb-part.here .pb-dot')].findIndex(d => d.classList.contains('c')), filled: document.querySelectorAll('#partbar .pb-dot.f').length }));
+    ok(w.sec === 'We Do' && w.here === 'We Do' && /^slide 1 of \d+$/.test(w.badge) && w.ring === 0, `${tag}: tap We Do -> its first slide, ringed, badge ${w.badge}`);
+    ok(w.filled === want['Warm-up'] + want['I Do'], `${tag}: the earlier dots are filled (${w.filled})`);
+    await p.click('#partbar .pb-part.here .pb-dot:nth-child(2)'); await p.waitForTimeout(400);
+    ok(await p.$eval('#partbar .pb-badge', e => e.textContent) === 'slide 2 of ' + want['We Do'], `${tag}: tap a dot -> that slide`);
+    await p.click('#sbar [data-sb=next]'); await p.waitForTimeout(300);
+    ok(await p.evaluate(() => document.querySelectorAll('#partbar .pb-dot.c').length) === 1, `${tag}: Next moves the ring`);
+    // the slide keeps its full size: same stage height as without the bar
+    const p2 = await ctx.newPage(); await p2.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=full`); await p2.waitForTimeout(2500);
+    const h0 = await p2.evaluate(() => document.querySelector('#stage').getBoundingClientRect().height); await p2.close();
+    ok(Math.abs(st.stageH - h0) < 2, `${tag}: the slide keeps its size (${Math.round(st.stageH)} vs ${Math.round(h0)})`);
+    ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 2).join(' | ')})`);
+    await ctx.close();
+    console.log(`${tag}: ${passes} pass, ${fails} fail so far`);
+  }
+  // the old layout (no simple bar): Contents stays, no part bar
+  const p = await b.newPage(); await p.goto(`http://localhost:${PORT}/lessons/pk-compare-mass/index.html?layout=classic`); await p.waitForTimeout(2000);
+  ok(!(await p.$('#partbar')) && await p.$eval('#navToc', e => !!e.offsetParent), 'webdriver without ?bar=simple: Contents stays, no part bar');
+  await b.close();
+  console.log(`simplify_partbar: ${passes} passed, ${fails} failed`);
+  process.exit(fails ? 1 : 0);
+})();
