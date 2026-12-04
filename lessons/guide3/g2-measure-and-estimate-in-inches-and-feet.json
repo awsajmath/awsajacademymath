@@ -7,7 +7,7 @@
    "ask": "How many inches are in 1 foot?",
    "look_for": {
     "right": "12 inches",
-    "mistake": "Saying 10 inches."
+    "mistake": "Says 10 inches: thinks it works like 10 in a ten."
    }
   },
   {
@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Small things: inches; big things: feet.",
-   "ask": "Is a pencil measured in inches or feet?",
+   "ask": "How long is the pencil?",
    "look_for": {
-    "right": "Inches.",
-    "mistake": "Choosing feet for a small object."
+    "right": "About 4 inches.",
+    "mistake": "Says 5: starts counting at 1, not 0."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How long is the eraser?",
    "look_for": {
     "right": "1: 2 inches · 2: 6 inches · 3: 3 inches (from 2 to 5) · 4: False. It goes from 1 to 6, so it is 5 inches.",
-    "mistake": "Writing 3 for the eraser."
+    "mistake": "Writes 3 for the eraser: counts the number marks, not the spaces."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "About how long is a guitar?",
    "look_for": {
     "right": "1: c) 3 feet · 2: 4 inches",
-    "mistake": "Circling 3 inches."
+    "mistake": "Circles 3 inches: thinks a guitar is small, like a crayon."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "A desk is big, so we use feet.",
+   "say": "Think about how big a teacher's desk is.",
    "ask": "About how long is a teacher's desk?",
    "look_for": {
     "right": "4 feet",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "A pencil is small, so we use inches.",
+   "say": "Think about how big a pencil is in your hand.",
    "ask": "About how long is a pencil?",
    "look_for": {
     "right": "6 inches",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "A guitar is about as long as 3 rulers.",
+   "say": "Think about how big a guitar is next to a ruler.",
    "ask": "About how long is a guitar?",
    "look_for": {
     "right": "3 feet",
