@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-subtraction-on-a-number-line",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-subtraction-on-a-number-line/warmup-core.json",
+    "support": "lessons/papers/k-subtraction-on-a-number-line/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-subtraction-on-a-number-line/homework-core.json",
+    "support": "lessons/papers/k-subtraction-on-a-number-line/homework-support.json"
+   }
+  }
+ ]
+}

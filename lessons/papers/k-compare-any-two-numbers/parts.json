@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-compare-any-two-numbers",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-compare-any-two-numbers/warmup-core.json",
+    "support": "lessons/papers/k-compare-any-two-numbers/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-compare-any-two-numbers/homework-core.json",
+    "support": "lessons/papers/k-compare-any-two-numbers/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-make-equal-groups-grouping",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-make-equal-groups-grouping/warmup-core.json",
+    "support": "lessons/papers/k-make-equal-groups-grouping/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-make-equal-groups-grouping/homework-core.json",
+    "support": "lessons/papers/k-make-equal-groups-grouping/homework-support.json"
+   }
+  }
+ ]
+}

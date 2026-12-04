@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 12,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/k-compare-groups-by-matching/homework-core.json",
     "support": "lessons/papers/k-compare-groups-by-matching/homework-support.json"

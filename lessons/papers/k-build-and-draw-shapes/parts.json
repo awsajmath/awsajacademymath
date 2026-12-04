@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-build-and-draw-shapes",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-build-and-draw-shapes/warmup-core.json",
+    "support": "lessons/papers/k-build-and-draw-shapes/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-build-and-draw-shapes/homework-core.json",
+    "support": "lessons/papers/k-build-and-draw-shapes/homework-support.json"
+   }
+  }
+ ]
+}

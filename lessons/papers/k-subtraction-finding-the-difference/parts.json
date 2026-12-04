@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-subtraction-finding-the-difference",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-subtraction-finding-the-difference/warmup-core.json",
+    "support": "lessons/papers/k-subtraction-finding-the-difference/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-subtraction-finding-the-difference/homework-core.json",
+    "support": "lessons/papers/k-subtraction-finding-the-difference/homework-support.json"
+   }
+  }
+ ]
+}

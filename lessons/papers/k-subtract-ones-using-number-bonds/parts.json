@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-subtract-ones-using-number-bonds",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-subtract-ones-using-number-bonds/warmup-core.json",
+    "support": "lessons/papers/k-subtract-ones-using-number-bonds/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-subtract-ones-using-number-bonds/homework-core.json",
+    "support": "lessons/papers/k-subtract-ones-using-number-bonds/homework-support.json"
+   }
+  }
+ ]
+}

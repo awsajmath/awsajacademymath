@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-describe-position-forwards-and-backwards",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-describe-position-forwards-and-backwards/warmup-core.json",
+    "support": "lessons/papers/k-describe-position-forwards-and-backwards/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-describe-position-forwards-and-backwards/homework-core.json",
+    "support": "lessons/papers/k-describe-position-forwards-and-backwards/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-describe-position-left-and-right",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-describe-position-left-and-right/warmup-core.json",
+    "support": "lessons/papers/k-describe-position-left-and-right/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-describe-position-left-and-right/homework-core.json",
+    "support": "lessons/papers/k-describe-position-left-and-right/homework-support.json"
+   }
+  }
+ ]
+}

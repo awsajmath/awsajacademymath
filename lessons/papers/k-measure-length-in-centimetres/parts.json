@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-measure-length-in-centimetres",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-measure-length-in-centimetres/warmup-core.json",
+    "support": "lessons/papers/k-measure-length-in-centimetres/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-measure-length-in-centimetres/homework-core.json",
+    "support": "lessons/papers/k-measure-length-in-centimetres/homework-support.json"
+   }
+  }
+ ]
+}

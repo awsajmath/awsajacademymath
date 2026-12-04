@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-tell-the-time-to-the-half-hour",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-tell-the-time-to-the-half-hour/warmup-core.json",
+    "support": "lessons/papers/k-tell-the-time-to-the-half-hour/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-tell-the-time-to-the-half-hour/homework-core.json",
+    "support": "lessons/papers/k-tell-the-time-to-the-half-hour/homework-support.json"
+   }
+  }
+ ]
+}

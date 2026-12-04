@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-near-doubles",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-near-doubles/warmup-core.json",
+    "support": "lessons/papers/k-near-doubles/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-near-doubles/homework-core.json",
+    "support": "lessons/papers/k-near-doubles/homework-support.json"
+   }
+  }
+ ]
+}

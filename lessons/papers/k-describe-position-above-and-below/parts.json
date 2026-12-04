@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-describe-position-above-and-below",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-describe-position-above-and-below/warmup-core.json",
+    "support": "lessons/papers/k-describe-position-above-and-below/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-describe-position-above-and-below/homework-core.json",
+    "support": "lessons/papers/k-describe-position-above-and-below/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-add-and-subtract-within-5-written-vertically-column-form",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-add-and-subtract-within-5-written-vertically-column-form/warmup-core.json",
+    "support": "lessons/papers/k-add-and-subtract-within-5-written-vertically-column-form/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-add-and-subtract-within-5-written-vertically-column-form/homework-core.json",
+    "support": "lessons/papers/k-add-and-subtract-within-5-written-vertically-column-form/homework-support.json"
+   }
+  }
+ ]
+}

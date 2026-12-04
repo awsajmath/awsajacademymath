@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-before-and-after",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-before-and-after/warmup-core.json",
+    "support": "lessons/papers/k-before-and-after/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-before-and-after/homework-core.json",
+    "support": "lessons/papers/k-before-and-after/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-recognise-a-half-of-an-object-or-a-shape",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-recognise-a-half-of-an-object-or-a-shape/warmup-core.json",
+    "support": "lessons/papers/k-recognise-a-half-of-an-object-or-a-shape/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-recognise-a-half-of-an-object-or-a-shape/homework-core.json",
+    "support": "lessons/papers/k-recognise-a-half-of-an-object-or-a-shape/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-full-and-empty",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-full-and-empty/warmup-core.json",
+    "support": "lessons/papers/k-full-and-empty/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-full-and-empty/homework-core.json",
+    "support": "lessons/papers/k-full-and-empty/homework-support.json"
+   }
+  }
+ ]
+}

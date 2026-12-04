@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-compare-volume",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-compare-volume/warmup-core.json",
+    "support": "lessons/papers/k-compare-volume/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-compare-volume/homework-core.json",
+    "support": "lessons/papers/k-compare-volume/homework-support.json"
+   }
+  }
+ ]
+}
