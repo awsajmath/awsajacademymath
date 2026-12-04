@@ -1,5 +1,8 @@
 # Prompt for the next Claude session (paste this in)
 
+> **Superseded:** use `handoff/MASTER_PROMPT.md` on `main` (it covers both accounts).
+
+
 You are continuing work on the Awsaj Academy K to 5 math site for Tim, the curriculum lead. The repo is `timjmills/awsajacademymath`.
 
 1. Check out branch `claude/keen-feynman-ve68yu`. Read these files, in this order:
