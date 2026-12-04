@@ -34,7 +34,7 @@
    "ask": "What is 23 hundredths as a decimal?",
    "look_for": {
     "right": "5: 0.23 · 6: 1 · 7: 0.04",
-    "mistake": "Writes 0.023 in box A: puts the digits in the thousandths."
+    "mistake": "Writes 0.023 in box 5: puts the digits in the thousandths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 23 hundredths as a decimal?",
    "look_for": {
     "right": "5: 0.23 · 6: 1 · 7: 0.04",
-    "mistake": "Writes 0.023 in box A: puts the digits in the thousandths."
+    "mistake": "Writes 0.023 in box 5: puts the digits in the thousandths."
    }
   },
   {

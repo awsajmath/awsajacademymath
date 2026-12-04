@@ -34,7 +34,7 @@
    "ask": "What is 3 4/5 as a whole and a fraction?",
    "look_for": {
     "right": "5: 3 + 4/5 · 6: 3/5 · 7: 2/8",
-    "mistake": "Writes 3 + 4 in box A: forgets the fifths."
+    "mistake": "Writes 3 + 4 in box 5: forgets the fifths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 3 4/5 as a whole and a fraction?",
    "look_for": {
     "right": "5: 3 + 4/5 · 6: 3/5 · 7: 2/8",
-    "mistake": "Writes 3 + 4 in box A: forgets the fifths."
+    "mistake": "Writes 3 + 4 in box 5: forgets the fifths."
    }
   },
   {

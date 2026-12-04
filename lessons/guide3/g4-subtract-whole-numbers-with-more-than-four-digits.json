@@ -34,7 +34,7 @@
    "ask": "What is 5,841 − 1,920?",
    "look_for": {
     "right": "5: 3,921 · 6: 10 · 7: 4",
-    "mistake": "Writes 4,121 in box A: takes the top digit from the bottom."
+    "mistake": "Writes 4,121 in box 5: takes the top digit from the bottom."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 5,841 − 1,920?",
    "look_for": {
     "right": "5: 3,921 · 6: 10 · 7: 4",
-    "mistake": "Writes 4,121 in box A: takes the top digit from the bottom."
+    "mistake": "Writes 4,121 in box 5: takes the top digit from the bottom."
    }
   },
   {

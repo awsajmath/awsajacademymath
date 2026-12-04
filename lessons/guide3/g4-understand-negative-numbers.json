@@ -34,7 +34,7 @@
    "ask": "What comes after 3, 2, 1?",
    "look_for": {
     "right": "5: 0 · 6: 6 °C · 7: 0",
-    "mistake": "Writes −1 in box A: skips 0."
+    "mistake": "Writes −1 in box 5: skips 0."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What comes after 3, 2, 1?",
    "look_for": {
     "right": "5: 0 · 6: 6 °C · 7: 0",
-    "mistake": "Writes −1 in box A: skips 0."
+    "mistake": "Writes −1 in box 5: skips 0."
    }
   },
   {
