@@ -20,10 +20,11 @@ One session per strand, from `handoff/STRAND_ROLLOUT_PROMPTS.md`, on branch `str
 - tools-frame (gear, Show steps)
 - paper-pilot (digit boxes)
 - audit-assessments (key PDFs still to rebuild)
-- checker-fixes
+- checker-fixes: **merged to main 4 Dec (3613284bb)**
 - the hands swap
 - unit colors
 - picture audits for all 7 grades
+- Second account's handoff: branch `claude/keen-feynman-ve68yu`, files `handoff/README.md` (section "Move to another account"), `handoff/DESIGN.md` (every look decision: choices layout and work room, answer box sizes, hands approved, hops, tools with Feedback always visible) and `handoff/CONTINUE_PROMPT.md`. Its open branches hold unreviewed WIP: tools-frame, paper-pilot, audit-assessments, lesson-colors.
 
 ## Not yet owned (from SPED_ELL_DECISIONS.md)
 - Step strip (6)
