@@ -34,7 +34,7 @@
    "ask": "What is 32 − 2?",
    "look_for": {
     "right": "5: 6 · 6: a · 7: 10",
-    "mistake": "Writing 11 for 7: does 32 ÷ 3 first."
+    "mistake": "Writing 11 for problem 7: does 32 ÷ 3 first."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "If a is 5 more than b, which bar is longer?",
    "look_for": {
     "right": "5: 6 · 6: a · 7: 10",
-    "mistake": "Choosing b for 6."
+    "mistake": "Choosing b for problem 6."
    }
   },
   {

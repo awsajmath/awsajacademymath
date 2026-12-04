@@ -34,7 +34,7 @@
    "ask": "What times 4 makes 28?",
    "look_for": {
     "right": "5: 340 · 6: 600 · 7: 7",
-    "mistake": "Writing 3,400 for 5: adds two zeros."
+    "mistake": "Writing 3,400 for problem 5: adds two zeros."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 6 × 100?",
    "look_for": {
     "right": "5: 340 · 6: 600 · 7: 7",
-    "mistake": "Writing 60 for 6."
+    "mistake": "Writing 60 for problem 6."
    }
   },
   {

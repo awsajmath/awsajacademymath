@@ -34,7 +34,7 @@
    "ask": "How many quarters are in 1 whole?",
    "look_for": {
     "right": "5: 2 5/4 · 6: 7/12 · 7: No ( 1/2 = 4/8 )",
-    "mistake": "Writing 2 1/4 for 5: forgets to add the 4 quarters."
+    "mistake": "Writing 2 1/4 for problem 5: forgets to add the 4 quarters."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many eighths is 1/2?",
    "look_for": {
     "right": "5: 2 5/4 · 6: 7/12 · 7: No ( 1/2 = 4/8 )",
-    "mistake": "Writing 4/2 for 6: subtracts tops and bottoms."
+    "mistake": "Writing 4/2 for problem 6: subtracts tops and bottoms."
    }
   },
   {

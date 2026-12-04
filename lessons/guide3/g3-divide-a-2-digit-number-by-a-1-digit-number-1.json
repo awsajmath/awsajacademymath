@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 46 + 38?", "look_for": {"right": "1: 84 · 2: 342 · 3: 3/5 · 4: 95 dh", "mistake": "Writes 74 for 46 + 38: forgets the exchanged ten."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Why does 1/5 + 2/5 stay in fifths?", "look_for": {"right": "1: 84 · 2: 342 · 3: 3/5 · 4: 95 dh", "mistake": "Writes 3/10 for box 3: adds the denominators."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "What is 80 ÷ 4?", "look_for": {"right": "5: 4 · 6: 20 · 7: 10", "mistake": "Writes 2 for 80 ÷ 4: forgets it is 2 tens."}},
-  {"n": 5, "say": "Let's check what we know.", "ask": "How many ones make 1 ten?", "look_for": {"right": "5: 4 · 6: 20 · 7: 10", "mistake": "Writes 8 for 5: gives the tens digit."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many ones make 1 ten?", "look_for": {"right": "5: 4 · 6: 20 · 7: 10", "mistake": "Writes 8 for problem 5: gives the tens digit."}},
   {"n": 6, "say": "Share the tens first, then the ones, and exchange a leftover ten.", "ask": "What do we do with a ten that is left over?", "look_for": {"right": "Exchange it for 10 ones and share them.", "mistake": "Stops when a ten is left over."}},
   {"n": 7, "say": "I share 8 tens, then 4 ones, into 4 rows.", "ask": "What is in one row?", "look_for": {"right": "20 + 1 = 21, so 84 ÷ 4 = 21", "mistake": "Reads all the rows, not one row."}},
   {"n": 8, "say": "1 ten is left over, so I exchange it for 10 ones.", "ask": "How many ones are there to share now?", "look_for": {"right": "20 + 4 = 24, so 96 ÷ 4 = 24", "mistake": "Stops with 1 ten left over."}},

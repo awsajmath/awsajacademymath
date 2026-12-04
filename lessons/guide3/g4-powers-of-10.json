@@ -70,7 +70,7 @@
    "ask": "What is 1 row up and 3 rows up from 6?",
    "look_for": {
     "right": "60; 6,000",
-    "mistake": "Moves across the row, not up."
+    "mistake": "Writes 7: moves across the row, not up."
    }
   },
   {
@@ -102,16 +102,16 @@
   },
   {
    "n": 12,
-   "say": "One-tenth the size moves 1 row down.",
+   "say": "One-tenth the size moves every digit 1 place right.",
    "ask": "What is one-tenth the size of 430?",
    "look_for": {
     "right": "43",
-    "mistake": "Moves up and writes 4,300."
+    "mistake": "Writes 4,300: multiplies by 10 instead of dividing."
    }
   },
   {
    "n": 13,
-   "say": "× 10, then × 10 again, moves 2 places.",
+   "say": "Work out 6 × 10 × 10 first.",
    "ask": "Is Hamad right?",
    "look_for": {
     "right": "False. 6 × 10 × 10 = 600",

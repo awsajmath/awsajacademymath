@@ -34,7 +34,7 @@
    "ask": "What number plus 5 makes 12?",
    "look_for": {
     "right": "5: b) ÷ 3 · 6: 7 · 7: 3a",
-    "mistake": "Writing 17 for 6: adds 5."
+    "mistake": "Writing 17 for problem 6: adds 5."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What undoes × 3?",
    "look_for": {
     "right": "5: b) ÷ 3 · 6: 7 · 7: 3a",
-    "mistake": "Choosing − 3 for 5."
+    "mistake": "Choosing − 3 for problem 5."
    }
   },
   {

@@ -34,7 +34,7 @@
    "ask": "What is 3 times as big as 5?",
    "look_for": {
     "right": "5: 15 · 6: 6 · 7: 3 by 2",
-    "mistake": "Writing 8 for 5: adds 3."
+    "mistake": "Writing 8 for problem 5: adds 3."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many squares wide is the rectangle?",
    "look_for": {
     "right": "5: 15 · 6: 6 · 7: 3 by 2",
-    "mistake": "Writing 2 by 3 for 7: swaps long and wide."
+    "mistake": "Writing 2 by 3 for problem 7: swaps long and wide."
    }
   },
   {

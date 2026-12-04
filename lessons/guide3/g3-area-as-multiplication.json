@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 48 ÷ 4?", "look_for": {"right": "1: 12 · 2: 120 · 3: 3/4 · 4: 25", "mistake": "Writes 12 for 4 × 30: forgets 12 tens is 120."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 52 − 27?", "look_for": {"right": "1: 12 · 2: 120 · 3: 3/4 · 4: 25", "mistake": "Writes 35 for 52 − 27: does 7 − 2 in the ones."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "What is 4 × 6?", "look_for": {"right": "5: 24 · 6: 6 · 7: 15", "mistake": "Writes 10 for 4 × 6: adds instead of multiplies."}},
-  {"n": 5, "say": "Let's check what we know.", "ask": "How many dots are in 3 rows of 5?", "look_for": {"right": "5: 24 · 6: 6 · 7: 15", "mistake": "Counts the lines, not the squares, for 6."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many dots are in 3 rows of 5?", "look_for": {"right": "5: 24 · 6: 6 · 7: 15", "mistake": "Counts the lines, not the squares, for problem 6."}},
   {"n": 6, "say": "Area is rows times squares in each row.", "ask": "What is the area of a 5 cm by 3 cm rectangle?", "look_for": {"right": "3 × 5 = 15 square cm.", "mistake": "Adds the side lengths: 5 + 3 = 8."}},
   {"n": 7, "say": "I count the rows, then the squares in each row.", "ask": "How many rows are there?", "look_for": {"right": "3 rows of 5 squares. 3 × 5 = 15 square units.", "mistake": "Counts 1 row of 5 and stops."}},
   {"n": 8, "say": "I use the side lengths 6 cm and 4 cm.", "ask": "What is 4 × 6?", "look_for": {"right": "4 × 6 = 24 square cm", "mistake": "Writes 24 cm: forgets area is in square cm."}},

@@ -34,7 +34,7 @@
    "ask": "What does 4x mean?",
    "look_for": {
     "right": "5: 15 · 6: b) 4 × x · 7: 16",
-    "mistake": "Choosing 44 for 6."
+    "mistake": "Choosing 44 for problem 6."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 3 × 5 + 1?",
    "look_for": {
     "right": "5: 15 · 6: b) 4 × x · 7: 16",
-    "mistake": "Writing 18 for 7: does 5 + 1 first."
+    "mistake": "Writing 18 for problem 7: does 5 + 1 first."
    }
   },
   {

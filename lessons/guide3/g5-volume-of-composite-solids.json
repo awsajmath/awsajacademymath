@@ -34,7 +34,7 @@
    "ask": "What is 4 × 3 × 2?",
    "look_for": {
     "right": "5: 12 cubes · 6: 24 cm³ · 7: 60",
-    "mistake": "Writing 9 cm³ for 6: adds."
+    "mistake": "Writing 9 cm³ for problem 6: adds."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 5 × 2 × 6?",
    "look_for": {
     "right": "5: 12 cubes · 6: 24 cm³ · 7: 60",
-    "mistake": "Writing 13 for 7: adds."
+    "mistake": "Writing 13 for problem 7: adds."
    }
   },
   {

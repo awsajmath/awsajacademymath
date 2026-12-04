@@ -52,7 +52,7 @@
    "ask": "How many swimmers were there on Friday?",
    "look_for": {
     "right": "62: I find the Fri row and read across.",
-    "mistake": "Reads the number in the row above or below."
+    "mistake": "Writes 37 or 41: reads the row above or below Fri."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Which sport is the most popular?",
    "look_for": {
     "right": "Swimming (32 + 14 = 46)",
-    "mistake": "Picks Swimming from Grade 2 only, without adding."
+    "mistake": "Circles Basketball: reads only Grade 4, where 23 is the biggest."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How many Grade 2 children are there?",
    "look_for": {
     "right": "58 children",
-    "mistake": "Misses one number in the column."
+    "mistake": "Writes 55: misses the 3 for Running."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How many lunches on Thursday?",
    "look_for": {
     "right": "51 lunches",
-    "mistake": "Adds 145 to the other days."
+    "mistake": "Writes 239: adds 145 + 94 instead of subtracting."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Which classes have more girls than boys?",
    "look_for": {
     "right": "4A and 4C",
-    "mistake": "Circles only one class."
+    "mistake": "Circles 4B: reads the Boys column as the Girls column."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How many children saw more than 3 birds?",
    "look_for": {
     "right": "5 children",
-    "mistake": "Includes the 3 row: writes 12."
+    "mistake": "Writes 8: counts the 3 row too."
    }
   },
   {

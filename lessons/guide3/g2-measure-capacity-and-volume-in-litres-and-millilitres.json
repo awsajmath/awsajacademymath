@@ -7,7 +7,7 @@
    "ask": "How many mL are in 1 L?",
    "look_for": {
     "right": "1,000 mL",
-    "mistake": "Saying 300 mL is more than 3 L."
+    "mistake": "Says 100 mL: thinks 1 L is 100 mL, like 100 cm in 1 m."
    }
   },
   {
@@ -49,19 +49,19 @@
   {
    "n": 6,
    "say": "Count the intervals, find what one is worth, then read the level.",
-   "ask": "If 1 L has 5 intervals, what is each worth?",
+   "ask": "What is each interval worth on this jug?",
    "look_for": {
-    "right": "200 mL",
-    "mistake": "Counting each mark as 100 mL."
+    "right": "100 mL, because 10 intervals make 1,000 mL.",
+    "mistake": "Says 500 mL: reads the label, not one interval."
    }
   },
   {
    "n": 7,
-   "say": "5 intervals make 1,000 mL, so each one is 200 mL.",
+   "say": "Count the intervals from 0 up to 1 L first.",
    "ask": "What is the volume?",
    "look_for": {
     "right": "200 mL; 800 mL",
-    "mistake": "Counting the marks in 100s."
+    "mistake": "Writes 100 mL and 400 mL: counts each interval as 100 mL."
    }
   },
   {
@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "1 L is full, then read the milliliters on the next jug.",
+   "say": "Find 1 L, then count on in the intervals above it.",
    "ask": "What is the volume?",
    "look_for": {
     "right": "1 L 400 mL",
-    "mistake": "Writing 1,400 mL or 14."
+    "mistake": "Writes 1 L 200 mL: counts each interval as 100 mL."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "1 L is full, then read the milliliters.",
+   "say": "Find 1 L, then count on in the intervals above it.",
    "ask": "What is the volume?",
    "look_for": {
     "right": "1 L 600 mL",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Each mark is 200 mL, so 600 mL is the 3rd mark.",
+   "say": "Read the marks on the jug and find 600 mL.",
    "ask": "Where do you shade to?",
    "look_for": {
     "right": "Shade up to the 600 mL mark (the 3rd mark).",
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "3 L is 3,000 mL.",
+   "say": "Change 3 L to milliliters before you choose.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False; 3,000",
-    "mistake": "Circling True."
+    "mistake": "Circles True: thinks 300 is more than 3 and forgets the units."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is each interval worth?",
    "look_for": {
     "right": "250 mL; 750 mL",
-    "mistake": "Writing 300 for the volume."
+    "mistake": "Writes 300 mL: counts each interval as 100 mL."
    }
   },
   {
@@ -151,21 +151,21 @@
    "ask": "What is each interval worth?",
    "look_for": {
     "right": "250 mL",
-    "mistake": "Writing 4 or 100."
+    "mistake": "Writes 4: gives the number of intervals, not the mL."
    }
   },
   {
    "n": 18,
-   "say": "1 L is full, then read the milliliters.",
+   "say": "Find 1 L, then count on in the intervals above it.",
    "ask": "What is the volume?",
    "look_for": {
     "right": "1 L 800 mL",
-    "mistake": "Writing 1,800 mL."
+    "mistake": "Writes 1 L 400 mL: counts each interval as 100 mL."
    }
   },
   {
    "n": 19,
-   "say": "Each mark is 250 mL, so 750 mL is the 3rd mark.",
+   "say": "Read the marks on the jug and find 750 mL.",
    "ask": "Where do you shade to?",
    "look_for": {
     "right": "Shade up to the 3rd mark (750 mL).",
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "1 L is full, then read the milliliters.",
+   "say": "Find 1 L, then count on in the intervals above it.",
    "ask": "What is the volume?",
    "look_for": {
     "right": "1 L 200 mL",
-    "mistake": "Writing 1,200 mL or 1.2 L."
+    "mistake": "Writes 1 L 100 mL: counts each interval as 100 mL."
    }
   }
  ]

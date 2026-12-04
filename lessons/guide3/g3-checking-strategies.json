@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 4?", "look_for": {"right": "1: 24 · 2: 500 · 3: 289 · 4: a) 2/4", "mistake": "Writes 311 for 534 − 245: takes the smaller digit from the bigger."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Which hundred is 462 closer to?", "look_for": {"right": "1: 24 · 2: 500 · 3: 289 · 4: a) 2/4", "mistake": "Circles 2/3: thinks 2 parts is always a half."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "What is 150 + 50?", "look_for": {"right": "5: 200 · 6: subtract · 7: Yes", "mistake": "Writes 100 for the whole: takes 50 from 150."}},
-  {"n": 5, "say": "Let's check what we know.", "ask": "Is 5 + 3 the same as 3 + 5?", "look_for": {"right": "5: 200 · 6: subtract · 7: Yes", "mistake": "Says no for 7: thinks a new order makes a new total."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "Is 5 + 3 the same as 3 + 5?", "look_for": {"right": "5: 200 · 6: subtract · 7: Yes", "mistake": "Says no for problem 7: thinks a new order makes a new total."}},
   {"n": 6, "say": "To check, start from the whole and use the inverse.", "ask": "What is 3,562 − 2,747?", "look_for": {"right": "815, the other part.", "mistake": "Subtracts a part from a part."}},
   {"n": 7, "say": "I write 2 add facts and 2 subtract facts from one bar.", "ask": "Which number is the whole?", "look_for": {"right": "2,747 + 815 = 3,562. 3,562 − 815 = 2,747.", "mistake": "Writes 2,747 − 815: starts a subtraction from a part."}},
   {"n": 8, "say": "I check 1,319 + 4,484 = 5,803 with the inverse.", "ask": "What is 5,803 − 4,484?", "look_for": {"right": "1,319. The answer is correct.", "mistake": "Does 4,484 − 1,319: part minus part."}},

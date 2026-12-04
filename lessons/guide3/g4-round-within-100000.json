@@ -52,7 +52,7 @@
    "ask": "What is halfway between 80,000 and 90,000?",
    "look_for": {
     "right": "85,000: halfway rounds to the next multiple.",
-    "mistake": "Looks at the wrong column."
+    "mistake": "Says 90,000: gives the next multiple, not the middle."
    }
   },
   {
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "Look at the thousands digit, one place right of TTh.",
+   "say": "Look at the thousands digit, just right of the ten thousands digit.",
    "ask": "What does 65,124 round to?",
    "look_for": {
     "right": "5, so it rounds to 70,000",
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "67,300 is after halfway, 65,000.",
+   "say": "Find 67,300 on the number line, then look at halfway.",
    "ask": "What does 67,300 round to?",
    "look_for": {
     "right": "70,000; 70,000",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Look at the column next to the TTh.",
+   "say": "Look at the thousands digit, just right of the ten thousands digit.",
    "ask": "Is it True or False?",
    "look_for": {
     "right": "False: 50,000",
@@ -138,7 +138,7 @@
   },
   {
    "n": 16,
-   "say": "Look at the column next to the TTh.",
+   "say": "Look at the thousands digit, just right of the ten thousands digit.",
    "ask": "Is it True or False?",
    "look_for": {
     "right": "False: 50,000",
@@ -169,7 +169,7 @@
    "ask": "What does each number round to?",
    "look_for": {
     "right": "72,320, 72,300, 72,000, 70,000 · 15,560, 15,600, 16,000, 20,000",
-    "mistake": "Writes the same answer in every row."
+    "mistake": "Writes 72,310 for 72,315 to the nearest 10: rounds the 5 down."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What are the smallest and greatest numbers?",
    "look_for": {
     "right": "85,000; 94,999",
-    "mistake": "Writes 95,000 as the greatest."
+    "mistake": "Writes 95,000 as the greatest: forgets halfway rounds up to 100,000."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "What is 38,472 to the nearest 100 and 1,000?",
    "look_for": {
     "right": "38,500; 38,000",
-    "mistake": "Writes 38,000 for both."
+    "mistake": "Writes 38,000 for both: rounds to the nearest 1,000 each time."
    }
   }
  ]

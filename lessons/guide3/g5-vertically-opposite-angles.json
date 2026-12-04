@@ -34,7 +34,7 @@
    "ask": "What do angles on a straight line add up to?",
    "look_for": {
     "right": "5: 48 · 6: 110° · 7: Yes",
-    "mistake": "Writing 20° for 6: takes 70 from 90."
+    "mistake": "Writing 20° for problem 6: takes 70 from 90."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 180 − 70?",
    "look_for": {
     "right": "5: 48 · 6: 110° · 7: Yes",
-    "mistake": "Writing 58 for 5."
+    "mistake": "Writing 58 for problem 5."
    }
   },
   {

@@ -25,7 +25,7 @@
    "ask": "What is 1/4 + 2/4?",
    "look_for": {
     "right": "1: 48 · 2: 10 · 3: 0.45 (0.450 > 0.405) · 4: 3/4",
-    "mistake": "Writing 3/8."
+    "mistake": "Writes 3/8: adds the denominators too."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "Which part of 3 + 4 × 2 do we do first?",
    "look_for": {
     "right": "5: 42 · 6: 275 · 7: 4 × 2",
-    "mistake": "Saying 3 + 4."
+    "mistake": "Says 3 + 4: works left to right."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 400 − 125?",
    "look_for": {
     "right": "5: 42 · 6: 275 · 7: 4 × 2",
-    "mistake": "Writing 325."
+    "mistake": "Writes 325: takes the smaller digit from the bigger one."
    }
   },
   {
@@ -79,16 +79,16 @@
    "ask": "What is 56 × 24?",
    "look_for": {
     "right": "1,344",
-    "mistake": "Forgetting the zero in 56 × 20."
+    "mistake": "Gets 336: uses 56 × 2, not 56 × 20."
    }
   },
   {
    "n": 10,
-   "say": "Parentheses, then ×, then −.",
+   "say": "Do the parentheses first, then multiply, then subtract.",
    "ask": "What is 20 − (3 + 5) × 2?",
    "look_for": {
     "right": "4",
-    "mistake": "Working left to right: 34."
+    "mistake": "Gets 24: does 20 − 8 before multiplying by 2."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Multiply first: 4 × 5 = 20, then 6 + 20 = 26.",
-    "mistake": "Agreeing with 50."
+    "mistake": "Agrees with 50: adds 6 + 4 first, then multiplies."
    }
   },
   {
@@ -115,16 +115,16 @@
    "ask": "What is 50 × 30?",
    "look_for": {
     "right": "b) 1,500 (50 × 30)",
-    "mistake": "Choosing 15,000."
+    "mistake": "Picks 15,000: writes one zero too many."
    }
   },
   {
    "n": 14,
    "say": "Turn to page 3, start at ★, and go as far as you can.",
-   "ask": "Which part do you do first?",
+   "ask": "In 3 × (5 + 2), which part do you do first?",
    "look_for": {
     "right": "1: 21 · 2: 2,325 · 3: 2,052 · 4: 216 · 5: 3/5 · 6: (2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18) · 7: 9.15 · 8: 216 · 9: 558 (28 × 36 = 1,008; 1,008 − 450 = 558) · 10: (5 + 3) × 4 = 32. Without parentheses it is 17.",
-    "mistake": "Working left to right."
+    "mistake": "Gets 17 for item 1: does 3 × 5 first, then adds 2."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Which expressions make 24?",
    "look_for": {
     "right": "1: 21 · 2: 2,325 · 3: 2,052 · 4: 216 · 5: 3/5 · 6: (2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18) · 7: 9.15 · 8: 216 · 9: 558 (28 × 36 = 1,008; 1,008 − 450 = 558) · 10: (5 + 3) × 4 = 32. Without parentheses it is 17.",
-    "mistake": "Circling 2 + 4 × 4."
+    "mistake": "Circles 2 + 4 × 4: adds first and gets 24."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many cans are left?",
    "look_for": {
     "right": "164 (15 × 24 = 360; 360 − 196 = 164)",
-    "mistake": "Forgetting to multiply: 24 − 196."
+    "mistake": "Says 360: finds the total cans but does not subtract 196."
    }
   }
  ]

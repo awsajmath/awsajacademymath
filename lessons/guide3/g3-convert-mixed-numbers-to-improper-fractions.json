@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we count all the equal parts to change a mixed number into an improper fraction.", "ask": "How many fourths are in 1 1/4?", "look_for": {"right": "5 fourths: 4 fourths and 1 more.", "mistake": "Says 2 fourths: adds 1 + 1."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "How many centimeters are in 1 m?", "look_for": {"right": "1: 32 · 2: 100 · 3: 4,062 · 4: 3,821", "mistake": "Writes 462 for box 3: leaves out the 0 hundreds."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 5,236 − 1,415?", "look_for": {"right": "1: 32 · 2: 100 · 3: 4,062 · 4: 3,821", "mistake": "Writes 10 for 1 m: thinks 1 m is 10 cm."}},
-  {"n": 4, "say": "Show me what you already know.", "ask": "How many fifths are in 1 whole?", "look_for": {"right": "5: 5 · 6: 15 · 7: 1 3/4", "mistake": "Writes 1 for 5: counts the bar, not the parts."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many fifths are in 1 whole?", "look_for": {"right": "5: 5 · 6: 15 · 7: 1 3/4", "mistake": "Writes 1 for problem 5: counts the bar, not the parts."}},
   {"n": 5, "say": "Let's check what we know.", "ask": "Which one has a whole number in front?", "look_for": {"right": "5: 5 · 6: 15 · 7: 1 3/4", "mistake": "Picks 7 quarters for 7 because the top is big."}},
   {"n": 6, "say": "Count the parts in all the wholes, then add the extra parts.", "ask": "How many quarters are in 1 1/4?", "look_for": {"right": "4/4 + 1/4 = 5/4", "mistake": "Changes the denominator when it counts all the parts."}},
   {"n": 7, "say": "The same bar has two names.", "ask": "How many thirds are shaded?", "look_for": {"right": "1 2/3 = 5/3", "mistake": "Writes 5 sixths: counts all the parts as the bottom."}},
