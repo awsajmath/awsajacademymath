@@ -48,7 +48,7 @@ Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
 - Left: 139 G3 lessons (after Tim checks the pilot).
 
 G3 part B: 51 of 70 done (next: g3-subtract-two-4-digit-numbers-more-than-one-exchange)
-G3 part A: 52 of 69 done (6s times-table to correspondence problems, then count beyond 1 onward; next: g3-equivalent-lengths-kilometres-and-metres)
+G3 part A: 56 of 69 done (6s times-table to correspondence problems, then count beyond 1 onward; next: g3-factor-pairs)
 
 ## K
 
