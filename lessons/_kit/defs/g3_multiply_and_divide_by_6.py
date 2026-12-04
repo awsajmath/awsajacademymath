@@ -83,7 +83,7 @@ L["guide"] = guide(
     avoid="Reciting the 6s from 1 × 6; mixing up grouping and sharing without naming them; facts beyond 12 × 6.",
     strands=["multiply (fluency)", "place value (last week)", "add (last term)", "compare (last month)"],
     checks=["5 × 3 = 15.", "8 × 3 = 24.", "12 in groups of 3: 4 groups."],
-    gate="if the 3 times-table is shaky, students cannot double it to get the 6s. Practice the 3s first (TA pre-teach).",
+    gate="if the 3 times-table is shaky, students cannot double it to get the 6s. Practice the 3s first (instructional assistant pre-teach).",
     vocab=[("array", "things in equal rows and columns"), ("equal groups", "the same number in each group"), ("double", "2 times as much")],
     words=["“How many groups of 6? How many altogether?”", "“You know 4 × 3. How can you find 4 × 6?”",
            "“Is this grouping or sharing?”", "“Write the 4 facts for this array.”"],

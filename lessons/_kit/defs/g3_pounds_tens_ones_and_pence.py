@@ -232,7 +232,7 @@ L["guide"] = guide(
     avoid="Writing riyals and dirhams as one number with a dot: Grade 3 always writes “QR 4 and 54 dh”. Converting amounts to dirhams (375 dh = QR 3 and 75 dh): that is the next step. Adding or subtracting money (later steps).",
     strands=["multiplication (fluency)", "fractions (last week)", "perimeter (last month)", "place value (last term)"],
     checks=["QR 1 = 100 dirhams.", "34 small squares = 34 dh.", "In 376 the 7 is worth 70."],
-    gate="if QR 1 = 100 dh is not secure, amounts mean nothing: run the TA pre-teach (make QR 3 and 54 dh with notes and coins, then swap a QR 1 note for 100 dh of coins: “What is the same?”).",
+    gate="if QR 1 = 100 dh is not secure, amounts mean nothing: run the instructional assistant pre-teach (make QR 3 and 54 dh with notes and coins, then swap a QR 1 note for 100 dh of coins: “What is the same?”).",
     vocab=[("riyal", "Qatar money: QR 1 = 100 dirhams"), ("dirham", "dh: 100 dirhams make QR 1"),
            ("tens and ones", "QR 10 is a ten, QR 1 is a one; 10 dh is a ten, 1 dh is a one")],
     words=["“How many dirhams make QR 1?”", "“How many riyals? How many dirhams?”",
@@ -270,7 +270,7 @@ attach(L, {
           tools=[COINS((), (10, 10, 10, 1, 1, 1, 1))]),
         N("In this problem we find the value of a digit.", "The 7 is in the tens place, so it is worth 7 tens: 70.", ["Find the ones: 6.", "The place before it is tens.", "7 tens = 70."],
           "Point: hundreds, tens, ones.", "Put 376 in a place value chart.", "Writing 7 or 700. Response: “Which column is the 7 in?”",
-          stuck="Gate: if this is not secure, run the TA pre-teach first.", tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 376}]),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach first.", tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 376}]),
     ],
     "ido": [
         N("In this problem a hundred square is QR 1.", "100 small squares make QR 1, so 1 small square is 1 dh. 2 full squares and 34 small squares = QR 2 and 34 dh.",

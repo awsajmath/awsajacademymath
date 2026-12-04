@@ -126,7 +126,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Different denominators. Converting to improper fractions.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, add, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Compare proper fractions, same denominator: 3/8 &lt; 5/8.</li><li>Read &lt; and &gt;.</li><li>Read a mixed number: wholes and a part.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot compare 3/8 and 5/8, stay here. Run the TA pre-teach: bars of 3/8 and 5/8, the greater numerator is greater.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot compare 3/8 and 5/8, stay here. Run the instructional assistant pre-teach: bars of 3/8 and 5/8, the greater numerator is greater.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole number</b> = the number before the fraction</li><li><b>mixed number</b> = wholes and a fraction</li><li><b>compare</b> = decide which is greater</li></ul>
 <h4>Teacher words</h4><ul><li>“Are the whole numbers the same?”</li><li>“Which is the greater whole number?”</li><li>“If the wholes are the same, what do you compare?”</li></ul>
 <h4>Routine</h4><p>Read it, compare the wholes, (if equal) compare the fractions, write &lt; or &gt;, say it.</p>""",
@@ -151,7 +151,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Same denominator: the greater numerator is greater.", say="“Same size parts. Which has more?”",
         ell="Frame: “5/8 is greater than 3/8.”", tier2="Shade 3/8 and 5/8 on two strips and compare.",
         watch="Writing 3/8 > 5/8. Response: “The open mouth eats the bigger number.”",
-        stuck="Gate: run the TA pre-teach (3/8 and 5/8 on bars) before the lesson."),
+        stuck="Gate: run the instructional assistant pre-teach (3/8 and 5/8 on bars) before the lesson."),
     _gd(point="Read and write &lt; and &gt;.", say="“Read it: 7 is greater than 4.”",
         ell="Chorus: “greater than”, “less than”, with a hand mouth.", tier2="Forced choice: point to the bigger number, then open the mouth to it.",
         watch="Writing 7 &lt; 4. Response: “Which is bigger? The open side faces it.”"),

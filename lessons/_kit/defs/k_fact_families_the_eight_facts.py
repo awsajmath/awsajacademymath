@@ -56,7 +56,7 @@ L = dict(
              high=dict(q=f'Circle the <b>2</b> pencils that are the same length.<div class="vis">{wpencils(180, 120, 180)}</div>', a="the top and bottom pencils", slide="Circle the 2 pencils that are the same length.")),
     ],
     prereq=[
-        dict(q=f'How many altogether?<div class="vis">{crow(7, 1, 0, r=12, gap=28)}</div><p class="big">{SBOX}</p>', a="8", slide="7 red and 1 yellow. How many altogether?"),
+        dict(q=f'How many in all?<div class="vis">{crow(7, 1, 0, r=12, gap=28)}</div><p class="big">{SBOX}</p>', a="8", slide="7 red and 1 yellow. How many in all?"),
         dict(q=f'10 = 8 + ? Circle the missing part.{choices([2, 18])}', a="2", slide="10 = 8 + ___"),
         dict(q=f'7 take away 1.<div class="vis">{crossed(7, 1, r=14, gap=36)}</div><p class="big">{SBOX} are left</p>', a="6", slide="7 counters. Take away 1. How many are left?"),
     ],
@@ -139,7 +139,7 @@ L["guide"] = {
 <h4>Site order</h4><p>On this site this lesson comes before “Subtraction - find a part”, so the {M} sign is new: read every subtract fact off the model as “whole take away a part leaves the other part”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count (fluency), shape (last term), add more (last week), count from 50 to 100 (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Addition fact families: from 7, 1 and 8, write 2 additions.</li><li>The whole first: 10 = 8 + 2.</li><li>Take away: 7 counters, take away 1, 6 are left.</li></ul>
-<div class="dnm"><b>Gate:</b> if the part-whole model is not secure (which number is the whole, which are the parts), stay there. Run the WR TA pre-teach (counters on a part-whole model, then the 4 addition facts) first.</div>""",
+<div class="dnm"><b>Gate:</b> if the part-whole model is not secure (which number is the whole, which are the parts), stay there. Run the WR instructional assistant pre-teach (counters on a part-whole model, then the 4 addition facts) first.</div>""",
     "Learn": f"""<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>fact family</b> = all 8 facts from the same 3 numbers</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole? What are the parts?”</li><li>“What addition sentences can you write? Can you write them another way?”</li><li>“Now the subtractions: the whole always comes first, before the {M}.”</li><li>“How do you know you have found them all?”</li></ul>
 <h4>Routine</h4><p>Read the model, say part-part-whole, write the 4 add facts, write the 4 subtract facts, count to 8.</p>""",
@@ -228,7 +228,7 @@ for p, g in zip(L["youdo"], [
         tier2="Draw a part-whole model with the 3 cards first.", watch=f"Writing 4 {M} 10. Say: “Which card is the whole?”",
         reveals="Finds the whole from 3 numbers. Skip if overloaded."),
     _gd(point="★★★ The full family of 8 from a picture.", steps="1. Spots: 1. No spots: 3. Whole: 4. 2. 4 add facts. 3. 4 subtract facts. 4. Count: 8.",
-        tell="“Count your facts. You need 8.”", ell="Pre-teach “spots”: point to the spotty T-shirts.",
+        tell="“Count your facts. You need 8.”", ell="Pre-teach “spots”: point to the spotted T-shirts.",
         tier2="Draw the part-whole model first. Give the 4 add facts first, then the 4 subtract facts.",
         watch="Stopping at 4 facts. Say: “Can you write each one another way?”", reveals="Writes all 8. Skip if overloaded."),
 ]): p["guide"] = g

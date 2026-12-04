@@ -84,7 +84,7 @@ L["guide"] = guide(
     avoid="Measuring from the edge of the ruler; mixing cm and mm in one answer.",
     strands=["multiply by 10 (fluency)", "pictograms (last week)", "subtract tens (last month)", "time (last month)"],
     checks=["A 5 cm line starting at 0.", "1 cm = 10 mm.", "40 + 6 = 46."],
-    gate="if students start counting at 1 or at the edge of the ruler, stop: practise lining up with 0 using a real ruler and strips of paper.",
+    gate="if students start counting at 1 or at the edge of the ruler, stop: practice lining up with 0 using a real ruler and strips of paper.",
     vocab=[("ruler", "a tool to measure length"), ("centimeter (cm)", "a unit of length"), ("millimeter (mm)", "a small unit: 10 mm = 1 cm")],
     words=["“Where is 0? Put the end of the line on 0.”", "“Read the number at the other end.”", "“How many cm? So how many mm?”",
            "“Hold the ruler still. Draw along the edge.”"],
@@ -113,7 +113,7 @@ attach(L, {
     "prereq": [
         N("In this problem we read a ruler.", "The line starts at 0 and ends at 5: 5 cm.", ["Find 0.", "Read the end: 5."], "Frame: “The line is 5 cm long.”",
           "Real ruler.", "Writing 6. Response: “Read the end of the line.”", tools=[RUL(0, 5, mm=False)],
-          stuck="Gate: if lining up with 0 is not secure, practise with a real ruler first."),
+          stuck="Gate: if lining up with 0 is not secure, practice with a real ruler first."),
         N("In this problem we change cm to mm.", "Each cm has 10 small mm marks.", ["Count the small marks in 1 cm.", "10."], "Frame: “1 cm is 10 mm.”",
           "Look at a real ruler.", "Writing 100. Response: “Count the small marks.”", tools=[RUL(0, 1)]),
         N("In this problem we add 40 and 6.", "4 tens and 6 ones: 46.", ["40 and 6.", "46."], "Frame: “40 and 6 is 46.”",

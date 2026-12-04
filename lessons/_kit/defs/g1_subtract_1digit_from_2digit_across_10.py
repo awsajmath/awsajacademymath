@@ -120,7 +120,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Column subtraction and borrowing notation. One big uncontrolled jump.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Each box reviews an earlier skill (last week, last month, last term, fluency).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Subtract from a multiple of 10: 40 − 6 = 34.</li><li>Partition: 8 is 6 and 2.</li><li>Reach the ten: 15 − 5 = 10.</li></ul>
-<div class="dnm"><b>Gate:</b> bridging fails if students cannot reach the ten. Secure “how many to get to the ten?” first (32 to 30 is 2). Use the TA pre-teach number line.</div>""",
+<div class="dnm"><b>Gate:</b> bridging fails if students cannot reach the ten. Secure “how many to get to the ten?” first (32 to 30 is 2). Use the instructional assistant pre-teach number line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split into parts</li><li><b>cross a ten</b> = stop on the ten on the way</li><li><b>exchange</b> = swap a ten for ten ones</li></ul>
 <h4>Teacher words</h4><ul><li>“How many do we subtract to get to the ten?”</li><li>“Split the number. What are the two parts?”</li><li>“Now subtract what is left. Where do we land?”</li><li>“Not enough ones? What can we exchange?”</li></ul>
 <h4>Routine</h4><p>Find the ten, split, jump to the ten, jump the rest, say it. Rehearse: choral, partner, on your own.</p>""",
@@ -144,7 +144,7 @@ for p, g in zip(L["prereq"], [
         tier2="Break a stick of 8 cubes into 6 and the rest.", watch="Writing 14 (added). Response: “8 is the whole. The parts are smaller.”"),
     _gd(point="Take away the ones to land on the ten.", say="“15 take away 5 lands on?”", ell="Frame: “15 take away 5 is 10.”",
         tier2="Show 15 on a ten frame plus 5; remove the 5.", watch="Writing 20 or 11. Response: “Take away all 5 ones. What is left?”",
-        stuck="Gate: if reaching the ten is not secure, practice “32 to 30 is 2” on the TA pre-teach number line."),
+        stuck="Gate: if reaching the ten is not secure, practice “32 to 30 is 2” on the instructional assistant pre-teach number line."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Split the number you take away so the first jump lands on the ten.",
                        ell="Pre-teach 3 words only: partition, cross a ten, exchange. Point to the ringed ten on the line.",

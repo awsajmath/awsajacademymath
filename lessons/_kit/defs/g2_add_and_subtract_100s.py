@@ -91,7 +91,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The column method, crossing 1,000, and “just add a zero”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract facts, shapes, money, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Facts within 10: 8 − 5.</li><li>The hundreds digit of 461.</li><li>Read place value counters: 520.</li></ul>
-<div class="dnm"><b>Gate:</b> if facts within 10 are not automatic, the step falls apart. Practice the facts aloud first; run the TA pre-teach (100 more and 100 less with base 10).</div>""",
+<div class="dnm"><b>Gate:</b> if facts within 10 are not automatic, the step falls apart. Practice the facts aloud first; run the instructional assistant pre-teach (100 more and 100 less with base 10).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>hundreds</b> = 100 is 1 hundred, 1 flat</li><li><b>place</b> = hundreds, tens or ones</li><li><b>inverse</b> = add undoes subtract</li></ul>
 <h4>Teacher words</h4><ul><li>“How many hundreds are you adding or subtracting?”</li><li>“Which place changed? Which stayed the same?”</li><li>“If you know 8 − 5 = 3, what is 800 − 500?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Choral, partner, on your own.</p>""",

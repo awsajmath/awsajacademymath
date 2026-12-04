@@ -122,7 +122,7 @@ finish(L, {
              steps=["Ones: 2 − 8: exchange 1 ten for 10 ones. 12 − 8 = 4.", "Tens: 3 − 1 = 2.", "Answer 24."],
              ell="Frame: “There are not enough ones.”", tier2="Counters on a T O chart.",
              watch="Writing 36 (8 − 2). Response: “The top number is the whole. Can we take 8 from 2?”",
-             stuck="Gate: if one exchange is shaky, run the TA pre-teach (52 − 18) first.", tools=[COLT("42", "18")]),
+             stuck="Gate: if one exchange is shaky, run the instructional assistant pre-teach (52 − 18) first.", tools=[COLT("42", "18")]),
         dict(intro="In this problem we say how many tens are in 1 hundred.", point="1 hundred = 10 tens: an exchange keeps the value.",
              steps=["Show 1 hundred counter.", "Swap it for 10 ten counters.", "Write 10."], ell="Frame: “1 hundred is 10 tens.”",
              tier2="Base 10: lay 10 rods on a flat.", watch="Writing 100. Response: “Count the tens: 10, 20, ... 100. How many tens?”", tools=[PV("100")]),

@@ -107,7 +107,7 @@ L["guide"] = guide(
     avoid="Saying regular means “normal” or “looks nice”. Judging by eye without marks or measures.",
     strands=["multiplication (fluency)", "time (earlier grade)", "fractions (earlier grade)", "rounding (last term)"],
     checks=["A circle is not a polygon.", "A hexagon has 6 sides.", "A 60° angle is acute."],
-    gate="if students cannot say what a polygon is or name angles, run the TA pre-teach (polygon or not; right, acute, obtuse) first.",
+    gate="if students cannot say what a polygon is or name angles, run the instructional assistant pre-teach (polygon or not; right, acute, obtuse) first.",
     vocab=[("polygon", "a closed 2D shape with straight sides"), ("regular", "all sides equal and all angles equal"), ("irregular", "not regular: sides or angles not all equal")],
     words=["“Are all the sides equal? How do you know?”", "“Are all the angles equal? How do you know?”",
            "“Both? Then it is regular.”", "“Equal sides only: is that enough?”"],
@@ -139,7 +139,7 @@ NOTES = {
         N("In this problem we count sides.", "Hexa means 6.", ["Draw a hexagon.", "6 sides."], "Frame: “A hexagon has 6 sides.”", "Use a pattern block hexagon.",
           "Writing 8. Response: “Count again.”", tools=[S2D("hexagon")]),
         N("In this problem we check an angle.", "Acute means less than a right angle.", ["Compare with a paper corner.", "It is smaller: acute."],
-          "Frame: “It is acute.”", "Use a paper corner.", "Saying no. Response: “Is it smaller than the corner?”", stuck="Gate: if this is not secure, run the TA pre-teach first.",
+          "Frame: “It is acute.”", "Use a paper corner.", "Saying no. Response: “Is it smaller than the corner?”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach first.",
           tools=[{"k": "angle", "deg": 60}]),
     ],
     "ido": [

@@ -38,7 +38,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'2 and ___ make 4.<div class="vis">{grid_counters(2, 2)}</div><p class="big">{SBOX}</p>', a="2", slide="2 and ___ make 4."),
-        dict(q=f'Count them all.<div class="vis">{crow(5, 1, r=13, gap=30, split=True)}</div><p class="big">{SBOX}</p>', a="6", slide="5 red and 1 yellow. How many altogether?"),
+        dict(q=f'Count them all.<div class="vis">{crow(5, 1, r=13, gap=30, split=True)}</div><p class="big">{SBOX}</p>', a="6", slide="5 red and 1 yellow. How many in all?"),
         dict(q=f'Find the whole.<div class="vis">{svg.part_whole(None, [4, 4], r=24)}</div>', a="8", slide="The parts are 4 and 4. What is the whole?"),
     ],
     intro=dict(
@@ -114,7 +114,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The − sign and the 5 − 3 = ___ form. That is the next step. Do not say “take away” or “minus” yet.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (last term), count in 10s (last month), count to 100 (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number bonds within 10: what goes with 2 to make 4?</li><li>The whole is all of it: 5 and 1 make 6.</li><li>Find the whole from 2 parts: 4 and 4 make 8.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds within 10 are not fluent, finding a part becomes counting. Secure bonds to 5 and 10 with counters first, and run the TA pre-teach (3 red + 1 yellow counters on a part-whole mat) before 3 + ___ = 5.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds within 10 are not fluent, finding a part becomes counting. Secure bonds to 5 and 10 with counters first, and run the instructional assistant pre-teach (3 red + 1 yellow counters on a part-whole mat) before 3 + ___ = 5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>the other part</b> = the missing part</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole? What is one of the parts?”</li><li>“What is the other part? How do you know?”</li><li>“How can you use number bonds to help you?”</li><li>“What is the addition sentence?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -142,14 +142,14 @@ for p, g in zip(L["prereq"], [
         watch="Writing 6 (adding 2 and 4). Say: “4 is the total. What goes with 2?”",
         stuck="Gate: if bonds are not fluent, rehearse bonds to 5, then to 10, with counters before the lesson."),
     _gd(intro="In this problem we count 5 red and 1 yellow: the whole.", steps=['Count the red: 5.', 'Count on the yellow: 6.', 'Write 6.'], tools=[{"k": "partwhole", "whole": "?", "parts": [5, 1], "answer": 6}, {"k": "counters", "n": 6}],
-        point="The whole is all of it: both parts together.", say="“How many red? How many yellow? How many altogether?”",
-        ell="Sweep both hands round both colors for “altogether”. Frame: “The whole is 6.”", tier2="Touch each counter once.",
+        point="The whole is all of it: both parts together.", say="“How many red? How many yellow? How many in all?”",
+        ell="Sweep both hands round both colors for “in all”. Frame: “The whole is 6.”", tier2="Touch each counter once.",
         watch="Writing 5 (one part). Say: “The whole is all of them. Count the yellow too.”"),
     _gd(intro="In this problem the parts are 4 and 4. We find the whole.", steps=['Point to the parts: 4 and 4.', 'Count on from 4: 5, 6, 7, 8.', 'Write 8.'], tools=[{"k": "partwhole", "whole": "?", "parts": [4, 4], "answer": 8}, {"k": "tenframe", "count": 8}],
         point="Find the whole: put the parts together.", say="“The parts are 4 and 4. What is the whole?”",
         ell="Stem: “4 is a part, 4 is a part and 8 is the whole.”", tier2="Count on from 4 with counters: 5, 6, 7, 8.",
         watch="Writing 4 or 44. Say: “Put the parts together. 4 and 4 more.”",
-        stuck="Run the TA pre-teach: counters in the whole circle, then split into the parts."),
+        stuck="Run the instructional assistant pre-teach: counters in the whole circle, then split into the parts."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: whole, part, the other part.",
         point="Know the whole and one part, then use a number bond to find the other part.",

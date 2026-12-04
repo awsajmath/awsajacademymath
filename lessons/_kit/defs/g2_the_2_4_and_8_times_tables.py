@@ -79,7 +79,7 @@ L["guide"] = guide(
     avoid="Teaching the 8s alone (the point is the link); doubling only twice for × 8; halving only twice for ÷ 8.",
     strands=["multiply (fluency)", "divide by 10 (last week)", "right angles (last month)", "money (last term)"],
     checks=["5 × 2 = 10.", "Double 6 = 12.", "3 × 4 = 12."],
-    gate="if doubling numbers to 20 is not secure, practice doubles with cubes first (TA pre-teach).",
+    gate="if doubling numbers to 20 is not secure, practice doubles with cubes first (instructional assistant pre-teach).",
     vocab=[("double", "2 times as many"), ("halve", "split into 2 equal parts"), ("multiple", "a number in a times-table")],
     words=["“Double ___ is ___.”", "“How many times did we double?”", "“× 8 is double, double, double.”"],
     routine="Find the × 2 fact, double for × 4, double again for × 8, check on the chart.",

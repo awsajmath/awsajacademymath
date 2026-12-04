@@ -76,7 +76,7 @@ L = dict(
              a="37 · 40"),
         dict(stars=3, prompt="Fill in the missing numbers.", svg=trk(list(range(22, 29)), cell=50, h=46, fs=23),
              work=frs("1 more than {B} is 24.", "1 less than {B} is 27."), a="23 · 28"),
-        dict(stars=3, prompt="Kim says: “My number has 3 tens. 1 more than my number has 1 one.” What is Kim's number?",
+        dict(stars=3, prompt="Mariam says: “My number has 3 tens. 1 more than my number has 1 one.” What is Mariam's number?",
              svg=trk(list(range(28, 33)), cell=62, h=56, fs=28), work=choices([29, 30, 31]), a="30. 3 tens, and 1 more is 31."),
     ],
     exit=[
@@ -98,7 +98,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Mixing 1 more with 10 more. Do not say “just change the ones digit”: it fails at 29 and 40.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: number words, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1 more within 20: 1 more than 12 is 13.</li><li>Tens and ones to 50: 34 is 3 tens 4 ones.</li><li>Count on one: after 29 comes 30.</li></ul>
-<div class="dnm"><b>Gate:</b> if 1 more and 1 less within 20 is shaky, stay there. Run the TA pre-teach: make 12 on ten frames, add one (13); make 17, take one (16).</div>""",
+<div class="dnm"><b>Gate:</b> if 1 more and 1 less within 20 is shaky, stay there. Run the instructional assistant pre-teach: make 12 on ten frames, add one (13); make 17, take one (16).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>1 more</b> = count on 1 (after)</li><li><b>1 less</b> = count back 1 (before)</li><li><b>before · after</b>: point left for before, right for after</li></ul>
 <h4>Teacher words</h4><ul><li>“How can you find 1 more? 1 less?”</li><li>“Which digit changes? Why?”</li><li>“Is it only ever the ones digit that changes?”</li></ul>
 <h4>Routine</h4><p>Make it, add or take one, say it, write it. Keep a 1 less | Number | 1 more board up.</p>""",
@@ -107,7 +107,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Finger on the number. 1 more: step right. 1 less: step left. Partner says the stem.</p>
 <h4>Watch for</h4><ul><li><b>1 less than 20 is 29:</b> “Is 29 smaller than 20? Count back: 20, 19.”</li><li><b>1 more than 49 is 40:</b> “The frame is full now. 5 tens: 50.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, base 10 and a 0 to 50 track on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: 1 more or 1 less within a ten with a model, then across a ten (49 to 50, 20 to 19). Leave Kim's number until the tens change is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: 1 more or 1 less within a ten with a model, then across a ten (49 to 50, 20 to 19). Leave Mariam's number until the tens change is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 less than 40 is 39. Shows: 1 less across a ten.</li><li>1 more than 34 is 35, the ones digit changed. Shows: 1 more inside a ten and which digit.</li></ul>
 <h4>Show call</h4><p>“48 is 1 more than 47, so 47 is 1 less than 48. True or false?” (True: count on one, then back one.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -121,7 +121,7 @@ for p, g in zip(L["prereq"], [
         tier2="Give real base 10. Count the sticks: 10, 20, 30. Then the cubes.", watch="Writing 7 (counting sticks and cubes as 7 things). Response: “Each stick is 10.”"),
     _gd(point="Count on one across a ten.", say="“What comes after 29?”", ell="Teach “after” with a right-hand point. Frame: “After 29 comes 30.”",
         tier2="Count along a number track together: 27, 28, 29 ...", watch="Saying 20 or 210. Response: “29, then a new ten: thirty.”",
-        stuck="Gate: if 1 more or 1 less within 20 is shaky, run the TA pre-teach (ten frames, add or take one) first."),
+        stuck="Gate: if 1 more or 1 less within 20 is shaky, run the instructional assistant pre-teach (ten frames, add or take one) first."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="1 more is the next number; 1 less is the number before.", ell="Pre-teach 3 words: 1 more, 1 less, before and after. Point right for after, left for before.",
                        student="“1 more than ___ is ___. 1 less than ___ is ___.” Rehearse: choral, partner, on your own.",
@@ -172,9 +172,9 @@ for p, g in zip(L["youdo"], [
         steps="1. Find the number you know on the track. 2. “1 more than ___ is 24”: step left, 23. 3. “1 less than ___ is 27”: step right, 28.",
         tell="“Start at the number you know. Step the other way.”", watch="Writing 25 for the first one. Response: “Which number has 24 after it?”",
         reveals="Can reverse the step. Skip if overloaded."),
-    _gd(point="★★★ Reason with 2 clues.", ell="Read Kim's words twice. Teach “clue”.", tier2="Forced choice: point to 29, 30, 31 and test each clue.",
-        steps="1. Clue 1: 3 tens, so 30s. 2. Clue 2: 1 more has 1 one. 3. 1 more than 30 is 31. Kim's number is 30.",
-        tell="“Test each number with both clues.”", watch="Choosing 31 (it has 1 one). Response: “Is it 1 more than Kim's number that has 1 one?”",
+    _gd(point="★★★ Reason with 2 clues.", ell="Read Mariam's words twice. Teach “clue”.", tier2="Forced choice: point to 29, 30, 31 and check each clue.",
+        steps="1. Clue 1: 3 tens, so 30s. 2. Clue 2: 1 more has 1 one. 3. 1 more than 30 is 31. Mariam's number is 30.",
+        tell="“Check each number with both clues.”", watch="Choosing 31 (it has 1 one). Response: “Is it 1 more than Mariam's number that has 1 one?”",
         reveals="Reasons at the tens change. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -223,7 +223,7 @@ upgrade(L, {
         dict(intro="In this problem we find 1 less and 1 more than 38.", tools=[BU(3, 8)]),
         dict(intro="In this problem we find 1 more than 36 and 1 less than 41.", steps=["1 more than 36: 37.", "1 less than 41: back past the ten, 40."], tools=[H(36, 37, 40, 41)]),
         dict(intro="In this problem we find the start number.", steps=["1 more than ___ is 24: 1 step left of 24, 23.", "1 less than ___ is 27: 1 step right of 27, 28."], tools=[NT(22, 28)]),
-        dict(intro="In this problem we find Kim's number.", tools=[NT(28, 32)]),
+        dict(intro="In this problem we find Mariam's number.", tools=[NT(28, 32)]),
     ],
     "exit": [
         dict(intro="In this problem we find 1 less than 40.", steps=["Find 40 on the track.", "1 less: 1 step left.", "Write 39."], point="1 less than 40 goes back past a ten: 4 tens becomes 3 tens and 9 ones.", reveals="39. Students who write 41 or 30 need tomorrow’s pre-teach.", watch="1 less than 40 is 41 or 30. Note it; do not correct during the exit ticket."),
@@ -318,7 +318,7 @@ for p, s in zip(L["youdo"], [
     _S(["Put a counter on 24 on a number track.", "Which number has 24 after it? Step left: 23.", "Counter on 27. Which number has 27 before it? Step right: 28."],
        ["Draw arrows on the track: 23 → 24 (1 more), 28 → 27 (1 less)."],
        "“If 24 is 1 more, the start is 1 before 24. We go the other way.”", [NTR(22, 28, 24)]),
-    _S(["Hold up 3 ten sticks: 30. Add 1 cube: 31.", "31 has 1 one. So Kim's number is 30.", "Test 29 and 31 the same way."],
+    _S(["Hold up 3 ten sticks: 30. Add 1 cube: 31.", "31 has 1 one. So Mariam's number is 30.", "Check 29 and 31 the same way."],
        ["Number track 28 to 32: write the number 1 more under each.", "Ring the one with 3 tens whose 1 more has 1 one: 30."],
        "“Check each clue with the cubes. 30 has 3 tens, and 1 more is 31.”", [BUN(3, 0), NTR(28, 32)]),
 ]): _set(p, support=s)
@@ -470,3 +470,56 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[34, 35, 36], answer=35, correct_when='Shows the 35 card: 35. The ones digit changed.', tool={'k': 'bundles', 'tens': 3, 'ones': 4}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _frame_more(n, stars=None, done=False):
+    """the I Do 1 type: n counters on ten frames and 1 more (yellow). done: the first step is written."""
+    work = (fr(f"{n} counters and 1 more.") if done else "") + fr(MORE)
+    p = dict(prompt=f"{n} counters. Add 1 more. How many now?", svg=tfn(n, cell=30, per=2, add=1), work=work, a=f"1 more than {n} is {n + 1}.")
+    if stars: p["stars"] = stars
+    fr_t = TFR(n) if n <= 19 else BUN(n // 10, n % 10)
+    best = [fr_t, NTR(n - 3, n + 3, n), {"k": "cube", "n": n}]
+    tools = (fr_t, NTR(n - 3, n + 3, n))
+    np = dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[n, n + 1, n + 2], answer=n + 1,
+              correct_when=f'Shows the {n + 1} card: 1 more than {n} is {n + 1}.', tool=fr_t)
+    return p, _more(n, "frame"), best, tools, np
+
+
+_ON = "Reteach the prerequisite: 1 more within 20. Make 12 on ten frames, add 1 counter, count on: 12, 13."
+_BK = "Reteach the prerequisite: 1 less within 20. Make 17 on ten frames, take 1 counter, count back: 17, 16."
+_TN = "Reteach the prerequisite: count in tens. Touch each full ten frame: 10, 20, 30."
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 26 counters, the yellow one is added and the first line is written
+p, sup, best, tools, np = _frame_more(26, done=True)
+p["notes"] = "Partly worked: 26 counters and the yellow counter are shown, and the first line is written. Students count on and write 27."
+add_problem(L, "wedo", p,
+            dict(intro="In this problem we finish the last step.", point="26 counters and 1 more is 27. Only the ones change: 6 to 7.",
+                 steps=["Read the first line together: 26 counters and 1 more.", "Count the full frames: 10, 20. Count on to 26.", "Touch the yellow counter: 27. Students write 27."],
+                 say="“26 and 1 more. Count on: 26 ... ?”", student="“1 more than 26 is 27.”",
+                 ell="Frame: “1 more than 26 is ___.”", tier2="Put 26 real counters on frames and add 1.", watch="Writing 26 (forgets the yellow counter). Response: “Count the yellow one too.”",
+                 stuck=_ON, tools=[BUN(2, 6), NTR(23, 29, 26)]),
+            sup, best=best, tools=tools, nopencil=np, at=0)
+# decision 7: 3 ★ problems of one type in a row (1 more on ten frames): 17, and new 13 and 28
+for n, at in ((13, 1), (28, 2)):
+    p, sup, best, tools, np = _frame_more(n, stars=1)
+    add_problem(L, "youdo", p,
+                dict(intro=f"In this problem we add 1 to {n}.", point="★ 1 more with ten frames.", steps=[f"Count the full frames, then count on to {n}.", "Add the yellow one.", f"Write {n + 1}."],
+                     tell="“Do not count from 1. Count the full frames, then count on.”", ell=f"Frame: “1 more than {n} is {n + 1}.”", tier2="Put real counters on the frames and add 1.",
+                     watch=f"Writing {n} (forgetting the new counter). Response: “Count the yellow one too.”", stuck=_ON if n < 20 else _TN, tools=[tools[0], NTR(n - 3, n + 3, n)]),
+                sup, best=best, tools=tools, nopencil=np, at=at)
+fill_teacher(L, {
+    "prereq": [(None, _ON), (None, "Reteach the prerequisite: a ten stick is 10. Lay 10 cubes next to a stick: the same."), (None, None)],
+    "ido": [(None, _ON), (None, _BK)],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: the number after. Put a counter on a 0 to 20 track and slide it 1 box right."),
+             (None, "Reteach the prerequisite: the number before. Put a counter on a 0 to 20 track and slide it 1 box left."),
+             (None, "Reteach the prerequisite: 10 ones make a ten. Fill a ten frame and say “1 ten”."), (None, _BK)],
+    "youdo": [(None, _ON), (None, None), (None, None), (None, _BK), (None, "Reteach the prerequisite: more is right, less is left. Slide a counter on a 0 to 20 track."),
+              (None, "Reteach the prerequisite: the number before and after. Count along a 0 to 20 track."), (None, "Reteach the prerequisite: a ten stick is 10, a cube is 1. Build 38 and count."),
+              (None, "Reteach the prerequisite: count on and back across 10: 9, 10, 11 and 11, 10, 9."), (None, "Reteach the prerequisite: the number before and after. Find 24 on a track and step left."),
+              (None, "Reteach the prerequisite: tens and ones. Build 30 and 31 with sticks and cubes.")],
+    "exit": [("“Read it yourself. Use the track.”", "Reteach the prerequisite: count back across a ten: 41, 40, 39 on a track."),
+             ("“Read it yourself. Which digit changed?”", "Reteach the prerequisite: tens and ones. Build 34 with sticks and cubes, then add 1 cube.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ “1 more on ten frames” problems

@@ -78,7 +78,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“Just add a zero.” Dividing by 10 (next steps).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, add 3-digit numbers, money in QR, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>5 tens = 50.</li><li>Count in 10s: 60.</li><li>The 4 in 142 is worth 40.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot read tens and ones on a place value chart, build 2-digit numbers with base ten first (TA pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot read tens and ones on a place value chart, build 2-digit numbers with base ten first (instructional assistant pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiply</b> = equal groups, find the total</li><li><b>place value</b> = what a digit is worth in its place</li><li><b>digit</b> = 0 to 9</li></ul>
 <h4>Teacher words</h4><ul><li>“Each 1 becomes a 10. Each 10 becomes a 100.”</li><li>“Every digit moves 1 place to the left.”</li><li>“What holds the ones place? A 0.”</li></ul>
 <h4>Routine</h4><p>Build it, move every counter 1 column left, read the new number, write the sentence.</p>""",

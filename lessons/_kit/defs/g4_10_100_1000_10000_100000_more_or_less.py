@@ -68,8 +68,8 @@ L = dict(
              a="3,950, 6,920 and 12,980"),
         dict(stars=3, wide=True, prompt="“These numbers go up by 100: 9,492 · 9,502 · 9,512.” Circle True or False. Explain.", work=TF,
              a="False. They go up by 10: the tens digit changes."),
-        dict(stars=3, wide=True, prompt="Ali says: “10 more than 312,368 is 3,123,680.” Circle True or False. Explain.", work=TF + fr("10 more is {B}."),
-             a="False. 312,378. Ali added a zero; 10 more changes only the tens."),
+        dict(stars=3, wide=True, prompt="Omar says: “10 more than 312,368 is 3,123,680.” Circle True or False. Explain.", work=TF + fr("10 more is {B}."),
+             a="False. 312,378. Omar added a zero; 10 more changes only the tens."),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", work=frs("1,000 less than 20,417 is {B}.", "{B} is 10 less than 20,417."), a="19,417; 20,407"),
@@ -103,7 +103,7 @@ L["guide"] = guide(
                 "<b>Picks 49,600:</b> “Is 1,000 in the hundreds? Which column?”"],
     stuck="Use a 4-digit number with counters and no exchange first. Ask: “Does the tens or the hundreds change?”",
     indep="Check every child's first ★ problem within 2 minutes. Place value charts on tables. Say the stem before writing.",
-    skip="Protect: one column changes, both ways, with one boundary. Leave ★★★ (Tiny's sequence, Ali's zero) until secure.",
+    skip="Protect: one column changes, both ways, with one boundary. Leave ★★★ (the sequence, Omar's zero) until secure.",
     exits=["19,417 and 20,407: both directions, correct column.", "10,875: crosses 9,875 to 10,875 (exchange)."],
     show="“What is 100 more than 199,950? Which columns change and why?” (200,050: exchange twice.)",
     stems="“___ more than ___ is ___.” “___ is ___ less than ___.” “Only the ___ digit changes.” “10 in this column exchanges for 1 in the next.”",
@@ -124,7 +124,7 @@ attach(L, {
           "Frame: “1,000 less than 5,210 is 4,210.”", "Counters on a chart.", "Writing 5,200. Response: “Which column is 1,000?”", tools=[PV(5210, ("Th", "H", "T", "O"))]),
         N("In this problem we count in 1,000s.", "Only the thousands digit goes up: 6, 7, 8.", ["Look at the thousands: 7.", "Add 1: 8.", "Write 8,240."], "Frame: “1,000 more than 7,240 is 8,240.”",
           "Number line in 1,000s.", "Writing 7,250. Response: “We count in 1,000s.”", tools=[NL(6000, 9000, 1000)],
-          stuck="Gate: if 4-digit more or less is not secure, use the TA pre-teach with counters first."),
+          stuck="Gate: if 4-digit more or less is not secure, use the instructional assistant pre-teach with counters first."),
     ],
     "ido": [
         N("In this problem we find 10 more than a 6-digit number.", "10 is 1 ten, so only the tens column gets 1 more: 6 tens become 7 tens. 312,378.",
@@ -173,8 +173,8 @@ attach(L, {
           ["Find 9,502 − 9,492 = 10.", "Check the next step: 10.", "Circle False.", "Explain."], "Frame: “It is false because the step is 10.”", "Number line 9,490 to 9,520.",
           "Circling True (the hundreds change). Response: “What is the difference between the numbers?”", tell="“Find the difference between 2 numbers.”",
           reveals="Sees an exchange in a sequence. Skip if overloaded.", tools=[NL(9490, 9520, 10)]),
-        N("In this problem Ali adds a zero.", "★★★ 10 more is 1 more ten, not 10 times. 312,378.", ["Find the tens: 6.", "Add 1: 7.", "Circle False.", "Write 312,378."],
-          "Frame: “Ali is wrong because ___.”", "Counters: add 1 ten.", "Agreeing with Ali. Response: “Is 3 million just 10 more?”",
+        N("In this problem Omar adds a zero.", "★★★ 10 more is 1 more ten, not 10 times. 312,378.", ["Find the tens: 6.", "Add 1: 7.", "Circle False.", "Write 312,378."],
+          "Frame: “Omar is wrong because ___.”", "Counters: add 1 ten.", "Agreeing with Omar. Response: “Is 3 million just 10 more?”",
           tell="“10 more is 1 more ten.”", reveals="Rejects “add a zero”. Skip if overloaded.", tools=[PV(312368)]),
     ],
     "exit": [
@@ -388,3 +388,41 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the tens column is found and changed; students write the new number
+add_problem(L, "wedo", dict(wide=True, prompt="Find 10 more than 245,163.", svg=pvchart([245163], hot="T"),
+                            work=fr("Tens: 6 + 1 = 7.") + fr("10 more than 245,163 is {B}."), a="245,173",
+                            notes="Partly worked: the tens column is found and 6 + 1 = 7 is done. Students write the new number."),
+            dict(intro="In this problem we finish the last step.", point="10 lives in the tens. The tens digit is done: 6 + 1 = 7. Every other digit stays the same: 245,173.",
+                 steps=["Read the line: tens 6 + 1 = 7.", "Copy the other digits: 2, 4, 5, 1 and 3.", "Students write 245,173."],
+                 say="“The tens are done: 7. The other digits stay the same. Write the new number.”", student="“10 more than 245,163 is 245,173.”",
+                 ell="Frame: “10 more than ___ is ___.”", tier2="Place value counters on a chart: add 1 tens counter.",
+                 watch="Writing 245,164 (added 1 to the ones). Response: “10 lives in the tens. Which column is yellow?”",
+                 stuck="Reteach the prerequisite: 10 more with a 4-digit number. Build 3,684 with counters, add 1 tens counter, read 3,694.", tools=[PV(245163)]),
+            dict(concrete=["Build 245,163 with place value counters.", "Add 1 tens counter: 7 tens.", "Read 245,173."],
+                 visual=["Chart with the tens shaded. 6 + 1 = 7.", "Copy the other digits."], say="“10 more: only the tens digit changes.”", tools=[PV(245163)]),
+            best=[PV(245163), {"k": "arrowcards", "n": 245163, "split": True}, {"k": "numberline", "from": 245150, "to": 245180, "step": 10, "labels": "all"}],
+            tools=(PV(245163), PV(245163)), at=0)
+_C = "Reteach the prerequisite: the name of each column. Point from the right: ones, tens, hundreds, thousands, ten thousands, hundred thousands."
+_4 = "Reteach the prerequisite: 10, 100 or 1,000 more with a 4-digit number. Build 3,684 with counters and add 1 counter to one column."
+_X = "Reteach the prerequisite: 10 in a column exchange for 1 in the next. Make 10 tens counters and swap them for 1 hundred counter."
+fill_teacher(L, {
+    "prereq": [("“Which column does 10 live in? Change only that digit.”", "Reteach the prerequisite: count in 10s from 3,680: 3,690, 3,700. Use a number line."),
+               ("“Which column does 1,000 live in? Take 1 away.”", "Reteach the prerequisite: count back in 1,000s on a number line: 5,210, 4,210."),
+               ("“Count in 1,000s: 7,240, then?”", None)],
+    "ido": [(None, _4), ("“Which column does 10,000 live in? Take 1 away. Keep the 0.”", _C),
+            ("“The tens has 9. Add 1 more ten. What do we exchange?”", _X)],
+    "wedo": [(None, None), ("“Which digit changes each time? Say the next number.”", "Reteach the prerequisite: count in 100s: 300, 400, 500. Then 45,320, 45,420."),
+             ("“Which column does 100,000 live in? Add 1.”", _C),
+             ("“Is Tiny's number less? How many hundreds are there?”", "Reteach the prerequisite: 1 thousand is 10 hundreds. Swap 1 thousand counter for 10 hundreds counters."),
+             ("“Which column does 1,000 live in? 9 thousands and 1 more?”", _X)],
+    "youdo": [(None, _4), (None, _4), (None, _C), (None, _C), (None, _X), (None, _X),
+              (None, "Reteach the prerequisite: find the step. Subtract 2 numbers next to each other: 9,502 − 9,492 = 10."),
+              (None, "Reteach the prerequisite: 10 more is 1 more ten. Add 1 tens counter to 312,368 and read the number.")],
+    "exit": [("“Read it yourself. Find the column first.”", _X), ("“Read it yourself. Check each jump of 1,000.”", _X)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "10, 100 or 1,000 more or less" problems
+for _p in L["wedo"][3:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the 3 ★ block fits

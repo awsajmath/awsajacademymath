@@ -92,12 +92,12 @@ L["guide"] = guide(
     avoid="Number words in writing (not yet). Counters scattered on the frame in no order.",
     strands=["counting (fluency)", "shape (last term)", "counting (last month)", "add (last week)"],
     checks=["What comes after 7: 8.", "Count 5 counters on a ten frame.", "Draw 4 counters."],
-    gate="if children cannot count a set to 10 with 1 number for each object, stay here. Run the TA pre-teach: match 1 counter to each toy.",
+    gate="if children cannot count a set to 10 with 1 number for each object, stay here. Run the instructional assistant pre-teach: match 1 counter to each toy.",
     vocab=[("represent", "show the same number another way"), ("counter", "a small round piece we count with"), ("ten frame", "a box with 10 spaces in 2 rows")],
     words=["“How many ___ are there?”", "“How many counters do you need?”", "“Where do we start on the ten frame?”", "“How do you know it is the same number?”"],
     routine="Count the objects, put 1 counter for each, fill the frame from the top left, say “There are ___, so I need ___ counters.”",
     route=["Recap: count a set.", "Put 1 counter on each object, then move the counters to the ten frame.", "Fill the top row first, from the left.",
-           "Read the frame: 5 on top and some more.", "Dominoes: count all the dots."],
+           "Read the frame: 5 on top and some more.", "Dominoes: count all the dots.", "We Do 1, partly worked: 3 counters are drawn for 7 cookies; students draw the last 4."],
     ido_watch=["<b>Skips a space on the frame:</b> “Start at the top left. Fill each space in order.”", "<b>Counts an object twice:</b> “Put a counter ON each one as you count.”"],
     talk="Partner A shows a number of cubes. Partner B puts 1 counter for each on a ten frame and says “There are ___, so I need ___ counters.” Swap.",
     wedo_watch=["<b>Counts only 1 half of the domino:</b> “Count ALL the dots, both sides.”", "<b>Picks the frame that looks fuller:</b> “Count the counters. 5 on top and how many more?”"],
@@ -128,7 +128,7 @@ attach(L, {
         N("In this problem we count counters on a ten frame.", "The top row is full: 5.", ["Touch each counter.", "Count: 5.", "Write 5."], "Frame: “There are 5 counters.”",
           "Touch each one.", "Counting the empty spaces. Response: “Count only the counters.”", tools=[TFK(5)]),
         N("In this problem we draw counters.", "4 counters: 1 circle for each number we say.", ["Say 1, draw 1.", "Keep going to 4."], "Frame: “I drew 4 counters.”",
-          "Count aloud as you draw.", "Drawing 5. Response: “Count them. Stop at 4.”", stuck="Gate: if counting a set is not secure, run the TA pre-teach first.", tools=[CT(4)]),
+          "Count aloud as you draw.", "Drawing 5. Response: “Count them. Stop at 4.”", stuck="Gate: if counting a set is not secure, run the instructional assistant pre-teach first.", tools=[CT(4)]),
     ],
     "ido": [
         N("In this problem we draw 1 counter for each bird.", "1 bird, 1 counter: the counters show the same number as the birds, 4.",
@@ -357,3 +357,47 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many counters with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'tenframe', 'count': 5}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 3 counters are already drawn for the first 3 cookies; students draw the last 4
+add_problem(L, "wedo", dict(wide=True, prompt="Draw 1 counter for each cookie.", svg=W(svg.stack(nc(group("cookie", 7, s=50, per=4)), tfn(3, cell=50, frames=1), gap=22)),
+                            work=fr("3 counters are done.") + fr(NEED), a="7 counters: 5 on top, 2 below",
+                            notes="Partly worked: 3 counters are drawn for the first 3 cookies. Students draw the last 4 and write 7."),
+            dict(intro="In this problem we finish the last step.", point="7 cookies need 7 counters. 3 are drawn, so 4 more: 2 to finish the top row and 2 below.",
+                 steps=["Count the 3 counters that are done: 1 counter for each of 3 cookies.", "Point to the next cookie. Draw 1 counter. Keep going to the last cookie.", "Count all the counters: 7. Write 7."],
+                 say="“3 counters are done. Draw 1 counter for each cookie that is left.”", student="“There are 7 cookies. I need 7 counters.”",
+                 ell="Frame: “There are 7 cookies. I need 7 counters.”", tier2="Put a real counter on each cookie first.",
+                 watch="Writing 4 (only the new counters). Response: “Count all the counters, the old ones too.”",
+                 stuck="Reteach the prerequisite: 1 counter for each object. Put a real counter on each cookie, then slide them onto a ten frame.", tools=[OB("cookie", 7), TFK(7)]),
+            S(["Put a real counter on each cookie.", "Slide 3 onto the ten frame: they are done.", "Slide the other 4: fill the top row, then 2 below."], ["Cross off a cookie for each counter you draw.", "Count all the counters: 7."],
+              "“1 cookie, 1 counter. 5 on top and 2 more is 7.”", [OB("cookie", 7), TFK(7)]),
+            best=REP(7, "cookie"), tools=(ML(7, "cookie"), TF(7)),
+            nopencil=dict(mode='build', prompt='Put 1 counter for each cookie on the ten frame.', correct_when='Builds it: 7 counters: 5 on top, 2 below', tool={'k': 'tenframe', 'count': 3}), at=0)
+# decision 7: 3 ★ problems of one type in a row (how many counters? write the number): 3, and new 7 and 4. Draw 1 counter for each star follows.
+move(L, "youdo", 1, 0)
+for _at, _n in ((1, 7), (2, 4)):
+    add_problem(L, "youdo", dict(stars=1, prompt="How many counters? Write the number.", svg=TF_(_n), work=fr(WRITE), a=str(_n)),
+                dict(intro="In this problem we write the number.", point=f"★ {_n} counters." + (" 5 on top and 2 more." if _n == 7 else " The top row is not full."),
+                     steps=["Touch each counter.", f"Write {_n}."], tell="“Count the counters only.”", ell=f"Frame: “There are {_n} counters.”", tier2="Touch each one.",
+                     watch=f"Writing {10 - _n} (the empty spaces). Response: “Count the counters, not the spaces.”",
+                     stuck="Reteach the prerequisite: count with 1 touch for each object. Put a finger on each counter and say 1 number.", tools=[TFK(_n)]),
+                S([f"Put {_n} real counters on a ten frame, top row first.", "Touch each one and count."], ["Cross each counter as you count.", f"Write {_n}."],
+                  f"“The last number tells how many: {_n}.”", [TFK(_n)]),
+                best=[TF(_n), {"k": "flashdots", "n": _n, "style": "tenframe", "seconds": 2}, {"k": "fingers", "n": _n}], tools=(TF(_n), {"k": "dotcards", "n": _n, "layout": "line"}),
+                nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many counters with your fingers or a card.', choices=[_n - 1, _n, _n + 1], answer=_n,
+                              correct_when=f'Shows {_n} (fingers or the {_n} card): {_n}', tool={'k': 'tenframe', 'count': _n}), at=_at)
+_C = "Reteach the prerequisite: count with 1 touch for each object. Put a finger on each counter and say 1 number."
+_M = "Reteach the prerequisite: 1 counter for each object. Put a real counter on each picture, then slide them onto a ten frame."
+_F = "Reteach the prerequisite: 5 on top. Fill the top row of a ten frame with real counters and say 5, then count on."
+_D = "Reteach the prerequisite: count on. Count the left half of the domino, then keep counting on the right half."
+fill_teacher(L, {
+    "prereq": [("“5, 6, 7. What comes next?”", "Reteach the prerequisite: count to 10. Walk along a number track and say each number."),
+               ("“Touch each counter. How many?”", _C), ("“Say 1, draw 1. Stop at 4.”", None)],
+    "ido": [(None, _M), (None, _F)],
+    "wedo": [(None, None), ("“How many apples? Fill the top row first.”", _M), ("“Count all the dots, both halves.”", _D), ("“Count each frame. Which shows 9?”", _F)],
+    "youdo": [(None, _C), (None, None), (None, None), (None, _M), (None, _F), (None, _D), (None, _M), (None, _F), (None, _D),
+              (None, "Reteach the prerequisite: a full ten frame is 10. Fill a frame with real counters and count them.")],
+    "exit": [("“Read it yourself. Fill the top row first.”", _M), ("“Read it yourself. Write the number.”", _C)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "How many counters? Write the number." problems

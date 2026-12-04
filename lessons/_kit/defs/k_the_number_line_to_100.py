@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Guessing without counting on. Treating estimates as exact.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number bonds to 10 (fluency), compare (last term), add more (last week), count in 10s (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 1s: 68, 69, 70.</li><li>Cross a ten: after 79 is 80.</li><li>Read a short number line: the missing mark is 28.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting breaks at a ten (79, 70, 71), stay here. Run the TA pre-teach: chalk line 25 to 35, jump in 1s across 29, 30, 31.</div>""",
+<div class="dnm"><b>Gate:</b> if counting breaks at a ten (79, 70, 71), stay here. Run the instructional assistant pre-teach: chalk line 25 to 35, jump in 1s across 29, 30, 31.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = numbers in order on a line</li><li><b>mark</b> = a small line for one number</li><li><b>midpoint</b> = the middle (50 on 0 to 100)</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the first number? The last number? What is it going up in?”</li><li>“Count on from a number you know.”</li><li>“Is it left or right of 50?”</li></ul>
 <h4>Routine</h4><p>Read the ends, point to each mark, say the number, write it.</p>""",
@@ -128,7 +128,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Counting on, each number is 1 more; after 69 the ones start again and the tens grow: 70.", say="“68, 69, what comes next?”", ell="Choral count; stretch “seven-TY”.", tier2="Count beads on a bead string.",
         watch="Circling 610. Response: “After 69 comes seventy: 70.”"),
     _gd(point="After 79 we have 10 more ones, which make a new ten: 80.", say="“What comes after 79?”", ell="Frame: “After 79 comes 80.”", tier2="Say 77, 78, 79, 80 slowly together.",
-        watch="Saying 70. Response: “79, then a new ten: eighty.”", stuck="Gate: if this breaks, run the TA pre-teach chalk line first."),
+        watch="Saying 70. Response: “79, then a new ten: eighty.”", stuck="Gate: if this breaks, run the instructional assistant pre-teach chalk line first."),
     _gd(point="Each mark is the next number, so we count on mark by mark: 26, 27, 28.", say="“Touch each mark and say the number.”", ell="Teach “mark”: point to one small line.", tier2="Put a counter on each mark as you count.",
         watch="Writing 29 (skipping a mark). Response: “Touch every mark.”"),
 ]): p["guide"] = g
@@ -397,3 +397,45 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the before card or the after card.', choices=['before', 'after'], answer='before', correct_when='Shows before: 39 is less than 50 (left of the middle)', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 50, 100], 'marks': [39, 50]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def done_line(a, b, filled, miss, W=600, fs=28):
+    """a 1s number line a..b: the `filled` boxes already have their number written in (blue, partly worked), `miss` boxes are empty."""
+    s = nl(a, b, b - a, labels=[v for v in range(a, b + 1) if v not in filled and v not in miss], boxes=tuple(filled) + tuple(miss), W=W, fs=fs)
+    lx = 34 + max(0, len(str(b)) - 3) * fs * 0.28
+    X = lambda v: lx + (v - a) / (b - a) * (W - 2 * lx)
+    t = ''.join(f'<text x="{X(v):.1f}" y="69" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="#1F5FA8" text-anchor="middle">{v}</text>'
+                for v in filled)
+    return s[:s.rindex('</svg>')] + t + '</svg>'
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 63 and 65 are already written; students write 68
+add_problem(L, "wedo", dict(prompt="Complete the number line.", svg=done_line(60, 70, (63, 65), (68,)), work=fr("The number after 67 is {B}."),
+                            a="63, 65, 68. After 67 is 68.", notes="Partly worked: 63 and 65 are written in blue. Students count on from 67 and write 68."),
+            dict(intro="In this problem we finish the last step.", point="The first number is 60. It goes up in 1s. 63 and 65 are done. After 67 comes 68.",
+                 steps=["Read 60 to 67. 63 and 65 are done.", "Finger on 67. The next mark is 1 more.", "Students write 68 in the box and in the sentence."],
+                 say="“63 and 65 are done. Finger on 67. What comes next?”", student="“The number after 67 is 68.”",
+                 ell="Frame: “The number after ___ is ___.”", tier2="Count beads on a bead string from 60.",
+                 watch="Writing 69 (skips a mark). Response: “Touch 67, then the next mark: 68.”",
+                 stuck="Reteach the prerequisite: count on in 1s. Build 67 with 6 ten rods and 7 cubes, add 1 cube: 68.", tools=[NL(60, 70, [68])]),
+            S(*FLOOR(60, 70, [68]), "“60, 61, 62 ... 67, then 68.”", [NL(60, 70, [68])]),
+            best=MISS(60, 70, 68), tools=(NC(60, 70, 68), SEG(60, 70, 68)),
+            nopencil=dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[67, 68, 69], answer=68,
+                          correct_when='Shows the 68 card: 68', tool=SEG(60, 70, 68)), at=0)
+# decision 7: the first 3 You Do problems are already 3 ★ "Complete the number line." (1s lines from 0, 50 and 90)
+_ON = "Reteach the prerequisite: count on in 1s from a number. Count beads on a bead string and say each number."
+_TN = "Reteach the prerequisite: count in 10s to 100. Lay down ten rods 1 at a time: 10, 20 ... 100."
+_HF = "Reteach the prerequisite: less than 50 and more than 50. Put a cone on 50 on a floor line: less is left, more is right."
+_XT = "Reteach the prerequisite: count across a ten. Count beads 67, 68, 69, then a new ten: 70."
+fill_teacher(L, {
+    "prereq": [(None, _XT), (None, None), (None, _ON)],
+    "ido": [(None, _ON), (None, _XT), (None, _TN)],
+    "wedo": [(None, None), (None, _ON), (None, _TN), (None, _HF), (None, _HF)],
+    "youdo": [(None, _ON), (None, _ON), (None, _XT), (None, _XT), (None, _TN), (None, _ON), (None, _HF), (None, _HF)],
+    "exit": [("“Read it yourself. Count on from 70.”", _ON), ("“Read it yourself. Where is 50, the middle?”", _HF)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Complete the number line" problems

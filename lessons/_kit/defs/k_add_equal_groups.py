@@ -1,7 +1,7 @@
 """Kindergarten · Add equal groups.
 Sources: WRM Y1 Summer Block 1 (Multiplication and division) Step 5 teaching slides, worksheet and its Guide D teaching guide.
 Kindergarten support-block lesson. Check the groups are equal, say “3 groups of 2”, then write one number for each group
-and add: 2 + 2 + 2 = 6 altogether. Count in the group size (2s, 5s, 10s) to find the total. No × sign and no word
+and add: 2 + 2 + 2 = 6 in all. Count in the group size (2s, 5s, 10s) to find the total. No × sign and no word
 “times” yet. Jack's error: the groups must be equal to add this way. Year build yb40 (24 Nov)."""
 import svg
 from defs._k_w09 import trk
@@ -42,14 +42,14 @@ L = dict(
         dict(q=wq("Count in 5s.", trk([5, 10, 15, None], cell=64, h=60, fs=30)), a="20", slide="Count in 5s: 5, 10, 15, ___"),
     ],
     intro=dict(
-        vocab=[("equal groups", "the same number in each group"), ("altogether", "all of them"), ("number sentence", "the math we write")],
+        vocab=[("equal groups", "the same number in each group"), ("in all", "all of them"), ("number sentence", "the math we write")],
         svg=P([2, 2, 2]),
         rule="Check the groups are equal. Write one number for each group. Add them.",
         stem="There are ___ groups of ___. ___ + ___ + ___ = ___",
     ),
     ido=[
         dict(prompt="Count the groups. Add the groups.", svg=P([2, 2, 2]), work=frs("{B} groups of {B}", "2 + 2 + 2 = {B}"),
-             a="3 groups of 2; 6", notes="3 plates, 2 sweets on each: 3 groups of 2. Count in 2s: 2, 4, 6. 2 + 2 + 2 = 6."),
+             a="3 groups of 2; 6", notes="3 plates, 2 candies on each: 3 groups of 2. Count in 2s: 2, 4, 6. 2 + 2 + 2 = 6."),
         dict(prompt="Add the groups. Count in 5s.", svg=P([5, 5, 5, 5], kind="apple", s=30), work=fr("5 + 5 + 5 + 5 = {B}"), a="20",
              notes="4 groups of 5. One 5 for each plate. Count in 5s: 5, 10, 15, 20."),
     ],
@@ -75,12 +75,12 @@ L = dict(
         dict(wide=True, stars=3, prompt="Tiny says: “10 + 10 and 5 + 5 + 5 + 5 make the same total.” Circle True or False.",
              svg=named([rods(2, 0, s=20), P([5, 5, 5, 5], kind="counter", s=22)], ["10 + 10", "5 + 5 + 5 + 5"], gap=50), work=TF,
              a="True. Both make 20."),
-        dict(stars=3, multistep=True, prompt="There are 7 equal groups of 5. How many altogether? Count in 5s.", work=fr("{B} altogether"),
+        dict(stars=3, multistep=True, prompt="There are 7 equal groups of 5. How many in all? Count in 5s.", work=fr("{B} in all"),
              a="35"),
     ],
     exit=[
         dict(wide=True, prompt="Write the number sentence.", svg=P([2, 2, 2]), work=fr("{B} + {B} + {B} = {B}"), a="2 + 2 + 2 = 6"),
-        dict(wide=True, prompt="Each hand has 5 fingers. How many fingers altogether?", svg=handsx(2), work=fr("5 + 5 + 5 + 5 = {B}"), a="20"),
+        dict(wide=True, prompt="Each hand has 5 fingers. How many fingers in all?", svg=handsx(2), work=fr("5 + 5 + 5 + 5 = {B}"), a="20"),
     ],
 )
 L["student_intro"] = "In this lesson we will add equal groups. We write one number for each group. Then we add."
@@ -89,19 +89,19 @@ finish_warm(L, WARM4, "Touch each dot once; trace each shape; point to the side 
 L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 1 · Step 5 · Add equal groups"
 L["guide_url"] = "https://drive.google.com/file/d/1amrTZjeQVuoMucCoKsPdu6fx8Wd47xhW/view"
 L["guide"] = guide(
-    one="Equal groups can be added: “There are 3 groups of 2. 2 + 2 + 2 = 6 altogether.”",
+    one="Equal groups can be added: “There are 3 groups of 2. 2 + 2 + 2 = 6 in all.”",
     dnm="check the groups are EQUAL first. Write one number for each group, then count in the group size.",
     model="Counters on plates (equal groups) beside a number line; skip count the jumps (2, 4, 6) as each group is added.",
     avoid="The × sign and the word “times” (later). Adding unequal groups this way.",
     strands=["counting (fluency)", "shape (last term)", "mass (last week)", "addition (last month)"],
     checks=["2, 4, 6, 8.", "5, 10, 15, 20.", "Not equal: one group has 2."],
     gate="if equal and unequal groups are not secure, share 10 counters onto 5 plates first and check each plate.",
-    vocab=[("equal groups", "the same number in each group"), ("altogether", "all of them"), ("number sentence", "the math we write")],
+    vocab=[("equal groups", "the same number in each group"), ("in all", "all of them"), ("number sentence", "the math we write")],
     words=["“How many groups? How many in each group?”", "“There are 2 in each group, so we count in 2s.”",
            "“Write one number for each group, then add.”"],
     routine="See it, touch each group, say it, write it.",
     route=["Check the groups are equal.", "Say “3 groups of 2” (groups first, then how many in each).",
-           "Count in the group size to find the total.", "Write the number sentence: one number for each group.", "Say “... altogether.”"],
+           "Count in the group size to find the total.", "Write the number sentence: one number for each group.", "Say “... in all.”"],
     ido_watch=["<b>Says “2 groups of 3” for 3 plates of 2:</b> “Count the plates first. Then count on one plate.”",
                "<b>Writes too few 2s:</b> “Touch each plate as you write a 2.”"],
     talk="Partner A touches each group and counts in the group size. Partner B writes the number sentence. Swap.",
@@ -111,13 +111,13 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Keep plates, counters and a number line on the tables.",
     skip="Protect: equal groups, the number sentence and the total. Leave Tiny's 10s and 5s and 7 groups of 5 until that is secure.",
     exits=["2 + 2 + 2 = 6: writes the addition from a picture.", "20: adds 4 groups of 5."],
-    show="5 vases with 5 flowers each. “Write the number sentence. How many altogether?” (5 + 5 + 5 + 5 + 5 = 25.)",
-    stems="“There are ___ groups of ___.” “___ + ___ + ___ = ___.” “There are ___ altogether.”",
+    show="5 vases with 5 flowers each. “Write the number sentence. How many in all?” (5 + 5 + 5 + 5 + 5 = 25.)",
+    stems="“There are ___ groups of ___.” “___ + ___ + ___ = ___.” “There are ___ in all.”",
     support="Paper plates, counters, a number line to 40, a hundred square with the 2s, 5s and 10s shaded.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: equal groups, altogether, number sentence.",
-                      point="Equal groups have the same number in each group. We add one number for each group. That number sentence gives how many altogether.",
-                      ell="Point to each plate: “2, 2, 2: equal groups.” Sweep a hand over all: “altogether.” Students echo.",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: equal groups, in all, number sentence.",
+                      point="Equal groups have the same number in each group. We add one number for each group. That number sentence gives how many in all.",
+                      ell="Point to each plate: “2, 2, 2: equal groups.” Sweep a hand over all: “in all.” Students echo.",
                       student="“There are 3 groups of 2. 2 + 2 + 2 = 6.” Rehearse: choral, partner, on your own.",
                       tier2="Put counters on real plates. Write a 2 card under each plate before adding.")
 
@@ -139,7 +139,7 @@ attach(L, {
         N("In this problem we name the groups and add them.", "3 equal groups of 2. One 2 for each plate: 2 + 2 + 2 = 6.",
           ["Count the plates: 3.", "Count on one plate: 2.", "Count in 2s: 2, 4, 6.", "Write 6."], "Frame: “There are 3 groups of 2. 2 + 2 + 2 = 6.”",
           "Put 2 counters on each of 3 plates.", "Writing 2 groups of 3. Response: “Count the plates first.”",
-          say="“How many groups? How many in each group?”", student="“There are 6 altogether.”", tools=[EG(3, 2), NL(10, 1)]),
+          say="“How many groups? How many in each group?”", student="“There are 6 in all.”", tools=[EG(3, 2), NL(10, 1)]),
         N("In this problem we add 4 groups of 5.", "One 5 for each plate. Count in 5s: 20.", ["Each plate has 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."],
           "Frame: “5 + 5 + 5 + 5 = 20.”", "Hold up a hand of 5 for each plate.", "Writing 4. Response: “What is on each plate?”",
           tools=[EG(4, 5, "apples"), NL(20, 5)]),
@@ -183,7 +183,7 @@ attach(L, {
           tell="“Find each total first.”", reveals="Same total, different groupings. Skip if overloaded.", tools=[NL(20, 5)]),
         N("In this problem there is no picture.", "7 groups of 5. Count in 5s 7 times: 35.",
           ["Hold up 1 hand for each group.", "Count in 5s: 5, 10, 15, 20, 25, 30, 35.", "Write 35."],
-          "Frame: “There are 35 altogether.”", "Draw 7 circles in the working space. Write 5 in each.",
+          "Frame: “There are 35 in all.”", "Draw 7 circles in the working space. Write 5 in each.",
           "Stopping at 30. Response: “Count the groups as you go: 7.”", tell="“Draw the groups if you need to.”",
           reveals="Adds equal groups with no picture. Skip if overloaded.", tools=[EG(7, 5), HS(5)]),
     ],

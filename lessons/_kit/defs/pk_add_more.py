@@ -1,8 +1,8 @@
 """PK4 · Add more (WRM Reception Summer Block 2 Step 1).
 Sources: the teaching slides (How many now? fingers 5 and 2, 5 and 4, 4 and 2; first there were 6 counters, then
-Annie added 3 more, now there are 9 altogether; 4 and 4; 8 and 2; your turn with a numeral card and double-sided
+Annie added 3 more, now there are 9 in all; 4 and 4; 8 and 2; your turn with a numeral card and double-sided
 counters), the step page (notes and guidance, key questions, sentence stems "First there were ___. Then ___ more were
-added. Now there are ___ altogether."; adult-led learning: fingers, ten frames with double-sided counters, a bus and bus
+added. Now there are ___ in all."; adult-led learning: fingers, ten frames with double-sided counters, a bus and bus
 stops, Mouse Count, hidden cubes under a cloth) and its Guide D teaching guide. All pictures are redrawn."""
 from defs._pk_a import side, stack, caption
 from defs._pk_b4 import hands
@@ -29,10 +29,10 @@ L = dict(
         dict(q=f'4 counters and 1 more. Circle how many now.{V(stack(tf(4, 1, s=64), cards([4, 5, 6], w=84, h=96, fs=56, gap=30), gap=36))}', a="5", slide="4 counters and 1 more. Circle how many now."),
     ],
     intro=dict(
-        vocab=[("more", "put some in: it gets bigger"), ("now", "after we add"), ("altogether", "the whole amount")],
+        vocab=[("more", "put some in: it gets bigger"), ("now", "after we add"), ("in all", "the whole amount")],
         svg=story(panel(tf(4, s=44), "First"), panel(tf(4, 3, s=44), "Now")),
         rule="When we add more, the group gets bigger.",
-        stem="First there were ___. Then ___ more. Now there are ___ altogether.",
+        stem="First there were ___. Then ___ more. Now there are ___ in all.",
     ),
     ido=[
         dict(prompt="Show 5 fingers. Show 2 more. How many now?", svg=hands(7, s=150),
@@ -40,19 +40,19 @@ L = dict(
              notes="Show 5 fingers. SAY: 'I know this is 5.' Put up 2 more on the other hand and count on: '6, 7.' "
                    "ASK: 'How do you know there are 7?' Children copy with their fingers."),
         dict(prompt="First there were 6 counters. Then 3 more. How many now?", svg=tf(6, 3, s=80),
-             a="9. “First there were 6. Then 3 more. Now there are 9 altogether.”",
+             a="9. “First there were 6. Then 3 more. Now there are 9 in all.”",
              notes="Put 6 red counters on the ten frame: 'First there were 6.' Add 3 yellow counters one at a time: 'Then 3 more.' "
-                   "Count on: '6 ... 7, 8, 9.' All say: 'Now there are 9 altogether.'"),
+                   "Count on: '6 ... 7, 8, 9.' All say: 'Now there are 9 in all.'"),
     ],
     wedo=[
         dict(prompt="First there were 4 counters. Then 4 more. How many now?", svg=tf(4, 4, s=80),
-             a="8. “Now there are 8 altogether.”",
+             a="8. “Now there are 8 in all.”",
              notes="A child puts 4 red counters on. Another adds 4 yellow. Count on together: '4 ... 5, 6, 7, 8.' "
-                   "All say the story: 'First 4. Then 4 more. Now there are 8 altogether.'"),
+                   "All say the story: 'First 4. Then 4 more. Now there are 8 in all.'"),
         dict(prompt="First there were 8 counters. Then 2 more. How many now?", svg=tf(8, 2, s=80),
              a="10. The ten frame is full.",
              notes="Start with 8 red. Add 2 yellow: '8 ... 9, 10.' ASK: 'Is the ten frame full?' (yes: 10) "
-                   "Frame: 'Now there are ___ altogether.'"),
+                   "Frame: 'Now there are ___ in all.'"),
         dict(prompt="The bus: first 2 children. Then 2 more get on. How many now?",
              svg=story(panel(group("child", 2, s=60), "First"), panel(group("child", 2, s=60, cols=["#3fae5a"]), "Then"), panel(group("child", 4, s=60, cols=["#2f6fd1", "#2f6fd1", "#3fae5a", "#3fae5a"]), "Now")),
              a="4. “First there were 2. Then 2 more got on. Now there are 4.”",
@@ -75,7 +75,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Start with 4. Add 3 more. Circle how many now.", svg=stack(tf(4, s=80, write=True), ntrack(1, 10, s=76), gap=30, write=True), work="",
-             a="7: “First there were 4. Then 3 more. Now there are 7 altogether.”"),
+             a="7: “First there were 4. Then 3 more. Now there are 7 in all.”"),
     ],
 )
 
@@ -89,15 +89,15 @@ finish(L, [
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 2 · Step 1 · Add more"
 L["guide_url"] = "https://drive.google.com/file/d/1_SmF1qp00jt1INt-uG4_iERE69Nb9FTB/view"
 L["guide"] = gdict(
-    one="When we add more, the group gets bigger. Children tell the story: “First there were ___. Then ___ more were added. Now there are ___ altogether.”",
+    one="When we add more, the group gets bigger. Children tell the story: “First there were ___. Then ___ more were added. Now there are ___ in all.”",
     dnm="keep the first amount and count on: “6 ... 7, 8, 9.”",
     model="A ten frame with two colors of counters: the first amount in red, the added ones in yellow.",
     avoid="The + and = signs and number sentences. Story and objects only, within 10.",
     warm="4 boxes, 4 minutes. Read each box aloud; children point first, then circle. Boxes 1 and 2 are easier, boxes 3 and 4 harder. Rotate: count 9 counters (fluency), the taller tower (height), 13 as 10 and 3 (numbers to 20), after 20 (counting to 30).",
     check=["Count 6 counters on a ten frame.", "Say 1 more than 4."],
     gate="if children cannot say how many without going back to 1, let them count all first. Nudge to count on when they are ready.",
-    words=[("more", "put some in: it gets bigger"), ("now", "after we add"), ("altogether", "the whole amount")],
-    tw=["“How many are there first?”", "“We added more. How many are there now?”", "“How many are there altogether?”", "“Don't start again. Count on from 6.”"],
+    words=[("more", "put some in: it gets bigger"), ("now", "after we add"), ("in all", "the whole amount")],
+    tw=["“How many are there first?”", "“We added more. How many are there now?”", "“How many are there in all?”", "“Don't start again. Count on from 6.”"],
     routine="See it, touch it, say first, then, now, count on.",
     ido=["Fingers: 5 and 2 more.", "Ten frame: first 6 red, then 3 yellow, now 9."],
     ido_watch=("Counts only the added part (says 3)", "“How many were there first? Now count them all.”"),
@@ -105,16 +105,16 @@ L["guide"] = gdict(
     wedo_watch=("Starts at 1 every time", "“Hold the first number: 6 ... now 7, 8, 9.”"),
     youdo="Read each prompt aloud. Ten frames and two colors of counters on the tables. Children build first, then draw or circle.",
     skip="Protect: count all and draw 2 more. Leave the balls (★★) and drawing 4 more (★★★) until first, then, now is secure.",
-    exit_items=["Start with 4, add 3 more: “Now there are 7 altogether.”", "“I had 6, then I added some, now I have 8. Did I add more or take some?” (added 2)"],
+    exit_items=["Start with 4, add 3 more: “Now there are 7 in all.”", "“I had 6, then I added some, now I have 8. Did I add more or take some?” (added 2)"],
     showcall="Set 4 counters, then add 3. “First there were? Then we added? How many now?” Children say the stem together.",
-    stems=["“First there were ___.”", "“Then ___ more were added.”", "“Now there are ___ altogether.”"],
+    stems=["“First there were ___.”", "“Then ___ more were added.”", "“Now there are ___ in all.”"],
     support="Start with small numbers (2 and 1 more) before the slide numbers.",
     resources="WRM Reception Summer Block 2 Step 1 slides and adult-led ideas (fingers, double-sided counters on a ten frame, a bus and bus stops, Mouse Count, hidden cubes under a cloth). Materials: ten frames, two-color counters, chairs for a bus, toy ducks, cubes, a cloth, crayons.",
 )
 L["warm_guide"] = warm_guide("Read each box aloud. Help: touch each counter; stand real towers side by side; count along a track.")
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: more, now, altogether.", point="When we add more, the group gets bigger.",
-                       ell="Pre-teach: more (put a counter in), now (point down: here, now), altogether (sweep both hands round all of them).",
-                       student="“First there were ___. Then ___ more. Now there are ___ altogether.” Rehearse: choral, partner, on your own.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: more, now, in all.", point="When we add more, the group gets bigger.",
+                       ell="Pre-teach: more (put a counter in), now (point down: here, now), in all (sweep both hands round all of them).",
+                       student="“First there were ___. Then ___ more. Now there are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="Use real counters in two colors; never clear the first ones.")
 attach(L,
     prereq=[
@@ -138,9 +138,9 @@ attach(L,
             ell="Show it with your own fingers: 5 on one hand, 2 more on the other. Frame: “5 and 2 more is 7.”", tier2="Count all the fingers first. Then show: the 5 is still 5, so we can start at 5.",
             watch="Saying 2. Response: “2 is the more. How many were there first? 5. Count them all: 7.”"),
         _gd(intro="In this problem we add 3 more counters to 6.",
-            steps=["Say: “First there were 6.”", "Add 3 yellow: “Then 3 more.”", "Count on: 7, 8, 9.", "Say: “Now there are 9 altogether.”"],
+            steps=["Say: “First there were 6.”", "Add 3 yellow: “Then 3 more.”", "Count on: 7, 8, 9.", "Say: “Now there are 9 in all.”"],
             tools=[TF(6, 3), NT(6)],
-            point="When we add more, the first counters stay. Keep the 6 and count on 3 more: 9.", say="“Don't start again. The 6 are still here. 6 ... 7, 8, 9.”", student="“Now there are 9 altogether.”",
+            point="When we add more, the first counters stay. Keep the 6 and count on 3 more: 9.", say="“Don't start again. The 6 are still here. 6 ... 7, 8, 9.”", student="“Now there are 9 in all.”",
             ell="Point to red for first, yellow for then. Frame: “First 6. Then 3 more. Now 9.”", tier2="Add the yellow counters one at a time.",
             watch="Clearing the frame. Response: “Keep the 6. They are still here. Add the 3.”"),
     ],
@@ -148,13 +148,13 @@ attach(L,
         _gd(intro="In this problem we add 4 more to 4.",
             steps=["Say: “First there were 4.”", "Add 4 yellow.", "Count on: 5, 6, 7, 8.", "Say the story."],
             tools=[TF(4, 4), NT(4)],
-            point="Add more and the group gets bigger. 4 and 4 more: count on from 4 to 8.", say="“How many now? How do you know?”", student="“Now there are 8 altogether.”",
+            point="Add more and the group gets bigger. 4 and 4 more: count on from 4 to 8.", say="“How many now? How do you know?”", student="“Now there are 8 in all.”",
             ell="Frame: “First ___. Then ___ more. Now ___.”", tier2="Count on with fingers: show 4, then put up 4 more. Count all to check.",
             watch="Saying 4. Response: “That is the first part. The 4 more came too. Count them all: 8.”"),
         _gd(intro="In this problem we add 2 more to 8.",
             steps=["Say: “First there were 8.”", "Add 2 yellow.", "Count on: 9, 10.", "Say: “The ten frame is full.”"],
             tools=[TF(8, 2), NT(8)],
-            point="8 and 2 more is 10. The 2 empty boxes get filled, so the ten frame is full: 10.", say="“Is the ten frame full? How do you know it is 10?”", student="“Now there are 10 altogether.”",
+            point="8 and 2 more is 10. The 2 empty boxes get filled, so the ten frame is full: 10.", say="“Is the ten frame full? How do you know it is 10?”", student="“Now there are 10 in all.”",
             ell="Pat each box: full.", tier2="Count the empty boxes first: 2.",
             watch="Saying 9. Response: “Touch each yellow: 9, 10. Every box is full. Full is 10.”"),
         _gd(intro="In this problem we tell a bus story.",
@@ -174,7 +174,7 @@ attach(L,
         _gd(intro="In this problem we count all the counters.",
             steps=["Count the red: 5.", "Count on the yellow: 6, 7, 8.", "Circle 8."],
             tools=[TF(5, 3), NT(5)],
-            point="5 red and 3 more yellow is 8. All the counters are in the group now.", ell="Frame: “Now there are 8 altogether.”", tier2="Put real counters on the frame.",
+            point="5 red and 3 more yellow is 8. All the counters are in the group now.", ell="Frame: “Now there are 8 in all.”", tier2="Put real counters on the frame.",
             tell="“Count the red and the yellow.”", watch="Circling 3. Response: “3 is the more. The red ones are still there. Count them all.”"),
         _gd(intro="In this problem we draw 2 more apples.",
             steps=["Count the apples: 4.", "Draw 1 apple, then 1 more.", "Count on: 5, 6."],
@@ -189,7 +189,7 @@ attach(L,
         _gd(intro="In this problem we draw 4 more counters.",
             steps=["Count the counters: 5.", "Draw 4 more, one at a time.", "Count on: 6, 7, 8, 9.", "Circle 9."],
             tools=[TF(5, 4), NT(5)],
-            point="★★★ 5 and 4 more is 9. Draw the 4 more, then count all.", ell="Frame: “Now there are 9 altogether.”", tier2="Add real counters, then draw.",
+            point="★★★ 5 and 4 more is 9. Draw the 4 more, then count all.", ell="Frame: “Now there are 9 in all.”", tier2="Add real counters, then draw.",
             tell="“Count as you draw.”", watch="Drawing 9 counters. Response: “There are 5 already. Draw just 4 more.”",
             reveals="Adds more and counts on to the total. Skip if overloaded."),
     ],
@@ -198,7 +198,7 @@ attach(L,
             steps=["Count the counters: 4.", "Add 3 more.", "Count on: 5, 6, 7.", "Circle 7."],
             tools=[TF(4, 3), NT(4)],
             point="Add more and say the new total; adding more makes the group bigger, taking away makes it smaller.", reveals="Keeps the 4, adds 3, says 7. Note who counts only the added part or starts again from 1.",
-            ell="Frame: “Now there are ___ altogether.”", tier2="Allow real counters or fingers.",
+            ell="Frame: “Now there are ___ in all.”", tier2="Allow real counters or fingers.",
             watch="Circling 3. Note it; do not correct during the exit ticket."),
     ],
 )
@@ -237,7 +237,7 @@ _add26(L, {
         (None, None, _S(["Show 5 fingers on one hand.", "Put up 2 more on the other hand.", "Count on from 5: 6, 7."], ["Draw 5 dots, then 2 more dots.", "Count on from 5: 6, 7."],
                         "“The 5 stay. We count on the 2 more: 6, 7.”", [FG(7), TF(5, 2)])),
         (None, None, _S(["Put 6 red counters on a ten frame.", "Add 3 yellow, one at a time.", "Count on: 7, 8, 9."], ["Point to 6 on the number track.", "Make 3 jumps: 7, 8, 9."],
-                        "“First 6. Then 3 more. Now 9 altogether.”", [TF(6, 3), NT(6, hide=[9])])),
+                        "“First 6. Then 3 more. Now 9 in all.”", [TF(6, 3), NT(6, hide=[9])])),
     ],
     "wedo": [
         (None, None, _S(["Put 4 red counters on a ten frame.", "Add 4 yellow.", "Count on: 5, 6, 7, 8."], ["Point to 4 on the number track.", "Make 4 jumps: 5, 6, 7, 8."],
@@ -261,7 +261,7 @@ _add26(L, {
     ],
     "exit": [
         (None, None, _S(["Put 4 counters on a ten frame.", "Add 3 more.", "Count on: 5, 6, 7."], ["Point to 4 on the number track.", "Make 3 jumps: 5, 6, 7."],
-                        "“First 4. Then 3 more. Now 7 altogether.”", [TF(4, 3), NT(4)])),
+                        "“First 4. Then 3 more. Now 7 in all.”", [TF(4, 3), NT(4)])),
     ],
 })
 
@@ -353,10 +353,10 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7. “5 and 2 more is 7.”', tool={'k': 'fingers', 'n': 7}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9. “First there were 6. Then 3 more. Now there are 9 altogether.”', tool={'k': 'tenframe', 'count': 6, 'count2': 3}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9. “First there were 6. Then 3 more. Now there are 9 in all.”', tool={'k': 'tenframe', 'count': 6, 'count2': 3}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8. “Now there are 8 altogether.”', tool={'k': 'tenframe', 'count': 4, 'count2': 4}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8. “Now there are 8 in all.”', tool={'k': 'tenframe', 'count': 4, 'count2': 4}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10. The ten frame is full.', tool={'k': 'tenframe', 'count': 8, 'count2': 2}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4. “First there were 2. Then 2 more got on. Now there are 4.”', tool={'k': 'tenframe', 'count': 2, 'count2': 2}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5. “3 and 2 more is 5.”', tool={'k': 'tenframe', 'count': 3, 'count2': 2}),
@@ -368,6 +368,6 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[8, 9, 10], answer=9, correct_when='Points to or taps 9: 4 counters drawn; 9', tool={'k': 'tenframe', 'count': 5, 'count2': 4}),
     ],
     "exit": [
-        dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[6, 7, 8], answer=7, correct_when='Points to or taps 7: 7: “First there were 4. Then 3 more. Now there are 7 altogether.”', tool={'k': 'tenframe', 'count': 4, 'count2': 3}),
+        dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[6, 7, 8], answer=7, correct_when='Points to or taps 7: 7: “First there were 4. Then 3 more. Now there are 7 in all.”', tool={'k': 'tenframe', 'count': 4, 'count2': 3}),
     ],
 })

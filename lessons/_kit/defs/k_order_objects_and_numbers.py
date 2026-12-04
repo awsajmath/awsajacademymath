@@ -85,12 +85,12 @@ L["guide"] = guide(
     avoid="Numbers over 10. Thinking there is only 1 right answer for the “draw a train between” task.",
     strands=["counting (fluency)", "compare (last week)", "count on (last month)", "ten frame (last term)"],
     checks=["6 is greater than 4.", "The 3 tower is shorter.", "Count 7 apples."],
-    gate="if a child cannot compare 2 numbers, ordering 3 is too much. Compare 2 towers with &lt;, &gt;, = first (TA pre-teach).",
+    gate="if a child cannot compare 2 numbers, ordering 3 is too much. Compare 2 towers with &lt;, &gt;, = first (instructional assistant pre-teach).",
     vocab=[("smallest", "the least"), ("greatest", "the most"), ("order", "smallest to greatest")],
     words=["“Which has the most? Which has the fewest?”", "“Find the smallest. Find the greatest.”", "“Where does the last one go?”",
            "“Say the order.”"],
     routine="Count it → build it with cubes → line the trains up → say the order → write it.",
-    route=["Recap: compare 2 groups.", "Count each of 3 groups.", "Find the smallest and the greatest.", "Put the middle one between them.",
+    route=["Recap: compare 2 groups.", "Count each of 3 groups.", "We Do 1, partly worked: A and B are counted; students count C and circle the greatest.", "Find the smallest and the greatest.", "Put the middle one between them.",
            "Say the order aloud.", "Numbers: build towers, then use the number track."],
     ido_watch=["<b>Copies the numbers as they are on the page:</b> “Is 9 the smallest? Build them.”", "<b>Mixes up smallest and greatest:</b> “Greatest is the longest train.”"],
     talk="Partner A builds 3 towers. Partner B points to the smallest and the greatest and says the order. Swap.",
@@ -351,3 +351,53 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'unitmeasure', 'mode': 'height', 'unit': 'cubes', 'units': True, 'items': [{'name': '7 cubes', 'len': 7, 'color': 'red'}, {'name': '4 cubes', 'len': 4, 'color': 'blue'}, {'name': '9 cubes', 'len': 9, 'color': 'green'}]}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+_COLS = ["yellow", "red", "blue"]
+
+
+def _grp_problem(gs, intro, stars=None, work="", partly=False):
+    """a "count each group, circle the greatest group" problem: gs = [(kind, n, letter)], with its note, support card, tools and No writing way."""
+    big = max(gs, key=lambda g: g[1])
+    cnt = ", ".join(str(g[1]) for g in gs)
+    prob = dict(prompt="Count each group. Circle the greatest group.", svg=kgroups(gs), work=work, a=f"{big[2]} ({big[1]})")
+    if stars: prob["stars"] = stars
+    note = dict(intro=intro, point=("★ " if stars else "") + f"Count: {cnt}. {big[1]} is the most: {big[2]}.",
+                steps=["Count each group.", "Find the most.", f"Circle {big[2]}."], ell=f"Frame: “The greatest group is {big[2]}.”", tier2="Put a counter on each picture.",
+                watch="Circling the group that looks biggest. Response: “Count each group.”",
+                stuck="Reteach the prerequisite: compare 2 groups. Make a cube tower for each group and stand them side by side.",
+                tools=[OBJ([(g[0], g[1]) for g in gs]), CU(*[g[1] for g in gs])])
+    if stars: note["tell"] = "“Count every group first.”"
+    return prob, note, groups(gs), [GR(*[(g[0], g[1], c) for g, c in zip(gs, _COLS)]), UH(*[g[1] for g in gs]), NL(*[g[1] for g in gs])], \
+        (CT(*[g[1] for g in gs]), GR(*[(g[0], g[1], c) for g, c in zip(gs, _COLS)])), \
+        dict(mode='point', prompt='Point to the greatest group.', at=1 + [g[2] for g in gs].index(big[2]), correct_when=f'Points to {big[2]} ({big[1]})',
+             tool={'k': 'objects', 'items': [{'kind': g[0], 'n': g[1], 'color': c} for g, c in zip(gs, _COLS)]})
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): A and B are counted; students count C and circle the greatest group
+_p, _n, _s, _b, _t, _np = _grp_problem([("ball", 3, "A"), ("apple", 6, "B"), ("star", 4, "C")], "In this problem we finish the last step.",
+                                       work='<p class="frame">A has 3. B has 6.</p>')
+_p["notes"] = "Partly worked: A and B are counted (3 and 6). Students count C (4) and circle the greatest group, B."
+_n.update(point="A has 3 and B has 6: done. Count C: 4. 6 is the most, so B is the greatest group.",
+          steps=["Read the line: A has 3. B has 6.", "Count C: 4.", "6 is the most: students circle B."],
+          say="“A and B are counted. Count C. Which group has the most?”", student="“The greatest group is B.”")
+add_problem(L, "wedo", _p, _n, _s, best=_b, tools=_t, nopencil=_np, at=0)
+# decision 7: 3 ★ problems of one type in a row (count each group, circle the greatest group: the I Do 1 type): 3, 2, 6 and new 4, 2, 5 and 6, 3, 1.
+move(L, "youdo", 2, 0)
+for _at, _gs in ((1, [("apple", 4, "A"), ("star", 2, "B"), ("ball", 5, "C")]), (2, [("ball", 6, "A"), ("apple", 3, "B"), ("star", 1, "C")])):
+    _p, _n, _s, _b, _t, _np = _grp_problem(_gs, "In this problem we find the greatest group.", stars=1)
+    add_problem(L, "youdo", _p, _n, _s, best=_b, tools=_t, nopencil=_np, at=_at)
+_C = "Reteach the prerequisite: count to 10 with 1 touch for each object. Put a counter on each picture as you count."
+_G = "Reteach the prerequisite: compare 2 numbers. Build 2 cube towers and stand them side by side: the taller one is greater."
+_O = "Reteach the prerequisite: find the smallest and the greatest. Build 3 towers and line them up, shortest first."
+fill_teacher(L, {
+    "prereq": [("“Which comes after when we count, 4 or 6?”", _G), ("“Which tower has fewer cubes?”", _G), ("“Touch each apple once.”", None)],
+    "ido": [(None, _C), (None, _O)],
+    "wedo": [(None, None), ("“Count each group. Which has the fewest?”", _C), ("“Find the smallest. Find the greatest.”", _O), ("“Is 9 the smallest?”", _O)],
+    "youdo": [(None, _C), (None, None), (None, None), (None, _O), (None, _G), (None, _O), (None, _O),
+              (None, "Reteach the prerequisite: between. Find 2 and 8 on a track and cover the numbers outside them."),
+              (None, "Reteach the prerequisite: between. Build towers of 3 and 6 and try a tower that fits between them.")],
+    "exit": [("“Read it yourself. Smallest first.”", _O), ("“Read it yourself. Which is the smallest?”", _G)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count each group. Circle the greatest group." problems

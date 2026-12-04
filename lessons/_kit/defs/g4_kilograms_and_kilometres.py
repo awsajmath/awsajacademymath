@@ -77,7 +77,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will convert kilograms and kilometers. Kilo means 1,000."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a hundred grid for box 2, a rectangle to point at for box 3 and grid paper for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 5 · Step 1 · Kilograms and kilometres"
+L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 5 · Step 1 · Kilograms and kilometers"
 L["guide_url"] = "https://drive.google.com/file/d/1gRPWrY7SDqE2e2U5HKl9tQq3gMNb3yqx/view"
 L["guide"] = guide(
     one="Kilo means 1,000, so 1 kg = 1,000 g and 1 km = 1,000 m: “To convert kg to g, I multiply by 1,000; g to kg, I divide by 1,000.”",

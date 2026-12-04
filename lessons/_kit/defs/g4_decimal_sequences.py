@@ -89,7 +89,7 @@ L["guide"] = guide(
     avoid="Algebra rules (the nth term). Reading digits after the point like whole numbers past 9 (4.10 after 4.9).",
     strands=["multiply facts", "multiples", "compare fractions", "division facts"],
     checks=["Whole number sequence: 3, 7, 11, ___ (add 4).", "Add a decimal: 8.9 + 0.4 = 9.3.", "Tenths and hundredths: 0.7 = 70 hundredths."],
-    gate="if 8.9 + 0.4 is not secure, count on in tenths on a number line from 1.2 (TA pre-teach), then a decreasing line from 2.4.",
+    gate="if 8.9 + 0.4 is not secure, count on in tenths on a number line from 1.2 (instructional assistant pre-teach), then a decreasing line from 2.4.",
     vocab=[("sequence", "numbers in order that follow a rule"), ("term", "each number in a sequence"), ("rule", "what we do each time: add 0.2")],
     words=["“Are the terms increasing or decreasing?”", "“What is the step between two terms? That is the rule.”",
            "“Does the rule work every time?”", "“We have 12 tenths. 10 tenths make 1 one.”"],

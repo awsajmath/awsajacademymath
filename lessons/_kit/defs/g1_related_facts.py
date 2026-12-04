@@ -54,7 +54,7 @@ L = dict(
         dict(prompt="Find the missing numbers.", work=eqs("1 + 8 = {B}", "{B} + 10 = 90"), a="9 · 80",
              notes="ASK: '1 + 8 = 9. What is the tens fact?' (10 + 80 = 90.) 'Which number is missing?' Point to the ones fact for help."),
         dict(prompt="Complete. Use the same 3 numbers.", work=eqs("{B} + 7 = 13", f"13 {M} 7 = {{B}}"), a="6 · 6",
-             notes=f"SAY: 'What goes with 7 to make 13? Count on: 8, 9, 10, 11, 12, 13. 6.' Then '13 {M} 7: the same 3 numbers, so 6.' Tests ask it this way."),
+             notes=f"SAY: 'What goes with 7 to make 13? Count on: 8, 9, 10, 11, 12, 13. 6.' Then '13 {M} 7: the same 3 numbers, so 6.' Assessments ask it this way."),
         dict(prompt="Mo says: “If 3 + 1 = 4, then 30 + 10 = 400 because there are 2 zeros.” Is Mo right? Circle.", work=yes_no() + eq("30 + 10 = {B}"),
              a="No. 3 tens + 1 ten = 4 tens = 40.",
              notes="ASK: 'How many tens? 3 tens and 1 ten. That is 4 tens: 40.' Build it with rods. 400 is far too big."),
@@ -84,7 +84,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Cubes for ones beside tens rods for tens; part-whole models in ones and in tens.</p>
 <h4>Avoid</h4><p>“Just add a zero” as a rule. Numbers past 100.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>3 + 5 = 8.</li><li>4 tens rods are 40.</li><li>8 − 3 = 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if students do not see 4 rods as 40, stay there. Run the TA pre-teach: build 3 + 5 with cubes, then with rods, and say both.</div>""",
+<div class="dnm"><b>Gate:</b> if students do not see 4 rods as 40, stay there. Run the instructional assistant pre-teach: build 3 + 5 with cubes, then with rods, and say both.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>related facts</b> = facts that use the same pattern</li><li><b>tens</b> = groups of 10</li><li><b>fact family</b> = the facts for the same 3 numbers</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the same? What is different?”</li><li>“How many tens? So what number?”</li><li>“If ___, then ___.”</li></ul>
 <h4>Routine</h4><p>Ones fact, then tens fact. Say both with the stem.</p>""",
@@ -104,7 +104,7 @@ for p, g in zip(L["prereq"], [
         point="Number bonds within 10.", say="“3 and 5 make ___.”", ell="Frame: “3 + 5 = ___.”", tier2="Count cubes.", watch="Writing 9. Response: “Count on from 5.”"),
     _gd(intro="In this problem we count tens rods.", steps=["Each rod is 10.", "Count in 10s: 10, 20, 30, 40."], tools=[BU(4)],
         point="Rods are tens: 4 tens is 40.", say="“Count in tens.”", ell="Frame: “4 tens is ___.”", tier2="Touch each rod.",
-        watch="Writing 4. Response: “4 rods. Each is 10.”", stuck="Gate: if 4 rods is not 40, run the TA pre-teach first."),
+        watch="Writing 4. Response: “4 rods. Each is 10.”", stuck="Gate: if 4 rods is not 40, run the instructional assistant pre-teach first."),
     _gd(intro=f"In this problem we take away: 8 {M} 3.", steps=["Start at 8.", "Count back 3: 7, 6, 5."], tools=[{"k": "tenframe", "count": 8}],
         point="Subtraction within 10.", say="“8 take away 3.”", ell=f"Frame: “8 {M} 3 = ___.”", tier2="8 counters; take 3 away.", watch="Writing 11. Response: “Take away makes it smaller.”"),
 ]): p["guide"] = g
@@ -147,14 +147,14 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find 2 wholes.", steps=["6 + 2 = 8.", "60 + 20 = 80."], tools=[PW("?", 6, 2), PW("?", 60, 20)],
         point="★ Part-whole in ones and tens.", ell="Point: part, part, whole.", tier2="Rods on a part-whole mat.",
         tell="“Find the ones whole first.”", watch="Writing 620. Response: “6 tens and 2 tens.”"),
-    _gd(intro="In this problem we find the same number twice. Tests ask it this way.", steps=["Count on from 8 to 15: 7.", "15 − 8 = 7.", "Count on from 9 to 12: 3.", "12 − 9 = 3."],
+    _gd(intro="In this problem we find the same number twice. Assessments ask it this way.", steps=["Count on from 8 to 15: 7.", "15 − 8 = 7.", "Count on from 9 to 12: 3.", "12 − 9 = 3."],
         tools=[{"k": "tenframe", "count": 8, "count2": 7}, {"k": "numberline", "from": 0, "to": 15}], point="★★ ___ + 8 = 15 and 15 − 8 = ___ use the same 3 numbers.",
         ell="Frame: “___ and 8 make 15.”", tier2="2 ten frames and counters.", tell="“The 2 boxes in a pair have the same answer.”",
         watch="Writing 23 (15 + 8). Response: “15 is the whole.”"),
     _gd(intro="In this problem we find missing numbers in take away facts.", steps=[f"10 {M} 6 = 4.", f"100 {M} 60 = 40.", f"8 {M} 7 = 1.", f"80 {M} 70 = 10."],
         tools=[BU(10)], point="★★ Related take away facts in tens.", ell="Read each fact aloud.", tier2="Cover a fact; use rods.",
         tell="“Look for the ones fact that helps.”", watch="Writing 46 for ___ − 60 = 40. Response: “40 + 60 = ?”"),
-    _gd(intro="In this problem we choose the related fact. Tests ask it this way.", steps=["4 + 5 = 9.", "4 tens + 5 tens = 9 tens.", "Circle a) 40 + 50 = 90."],
+    _gd(intro="In this problem we choose the related fact. Assessments ask it this way.", steps=["4 + 5 = 9.", "4 tens + 5 tens = 9 tens.", "Circle a) 40 + 50 = 90."],
         tools=[BU(4), BU(5)], point="★★ Both numbers become tens.", ell="Read each choice aloud.", tier2="Build each choice with rods.",
         tell="“Both numbers must be tens.”", watch="Choosing b) 40 + 5. Response: “Is 5 a ten?”"),
     _gd(intro="In this problem we decide true or false.", steps=["Cover the 0s: 2 + 7, 6 − 2, 8 − 3.", "Is the tens fact right?", "60 − 20 = 40, not 4."],

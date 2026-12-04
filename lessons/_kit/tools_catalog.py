@@ -133,7 +133,7 @@ T('doublenumberline', 'Double number line', 'tk/pa_doublenumberline.js', 'Two li
   'unit conversion, equivalent fractions and mixed numbers, scaling, two related patterns', '3.MD.A.1, 3.NF.A.3, 4.MD.A.1-2, 4.NF.B.4, 5.MD.A.1, 5.NF.B.3-5, 5.OA.B.3', '2-5',
   'top / bottom {from, to, step, label, den}, pairs [[1, 100], ["?", 350]], jumps, rule, answers',
   {'top': {'from': 0, 'to': 3, 'step': 1, 'label': 'm'}, 'bottom': {'from': 0, 'to': 300, 'step': 100, 'label': 'cm'}, 'pairs': [[2, '?']], 'answers': [200]})
-T('zoomline', 'Zoom number line (decimals, rounding)', 'tk/pa_zoomline.js', 'A number line you zoom into (3 to 4 opens into tenths, again into hundredths) with a funnel; rounding marks the two neighbours, halfway and "rounds to".',
+T('zoomline', 'Zoom number line (decimals, rounding)', 'tk/pa_zoomline.js', 'A number line you zoom into (3 to 4 opens into tenths, again into hundredths) with a funnel; rounding marks the two neighbors, halfway and "rounds to".',
   'decimals on a line, place value of tenths and hundredths, rounding and estimating', '3.NBT.A.1, 4.NBT.A.3, 4.NF.C.6, 5.NBT.A.3-4', '3-5',
   'n, from, to, levels (lines open at the start), round ("100" | "1" | "0.1" ...), showHalf, answer',
   {'n': 3.47, 'from': 3, 'to': 4, 'levels': 2})
@@ -458,7 +458,7 @@ P('percentgrid', 'Percent grid', 24, 50, '5', '5.NBT (readiness), 6.RP.A.3c (rea
 
 # ---- early years (PK/K) — added 27 Nov at Tim's request: "make sure for PK and KG we have effective visual math tools
 #      for every lesson ... or at least conceptions of them"
-P('flashdots', 'Subitising flash (quick looks)', 28, 250, 'PK-1', 'K.CC.B.5, K.OA.A.3, K.OA.A.5',
+P('flashdots', 'Subitizing flash (quick looks)', 28, 250, 'PK-1', 'K.CC.B.5, K.OA.A.3, K.OA.A.5',
   'Flash a dot pattern, a ten frame, fingers or a domino for 1-3 seconds, then hide it: "How many did you see? How did you see it?"',
   'Teacher picks the pattern and the flash time. After the flash the pattern can be shown again with the parts ringed '
   '("I saw 3 and 2"). Builds instant recognition of small amounts and part-whole seeing (5 and 1 more).',
@@ -560,7 +560,7 @@ P('topview', 'Scene and map builder (side view and view from above)', 33, 150, '
 P('sequencecards', 'Sequence cards (first, then, finally)', 34, 120, 'PK-K', 'K.MD (readiness: time and order)',
   'Picture cards of a routine or a story (wake up, eat, school; seed, sprout, flower) to drag into order under First, Then, Finally, or to sort into day and night.',
   'Cards start shuffled under empty First / Then / Finally slots (2 to 5 slots). Drag a card into a slot; Check rings the '
-  'cards in the right order and plays the sentence "First ..., then ..., finally ...". Sort mode gives two labelled '
+  'cards in the right order and plays the sentence "First ..., then ..., finally ...". Sort mode gives two labeled '
   'columns (day / night, morning / afternoon, before / after) to sort the cards into. A days-of-the-week strip mode '
   'lays out the 7 days in order to find a day, the day after and the day before. Pre-load the problem\'s cards.',
   'cards (["egg", "crack", "chick"]), order ([0, 1, 2]), slots (["First", "Then", "Finally"]), mode ("order"|"sort"|"week"), groups (["day", "night"]), find ("Thursday")',
@@ -806,7 +806,7 @@ def _ex(d):
 def write_md(path=MD):
     built = sorted(EXISTING.values(), key=lambda t: t['key'])
     plan = sorted(PLANNED.values(), key=lambda t: t['priority'])
-    L = ['# Tool catalogue (generated: do not edit by hand)', '',
+    L = ['# Tool catalog (generated: do not edit by hand)', '',
          'Source: `lessons/_kit/tools_catalog.py` (edit there, then `cd lessons/_kit && python3 tools_catalog.py`).',
          f'**{len(EXISTING)} tools the player opens today** ({sum(1 for t in built if not t["variant_of"])} distinct, '
          f'{sum(1 for t in built if t["variant_of"])} variants/aliases) and **{len(PLANNED)} planned tools** to build.',

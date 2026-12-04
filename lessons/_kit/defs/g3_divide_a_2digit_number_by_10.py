@@ -100,7 +100,7 @@ L["guide"] = guide(
     avoid="Dividing by 100 (later). “Move the decimal point”.",
     strands=["multiply", "decimals", "place value", "money"],
     checks=["40 ÷ 10 = 4.", "37 = 30 + 7.", "10 tenths = 1 one."],
-    gate="if 10 tenths = 1 one is not secure, the ones cannot become tenths. Run the TA pre-teach: exchange 1 one counter for 10 tenth counters.",
+    gate="if 10 tenths = 1 one is not secure, the ones cannot become tenths. Run the instructional assistant pre-teach: exchange 1 one counter for 10 tenth counters.",
     vocab=[("divide by 10", "make 10 times smaller"), ("tenth", "1 of 10 equal parts: 0.1"), ("decimal point", "the dot between ones and tenths")],
     words=["“Dividing by 10 makes it 10 times smaller.”", "“Every digit moves one place to the right.”",
            "“The ones become tenths.”", "“The decimal point stays.”"],
@@ -136,7 +136,7 @@ finish(L, {
         N("In this problem we find how many tenths make 1 one.", "1 one split into 10 equal parts: each part is 1 tenth, so 10 tenths = 1.",
           ["Show 1 whole bar.", "Split it into 10 equal parts.", "Count them: 10 tenths."], "Chorus: “10 tenths make 1 one.”",
           "Shade a 10-part bar.", "Writing 1. Response: “Count the parts.”",
-          stuck="Gate: if this is not secure, run the TA pre-teach.", tools=[{"k": "decimalgrid", "grid": 10, "shaded": 10}]),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach.", tools=[{"k": "decimalgrid", "grid": 10, "shaded": 10}]),
     ],
     "ido": [
         N("In this problem we find 4 ÷ 10.", "4 ones become 4 tenths. The ones place is empty, so we write 0: 0.4.",

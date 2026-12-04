@@ -128,7 +128,7 @@ L["guide"] = guide(
     avoid="Writing QR 1 as “1 dh”; decimal points; counting each coin as 1.",
     strands=["bonds to 10 (fluency)", "count in 10s (last term)", "count money (last week)", "bonds to 100 (last month)"],
     checks=["6 + 4 = 10.", "60 + 40 = 100.", "25 + 10 + 10 = 45 dh."],
-    gate="if bonds to 100 in tens are shaky, stop: 7 + 3 = 10, so 70 + 30 = 100, so 70 dh + 30 dh = 100 dh = QR 1 (TA pre-teach).",
+    gate="if bonds to 100 in tens are shaky, stop: 7 + 3 = 10, so 70 + 30 = 100, so 70 dh + 30 dh = 100 dh = QR 1 (instructional assistant pre-teach).",
     vocab=[("riyal", "QR 1 is 100 dirhams"), ("equal to", "the same value"), ("how much more", "what we still need")],
     words=["“How many dirhams make 1 riyal?”", "“Count the value, not the coins.”", "“Count on to the next ten first.”", "“How much more to make QR 1?”"],
     routine="Count the coins, say the total, find the bond to 100, say the stem.",
@@ -162,7 +162,7 @@ attach(L, {
           "Use base 10 tens.", "Writing 4. Response: “We are counting tens.”", tools=[NL(0, 100, [[60, 100, "+40"]])]),
         N("In this problem we count coins.", "Start with the greatest coin: 25, 35, 45.", ["Start at 25.", "Add 10: 35.", "Add 10: 45."], "Frame: “There are 45 dirhams.”",
           "Touch each coin and say its value.", "Writing 3 (the coins). Response: “What is each coin worth?”",
-          stuck="Gate: if bonds to 100 are shaky, run the TA pre-teach first.", tools=[CO((25, 10, 10))]),
+          stuck="Gate: if bonds to 100 are shaky, run the instructional assistant pre-teach first.", tools=[CO((25, 10, 10))]),
     ],
     "ido": [
         N("In this problem we count 10 coins.", "Each coin is worth 10 dh, so count in 10s to 100: QR 1.", ["Count in 10s.", "100 dh.", "100 dh = QR 1."],

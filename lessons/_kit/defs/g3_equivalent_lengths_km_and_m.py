@@ -91,7 +91,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will convert kilometers and meters. 1 km = 1,000 m."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, grid paper for box 2, place value counters for box 3 and a place value chart for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 2 · Step 2 · Equivalent lengths (kilometres and metres)"
+L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 2 · Step 2 · Equivalent lengths (kilometers and meters)"
 L["guide_url"] = "https://drive.google.com/file/d/1hRRx5sFaVFdmwgqm76HyhxzZcCQNrgo9/view"
 L["guide"] = guide(
     one="1 km = 1,000 m, so km to m is × 1,000 and m to km is ÷ 1,000: “___ km = ___ m, because there are 1,000 m in every km.”",

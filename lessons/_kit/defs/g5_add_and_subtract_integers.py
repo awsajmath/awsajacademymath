@@ -146,10 +146,10 @@ attach(L, {
           tools=[{"k": "numberline", "from": 500000, "to": 850000, "step": 50000, "labels": "all"}]),
     ],
     "youdo": [
-        N("In this problem we add 4-digit numbers. This is a test question.", "Exchanges in the hundreds and thousands: 1 + 9 = 10 hundreds is 1 thousand, so 1 joins the thousands: 12,039.", ["Line up.", "Ones 9, tens 3: no exchange.", "Hundreds 10: write 0, exchange 1 thousand.", "Thousands 8 + 3 + 1 = 12. Write 12,039."],
+        N("In this problem we add 4-digit numbers. This is an assessment question.", "Exchanges in the hundreds and thousands: 1 + 9 = 10 hundreds is 1 thousand, so 1 joins the thousands: 12,039.", ["Line up.", "Ones 9, tens 3: no exchange.", "Hundreds 10: write 0, exchange 1 thousand.", "Thousands 8 + 3 + 1 = 12. Write 12,039."],
           "Frame: “I exchange 10 ones for 1 ten.”", "Column tool.", "Writing 11,039 or 11,939 (lost a 1). Response: “Where did the exchanged 1 go?”", tell="“Line up the ones first.”",
           tools=[COL("+", 8113, 3926)]),
-        N("In this problem we subtract 4-digit numbers. This is a test question.", "Exchanges in the ones, tens and hundreds: 1,675.", ["Ones 4 − 9: exchange.", "Tens, hundreds: exchange.", "Write 1,675."],
+        N("In this problem we subtract 4-digit numbers. This is an assessment question.", "Exchanges in the ones, tens and hundreds: 1,675.", ["Ones 4 − 9: exchange.", "Tens, hundreds: exchange.", "Write 1,675."],
           "Frame: “I exchange 1 ten for 10 ones.”", "Counters.", "Writing 2,325 (smaller from larger). Response: “Top minus bottom.”", tell="“Exchange when the top is smaller.”",
           tools=[COL("−", 4214, 2539)]),
         N("In this problem we add 5-digit numbers.", "No exchange: 77,759.", ["Line up.", "Add each column."], "Frame: “I line up the ones.”", "Column tool.", "Misaligning. Response: “Ones under ones.”",

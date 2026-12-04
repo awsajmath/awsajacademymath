@@ -85,7 +85,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting up 1/5, 2/5 ... (next step). Naming unequal parts as fifths.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, add 2-digit numbers, time, money in dirhams.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count equal parts: 5.</li><li>Half of 70 = 35.</li><li>1 = 3/8 + 5/8.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot count equal parts or say “5 equal parts, so each is 1/5”, fold a strip into 5 first (TA pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot count equal parts or say “5 equal parts, so each is 1/5”, fold a strip into 5 first (instructional assistant pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>number line</b> = numbers at points on a line</li><li><b>equal parts</b> = the same size</li></ul>
 <h4>Teacher words</h4><ul><li>“What is an interval? Are all the intervals equal?”</li><li>“Why can we not just count the marks?”</li><li>“To make 5 parts, how many lines do we draw?”</li></ul>
 <h4>Routine</h4><p>Mark 0 and 1, hop the gaps, say “___ equal parts”, write 1/n over each interval.</p>""",

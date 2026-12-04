@@ -117,7 +117,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“Ends in 5 or 0” as a trick with no counting model behind it. Saying multiples of 5 are even.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, shapes, length, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 5s from 20.</li><li>Count on in 10s from 60.</li><li>Find the ones digit: 45.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting in 5s and 10s is not fluent, stay here. Run the TA pre-teach: complete a number line in 5s, then in 10s, and notice which numbers are on both.</div>""",
+<div class="dnm"><b>Gate:</b> if counting in 5s and 10s is not fluent, stay here. Run the instructional assistant pre-teach: complete a number line in 5s, then in 10s, and notice which numbers are on both.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = a number in that times-table</li><li><b>ones digit</b> = the last digit</li><li><b>both</b> = in the 5s and the 10s</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the ones digit? Is it 5, 0, or something else?”</li><li>“Which numbers come when we count in 5s and in 10s?”</li><li>“Is every multiple of 10 also a multiple of 5? Is it true the other way?”</li></ul>
 <h4>Routine</h4><p>Jump it (+5 or +10), read the ones digit, say the rule, sort and justify. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -142,7 +142,7 @@ for p, g in zip(L["prereq"], [
         ell="Point to each number as the class says it. Frame: “After 25 comes ___.”",
         tier2="Count along a number line in 5s, or hold up one hand per 5.",
         watch="Adding 1 (26) instead of 5. Response: “Each step is 5. 25 and 5 more is…?”",
-        stuck="Gate: if counting in 5s and 10s is not fluent, run the TA pre-teach: number line in 5s, then in 10s."),
+        stuck="Gate: if counting in 5s and 10s is not fluent, run the instructional assistant pre-teach: number line in 5s, then in 10s."),
     _gd(point="Count on in 10s.", say="“60, 70… keep going.”",
         ell="Students say the count together, then a partner says it alone. Frame: “After 70 comes ___.”",
         tier2="Count on a hundred square, one row down each time.",

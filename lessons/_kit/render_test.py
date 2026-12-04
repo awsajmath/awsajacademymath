@@ -291,7 +291,7 @@ def check_content(U, units):
     # alignment rule: a unit test covers the unit's standards that its lessons teach by the test week (calendar);
     # a standard of a step the calendar teaches later is not tested here (WARN), nor any enrichment step's standard
     by = taught_by_test(U)
-    for c in sorted(need_post - by): add('WARN', U['unit'], 'coverage', f'{c}: its lessons are taught after the test week (or are enrichment): not tested here')
+    for c in sorted(need_post - by): add('WARN', U['unit'], 'coverage', f'{c}: its lessons are taught after the assessment week (or are enrichment): not tested here')
     need, need_post = need & by, need_post & by
     skills = {k['id']: k for k in U['skills']}
     tests = [('pre', U.get('pre', [])), ('post', U.get('post', [])), ('diag', U.get('diag', []))]
@@ -339,7 +339,7 @@ def check_content(U, units):
         add('FAIL', f'{U["unit"]} pre', 'shape', f'Ready {cnt(pre, {"ready"})} + New {cnt(pre, {"new"})}, want {r0} + {n0}')
     if cnt(post, {'new'}) != n1 or cnt(post, {'exam', 'explain'}) != e1 or cnt(post, {'ready'}):
         add('FAIL', f'{U["unit"]} post', 'shape', f'New {cnt(post, {"new"})} + Exam/Explain {cnt(post, {"exam", "explain"})}, want {n1} + {e1}')
-    if gn >= 3 and cnt(post, {'explain'}) != 1: add('FAIL', f'{U["unit"]} post', 'shape', 'G3-G5 post-test needs one Explain item (the last)')
+    if gn >= 3 and cnt(post, {'explain'}) != 1: add('FAIL', f'{U["unit"]} post', 'shape', 'G3-G5 post-assessment needs one Explain item (the last)')
     if post and post[-1]['part'] != 'explain' and cnt(post, {'explain'}): add('FAIL', f'{U["unit"]} post', 'shape', 'the Explain item comes last')
     order = [p for p, *_ in PARTS]
     for name, its in (('pre', pre), ('post', post)):
@@ -362,9 +362,9 @@ def check_content(U, units):
         # before the domain exam) is not mirrored here; the unit that teaches it carries it
         wks = [wk for k in sk for _st, L, wk, pub in skill_lessons(U, k) if L and not L.get('enrichment') and wk]
         if wks and min(wks) > test_week(U['unit']):
-            add('WARN', U['unit'], 'exam', f'exam item {rid}: taught in W{min(wks):02d}, after this unit: not on this test'); continue
+            add('WARN', U['unit'], 'exam', f'exam item {rid}: taught in W{min(wks):02d}, after this unit: not on this assessment'); continue
         if not any(it['skill'] in {k['id'] for k in sk} for it in post):
-            add('FAIL', U['unit'], 'exam', f'exam item {rid}: its skill is not on the post-test')
+            add('FAIL', U['unit'], 'exam', f'exam item {rid}: its skill is not on the post-assessment')
     for it in post:
         if it['part'] == 'exam' and not it.get('exam'): add('WARN', U['unit'], 'exam', 'an Exam style item names no exam row')
         if it.get('exam') and it['exam'] not in rows: add('FAIL', U['unit'], 'exam', f'{it["exam"]} is not a coverage.json row')
@@ -522,7 +522,7 @@ def check_alignment(U, units):
             if V['unit'] != U['unit'] and GRADE_NUM[vg] == gn and wk > w0:
                 add('FAIL', where, 'curriculum', f'Ready skill "{st}" is taught in W{wk:02d}, after this unit starts (W{w0:02d})'); continue
             good.append(L['id'])
-        if not good: add('FAIL', where, 'curriculum', f'{sk["name"]}: no published on-grade lesson teaches it before the test')
+        if not good: add('FAIL', where, 'curriculum', f'{sk["name"]}: no published on-grade lesson teaches it before the assessment')
     for name, its in (('pre', U.get('pre', [])), ('post', U.get('post', [])), ('diag', U.get('diag', []))):
         for i, it in enumerate(its):
             w = f'{U["unit"]} {name} {i + 1}'
@@ -534,7 +534,7 @@ def check_alignment(U, units):
                 if code_grade(c) == gn:
                     first = units_teaching(base_code(c), g)
                     if first is None: add('WARN', w, 'progression', f'{c}: no {g} unit lists it (unit_map ccss_grade)')
-                    elif first > w1: add('FAIL', w, 'progression', f'{c} is first taught in W{first:02d}, after this test (W{w1:02d})')
+                    elif first > w1: add('FAIL', w, 'progression', f'{c} is first taught in W{first:02d}, after this assessment (W{w1:02d})')
     return F
 
 
@@ -567,9 +567,9 @@ def alignment_rows(U, units):
 
 def write_alignment(units, path=None):
     path = path or os.path.join(SITE, 'tests', 'ALIGNMENT.md')
-    out = ['# Unit test alignment (place value pilot)', '',
+    out = ['# Unit assessment alignment (place value pilot)', '',
            'Built by `lessons/_kit/render_test.py` (Alignment rule, UNIT_TEST_DESIGN.md; Tim, 27 Nov). Per unit: each '
-           'grade-level standard -> the on-grade lessons of the unit that teach it (lesson id, calendar week) -> the test '
+           'grade-level standard -> the on-grade lessons of the unit that teach it (lesson id, calendar week) -> the assessment '
            'items that assess it (pre / post / diag item number). Enrichment lessons (beyond the grade CCSS) are never '
            'teaching lessons here and never tested. Gaps both ways are listed under each table.', '']
     for uid, U in sorted(units.items(), key=lambda kv: (GRADE_NUM[gkey(kv[0])], kv[0])):
@@ -581,7 +581,7 @@ def write_alignment(units, path=None):
         for c, ls, its in rows:
             out.append(f'| {c} | {"yes" if c in std else "NO"} | ' + (', '.join(f'`{i}` (W{w:02d})' for i, w in ls) or '-') + ' | ' + (', '.join(its) or '-') + ' |')
         out += ['', '- Taught but not tested: ' + (', '.join(untested) or 'none'),
-                '- Tested but not taught (no unit of the grade teaches it by the test week): ' + (', '.join(untaught) or 'none')]
+                '- Tested but not taught (no unit of the grade teaches it by the assessment week): ' + (', '.join(untaught) or 'none')]
         nt = U.get('not_tested') or []
         if nt: out.append('- Not tested on purpose: ' + '; '.join(f'{a} ({b})' for a, b in nt))
         out.append('')
@@ -849,13 +849,13 @@ def record_html(U, its, title):
 def scoring_html(U, which):
     g = gkey(U['unit'])
     pre = which == 'pre'
-    ra = 'Read every item aloud (K-G2: always). ' if g in READ_ALOUD else 'Read any item aloud when a student asks (the test checks maths, not reading). '
+    ra = 'Read every item aloud (K-G2: always). ' if g in READ_ALOUD else 'Read any item aloud when a student asks (the assessment checks math, not reading). '
     when = ('Give it on day 1 of the unit, before lesson 1, in place of the warm-up.' if pre else
             'Give it on the last day of the unit, at least 2 days before the domain exam.')
     grouping = ('<li><b>Groups:</b> Low = Ready 0 or 1 (give the place value diagnostic), Mid = Ready 2-3 and New under half, '
                 'High = New half or more (give the ★★★ tasks in the lessons).</li>' if pre else
                 '<li><b>Per skill:</b> Got it = all right; Nearly = some right or a careless slip; Not yet = none. '
-                'Compare with the pre-test skill by skill (growth).</li>')
+                'Compare with the pre-assessment skill by skill (growth).</li>')
     return (f'<p class="lead">{when} {ra}No timer. Students may not use a calculator.</p><ul class="rules">'
             f'<li><b>Score:</b> 1 point per item; an item with 2 or more boxes scores 1 only when every box is right. '
             f'Explain: 0, 1 or 2.</li>{grouping}<li><b>Unit score</b> = points / total: 80%+ secure, 50-79% developing, under 50% reteach.</li></ul>')
@@ -895,7 +895,7 @@ def build_unit(U, units, out_dir, fc, report):
     for which, label, form in (('pre', 'Before the unit', 'A'), ('post', 'After the unit', 'B')):
         its = U[which]
         title = f'{label}: {um["name"]}'
-        sub = f'{GRADE_NAME[g]} · {"Pre-test" if which == "pre" else "Post-test"} · Form {form} · Awsaj Academy'
+        sub = f'{GRADE_NAME[g]} · {"Pre-assessment" if which == "pre" else "Post-assessment"} · Form {form} · Awsaj Academy'
         foot = f'{GRADE_NAME[g]} · {U["unit"]} {um["name"]} · {"Pre" if which == "pre" else "Post"}-test Form {form} · Awsaj Academy'
         sh = build_html(U, its, title, sub, foot, units=units)
         kh = build_html(U, its, title, sub, foot, key=True, units=units)
@@ -1021,7 +1021,7 @@ def write_index(out_dir, units_files, ladders, layout_summary):
     for uid, f in units_files.items():
         u = um[uid]
         rows.append(dict(unit=uid, grade=u['grade'], domain=u['domain'], name=u['name'], weeks=u['weeks'], files=f))
-    data = dict(about='Unit tests (pilot: place value strand). Built by lessons/_kit/render_test.py. Not linked from the site yet.',
+    data = dict(about='Unit assessments (pilot: place value strand). Built by lessons/_kit/render_test.py. Not linked from the site yet.',
                 generated=time.strftime('%Y-%m-%d'), units=rows, diagnostics=ladders, layout=layout_summary)
     json.dump(data, open(os.path.join(out_dir, 'index.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     return data
@@ -1055,9 +1055,9 @@ def write_pilot(out_dir, data):
         n_pre = len(r.get('_pre', [])) if False else ''
         tr.append(f'<tr><td><span class="g" style="background:{GRADE_COLOR[g]}">{g}</span></td><td><b>{H.escape(r["name"])}</b><br>'
                   f'<span class="muted">{r["unit"]} · {r["weeks"][0]}-{r["weeks"][1]} · {H.escape(", ".join(um[r["unit"]]["ccss_grade"]))}</span></td>'
-                  f'<td class="files"><a href="{f["pre"]}">Pre-test</a><a href="{f["pre_key"]}">Pre key</a><br>'
+                  f'<td class="files"><a href="{f["pre"]}">Pre-assessment</a><a href="{f["pre_key"]}">Pre key</a><br>'
                   f'<span class="muted"><a href="{f["pre_html"]}">HTML</a><a href="{f["pre_key_html"]}">key HTML</a></span></td>'
-                  f'<td class="files"><a href="{f["post"]}">Post-test</a><a href="{f["post_key"]}">Post key</a><br>'
+                  f'<td class="files"><a href="{f["post"]}">Post-assessment</a><a href="{f["post_key"]}">Post key</a><br>'
                   f'<span class="muted"><a href="{f["post_html"]}">HTML</a><a href="{f["post_key_html"]}">key HTML</a></span></td>'
                   f'<td class="muted">{H.escape(f.get("counts", ""))}</td></tr>')
     dg = ''.join(f'<tr><td><b>{H.escape(d["title"])}</b><br><span class="muted">{len(d["rungs"])} rungs: '
@@ -1066,13 +1066,13 @@ def write_pilot(out_dir, data):
                  f'<a href="{d["html"]}">HTML</a><a href="{d["key_html"]}">key HTML</a></span></td></tr>' for d in data['diagnostics'])
     lay = data.get('layout') or {}
     page = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-            f'<title>Unit Test Pilot</title><meta name="robots" content="noindex"><style>{PILOT_CSS}</style></head><body><main>'
-            f'<h1>Unit test pilot: place value</h1><p class="sub">Pre- and post-tests, answer keys and the vertical diagnostic for the '
+            f'<title>Unit Assessment Pilot</title><meta name="robots" content="noindex"><style>{PILOT_CSS}</style></head><body><main>'
+            f'<h1>Unit assessment pilot: place value</h1><p class="sub">Pre- and post-assessments, answer keys and the vertical diagnostic for the '
             f'place value strand (UNIT_TEST_DESIGN.md, build plan steps 1-2). Built {data["generated"]}.</p>'
             f'<div class="note"><b>For Tim\'s review.</b> Not linked from the site navigation. Every item carries its CCSS code '
             f'(in the keys); no item repeats a domain exam item (checked by render_test.py). Layout check: '
             f'{H.escape(lay.get("summary", ""))}.</div>'
-            f'<h2>Unit tests</h2><div class="wrap"><table><tr><th>Grade</th><th>Unit</th><th>Before the unit</th><th>After the unit</th><th>Items</th></tr>'
+            f'<h2>Unit assessments</h2><div class="wrap"><table><tr><th>Grade</th><th>Unit</th><th>Before the unit</th><th>After the unit</th><th>Items</th></tr>'
             f'{"".join(tr)}</table></div><h2>Vertical diagnostic</h2><div class="wrap"><table><tr><th>Ladder</th><th>Files</th></tr>{dg}</table></div>'
             f'<p class="muted">Not built: G4.NBT.5 Negative Numbers (no on-grade CCSS: negative numbers are 6.NS). '
             f'PK units get observation cards, not written tests.</p></main></body></html>')

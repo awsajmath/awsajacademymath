@@ -94,14 +94,15 @@ L["guide"] = {
 <h4>Avoid</h4><p>Reading 1s between the 10s: that is the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, shape, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s: 10, 20, 30, 40.</li><li>10 more than 60 is 70.</li><li>Count the intervals on a 0 to 50 line: 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting in 10s from 40 or 60 is shaky, stay here: run the TA pre-teach with base 10 rods (count forwards and back) before any partly labeled line.</div>""",
+<div class="dnm"><b>Gate:</b> if counting in 10s from 40 or 60 is shaky, stay here: run the instructional assistant pre-teach with base 10 rods (count forwards and back) before any partly labeled line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>start and end</b> = the first and last numbers</li><li><b>multiple of 10</b> = 10, 20, 30 ...</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the start? What is the end?”</li><li>“How many intervals? What is each one worth?”</li><li>“Count in 10s. Point to each mark.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Choral, partner, alone.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Read the start and the end.</li><li>Count the intervals (the gaps).</li><li>Each interval is worth 10: “It is counting up in 10s.”</li><li>Label the missing 10s by counting on.</li><li>Read an arrow: count on in 10s to it.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts the marks, not the gaps:</b> “Touch each gap.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A reads the start and end, B says what each interval is worth. Then both count on to the arrow.</p>
-<h4>Watch for</h4><ul><li><b>“The middle is 50”:</b> “Read the start and end first.”</li><li><b>Counts in 1s:</b> “Each jump is 10: 10, 20, 30.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>“The middle is 50”:</b> “Read the start and end first.”</li><li><b>Counts in 1s:</b> “Each jump is 10: 10, 20, 30.”</li></ul>
+<p>We Do 1 is partly worked: the 10s from 0 to 60 are labeled. Students count on to the arrow and write 80.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 100 line and base 10 rods on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: label the 10s on a 0 to 100 line and read an arrow on a 10. Leave the lines that do not start at 0 (★★) and Tiny (★★★) until 0 to 100 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>70 on a 0 to 100 line. Shows: reads the 10s.</li><li>60 on a 20 to 100 line. Shows: reads the start, does not assume 50.</li></ul>
@@ -117,7 +118,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count in 10s.", steps=["Read 10, 20, 30.", "Say the next 10.", "Write 40."],
         tools=[{"k": "bundles", "tens": 3, "ones": 0}, {"k": "hundred", "end": 100, "multiples": 10, "hide": [40]}],
         point="Count in 10s: each step is 1 more ten.", say="“10, 20, 30 ...”", ell="Choral count in 10s with fingers.", tier2="Lay base 10 rods: 1 rod for each 10.",
-        watch="Writing 31. Response: “Each step is 10, not 1.”", stuck="Gate: if counting in 10s is shaky, run the TA pre-teach first."),
+        watch="Writing 31. Response: “Each step is 10, not 1.”", stuck="Gate: if counting in 10s is shaky, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we find 10 more than 60.", steps=["Show 6 tens.", "Add 1 more ten.", "Say: “10 more than 60 is 70.”"],
         tools=[{"k": "bundles", "tens": 6, "ones": 0}, {"k": "numbertrack", "from": 60, "to": 70, "marker": 60, "hide": [70]}],
         point="10 more is 1 more ten.", say="“6 tens and 1 more ten?”", ell="Frame: “10 more than 60 is ___.”", tier2="Add a rod to 6 rods.",
@@ -464,3 +465,60 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[50, 60], answer=60, correct_when='Points to or taps 60: 60', tool={'k': 'numberline', 'from': 20, 'to': 100, 'step': 10, 'labels': [20, 100], 'marks': [{'at': 60, 'show': '?'}], 'answer': 60}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+
+
+def _arrow10(n, labels=(0, 100)):
+    """an arrow on a 10 on the 0 to 100 line: its best tools, support tools and No writing way."""
+    t = tl(0, 100, labels=list(labels), marks=[{"at": n, "show": "?"}], answer=n)
+    return dict(best=[t, {"k": "countingstick", "step": 10, "from": 0}, {"k": "bundles", "tens": n // 10, "ones": 0}],
+                tools=({"k": "base10", "a": n, "op": "show", "cols": ["T", "O"]}, dict(t, jumps=_j10(0, n))),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the right number.', choices=[n - 10, n, n + 10], answer=n,
+                              correct_when=f'Points to or taps {n}: {n}', tool=t))
+
+
+# decision 7: a partly worked We Do 1 (the I Do 3 type): the 10s from 0 to 60 are labeled; students count on to the arrow
+add_problem(L, "wedo", dict(prompt="Write the number the arrow points to.", svg=NL(0, 100, labels=[0, 10, 20, 30, 40, 50, 60, 100], arrows=[(80, None)]),
+                            work=eq("The arrow is pointing to {B}."), a="80",
+                            notes="Partly worked: the 10s from 0 to 60 are labeled. Students count on in 10s (70, 80) and write 80."),
+            dict(intro="In this problem we finish the last step.", point="The 10s from 0 to 60 are done. Each interval is worth 10. Count on from 60: 70, 80.",
+                 steps=["Read the labels together: 0, 10, 20 ... 60.", "Each interval is worth 10.", "Count on from 60, a finger on each mark: 70, 80.", "Students write 80."],
+                 say="“The 10s to 60 are done. Count on in 10s from 60. What is the arrow pointing to?”", student="“The arrow is pointing to 80.”",
+                 ell="Frame: “The arrow is pointing to ___.”", tier2="Lay a rod under each interval from 60.",
+                 watch="Writing 62 (counted in 1s). Response: “Each interval is worth 10. 60, then 70.”",
+                 stuck="Reteach the prerequisite: count in 10s from any 10. Lay rods: 60, 70, 80.",
+                 tools=[tl(0, 100, labels=[0, 10, 20, 30, 40, 50, 60, 100], marks=[{"at": 80, "show": "?"}], answer=80)]),
+            _read10(0, 100, 80, say="“The 10s to 60 are done. Count on in 10s: 70, 80.”"), at=0, **_arrow10(80, (0, 10, 20, 30, 40, 50, 60, 100)))
+# decision 7: 3 ★ "Fill in the number line." in a row (the I Do 2 type: the 0 to 100 line and 2 new ones); the arrows follow
+for _lab, _at in (([0, 10, 50, 100], 1), ([0, 30, 60, 100], 2)):
+    _miss = [m for m in range(10, 100, 10) if m not in _lab]
+    add_problem(L, "youdo", dict(stars=1, prompt="Fill in the number line.", svg=NL(0, 100, labels=_lab, boxes=_miss), a=", ".join(map(str, _miss))),
+                dict(intro="In this problem we fill in the 10s from 0 to 100.", point="★ Each interval is worth 10, so each mark is 10 more than the one before.",
+                     steps=["Read the labels.", "Count on in 10s.", "Write each 10 in its box.", "Check against the next label."],
+                     tell="“Check your 10s fit the labels.”", ell="Choral count in 10s first.", tier2="Put rods under the line.",
+                     watch="Writing 21 for 30. Response: “Count in 10s.”", stuck="Reteach the prerequisite: count in 10s to 100. Lay base 10 rods one at a time: 10, 20, 30.",
+                     tools=[tl(0, 100, labels=_lab)]),
+                _fill10(0, 100, _lab, _miss),
+                best=[tl(0, 100, labels=_lab, marks=[{"at": m, "show": "?"} for m in _miss]), {"k": "countingstick", "step": 10, "from": 0}, {"k": "hundred", "multiples": 10, "hide": _miss}],
+                tools=({"k": "bundles", "tens": 10, "ones": 0}, dict(tl(0, 100, labels=_lab, marks=[{"at": m, "show": "?"} for m in _miss]), jumps=_j10(0, 100))),
+                nopencil=dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.',
+                              steps=[{'prompt': f'Show missing number {k + 1}.', 'choices': [m - 10, m, m + 10], 'answer': m, 'card': 'number'} for k, m in enumerate(_miss)],
+                              correct_when=f'Says {", ".join(map(str, _miss))} (or holds up the cards)', tool=tl(0, 100, labels=_lab)),
+                at=_at)
+_T = "Reteach the prerequisite: count in 10s to 100. Lay base 10 rods one at a time: 10, 20, 30."
+_S = "Reteach the prerequisite: read the start first. Count on in 10s from 20 or 40 with rods."
+_G = "Reteach the prerequisite: count the gaps, not the marks. Lay 1 rod in each gap and count the rods."
+_D = "Reteach the prerequisite: a number in 10s is jumps of 10 from 0. 40 is 4 tens: lay 4 rods along the line."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: 10 more is 1 more ten. Add 1 rod to 6 rods."), (None, _G)],
+    "ido": [(None, _G), (None, _T), (None, _T)],
+    "wedo": [(None, None), (None, _S), (None, _T), (None, _S), (None, _D)],
+    "youdo": [(None, _T), (None, None), (None, None), (None, _T), (None, "Reteach the prerequisite: 10 less is 1 ten less. Take 1 rod away from 10 rods: 90."),
+              (None, _S), (None, _S), (None, _D), (None, _S), (None, _S)],
+    "exit": [("“Read it yourself. Count in 10s.”", _T), ("“Read it yourself. What is the start?”", _S)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Fill in the number line." problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits
