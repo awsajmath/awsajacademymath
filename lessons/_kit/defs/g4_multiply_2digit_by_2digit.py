@@ -3,6 +3,7 @@ Sources: WRM Y5 Spring Block 1 (Multiplication and division B) Step 3 teaching s
 false and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: an area model grid beside the column
 method on squared paper (place value headings, the placeholder 0 in red, labels for each row), and error checks."""
 from lessons import BOX, SBOX, choices, yes_no, lines, _gd
+from defs._g4_pics import timeline  # picture fixes (G4)
 from defs._g4_problems import S
 from defs._w09_g3g4 import says_t
 from defs.g4_recognise_equivalent_fractions import row
@@ -215,7 +216,7 @@ from lessons import coins_svg
 from defs._yb21 import intros, fit_boxes, warm_guide, FR
 L["warm4"] = [
     dict(q='<p class="big">7 × 9 =</p>', a="63", slide="7 × 9 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q=f'Find how long it is from 3:40 to 4:15.{FR(BOX + " minutes")}', a="35 minutes", slide="How long is it from 3:40 to 4:15?", strand="Time", when="last week"),
+    dict(q=f'Find how long it is from 3:40 to 4:15.<div class="vis">{timeline("3:40", "4:15")}</div>{FR(BOX + " minutes")}', a="35 minutes", slide="How long is it from 3:40 to 4:15?", strand="Time", when="last week"),
     dict(q=f'Round 6,749 to the nearest 10.{FR(BOX)}', a="6,750", slide="Round 6,749 to the nearest 10.",
          strand="Place value", when="last month"),
     dict(q=f'Find the total.<div class="vis">{coins_svg([50, 50, 50, 10], grade="Grade 4")}</div>{FR("QR " + BOX)}', a="QR 1.60",

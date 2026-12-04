@@ -4,6 +4,7 @@ twelfths on the bar; 2 1/5 − 7/10 and 2 1/6 − 2/3 by the improper-fraction m
 worksheet (bars, calculations, Aisha's sugar, the flexible partition 5 1/10 = 4 + 11/10). Denominators the same or
 one a multiple of the other. Pictures are our own: bars cut into the common denominator, the parts taken crossed out
 from the right, so the broken whole shows. Year build yb33."""
+from defs._g4_pics import timeline  # picture fixes (G4)
 from defs._yb33 import (M, psub, n_sub, n_gen, take_bars, work_sub, xeq, col, tools_mx, tools_fb, tools_fl, gurl, WORK, explain)
 from defs._cc_b5 import guide, learn_guide, calc
 from defs._cc_b2 import finish, warm_guide
@@ -24,7 +25,7 @@ L = dict(
         calc("7 × 8 =", "56", strand="Multiply", when="fluency"),
         dict(q=f'Circle the multiples of 6.{choices(["12", "16", "24", "33"])}', a="12 and 24", slide="Circle the multiples of 6: 12, 16, 24, 33.",
              strand="Multiples", when="last month"),
-        dict(q='How many minutes from 3:40 to 4:15?<p class="big"><span class="box"></span></p>', a="35",
+        dict(q=f'How many minutes from 3:40 to 4:15?<div class="vis">{timeline("3:40", "4:15")}</div><p class="big"><span class="box"></span></p>', a="35",
              slide="How many minutes from 3:40 to 4:15? ___", strand="Time", when="earlier grade"),
         dict(q='Round 6,482 to the nearest 1,000.<p class="big">6,482 ≈ <span class="box"></span></p>', a="6,000",
              slide="Round 6,482 to the nearest 1,000.", strand="Rounding", when="last term"),
