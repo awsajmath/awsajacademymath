@@ -106,7 +106,25 @@ These are errors or odd wording **on the lesson slides themselves** (lessons/<sl
 | g5-reason-from-known-facts | 6, Exit | The Learn picture (85 × 5 = 425, find 85 × 6) is the same problem as Exit card 2. |
 | g5-solve-1-step-equations | 5 | Stored answer is "3a", not "3a = 15". |
 | several G5 (multiplication-as-scaling 5, percentage-of-an-amount-one-step 5, the-first-quadrant 5, solve-1-step-equations 5, round-any-integer 3, numbers-to-1000000 15, area-of-a-parallelogram 13 and 14) | answers slides | Some answer boxes look blank in headless screenshots. Check in the player: may be a real gap or only revealed on click. |
-| g5-order-of-operations, g5-mixed-questions-with-fractions | | Slides say "brackets" (UK; US "parentheses"). Question for Tim, like "tick". |
+| g5-order-of-operations, g5-mixed-questions-with-fractions | | Slides say "brackets". Tim (4 Dec): keep "brackets"; no change. |
+
+### Added by the G3 full read (picture checks)
+| lesson | slide(s) | problem |
+|---|---|---|
+| g3-11-times-table-and-division-facts | 12 | Answer says "110 and 121 do not repeat the digits", but both have two 1s. |
+| g3-multiply-by-100 | 18 | Second comparison (30 × 10 vs 3 × 100) does not render, but the answer still reads "= and =". |
+| g3-multiples-of-3 | 13, 14 | You Do problem 1 is blank (def has prompt="" and its calc does not show). |
+| g3-hours-minutes-and-seconds | 23 | The box for the word "shorter" is a 3-digit number box; hidden answer "1 2 0". |
+| g3-compare-decimals | 6 | Vocabulary shows "= &gt; means more" / "= &lt; means fewer" as literal text. |
+| g3-comparison-sum-and-difference | 5 | Box 7 answer ">" is in the HTML but does not show. |
+| g3-triangles | 13, 20 | "Draw on the grid", but no grid shows on the slide. |
+| g3-describe-translation-on-a-grid | 9, 19 | The two shapes have no A/B labels. |
+| g3-tenths-on-a-place-value-chart | 3 | Warm-up boxes 2 and 4 drawn tiny, no answer shown. |
+| g3-understand-the-numerators-of-non-unit-fractions | 20 | You Do answers pictures for problems 2 and 3 are tiny. |
+| k-addition-add-more | 13, 14, 17, 19 | First answer box shows the total, not the start ("6 + 4 = 6" for 2 + 4 = 6); hidden answers are right. |
+| k-number-bonds-within-10 | 11 | "Find 2 ways to make 4" shows "3 + 1 = 4" in both boxes. |
+
+Checker fix (4 Dec): check_guide3.py now reads answers marked `class="answer inbox"` (143 slides in 30 re-rendered lessons were unchecked); the 108 guide lines this exposed are fixed.
 
 ### Added by the sweep (G1 to G5)
 | lesson | slide(s) | problem |
