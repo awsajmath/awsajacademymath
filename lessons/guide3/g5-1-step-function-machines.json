@@ -61,7 +61,7 @@
    "ask": "How many legs do 3 dogs have?",
    "look_for": {
     "right": "12, 20, 40. The rule is × 4.",
-    "mistake": "Adding 4 each time from the wrong row, so 10 dogs gets 24 legs."
+    "mistake": "Writes 24 for 10 dogs: adds 4 to 20 instead of doing 10 × 4."
    }
   },
   {
@@ -76,7 +76,7 @@
   {
    "n": 9,
    "say": "We know the output is 46, so we work backwards with the inverse.",
-   "ask": "What undoes − 3?",
+   "ask": "What is the input?",
    "look_for": {
     "right": "49",
     "mistake": "Doing − 3 again: 46 − 3 = 43."
@@ -88,7 +88,7 @@
    "ask": "What is the output?",
    "look_for": {
     "right": "36",
-    "mistake": "Counting on wrong and getting 35 or 37."
+    "mistake": "Writes 18: takes away 9 instead of adding 9."
    }
   },
   {
