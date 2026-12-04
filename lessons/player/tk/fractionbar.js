@@ -1,160 +1,193 @@
-/* Kit tool: fractionbar (Fraction bars). Key and setup keys as before: { k: 'fractionbar', den, shaded, bars, labelParts, answer(s), label }.
-   Each bar is one whole cut into den equal parts (1 to 100); shaded parts fill from the start (more than one whole adds bars,
-   up to 8); bars sets how many; labelParts writes 1/den on each part; shaded "?" with an answer opens empty and 👁 shades the
-   answer (as the old "Show answer"). A full bar is ringed "1 whole". Fractions are always stacked.
-   Gestures: paint (drag across parts; from a shaded part it unshades), tap a part or a bar's "1" -> bubble. */
+/* Kit tool: fractionbar (Fraction bars), on the shared touch frame (TOOLS_PLAN, 4 Dec).
+   Set-up keys as before: { k: 'fractionbar', den, shaded, bars, labelParts, answer(s), label }, plus:
+     models: [{ den, shaded, bars, name, answer }, ...] with align: 'stack': two or more bars, EACH WITH ITS OWN
+       denominator, one above the other, the same whole width (a ½ bar above a tenths bar shows 1/2 = 5/10);
+     caption: a line over the bars ("0.5 = ?/10 = ?/2").
+   Each bar is one whole cut into den equal parts (1 to 100); shaded parts fill from the start (more than one whole adds
+   wholes to that bar, up to 8). shaded "?" with an answer: that bar opens empty and its fraction shows "?" until Show answer.
+   Touch: tap a part to shade it or unshade it, drag across parts to shade them, tap a bar's fraction to pick that bar (or show
+   its "?"), drag a bar's fraction off the tool to take the bar away. Under the picture: Parts − / +, Shaded − / +,
+   which bar, Add a bar; behind the gear: Cut each part in 2, the fraction on each part, Take this bar away.
+   Steps (Show steps): the problem data's steps ({ say, bar, cut } cuts a bar into more parts keeping its shading;
+   { say, bar, shade } shades that many parts), else one part at a time up to the answer. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1; if (!TK || !W1) return;
-  const { esc, clamp, int, NS, P2S, R2S, elC, HELPBTN, size, fracHTML } = TK.util;
+  const { esc, clamp, NS, P2S, R2S, HELPBTN, size } = TK.util;
   const NAMES = { 1: ['whole', 'wholes'], 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['fourth', 'fourths'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 7: ['seventh', 'sevenths'], 8: ['eighth', 'eighths'], 9: ['ninth', 'ninths'], 10: ['tenth', 'tenths'], 12: ['twelfth', 'twelfths'], 100: ['hundredth', 'hundredths'] };
   const nameOf = (d, n) => { const w = NAMES[d] || [d + 'th', d + 'ths']; return n === 1 ? w[0] : w[1]; };
-  const on = s => s.on.split('').map(Number);
-  const cnt = s => s.on.split('').filter(x => x === '1').length;
-  const X = 70, BW = 1000, BH = 104, RH = 150, Y0 = 34;
-  const geo = s => ({ W: X + BW + 40, H: Y0 + s.nb * RH - 18, pw: BW / s.d, rect: i => { const k = Math.floor(i / s.d), j = i % s.d; return [X + j * BW / s.d, Y0 + k * RH, BW / s.d, BH]; } });
+  const MAXB = 6, MAXW = 8;
+  const arr = m => m.on.split('').map(Number);
+  const cnt = m => m.on.split('').filter(x => x === '1').length;
+  const X = 150, BW = 1000, BH = 104, RH = 124, GAP = 42, Y0 = 26;
+  function geo(s) {
+    const capH = s.cap ? 74 : 0, tops = []; let y = Y0 + capH;
+    s.m.forEach(m => { tops.push(y); y += m.nb * RH - (RH - BH) + GAP; });
+    const H = y - GAP + 20;
+    const rect = (b, i) => { const m = s.m[b], k = Math.floor(i / m.d), j = i % m.d; return [X + j * BW / m.d, tops[b] + k * RH, BW / m.d, BH]; };
+    return { W: X + BW + 30, H, tops, rect, capH };
+  }
+  // one bar (model) from a set-up
+  function bar(c) {
+    const d = clamp(Math.round(W1.num(c.den)) || 4, 1, 100), q = W1.isQ(c.shaded);
+    const tgt = q ? Math.max(0, Math.round(W1.num(Array.isArray(c.answers) ? c.answers[0] : c.answer)) || 0) : null;
+    const sh = q ? 0 : Math.max(0, Math.round(W1.num(c.shaded)) || 0), need = Math.max(sh, tgt || 0);
+    const nb = clamp(Math.round(W1.num(c.bars)) || Math.max(1, Math.ceil(need / d)), 1, MAXW);
+    const a = new Array(nb * d).fill(0); for (let i = 0; i < Math.min(sh, a.length); i++) a[i] = 1;
+    return { d, nb, on: a.join(''), tgt, name: c.name != null ? String(c.name) : null };
+  }
+  const isHid = (ctx, b) => ctx.s.m[b].tgt != null && !ctx.shown('f' + b);
 
   const def = {
-    key: 'fractionbar', title: 'Fraction bars', icon: '▤', place: 'band', kit: 'Cells', headH: 0, winId: 'p-fractionbar',
+    key: 'fractionbar', title: 'Fraction bars', icon: '▤', place: 'band', kit: 'Cells', headH: 0, winId: 'p-fractionbar', models: true,
     winW: (ctx, AW) => Math.min(AW, 1300),
     init(cfg) {
-      const d = clamp(Math.round(W1.num(cfg.den)) || 4, 1, 100), q = W1.isQ(cfg.shaded);
-      const tgt = q ? Math.max(0, Math.round(W1.num(Array.isArray(cfg.answers) ? cfg.answers[0] : cfg.answer)) || 0) : null;
-      const sh = Object.keys(cfg).length ? Math.max(0, Math.round(W1.num(cfg.shaded)) || 0) : 3, need = Math.max(sh, tgt || 0);
-      const nb = clamp(Math.round(W1.num(cfg.bars)) || Math.max(1, Math.ceil(need / d)), 1, 8);
-      const a = new Array(nb * d).fill(0); for (let i = 0; i < Math.min(sh, a.length); i++) a[i] = 1;
-      return { d, nb, on: a.join(''), lab: cfg.labelParts === true, tgt, rev: {} };
+      const has = Object.keys(cfg).some(k => k !== 'k');
+      const M = TK.models(has ? cfg : { den: 4, shaded: 3 });
+      const m = M.list.slice(0, MAXB).map(bar);
+      // the old one-bar set-up: its answer / answers belong to its only bar
+      if (!Array.isArray(cfg.models) && m[0].tgt == null && W1.isQ(cfg.shaded)) m[0] = bar(cfg);
+      return { m, b: 0, lab: cfg.labelParts === true, cap: cfg.caption ? String(cfg.caption) : '', rev: {} };
     },
     col0: () => ({}),
-    fix(ctx) { const s = ctx.s; if (typeof s.on !== 'string') s.on = '0'.repeat(s.nb * s.d); },
-    read(ctx) {
-      const s = ctx.s, c = cnt(s), d = s.d, w = Math.floor(c / d), r = c % d;
-      const html = fracHTML(c, d) + (c > d && d > 1 ? ` = ${w}${r ? ' ' + fracHTML(r, d) : ''}` : '');
-      return [{ k: 'f', label: 'Shaded', val: `${c}/${d}`, html, big: true }, { k: 'w', label: 'In words', val: `${c} ${nameOf(d, c)}`, small: true }];
+    fix(ctx) { const s = ctx.s; if (!Array.isArray(s.m) || !s.m.length) s.m = [bar({ den: 4, shaded: 0 })]; s.b = clamp(s.b || 0, 0, s.m.length - 1); },
+    // the numbers on show (tools_touch_test: Load reproduces every given number; the answer stays hidden)
+    shows(ctx) {
+      const s = ctx.s, out = []; if (s.cap) out.push(s.cap);
+      s.m.forEach((m, b) => { out.push(nameOf(m.d, 2), '1/' + m.d); if (m.name) out.push(m.name); if (!isHid(ctx, b)) out.push(cnt(m) + '/' + m.d); });
+      return out;
     },
-    edit: {
-      f: ctx => ({ title: `How many parts shaded? (0 to ${8 * ctx.s.d})`, value: cnt(ctx.s), ok: v => Number.isInteger(v) && v >= 0 && v <= 8 * ctx.s.d ? def.setN(ctx.s, v) : false }),
+    hasAnswer: ctx => ctx.s.m.some(m => m.tgt != null),
+    read: () => [],
+    controls(ctx) {
+      const s = ctx.s, m = s.m[s.b], c = cnt(m), one = s.m.length > 1, nm = one ? ` (bar ${s.b + 1})` : '';
+      return [
+        one ? { t: 'seg', k: 'bar', label: 'Bar', val: s.b, opts: s.m.map((x, i) => [i, String(i + 1)]), pick: v => { s.b = +v; } } : null,
+        { t: 'step', k: 'den', label: 'Parts' + nm, val: m.d, min: 1, max: 100, inc: () => def.recut(ctx, s.b, m.d + 1), dec: () => def.recut(ctx, s.b, m.d - 1) },
+        { t: 'step', k: 'sh', label: 'Shaded' + nm, val: c, html: isHid(ctx, s.b) && !c ? '?' : String(c), min: 0, max: MAXW * m.d, inc: () => def.setN(ctx, s.b, cnt(s.m[s.b]) + 1), dec: () => def.setN(ctx, s.b, cnt(s.m[s.b]) - 1) },
+        { t: 'btn', k: 'add', label: 'Add a bar', ic: 'plus', dis: s.m.length >= MAXB, why: 'Up to 6 bars', run: () => { s.m.push(bar({ den: m.d, shaded: 0 })); s.b = s.m.length - 1; } },
+        { t: 'btn', k: 'cut', label: 'Cut each part in 2', ic: 'split', opt: true, dis: m.d * 2 > 100, why: 'Up to 100 parts in a bar', run: () => def.recut(ctx, s.b, m.d * 2) },
+        { t: 'btn', k: 'lab', label: 'Fraction on each part', ic: 'eye', opt: true, on: s.lab, run: () => { s.lab = !s.lab; } },
+        { t: 'btn', k: 'rm', label: 'Take this bar away', ic: 'trash', opt: true, dis: s.m.length <= 1, why: 'There is only one bar', run: () => def.drop(s, s.b) },
+      ];
     },
-    settings: {
-      d: ctx => ({ title: 'Parts in each bar (1 to 100)', value: ctx.s.d, ok: v => Number.isInteger(v) && v >= 1 && v <= 100 ? def.recut(ctx, v) : false }),
-      b: ctx => ({ title: 'How many bars? (1 to 8)', value: ctx.s.nb, ok: v => Number.isInteger(v) && v >= 1 && v <= 8 ? def.bars(ctx.s, v) : false }),
-    },
-    extras(ctx) {
-      const s = ctx.s;
-      return `<span class="wy-set">Each bar in <button type="button" data-f="d" title="Parts in each bar" aria-label="Parts in each bar: ${s.d}">${s.d}</button> parts · bars <button type="button" data-f="b" title="How many bars" aria-label="How many bars: ${s.nb}">${s.nb}</button></span>` +
-        `<button type="button" class="wy-tb" data-lab="1" aria-pressed="${s.lab}" title="Write the fraction on each part">${s.lab ? '½ on' : '½ off'}</button>`;
-    },
-    headClick(ctx, b) { if (b.dataset.lab) ctx.act(() => { ctx.s.lab = !ctx.s.lab; }); },
-    setN(s, v) {
-      if (v > s.nb * s.d) this.bars(s, Math.min(8, Math.ceil(v / s.d)));
-      const a = on(s); let n = cnt(s);
+    drop(s, b) { if (s.m.length <= 1) return false; s.m.splice(b, 1); s.col = {}; s.rev = {}; s.b = clamp(s.b, 0, s.m.length - 1); },
+    setN(ctx, b, v) {
+      const s = ctx.s, m = s.m[b]; if (v < 0) return false;
+      if (v > m.nb * m.d) { if (Math.ceil(v / m.d) > MAXW) return false; this.wholes(m, Math.ceil(v / m.d)); }
+      const a = arr(m); let n = cnt(m);
       for (let i = 0; i < a.length && n < v; i++) if (!a[i]) { a[i] = 1; n++; }
-      for (let i = a.length - 1; i >= 0 && n > v; i--) if (a[i]) { a[i] = 0; delete s.col[i]; n--; }
-      s.on = a.join('');
+      for (let i = a.length - 1; i >= 0 && n > v; i--) if (a[i]) { a[i] = 0; delete s.col[b + ':' + i]; n--; }
+      m.on = a.join('');
     },
-    bars(s, nb) {
-      const a = on(s);
-      s.on = (nb > s.nb ? a.concat(new Array((nb - s.nb) * s.d).fill(0)) : a.slice(0, nb * s.d)).join(''); s.nb = nb;
-      Object.keys(s.col).forEach(i => { if (+i >= s.on.length) delete s.col[i]; });
-    },
-    // cut every bar into d2 parts: each old part maps onto the new ones (exact when d2 is a multiple; else rounded, and said)
-    recut(ctx, d2) {
-      const s = ctx.s, d = s.d; if (d2 === d) return;
-      const a = on(s), out = [], oc = {}, c0 = cnt(s);
-      for (let k = 0; k < s.nb; k++) for (let j = 0; j < d2; j++) {
-        const c = (j + 0.5) / d2 * d, i = k * d + Math.floor(c), v = a[i] || 0; out.push(v);
-        if (s.col[i]) oc[k * d2 + j] = s.col[i];
+    wholes(m, nb) { const a = arr(m); m.on = (nb > m.nb ? a.concat(new Array((nb - m.nb) * m.d).fill(0)) : a.slice(0, nb * m.d)).join(''); m.nb = nb; },
+    // cut bar b into d2 parts: each old part maps onto the new ones (exact when d2 is a multiple; else rounded, and said)
+    recut(ctx, b, d2) {
+      const s = ctx.s, m = s.m[b], d = m.d; if (d2 === d || d2 < 1 || d2 > 100) return false;
+      const a = arr(m), out = [], oc = {}, c0 = cnt(m);
+      for (let k = 0; k < m.nb; k++) for (let j = 0; j < d2; j++) {
+        const c = (j + 0.5) / d2 * d, i = k * d + Math.floor(c); out.push(a[i] || 0);
+        if (s.col[b + ':' + i]) oc[b + ':' + (k * d2 + j)] = s.col[b + ':' + i];
       }
-      s.d = d2; s.on = out.join(''); s.col = oc;
-      if (Math.abs(cnt(s) / d2 - c0 / d) > 1e-9) setTimeout(() => ctx.toast('Rounded: those parts do not line up exactly'), 0);
+      Object.keys(s.col).forEach(id => { if (!id.startsWith(b + ':')) oc[id] = s.col[id]; });
+      if (m.tgt != null) m.tgt = Math.round(m.tgt * d2 / d);
+      m.d = d2; m.on = out.join(''); s.col = oc;
+      if (c0 && Math.abs(cnt(m) / d2 - c0 / d) > 1e-9) setTimeout(() => ctx.toast('Rounded: those parts do not line up exactly'), 0);
     },
     answer(ctx, show) {
-      const s = ctx.s; if (s.tgt == null) return;
-      if (show) { s.onBefore = s.on; s.nbBefore = s.nb; while (s.nb < 8 && s.nb * s.d < s.tgt) this.bars(s, s.nb + 1); s.on = on(s).map((x, i) => i < s.tgt ? 1 : 0).join(''); }
-      else if (s.onBefore != null) { s.nb = s.nbBefore; s.on = s.onBefore; delete s.onBefore; delete s.nbBefore; }
+      const s = ctx.s;
+      s.m.forEach(m => { if (m.tgt == null) return;
+        if (show) { m.onBefore = m.on; m.nbBefore = m.nb; if (m.tgt > m.nb * m.d) this.wholes(m, Math.min(MAXW, Math.ceil(m.tgt / m.d))); m.on = arr(m).map((x, i) => i < m.tgt ? 1 : 0).join(''); }
+        else if (m.onBefore != null) { m.nb = m.nbBefore; m.on = m.onBefore; delete m.onBefore; delete m.nbBefore; } });
     },
-    summary: ctx => { const s = ctx.s; return { den: s.d, bars: s.nb, shaded: cnt(s), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
+    // the answer becomes a "?" on load (a bar shaded to the answer: its shaded count, or its value, is the answer)
+    hideAnswer(cfg, A) {
+      const one = c => { if (W1.isQ(c.shaded) || c.shaded == null) return c; const n = W1.num(c.shaded), d = W1.num(c.den) || 4;
+        if (A.hit(n) || A.hit(n / d) || A.hit(`${n}/${d}`)) { c.answer = n; c.shaded = '?'; } return c; };
+      if (Array.isArray(cfg.models)) { cfg.models = cfg.models.map(m => one(Object.assign({}, m))); return cfg; }
+      return one(cfg);
+    },
+    // the problem data's steps
+    step(ctx, s, st) {
+      const b = clamp(st.bar != null ? +st.bar : s.b, 0, s.m.length - 1), m = s.m[b]; s.b = b;
+      if (st.cut) this.recut({ s, toast: () => { } }, b, clamp(+st.cut, 1, 100));
+      if (st.shade != null) { this.setN({ s }, b, +st.shade); s.col = Object.assign({}, s.col); arr(m).forEach((x, i) => { if (x) s.col[b + ':' + i] = '#FB8C00'; }); }
+      if (st.show) s.rev['f' + b] = true;
+    },
+    // its own steps: shade the answer bar one part at a time (up to 10 steps)
+    steps(ctx) {
+      const s = ctx.s, b = s.m.findIndex(m => m.tgt != null); if (b < 0) return [];
+      const m = s.m[b], n = m.tgt, per = Math.max(1, Math.ceil(n / 10)), out = [];
+      for (let k = per; k < n + per; k += per) { const v = Math.min(n, k); out.push({ say: `${v} ${nameOf(m.d, v)}`, run: S => { this.setN({ s: S }, b, v); } }); }
+      return out;
+    },
+    summary: ctx => { const s = ctx.s; return { bars: s.m.map(m => ({ den: m.d, wholes: m.nb, shaded: cnt(m) })), den: s.m[0].d, shaded: cnt(s.m[0]), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx, G = geo(s), a = on(s), sel = ctx.sel || {};
+      const { s, v } = ctx, G = geo(s), tz = ctx.z || 1;
       let g = '';
-      for (let k = 0; k < s.nb; k++) {
-        const y = Y0 + k * RH;
-        g += `<g data-bar="${k}" class="fb-1"><rect class="fb-bar" x="0" y="${y}" width="${X - 10}" height="${BH}" rx="12"/><text x="${X / 2 - 4}" y="${y + BH / 2}" font-size="36" text-anchor="middle" dominant-baseline="middle" class="fb-one">1</text></g>`;
-        for (let j = 0; j < s.d; j++) {
-          const i = k * s.d + j, [x, yy, w] = G.rect(i), c = s.col[i];
-          g += `<rect class="fb-part${a[i] ? ' on' : ''}${sel.i === i ? ' hi' : ''}" data-i="${i}" x="${x.toFixed(2)}" y="${yy}" width="${w.toFixed(2)}" height="${BH}" stroke-width="${s.d > 40 ? 1 : 2.5}"${c ? ` style="fill:${esc(c)}"` : ''}/>`;
-          if (s.lab && w >= 34) g += W1.fracSVG(x + w / 2, yy + BH / 2, 1, s.d, clamp(w / 3, 14, 26));
+      if (s.cap) g += W1.textSVG((X + BW) / 2 + X / 2, Y0 + 26, s.cap, 40 * tz, 't-ink');
+      s.m.forEach((m, b) => {
+        const a = arr(m), y0 = G.tops[b], hid = isHid(ctx, b), c = cnt(m), cur = s.b === b && s.m.length > 1;
+        // the bar's fraction at its left: its name ("1/2"), or what is shaded now; a "?" while it is the question
+        const lab = hid ? `?/${m.d}` : (m.name || `${c}/${m.d}`), fy = y0 + BH / 2;
+        g += `<g class="fb-l" data-bl="${b}"><rect class="${hid ? 'qbox' : 'fb-lab' + (cur ? ' on' : '')}" x="4" y="${y0 + 4}" width="${X - 20}" height="${BH - 8}" rx="16"/>` +
+          (hid ? `<text x="${(X - 12) / 2}" y="${fy - 18}" font-size="${34 * Math.min(tz, 1.2)}" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text><line x1="30" x2="${X - 42}" y1="${fy + 2}" y2="${fy + 2}" class="w1-fbar"/><text x="${(X - 12) / 2}" y="${fy + 26}" font-size="${30 * Math.min(tz, 1.2)}" text-anchor="middle" dominant-baseline="middle" class="t-ink" font-weight="700">${m.d}</text>`
+            : W1.textSVG((X - 12) / 2, fy, lab, Math.min(46, 40 * tz), 't-ink')) + '</g>';
+        for (let i = 0; i < a.length; i++) {
+          const [x, yy, w] = G.rect(b, i), cc = s.col[b + ':' + i];
+          g += `<rect class="fb-part${a[i] ? ' on' : ''}" data-i="${b}:${i}" x="${x.toFixed(2)}" y="${yy}" width="${w.toFixed(2)}" height="${BH}" stroke-width="${m.d > 40 ? 1 : 2.5}"${cc ? ` style="fill:${esc(cc)}"` : ''}/>`;
+          if (s.lab && w >= 34) g += W1.fracSVG(x + w / 2, yy + BH / 2, 1, m.d, clamp(w / 3, 14, 26));
         }
-        g += `<rect class="fb-edge" x="${X}" y="${y}" width="${BW}" height="${BH}"/>`;
-        if (sel.bar === k) g += `<rect x="${X - 6}" y="${y - 6}" width="${BW + 12}" height="${BH + 12}" rx="8" fill="none" stroke="var(--accent)" stroke-width="4" pointer-events="none"/>`;
-        if (a.slice(k * s.d, k * s.d + s.d).every(Boolean)) {
-          const cx = X + BW - 60, ty = y - 12;
-          g += `<rect class="g-whole" x="${X - 12}" y="${y - 12}" width="${BW + 24}" height="${BH + 24}" rx="18"/><g class="g-wtag" pointer-events="none"><rect x="${cx - 52}" y="${ty - 14}" width="104" height="28" rx="14"/><text x="${cx}" y="${ty + 1}" font-size="18" font-weight="700" text-anchor="middle" dominant-baseline="central">1 whole</text></g>`;
+        for (let k = 0; k < m.nb; k++) {
+          const y = y0 + k * RH;
+          g += `<rect class="fb-edge" x="${X}" y="${y}" width="${BW}" height="${BH}"/>`;
+          if (cur) g += `<rect x="${X - 6}" y="${y - 6}" width="${BW + 12}" height="${BH + 12}" rx="8" fill="none" stroke="var(--accent)" stroke-width="4" pointer-events="none"/>`;
         }
-      }
+      });
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Fraction bars">${g}</svg>`;
-      size(ctx, G.W, G.H);
+      ctx.minFs = 30; size(ctx, G.W, G.H);
     },
-    paint(s, i, val) { const a = on(s); if (i >= a.length) return; a[i] = val; if (!val) delete s.col[i]; s.on = a.join(''); },
-    parts: '[data-i], [data-bar]',
-    partLabel: (ctx, el) => el.dataset.i != null ? `Part ${+el.dataset.i % ctx.s.d + 1} of bar ${Math.floor(+el.dataset.i / ctx.s.d) + 1}` : `Bar ${+el.dataset.bar + 1}`,
+    paint(s, b, i, val) { const m = s.m[b]; if (!m) return; const a = arr(m); if (i >= a.length) return; a[i] = val; if (!val) delete s.col[b + ':' + i]; m.on = a.join(''); },
+    parts: '[data-i], [data-bl]',
+    partLabel: (ctx, el) => { if (el.dataset.bl != null) return 'Bar ' + (+el.dataset.bl + 1); const [b, i] = el.dataset.i.split(':').map(Number); return `Part ${i % ctx.s.m[b].d + 1} of bar ${b + 1}`; },
     part: (ctx, el) => { const u = el.closest && el.closest('.wyt [data-i]'); return u ? 'p' + u.dataset.i : null; },
-    getCol: (ctx, id) => ctx.s.col[+id.slice(1)] || null,
-    setCol(ctx, id, c) { const s = ctx.s, i = +id.slice(1); if (i >= s.on.length) return; if (c) { s.col[i] = c; if (s.on[i] === '0') this.paint(s, i, 1); s.col[i] = c; } else delete s.col[i]; },
-    acts(ctx, ref) {
-      const s = ctx.s, i = ref.i; if (i >= s.on.length) return null; ctx.sel = { i };
-      const k = Math.floor(i / s.d), lit = s.on[i] === '1';
-      return { title: `This ${nameOf(s.d, 1)}`, acts: [
-        { id: 'to', ic: 'fill', label: 'Shade up to here', hint: 'Or drag across the bar', pri: true, run: () => { for (let j = k * s.d; j <= i; j++) this.paint(s, j, 1); } },
-        lit ? { id: 'off', ic: 'minus', label: 'Unshade this part', hint: 'Or drag from a shaded part', run: () => this.paint(s, i, 0) }
-          : { id: 'on', ic: 'plus', label: 'Shade this part', hint: 'Or drag over it', run: () => this.paint(s, i, 1) },
-        { id: 'col', ic: 'palette', label: 'Color', hint: 'Two colors show 2/5 + 1/5', colour: { get: () => s.col[ref.i] || null, set: x => this.setCol(ctx, 'p' + ref.i, x) } },
-        { id: 'cut', ic: 'split', label: 'Cut each part in 2', hint: `${s.d} ${nameOf(s.d, 2)} become ${s.d * 2} ${nameOf(s.d * 2, 2)}`, dis: s.d * 2 > 100, why: 'Up to 100 parts in a bar', run: () => { this.recut(ctx, s.d * 2); ref.i = ref.i * 2 + 1; ctx.sel = { i: ref.i }; } }] };
-    },
-    barActs(ctx, ref) {
-      const s = ctx.s; if (ref.k >= s.nb) return null; ctx.sel = { bar: ref.k };
-      return { title: `Bar ${ref.k + 1} (1 whole)`, acts: [
-        { id: 'addb', ic: 'plus', label: 'Add a bar', hint: 'Another whole cut the same way', pri: true, dis: s.nb >= 8, why: 'Up to 8 bars', run: () => this.bars(s, s.nb + 1) },
-        { id: 'rmb', ic: 'minus', label: 'Take a bar away', hint: 'Takes the last bar away', dis: s.nb <= 1, why: 'There is only one bar', run: () => { this.bars(s, s.nb - 1); ref.k = Math.min(ref.k, s.nb - 1); } },
-        { id: 'cutn', ic: 'split', label: 'Cut into …', hint: 'Pick how many equal parts', run: () => { setTimeout(() => def.cutMenu(ctx), 0); return false; }, close: true },
-        { id: 'clr', ic: 'trash', label: 'Unshade this bar', hint: 'Takes the shading off this whole', dis: !s.on.slice(ref.k * s.d, ref.k * s.d + s.d).includes('1'), why: 'This bar has no shading', run: () => { for (let j = ref.k * s.d; j < ref.k * s.d + s.d; j++) this.paint(s, j, 0); } }] };
-    },
-    cutMenu(ctx) {
-      const b = ctx.root.querySelector('[data-f="d"]'); if (b) b.click();
-    },
-    tap(ctx, el, at) {
-      TK.closePops();
-      const u = el.closest && el.closest('[data-i]'), b = el.closest && el.closest('[data-bar]');
-      if (u) { const ref = { i: +u.dataset.i }; ctx.sel = { i: ref.i }; ctx.draw(); return ctx.bubble(at, () => this.acts(ctx, ref)); }
-      if (b) { const ref = { k: +b.dataset.bar }; ctx.sel = { bar: ref.k }; ctx.draw(); return ctx.bubble(at, () => this.barActs(ctx, ref)); }
+    getCol: (ctx, id) => ctx.s.col[id.slice(1)] || null,
+    setCol(ctx, id, c) { const s = ctx.s, [b, i] = id.slice(1).split(':').map(Number); if (!s.m[b]) return; if (c) { s.col[b + ':' + i] = c; if (s.m[b].on[i] === '0') this.paint(s, b, i, 1); s.col[b + ':' + i] = c; } else delete s.col[b + ':' + i]; },
+    // a keyboard press on a part or a bar's fraction does what a tap does
+    tap(ctx, el) { this.tapAt(ctx, el); },
+    tapAt(ctx, el) {
+      const u = el.closest && el.closest('[data-i]'), l = el.closest && el.closest('[data-bl]'), s = ctx.s;
+      if (u) { const [b, i] = u.dataset.i.split(':').map(Number); return ctx.act(() => { s.b = b; this.paint(s, b, i, s.m[b].on[i] === '1' ? 0 : 1); }); }
+      if (l) { const b = +l.dataset.bl; return ctx.act(() => { s.b = b; if (isHid(ctx, b)) s.rev['f' + b] = true; }); }
     },
     mount(ctx) {
-      W1.gestures(ctx, {
+      TK.touch(ctx, {
+        grab: el => { const l = el.closest && el.closest('[data-bl]'); return l && ctx.s.m.length > 1 ? { b: +l.dataset.bl } : null; },
+        over: () => ({ text: 'Drag off the tool to take this bar away' }),
+        remove: ref => def.drop(ctx.s, ref.b),
+        tap: el => def.tapAt(ctx, el),
         paint: (g, el, first) => {
-          const u = el.closest && el.closest('[data-i]'); if (!u) return; const i = +u.dataset.i, s = ctx.s;
-          if (first) { TK.closePops(); ctx.save(); g.seen = new Set(); g.val = s.on[i] === '1' ? 0 : 1; }
-          if (g.seen.has(i)) return; g.seen.add(i); this.paint(s, i, g.val); ctx.draw();
+          const u = el.closest && el.closest('[data-i]'); if (!u) return; const [b, i] = u.dataset.i.split(':').map(Number), s = ctx.s;
+          if (first) { TK.closePops(); ctx.act(() => { }); ctx.hist.length && ctx.hist.pop(); ctx.save(); g.seen = new Set(); g.val = s.m[b].on[i] === '1' ? 0 : 1; s.b = b; }
+          const id = b + ':' + i; if (g.seen.has(id)) return; g.seen.add(id); this.paint(s, b, i, g.val); ctx.draw();
         },
-        noRing: () => true,
       });
     },
-    partC(ctx, i) { const G = geo(ctx.s), [x, y, w, h] = G.rect(clamp(i, 0, ctx.s.on.length - 1)); return P2S(ctx, x + w / 2, y + h / 2); },
+    partC(ctx, b, i) { const G = geo(ctx.s), m = ctx.s.m[b] || ctx.s.m[0], [x, y, w, h] = G.rect(Math.min(b, ctx.s.m.length - 1), clamp(i, 0, m.on.length - 1)); return P2S(ctx, x + w / 2, y + h / 2); },
     help: [
-      { demo: 'paint', say: 'Drag across a bar to shade its parts.', show: ctx => ({ pts: [def.partC(ctx, 0), def.partC(ctx, Math.floor(ctx.s.d / 2)), def.partC(ctx, ctx.s.d - 1)] }) },
-      { demo: 'tap', say: 'Tap a part. A bubble shows what you can do with it.', show: ctx => ({ tap: true, pts: [def.partC(ctx, Math.min(ctx.s.d - 1, 1))] }) },
-      { demo: 'split', say: 'Cut each part in 2: the same amount, twice as many parts.', show: ctx => ({ tap: true, pts: [def.partC(ctx, 0)] }) },
-      { demo: 'field', say: 'Tap a ? to see the fraction. Tap the fraction to change it.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="f"]')] }) },
+      { demo: 'paint', say: 'Tap a part to shade it. Drag across a bar to shade many parts.', show: ctx => ({ pts: [def.partC(ctx, 0, 0), def.partC(ctx, 0, Math.floor(ctx.s.m[0].d / 2)), def.partC(ctx, 0, ctx.s.m[0].d - 1)] }) },
+      { demo: 'step', say: 'Use Parts − and + to cut the bar into more or fewer equal parts.', show: ctx => ({ tap: true, pts: [TK.util.elC(ctx, '[data-cc="den"][data-cd="1"]')] }) },
+      { demo: 'tap', say: 'Add a bar to compare: each bar can have its own parts.', show: ctx => ({ tap: true, pts: [TK.util.elC(ctx, '[data-cc="add"]')] }) },
+      { demo: 'field', say: 'Tap a ? to see the fraction, or tap Show answer.', show: ctx => ({ tap: true, pts: [TK.util.elC(ctx, '.qbox') || def.partC(ctx, 0, 0)] }) },
     ],
-    tips: ['Shade 1/2, then Cut each part in 2: the shading stays, so 1/2 = 2/4 is seen.',
-      'Tap the "1" left of a bar to add or take away bars (wholes) for improper fractions.',
-      'Color 2 parts one color and 1 part another to show 2/5 + 1/5.',
-      'With shaded "?" in the set-up the bars open empty; 👁 shades the answer.'],
+    tips: ['Load this problem puts every bar of the problem one above the other: a ½ bar above a tenths bar shows ½ = 5/10.',
+      'Show steps plays how the answer is found on the bars; after the answer it repeats by itself (Pause stops it).',
+      'Cut each part in 2 (in the gear): the shading stays, so 1/2 = 2/4 is seen.',
+      'Color 2 parts one color and 1 part another with the pen\'s Color parts to show 2/5 + 1/5.'],
     coach: [
-      { at: ctx => { const G = geo(ctx.s), [x, y] = G.rect(0); return R2S(ctx, x, y, BW * 0.4, BH); }, say: 'Drag across the bar to shade it.', side: 'below' },
-      { at: ctx => R2S(ctx, 0, Y0, X - 10, BH), say: 'Tap the 1 to add a bar or cut the bars again.', side: 'right' },
+      { at: ctx => { const G = geo(ctx.s), [x, y] = G.rect(0, 0); return R2S(ctx, x, y, BW * 0.4, BH); }, say: 'Tap a part to shade it, or drag across the bar.', side: 'below' },
       HELPBTN],
     cnt, geo,
   };
-  void int;
   TK.define(def);
 })();

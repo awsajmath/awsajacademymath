@@ -88,7 +88,7 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 .wy-mbar button.wyhelp { color: var(--accent); background: var(--accent-soft); }
 .wy-mbar button.wyhelp:hover { background: var(--accent); color: var(--accent-ink); }
 .wy-mbar button.wyink[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
-.wy-top { flex: none; padding: 8px 14px 6px 18px; border-bottom: 1px solid var(--line); }
+.wy-top { flex: none; padding: 8px 14px 8px 18px; border-top: 1px solid var(--line); }
 .wy-vals, .wy-inkbar { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
 .wy-vals[hidden], .wy-inkbar[hidden] { display: none; }
 /* nothing to show: Show answer is invisible but keeps its place, so the picture never jumps when it comes back (tool audit D14) */
@@ -117,11 +117,12 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 .wy-note { flex: none; padding: 2px 18px 4px; color: var(--muted); font-size: calc(16px * var(--z)); min-height: 0; }
 .wy-note:empty { display: none; }
 /* A+ on a picture held by its room's height: the header stands in a column beside the picture (tk.js side, tool audit A8) */
-.wyt.wy-side { display: grid; grid-template-columns: minmax(0, var(--wy-sw, 300px)) minmax(0, 1fr); grid-template-rows: auto auto auto minmax(0, 1fr); }
-.wyt.wy-side > .wy-mbar { grid-column: 1 / -1; grid-row: 1; }
-.wyt.wy-side > .wy-top { grid-column: 1; grid-row: 2; border-bottom: 0; padding-right: 10px; }
-.wyt.wy-side > .wy-note { grid-column: 1; grid-row: 3; padding-right: 10px; }
-.wyt.wy-side > .wy-main { grid-column: 2; grid-row: 2 / span 3; border-left: 1px solid var(--line); }
+.wyt.wy-side { display: grid; grid-template-columns: minmax(0, var(--wy-sw, 300px)) minmax(0, 1fr); grid-template-rows: auto auto auto auto minmax(0, 1fr); }
+.wyt.wy-side > .wy-say { grid-column: 1; grid-row: 1; }
+.wyt.wy-side > .wy-note { grid-column: 1; grid-row: 2; padding-right: 10px; }
+.wyt.wy-side > .wy-top { grid-column: 1; grid-row: 3; border-top: 0; padding-right: 10px; }
+.wyt.wy-side > .wy-bar { grid-column: 1; grid-row: 4; align-self: start; border-radius: 0; flex-wrap: wrap; }
+.wyt.wy-side > .wy-main { grid-column: 2; grid-row: 1 / -1; border-left: 1px solid var(--line); }
 .wyt.wy-side .wy-vals { flex-direction: column; align-items: stretch; }
 .wyt.wy-side .wy-right { margin-left: 0; }
 .wyt.wy-side .wy-eq { display: none; }
@@ -378,3 +379,102 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 .wy-fb .wy-fbmsg:empty { display: none; }
 .wy-fb .wy-fbrow { display: flex; gap: 8px; justify-content: flex-end; }
 .wy-fb .wy-back.send { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
+/* ================================================================ the shared tool frame (TOOLS_PLAN, 4 Dec)
+   The picture fills the top; under it the step words, the tool's readings and big buttons / steppers, then the bottom bar:
+   Load this problem, Show answer, Show steps, Start again (Pause / Play while the steps play) and one gear. Behind the gear,
+   one large panel over the tool: the tool's options, Undo, pen, A− / A+, help and Feedback. Every target is at least 60 px
+   on a board (1920 x 1080), and never under 44 px on a small screen. The title bar holds only the title and close. */
+.panel.wyp .ph .pfb, .panel.wyp .ph .zm, .panel.wyp .ph .zp, .panel.wyp .ph .sm, .panel.wyp .ph .dk, .panel.wyp .ph .dz,
+.panel.wyp .ph .dks, .panel.wyp .ph .wybtns { display: none !important; }
+@media (min-width: 1300px) { body .panel.wyp .ph button.x { min-width: 60px; height: 60px; border-radius: 30px; } }
+.wyt > .wy-main { flex: 1 1 auto; }
+.wy-top:has(> .wy-vals > .wy-fields:empty):has(> .wy-vals > .wy-right:empty):has(> .wy-inkbar[hidden]) { display: none; }
+
+/* the step words, big, under the picture */
+.wy-say { flex: none; display: flex; align-items: center; gap: 14px; padding: 8px 18px; background: var(--accent-soft); border-top: 1px solid var(--line);
+  font: 700 calc(26px * var(--z, 1))/1.25 var(--ui); color: var(--ink); }
+.wy-say[hidden] { display: none; }
+.wy-sn { flex: none; font-size: .68em; color: var(--accent); background: var(--win); border: 2px solid var(--accent); border-radius: 22px; padding: 5px 14px; white-space: nowrap; }
+.wy-st { min-width: 0; }
+
+/* the bottom bar */
+.wy-bar { flex: none; display: flex; align-items: center; gap: 10px; padding: 8px 12px 10px; border-top: 1px solid var(--line); background: var(--win2);
+  border-radius: 0 0 21px 21px; container-type: inline-size; container-name: wybar; }
+.wyt.mounted .wy-bar { border-radius: 0; }
+.wy-bl { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; flex: 1; min-width: 0; }
+.wy-b { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 64px; min-width: 64px; padding: 0 18px;
+  border-radius: 18px; border: 2px solid var(--line); background: var(--win); color: var(--ink); font: 700 calc(19px * min(var(--z, 1), 1.2))/1.1 var(--ui);
+  white-space: nowrap; touch-action: manipulation; }
+.wy-b .ic { width: 28px; height: 28px; }
+.wy-b:hover { border-color: var(--accent); }
+.wy-b:active { transform: scale(.97); }
+.wy-b[hidden] { display: none; }
+.wy-b:disabled, .wy-b[aria-disabled="true"] { opacity: .45; }
+.wy-b.wy-load { background: var(--go); color: var(--go-ink); border-color: var(--go); }
+.wy-b.wy-load.done { background: var(--win); color: var(--ink); }
+.wy-b.wy-steps[hidden], .wy-bar .wy-eye[hidden] { display: inline-flex; visibility: hidden; }
+.wy-bar .wy-eye { min-height: 64px; border-radius: 18px; font-size: calc(19px * min(var(--z, 1), 1.2)); padding: 0 20px 0 16px; }
+.wy-bar .wy-eye svg { width: 28px; height: 28px; }
+.wy-b.wy-play { background: var(--accent-soft); border-color: var(--accent); }
+.wy-b.wy-play[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.wy-b.wy-gearb { margin-left: auto; }
+.wy-b.wy-gearb[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.wy-bar .ws, .wy-gear .ws { display: none; }
+.wyt.compact .wy-bar .wy-eye .wl { display: inline; }
+.wyt.compact .wy-bar .wy-eye .ws { display: none; }
+@container wybar (max-width: 880px) {
+  .wy-bl .wy-b .wl, .wy-bl .wy-eye .wl { display: none; }
+  .wy-bl .wy-b .ws, .wy-bl .wy-eye .ws { display: inline; }
+  .wy-bl .wy-b:not(:has(.ws)) .wl { display: inline; }
+  .wy-b { padding: 0 12px; }
+}
+@container wybar (max-width: 560px) { .wy-b .ic { display: none; } .wy-b.wy-gearb .ic { display: block; } .wy-gearb .wl { display: none; } }
+
+/* the gear's panel: over the tool, above the bar, big buttons in groups, a big Close */
+.wy-gear { position: absolute; left: 0; right: 0; top: 0; z-index: 8; display: flex; align-items: flex-end; justify-content: center; padding: 12px;
+  background: rgba(20, 30, 45, .22); border-radius: 21px 21px 0 0; }
+.wyt.mounted .wy-gear { border-radius: 0; }
+.wy-gear[hidden] { display: none; }
+.wy-gp { width: min(900px, 100%); max-height: 100%; overflow: auto; background: var(--win); border: 2px solid var(--line); border-radius: 24px; box-shadow: var(--shadow);
+  padding: 14px 18px 18px; display: flex; flex-direction: column; gap: 14px; animation: wyRise .15s ease-out; }
+.wy-gh { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.wy-gh b { font: 700 24px var(--ui); }
+.wy-gt { font: 700 16px var(--ui); color: var(--muted); margin: 0 0 8px 2px; }
+.wy-gr { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.wy-gr .wy-b { min-width: 110px; flex-direction: row; }
+.wy-gs { font-size: 15px; color: var(--muted); font-weight: 400; }
+.wy-gear .wyfb { border-color: var(--accent); color: var(--accent); }
+.wy-gear .wyfb .wyfbw { font-size: inherit; }
+.wy-gear .wyhelp { color: var(--accent); }
+
+/* the tool's own controls: big − / + steppers, choice rows and buttons (no keypad, no pop-up) */
+.wy-c { display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.wy-cl { font: 700 calc(17px * var(--z, 1)) var(--ui); color: var(--muted); }
+.wy-sg { display: inline-flex; align-items: center; gap: 6px; background: var(--win2); border: 1px solid var(--line); border-radius: 22px; padding: 4px; }
+.wy-sb { width: 64px; height: 64px; border-radius: 18px; border: 2px solid var(--line); background: var(--win); color: var(--ink); display: grid; place-items: center;
+  touch-action: none; user-select: none; -webkit-user-select: none; }
+.wy-sb .ic { width: 32px; height: 32px; }
+.wy-sb:hover { border-color: var(--accent); color: var(--accent); }
+.wy-sb:active { transform: scale(.94); }
+.wy-cv { min-width: 64px; text-align: center; font: 700 calc(32px * var(--z, 1))/1 var(--num); padding: 0 8px; color: var(--ink); }
+.wy-c .wy-seg button { min-height: 64px; min-width: 64px; font: 700 calc(18px * var(--z, 1)) var(--ui); color: var(--ink); }
+.wy-c .wy-seg button[aria-pressed="true"] { color: var(--accent-ink); }
+.wy-tb.wy-cb { min-height: 64px; min-width: 64px; padding: 0 16px; border-radius: 18px; border-width: 2px; font: 700 calc(18px * var(--z, 1)) var(--ui); }
+.wy-tb.wy-cb.pri { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.wy-tb.wy-cb[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+.wy-tb.wy-cb[aria-disabled="true"] { opacity: .45; }
+.wy-ghost.out { background: var(--bad); color: #fff; }
+
+/* a laptop or a small screen: never under 44 px */
+@media (max-width: 1299px) {
+  .wy-b, .wy-bar .wy-eye, .wy-tb.wy-cb, .wy-c .wy-seg button { min-height: 52px; min-width: 52px; }
+  .wy-sb { width: 52px; height: 52px; }
+  .wy-cv { min-width: 52px; font-size: calc(28px * var(--z, 1)); }
+  .wy-say { font-size: calc(22px * var(--z, 1)); }
+  .wy-bar, .wy-bl, .wy-gr { gap: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .wy-gp { animation: none; } .wy-b.wy-play { display: none; } }
+html.aplus .wyt .wy-b.wy-load:not(.done), html.aplus .wyt .wy-b.wy-play[aria-pressed="true"], html.aplus .wyt .wy-b.wy-gearb[aria-pressed="true"],
+html.aplus .wyt .wy-tb.wy-cb.pri, html.aplus .wyt .wy-c .wy-seg button[aria-pressed="true"] { color: var(--accent-ink); }
+html.aplus .wyt .wy-b.wy-load:not(.done) { color: var(--go-ink); }

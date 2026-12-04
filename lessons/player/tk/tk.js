@@ -89,6 +89,12 @@
   function closePops() { if (pop) { const el = pop; pop = null; el.remove(); const c = popClose; popClose = null; if (c) c(); } }
   document.addEventListener('pointerdown', e => { if (pop && !pop.contains(e.target) && !(e.target.closest && e.target.closest('[data-keep-pop]'))) closePops(); }, true);
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) { closePops(); e.stopPropagation(); } }, true);
+  // the gear's panel closes with one tap anywhere outside it (TOOLS_PLAN: Tim, 4 Dec)
+  document.addEventListener('pointerdown', e => {
+    LIVE.forEach(ctx => { if (!ctx.gearOn) return; const t = e.target; if (!t.closest) return;
+      if (t.closest('.wy-gp') && ctx.v.gear.contains(t)) return; if (t.closest('[data-t="gear"]') && ctx.root.contains(t)) return;
+      if (pop && pop.contains(t)) return; gear(ctx, false); });
+  }, true);
   function place(el, r, pref = 'below') {
     const pw = el.offsetWidth, ph = el.offsetHeight, m = 8;
     let x = r.left + r.width / 2 - pw / 2, y = pref === 'above' ? r.top - ph - 12 : r.bottom + 12;
@@ -180,10 +186,10 @@
       `<div class="wy-psvg"><div class="wy-svg"></div><div class="wy-pen" hidden></div></div></div></div></div>` +
       `<div class="wy-say" aria-live="polite" hidden></div><div class="wy-note" aria-live="polite"></div>` +
       `<div class="wy-top"><div class="wy-vals"></div><div class="wy-inkbar" hidden></div></div>` +
-      `<div class="wy-bar" role="toolbar" aria-label="Tool buttons"></div>`;
+      `<div class="wy-bar" role="toolbar" aria-label="Tool buttons"></div><div class="wy-gear" hidden></div>`;
     host.appendChild(root);
     const q = x => root.querySelector(x);
-    const v = { root, vals: q('.wy-vals'), inkbar: q('.wy-inkbar'), note: q('.wy-note'), head: q('.wy-head'), box: q('.wy-svg'), pen: q('.wy-pen'), host: q('.wy-host'), pic: q('.wy-pic'), bar: q('.wy-bar'), say: q('.wy-say') };
+    const v = { root, vals: q('.wy-vals'), inkbar: q('.wy-inkbar'), note: q('.wy-note'), head: q('.wy-head'), box: q('.wy-svg'), pen: q('.wy-pen'), host: q('.wy-host'), pic: q('.wy-pic'), bar: q('.wy-bar'), say: q('.wy-say'), gear: q('.wy-gear') };
     const pkey = opts.problem != null ? opts.problem : (Object.keys(cfg).length ? probKey() : 'menu');
     const store = opts.store || (K_STATE + lessonId() + ':' + pkey + ':' + def.key + ':' + hash(cfg));
     const pref = LS.get(K_PREF + def.key, {}) || {};
@@ -195,7 +201,7 @@
     ctx.s = s; ctx.start = snap(s);
     // a problem loaded with "Load this problem" (or opened with its numbers): Start again goes back to it, not to blank
     ctx.offer = opts.offer ? norm(opts.offer) : null;
-    if (real(cfg)) ctx.loaded = cfg;
+    if (real(cfg)) { ctx.loaded = cfg; ctx.ldSteps = opts.steps || null; }
     else { const ld = LS.get(store + ':ld', null); if (ld && ld.cfg) { try { const s1 = def.init(norm(ld.cfg), ctx) || {}; fresh(ctx, s1); ctx.start = snap(s1); ctx.loaded = norm(ld.cfg); ctx.ldSteps = ld.steps || null; } catch (e) { /* an old set-up */ } } }
     const saved = LS.get(store, null);
     if (saved && saved.v === 1 && saved.s && typeof saved.s === 'object') { try { restore(ctx, saved.s); ctx.s.ink = Array.isArray(saved.s.ink) ? saved.s.ink : []; } catch (e) { ctx.s = s; } }
@@ -242,6 +248,9 @@
     v.vals.addEventListener('click', e => headClick(ctx, e));
     v.vals.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest('[data-cd]'); if (b && !b.disabled && !e.button) hold(ctx, b, e); });
     v.bar.addEventListener('click', e => barClick(ctx, e));
+    v.gear.addEventListener('click', e => { const b = e.target.closest && e.target.closest('button'); if (!b) return; if (b.dataset.cc) return headClick(ctx, e); barClick(ctx, e); });
+    v.gear.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest('[data-cd]'); if (b && !b.disabled && !e.button) hold(ctx, b, e); });
+    v.gear.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); gear(ctx, false); } });
     // a press on the picture while the steps play pauses them (the class takes over)
     v.box.addEventListener('pointerdown', () => { if (ctx.stp && ctx.stp.play) { pauseLoop(ctx); paintBar(ctx); } }, true);
     inkBar(ctx); pen(ctx);
@@ -380,8 +389,8 @@
     v.note.innerHTML = def.note ? def.note(ctx) || '' : '';
   }
   const ctlList = ctx => { try { return (ctx.def.controls(ctx) || []).filter(Boolean); } catch (e) { return []; } };
-  function ctlHTML(ctx) {
-    return ctlList(ctx).map(c => {
+  function ctlHTML(ctx, inGear) {
+    return ctlList(ctx).filter(c => !!c.opt === !!inGear).map(c => {
       const k = esc(c.k), lab = esc(c.label || '');
       if (c.t === 'step') {
         const lo = c.min != null && +c.val <= c.min, hi = c.max != null && +c.val >= c.max;
@@ -431,32 +440,54 @@
 
   /* ---------------- the bottom bar: the same buttons on every tool, in the same place, big enough for a child at the board */
   const hasAnswer = ctx => !!(ctx.s.all || ctx._hid || ctx.stp || (ctx.def.hasAnswer ? ctx.def.hasAnswer(ctx) : ctx.def.answer));
+  // Tim, 4 Dec (after the times chart): few buttons at once. Always in the bar: Load this problem, Show answer, Show steps,
+  // Start again (and Pause / Play while the steps play), and ONE big gear. Behind the gear, in one large panel over the
+  // tool (never a small drop-down): the tool's options (controls with opt: true), Undo, pen, A− / A+, help and Feedback.
   function paintBar(ctx) {
     const { s, v } = ctx, all = !!s.all, ans = hasAnswer(ctx), st = ctx.stp, n = st ? st.list.length : 0;
-    const can = canLoad(ctx), B = (t, ic, w, o = {}) => `<button type="button" class="wy-b${o.cls ? ' ' + o.cls : ''}" data-t="${t}" title="${esc(o.title || w)}" aria-label="${esc(o.title || w)}"` +
-      `${o.dis ? ' disabled' : ''}${o.adis ? ' aria-disabled="true"' : ''}${o.hid ? ' hidden' : ''}${o.pr != null ? ` aria-pressed="${o.pr}"` : ''}>${icon(ic)}<span class="wl">${w}</span>${o.ws ? `<span class="ws">${o.ws}</span>` : ''}</button>`;
-    const playing = !!(st && st.play);
+    const can = canLoad(ctx), playing = !!(st && st.play);
     v.bar.innerHTML = '<div class="wy-bl">' +
-      B('load', 'download', 'Load this problem', { cls: 'wy-load' + (ctx.loaded ? ' done' : ''), adis: !can, ws: 'Load',
+      BB('load', 'download', 'Load this problem', { cls: 'wy-load' + (ctx.loaded ? ' done' : ''), adis: !can, ws: 'Load',
         title: can ? (ctx.loaded ? 'Load this problem again: its numbers, the answer hidden' : 'Load this problem: its numbers, the answer hidden') : 'This problem has nothing to load in this tool' }) +
-      B('reset', 'reset', 'Start again', { title: ctx.loaded ? 'Start again: back to the problem as loaded' : 'Start again: back to how it opened', ws: 'Again' }) +
-      B('steps', 'list-ordered', st && st.i ? `Next step` : 'Show steps', { cls: 'wy-steps', hid: !ans, title: 'Show the next step of how the answer is found', ws: 'Steps' }) +
-      `<button type="button" class="wy-eye" data-t="eye"${ans ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button>` +
-      B('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play steps', { cls: 'wy-play', hid: !(st && st.looped && n && !RM()), pr: playing, title: playing ? 'Pause the steps' : 'Play the steps again', ws: playing ? 'Pause' : 'Play' }) +
-      '</div><div class="wy-br">' +
-      B('undo', 'undo', 'Undo', { dis: !ctx.hist.length && !st }) +
-      B('ink', 'pencil', 'Pen', { cls: 'wyink', pr: !!ctx.ink.on, title: 'Draw on this tool' }) +
-      `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing">A−</button><button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing">A+</button>` +
-      B('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
-      `<button type="button" class="wy-b wyfb" data-t="fb" title="Feedback on this tool: tell us what is wrong or what you need" aria-label="Feedback on this tool">${FBPILL()}</button></div>`;
+      `<button type="button" class="wy-eye" data-t="eye"${ans ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}" aria-label="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button>` +
+      BB('steps', 'list-ordered', st && st.i && st.i < n ? 'Next step' : 'Show steps', { cls: 'wy-steps', hid: !ans, title: 'Show the next step of how the answer is found', ws: 'Steps' }) +
+      BB('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play', { cls: 'wy-play', hid: !(st && st.looped && n && !RM()), pr: playing, title: playing ? 'Pause the steps' : 'Play the steps again' }) +
+      BB('reset', 'reset', 'Start again', { title: ctx.loaded ? 'Start again: back to the problem as loaded' : 'Start again: back to how it opened', ws: 'Again' }) +
+      '</div>' + BB('gear', 'settings', 'More', { cls: 'wy-gearb', pr: !!ctx.gearOn, title: 'More buttons: options, Undo, pen, bigger writing, help, feedback' });
     // the words of the step on show, big, under the picture
     const say = st && st.i > 0 ? st.list[st.i - 1].say : st && st.looped && st.i === 0 ? 'The problem' : '';
     v.say.hidden = !say;
     v.say.innerHTML = say ? `<span class="wy-sn">${st.i ? `Step ${st.i} of ${n}` : 'Start'}</span><span class="wy-st">${fracText(say)}</span>` : '';
+    if (ctx.gearOn) paintGear(ctx);
+  }
+  const BB = (t, ic, w, o = {}) => `<button type="button" class="wy-b${o.cls ? ' ' + o.cls : ''}" data-t="${t}" title="${esc(o.title || w)}" aria-label="${esc(o.title || w)}"` +
+    `${o.dis ? ' disabled' : ''}${o.adis ? ' aria-disabled="true"' : ''}${o.hid ? ' hidden' : ''}${o.pr != null ? ` aria-pressed="${o.pr}"` : ''}>${icon(ic)}<span class="wl">${w}</span>${o.ws ? `<span class="ws">${o.ws}</span>` : ''}</button>`;
+  // the gear's panel: over the tool, big buttons in labeled groups, a big Close; a tap outside it closes it
+  function paintGear(ctx) {
+    const g = ctx.v.gear, opts = ctx.def.controls ? ctlHTML(ctx, true) : '';
+    g.innerHTML = `<div class="wy-gp" role="dialog" aria-label="More buttons"><div class="wy-gh"><b>More</b>` +
+      `<button type="button" class="wy-b wy-gx" data-t="gear" aria-label="Close" title="Close">${icon('close')}<span class="wl">Close</span></button></div>` +
+      (opts ? `<div class="wy-gg"><div class="wy-gt">This tool</div><div class="wy-gr">${opts}</div></div>` : '') +
+      `<div class="wy-gg"><div class="wy-gt">Buttons</div><div class="wy-gr">` +
+      BB('undo', 'undo', 'Undo', { dis: !ctx.hist.length && !ctx.stp, title: 'Undo the last move' }) +
+      BB('ink', 'pencil', ctx.ink.on ? 'Stop drawing' : 'Draw (pen)', { cls: 'wyink', pr: !!ctx.ink.on, title: 'Draw on this tool' }) +
+      `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing"><span class="wl">A−</span><span class="wy-gs">Smaller</span></button>` +
+      `<button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing"><span class="wl">A+</span><span class="wy-gs">Bigger</span></button>` +
+      BB('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
+      `<button type="button" class="wy-b wyfb" data-t="fb" title="Feedback on this tool: tell us what is wrong or what you need" aria-label="Feedback on this tool">${FBPILL()}</button>` +
+      `</div></div></div>`;
+  }
+  function gear(ctx, on) {
+    ctx.gearOn = on == null ? !ctx.gearOn : !!on;
+    ctx.v.gear.hidden = !ctx.gearOn; ctx.v.gear.style.bottom = (ctx.root.classList.contains('wy-side') ? 0 : ctx.v.bar.offsetHeight) + 'px';
+    if (ctx.gearOn) { closePops(); paintGear(ctx); const f = ctx.v.gear.querySelector('.wy-gx'); if (f) f.focus({ preventScroll: true }); }
+    paintBar(ctx);
   }
   function barClick(ctx, e) { const b = e.target.closest('button[data-t]'); if (b) barAct(ctx, b.dataset.t, b); }
   function barAct(ctx, t, b) {
     const { s, def } = ctx;
+    if (t === 'gear') return gear(ctx);
+    if (['ink', 'help', 'fb'].includes(t) && ctx.gearOn) gear(ctx, false);
     if (t === 'undo') return ctx.undo();
     if (t === 'reset') { stopLoop(ctx); ctx.stp = null; ctx.reset(); return ctx.toast(ctx.loaded ? 'Back to the problem as loaded' : 'Back to the start'); }
     if (t === 'load') return loadThis(ctx);
@@ -731,18 +762,6 @@
     ctx.v.box.querySelectorAll(ctx.def.parts).forEach(el => { el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); el.setAttribute('aria-label', ctx.def.partLabel ? ctx.def.partLabel(ctx, el) : 'Part'); });
   }
 
-  /* ---------------- chrome: the window's ? ✎ 💬 A− A+ (or the mounted tool's own row) */
-  function chromeRow(ctx) {
-    const bar = ctx.root.querySelector('.wy-mbar');
-    bar.addEventListener('click', e => {
-      const b = e.target.closest('button'); if (!b) return;
-      if (b.classList.contains('wyhelp')) help(ctx, 0, 'use', b);
-      if (b.classList.contains('wyink')) setInk(ctx, !ctx.ink.on);
-      if (b.classList.contains('wyfb')) feedback(ctx, b);
-      if (b.classList.contains('wyzo')) ctx.setZoom(ctx.z - 0.15);
-      if (b.classList.contains('wyzi')) ctx.setZoom(ctx.z + 0.15);
-    });
-  }
   /* ---------------- feedback on a tool (lessons/_kit/TRACKER_FEEDBACK.md)
      With the lesson player: its dialog, scope "This tool", the tool tags below. Without it (a page that mounts a tool on its
      own): a small form here that sends the same note the same way (POST TRACKER/api/feedback; a note that cannot be sent
@@ -828,10 +847,10 @@
   }
 
   /* ---------------- ink on the tool (pen, highlighter, eraser, 🪄 colour parts) */
-  function inkBtn(ctx) { return ctx.win ? ctx.win.querySelector('.wyink') : ctx.root.querySelector('.wy-mbar .wyink'); }
+  function inkBtn(ctx) { return ctx.v.bar.querySelector('.wyink'); }
   function setInk(ctx, on) {
     ctx.ink.on = on; closePops();
-    ctx.v.inkbar.hidden = !on; ctx.v.vals.hidden = on; ctx.v.pen.hidden = !(on || ctx.ink.player);
+    ctx.v.inkbar.hidden = !on; ctx.v.vals.hidden = on; ctx.v.pen.hidden = !(on || ctx.ink.player); if (on && ctx.gearOn) gear(ctx, false);
     const b = inkBtn(ctx); if (b) b.setAttribute('aria-pressed', String(on));
     paintInkBar(ctx); fit(ctx);
   }
@@ -1071,12 +1090,9 @@
     p.classList.add('wyp', 'wy'); p.dataset.tk = ctx.def.key; p.dataset.place = ctx.def.place || 'tab';
     p.style.setProperty('--z', ctx.z);
     if (pt && ctx.def.icon && !pt.querySelector('.wyico')) pt.insertAdjacentHTML('afterbegin', `<span class="wyico" aria-hidden="true">${ctx.def.icon}</span>`);
-    const extra = document.createElement('span'); extra.className = 'wybtns pbx';
-    extra.innerHTML = `<button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">${icon('help')}</button>` +
-      `<button type="button" class="wyink" title="Draw on this tool" aria-label="Draw on this tool" aria-pressed="false">${icon('pencil')}</button>`;
-    ph.insertBefore(extra, btns);
-    extra.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; e.stopPropagation();
-      if (b.classList.contains('wyhelp')) help(ctx, 0, 'use', b); if (b.classList.contains('wyink')) setInk(ctx, !ctx.ink.on); });
+    // the title bar holds only the title and close (TOOLS_PLAN, 4 Dec): help, pen, A− / A+ and Feedback are in the bottom
+    // bar's gear (the player's own title-bar buttons stay wired but are hidden by tk.css)
+    void btns;
     const lab = (sel, t) => { const b = p.querySelector(sel); if (b) { b.title = t; b.setAttribute('aria-label', t); } return b; };
     // the feedback button is a pill with its word ("Feedback"), so teachers find it (the curriculum lead, Dec 2026);
     // in a narrow title bar (an A+ tab) only the icon shows, still a 44 px pill with an outline
@@ -1118,7 +1134,8 @@
   // Settings > Tools > "When a tool opens" (Tim, 28 Nov): blank (the default) or with this problem's numbers.
   // Automated test browsers keep the problem's numbers, as before.
   const LOADP = 'awsajTK:loadProblem';
-  function loadProblem() { try { const v = localStorage.getItem(LOADP); return v == null ? !!navigator.webdriver : v === 'true'; } catch (e) { return !!navigator.webdriver; } }
+  // OFF unless a teacher turns it on (TOOLS_PLAN, 4 Dec): opening a tool never loads the problem; "Load this problem" does
+  function loadProblem() { try { return localStorage.getItem(LOADP) === 'true'; } catch (e) { return false; } }
   function setLoadProblem(on) { try { localStorage.setItem(LOADP, on ? 'true' : 'false'); } catch (e) { /* private mode */ } }
   function setupFor(key) {
     const def = DEFS[key]; if (!def) return null;
@@ -1147,10 +1164,12 @@
   // open (or replace) the tool's window; with no cfg a second press closes it, like every player tool
   function openWin(key, cfgRaw) {
     const AP = window.AwsajPlayer, def = DEFS[key]; if (!AP || !AP.panel || !def) return null;
-    let cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0;
+    let cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0, steps = null;
+    const offer = real(cfg) ? cfg : null;      // the ★ chip's set-up: "Load this problem" loads it (when the problem data has none)
     const id = def.winId || ('p-' + def.key), old = document.getElementById(id);
-    if (!old && loadProblem() && !Object.keys(cfg).some(x => x !== 'k')) { const su = setupFor(key); if (su) { cfg = norm(su); has = true; } }
-    if (!loadProblem() && Object.keys(cfg).some(x => x !== 'k')) cfg = { k: cfg.k || key };   // blank: the tool's own start
+    // with the setting on, the tool opens loaded: the same set-up as "Load this problem" (whole problem, answer hidden)
+    if (loadProblem() && (offer || !old)) { const r = resolve(key, offer); if (r) { cfg = r.cfg; steps = r.steps; has = true; } }
+    else if (offer) cfg = { k: cfg.k || key };   // blank: the tool's own start
     let keep = null;
     if (old) {
       if (!has) { closeWin(old, false); return null; }
@@ -1162,7 +1181,7 @@
     AP.panel(id, title, body => {
       const p = body.closest('.panel') || body.parentNode;
       p.classList.add('wyp', 'wy'); p.style.width = '860px'; p.style.height = '600px';
-      ctx = mount(key, body, cfg, { win: p });
+      ctx = mount(key, body, cfg, { win: p, offer, steps });
     });
     const p = document.getElementById(id);
     if (!p || !ctx) return ctx;
@@ -1218,6 +1237,8 @@
     live: () => [...LIVE], closePops, fbTags: TOOL_FB_TAGS, fbAsk: TOOL_FB_ASK, fbFlush, popup, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
     // for tool defs
     setupFor, loadProblem, setLoadProblem, problemChanged,
+    // the shared frame (TOOLS_PLAN, 4 Dec): load config resolution, models, touch, steps timing (tests shorten it)
+    resolve, prepare, models, touch, guideSteps, probEl, textOf, numsIn, timing: TKX,
     util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
   };
 })();
