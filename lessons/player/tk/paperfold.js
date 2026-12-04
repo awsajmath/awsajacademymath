@@ -120,13 +120,13 @@
       }
       if (s.sq) {
         const n = s.c * s.r, a = [...s.on].map(Number), A = a.filter(x => x & 1).length, B = a.filter(x => x & 2).length, Bo = a.filter(x => x === 3).length;
-        out.push({ say: `Open it: ${s.c} × ${s.r} = ${n} equal parts`, run: S => { S.fc = S.fr = 1; } });
+        out.push({ say: `${this.folded(s) ? 'Open it' : 'Count the parts'}: ${s.c} × ${s.r} = ${n} equal parts`, run: S => { S.fc = S.fr = 1; } });
         out.push({ say: `${A} of the ${n} parts are shaded${B ? ' one way' : ''}`, run: S => { S.rev.a = true; } });
         if (B) out.push({ say: `${B} of the ${n} parts are shaded the other way`, run: S => { S.rev.b = true; } }, { say: `${Bo} of the ${n} parts are shaded both ways`, run: S => { S.rev.both = true; } });
         return out;
       }
       const c = cnt(s);
-      out.push({ say: `Open it: ${s.p} equal parts, ${s.p - 1} creases`, run: S => { S.f = 1; } });
+      out.push({ say: `${this.folded(s) ? 'Open it' : 'Count the parts'}: ${s.p} equal parts, ${s.p - 1} crease${s.p === 2 ? '' : 's'}`, run: S => { S.f = 1; } });
       out.push({ say: `${c} of the ${s.p} parts are shaded: ${PC.fracWords(c, s.p)}`, run: S => { S.rev.f = true; } });
       return out;
     },

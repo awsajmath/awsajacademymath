@@ -11,8 +11,14 @@
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
   const { esc, num, NS, P2S, HELPBTN, elC, size } = TK.util;
+  if (!document.getElementById('tk-css-convert')) {
+    const st = document.createElement('style'); st.id = 'tk-css-convert';
+    st.textContent = `.wyt[data-tool="convert"] .wy-gear .wy-c[data-ck="u"] .wy-seg { flex-wrap: wrap; }
+.wyt[data-tool="convert"] .wy-gear .wy-c[data-ck="u"] .wy-seg button { white-space: nowrap; }`;
+    document.head.appendChild(st);
+  }
   const CONV = () => (window.AwsajTools2 && window.AwsajTools2.CONV) || [['m-cm', 'meters', 'centimeters', 100]];
-  const X0 = 8, CW = 270, RH = 92, Y0 = 8, XW = 150, W = X0 + 2 * CW + XW;
+  const X0 = 8, CW = 270, RH = 78, Y0 = 8, XW = 150, W = X0 + 2 * CW + XW;
   const out = (s, i) => Math.round(num(s.rows[i]) * s.f * 1000) / 1000;
   const one = w => String(w).replace(/s$/, '');
   const ROWS = 8;
@@ -78,7 +84,7 @@
       s.rows.forEach((r, i) => {
         const y = Y0 + (i + 1) * RH, on = ctx.shown('r' + i);
         g += cell('l' + i, X0, y, W3.nice(num(r)), 'l') + cell('r' + i, X0 + CW, y, on ? W3.nice(out(s, i)) : '?', on ? 'on' : 'q', 'r' + i);
-        g += W3.arrow(X0 + CW - 80, y + 20, X0 + CW + 80, y + 20, { bend: 14, head: 14, w: 3.5, cls: 'cv-xa', attrs: ` data-x="${i}"` });
+        g += W3.arrow(X0 + CW - 80, y + 16, X0 + CW + 80, y + 16, { bend: 14, head: 14, w: 3.5, cls: 'cv-xa', attrs: ` data-x="${i}"` });
         g += fOn ? `<text class="cv-xt" x="${X0 + 2 * CW + 14}" y="${y + RH / 2 + 2}" font-size="${fz}" dominant-baseline="middle">${esc(ft)}</text>`
           : `<g data-q="f"><text class="cv-xt" x="${X0 + 2 * CW + 14}" y="${y + RH / 2 + 2}" font-size="32" dominant-baseline="middle">×</text><rect class="qbox" x="${X0 + 2 * CW + 46}" y="${y + RH / 2 - 26}" width="64" height="52" rx="10"/><text class="qtxt" x="${X0 + 2 * CW + 78}" y="${y + RH / 2 + 2}" font-size="34" text-anchor="middle" dominant-baseline="middle">?</text></g>`;
       });

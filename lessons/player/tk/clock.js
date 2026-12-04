@@ -6,9 +6,10 @@
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a hand = pick it (tap again = let go); tap a number = the
    picked hand goes there (else the minute hand); tap a clock = pick that clock; tap a "?" = show or hide it (the digital
    time, the hands, a hop on the time line). Drag the minute hand (the hour hand follows) or the hour hand. Under the
-   picture: Hour − / + and Minutes − / + (5 minutes) for the picked clock (their values are "?" while its time is), and
-   Start | End with two clocks; the reading "Time between" (and "The time" with digital: false). Behind the gear: Show /
-   Hide the hands, Digital time On | Off, Add an end clock / Take away the end clock. Show steps: where the short
+   picture: Hour − / + and Minutes − / + (5 minutes) for the picked clock (their values are "?" while its time is); on the
+   picture, "Time between" is a "?" under the time line (two clocks side by side, or one above the other when that draws
+   them bigger: fluid); no readings (digital: false shows the time in a plain box, not a digital clock). Behind the gear: Show /
+   Hide the hands, The time under the clock Digital clock | Plain, Add an end clock / Take away the end clock. Show steps: where the short
    and long hands point, then the time; two clocks: hop to each hour, then the time between. */
 (function () {
   'use strict';
@@ -20,7 +21,8 @@
     const st = document.createElement('style'); st.id = 'tk-css-clock';
     st.textContent = `.wyt.narrow[data-tool="clock"] .wy-sg { gap: 4px; }
 .wyt.narrow[data-tool="clock"] .wy-cv { min-width: 44px; padding: 0 2px; }
-.wyt[data-tool="clock"] .wy-vals.wy-stack, .wyt[data-tool="clock"] .wy-vals.wy-stack > * { align-items: flex-start; }`;
+.wyt[data-tool="clock"] .wy-vals.wy-stack, .wyt[data-tool="clock"] .wy-vals.wy-stack > * { align-items: flex-start; }
+.wyt[data-tool="clock"] .ck-face.hi { stroke: var(--accent); stroke-width: 10; }`;
     document.head.appendChild(st);
   }
   function parseTime(v) {
@@ -32,14 +34,27 @@
   const h12 = t => ((Math.floor(t / 60) + 11) % 12) + 1;
   const clockTxt = (t, ap) => { t = ((t % DAY) + DAY) % DAY; return h12(t) + ':' + String(t % 60).padStart(2, '0') + (ap ? (t < 720 ? ' am' : ' pm') : ''); };
   const minsTxt = m => { const h = Math.floor(m / 60), r = m % 60; return (h ? W2.plural(h, 'hour') : '') + (h && r ? ' ' : '') + (r || !h ? W2.plural(r, 'minute') : ''); };
-  // the picture fills the tool: a big face with a thin margin; two clocks side by side with the arrow between, and the time line
+  // the picture fills the tool: a big face with a thin margin. Two clocks: side by side with the arrow between, or one above
+  // the other (whichever draws bigger in the room), then the time line and the time between
   const M = 14;
-  function geo(s) {
-    const two = s.ts.length > 1, r = two ? 200 : 224, gap = 112, W = two ? 2 * (2 * r + 2 * M) + gap : 2 * r + 2 * M;
-    const C = two ? [[M + r, M + r, r], [W - M - r, M + r, r]] : [[W / 2, M + r, r]];
-    const dy = M + 2 * r + (s.dig !== 'off' ? 80 : 4), lineY = dy + 70;
-    return { two, r, W, C, dy, lineY, H: two ? lineY + 56 : dy + (s.dig !== 'off' ? 0 : M) };
+  function geo(s, stk) {
+    const two = s.ts.length > 1, r = two ? 200 : 224, gap = 112, dg = 80;
+    if (!two) { const W = 2 * r + 2 * M; return { two, r, W, C: [[W / 2, M + r, r]], H: M + 2 * r + dg }; }
+    let W, C, dy;
+    if (stk) { W = 2 * r + 2 * M + 80; C = [[W / 2, M + r, r], [W / 2, M + 3 * r + dg + 56, r]]; dy = C[1][1] + r + dg; }
+    else { W = 2 * (2 * r + 2 * M) + gap; C = [[M + r, M + r, r], [W - M - r, M + r, r]]; dy = M + 2 * r + dg; }
+    const lineY = dy + 84;
+    return { two, stk, r, W, C, dg, lineY, elY: lineY + 92, H: lineY + 126 };
   }
+  // the layout for the room: two clocks stack when that draws them bigger
+  function lay(ctx) {
+    const s = ctx.s; if (s.ts.length < 2) return geo(s);
+    const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, A = geo(s, false), B = geo(s, true);
+    if (!(rm.w > 0 && rm.h > 0)) return A;
+    const sc = G => Math.min(rm.w / G.W, rm.h / G.H);
+    return sc(B) > sc(A) * 1.08 ? B : A;
+  }
+  const gl = ctx => geo(ctx.s, !!ctx._stk);
   const span = s => { const a = s.ts[0]; let z = s.ts[1]; while (z <= a) z += s.ap ? DAY : 720; return [a, z]; };
   // the time line's points: the start, each o'clock between, the end
   const hopPts = s => { const [a, z] = span(s), pts = [a]; for (let h = Math.floor(a / 60) + 1; h * 60 < z; h++) pts.push(h * 60); pts.push(z); return pts; };
@@ -48,7 +63,7 @@
   const hk = i => i ? 'hands1' : 'hands';
   const isQ = v => typeof v === 'string' && v.trim() === '?';
   const def = {
-    key: 'clock', title: 'Clock', icon: '🕒', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-clock',
+    key: 'clock', title: 'Clock', icon: '🕒', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-clock', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.6, ctx.s.ts.length > 1 ? 940 : 600),
     init(cfg) {
       const ans = parseTime(cfg.answer);
@@ -61,24 +76,18 @@
       return { ts: z ? [a.t, z.t] : [a.t], ap: a.ap || !!(z && z.ap), dig, hands: cfg.hands !== false, endQ, cur: endQ ? 1 : 0, rev };
     },
     fix(ctx) { const s = ctx.s; if (!Array.isArray(s.ts) || !s.ts.length) s.ts = [490]; s.cur = clamp(s.cur || 0, 0, s.ts.length - 1); },
-    // the digital times are on the picture ("?" boxes under the clocks): readings only for what is not
-    read(ctx) {
-      const s = ctx.s, out = [];
-      if (s.dig === 'off') s.ts.forEach((t, i) => out.push({ k: 'd' + i, label: s.ts.length > 1 ? (i ? 'End' : 'Start') : 'The time', val: clockTxt(t, s.ap), big: s.ts.length < 2 }));
-      if (s.ts.length > 1) { const [a, z] = span(s); out.push({ k: 'el', label: 'Time between', val: minsTxt(z - a), big: true }); }
-      return out;
-    },
+    // no readings under the picture: the times and the time between are "?" boxes on the picture (a bigger clock)
+    read: () => [],
     controls(ctx) {
       const s = ctx.s, two = s.ts.length > 1, i = clamp(s.cur || 0, 0, s.ts.length - 1), t = s.ts[i], vis = ctx.shown('d' + i), sh = !hidH(s, i) || ctx.shown(hk(i));
       const pick = () => { s.cur = i; };
       return [
-        two ? { t: 'seg', k: 'cur', label: 'Clock', val: i, opts: [[0, 'Start'], [1, 'End']], pick: v => { s.cur = +v; ctx.sel = { face: +v }; } } : null,
-        { t: 'step', k: 'h', label: 'Hour', val: h12(t), html: vis ? String(h12(t)) : '?', inc: () => { pick(); this.add(ctx, i, 60); }, dec: () => { pick(); this.add(ctx, i, -60); } },
-        { t: 'step', k: 'm', label: 'Minutes', val: t % 60, html: vis ? String(t % 60).padStart(2, '0') : '?',
+        { t: 'step', k: 'h', label: two ? (i ? 'End hour' : 'Start hour') : 'Hour', val: h12(t), html: vis ? String(h12(t)) : '?', inc: () => { pick(); this.add(ctx, i, 60); }, dec: () => { pick(); this.add(ctx, i, -60); } },
+        { t: 'step', k: 'm', label: two ? (i ? 'End minutes' : 'Start minutes') : 'Minutes', val: t % 60, html: vis ? String(t % 60).padStart(2, '0') : '?',
           inc: () => { pick(); this.add(ctx, i, 5 - t % 5); }, dec: () => { pick(); this.add(ctx, i, -(t % 5 || 5)); } },
         { t: 'btn', k: 'hands', label: sh ? 'Hide the hands' : 'Show the hands', ic: sh ? 'eyeoff' : 'eye', opt: true,
           run: () => { const k = hk(i); if (sh) { if (i) s.endQ = true; else s.hands = false; s.rev[k] = false; s.all = false; } else s.rev[k] = true; } },
-        { t: 'seg', k: 'dig', label: 'Digital time', val: s.dig === 'off' ? 'off' : 'tap', opt: true, opts: [['tap', 'On'], ['off', 'Off']], pick: v => { s.dig = v === 'off' ? 'off' : 'tap'; } },
+        { t: 'seg', k: 'dig', label: 'The time under the clock', val: s.dig === 'off' ? 'off' : 'tap', opt: true, opts: [['tap', 'Digital clock'], ['off', 'Plain']], pick: v => { s.dig = v === 'off' ? 'off' : 'tap'; } },
         two ? { t: 'btn', k: 'to', label: 'Take away the end clock', ic: 'minus', opt: true, run: () => { s.ts = s.ts.slice(0, 1); s.cur = 0; s.endQ = false; ctx.sel = null; } }
           : { t: 'btn', k: 'to', label: 'Add an end clock', ic: 'plus', opt: true, run: () => { s.ts = [s.ts[0], (s.ts[0] + 60) % DAY]; s.cur = 1; ctx.toast('An end clock 1 hour later: change it, then find the time between'); } },
       ];
@@ -91,7 +100,7 @@
       if (s.ts.length > 1) {
         const pts = hopPts(s), endOn = !s.endQ || ctx.shown('d1') || ctx.shown(hk(1));
         pts.forEach((t, k) => { if (!k || endOn || ctx.shown('s' + k)) out.push(clockTxt(t, false)); if (k && (endOn || ctx.shown('s' + k)) && (ctx.shown('s' + k) || ctx.shown('el'))) out.push((t - pts[k - 1]) + ' min'); });
-        if (ctx.shown('el')) out.push(def.read(ctx).slice(-1)[0].val);
+        if (ctx.shown('el')) { const [a, z] = span(s); out.push(minsTxt(z - a)); }
       }
       return out;
     },
@@ -127,7 +136,7 @@
     },
     summary: ctx => { const s = ctx.s; return { times: s.ts.map(t => clockTxt(t, s.ap)), ts: s.ts.slice(), hands: s.hands, endQ: !!s.endQ, dig: s.dig, cur: s.cur, between: s.ts.length > 1 ? span(s)[1] - span(s)[0] : null, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     face(ctx, i) {
-      const s = ctx.s, G = geo(s), [cx, cy, r] = G.C[i], t = s.ts[i], sel = ctx.sel || {}, picked = G.two && s.cur === i;
+      const s = ctx.s, G = gl(ctx), [cx, cy, r] = G.C[i], t = s.ts[i], sel = ctx.sel || {}, picked = G.two && s.cur === i;
       let g = `<g data-clock="${i}"><circle class="ck-face${sel.face === i || picked ? ' hi' : ''}" data-face="${i}" cx="${cx}" cy="${cy}" r="${r}"/>`;
       for (let k = 0; k < 60; k++) {
         const a = k * Math.PI / 30, l = k % 5 ? r * 0.04 : r * 0.085, w = k % 5 ? 2 : 4.5;
@@ -148,18 +157,19 @@
       }
       g += `<circle class="ck-pin" cx="${cx}" cy="${cy}" r="${r * 0.05}"/>`;
       if (!showH) g += W2.qbox(cx, cy, 230, 66, hk(i), false, '', 26).replace('>?<', '>Show the hands<');
-      if (s.dig !== 'off') {
-        const y = M + 2 * r + 42, txt = clockTxt(t, s.ap);
-        g += ctx.shown('d' + i) ? `<g class="ck-dig" data-q="d${i}"><rect x="${cx - 115}" y="${y - 32}" width="230" height="64" rx="10"/><text x="${cx}" y="${y + 2}" font-size="40" text-anchor="middle" dominant-baseline="middle">${txt}</text></g>`
+      // the time under the clock: a digital clock (a plain "?" box with digital: false), "?" until tapped
+      { const y = cy + r + 42, txt = clockTxt(t, s.ap);
+        g += ctx.shown('d' + i) && s.dig !== 'off' ? `<g class="ck-dig" data-q="d${i}"><rect x="${cx - 115}" y="${y - 32}" width="230" height="64" rx="10"/><text x="${cx}" y="${y + 2}" font-size="40" text-anchor="middle" dominant-baseline="middle">${txt}</text></g>`
           : W2.qbox(cx, y, 230, 64, 'd' + i, false, txt, 38);
       }
       return g + '</g>';
     },
     draw(ctx) {
-      const { s, v } = ctx, G = geo(s);
+      const { s, v } = ctx, G = lay(ctx); ctx._stk = !!G.stk;
       let g = G.C.map((c, i) => this.face(ctx, i)).join('');
       if (G.two) {
-        g += W2.arrow(G.C[0][0] + G.r + 14, G.C[0][1], G.C[1][0] - G.r - 14, G.C[1][1], { head: 24, w: 6, cls: 'ck-to' });
+        g += G.stk ? W2.arrow(G.W / 2, G.C[1][1] - G.r - 52, G.W / 2, G.C[1][1] - G.r - 8, { head: 20, w: 6, cls: 'ck-to' })
+          : W2.arrow(G.C[0][0] + G.r + 14, G.C[0][1], G.C[1][0] - G.r - 14, G.C[1][1], { head: 24, w: 6, cls: 'ck-to' });
         // the end is a "?" (endQ): the hops and their labels come one by one (Show steps), the end label is a "?"
         const [a, z] = span(s), pts = hopPts(s), endOn = !s.endQ || ctx.shown('d1') || ctx.shown('hands1');
         const X0 = 56, X1 = G.W - 56, px = t => X0 + (t - a) / (z - a) * (X1 - X0), ly = G.lineY, small = pts.length > 7;
@@ -174,6 +184,9 @@
             if (pts.length <= 8) { const [mx, my] = W2.arrowMid(x1, ly - 6, x2, ly - 6, bend); g += W2.qbox(mx, my - 18, Math.max(64, Math.min(110, x2 - x1 - 6)), 34, 's' + k, ctx.shown('s' + k) || ctx.shown('el'), (t - pts[k - 1]) + ' min', 18); }
           }
         });
+        // the time between: a "?" under the time line (given when the end time is the "?")
+        g += `<text class="w2-ink" x="${G.W / 2 - 8}" y="${G.elY + 1}" font-size="26" text-anchor="end" dominant-baseline="middle" font-weight="700">Time between</text>` +
+          W2.qbox(G.W / 2 + 118, G.elY, 236, 54, 'el', ctx.shown('el'), minsTxt(z - a), z - a >= 60 && (z - a) % 60 ? 22 : 28);
       }
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Clock">${g}</svg>`;
       size(ctx, G.W, G.H);
@@ -207,7 +220,7 @@
       }
       if (f) { const i = +f.dataset.clock; s.cur = i; ctx.sel = s.ts.length > 1 ? { face: i } : null; return ctx.draw(); }
     },
-    angle(ctx, i, p) { const [cx, cy] = geo(ctx.s).C[i]; return (Math.atan2(p[0] - cx, cy - p[1]) * 180 / Math.PI + 360) % 360; },
+    angle(ctx, i, p) { const [cx, cy] = gl(ctx).C[i]; return (Math.atan2(p[0] - cx, cy - p[1]) * 180 / Math.PI + 360) % 360; },
     turn(ctx, id, p) {        // a hand dragged to the point p: the new time (minute hand: 1 minute steps, crossing 12 moves the hour)
       const s = ctx.s, i = +id[1], t = s.ts[i], a = this.angle(ctx, i, p);
       if (id[0] === 'm') { const m = Math.round(a / 6) % 60, old = t % 60; let h = Math.floor(t / 60); if (old > 45 && m < 15) h++; else if (old < 15 && m > 45) h--; return ((h * 60 + m) % DAY + DAY) % DAY; }
@@ -221,10 +234,10 @@
         noRing: () => true,
       });
     },
-    handC(ctx, id, f = 0.4) { const s = ctx.s, G = geo(s), i = +id[1], [cx, cy, r] = G.C[i], t = s.ts[i], a = (id[0] === 'h' ? ((t / 60) % 12) * 30 : (t % 60) * 6) * Math.PI / 180; return P2S(ctx, cx + Math.sin(a) * r * f, cy - Math.cos(a) * r * f); },
-    numC(ctx, k, i = 0) { const [cx, cy, r] = geo(ctx.s).C[i], a = k * Math.PI / 6; return P2S(ctx, cx + Math.sin(a) * r * 0.8, cy - Math.cos(a) * r * 0.8); },
+    handC(ctx, id, f = 0.4) { const s = ctx.s, G = gl(ctx), i = +id[1], [cx, cy, r] = G.C[i], t = s.ts[i], a = (id[0] === 'h' ? ((t / 60) % 12) * 30 : (t % 60) * 6) * Math.PI / 180; return P2S(ctx, cx + Math.sin(a) * r * f, cy - Math.cos(a) * r * f); },
+    numC(ctx, k, i = 0) { const [cx, cy, r] = gl(ctx).C[i], a = k * Math.PI / 6; return P2S(ctx, cx + Math.sin(a) * r * 0.8, cy - Math.cos(a) * r * 0.8); },
     help: [
-      { demo: 'drag', say: 'Drag the long red hand. The short blue hand moves too.', show: ctx => { const [cx, cy, r] = geo(ctx.s).C[0]; return { pts: [def.handC(ctx, 'm0', 0.55), P2S(ctx, cx + r * 0.55, cy), P2S(ctx, cx, cy + r * 0.55)] }; } },
+      { demo: 'drag', say: 'Drag the long red hand. The short blue hand moves too.', show: ctx => { const [cx, cy, r] = gl(ctx).C[0]; return { pts: [def.handC(ctx, 'm0', 0.55), P2S(ctx, cx + r * 0.55, cy), P2S(ctx, cx, cy + r * 0.55)] }; } },
       { demo: 'tap', say: 'Tap a number: the long hand goes there. Tap the short hand first to move it instead.', show: ctx => ({ tap: true, pts: [def.numC(ctx, 3)] }) },
       { demo: 'step', say: 'Use Hour and Minutes − and + under the picture to change the time.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="m"][data-cd="1"]')] }) },
       { demo: 'field', say: 'Tap the ? under the clock to see the time.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-q="d0"]') || elC(ctx, '.wy-f [data-k="d0"]')] }) },
