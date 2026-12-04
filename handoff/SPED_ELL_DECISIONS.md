@@ -226,3 +226,8 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Problems that ask students to circle or point get a "circle the answer" form (tap to circle on screen, pencil circle on paper).
 - Missing counting objects (pom-poms, beads and others) are drawn first in our own style; Tim sees a picture sheet before they are used.
 - Mixed numbers in answer keys read "2 3/4" (meta.answerText); treated as a bug fix.
+
+## Fluency: full 12 × 12 facts (Tim, 4 Dec)
+- Grade 4 and Grade 5 fluency sequences each cover ALL multiplication facts up to 12 × 12 during the year, after the addition and subtraction facts, with spaced review.
+- Grade 5 also covers ALL the matching division facts (from the 12 × 12 table), written three ways (÷ sign, fraction bar, long-division bracket).
+- A coverage check lists every fact per grade and fails if one is missing.
