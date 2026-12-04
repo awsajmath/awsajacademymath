@@ -100,3 +100,10 @@ Report: `handoff/warmup-audit/REPORT.md` on branch `warmup-audit`.
 
 ## One player for every paper (Tim, 4 Dec)
 Assessments, short pre-assessments, warm-ups, homework, weekly quizzes and review lesson sheets all open in **the same player as lessons**, one question per slide, with the same options as lesson problems. Student mode hides answers; key mode shows them step by step. It is built on branch `assessment-player`, and every paper builder outputs the shared item format in `handoff/assessment-player/PAPER_ITEM_FORMAT.md`.
+
+## The lesson as four parts in order (Tim, 4 Dec)
+Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticket, Homework.**
+- **On the lesson row** (grade pages, pathway pages) and in the player's top bar, each part has the same three choices: **PDF, Slides, Print.**
+- **In the player,** the teacher moves **up or down** between the parts in that order (for example, the end of the Warm-up leads into the Lesson, and the end of the Lesson into the Exit ticket), and can print the current part from anywhere.
+- All four parts open in the same player (see "One player for every paper").
+- The warm-up includes the old Check as its prerequisite card. The exit ticket keeps its own No-writing card and decision point.
