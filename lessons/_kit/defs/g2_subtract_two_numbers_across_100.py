@@ -91,7 +91,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“Borrow”: say “exchange”. Forgetting to cross out the hundreds digit. Starting from the hundreds.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, shapes, capacity, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>13 tens − 5 tens = 8 tens.</li><li>Regroup: 537 = 400 + 130 + 7.</li><li>Yesterday's skill: 451 − 325 = 126 (exchange a ten).</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot exchange a ten, reteach yesterday's lesson first. An exchange across a 100 is the same move one column to the left. TA pre-teach: 326 − 134 with base 10.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot exchange a ten, reteach yesterday's lesson first. An exchange across a 100 is the same move one column to the left. instructional assistant pre-teach: 326 − 134 with base 10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap 1 hundred for 10 tens</li><li><b>not enough tens</b> = too few tens to take away</li><li><b>check each column</b> = ones, then tens, then hundreds</li></ul>
 <h4>Teacher words</h4><ul><li>“Can you subtract ___ tens from ___ tens?”</li><li>“Which column needs an exchange?”</li><li>“What is the new hundreds digit?”</li></ul>
 <h4>Routine</h4><p>Make the top number, check the ones, check the tens, exchange where needed, subtract, read the answer back.</p>""",

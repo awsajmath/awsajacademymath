@@ -1,5 +1,5 @@
 """Kindergarten · Fewer, more, same.
-Sources: WRM Y1 Autumn Block 1 (Place value within 10) Step 11 teaching slides, worksheet, TA pre-teach and its
+Sources: WRM Y1 Autumn Block 1 (Place value within 10) Step 11 teaching slides, worksheet, instructional assistant pre-teach and its
 Guide D teaching guide (Curriculum Hub). Compare 2 groups by matching one to one: line them up from the left; the
 row that sticks out has more, the other has fewer; if every one has a partner they are the same. Count to check.
 Not by how spread out a group looks. Pictures are our own: named rows of cubes lined up from the left, boxes of
@@ -45,28 +45,28 @@ L = dict(
              notes="Match each cube of Ali's with one of Sara's. Sara has 2 with no partner, so Sara has more. Ali has fewer."),
         dict(prompt="Omar has 4 cubes. Huda has 4 cubes. Circle the word.", svg=kcompare([("Omar", 4), ("Huda", 4)], s=50), work=FMS, a="same",
              notes="Every cube has a partner. Nothing sticks out. They have the same."),
-        dict(prompt="Jo has 3 cubes. Draw more cubes for Mo.", svg=kcompare([("Jo", 3), ("Mo", 0, 6)], s=50), a="4, 5 or 6 cubes",
+        dict(prompt="Mona has 3 cubes. Draw more cubes for Khalid.", svg=kcompare([("Mona", 3), ("Khalid", 0, 6)], s=50), a="4, 5 or 6 cubes",
              notes="More than 3: draw 3 to match, then 1 more (or 2 or 3). Count: 4 is more than 3."),
     ],
     wedo=[
         dict(prompt="Circle the box with more balls.", svg=kboxes(("ball", 5), ("ball", 8)), a="B (8)",
              notes="Count each box: 5 and 8. 8 is more. Spread out is not the same as more: count."),
-        dict(prompt="Noor has 3 stars. Ben has 3 stars. Circle the word.", svg=kcompare([("Noor", 3), ("Ben", 3)], kind="star", s=50), work=FMS, a="same",
+        dict(prompt="Noor has 3 stars. Rami has 3 stars. Circle the word.", svg=kcompare([("Noor", 3), ("Rami", 3)], kind="star", s=50), work=FMS, a="same",
              notes="Match: every star has a partner. Same."),
-        dict(prompt="Sam has 6 sweets. Draw 6 counters.", svg=tf_blank(0, cell=60), a="6 counters in the ten frame",
+        dict(prompt="Yousef has 6 candies. Draw 6 counters.", svg=tf_blank(0, cell=60), a="6 counters in the ten frame",
              notes="Fill the top row with 5, then 1 more. Count: 6."),
-        dict(prompt="Who has fewer sweets? Circle the name.", svg=kcompare([("Mo", 9), ("Sam", 6)], kind="sweet", s=44), work=choices(["Mo", "Sam"]), a="Sam",
-             notes="Match them. Mo has 3 with no partner: Mo has more. Sam has fewer."),
+        dict(prompt="Who has fewer candies? Circle the name.", svg=kcompare([("Khalid", 9), ("Yousef", 6)], kind="sweet", s=44), work=choices(["Khalid", "Yousef"]), a="Yousef",
+             notes="Match them. Khalid has 3 with no partner: Khalid has more. Yousef has fewer."),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the box with more stars.", svg=kboxes(("star", 4), ("star", 7)), a="B (7)"),
-        dict(stars=1, prompt="Ali has 6 cubes. Sara has 3. Circle the word.", svg=kcompare([("Ali", 6), ("Sara", 3)], s=48),
+        dict(stars=1, prompt="Ali has 6 cubes. Sara has 3 cubes. Circle the word.", svg=kcompare([("Ali", 6), ("Sara", 3)], s=48),
              work=fr("Sara has ...") + choices(["fewer", "more"]), a="fewer"),
         dict(stars=1, prompt="Circle the word.", svg=kcompare([("Omar", 5), ("Huda", 5)], kind="ball", s=48), work=FMS, a="same"),
         dict(stars=2, prompt="Circle the box with fewer apples.", svg=kboxes(("apple", 8), ("apple", 6)), a="B (6)"),
         dict(stars=2, prompt="Ali has 4 cubes. Draw more cubes for you.", svg=kcompare([("Ali", 4), ("Me", 0, 7)], s=48), a="5, 6 or 7 cubes"),
         dict(stars=2, prompt="Omar has 7 counters. Draw fewer counters.", svg=tf_blank(0, cell=60), a="0 to 6 counters"),
-        dict(stars=3, prompt="Tom has more than 3 and fewer than 6. How many could Tom have?", svg=krow("cube", 3, s=48), work=big("{B}"), a="4 or 5"),
+        dict(stars=3, prompt="Hamad has more than 3 cubes. Hamad has fewer than 6 cubes. How many cubes could Hamad have?", svg=krow("cube", 3, s=48), work=big("{B}"), a="4 or 5"),
         dict(stars=3, wide=True, prompt="Circle all the boxes with fewer than 5 balls.", svg=kboxes(("ball", 3), ("ball", 7), ("ball", 2)), a="A and C"),
     ],
     exit=[
@@ -125,7 +125,7 @@ attach(L, {
           "Circling more. Response: “Who has extra?”", say="“Line them up. Match them.”", student="“Ali has fewer.”", tools=[CMP(5, 7)]),
         N("In this problem the rows match.", "Every cube has a partner: same.", ["Match each cube.", "No extra.", "Same."], "Frame: “They have the same.”", "Real cubes.",
           "Circling more. Response: “Does one have extra?”", tools=[CMP(4, 4)]),
-        N("In this problem we draw more.", "Match 3, then draw extra: more than 3.", ["Draw 3 to match.", "Draw 1 more.", "Count: 4."], "Frame: “Mo has more.”",
+        N("In this problem we draw more.", "Match 3, then draw extra: more than 3.", ["Draw 3 to match.", "Draw 1 more.", "Count: 4."], "Frame: “Khalid has more.”",
           "Build with cubes first.", "Drawing 3. Response: “Is that more or the same?”", tools=[CT(4)]),
     ],
     "wedo": [
@@ -135,8 +135,8 @@ attach(L, {
           "Circling more. Response: “Is there an extra star?”", tools=[CMP(3, 3)]),
         N("In this problem we draw 6.", "Top row 5, then 1 more: 6.", ["Draw 5 on top.", "Draw 1 below.", "Count: 6."], "Count aloud as you draw.", "Real counters on a frame.",
           "Drawing 7. Response: “Count as you draw.”", tools=[TF(6)]),
-        N("In this problem we find fewer.", "Mo has 3 extra, so Sam has fewer.", ["Match.", "Mo has extra.", "Circle Sam."], "Frame: “Sam has fewer.”", "Real counters.",
-          "Circling Mo. Response: “Who has extra? The other has fewer.”", tools=[CMP(9, 6)]),
+        N("In this problem we find fewer.", "Khalid has 3 extra, so Yousef has fewer.", ["Match.", "Khalid has extra.", "Circle Yousef."], "Frame: “Yousef has fewer.”", "Real counters.",
+          "Circling Khalid. Response: “Who has extra? The other has fewer.”", tools=[CMP(9, 6)]),
     ],
     "youdo": [
         N("In this problem we find more.", "7 is more than 4.", ["Count A: 4.", "Count B: 7.", "Circle B."], "Frame: “B has more.”", "Counters in 2 rows.",
@@ -151,7 +151,7 @@ attach(L, {
           "Drawing 4. Response: “Is that more?”", tell="“Draw extra.”", tools=[CT(5)]),
         N("In this problem we draw fewer.", "Fewer than 7: 6 or less.", ["Draw 1 at a time.", "Stop before 7.", "Count."], "Frame: “I drew fewer.”",
           "Real counters.", "Drawing 7 or more. Response: “Is that fewer than 7?”", tell="“Stop before 7.”", tools=[TF(7)]),
-        N("In this problem we use 2 clues.", "More than 3 and fewer than 6: 4 or 5.", ["After 3: 4, 5, 6.", "Before 6: 4 or 5."], "Frame: “Tom could have 4.”",
+        N("In this problem we use 2 clues.", "More than 3 and fewer than 6: 4 or 5.", ["After 3: 4, 5, 6.", "Before 6: 4 or 5."], "Frame: “Hamad could have 4.”",
           "Number track 1 to 10.", "Writing 6. Response: “Is 6 fewer than 6?”", tell="“Both clues must be true.”", reveals="Uses more and fewer together. Skip if overloaded.", tools=[{"k": "numbertrack", "from": 1, "to": 10, "marker": 3}, CT(3)]),
         N("In this problem we circle all.", "3 and 2 are fewer than 5.", ["Count each box.", "Circle A and C."], "Read: “circle ALL”.", "Counters.",
           "Circling only A. Response: “Check every box.”", tell="“There can be more than 1.”", reveals="Compares to a number. Skip if overloaded.", tools=[CMP(3, 5)]),
@@ -186,13 +186,13 @@ _SUP = {
                     say="“Count each box. A has 3.”", tools=[{"k": "objects", "kind": "ball", "n": 3}, CT(5)]),
                _m(2, 5, "2", "5")],
     "ido": [_m(5, 7, "Ali", "Sara"), _m(4, 4, "Omar", "Huda"),
-            dict(concrete=["Make a row of 3 cubes for Jo.", "Make Mo's row: match 3, then add 1 more.", "Mo has 4: more than 3."],
-                 visual=["Draw 3 dots under Jo's cubes to match.", "Draw 1 more dot at the end.", "The extra dot shows more."], say="“Match Jo's 3, then add extra. Extra means more.”",
+            dict(concrete=["Make a row of 3 cubes for Mona.", "Make Khalid's row: match 3, then add 1 more.", "Khalid has 4: more than 3."],
+                 visual=["Draw 3 dots under Mona's cubes to match.", "Draw 1 more dot at the end.", "The extra dot shows more."], say="“Match Mona's 3, then add extra. Extra means more.”",
                  tools=[CMP(3, 4), CT(4)])],
-    "wedo": [_m(5, 8), _m(3, 3, "Noor", "Ben", "stars"),
+    "wedo": [_m(5, 8), _m(3, 3, "Noor", "Rami", "stars"),
              dict(concrete=["Put counters on a ten frame: 5 on top.", "Put 1 more below.", "Count: 6."], visual=["Draw 5 dots on the top row.", "Draw 1 dot below. Count: 6."],
                   say="“5 and 1 more is 6. Stop at 6.”", tools=[TF(6)]),
-             _m(9, 6, "Mo", "Sam")],
+             _m(9, 6, "Khalid", "Yousef")],
     "youdo": [_m(4, 7), _m(6, 3, "Ali", "Sara"), _m(5, 5, "Omar", "Huda"), _m(8, 6),
               dict(concrete=["Make a row of 4 cubes for Ali.", "Make your row: match 4, then add 1 or 2 more.", "Count: 5 or 6."],
                    visual=["Draw 4 dots to match Ali.", "Draw 1 more dot at the end."], say="“Match 4, then add extra. Extra means more.”", tools=[CMP(4, 5), CT(5)]),
@@ -335,13 +335,13 @@ set_nopencil(L, {
     "ido": [
         dict(mode='hold_up', card='word', prompt='Show the more card, the fewer card or the same card.', choices=['more', 'fewer', 'same'], answer='fewer', correct_when='Shows fewer: fewer', tool={'k': 'matchline', 'a': 5, 'b': 7, 'kind_a': 'cube', 'kind_b': 'cube', 'mode': 'objects'}),
         dict(mode='hold_up', card='word', prompt='Show the more card, the fewer card or the same card.', choices=['more', 'fewer', 'same'], answer='same', correct_when='Shows same: same', tool={'k': 'matchline', 'a': 4, 'b': 4, 'kind_a': 'cube', 'kind_b': 'cube', 'mode': 'objects'}),
-        dict(mode='build', prompt='Use cubes to show more cubes for Mo.', correct_when='Builds it: 4, 5 or 6 cubes', tool={'k': 'cube', 'n': 3}),
+        dict(mode='build', prompt='Use cubes to show more cubes for Khalid.', correct_when='Builds it: 4, 5 or 6 cubes', tool={'k': 'cube', 'n': 3}),
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the box with more balls.', at=2, correct_when='Points to B (8)', tool={'k': 'matchline', 'a': 5, 'b': 8, 'kind_a': 'ball', 'kind_b': 'ball', 'mode': 'objects'}),
         dict(mode='hold_up', card='word', prompt='Show the more card, the fewer card or the same card.', choices=['more', 'fewer', 'same'], answer='same', correct_when='Shows same: same', tool={'k': 'matchline', 'a': 3, 'b': 3, 'kind_a': 'star', 'kind_b': 'star', 'mode': 'objects'}),
         dict(mode='build', prompt='Put 6 counters.', correct_when='Builds it: 6 counters in the ten frame', tool={'k': 'tenframe', 'count': 6}),
-        dict(mode='point', prompt='Point to the answer.', correct_when='Points to Sam', tool={'k': 'matchline', 'a': 9, 'b': 6, 'kind_a': 'sweet', 'kind_b': 'sweet', 'mode': 'objects'}),
+        dict(mode='point', prompt='Point to the answer.', correct_when='Points to Yousef', tool={'k': 'matchline', 'a': 9, 'b': 6, 'kind_a': 'sweet', 'kind_b': 'sweet', 'mode': 'objects'}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the box with more stars.', at=2, correct_when='Points to B (7)', tool={'k': 'matchline', 'a': 4, 'b': 7, 'kind_a': 'star', 'kind_b': 'star', 'mode': 'objects'}),
@@ -350,7 +350,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the box with fewer apples.', at=2, correct_when='Points to B (6)', tool={'k': 'matchline', 'a': 8, 'b': 6, 'kind_a': 'apple', 'kind_b': 'apple', 'mode': 'objects'}),
         dict(mode='build', prompt='Use cubes to show more cubes for you.', correct_when='Builds it: 5, 6 or 7 cubes', tool={'k': 'cube', 'n': 4}),
         dict(mode='build', prompt='Use cubes to show fewer counters.', correct_when='Builds it: 0 to 6 counters', tool={'k': 'cube', 'n': 7}),
-        dict(mode='say', prompt='Tell me how many could Tom have.', frame='4 or ___', correct_when='Says it (or points while the adult says it): 4 or 5', tool={'k': 'numbertrack', 'from': 1, 'to': 10, 'marker': 3}),
+        dict(mode='say', prompt='Tell me how many could Hamad have.', frame='4 or ___', correct_when='Says it (or points while the adult says it): 4 or 5', tool={'k': 'numbertrack', 'from': 1, 'to': 10, 'marker': 3}),
         dict(mode='point', prompt='Point to all the boxes with fewer than 5 balls.', correct_when='Points to A and C', tool={'k': 'matchline', 'a': 3, 'b': 5, 'kind_a': 'ball', 'kind_b': 'ball', 'mode': 'objects'}),
     ],
     "exit": [
@@ -358,3 +358,44 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the more card, the fewer card or the same card.', choices=['more', 'fewer', 'same'], answer='same', correct_when='Shows same: same', tool={'k': 'matchline', 'a': 5, 'b': 5, 'kind_a': 'cube', 'kind_b': 'cube', 'mode': 'objects'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+_ML = lambda a, b: {"k": "matchline", "a": a, "b": b, "kind_a": "cube", "kind_b": "cube", "mode": "objects"}
+_WORD = lambda ans: dict(mode='hold_up', card='word', prompt='Show the more card, the fewer card or the same card.', choices=['more', 'fewer', 'same'], answer=ans,
+                         correct_when=f'Shows {ans}: {ans}')
+# decision 7: a partly worked We Do 1 (the I Do 1 type): "Noor has more." is done; students finish "Rami has ..." (fewer)
+add_problem(L, "wedo", dict(prompt="Noor has 6 cubes. Rami has 4 cubes. Circle the word.", svg=kcompare([("Noor", 6), ("Rami", 4)], s=50),
+                            work=fr("Noor has more.") + fr("Rami has ...") + choices(["fewer", "more"]), a="fewer",
+                            notes="Partly worked: “Noor has more.” is done (Noor has 2 cubes with no partner). Students circle the word for Rami: fewer."),
+            dict(intro="In this problem we finish the last step.", point="Noor has 2 cubes with no partner, so Noor has more. The other row, Rami, has fewer.",
+                 steps=["Line up and match the cubes.", "Read: “Noor has more.”", "Rami has not as many.", "Students circle fewer."],
+                 say="“Noor has more. So what does Rami have?”", student="“Rami has fewer.”", ell="Gesture: arms wide = more, close = fewer. Frame: “___ has fewer.”",
+                 tier2="Real cubes in 2 rows; match each cube with a finger.", watch="Circling more. Response: “Noor has more. Rami is the other one.”",
+                 stuck="Reteach the prerequisite: match one to one. Give each child 1 cube: are there cubes left over, or children with none?", tools=[CMP(6, 4)]),
+            _m(6, 4, "Noor", "Rami"),
+            best=[_ML(6, 4), {"k": "cube", "towers": [6, 4]}, {"k": "compare", "a": 6, "b": 4}],
+            tools=({"k": "cube", "n": 6}, _ML(6, 4)), nopencil=dict(_WORD("fewer"), tool=_ML(6, 4)), at=0)
+# decision 7: 3 ★ of one type in a row (2 named rows, circle the word, the I Do 1 type): Ali and Sara, a new Mona and Khalid, Omar and Huda
+move(L, "youdo", 0, 2)          # "Circle the box with more stars" follows them
+add_problem(L, "youdo", dict(stars=1, prompt="Mona has 4 cubes. Khalid has 7 cubes. Circle the word.", svg=kcompare([("Mona", 4), ("Khalid", 7)], s=48),
+                             work=fr("Mona has ...") + choices(["fewer", "more"]), a="fewer"),
+            dict(intro="In this problem we say fewer.", point="★ Khalid has 3 extra, so Mona has fewer.", steps=["Match.", "Khalid has extra.", "Mona: fewer."],
+                 tell="“Line them up. Who has extra?”", ell="Frame: “Mona has fewer.”", tier2="Real cubes.", watch="Circling more. Response: “Who has extra?”",
+                 stuck="Reteach the prerequisite: match one to one. Give each child 1 cube: are there cubes left over, or children with none?", tools=[CMP(4, 7)]),
+            _m(4, 7, "Mona", "Khalid"),
+            best=[_ML(4, 7), {"k": "cube", "towers": [4, 7]}, {"k": "compare", "a": 4, "b": 7}],
+            tools=({"k": "cube", "n": 4}, _ML(4, 7)), nopencil=dict(_WORD("fewer"), tool=_ML(4, 7)), at=1)
+_M = "Reteach the prerequisite: match one to one. Give each child 1 cube: are there cubes left over, or children with none?"
+_C = "Reteach the prerequisite: count a group to 10. Touch and move each cube as you count it."
+_D = "Reteach the prerequisite: draw 1 counter for each number you say, and stop at the number."
+fill_teacher(L, {
+    "prereq": [("“Touch each cube. Say a number.”", _C), ("“Count each box.”", _C), ("“Count to 5. Which comes first?”", None)],
+    "ido": [(None, _M), ("“Line them up. Is there any extra?”", _M), ("“Match 3. Then draw extra.”", _D)],
+    "wedo": [(None, None), ("“Count each box. Which has more?”", _C), ("“Match the stars. Any extra?”", _M), ("“Count as you draw. Stop at 6.”", _D),
+             ("“Who has extra? The other one has fewer.”", _M)],
+    "youdo": [(None, _M), (None, None), (None, _M), (None, _C), (None, _C), (None, _D), (None, _D), (None, _C), (None, _C)],
+    "exit": [("“Read it yourself. Count both boxes.”", _C), ("“Read it yourself. Match them.”", _M)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ named-row "Circle the word" problems

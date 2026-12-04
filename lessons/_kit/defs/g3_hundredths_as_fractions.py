@@ -116,7 +116,7 @@ L["guide"] = guide(
     avoid="Decimal notation (0.01): that is the next step. Judging size by the bottom number (100 is greater than 10).",
     strands=["multiply (fluency)", "fractions (last week)", "subtract (last term)", "divide (last month)"],
     checks=["10 tenths = 1 whole.", "4 of 10 parts shaded = 4/10.", "7 tenths = 7/10."],
-    gate="if “10 tenths make 1 whole” is not secure, stay with tenths. Run the TA pre-teach: color 10 squares (1 tenth), then 20 squares (2 tenths) on a hundred square.",
+    gate="if “10 tenths make 1 whole” is not secure, stay with tenths. Run the instructional assistant pre-teach: color 10 squares (1 tenth), then 20 squares (2 tenths) on a hundred square.",
     vocab=[("hundredth", "1 of 100 equal parts"), ("tenth", "1 of 10 equal parts"), ("equivalent", "the same amount, written another way")],
     words=["“How many small squares are there altogether?”", "“How many out of 100 are shaded?”", "“How many hundredths make 1 tenth?”",
            "“How else can we write it?”"],
@@ -153,7 +153,7 @@ attach(L, {
           tools=[FB(10, 4)]),
         N("In this problem we write tenths as a fraction.", "7 tenths is 7 of 10 equal parts: 7 over 10.", ["Tenths: the bottom is 10.", "7 parts: the top is 7."],
           "Frame: “7 tenths is 7 out of 10.”", "Shade 7 parts of a 10-part bar.", "Writing 10 over 7. Response: “The bottom is how many parts in the whole.”",
-          stuck="Gate: if tenths are not secure, run the TA pre-teach first.", tools=[FB(10, 7)]),
+          stuck="Gate: if tenths are not secure, run the instructional assistant pre-teach first.", tools=[FB(10, 7)]),
     ],
     "ido": [
         N("In this problem we write a fraction out of 100.", "The whole is 100 equal squares. 7 are shaded, so 7 out of 100: 7/100.",

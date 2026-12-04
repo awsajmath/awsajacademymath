@@ -329,3 +329,46 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[12, 13, 14], answer=13, correct_when='Shows the 13 card: 13', tool={'k': 'tenframe', 'count': 10, 'count2': 3, 'frames': 2}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+_SAY = lambda n: dict(mode='say', prompt='Say the number sentence.', frame=f'{n} has 1 ten and ___ one{"s" if n > 11 else ""}',
+                      correct_when=f'Says it (or points while the adult says it): 1 ten and {n - 10} one{"s" if n > 11 else ""}', tool=T2(n - 10))
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the ten is already written; students write the ones
+add_problem(L, "wedo", dict(prompt="Complete the sentence.", svg=teen(12, cell=58), work=fr("12 has 1 ten and {B} ones."), a="2",
+                            notes="Partly worked: 1 ten is written. Students write the ones: 2."),
+            dict(intro="In this problem we finish the last step.", point="The full frame is 1 ten: it is written. The 2 yellow counters are 2 ones.",
+                 steps=["Read it: 12 has 1 ten.", "Point to the yellow counters: 2.", "Students write 2."],
+                 say="“The full frame is 1 ten. How many ones? Write it.”", student="“12 has 1 ten and 2 ones.”",
+                 ell="Frame: “12 has 1 ten and ___ ones.”", tier2="Build 12 on two real ten frames with cubes.",
+                 watch="Writing 12 (counts all). Response: “The ten is done. Count only the yellow ones.”",
+                 stuck="Reteach the prerequisite: a full ten frame is 10. Fill a frame with cubes and count to 10.", tools=[T2(2)]),
+            dict(_teen(12), say="“The ten is done. 2 ones: 12 has 1 ten and 2 ones.”"),
+            best=PART(2), tools=SUP(2), nopencil=_SAY(12), at=0)
+# decision 7: 3 ★ problems of one type in a row (the I Do 1 type: ___ has 1 ten and ___ ones): 12, and a new 13 and 11
+move(L, "youdo", 1, 0)
+for _at, _n in ((1, 13), (2, 11)):
+    _o = _n - 10; _w = "ones" if _o > 1 else "one"
+    add_problem(L, "youdo", dict(stars=1, prompt="Complete the sentence.", svg=teen(_n, cell=56), work=fr(f"{_n} has {{B}} ten and {{B}} {_w}."), a=f"1 ten and {_o} {_w}"),
+                dict(intro=f"In this problem we say {_n}.", point=f"★ {_n} is 1 ten and {_o} {_w}.", steps=["Count the full frames: 1.", f"Count the {_w}: {_o}.", f"Write 1 and {_o}."],
+                     tell="“A full frame is 1 ten.”", ell=f"Frame: “{_n} has 1 ten and {_o} {_w}.”", tier2="Point to each part.",
+                     watch=f"Writing {_n} for the ones. Response: “How many yellow counters?”",
+                     stuck="Reteach the prerequisite: a full ten frame is 10. Fill a frame with cubes and count to 10.", tools=[T2(_o)]),
+                _teen(_n), best=PART(_o), tools=SUP(_o), nopencil=_SAY(_n), at=_at)
+set_stars(L["youdo"][3], 2)     # write the number 11 and the ten rod and cubes follow as ★★
+set_stars(L["youdo"][4], 2)
+_F = "Reteach the prerequisite: a full ten frame is 10. Fill a frame with cubes and count to 10."
+_O = "Reteach the prerequisite: count on from 10. Point to a full frame, say “10”, then touch each extra cube: 11, 12, 13."
+_D = "Reteach the prerequisite: write 10 to 13. Lay number card 10, put card 3 over the 0: 13, not 103."
+fill_teacher(L, {
+    "prereq": [("“Is the ten frame full? How many?”", "Reteach the prerequisite: count to 10 with 1 touch for each counter."),
+               ("“Touch each cube once. How many?”", "Reteach the prerequisite: count to 10 with 1 touch for each cube."),
+               ("“Say ten. Write 1, then 0.”", "Reteach the prerequisite: trace 10 on a number card, then write it in the air.")],
+    "ido": [(None, _F), ("“1 ten and 2 ones. Which digit is the ten?”", _D)],
+    "wedo": [(None, None), ("“The frame is full: 1 ten. How many ones?”", _F), ("“10 red beads are 1 ten. How many white?”", _O),
+             ("“Say twelve. Which digit is the ten?”", _D), ("“Is it 13 or 103? Which digit is the ten?”", _D)],
+    "youdo": [(None, _F), (None, None), (None, None), (None, _D), (None, _F), (None, _D), (None, _F), (None, _O), (None, _O), (None, _F)],
+    "exit": [("“Read it yourself. How many white beads?”", _O), ("“Read it yourself. Write the ten first.”", _D)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "___ has 1 ten and ___ ones" problems

@@ -45,7 +45,7 @@ def render(L):
         o = R.outer_svg(p.get('q', ''))
         return f'<div class="{cls}">{o}</div>' if o else ''
     R.visual = visual
-    # student sheet first: it decides which You Do problems fit (at most 5 pages; PK4 2, K 4) and which go to
+    # student sheet first: it decides which You Do problems fit (at most 5 pages; PK4 2) and which go to
     # extra.pdf, the Extra Practice sheet, which the slides then show at the end
     import render_sheet2
     rep = render_sheet2.build_pdf(L, os.path.join(out, 'sheet.pdf'))
@@ -90,7 +90,7 @@ def render(L):
               # keyWords = the Learn words [{w, m, ar, tr}] (Arabic script + English-letter transliteration, key words only)
               'sheetHtml': 'sheet.html' if os.path.exists(os.path.join(out, 'sheet.html')) else None,
               'extraHtml': 'extra.html' if has_extra and os.path.exists(os.path.join(out, 'extra.html')) else None,
-              'studentIntro': L.get('student_intro', ''), 'keyWords': R.key_words(L),
+              'studentIntro': L.get('student_intro', ''), 'keyWords': R.key_words_text(L),
               # No-pencil answer cards (handoff/team/NOPENCIL.md): the printable cards the lesson's No-pencil ways need
               'cards': 'cards.pdf' if L.get('nopencil') and nopencil_cards.build(L, out) else None,
               'warm4': [{'slide': w['slide'], 'a': w['a'], 'strand': w.get('strand', ''), 'when': w.get('when', ''), 'calc': w['calc']}
@@ -138,7 +138,7 @@ def render(L):
     # each entry: label, sec, html (the Guide D note) and intro (its student-facing line, from _gd(intro=...), shown first)
     gp = {'warm': {'label': 'Warm-up', 'sec': 'Warm-up', 'html': L.get('warm_guide', ''), 'intro': ''},
           'learn': {'label': 'Learn', 'sec': 'Learn', 'html': L.get('learn_guide', ''), 'intro': L.get('student_intro', ''),
-                    'keyWords': R.key_words(L)}}
+                    'keyWords': R.key_words_text(L)}}
     for i, w in enumerate(W4):                         # the 4 warm-up boxes (data-q warm-0 .. warm-3 on the sheet)
         own = w4g[i] if i < len(w4g) else ''
         if own and not w.get('guide'): w = dict(w, guide=own)

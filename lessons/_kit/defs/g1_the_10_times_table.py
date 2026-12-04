@@ -77,7 +77,7 @@ L["guide"] = guide(
     avoid="“Just add a zero”: say “6 tens is 60”. Counting in 1s inside each jar.",
     strands=["addition (fluency)", "doubling (last week)", "counting (last month)", "shape (last term)"],
     checks=["Count in 10s: 10, 20, 30, 40.", "3 rods of 10 = 30.", "2 × 5 = 10 (equal groups)."],
-    gate="if a student cannot count in 10s to 100, stop: run the TA pre-teach (count rods in 10s on a hundred square).",
+    gate="if a student cannot count in 10s to 100, stop: run the instructional assistant pre-teach (count rods in 10s on a hundred square).",
     vocab=[("times-table", "facts in order"), ("equal groups", "groups the same size"), ("multiply", "add equal groups")],
     words=["“How many groups? How many in each group?”", "“Count in 10s.”", "“___ groups of 10 is ___ tens.”", "“What do you notice about the answers?”"],
     routine="Count the groups, say “10 in each”, count in 10s, write the fact.",
@@ -111,7 +111,7 @@ attach(L, {
           "Frame: “3 tens is 30.”", "Touch each rod as you count.", "Writing 3. Response: “How many cubes in 1 rod?”", tools=[{"k": "bundles", "tens": 3, "ones": 0}]),
         N("In this problem we use equal groups.", "2 groups of 5 is 10: 5, 10.", ["Count the jars: 2.", "5 in each.", "Count in 5s: 5, 10."],
           "Frame: “2 groups of 5 is 10.”", "Put 5 counters in each of 2 cups.", "Writing 7 (2 + 5). Response: “2 groups OF 5.”",
-          stuck="Gate: if equal groups are not secure, run the TA pre-teach first.", tools=[{"k": "equalgroups", "groups": 2, "each": 5}]),
+          stuck="Gate: if equal groups are not secure, run the instructional assistant pre-teach first.", tools=[{"k": "equalgroups", "groups": 2, "each": 5}]),
     ],
     "ido": [
         N("In this problem we count jars of cookies.", "6 jars of 10 is 6 tens, so 60.", ["Count the jars: 6.", "10 in each jar.", "Count in 10s to 60.", "Write 6 × 10 = 60."],

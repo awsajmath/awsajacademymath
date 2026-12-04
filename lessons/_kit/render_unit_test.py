@@ -54,7 +54,7 @@ VNAME = {'standard': 'Standard pacing', 'priority': 'Priority pacing', 'essentia
 VSHORT = {'standard': 'Standard', 'priority': 'Priority', 'essential': 'Essential', 'rung': 'Rung'}
 VPACE = {'standard': 4, 'priority': 3, 'essential': 2, 'rung': 2}
 VCOLOR = {'standard': '#1f5fa8', 'priority': '#a86a00', 'essential': '#2e7d4f', 'rung': '#6a3d9a'}
-FORMS = (('pre', 'Pre-assessment', 'Before the unit'), ('post', 'Post-assessment', 'After the unit'))   # visible: never "test"
+FORMS = (('pre', 'Pre-assessment', 'Before the unit'), ('post', 'Post-assessment', 'After the unit'))
 CAP = {'PK': 6, 'K': 8, 'G1': 8, 'G2': 8, 'G3': 8, 'G4': 8, 'G5': 8}       # about 8 minutes
 MIN_PER_ITEM = {'PK': 1.2, 'K': 1.0, 'G1': 1.0, 'G2': 1.0, 'G3': 1.0, 'G4': 1.0, 'G5': 1.0}
 PAGE_CAP = {'PK': 5, 'K': 5, 'G1': 5, 'G2': 5, 'G3': 4, 'G4': 4, 'G5': 4}
@@ -530,7 +530,7 @@ def gate(uid, tr, forms, by, tw, untested):
             L = l.L
             if L.get('enrichment'): add('FAIL', w, 'alignment', f'{L["id"]} is an enrichment lesson: never tested')
             if not l.published: add('FAIL', w, 'alignment', f'{L["id"]} is not published')
-            if l.week > tw[tr]: add('FAIL', w, 'alignment', f'{L["id"]} is taught in W{l.week:02d}, after the test week W{tw[tr]:02d}')
+            if l.week > tw[tr]: add('FAIL', w, 'alignment', f'{L["id"]} is taught in W{l.week:02d}, after the assessment week W{tw[tr]:02d}')
             lg = {'PK4': 'PK', 'Kindergarten': 'K'}.get(L['grade'], L['grade'].replace('Grade ', 'G'))
             if lg != g: add('FAIL', w, 'alignment', f'{L["id"]} is a {lg} lesson, not {g}')
             if not it['ccss']: add('FAIL', w, 'ccss', 'no CCSS code')
@@ -569,7 +569,7 @@ def gate(uid, tr, forms, by, tw, untested):
             if it['how'].startswith('as in the lesson'): add('WARN', w, 'numbers', f'no number to change: {it["source"]} of {L["id"]} as the lesson has it')
         need = {RT.base_code(c) for l in by[tr] for c in item_codes(l, g, uid) if on_grade(c, g) and lesson_candidates(l, uid)}
         for c in sorted({RT.base_code(c) for l in by[tr] for c in item_codes(l, g, uid) if on_grade(c, g)} - need):
-            if form == 'pre': add('WARN', name, 'coverage', f'{c}: its lessons have no problem that makes a test item (not tested)')
+            if form == 'pre': add('WARN', name, 'coverage', f'{c}: its lessons have no problem that makes an assessment item (not tested)')
         got = {RT.base_code(c) for it in its for c in it['ccss']}
         miss = sorted(need - got)
         if miss: add('FAIL', f'{name} {form}', 'coverage', f'misses {", ".join(miss)} (taught by this version\'s lessons)')
@@ -585,7 +585,7 @@ def gate(uid, tr, forms, by, tw, untested):
     for l in untested:
         if not item_codes(l, g, uid): add('WARN', name, 'no-ccss', f'"{l.title}" ({l.L["id"]}) has no CCSS code (nor its unit): not tested'); continue
         add('WARN', name, 'sampled', f'"{l.title}" ({l.L["id"]}, W{l.week:02d}) has no item: the 8-minute test samples the lessons'
-            if lesson_candidates(l, uid) else f'"{l.title}" ({l.L["id"]}, W{l.week:02d}) has no problem that makes a test item')
+            if lesson_candidates(l, uid) else f'"{l.title}" ({l.L["id"]}, W{l.week:02d}) has no problem that makes an assessment item')
     return F
 
 
@@ -673,7 +673,7 @@ def notes_html(uid, tr, form, its, by, tw, untested):
             '<th style="width:20mm">CCSS</th><th style="width:56mm">Source lesson (problem)</th><th>Read-aloud script</th></tr>')
     ra = 'Read every question aloud (PK4 to Grade 2: always). ' if g in READ_ALOUD else 'Read any question aloud when a student asks. '
     n_l = len(by[tr])
-    samp = (f' The test samples them: {len(untested)} of the lessons have no question of their own, and every standard they teach is on the test.'
+    samp = (f' The assessment samples them: {len(untested)} of the lessons have no question of their own, and every standard they teach is on the assessment.'
             if untested else '')
     when = ('Give it on the first day of the unit, before the first lesson.' if form == 'pre'
             else 'Give it on the last day of the unit, after the last lesson.')
@@ -689,7 +689,7 @@ def notes_html(uid, tr, form, its, by, tw, untested):
             f'<li>Every question is a problem from the lesson named in the table, drawn the same way, with new numbers. When a question is '
             f'wrong, that lesson teaches the skill.</li></ul>')
     if u.get('kind') == 'rung':
-        lead = (f'<p class="lead"><b>Intervention pathway rung test</b>: {H.escape(u["name"])}. This {fname.lower()} covers only the critical '
+        lead = (f'<p class="lead"><b>Intervention pathway rung assessment</b>: {H.escape(u["name"])}. This {fname.lower()} covers only the critical '
                 f'path of the rung: its {n_l} critical and connection lessons (power standard steps and the steps they need), and nothing '
                 f'else.{samp} About {len(its) * MIN_PER_ITEM[g]:.0f} minutes. '
                 f'{"Give it before the rung lessons start." if form == "pre" else "Give it after the last rung lesson."} No timer, no calculator.</p>'
@@ -800,7 +800,7 @@ def add_images(uid, plans, fc=None):
 # ------------------------------------------------------------------ items.json (for the Forms generator)
 def forms_json(uid, plans):
     u = unit_info(uid)
-    out = dict(about='Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no '
+    out = dict(about='Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no '
                      'student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper '
                      'copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.',
                unit=uid, name=u['name'], grade=u['grade'], strand=u['strand'], slug=slug(uid),
@@ -845,7 +845,7 @@ def plan_unit(uid):
         forms, untested = build_items(uid, tr, by, tw)
         if not forms['pre']: continue
         plans[tr] = dict(by=by, tw=tw[tr], twall=tw, lessons=by[tr], forms=forms, untested=untested)
-    if not plans: return None, 'no lesson of the unit on any pacing by its test week'
+    if not plans: return None, 'no lesson of the unit on any pacing by its assessment week'
     return plans, None
 
 
@@ -931,12 +931,12 @@ def write_page():
     nt = ''.join(f'<li><b>{u["unit"]}</b> {H.escape(u["name"])} ({u["weeks"]}): no lessons of its own on the calendar (its weeks review '
                  f'other units, or its lessons are enrichment), so no test.</li>' for u in notest)
     page = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-            f'<title>Unit Tests Review</title><meta name="robots" content="noindex"><style>{RT.PILOT_CSS}.bad{{color:#c0392b;font-weight:700}}</style></head><body><main>'
-            f'<h1>Unit tests: three pacings, pre and post</h1><p class="sub">Lesson-focused tests for every unit, PK4 to Grade 5. Each version '
+            f'<title>Unit Assessments Review</title><meta name="robots" content="noindex"><style>{RT.PILOT_CSS}.bad{{color:#c0392b;font-weight:700}}</style></head><body><main>'
+            f'<h1>Unit assessments: three pacings, pre and post</h1><p class="sub">Lesson-focused tests for every unit, PK4 to Grade 5. Each version '
             f'covers only the lessons that pacing teaches in the unit (Standard pacing 4 new lessons a week, Priority 3, Essential 2). Every '
             f'question is a problem from one of those lessons, drawn with the lesson\'s own picture, with new numbers; the CCSS code is printed '
             f'on every question. About 8 minutes each. Keys: answers, accepted forms, source lesson, read-aloud script, class record. '
-            f'{tot["units"]} units, {tot["tests"]} tests, {tot["items"]} questions ({tot["numbers"]} with new numbers). '
+            f'{tot["units"]} units, {tot["tests"]} assessments, {tot["items"]} questions ({tot["numbers"]} with new numbers). '
             f'Built {time.strftime("%Y-%m-%d")}.</p>'
             f'<div class="wrap"><table><tr><th>Grade</th><th>Unit</th><th>Standard pacing</th><th>Priority pacing</th><th>Essential pacing</th></tr>'
             f'{"".join(rows)}</table></div><h2>Units with no test</h2><ul>{nt}</ul>'
@@ -945,7 +945,7 @@ def write_page():
     p = os.path.join(OUT, 'index.json')
     data = json.load(open(p, encoding='utf-8')) if os.path.isfile(p) else {}
     data['unit_tests'] = dict(
-        about='Lesson-focused unit tests, every unit PK4-G5, three versions (Standard, Priority, Essential pacing), pre and post. '
+        about='Lesson-focused unit assessments, every unit PK4-G5, three versions (Standard, Priority, Essential pacing), pre and post. '
               'Built by lessons/_kit/render_unit_test.py; items from real lesson problems (tests/lesson_items.py).',
         generated=time.strftime('%Y-%m-%d'),
         units=[dict(unit=uid, name=d['name'], grade=d['grade'], strand=d['strand'], items=f'{d["slug"]}/items.json',
@@ -986,11 +986,11 @@ def write_report():
     """lessons/tests/ALIGNMENT.md from the built items.json (per unit and version: lesson -> week -> codes -> items), then
     the 27 Nov pilot pre-tests (render_test.py). Called by render_test.py too."""
     B_ = built(); order = _ord()
-    intro = ['# Unit test alignment', '',
+    intro = ['# Unit assessment alignment', '',
              'Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused test per unit in three versions, one per '
              'pacing; pre and post). Per unit and version: the lessons that pacing\'s calendar (index.html PACING) gives it in the unit by '
-             'its test week, their week and codes, and the questions (pre / post number) made from each. Enrichment lessons are never '
-             'tested. "sampled" = the 8-minute test has no question from that lesson; every on-grade standard is still on the test.', '']
+             'its assessment week, their week and codes, and the questions (pre / post number) made from each. Enrichment lessons are never '
+             'tested. "sampled" = the 8-minute test has no question from that lesson; every on-grade standard is still on the assessment.', '']
     body, gsum = [], {}
     for uid, d in sorted(B_.items(), key=lambda kv: (GRADES.index(kv[1]['grade']), order.get(kv[0], 999))):
         body += [f'## {uid} {d["name"]}', '', '| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |',
@@ -1028,7 +1028,7 @@ def write_report():
         RT.write_alignment(RT.all_units(), tmp)
         pilot = open(tmp, encoding='utf-8').read().split('\n', 1)[1]
         os.remove(tmp)
-        out += ['---', '', '# Pilot pre-tests and diagnostic (render_test.py, 27 Nov)', pilot]
+        out += ['---', '', '# Pilot pre-assessments and diagnostic (render_test.py, 27 Nov)', pilot]
     except Exception as e:
         out += ['', f'(pilot section not written: {type(e).__name__})']
     open(path, 'w', encoding='utf-8').write('\n'.join(out) + '\n')

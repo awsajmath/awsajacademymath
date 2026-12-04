@@ -89,7 +89,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Saying a numerator can only be 1. Naming fractions of unequal parts. Comparing fractions (later step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, add 2-digit numbers, money in dirhams, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a unit fraction: 1/4.</li><li>Count equal parts: 6.</li><li>Equal parts: No.</li></ul>
-<div class="dnm"><b>Gate:</b> if students think a fraction can only shade 1 part, stop. Show 2 of 3 shaded and name it 2/3 first (TA pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> if students think a fraction can only shade 1 part, stop. Show 2 of 3 shaded and name it 2/3 first (instructional assistant pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>denominator</b> = all the equal parts</li><li><b>numerator</b> = the parts we count</li><li><b>non-unit fraction</b> = numerator more than 1</li></ul>
 <h4>Teacher words</h4><ul><li>“How many equal parts altogether? That is the denominator.”</li><li>“How many parts are shaded? That is the numerator.”</li><li>“Is the numerator 1? No? Then it is a non-unit fraction.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it.</p>""",

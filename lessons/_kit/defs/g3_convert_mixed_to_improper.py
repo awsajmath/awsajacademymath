@@ -139,7 +139,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>A bare “× then add” rule with no picture. Students only memorize it.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Parts in 1 whole: 5 fifths.</li><li>Count in the denominator: 3, 6, 9, 12, 15.</li><li>Mixed number or improper fraction: 1 3/4 is mixed.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot say how many parts are in 2 or 3 wholes, stay here. Run the TA pre-teach: bar models, 3 4/5 → 19/5 and 2 1/4 → 9/4, touch counting every part.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot say how many parts are in 2 or 3 wholes, stay here. Run the instructional assistant pre-teach: bar models, 3 4/5 → 19/5 and 2 1/4 → 9/4, touch counting every part.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction</li><li><b>improper fraction</b> = top the same as or greater than the bottom</li><li><b>convert</b> = write the same amount a different way (the amount does not change)</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole number? What is the fraction part?”</li><li>“How many parts in 1 whole? In all the wholes?”</li><li>“Now add the extra parts. Don't forget them.”</li></ul>
 <h4>Routine</h4><p>Read it, model it (split each whole, count the parts), say the stem, solve it, check it. Rehearse: choral, partner, alone.</p>""",

@@ -344,3 +344,52 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the card that shows zero.', correct_when='Points to the empty card; on each card: 4, 0, 2', tool={'k': 'dotcards', 'n': 0, 'layout': 'dice'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+from defs._pk_a import one  # noqa: E402
+_CNT = "Reteach the prerequisite: one touch, one number: line up 3 cubes. Touch each one and say 1, 2, 3. The last number is how many."
+_ZERO = "Reteach the prerequisite: zero means none: show an empty cup. “How many in the cup? None. Zero.”"
+_TAP = lambda n, ch, kind, lay: dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=ch, answer=n,
+                                     correct_when=f'Points to or taps {n}: {n}', tool={'k': 'countmat', 'n': n, 'kind': kind, 'layout': lay})
+# a partly worked We Do 1 (the I Do 1 type, count each one): the first 3 balls are counted (1, 2, 3); children count the last one and say how many
+add_problem(L, "wedo", dict(prompt="Count each ball.", svg=side(*[caption(one("ball", 90), t, fs=40) for t in ("1", "2", "3", "?")], gap=36),
+                            a="4. “I can see 4.”",
+                            notes="Partly worked: the first 3 balls are counted: 1, 2, 3. Children touch the last ball and say 4. All say: “I can see 4.”"),
+            dict(intro="In this problem we finish the last step.", point="We count on: 1, 2, 3, then the last ball is 4. The last number tells how many: 4.",
+                 steps=["Touch the first 3 balls and read: 1, 2, 3.", "Children touch the last ball: 4.", "Say: “I can see 4.”"],
+                 say="“1, 2, 3 are counted. Touch the last ball. How many?”", student="“I can see 4.”",
+                 ell="Frame: “I can see ___.”", tier2="Put a counter on each ball as you count.",
+                 watch="Saying 3 (the last number shown). Response: “Touch the last ball too. 1, 2, 3, 4.”", stuck=_CNT,
+                 tools=[{"k": "countmat", "n": 4, "kind": "ball", "layout": "line"}]),
+            _S(["Line up 4 balls (or cubes).", "Touch each one: 1, 2, 3, 4."], ["Point to each ball with a finger.", "The last number is 4."],
+               "“The last number tells how many: 4.”", [{"k": "countmat", "n": 4, "kind": "ball", "layout": "line"}, {"k": "fingers", "n": 4}]),
+            best=[bt.CM(4, "ball", "line"), bt.TF5(4), bt.NC(0, 5)], tools=(bt.CM(4, "ball", "line"), bt.TF5(4)),
+            nopencil=_TAP(4, [3, 4, 5], 'ball', 'line'), at=0)
+
+
+def _count(n, kind, word, pic, ch):
+    return (dict(stars=1, prompt=f"Count the {word}. Circle the number.", svg=stack(pic, numcards(ch, w=64, h=76, fs=54, gap=26, write=False), gap=24, write=True), a=str(n)),
+            dict(intro=f"In this problem we count the {word}.", steps=["Touch each one and count.", f"The last number is {n}.", f"Circle {n}."],
+                 point=f"★ Count each one once. The last number tells how many: {n}.", tell="“Touch and count.”", ell=f"Frame: “I can see {n}.”",
+                 tier2=f"Put a counter on each one as you count.", watch=f"Counting one twice. Response: “One touch, one number.”",
+                 stuck=_CNT, tools=[{"k": "countmat", "n": n, "kind": kind, "layout": "line"}]),
+            _S([f"Put out {n} cubes.", f"Touch each one and count: 1 to {n}."], ["Point to each picture as you count.", f"The last number is {n}. Circle {n}."],
+               f"“The last number tells how many: {n}.”", [{"k": "countmat", "n": n, "kind": kind, "layout": "line"}, {"k": "fingers", "n": n}]))
+
+
+# 3 ★ of one type in a row (the I Do 1 type, count and circle the number): 2 balls, and new 4 ducks and 5 dots; "0 dates" follows
+add_problem(L, "youdo", *_count(4, "duck", "ducks", line_of("duck", 4, s=70, gap=24), [3, 4, 5]), best=[bt.CM(4, "duck", "line"), bt.TF5(4), bt.NC(3, 5)],
+            tools=(bt.CM(4, "duck", "line"), bt.TF5(4)), nopencil=_TAP(4, [3, 4, 5], 'duck', 'line'), at=1)
+add_problem(L, "youdo", *_count(5, "dot", "dots", dplate(5, s=150), [3, 4, 5]), best=[bt.DC(5), bt.TF5(5), bt.NC(3, 5)],
+            tools=(bt.CM(5, "counter", "scatter"), bt.DC(5)), nopencil=_TAP(5, [3, 4, 5], 'dot', 'scatter'), at=2)
+fill_teacher(L, {
+    "prereq": [(None, None), (None, _CNT)],
+    "ido": [(None, _CNT), (None, _CNT)],
+    "wedo": [(None, None), (None, _ZERO), (None, _ZERO), (None, _CNT)],
+    "youdo": [(None, _CNT), (None, None), (None, None), (None, _ZERO), (None, "Reteach the prerequisite: the same amount: put 2 cubes next to 2 fingers. Match one to one: the same."),
+              (None, _ZERO)],
+    "exit": [("“Which card shows zero? How many on each card?”", _ZERO)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count. Circle the number." problems

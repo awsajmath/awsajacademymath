@@ -95,7 +95,7 @@ L["guide"] = guide(
     vocab=[("word form", "a number in words"), ("standard form", "a number in digits"), ("hyphen", "the short line in twenty-six")],
     words=["“What does each part between the commas tell you?”", "“Read the part, then say its label.”", "“Which places hold 0? We do not say them.”"],
     routine="Split at the commas, read each part, add its label, write it, check the 0s.",
-    route=["1,250,341 in words.", "Words to digits: 2,046,143 (the 0 in 046).", "4,326,509 with a part-whole model.",
+    route=["1,250,341 in words.", "Words to digits: 2,046,143 (the 0 in 046).", "We Do 1, partly worked: 3,140,256 with the first 2 parts in words; students write the last part.", "4,326,509 with a part-whole model.",
            "Teen words: 5,317,418.", "Half a million and three and a half million.", "Tiny: 7,010,005."],
     ido_watch=["<b>Writes 2,46,143:</b> “Each part has 3 digits. Forty-six is 046.”", "<b>Says “and”:</b> “No and. Say the label, then the next part.”"],
     talk="Partner A reads one part, partner B says its label; then swap and write the number.",
@@ -331,3 +331,56 @@ _sst(L, {
         ({"k": "pvchart", "digits": 4505604, "show": "hidden", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "partwhole", "whole": 4505604, "parts": [4000000, 505000, 604]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+
+
+def _bt(n, parts):
+    pv = {"k": "pvchart", "digits": n, "show": "hidden", "cols": C7}
+    return [pv, {"k": "arrowcards", "n": str(n)}, PW(n, list(parts))], (pv, PW(n, list(parts)))
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the millions and thousands parts are in words; students write the last part
+_pp = (3000000, 140000, 256)
+_b, _t = _bt(3140256, _pp)
+add_problem(L, "wedo", dict(prompt="Write 3,140,256 in words.", svg=pwl("3,140,256", ["3,000,000", "140,000", "256"], fs=36),
+                            work=fr("three million, one hundred forty thousand,") + WRD,
+                            a="three million, one hundred forty thousand, two hundred fifty-six",
+                            notes="Partly worked: the millions part and the thousands part are in words. Students write the last part: two hundred fifty-six."),
+            dict(intro="In this problem we finish the last step.", point="The first 2 parts are written: three million, one hundred forty thousand. The last part, 256, has no label: two hundred fifty-six.",
+                 steps=["Read the first 2 parts together: three million, one hundred forty thousand.", "Point to the last part: 256.", "Students write two hundred fifty-six (with a hyphen)."],
+                 say="“The first 2 parts are done. Read the last part: 256. Write it in words.”", student="“The last part is two hundred fifty-six.”",
+                 ell="Frame: “The last part is ___.” Number word card on the table.", tier2="Cover the first 2 parts. Build 256 with base 10 and say it.",
+                 watch="Writing “two five six” or adding “and”. Response: “Say the hundreds, then the tens and ones: two hundred fifty-six.”",
+                 stuck="Reteach the prerequisite: 3-digit numbers in words. Build 256 with base 10: two hundred, fifty-six.", tools=[PW(3140256, list(_pp))]),
+            _RW(3140256, _pp, "three million, one hundred forty thousand, two hundred fifty-six"), best=_b, tools=_t, at=0)
+# decision 7: 3 ★ problems of one type in a row (write a number in words, with a part-whole picture)
+for _i, _n, _pp, _w in ((1, 5408190, (5000000, 408000, 190), "five million, four hundred eight thousand, one hundred ninety"),
+                        (2, 7362045, (7000000, 362000, 45), "seven million, three hundred sixty-two thousand, forty-five")):
+    _b, _t = _bt(_n, _pp)
+    add_problem(L, "youdo", dict(stars=1, prompt=f"Write {_n:,} in words.", svg=pwl(f"{_n:,}", [f"{x:,}" for x in _pp], fs=36), work=WRD2, a=_w),
+                dict(intro="In this problem we write words.", point=f"★ Read each part, then its label: {_w}.",
+                     steps=["Read each part.", "Say each label: million, thousand.", "Write the words with commas."],
+                     tell="“Stop at each comma. Say the label.”", ell="Frame: “___ million, ___ thousand, ___.”", tier2="Cover all but one part.",
+                     watch="Saying “and” or reading digit by digit. Response: “Read the whole part, then its label.”",
+                     stuck="Reteach the prerequisite: 3-digit numbers in words. Build the part with base 10 and say it.", tools=[PW(_n, list(_pp))]),
+                _RW(_n, _pp, _w), best=_b, tools=_t, at=_i)
+set_stars(L["youdo"][3], 2)     # words to digits and expanded form follow as ★★
+set_stars(L["youdo"][4], 2)
+_3 = "Reteach the prerequisite: 3-digit numbers in words. Build 326 with base 10: three hundred, twenty-six."
+_C = "Reteach the prerequisite: group in 3s from the right. Put digit cards in a chart and ring 3 cards from the ones."
+_D = "Reteach the prerequisite: each part has 3 digits. Write forty-six as 046 in a grouped chart."
+_V = "Reteach the prerequisite: the value of a digit. Build 2,046,143 on a grouped chart and point to each column."
+_H = "Reteach the prerequisite: half of 1,000,000. Fold a 0 to 1,000,000 paper strip in half: 500,000."
+fill_teacher(L, {
+    "prereq": [("“Say the hundreds. Then the tens and ones.”", None), ("“Start at the ones. Count 3. Comma.”", _C), ("“Which group is the 2 in?”", _V)],
+    "ido": [(None, _3), (None, _D)],
+    "wedo": [(None, None), ("“What is the middle part? Read each part, then its label.”", _3), ("“Listen: teen or -ty? Write each part.”", _D),
+             ("“Half a million is ___? Add it to 3 million.”", _H), ("“Read each part. Say the labels.”", _D)],
+    "youdo": [(None, _3), (None, _3), (None, _3), (None, _D), (None, "Reteach the prerequisite: expanded form. Write 3,704 in a chart and write the value under each digit."),
+              (None, _D), (None, _H), (None, _3), (None, _D), (None, _3)],
+    "exit": [("“Read it yourself. 3 digits in each part.”", _D), ("“Read it yourself. Read each part, then its label.”", _3)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write in words" problems

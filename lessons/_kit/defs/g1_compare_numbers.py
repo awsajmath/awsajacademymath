@@ -125,6 +125,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Compares the ones first:</b> “Tens first. Cover the ones.”</li><li><b>Reverses the symbol:</b> “The open side faces the greater number.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the sentence, partner B writes the symbol. Swap each time.</p>
 <h4>Watch for</h4><ul><li><b>Same tens, then stops:</b> “The tens are the same. Now look at the ones.”</li><li><b>Compares 60 + 7 with 87 as 60 and 87 only:</b> “Work out 60 + 7 first.”</li></ul>
+<p>We Do 1 is partly worked: the tens are compared (7 tens is more than 3 tens). Students write the sign.</p>
 <h4>If stuck</h4><p>Write both numbers in a Tens | Ones table.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 100 line and a Tens | Ones table on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: tens first, then ones, say the words, write the symbol. Leave the sums and the tens and ones words (★★) and the reasoning (★★★) until symbols are secure.</p>""",
@@ -446,3 +447,60 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='9 tens 9 ones, ___ > ___', correct_when='Says 9, 90 and 9 (or holds up the cards): 9 tens. 90 > 9', tool={'k': 'compare', 'a': 90, 'b': 9}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+
+
+def _sym(a, b):
+    """a "Write <, > or =." pair with Tens | Ones tables: its best tools, support tools and No writing way."""
+    sg = ">" if a > b else ("<" if a < b else "=")
+    return dict(best=[CM(a, b), {"k": "base10", "a": a, "b": b, "op": "show", "cols": ["T", "O"]}, B(a)],
+                tools=({"k": "base10", "a": a, "b": b, "op": "show", "cols": ["T", "O"]},
+                       {"k": "numberline", "from": min(a, b) // 10 * 10, "to": (max(a, b) // 10 + 1) * 10, "step": 10, "labels": "ends", "marks": [a, b]}),
+                nopencil=dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer=sg,
+                              correct_when=f'Shows {sg}: {a} {sg} {b}', tool=CM(a, b)))
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the tens are compared; students write the sign
+add_problem(L, "wedo", dict(prompt=SYM, svg=tabs(73, 37), work=eq("Tens: 7 and 3. 7 tens is more.") + eq("73 {S} 37"), a="73 > 37",
+                            notes="Partly worked: the tens are compared. Students write the sign."),
+            dict(intro="In this problem we finish the last step.", point="The tens are compared: 7 tens is more than 3 tens, so 73 is greater. Students write &gt;.",
+                 steps=["Read the done line together: tens 7 and 3.", "7 tens is more, so 73 is greater.", "Students write &gt;. The open side faces 73."],
+                 say="“7 tens is more than 3 tens. Which number is greater? Write the sign.”", student="“73 is greater than 37.”",
+                 ell="Frame: “___ is greater than ___.”", tier2="Build 73 and 37 with rods and cubes.",
+                 watch="Writing &lt; (looked at the ones: 3 and 7). Response: “Tens first. 7 tens or 3 tens?”",
+                 stuck="Reteach the prerequisite: more tens is more. Build 73 and 37 with rods and count the rods in each.",
+                 tools=[CM(73, 37), PV(73), PV(37)]),
+            _c(73, 37), at=0, **_sym(73, 37))
+# decision 7: 3 ★ "Write <, > or =." in a row (new 42 and 24, new 36 and 39, then the 3 pairs); the number line and words follow
+move(L, "youdo", 2, 0)
+for _a, _b, _at in ((42, 24, 0), (36, 39, 1)):
+    _same = _a // 10 == _b // 10
+    _w = ">" if _a > _b else "<"
+    add_problem(L, "youdo", dict(stars=1, prompt=SYM, svg=tabs(_a, _b), work=eq(f"{_a} {{S}} {_b}"), a=f"{_a} {_w} {_b}"),
+                dict(intro=f"In this problem we compare {_a} and {_b}.", point="★ " + ("The tens are the same, so compare the ones." if _same else "The tens decide."),
+                     steps=[f"Tens: {_a // 10} and {_b // 10}." + (" The same." if _same else ""), *([f"Ones: {_a % 10} and {_b % 10}."] if _same else []),
+                            f"{_a} is {'greater' if _a > _b else 'less'} than {_b}.", f"Write {_w}."],
+                     tell="“Tens first. Same tens? Then the ones.”", ell=f"Frame: “{_a} is {'greater' if _a > _b else 'less'} than {_b}.”", tier2="Cover the ones column first.",
+                     watch=(f"Writing &gt; or =. Response: “Same tens. Compare the ones: {_a % 10} and {_b % 10}.”" if _same else
+                            f"Writing &lt; (looked at the ones). Response: “Tens first. {_a // 10} tens or {_b // 10} tens?”"),
+                     stuck="Reteach the prerequisite: " + ("same tens, then compare the ones. Build both with rods and cubes and count the cubes." if _same else
+                                                           "more tens is more. Build both with rods and count the rods."),
+                     tools=[CM(_a, _b), PV(_a), PV(_b)]),
+                _c(_a, _b), at=_at, **_sym(_a, _b))
+_T = "Reteach the prerequisite: more tens is more. Build both numbers with rods and count the rods."
+_O = "Reteach the prerequisite: same tens, then compare the ones. Build both with rods and cubes and count the cubes."
+_N = "Reteach the prerequisite: further right on a number line is greater. Walk along a floor number line."
+_W = "Reteach the prerequisite: write the number first. 6 tens and 7 ones is 67: build it with rods and cubes."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: count on in 1s from a 10 on a number track: 31, 32, 33."), (None, _T)],
+    "ido": [(None, _T), (None, _T)],
+    "wedo": [(None, None), (None, _N), (None, _O), (None, _O), (None, _W)],
+    "youdo": [(None, None), (None, None), (None, _O), (None, _N), (None, _T), (None, _W), (None, _N), (None, _W), (None, _N),
+              (None, "Reteach the prerequisite: 10 ones make 1 ten. Swap 10 cubes for a rod.")],
+    "exit": [("“Read it yourself. Tens first, then ones.”", _O), ("“Read it yourself. How many is 9 tens?”", _W)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write <, > or =." problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

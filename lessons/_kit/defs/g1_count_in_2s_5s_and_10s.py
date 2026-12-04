@@ -84,7 +84,7 @@ L = dict(
         dict(stars=2, prompt="Circle the number that does not belong.",
              work=f'<p class="frame">Count in 2s:</p>{choices([2, 4, 6, 9, 10])}<p class="frame">Count in 5s:</p>{choices([15, 20, 26, 30, 35])}', a="9 · 26"),
         dict(stars=3, prompt="Count in 10s from 37, forwards and backwards.", work=eqs("37, {S}, {S}, {S}", "37, {S}, {S}, {S}"), a="47, 57, 67 · 27, 17, 7"),
-        dict(stars=3, prompt="Eva counts in 5s from 0. Will Eva say 32? How do you know?", work=yes_no() + lines(1),
+        dict(stars=3, prompt="Mariam counts in 5s from 0. Does Mariam say 32? Circle Yes or No. Then write why.", work=yes_no() + lines(1),
              a="No. Counting in 5s from 0, every number ends in 5 or 0. 32 ends in 2."),
     ],
     exit=[
@@ -111,6 +111,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts every cube in 1s:</b> “Each tower grows by 2. Say only the totals.”</li><li><b>Loses the count:</b> “Touch each group as you say it.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partners take turns: A says one number, B says the next. Swap for the next track.</p>
 <h4>Watch for</h4><ul><li><b>Says 15 when counting back in 2s from 18:</b> “Take away 2 from 16.”</li><li><b>Colors 15 then 25 but misses 20:</b> “Count in 5s aloud as you color.”</li></ul>
+<p>We Do 1 is partly worked: the towers are counted to 10. Students count the last tower and write 12.</p>
 <h4>If stuck</h4><p>Use the hundred square and hop with a finger.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a hundred square, counters and rods on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count forward in 2s, 5s and 10s from 0. Leave counting back (★★) and the reasoning (★★★) until forward counts are secure.</p>""",
@@ -183,7 +184,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we count in 10s from 37.", point="★★★ Count in 10s from any number.", steps="1. 37 add 10 is 47. 2. Then 57, 67. 3. 37 take away 10 is 27. 4. Then 17, 7.",
         tell="“The ones digit stays 7.”", ell="Frame: “10 more than ___ is ___.”", tier2="Use a hundred square: down for 10 more, up for 10 less.",
         watch="Writing 38, 39. Response: “Add 10, not 1.”", reveals="Counts in 10s off the decade. Skip if overloaded."),
-    _gd(intro="In this problem we decide if Eva will say 32.", point="★★★ Reason about the 5s pattern.", steps="1. Count in 5s: 25, 30, 35. 2. 32 is not said. 3. The 5s end in 5 or 0. 4. No.",
+    _gd(intro="In this problem we decide if Mariam says 32.", point="★★★ Reason about the 5s pattern.", steps="1. Count in 5s: 25, 30, 35. 2. 32 is not said. 3. The 5s end in 5 or 0. 4. No.",
         tell="“Look at the ones digit.”", ell="Frame: “No, because ___.”", tier2="Color the 5s on a hundred square.",
         watch="Saying yes because 32 is near 30. Response: “Is 32 colored?”", reveals="Uses the ones pattern. Skip if overloaded."),
 ]): p["guide"] = g
@@ -273,7 +274,7 @@ add_support(L, {
         S(["Build 37 with 3 rods and 7 cubes.", "Add a rod each time: 47, 57, 67.", "Build 37 again. Take a rod away each time: 27, 17, 7."], ["On a 100 square, move down 1 row for 10 more.", "Move up 1 row for 10 less."],
           "“10 more: 1 more ten. The ones stay 7.”", [{"k": "hundred", "shade": [7, 17, 27, 37, 47, 57, 67]}, {"k": "bundles", "tens": 3, "ones": 7}]),
         S(["Count in 5s with counters on a 100 square: 25, 30, 35.", "Look for a counter on 32."], ["Color the 5s to 40.", "Is 32 colored?"],
-          "“5s end in 5 or 0. 32 ends in 2, so Eva does not say it.”", [H(5, window=[21, 40])]),
+          "“5s end in 5 or 0. 32 ends in 2, so Mariam does not say it.”", [H(5, window=[21, 40])]),
     ],
     "exit": [
         S(["Make plates of 5 counters.", "Count in 5s from 60."], ["Draw jumps of 5 from 60 to 85."], "“70, 75, 80, 85.”", [NL(60, 85, 5, 60, 5)]),
@@ -429,3 +430,76 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [71, 72, 73], 'answer': 72, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [61, 62, 63], 'answer': 62, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [51, 52, 53], 'answer': 52, 'card': 'number'}], correct_when='Says 72, 62 and 52 (or holds up the cards): 72, 62, 52', tool={'k': 'hundred', 'shade': [52, 62, 72, 82]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+
+def _over(top, bottom, gap=14):
+    """the picture centered over its number track, as one write-in picture (the slide shows the done counts too)."""
+    import re as _r
+    import svg as _s
+    def wh(x): return float(_r.search(r'width="([\d.]+)"', x).group(1)), float(_r.search(r'height="([\d.]+)"', x).group(1))
+    (w1, h1), (w2, h2) = wh(top), wh(bottom)
+    W = max(w1, w2)
+    def place(x, w, y, h):
+        vb = _r.search(r'viewBox="([^"]+)"', x).group(1)
+        inner = _r.sub(r"^<svg[^>]*>|</svg>$", "", x)
+        return f'<svg x="{(W - w) / 2}" y="{y}" width="{w}" height="{h}" viewBox="{vb}">{inner}</svg>'
+    return _s._svg(W, h1 + gap + h2, place(top, w1, 0, h1) + place(bottom, w2, h1 + gap, h2)).replace('<svg ', '<svg data-write="1" ', 1)
+
+
+
+def _cnt(step, n, total=None):
+    """count n groups of step: best tools, support tools and No writing way (the last count is the answer)."""
+    total = total or step * n
+    nlt = NL(0, total, step, 0, n)
+    return dict(best=[nlt, {"k": "equalgroups", "groups": n, "each": step, "total": total}, {"k": "countingstick", "step": step, "from": 0}],
+                tools=({"k": "equalgroups", "groups": n, "each": step, "total": total}, nlt),
+                nopencil=dict(mode='hold_up', card='number', prompt='Show the last number with your number cards.', choices=[total - 1, total, total + step],
+                              answer=total, correct_when=f'Shows {total} (the number cards): {total}', tool=nlt))
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the towers are counted in 2s to 10; students count the last tower
+add_problem(L, "wedo", dict(prompt="Count the cubes in 2s.", svg=_over(cube_towers(2, 6, s=20, nums=False), trk([2, 4, 6, 8, 10, None], **T)), a="12",
+                            notes="Partly worked: the first 5 towers are counted (2, 4, 6, 8, 10). Students count the last tower and write 12."),
+            dict(intro="In this problem we finish the last step.", point="The first 5 towers are counted in 2s: 2, 4, 6, 8, 10. The last tower has 2 more: 12.",
+                 steps=["Read the done numbers together, a finger on each tower: 2, 4, 6, 8, 10.", "Touch the last tower: 2 more.", "Students write 12."],
+                 say="“The towers are counted to 10. Touch the last tower. 2 more than 10 is ___?”", student="“2, 4, 6, 8, 10, 12.”",
+                 ell="Clap on each number.", tier2="Build the towers with real cubes.", watch="Writing 11. Response: “Each tower has 2 more. Add 2, not 1.”",
+                 stuck="Reteach the prerequisite: count in 2s with pairs. Put out pairs of cubes and say only the totals: 2, 4, 6.",
+                 tools=[NL(0, 12, 2, 0, 6), {"k": "equalgroups", "groups": 6, "each": 2, "total": 12}]),
+            S(["Build towers of 2, 4, 6, 8, 10 and 12 cubes.", "Say the count for the first 5 towers.", "The last tower has 2 more: 12."],
+              ["Draw the towers as bars.", "Write 2, 4, 6, 8, 10 under them. Write the last one."], "“10, then 2 more is 12.”",
+              [NL(0, 12, 2, 0, 6), {"k": "rekenrek", "beads": 20, "show": 12}]),
+            at=0, **_cnt(2, 6))
+# decision 7: 3 ★ "Count the ... in 2s / 5s / 10s." picture problems in a row (the I Do type); the tracks follow
+for _pr, _sv, _tr, _a, _st, _n, _at, _what in (
+        ("Count the counters in 5s.", groups(4, 5), [5, 10, None, None], "15, 20", 5, 4, 1, "plate"),
+        ("Count the rods in 10s.", b10(60), [10, 20, None, None, None, None], "30, 40, 50, 60", 10, 6, 2, "rod")):
+    _cs = ", ".join(str(_st * (i + 1)) for i in range(_n))
+    add_problem(L, "youdo", dict(stars=1, prompt=_pr, svg=_sv, work=f'<div class="vis">{trk(_tr, **T)}</div>', a=_a),
+                dict(intro=f"In this problem we count the {_what}s in {_st}s.", point=f"★ Each {_what} is {_st}. Count in {_st}s: {_cs}.",
+                     steps=[f"Each {_what} is {_st}.", f"Touch each {_what} and count in {_st}s: {_cs}.", f"Write {_a}."],
+                     tell=f"“Add {_st} each time.”", ell=f"Frame: “I count in {_st}s.”", tier2=f"Touch each {_what} as you count.",
+                     watch=f"Counting each one in 1s. Response: “Say only the {_what} totals.”",
+                     stuck=f"Reteach the prerequisite: count in {_st}s with objects. " + ("Hold up a hand of 5 for each plate: 5, 10, 15." if _st == 5 else "Lay rods one at a time: 10, 20, 30."),
+                     tools=[NL(0, _st * _n, _st, 0, _n)]),
+                S([f"Put out {_n} {_what}s of {_st}." if _st == 5 else f"Lay {_n} ten rods in a row.", f"Touch each one and count in {_st}s: {_cs}."],
+                  [f"Draw jumps of {_st} on a number line.", "Write the numbers on top."], f"“Each {_what} is {_st}. {_cs}.”",
+                  [{"k": "equalgroups", "groups": _n, "each": _st, "total": _st * _n}, NL(0, _st * _n, _st, 0, _n)]),
+                at=_at, **_cnt(_st, _n))
+_2 = "Reteach the prerequisite: count in 2s with pairs of cubes. Say only the totals: 2, 4, 6."
+_5 = "Reteach the prerequisite: count in 5s with hands. Hold up a hand for each 5: 5, 10, 15."
+_10 = "Reteach the prerequisite: count in 10s with rods: 10, 20, 30."
+_B = "Reteach the prerequisite: count back in 1s on a number track, then hop back in the same jumps."
+fill_teacher(L, {
+    "prereq": [(None, _5), (None, None), (None, "Reteach the prerequisite: equal groups. Put 2 counters on each plate and count one plate.")],
+    "ido": [(None, _2), (None, _5), (None, _10)],
+    "wedo": [(None, None), (None, _2), (None, _5), (None, _B), (None, _5)],
+    "youdo": [(None, _2), (None, None), (None, None), (None, _2), (None, _5), (None, _10), (None, _B), (None, "Reteach the prerequisite: say the 2s and the 5s on a hundred square and listen for the odd one."),
+              (None, "Reteach the prerequisite: 10 more and 10 less on a hundred square: down 1 row, up 1 row."), (None, _5)],
+    "exit": [("“Read it yourself. Add 5 each time.”", _5), ("“Read it yourself. Take away 10 each time.”", "Reteach the prerequisite: 10 less on a hundred square: up 1 row.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ counting pictures (2s, 5s, 10s)
+for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

@@ -1,6 +1,6 @@
 """Kindergarten · Compare numbers to 20.
 Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 11 teaching slides, worksheet, answers, true or false,
-TA pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: named ten-frame panels to 20,
+instructional assistant pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: named ten-frame panels to 20,
 a 0 to 20 number line with ringed numbers, big write-in comparison circles and jars of sweets."""
 import svg
 from defs.k_number_bonds_to_10 import wshapes, wtowers
@@ -44,8 +44,8 @@ L = dict(
         stem="___ is greater than ___. ___ is less than ___.",
     ),
     ido=[
-        dict(prompt="Who made the greater number? Circle the name.", svg=nc(named([("Sam", 17), ("Max", 13)], cell=28)),
-             work=fr(pick("Sam", "Max")), a="Sam 17, Max 13. 17 is greater than 13. Sam.",
+        dict(prompt="Who made the greater number? Circle the name.", svg=nc(named([("Omar", 17), ("Hamad", 13)], cell=28)),
+             work=fr(pick("Omar", "Hamad")), a="Omar 17, Hamad 13. 17 is greater than 13. Omar.",
              notes="SAY: 'One full ten and 7 more: 17. One full ten and 3 more: 13.' Both have a ten, so look at the ones: 7 is more than 3. '17 is greater than 13.'"),
         dict(prompt="Circle 13 and 19 on the line. Write &lt;, &gt; or =.", calc=False, svg=line20(lo=10, hi=20, ring=(), unit=44, fs=28),
              work=big("13 {B} 19"),
@@ -60,8 +60,8 @@ L = dict(
              notes="ASK: 'What number is twenty?' Write 20 under the word. SAY: 'They are the same number. Twenty is equal to 20.'"),
         dict(prompt="Write &lt; or &gt;.", work=big("19 {B} 20"), a="19 &lt; 20",
              notes="Partners: A says the sentence ('19 is less than 20'), B writes the symbol. Use the number line: 20 is further along."),
-        dict(prompt="Jar B has more sweets than jar A. Jar B has fewer sweets than jar C. How many sweets could be in jar B?",
-             svg=jars([12, "?", 17]), work=fr("Jar B could have {B} sweets."), a="13, 14, 15 or 16 (any one)",
+        dict(prompt="Jar B has more candies than jar A. Jar B has fewer candies than jar C. How many candies are in jar B? Write 1 number.",
+             svg=jars([12, "?", 17]), work=fr("Jar B has {B} candies."), a="13, 14, 15 or 16 (any one)",
              notes="ASK: 'More than 12 and fewer than 17: what numbers are between?' Find 12 and 17 on the line. Point to 13, 14, 15, 16. Any one is right."),
     ],
     youdo=[
@@ -96,7 +96,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Writing the symbol before saying the words. Comparing the ones only (“8 is greater than 14”).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count on and back, 1 more and 1 less, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a teen number on ten frames: 16.</li><li>More cubes: the tower of 8.</li><li>Bigger number to 10: 9.</li></ul>
-<div class="dnm"><b>Gate:</b> if “more” and “bigger” are not secure, run the TA pre-teach first: a tower of 8 cubes and a tower of 3. “8 is greater than 3.” Then make 15 and 11 on ten frames.</div>""",
+<div class="dnm"><b>Gate:</b> if “more” and “bigger” are not secure, run the instructional assistant pre-teach first: a tower of 8 cubes and a tower of 3. “8 is greater than 3.” Then make 15 and 11 on ten frames.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>greater than</b> = more than</li><li><b>less than</b> = smaller than</li><li><b>equal to</b> = the same as</li></ul>
 <h4>Teacher words</h4><ul><li>“What number is shown? How many tens? How many ones?”</li><li>“Which is further along the number line?”</li><li>“Say the words first, then write the symbol.”</li></ul>
 <h4>Routine</h4><p>Build it, compare the tens then the ones, say “greater than” or “less than”, then write the symbol.</p>""",
@@ -117,7 +117,7 @@ for p, g in zip(L["prereq"], [
         watch="Counting every counter from 1 and losing track. Response: “The full frame is 10. Start at 10: 11, 12 ...”"),
     _gd(point="Compare two towers: more cubes.", say="“Which tower has more cubes?”", ell="Teach “more” with arms wide apart.", tier2="Build the two towers with real cubes and stand them side by side.",
         watch="Pointing to the shorter tower. Response: “Count each tower. Which number is more?”",
-        stuck="Gate: if this breaks, run the TA pre-teach (towers of 8 and 3) before the lesson."),
+        stuck="Gate: if this breaks, run the instructional assistant pre-teach (towers of 8 and 3) before the lesson."),
     _gd(point="Compare two numbers to 10.", say="“Which is bigger, 6 or 9?”", ell="Frame: “9 is bigger than 6.”", tier2="Find both on a 0 to 10 number line. Which is further along?",
         watch="Circling 6. Response: “Count to 9. Did you say 6 first? 9 comes later, so it is bigger.”"),
 ]): p["guide"] = g
@@ -140,7 +140,7 @@ for p, g in zip(L["wedo"], [
         tier2="Write 20 under the word.", watch="Circling greater than because it is a long word. Response: “Twenty means 20. Same number?”"),
     _gd(point="Write &lt; or &gt; after saying the words.", say="“Say it, then write it.”", student="“19 is less than 20.”", ell="Partner A says, partner B writes.",
         tier2="Use the 0 to 20 line for each pair.", watch="Writing 19 &gt; 20 (looks at the 9). Response: “Which is further along the line?”"),
-    _gd(point="Find numbers between two numbers.", say="“More than 12 and fewer than 17. What numbers are between?”", student="“Jar B could have 14 sweets.”", ell="Teach “between” with two hands and a counter in the middle.",
+    _gd(point="Find numbers between two numbers.", say="“More than 12 and fewer than 17. What numbers are between?”", student="“Jar B has 14 candies.”", ell="Teach “between” with two hands and a counter in the middle.",
         tier2="Cover 12 and 17 on the line; read the numbers in between.", watch="Writing 12 or 17. Response: “Is 17 fewer than 17?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -198,7 +198,7 @@ upgrade(L, {
              tools=[{"k": "numbertrack", "from": 0, "to": 10}]),
     ],
     "ido": [
-        dict(intro="In this problem Sam and Max make numbers on ten frames.", steps=["Count Sam's frames: 10 and 7 more is 17.", "Count Max's frames: 13.",
+        dict(intro="In this problem Omar and Hamad make numbers on ten frames.", steps=["Count Omar's frames: 10 and 7 more is 17.", "Count Hamad's frames: 13.",
              "Same ten. Compare the ones: 7 is more than 3.", "Say: “17 is greater than 13.”"], tools=[TF20(17), TF20(13)],
              point="Both numbers have 1 ten, so we compare the ones: 7 ones is more than 3 ones, so 17 is greater."),
         dict(intro="In this problem we find 13 and 19 on the number line.", steps=["Circle 13.", "Circle 19.", "19 is further along.", "Say: “13 is less than 19.” Write &lt;."],
@@ -425,14 +425,14 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[6, 9], answer=9, correct_when='Points to or taps 9: 9', tool={'k': 'compare', 'a': 6, 'b': 9}),
     ],
     "ido": [
-        dict(mode='point', prompt='Point to the answer.', correct_when='Points to Sam 17, Max 13. 17 is greater than 13. Sam.', tool={'k': 'compare', 'a': 17, 'b': 13}),
+        dict(mode='point', prompt='Point to the answer.', correct_when='Points to Omar 17, Hamad 13. 17 is greater than 13. Omar.', tool={'k': 'compare', 'a': 17, 'b': 13}),
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='13 is ___ 19.', correct_when='Says it: 13 < 19. 13 is less than 19. (13 is less than 19)', tool={'k': 'compare', 'a': 13, 'b': 19}),
     ],
     "wedo": [
         dict(mode='hold_up', card='word', prompt='Show the greater card or the smaller card.', choices=['greater', 'smaller'], answer='greater', correct_when='Shows greater: 18 is greater than 10.', tool={'k': 'compare', 'a': 18, 'b': 10}),
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='Twenty is ___ 20.', correct_when='Says it: Twenty is equal to 20.', tool={'k': 'numcards', 'from': 10, 'to': 20}),
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='19 is ___ 20.', correct_when='Says it: 19 < 20 (19 is less than 20)', tool={'k': 'compare', 'a': 19, 'b': 20}),
-        dict(mode='say', prompt='Tell me how many sweets could be in jar B.', frame='13, 14, 15 or ___', correct_when='Says it (or points while the adult says it): 13, 14, 15 or 16 (any one)', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [12, 17]}),
+        dict(mode='say', prompt='Tell me how many candies are in jar B.', frame='13, 14, 15 or ___', correct_when='Says it (or points while the adult says it): 13, 14, 15 or 16 (any one)', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [12, 17]}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to Ali 11, Noor 18. Noor made the greater number.', tool={'k': 'tenframe', 'count': 11, 'frames': 2}),
@@ -449,3 +449,53 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the more card or the less card.', choices=['more', 'less'], answer='less', correct_when='Shows less: 12 is less than 15.', tool={'k': 'compare', 'a': 12, 'b': 15}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _who(n1, a, n2, b, stars=None, done=False):
+    """the I Do 1 type: 2 children make numbers on ten frames; circle the name of the greater number. done: both numbers are written."""
+    big_n, big_a, small_a = (n1, a, b) if a > b else (n2, b, a)
+    work = (fr(f"{n1}: {a}. {n2}: {b}.") if done else "") + fr(pick(n1, n2))
+    p = dict(prompt="Who made the greater number? Circle the name.", svg=nc(named([(n1, a), (n2, b)], cell=24 if done else 20)), work=work,
+             a=f"{n1} {a}, {n2} {b}. {big_n} made the greater number.")
+    if stars: p["stars"] = stars
+    best = [TF20(a), TF20(b), CMP(a, b)]
+    tools = (TF20(a), TF20(b))
+    np = dict(mode='point', prompt='Point to the answer.', correct_when=f'Points to {big_n}: {big_a} is greater than {small_a}.', tool=CMP(a, b))
+    return p, C20(big_a, small_a, "greater than"), best, tools, np, big_n, big_a, small_a
+
+
+_TO = "Reteach the prerequisite: 1 ten and some ones. Fill 1 ten frame, then count on the ones: 11, 12, 13."
+_GT = "Reteach the prerequisite: greater and less within 10. Build 2 towers side by side: which is taller?"
+_NLX = "Reteach the prerequisite: order on a 0 to 20 line. Walk along a floor line: further along is greater."
+# decision 7: a partly worked We Do 1 (the I Do 1 type): Aisha 15 and Khalid 20; both numbers are written, students circle the name
+p, sup, best, tools, np, *_ = _who("Aisha", 15, "Khalid", 20, done=True)
+p["notes"] = "Partly worked: both numbers are counted and written (Aisha 15, Khalid 20). Students compare and circle Khalid."
+add_problem(L, "wedo", p,
+            dict(intro="In this problem we finish the last step.", point="Aisha has 15: 1 ten and 5 ones. Khalid has 20: 2 tens. 2 tens is more, so 20 is greater.",
+                 steps=["Read the first line together: Aisha 15, Khalid 20.", "Compare the tens: 1 ten and 2 tens.", "Students circle Khalid."],
+                 say="“Aisha has 15. Khalid has 20. Who made the greater number?”", student="“20 is greater than 15. Khalid.”",
+                 ell="Frame: “___ is greater than ___.”", tier2="Build 15 and 20 on real ten frames.",
+                 watch="Circling Aisha (5 ones looks like more). Response: “Count the full frames first.”", stuck=_TO, tools=[TF20(15), TF20(20)]),
+            sup, best=best, tools=tools, nopencil=np, at=0)
+# decision 7: 3 ★ problems of one type in a row (who made the greater number?): Ali and Noor, and new Mona and Rami, Salma and Yousef
+for args, at in ((("Mona", 14, "Rami", 19), 1), (("Salma", 16, "Yousef", 12), 2)):
+    p, sup, best, tools, np, big_n, big_a, small_a = _who(*args, stars=1)
+    add_problem(L, "youdo", p,
+                dict(intro=f"In this problem {args[0]} and {args[2]} make numbers.", point=f"★ Same ten. Compare the ones: {big_a} is greater than {small_a}.",
+                     steps=[f"Count {args[0]}'s frames.", f"Count {args[2]}'s frames.", "Same ten: look at the ones.", "Circle the name."],
+                     tell="“Count the full frame first. Then the ones.”", ell=f"Frame: “{big_n} has {big_a}. {big_a} is greater than {small_a}.”", tier2="Count on from 10 in each second frame.",
+                     watch="Circling the other name. Response: “Count again: which has more ones?”", stuck=_TO, tools=[TF20(args[1]), TF20(args[3])]),
+                sup, best=best, tools=tools, nopencil=np, at=at)
+fill_teacher(L, {
+    "prereq": [(None, _TO), (None, "Reteach the prerequisite: more. Build 2 real towers and match the cubes."), (None, _GT)],
+    "ido": [(None, _TO), (None, _NLX)],
+    "wedo": [(None, None), (None, _TO), (None, "Reteach the prerequisite: number words to 20. Match word cards to number cards."), (None, _NLX),
+             (None, "Reteach the prerequisite: numbers between. Find 12 and 17 on a track and point to the numbers between.")],
+    "youdo": [(None, _TO), (None, None), (None, None), (None, _NLX), (None, "Reteach the prerequisite: a number with a ten is greater. Build 16 and 8 on ten frames."),
+              (None, _TO), (None, _NLX), (None, "Reteach the prerequisite: number words to 20. Match word cards to number cards."), (None, _NLX), (None, _TO)],
+    "exit": [("“Read it yourself. Say it, then write the sign.”", _NLX), ("“Read it yourself. Circle the words.”", _NLX)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ “Who made the greater number?” problems

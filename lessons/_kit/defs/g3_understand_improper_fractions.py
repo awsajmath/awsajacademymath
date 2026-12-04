@@ -139,7 +139,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>A formal conversion rule (next steps). Build it from the picture.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, money, fractions, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Thirds in 1 whole: 3.</li><li>n/n = 1 whole: 4/4 = 1.</li><li>Count in unit fractions: 1/4, 2/4, 3/4, 4/4.</li></ul>
-<div class="dnm"><b>Gate:</b> if n/n = 1 whole is not secure, stay here. Run the TA pre-teach: count in thirds and fifths on a line to 3/3 and 5/5.</div>""",
+<div class="dnm"><b>Gate:</b> if n/n = 1 whole is not secure, stay here. Run the instructional assistant pre-teach: count in thirds and fifths on a line to 3/3 and 5/5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>improper fraction</b> = the numerator is the same as or greater than the denominator</li><li><b>numerator</b> = the top number: how many parts</li><li><b>denominator</b> = the bottom number: equal parts in 1 whole</li></ul>
 <h4>Teacher words</h4><ul><li>“How many thirds in 1 whole? In 2 wholes?”</li><li>“Count all the equal parts across the wholes.”</li><li>“Is the numerator the same as or greater than the denominator? Then it is improper.”</li></ul>
 <h4>Routine</h4><p>Read it, shade or count the parts, say the stem, write it, check.</p>""",
@@ -176,7 +176,7 @@ for p, g in zip(L["prereq"], [
         point="4/4 means all 4 of the 4 equal parts, so the whole bar is shaded: 1 whole.", say="“4 out of 4 quarters. Is the whole shaded?”",
         ell="Chorus: “4 quarters is 1 whole.”", tier2="Shade 4/4 of a strip.",
         watch="Writing 4. Response: “All 4 parts make one whole: 1.”",
-        stuck="Gate: if n/n = 1 is not secure, run the TA pre-teach before the lesson."),
+        stuck="Gate: if n/n = 1 is not secure, run the instructional assistant pre-teach before the lesson."),
     _gd(intro="In this problem we count in quarters.",
         steps=["Read 1/4, 2/4.", "The denominator stays 4.", "Count on the numerator: 3/4, 4/4."],
         tools=[{"k": "numberline", "from": 0, "to": 1, "den": 4, "labels": [0, 0.25, 0.5], "marks": [{"at": 0.75, "show": "?"}, {"at": 1, "show": "?"}], "answers": ["3/4", "4/4"]}, {"k": "fractionbar", "den": 4, "shaded": 2, "bars": 1}],

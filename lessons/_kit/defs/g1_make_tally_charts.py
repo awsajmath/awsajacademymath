@@ -77,7 +77,7 @@ L = dict(
              notes="ASK: “How many in a gate?” (5.) “6 is 5 and 1 more.”"),
         dict(prompt="Count the shapes. Complete the tally chart.", wide=True, svg=mixed(SH6, per=9, s=42, seed=7),
              work=vis(dtable(TCOLS, [["square", None, None], ["triangle", None, None], ["circle", None, None]], widths=TW)),
-             a="square 6, triangle 8, circle 4", notes="Test format: count each shape, cross it off, draw its mark. Check: 6 + 8 + 4 = 18 shapes."),
+             a="square 6, triangle 8, circle 4", notes="Assessment format: count each shape, cross it off, draw its mark. Check: 6 + 8 + 4 = 18 shapes."),
         dict(prompt="Are there more triangles or squares? Circle.", svg=CH6, work=choices(["triangles", "squares"]), a="triangles (8 is more than 6)",
              notes="Read the totals: 8 and 6. ASK: “Which is more?”"),
     ],

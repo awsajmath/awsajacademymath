@@ -76,7 +76,7 @@ L["guide"] = guide(
     avoid="Counting on in 1s on fingers; splitting the number the wrong way (8 + 5 as 4 + 1).",
     strands=["doubles (fluency)", "number bonds to 10 (last week)", "place value (last month)", "subtract (last term)"],
     checks=["6 + 4 = 10.", "10 + 3 = 13.", "5 = 2 + 3."],
-    gate="if a student does not know the bonds to 10, run the TA pre-teach first with a ten frame.",
+    gate="if a student does not know the bonds to 10, run the instructional assistant pre-teach first with a ten frame.",
     vocab=[("make 10", "fill a ten frame: 10 in all"), ("number bond", "2 numbers that make a number"), ("partition", "split a number into parts")],
     words=["“How many more to make 10?”", "“How many are left?”", "“Why is 10 + 3 easy?”"],
     routine="Fill the frame → say the bond → count what is left → 10 + the rest.",
@@ -110,7 +110,7 @@ attach(L, {
           "Frame: “10 + 3 = ___.”", "A full frame and 3 more.", "Writing 103. Response: “10 and 3 is 13.”", tools=[TF_T(10, 3)]),
         N("In this problem we partition 5.", "5 is 2 and 3: the parts make the whole.", ["Start at 2.", "Count on to 5: 3.", "Write 3."],
           "Frame: “5 is 2 and ___.”", "5 cubes; break off 2.", "Writing 7. Response: “The parts make 5.”",
-          stuck="Gate: if bonds to 10 are not secure, run the TA pre-teach.", tools=[PW_T(5, [2, "?"])]),
+          stuck="Gate: if bonds to 10 are not secure, run the instructional assistant pre-teach.", tools=[PW_T(5, [2, "?"])]),
     ],
     "ido": [
         N("In this problem we fill the ten frame.", "8 needs 2 more to fill the frame. Then 3 are left. 10 and 3 is 13.",

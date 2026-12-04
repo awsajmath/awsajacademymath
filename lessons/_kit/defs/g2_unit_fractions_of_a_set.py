@@ -102,7 +102,7 @@ L["guide"] = guide(
     avoid="Non-unit fractions (2 thirds of a set: next lesson). Bottom numbers beyond the known tables.",
     strands=["division (fluency)", "fractions (last week)", "multiplication (last month)", "addition (last term)"],
     checks=["12 ÷ 4 = 3.", "12 counters on 3 plates: 4 each.", "1 quarter: the whole is in 4 equal parts."],
-    gate="fraction of a set rests on division: if equal groups or tables are not secure, run the TA pre-teach (12 counters into 2, 3, 4 and 6 equal groups).",
+    gate="fraction of a set rests on division: if equal groups or tables are not secure, run the instructional assistant pre-teach (12 counters into 2, 3, 4 and 6 equal groups).",
     vocab=[("whole", "all of the set"), ("equal parts", "the same number in each part"), ("divide", "share into equal parts")],
     words=["“What is the whole?”", "“How many equal parts is the whole divided into?”", "“12 ÷ 4 = 3, so what is 1 quarter of 12?”"],
     routine="Read it, deal it into equal parts, say “___ in each part”, write it.",
@@ -133,7 +133,7 @@ attach(L, {
     "prereq": [
         N("In this problem we divide 12 by 4.", "12 shared into 4 equal groups is 3 in each.", ["Share 12 into 4 groups.", "3 in each.", "Write 3."], "Frame: “12 divided by 4 is 3.”",
           "12 counters on 4 plates.", "Writing 8 (12 − 4). Response: “Divide: share into 4 groups.”", tools=[EG(4, 3)],
-          stuck="Gate: if division facts are not secure, run the TA pre-teach (12 counters into equal groups)."),
+          stuck="Gate: if division facts are not secure, run the instructional assistant pre-teach (12 counters into equal groups)."),
         N("In this problem we share 12 onto 3 plates.", "Dealing one at a time makes 3 equal groups of 4.", ["Draw 1 on each plate.", "Go round again.", "Stop at 12: 4 each."],
           "Frame: “4 on each plate.”", "Real counters.", "Drawing 12 on one plate. Response: “Share them.”", tools=[EG(3, 4)]),
         N("In this problem we read the bottom number.", "The bottom number 4 means the whole is in 4 equal parts.", ["Look at the bottom number: 4.", "Write 4."],

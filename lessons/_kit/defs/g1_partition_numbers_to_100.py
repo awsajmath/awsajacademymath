@@ -124,7 +124,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Flexible partitioning (63 = 50 + 13): a later step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, counting, length, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a number from base 10: 35.</li><li>Tens in a number: 67 has 6 tens.</li><li>A missing part: 17 = 12 + 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if reading tens and ones from base 10 is not secure, run the TA pre-teach first (build 23 and 28, numbers to 50).</div>""",
+<div class="dnm"><b>Gate:</b> if reading tens and ones from base 10 is not secure, run the instructional assistant pre-teach first (build 23 and 28, numbers to 50).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split a number into parts</li><li><b>tens</b> = groups of 10: a rod</li><li><b>ones</b> = single cubes</li></ul>
 <h4>Teacher words</h4><ul><li>“How many tens? How many ones?”</li><li>“6 tens: what is that worth? Say sixty.”</li><li>“The whole goes on top. The parts go below.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Choral, partner, alone.</p>""",
@@ -153,7 +153,7 @@ for p, g in zip(L["prereq"], [
         point="Count the tens, then the ones.", say="“How many tens? How many ones?”",
         ell="Point: “rod, ten” and “cube, one”.", tier2="Build 35 with real rods and cubes.",
         watch="Writing 8 (counting every piece as 1). Response: “Each rod is 10. Count in tens.”",
-        stuck="Gate: if this is not secure, run the TA pre-teach (numbers to 50) first."),
+        stuck="Gate: if this is not secure, run the instructional assistant pre-teach (numbers to 50) first."),
     _gd(intro="In this problem we find the tens in 67.",
         steps=["Say 67.", "The first digit is the tens: 6.", "Write 6 tens."],
         tools=[T_PV(67), T_B(67)],
@@ -260,7 +260,7 @@ for p, g in zip(L["youdo"], [
         point="★★★ Words or numbers, either order: the parts still make 45.",
         tell="“Look out: the parts can swap places.”",
         ell="Read each model aloud.", tier2="Check one model at a time with base 10.",
-        watch="Leaving out D (parts swapped). Response: “Does 4 tens and 5 ones still make 45?”", stuck="Skip if overloaded."),
+        watch="Leaving out D (parts swapped). Response: “Does 4 tens and 5 ones still make 45?”", stuck="Reteach the prerequisite: the parts can swap places. Put 4 rods in one circle and 5 cubes in the other, then swap them: still 45. Skip if overloaded."),
     _gd(intro="In this problem we make a number with 2 cards and partition it.",
         steps=["Pick 2 cards: a tens digit and a ones digit.", "Say the number.", "Write it as tens + ones."],
         tools=[T_PV(59), T_PW(59, [50, 9])],
@@ -486,3 +486,48 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[57, 58, 59], answer=58, correct_when='Shows 58 (the number cards): 58', tool={'k': 'base10', 'a': 58, 'op': 'show', 'cols': ['T', 'O']}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_TENS = "Reteach the prerequisite: count rods in tens. Touch each rod: 10, 20, 30. The tens part is that number, not the digit."
+
+
+def _bpw(n, sec, at, wedo=False):
+    """partition n with base 10 beside a part-whole model (the I Do 1 type). wedo: partly worked, the tens part is written."""
+    t, o = n // 10, n % 10
+    if wedo:
+        prob = dict(prompt=f"Partition {n}.", svg=BPW(t, o, n, [t * 10, None]), work=fr(f"{t} tens is {t * 10}. Now the ones."), a=f"{o} ({n} = {t * 10} + {o})",
+                    notes=f"Partly worked: the tens part ({t * 10}) is written. Students count the ones and write {o}.")
+        note = dict(intro="In this problem we finish the last step.", say=f"“{t} tens is {t * 10}. It is done. Count the ones. Write the other part.”",
+                    student=f"“There are {t} tens and {o} ones. The number is {n}.”")
+    else:
+        prob = dict(stars=1, prompt="Complete the part-whole model.", svg=BPW(t, o, n, [None, None]), a=f"{t * 10} · {o}")
+        note = dict(intro=f"In this problem we partition {n}.", tell="“Write what the tens are worth, not just the digit.”")
+    note.update(point=f"★ Tens in one part, ones in the other: {n} = {t * 10} + {o}." if not wedo else f"The tens are one part ({t * 10}). The ones are the other part ({o}).",
+                steps=[f"Count the rods: {t} tens is {t * 10}.", f"Count the cubes: {o}.", f"Write {t * 10} and {o}."],
+                ell=f"Frame: “There are {t} tens and {o} ones.”", tier2=f"Build {n}; move the rods and cubes apart on a mat.",
+                watch=f"Writing {t} for the tens part. Response: “{t} rods: count in tens.”", stuck=_TENS, tools=[T_B(n), T_PW(n, ["?", "?"])])
+    add_problem(L, sec, prob, note, S_part(n), best=[T_PW(n, [t * 10, o]), T_B(n), T_PV(n)], tools=(T_B(n), T_PW(n, [t * 10, o])),
+                nopencil=dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[o - 1, o, o + 1], answer=o,
+                              correct_when=f'Shows {o} (fingers or the {o} card): {o}', tool=T_PW(n, [t * 10, o])) if wedo else
+                dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.',
+                     steps=[{'prompt': f'{n} = ___ + ...', 'choices': [t, t * 10, n], 'answer': t * 10, 'card': 'number'},
+                            {'prompt': f'{n} = {t * 10} + ___.', 'choices': [o - 1, o, o + 1], 'answer': o, 'card': 'fingers'}],
+                     correct_when=f'Shows {t * 10} and {o} (or holds up the cards): {t * 10} · {o}', tool=T_PW(n, [t * 10, o])), at=at)
+
+
+_bpw(56, "wedo", 0, wedo=True)     # decision 7: a partly worked We Do 1 (the I Do 1 type)
+_bpw(41, "youdo", 1)               # decision 7: 3 ★ "complete the part-whole model" problems in a row: 34, 41, 72
+_bpw(72, "youdo", 2)
+_D = "Reteach the prerequisite: the first digit is the tens. Put digit cards on a T | O chart and build the number with rods and cubes."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, _D), (None, "Reteach the prerequisite: a part-whole model. Count out the whole, move one part away, count the rest.")],
+    "ido": [(None, _TENS), (None, _TENS)],
+    "wedo": [(None, None), (None, _TENS), (None, _D), (None, "Reteach the prerequisite: the parts add back to the whole. Build 32 with rods and cubes and count it."), (None, _TENS)],
+    "youdo": [(None, _TENS), (None, None), (None, None), (None, "Reteach the prerequisite: count rods in tens, then count on the cubes: 10, 20 ... 50, 51, 52."),
+              (None, _D), (None, _D), (None, "Reteach the prerequisite: put the parts back together. 5 rods and 9 cubes: count in tens, then on."),
+              (None, _TENS), (None, None), (None, _D)],
+    "exit": [("“Read it yourself. How many tens? How many ones?”", _TENS), ("“Read it yourself. Tens first.”", _D)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "complete the part-whole model" problems
+for _p in L["wedo"][3:]: _p["extra"] = True        # taught on the slides; off the main sheet, so the ★ block fits

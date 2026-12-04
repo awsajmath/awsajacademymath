@@ -223,7 +223,7 @@ def export_pngs(slug, items, d, fc):
 
 
 def forms_json(slug, strand, items, images=None):
-    out = dict(about='Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One '
+    out = dict(about='Strand assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One '
                      'section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students '
                      'alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / '
                      'Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud '
@@ -291,9 +291,9 @@ def write_index(done, summary):
     units = {}                                     # strand -> grade -> unit ids (the site links each rung's unit tests)
     for u in U['units']: units.setdefault(u['strand_slug'], {}).setdefault(u['grade'], []).append(u['unit'])
     done = {s_: (old[s_]['strand'], old[s_]['files']) for s_ in order if s_ in old}
-    data['strand_tests'] = dict(layout_by_strand=lay,about='Strand tests (placement), one per strand, Forms A and B (alternate them from unit to unit), PK4 to Grade 5, 3 items '
+    data['strand_tests'] = dict(layout_by_strand=lay,about='Strand assessments (placement), one per strand, Forms A and B (alternate them from unit to unit), PK4 to Grade 5, 3 items '
                                       'per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json. units: '
-                                      'the Strand Map units of each strand by grade (units.json), for the unit test links on '
+                                      'the Strand Map units of each strand by grade (units.json), for the unit assessment links on '
                                       'the Intervention strand pages.',
                                 generated=time.strftime('%Y-%m-%d'), units=units,
                                 strands=[dict(slug=s, strand=n, files=f) for s, (n, f) in done.items()])

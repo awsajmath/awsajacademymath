@@ -53,7 +53,7 @@ L = dict(
              notes="ASK: 'How many rows? How many in each row?' (3 × 4.) 'How many columns? How many in each?' (4 × 3.) Same 12 counters."),
         dict(prompt="Draw an array to show 3 + 3 + 3 + 3 + 3 = 15.", svg=blankbox(300, 160), work=eq("{S} × 3 = 15"),
              a="5 rows of 3 (or 3 rows of 5). 5 × 3 = 15.",
-             notes="ASK: 'How many 3s are added?' (5.) 'So draw 5 rows of 3.' Count in 3s to check: 3, 6, 9, 12, 15. Tests ask it this way."),
+             notes="ASK: 'How many 3s are added?' (5.) 'So draw 5 rows of 3.' Count in 3s to check: 3, 6, 9, 12, 15. Assessments ask it this way."),
         dict(prompt="Draw an array to show 7 × 3.", svg=blankbox(300, 160), work=eq("7 × 3 = {B}"), a="7 rows of 3 (or 3 rows of 7). 21.",
              notes="SAY: '7 × 3: 7 rows of 3.' Draw row by row. Count in 3s or add 7 + 7 + 7 for the columns: 21."),
     ],
@@ -84,7 +84,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Counter arrays: loop the rows, then the columns. Draw arrays from a repeated addition or a multiplication.</p>
 <h4>Avoid</h4><p>The word “commutative”. Big arrays to count in 1s.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add equal numbers: 5 + 5 + 5.</li><li>Equal groups: 3 groups of 2.</li><li>A row goes across.</li></ul>
-<div class="dnm"><b>Gate:</b> if repeated addition is shaky, run the TA pre-teach: make 3 rows of 4 counters and add the rows.</div>""",
+<div class="dnm"><b>Gate:</b> if repeated addition is shaky, run the instructional assistant pre-teach: make 3 rows of 4 counters and add the rows.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>row</b> = goes across ↔</li><li><b>column</b> = goes down ↕</li><li><b>array</b> = equal rows and equal columns</li></ul>
 <h4>Teacher words</h4><ul><li>“How many rows? How many in each row?”</li><li>“What addition do you see? What multiplication?”</li><li>“What do you notice?”</li></ul>
 <h4>Routine</h4><p>Loop it, add it, multiply it, say it.</p>""",
@@ -104,7 +104,7 @@ for p, g in zip(L["prereq"], [
         point="Repeated addition.", say="“5, 10, 15.”", ell="Count in 5s on fingers.", tier2="3 hands of 5.", watch="Writing 10. Response: “How many 5s?”"),
     _gd(intro="In this problem we count 3 groups of 2.", steps=["Each plate has 2.", "Count in 2s: 2, 4, 6."], tools=[{"k": "equalgroups", "groups": 3, "each": 2}],
         point="Equal groups.", say="“3 groups of 2.”", ell="Frame: “3 groups of 2 is ___.”", tier2="Counters on 3 plates.", watch="Writing 5. Response: “Count every counter.”",
-        stuck="Gate: if equal groups are shaky, run the TA pre-teach first."),
+        stuck="Gate: if equal groups are shaky, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we decide: row or column?", steps=["It goes across.", "Across is a row."], tools=[A(1, 5)],
         point="A row goes across.", say="“Across or down?”", ell="Sweep a hand across: “row”.", tier2="Lay a pencil along it.", watch="Circling column. Response: “Down is a column.”"),
 ]): p["guide"] = g
@@ -126,7 +126,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we write 2 multiplications for one array.", steps=["Rows: 3 rows of 4: 3 × 4 = 12.", "Columns: 4 columns of 3: 4 × 3 = 12."], tools=[A(3, 4)],
         point="One array, two multiplications, same total.", say="“Read it across. Now read it down.”", student="“3 × 4 = 12 and 4 × 3 = 12.”",
         ell="Frame: “___ rows of ___.”", tier2="Loop rows in one color, columns in another.", watch="Writing 3 × 4 twice. Response: “Now read the columns.”"),
-    _gd(intro="In this problem we draw an array for 3 + 3 + 3 + 3 + 3. Tests ask it this way.", steps=["Count the 3s: 5.", "Draw 5 rows of 3.", "Count: 15.", "5 × 3 = 15."],
+    _gd(intro="In this problem we draw an array for 3 + 3 + 3 + 3 + 3. Assessments ask it this way.", steps=["Count the 3s: 5.", "Draw 5 rows of 3.", "Count: 15.", "5 × 3 = 15."],
         tools=[A(5, 3), {"k": "grid", "cols": 8, "rows": 6}], point="Each 3 in the addition is one row of 3.", say="“How many 3s are added?”",
         student="“5 rows of 3. 5 × 3 = 15.”", ell="Point to each 3 and draw one row for it.", tier2="Place counters first, then draw.",
         watch="Drawing 3 rows of 3. Response: “Count the 3s in the addition.”"),
@@ -147,7 +147,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we write 2 multiplications.", steps=["Rows: 2 × 9 = 18.", "Columns: 9 × 2 = 18."], tools=[A(2, 9)],
         point="★★ One array, two multiplications.", ell="Frame: “___ rows of ___.”", tier2="Loop the rows, then the columns.", tell="“Read across, then down.”",
         watch="Same fact twice. Response: “Now read the columns.”"),
-    _gd(intro="In this problem we choose the multiplication. Tests ask it this way.", steps=["4 rows of 3.", "4 × 3 = 12.", "Circle a)."], tools=[A(4, 3)],
+    _gd(intro="In this problem we choose the multiplication. Assessments ask it this way.", steps=["4 rows of 3.", "4 × 3 = 12.", "Circle a)."], tools=[A(4, 3)],
         point="★★ Match a multiplication to an array.", ell="Read each choice aloud.", tier2="Count the array first.", tell="“Rows of how many?”",
         watch="Circling b) 4 + 3. Response: “4 rows OF 3.”"),
     _gd(intro="In this problem we draw an array for 2 + 2 + 2.", steps=["Count the 2s: 3.", "Draw 3 rows of 2.", "3 × 2 = 6."], tools=[A(3, 2), {"k": "grid", "cols": 6, "rows": 4}],

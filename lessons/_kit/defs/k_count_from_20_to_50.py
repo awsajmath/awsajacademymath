@@ -1,6 +1,6 @@
 """Kindergarten · Count from 20 to 50.
 Sources: WRM Y1 Spring Block 3 (Place value within 50) Step 1 teaching slides, worksheet, answers, true or false,
-TA pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a 21 to 50 hundred-square
+instructional assistant pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a 21 to 50 hundred-square
 window, base 10 that grows by one cube, and big number tracks forwards, backwards and with both ends missing."""
 import svg
 from lessons import SBOX, choices, yes_no
@@ -55,11 +55,11 @@ L = dict(
         dict(prompt="Complete the number track. Start from the numbers you know.", svg=trk([None, None, None, None, 19, 20, 21, None, None, None], cell=54, h=54, fs=25),
              a="15, 16, 17, 18 · 22, 23, 24",
              notes="ASK: 'Which numbers do we know?' (19, 20, 21). Count back from 19 to fill the left: 18, 17, 16, 15. Count on from 21 to fill the right."),
-        dict(prompt="Tiny counts up from 24 to 40. Circle the numbers Tiny will say.", work=choices([49, 29, 19, 39]), a="29, 39",
-             notes="ASK: 'Is 49 between 24 and 40?' (no, it is after 40). 'Is 19?' (no, before 24). Partners test each card on the hundred square."),
-        dict(prompt="Ron counts back from 43: “43, 42, 41, 40, 41, 42.” What mistake did Ron make?", svg=trk([43, 42, 41, 40, 41, 42], **T),
-             work=fr("After 40: {B}"), a="Ron turned around at 40 and counted forwards. Counting back, 40 then 39.",
-             notes="ASK: 'Forwards or backwards?' Point down. 'After 40, keep going down: 39, 38.' Ron changed direction at the ten."),
+        dict(prompt="Tiny counts up from 24 to 40. Circle the numbers Tiny says.", work=choices([49, 29, 19, 39]), a="29, 39",
+             notes="ASK: 'Is 49 between 24 and 40?' (no, it is after 40). 'Is 19?' (no, before 24). Partners check each card on the hundred square."),
+        dict(prompt="Rami counts back from 43: “43, 42, 41, 40, 41, 42.” What mistake does Rami make?", svg=trk([43, 42, 41, 40, 41, 42], **T),
+             work=fr("After 40: {B}"), a="Rami turns around at 40 and counts forwards. Counting back, 40 then 39.",
+             notes="ASK: 'Forwards or backwards?' Point down. 'After 40, keep going down: 39, 38.' Rami changes direction at the ten."),
         dict(prompt="Which number is <b>forty-one</b>? Circle it.", work=choices([14, 41, 40]), a="41",
              notes="Say both slowly: 'four-TEEN, for-TY-one.' ASK: 'Forty-one: 4 tens and 1 more.' Point to 41 on the hundred square."),
     ],
@@ -72,8 +72,8 @@ L = dict(
         dict(stars=2, prompt="Fill in the numbers.", work=frs("Before 31: {S}", "After 47: {S}", "After 39: {S}"),
              a="30 · 48 · 40"),
         dict(stars=3, prompt="This track counts backwards. Complete it.", svg=trk([None, None, None, 24, 23, None, None, None], **T2), a="27, 26, 25 · 22, 21, 20"),
-        dict(stars=3, prompt="Jo counts forwards from 21 to 36. Mo counts backwards from 36 to 21. Will they both say 29?",
-             work=fr("Jo says 29: " + pick("Yes", "No")) + fr("Mo says 29: " + pick("Yes", "No")), a="Yes and yes. 29 is between 21 and 36, so both say it."),
+        dict(stars=3, prompt="Mariam counts forwards from 21 to 36. Yousef counts backwards from 36 to 21. Do they both say 29?",
+             work=fr("Mariam says 29: " + pick("Yes", "No")) + fr("Yousef says 29: " + pick("Yes", "No")), a="Yes and yes. 29 is between 21 and 36, so both say it."),
     ],
     exit=[
         dict(wide=True, prompt="Count forwards. Complete the number track.", svg=trk([38, 39, None, None, 42], **T), work="", a="40, 41"),
@@ -91,16 +91,16 @@ L["guide"] = {
 <h4>Avoid</h4><p>Turning this into tens and ones (place value comes later). Turning around at a ten (40, 41 when counting back).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on to 20: 15, 16, 17, 18.</li><li>The number after 19 is 20.</li><li>Fourteen is 14, not 41.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting on and back to 20 is not fluent, stay here. Run the TA pre-teach: chant 0 to 20 and back, order shuffled 1 to 20 cards, find the hidden card.</div>""",
+<div class="dnm"><b>Gate:</b> if counting on and back to 20 is not fluent, stay here. Run the instructional assistant pre-teach: chant 0 to 20 and back, order shuffled 1 to 20 cards, find the hidden card.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>after</b> = the next number (1 more)</li><li><b>before</b> = the number just under (1 less)</li><li><b>forwards · backwards</b> = count on · count back (point up, point down)</li></ul>
 <h4>Teacher words</h4><ul><li>“What number comes after ___?”</li><li>“Are we counting forwards or backwards?”</li><li>“After 29 comes ... keep going the same way.”</li></ul>
 <h4>Routine</h4><p>Point to it, say it, move one box, write it.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Build 18 to 23 with base 10: one more cube each time.</li><li>Count on in 1s from 40 to 50.</li><li>Count back in 1s from 32.</li><li>Slow down at each ten.</li></ol>
 <h4>Watch for</h4><ul><li><b>Back to 20 after 29:</b> “After 29 is 30. The count keeps growing.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A points to a box and says forwards or backwards. B says the next number. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Says Tiny will say 49:</b> “Tiny stops at 40. Is 49 before 40?”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Says Tiny says 49:</b> “Tiny stops at 40. Is 49 before 40?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 1 to 50 grid on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: count on and back from 20 to 50, and say the number before and after. Leave the both-ends track and Jo and Mo (★★★) until one-ended tracks are secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: count on and back from 20 to 50, and say the number before and after. Leave the both-ends track and Mariam and Yousef (★★★) until one-ended tracks are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>40, 41: counts on across 40.</li><li>43 and 33: before and after past 20.</li></ul>
 <h4>Show call</h4><p>Show the track 36, 37, 38, 39, 14, 41, 42. “True or false? Which number is wrong?” (False: 14 should be 40.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -111,7 +111,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Count on to 20.", say="“Count on from 15.”", ell="Choral count with a finger on each box.", tier2="Use a 0 to 20 number line; hop one mark at a time.",
         watch="Starting again from 1. Response: “Start at 15. Say the next one.”"),
     _gd(point="After 19 comes 20.", say="“What comes after 19?”", ell="Frame: “After 19 comes 20.”", tier2="Fill two ten frames: 19, then one more makes 20.",
-        watch="Saying 10 or 110. Response: “19, then two full tens: twenty.”", stuck="Gate: if this breaks, run the TA pre-teach chant to 20 and back first."),
+        watch="Saying 10 or 110. Response: “19, then two full tens: twenty.”", stuck="Gate: if this breaks, run the instructional assistant pre-teach chant to 20 and back first."),
     _gd(point="Teen numbers: say and write them the right way round.", say="“Four-TEEN. Which card?”", ell="Say “fourteen” and “forty-one” slowly side by side.", tier2="Build 14 with 1 ten and 4 ones.",
         watch="Circling 41. Response: “Fourteen is 1 ten and 4. Which card starts with 1?”"),
 ]): p["guide"] = g
@@ -127,9 +127,9 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(point="Work outwards from the numbers you know.", say="“Which numbers do we know?”", student="“The number before 19 is 18.”", ell="Frame: “Before ___ is ___.”",
         tier2="Cover the right half while filling the left.", watch="Starting at 1 and counting up. Response: “Start at 19. Step one box left.”"),
-    _gd(point="Use the start and end of a count.", say="“Is 49 between 24 and 40?”", student="“Tiny will say 29.”", ell="Teach “between” with two hands.",
+    _gd(point="Use the start and end of a count.", say="“Is 49 between 24 and 40?”", student="“Tiny says 29.”", ell="Teach “between” with two hands.",
         tier2="Find 24 and 40 on the grid; slide a finger from one to the other.", watch="Circling 49 or 19. Response: “Where does Tiny start? Where does Tiny stop?”"),
-    _gd(point="Keep the same direction past a ten.", say="“Forwards or backwards?”", student="“After 40, Ron should say 39.”", ell="Point down for backwards.",
+    _gd(point="Keep the same direction past a ten.", say="“Forwards or backwards?”", student="“Counting back, 39 comes after 40.”", ell="Point down for backwards.",
         tier2="Move a counter back on the grid: 43, 42, 41, 40, 39.", watch="Writing 41. Response: “Backwards means smaller. 1 less than 40?”"),
     _gd(point="Forty-one is 41, not 14.", say="“for-TY-one.”", student="“Forty-one is 41.”", ell="Stretch the endings: four-TEEN, for-TY.",
         tier2="Build 41 with base 10: 4 tens and 1.", watch="Circling 14. Response: “Forty: 4 tens. Which card starts with 4?”"),
@@ -150,7 +150,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ A backwards track with both ends missing.", ell="Say the track aloud, going down.", tier2="Cover all but one empty box at a time.", steps=["The track goes down: 24, 23.", "Left side: 25, 26, 27.", "Right side: 22, 21, 20."],
         tell="“Find 24 and step out both ways.”", watch="Writing 21, 22, 23 on the left. Response: “Which way does this track go?”", reveals="Works outwards in both directions. Skip if overloaded."),
     _gd(point="★★★ Direction does not change the numbers you say.", ell="Frame: “Yes, because 29 is between 21 and 36.”", tier2="Count both ways on the grid with a finger.", steps=["Is 29 between 21 and 36?", "Yes.", "Both say 29."],
-        tell="“Forwards or backwards, you pass the same numbers.”", watch="Saying Mo will not say 29. Response: “Count back from 36. Do you pass 29?”", reveals="Sees that counting back says the same numbers. Skip if overloaded."),
+        tell="“Forwards or backwards, you pass the same numbers.”", watch="Saying Yousef does not say 29. Response: “Count back from 36. Do you pass 29?”", reveals="Sees that counting back says the same numbers. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Count on across 40.", reveals="40, 41. Students who write 14 or 310 need tomorrow's pre-teach.", ell="Read the numbers aloud.",
@@ -185,7 +185,7 @@ upgrade(L, {
     "wedo": [
         dict(intro="In this problem we start from the numbers we know.", steps=["Find 19, 20, 21.", "Count back from 19: 18, 17, 16, 15.", "Count on from 21: 22, 23, 24."], tools=[NT(15, 24, 15, 16, 17, 18, 22, 23, 24)]),
         dict(intro="In this problem Tiny counts from 24 to 40.", steps=["Find 24 and 40.", "Is each number between them?", "Circle 29 and 39."], tools=[HW(24, 29, 39, 40)]),
-        dict(intro="In this problem Ron counts back from 43.", steps=["Point down: backwards.", "43, 42, 41, 40.", "Then 39, not 41.", "Write 39."], tools=[NT(43, 37)]),
+        dict(intro="In this problem Rami counts back from 43.", steps=["Point down: backwards.", "43, 42, 41, 40.", "Then 39, not 41.", "Write 39."], tools=[NT(43, 37)]),
         dict(intro="In this problem we find forty-one.", steps=["Say for-TY-one slowly.", "Forty-one is 4 tens and 1 one.", "Circle 41."], tools=[{"k": "bundles", "tens": 4, "ones": 1}]),
     ],
     "youdo": [
@@ -196,7 +196,7 @@ upgrade(L, {
         dict(intro="In this problem we fill a backwards track.", tools=[NT(37, 32, 37, 33, 32)]),
         dict(intro="In this problem we say the number before or after.", tools=[HW(30, 31, 47, 48, 39, 40)]),
         dict(intro="In this problem a backwards track has both ends missing.", tools=[NT(27, 20, 27, 26, 25, 22, 21, 20)]),
-        dict(intro="In this problem Jo and Mo count different ways.", tools=[HW(21, 29, 36)]),
+        dict(intro="In this problem Mariam and Yousef count different ways.", tools=[HW(21, 29, 36)]),
     ],
     "exit": [
         dict(intro="In this problem we count forwards across 40.", steps=["Say 38, 39.", "Next: 40, 41.", "Check: 42 comes next."], tools=[NT(38, 42, 40, 41)]),
@@ -387,10 +387,10 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the numbers.', frame='30, 29, 28, ___.', correct_when='Says it (or points while the adult says it): 30, 29, 28, 27. The number before 30 is 29.', tool={'k': 'numbertrack', 'from': 32, 'to': 27, 'hide': [30, 29, 28, 27]}),
     ],
     "wedo": [
-        dict(mode='tap', card='number', prompt='Point to the numbers Tiny will say.', choices=[49, 29, 19, 39], answers=[29, 39], correct_when='Points to 29, 39', tool={'k': 'hundred', 'window': [21, 50], 'shade': [24, 29, 39, 40]}),
+        dict(mode='tap', card='number', prompt='Point to the numbers Tiny says.', choices=[49, 29, 19, 39], answers=[29, 39], correct_when='Points to 29, 39', tool={'k': 'hundred', 'window': [21, 50], 'shade': [24, 29, 39, 40]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[40, 41, 42], answer=41, correct_when='Points to or taps 41: 41', tool={'k': 'bundles', 'tens': 4, 'ones': 1}),
         dict(mode='say', prompt='Say the numbers.', frame='15, 16, 17, 18 · 22, 23, ___', correct_when='Says it (or points while the adult says it): 15, 16, 17, 18 · 22, 23, 24', tool={'k': 'numbertrack', 'from': 15, 'to': 24, 'hide': [15, 16, 17, 18, 22, 23, 24]}),
-        dict(mode='point', prompt='Point to the answer.', correct_when='Points to Ron turned around at 40 and counted forwards. Counting back, 40 then 39.', tool={'k': 'numbertrack', 'from': 43, 'to': 37, 'hide': []}),
+        dict(mode='point', prompt='Point to the answer.', correct_when='Points to Rami turns around at 40 and counts forwards. Counting back, 40 then 39.', tool={'k': 'numbertrack', 'from': 43, 'to': 37, 'hide': []}),
     ],
     "youdo": [
         dict(mode='say', prompt='Say the numbers.', frame='28, 29, 30, ___', correct_when='Says it (or points while the adult says it): 28, 29, 30, 31', tool={'k': 'numbertrack', 'from': 26, 'to': 31, 'hide': [28, 29, 30, 31]}),
@@ -407,3 +407,44 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the numbers.', frame='43 · ___', correct_when='Says it (or points while the adult says it): 43 · 33', tool={'k': 'hundred', 'window': [21, 50], 'shade': [43, 44, 32, 33]}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_ON = "Reteach the prerequisite: count on to 20. Chant 10 to 20 along a track, pointing to each box."
+_TN = "Reteach the prerequisite: a new ten. Build 29 with rods and cubes, add 1 cube: 10 cubes make a rod, 30."
+_BK = "Reteach the prerequisite: count back from 20. Chant 20 to 10 along a track, pointing to each box."
+# decision 7: a partly worked We Do 1 (the I Do 1 type): count forwards 38, 39, 40, 41 are done across the ten; students write 42
+add_problem(L, "wedo", dict(prompt="Count forwards. Complete the number track.", svg=trk([38, 39, 40, 41, None], **T), a="42",
+                            notes="Partly worked: 38, 39, 40, 41 are written, across the ten. Students write the last number, 42."),
+            dict(intro="In this problem we finish the last step.", point="1 more each time: 38, 39, then a new ten, 40, 41. The next number is 42.",
+                 steps=["Read the track together: 38, 39, 40, 41.", "Point to the empty box: 1 more than 41.", "Students write 42."],
+                 say="“38, 39, 40, 41. What comes next?”", student="“The number after 41 is 42.”", ell="Frame: “The number after 41 is ___.”",
+                 tier2="Build 41 with 4 rods and 1 cube. Add 1 cube.", watch="Writing 50 or 32. Response: “1 more. Say it: 41, 42.”",
+                 stuck=_ON, tools=[NT(38, 42, 42), HW(38, 39, 40, 41, 42)]),
+            S(["Build 41 with 4 rods and 1 cube.", "Add 1 cube: 42."], ["Draw the track 38 to 42.", "Hop 1 box: write 42."], "“After 41 comes 42.”", [B10(4, 1), NT(38, 42, 42)]),
+            best=[{"k": "numbertrack", "from": 38, "to": 42, "hide": [42]}, {"k": "hundred", "window": [21, 50], "shade": [38, 39, 40, 41]}, B10(4, 1)],
+            tools=(B10(4, 1), {"k": "numbertrack", "from": 38, "to": 42, "hide": [42]}),
+            nopencil=dict(mode='say', prompt='Say the number.', frame='___', correct_when='Says it (or points while the adult says it): 42', tool={'k': 'numbertrack', 'from': 38, 'to': 42, 'hide': [42]}),
+            at=0)
+# decision 7: 3 ★ problems of one type in a row (count forwards, complete the track): 26 and 45, and a new 33 to 38
+add_problem(L, "youdo", dict(stars=1, prompt="Count forwards. Complete the number track.", svg=trk([33, 34, None, None, None, None], **T), a="35, 36, 37, 38"),
+            dict(intro="In this problem we count forwards from 33.", point="★ 1 more each time: 35, 36, 37, 38.", steps=["Say 33, 34.", "Count on 1 each box.", "Write 35, 36, 37, 38."],
+                 tell="“1 more each time.”", ell="Frame: “The number after 34 is 35.”", tier2="Build 34 with rods and cubes; add 1 cube each time.",
+                 watch="Writing 44 (10 more). Response: “1 more, not 10 more.”", stuck=_ON, tools=[NT(33, 38, 35, 36, 37, 38)]),
+            S(["Build 34 with 3 rods and 4 cubes.", "Add 1 cube each time: 35, 36, 37, 38."], ["Draw the track.", "Hop 1 box each time and write the number."], "“1 more each time: 35, 36, 37, 38.”",
+              [B10(3, 4), NT(33, 38, 35, 36, 37, 38)]),
+            best=[{"k": "numbertrack", "from": 33, "to": 38, "hide": [35, 36, 37, 38]}, {"k": "hundred", "window": [21, 50], "shade": [33, 34]}, B10(3, 4)],
+            tools=(B10(3, 4), {"k": "numbertrack", "from": 33, "to": 38, "hide": [35, 36, 37, 38]}),
+            nopencil=dict(mode='say', prompt='Say the numbers.', frame='35, 36, 37, ___', correct_when='Says it (or points while the adult says it): 35, 36, 37, 38',
+                          tool={'k': 'numbertrack', 'from': 33, 'to': 38, 'hide': [35, 36, 37, 38]}),
+            at=2)
+fill_teacher(L, {
+    "prereq": [(None, _ON), (None, None), (None, "Reteach the prerequisite: teen numbers. Say four-TEEN and match it to 14 on a track.")],
+    "ido": [(None, _TN), (None, _BK)],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: between. Find 24 and 40 on the hundred square; point to the numbers between."),
+             (None, "Reteach the prerequisite: 4 tens and 1 more. Build 41 with 4 rods and 1 cube."), (None, _ON), (None, _BK)],
+    "youdo": [(None, _TN), (None, _ON), (None, None), (None, _BK), (None, _ON), (None, _BK), (None, _TN), (None, _BK),
+              (None, "Reteach the prerequisite: between. Point to 21 and 36 on the hundred square; is 29 between?")],
+    "exit": [("“Read it yourself. 1 more each time.”", _TN), ("“Read it yourself. Before, then after.”", _BK)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ “count forwards” tracks

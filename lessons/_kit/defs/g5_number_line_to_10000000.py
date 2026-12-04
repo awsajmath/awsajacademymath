@@ -90,7 +90,7 @@ L["guide"] = guide(
     words=["“What are the values at the start and the end?”", "“What is the difference? How many intervals?”", "“Difference ÷ intervals: what is each worth?”",
            "“Where is the midpoint? Half of a million is ___?”"],
     routine="Read the ends, find one interval, say the stem, then mark or read the point.",
-    route=["0 to 10,000,000 in 10: 1,000,000 each.", "0 to 1,000,000: the same structure.", "5 intervals: 2,000,000 each.",
+    route=["0 to 10,000,000 in 10: 1,000,000 each.", "0 to 1,000,000: the same structure.", "5 intervals: 2,000,000 each.", "We Do 1, partly worked: 0 to 1,000,000 in 5; each interval (200,000) is found; students write 600,000.",
            "5,000,000 to 10,000,000 in 4: 1,250,000 each.", "Midpoints and estimates.", "Fix Tiny's midpoint."],
     ido_watch=["<b>Counts 11 marks:</b> “Count the jumps between the marks.”", "<b>Assumes 1,000,000 jumps on a 5-part line:</b> “Read the ends. Divide.”"],
     talk="Partner A reads the end points and the difference. Partner B counts the intervals and divides. Both say the stem.",
@@ -339,3 +339,53 @@ _sst(L, {
         ({"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": 500000}, {"k": "numberline", "from": 3000000, "to": 4000000, "step": 500000, "labels": "all", "marks": [3500000]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+_C7 = ["M", "HTh", "TTh", "Th", "H", "T", "O"]
+
+
+def _bt(a, b, k, at):
+    each = (b - a) // k
+    line = {"k": "numberline", "from": a, "to": b, "step": each, "labels": "all"}
+    pv = {"k": "pvchart", "cols": _C7, "digits": each}
+    return [line, pv, {"k": "arrowcards", "n": str(each)}], (pv, dict(line, marks=[at]))
+
+
+# decision 7: a partly worked We Do 1 (the I Do 2 and 3 type): the interval is found; students write the number at the arrow
+_b, _t = _bt(0, 1000000, 5, 600000)
+add_problem(L, "wedo", dict(wide=True, prompt="Write the number at the arrow.", svg=nl(0, 1000000, 5, labels="ends", arrows=(600000,)),
+                            work=fr("Each interval is worth 200,000.") + fr(ARR), a="600,000",
+                            notes="Partly worked: each interval (200,000) is found. Students count 3 intervals and write the number."),
+            dict(intro="In this problem we finish the last step.", point="1,000,000 ÷ 5 = 200,000, so each interval is 200,000. The arrow is 3 intervals from 0: 600,000.",
+                 steps=["Read the first line: each interval is worth 200,000.", "Count the gaps to the arrow: 200,000, 400,000, 600,000.", "Students write 600,000."],
+                 say="“Each interval is 200,000. Count the gaps to the arrow. What number is it?”", student="“The arrow points to 600,000.”",
+                 ell="Frame: “The arrow points to ___.”", tier2="Write 200,000 in each gap first. Count on with a finger.",
+                 watch="Writing 300,000 (counts 100,000 a gap) or 3. Response: “Each gap is 200,000. Count in 200,000s.”",
+                 stuck="Reteach the prerequisite: count in equal steps on a number line. Count in 2s on a 0 to 10 line in 5 gaps: 2, 4, 6.", tools=[NL(0, 1000000, 200000)]),
+            LS(0, 1000000, 5, "Count 3 parts: 600,000.", marks=[600000]), best=_b, tools=_t, at=0)
+# decision 7: 3 ★ problems of one type in a row (write the number at the arrow); a new one with 5 intervals
+_b, _t = _bt(0, 10000000, 5, 4000000)
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Write the number at the arrow.", svg=nl(0, 10000000, 5, labels="ends", arrows=(4000000,)), work=frs(EACH, ARR),
+                             a="2,000,000; 4,000,000"),
+            dict(intro="In this problem there are 5 intervals.", point="★ 10,000,000 ÷ 5 = 2,000,000. 2 gaps: 4,000,000.", steps=["Count the gaps: 5.", "Divide: 2,000,000.", "Count 2 gaps."],
+                 tell="“Count the gaps, not the marks.”", ell="Frame: “Each interval is worth 2,000,000.”", tier2="Count the gaps with a finger.",
+                 watch="Writing 2,000,000 (1 gap) or 4. Response: “How many gaps to the arrow?”",
+                 stuck="Reteach the prerequisite: 10,000,000 ÷ 5. Share 10 million counters into 5 groups: 2 million each.", tools=[NL(0, 10000000, 2000000)]),
+            LS(0, 10000000, 5, "Count 2 parts: 4,000,000.", marks=[4000000]), best=_b, tools=_t, at=2)
+set_stars(L["youdo"][3], 2)     # "Label the marks" follows as ★★
+_I = "Reteach the prerequisite: count the gaps, not the marks. On a 0 to 10 line in 5 gaps, touch each gap: 5 gaps, 2 each."
+_D = "Reteach the prerequisite: ÷ 10 moves the digits 1 place right. Show 1,000,000 ÷ 10 on a place value chart."
+_H = "Reteach the prerequisite: half of 1,000,000 is 500,000. Fold a 0 to 1,000,000 strip in half."
+fill_teacher(L, {
+    "prereq": [("“Move each digit 1 place right.”", None), ("“Half of 10 is 5. Half of 10 hundred thousands?”", _H), ("“Move each digit 1 place right.”", _D)],
+    "ido": [(None, _I), ("“Read the end point. What is each gap?”", _D), ("“Count the gaps. Divide.”", _I)],
+    "wedo": [(None, None), ("“What is the difference? How many gaps?”", _I), ("“Which marks is it between? Where is halfway?”", _H),
+             ("“What is half of 1,000,000?”", _H), ("“What is each interval worth?”", _I)],
+    "youdo": [(None, _I), (None, _D), (None, _I), (None, _D), (None, _I), (None, _H), (None, _D),
+              (None, "Reteach the prerequisite: difference means subtract. Count the gaps from A to B on the line."), (None, _H)],
+    "exit": [("“Read it yourself. Difference ÷ intervals.”", _I), ("“Read it yourself. Half of 1,000,000 is ___?”", _H)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write the number at the arrow" problems
+for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

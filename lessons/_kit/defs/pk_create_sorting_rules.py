@@ -354,3 +354,46 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say: “My rule is: all the ___.”?', frame='My rule is: all the ___.', correct_when='Says it (or points while the adult says it): the round button. “My rule is: all the buttons are stars.”', tool={'k': 'objects', 'items': [{'kind': 'star', 'n': 1, 'color': 'yellow'}, {'kind': 'star', 'n': 1, 'color': 'red'}, {'kind': 'ball', 'n': 1, 'color': 'blue'}, {'kind': 'star', 'n': 1, 'color': 'green'}], 'label': 'Picture counters: stars and a round button'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_SAME = "Reteach the prerequisite: what is the same: hold up 2 red cubes. “What is the same?” (red). Then 2 balls of different colors: “What is the same?” (balls)."
+_ODD = "Reteach the prerequisite: the same and not the same: put out 3 spoons and 1 cup. “Which one is not a spoon?”"
+# a partly worked We Do 1 (the I Do 1 type, guess my rule): the yellow buttons are in my set and the blue one is already out; children say the rule
+add_problem(L, "wedo", dict(prompt="Guess my rule.", svg=side(myset([("round4", YEL), ("square2", YEL), ("heart2", YEL), ("star2", YEL)], s=64, w=320, h=180),
+                                                              hoop([(B + "round2", BLU)], w=150, h=120, s=64, col="#9aa3ad"), gap=36),
+                            a="all the buttons are yellow. The blue button does not belong.",
+                            notes="Partly worked: the yellow buttons are in my set and the blue button is already out. Children say the rule: “My rule is: all the buttons are yellow.”"),
+            dict(intro="In this problem we finish the last step.", point="All the buttons in my set are yellow. The blue one is out because it is not yellow. My rule is: all yellow.",
+                 steps=["Point to each button in my set: yellow, yellow.", "Point to the button that is out: blue. It does not belong.", "Children say the rule."],
+                 say="“The blue button is out. What is the same in my set?”", student="“My rule is: all the buttons are yellow.”",
+                 ell="Frame: “My rule is: all ___.”", tier2="Put real buttons in a real hoop, one at a time.",
+                 watch="Saying “buttons” or “round”. Response: “Are they all round? Look at the color. What is the same?”", stuck=_SAME,
+                 tools=[_O("Sorting hoops: 4 yellow, 1 blue", ("cube", 4, "yellow"), ("cube", 1, "blue"))]),
+            _S(["Put 4 yellow buttons in a hoop and 1 blue one out.", "Hold up each one: “Yellow? Yes.”"], ["Point to each button in the set: yellow.", "Point to the blue one: not yellow."],
+               "“All yellow. My rule is: all the buttons are yellow.”", [_O("Sorting hoops: 4 yellow, 1 blue", ("cube", 4, "yellow"), ("cube", 1, "blue"))]),
+            best=[_O("Sorting hoops: 4 yellow, 1 blue", ("cube", 4, "yellow"), ("cube", 1, "blue")), _R(["yellow", "yellow", "yellow", "yellow", "blue"], [1, 1, 1, 1, 0], "yellow")],
+            tools=(_O("Sorting hoops: 4 yellow, 1 blue", ("cube", 4, "yellow"), ("cube", 1, "blue")), _R(["yellow", "yellow", "yellow", "yellow", "blue"], [1, 1, 1, 1, 0], "yellow")),
+            nopencil=dict(mode='say', prompt='What is my rule?', frame='My rule is: all ___.', correct_when='Says it (or points while the adult says it): all the buttons are yellow',
+                          tool=_O("Sorting hoops: 4 yellow, 1 blue", ("cube", 4, "yellow"), ("cube", 1, "blue"))), at=0)
+# 3 ★ of one type in a row (circle the one that does not belong): ducks and a ball, a new 3 cars and an apple, the red buttons and a blue one
+add_problem(L, "youdo", dict(stars=1, prompt="Circle the odd one out.", svg=choose_grid(["car", "car", "apple", "car"], s=90), a="the apple (bottom left)"),
+            dict(intro="In this problem we find the odd one out.", steps=["Look at each picture.", "3 are cars. 1 is not a car.", "Circle the apple."],
+                 point="★ The odd one out does not belong: the rule is all cars.", tell="“Which one is not the same?”", ell="Frame: “The apple does not belong.”",
+                 tier2="Use 3 toy cars and a real apple.", watch="Circling a car. Response: “Is it a car? Find the one that is not a car.”", stuck=_ODD,
+                 tools=[_O("Picture counters: 3 cars, 1 apple", ("car", 3, "red"), ("apple", 1, "green"))]),
+            _S(["Put out 3 toy cars and an apple.", "“Which one is not a car?” Take it out."], ["Point to each picture: car, car, apple, car.", "Circle the one that is not a car."],
+               "“3 cars. The apple does not belong.”", [_O("Picture counters: 3 cars, 1 apple", ("car", 3, "red"), ("apple", 1, "green"))]),
+            best=[_O("Picture counters: 3 cars, 1 apple", ("car", 3, "red"), ("apple", 1, "green")), _R(["car", "car", "apple", "car"], [1, 1, 0, 1], "cars")],
+            tools=(_O("Picture counters: 3 cars, 1 apple", ("car", 3, "red"), ("apple", 1, "green")), _R(["car", "car", "apple", "car"], [1, 1, 0, 1], "cars")),
+            nopencil=dict(mode='point', prompt='Point to the odd one out.', correct_when='Points to the apple (bottom left)',
+                          tool=_O("Picture counters: 3 cars, 1 apple", ("car", 3, "red"), ("apple", 1, "green"))), at=1)
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: sort by one rule: put out red and blue cubes. “Red ones here.” Then sort the same cubes by size.")],
+    "ido": [(None, _SAME), (None, _SAME)],
+    "wedo": [(None, None), (None, _SAME), (None, _ODD), (None, _SAME), (None, _SAME)],
+    "youdo": [(None, _ODD), (None, None), (None, _ODD), (None, _SAME), (None, _SAME)],
+    "exit": [("“Which one is the odd one out? What is your rule?”", _ODD)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "odd one out" problems

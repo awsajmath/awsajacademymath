@@ -79,7 +79,7 @@
     },
     {
      "id": "PK_Conceptual_subitising_to_10",
-     "title": "Conceptual subitising to 10",
+     "title": "Conceptual subitizing to 10",
      "week": "W20",
      "codes": [
       "K.CC.B.5",
@@ -232,7 +232,7 @@
       "level": "WARN",
       "where": "PK.CC.6 Standard",
       "rule": "sampled",
-      "msg": "\"Conceptual subitising to 10\" (PK_Conceptual_subitising_to_10, W20) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W20) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -786,7 +786,7 @@
     },
     {
      "id": "PK_Conceptual_subitising_to_10",
-     "title": "Conceptual subitising to 10",
+     "title": "Conceptual subitizing to 10",
      "week": "W21",
      "codes": [
       "K.CC.B.5",
@@ -939,7 +939,7 @@
       "level": "WARN",
       "where": "PK.CC.6 Priority",
       "rule": "sampled",
-      "msg": "\"Conceptual subitising to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1493,7 +1493,7 @@
     },
     {
      "id": "PK_Conceptual_subitising_to_10",
-     "title": "Conceptual subitising to 10",
+     "title": "Conceptual subitizing to 10",
      "week": "W21",
      "codes": [
       "K.CC.B.5",
@@ -1605,7 +1605,7 @@
       "level": "WARN",
       "where": "PK.CC.6 Essential",
       "rule": "sampled",
-      "msg": "\"Conceptual subitising to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",

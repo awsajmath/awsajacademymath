@@ -93,7 +93,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Different denominators; insisting on simplifying.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts, money, add 3-digit numbers, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in unit fractions: 1/5, 2/5, 3/5, 4/5.</li><li>Denominator = number of equal parts: 7 parts, 2 shaded.</li><li>Improper fractions: 6/5 is more than 1.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student thinks the parts change size when you add, stay here. Fold two identical strips into quarters; shade 1/4 on each; combine to show 1/4 + 1/4 = 2/4 of one whole (TA pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> if a student thinks the parts change size when you add, stay here. Fold two identical strips into quarters; shade 1/4 on each; combine to show 1/4 + 1/4 = 2/4 of one whole (instructional assistant pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numerator</b> = how many parts (add these)</li><li><b>denominator</b> = parts in one whole (stays the same)</li><li><b>mixed number</b> = wholes and a fraction</li></ul>
 <h4>Teacher words</h4><ul><li>“Are the denominators the same? Why does that matter?”</li><li>“The parts are the same size, so I just count them.”</li><li>“Add the numerators. Does the denominator change? No.”</li><li>“Is your answer greater than 1? How many whole ones?”</li></ul>
 <h4>Routine</h4><p>Read it, shade one bar, count the parts, say it, write it. Say the unit: “2 sevenths”, not “2 over 7”.</p>""",

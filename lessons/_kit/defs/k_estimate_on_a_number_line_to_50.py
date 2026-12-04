@@ -1,6 +1,6 @@
 """Kindergarten · Estimate on a number line to 50.
 Sources: WRM Y1 Spring Block 3 (Place value within 50) Step 7 teaching slides, worksheet, answers, true or false,
-TA pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a 0 to 10 line next to a
+instructional assistant pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a 0 to 10 line next to a
 20 to 30 line, number lines with a red halfway mark, room above the line to draw arrows, and lettered arrows."""
 import svg
 from lessons import SBOX, choices, _gd
@@ -56,7 +56,7 @@ L = dict(
         dict(wide=True, prompt="Which arrow shows 24? Circle.", svg=labels_only(nl(20, 30, 2, labels=[20, 30], arrows=[(28, "A"), (21, "B"), (24, "C")], W=W, fs=26)),
              work=choices(["A", "B", "C"]), a="C (21 is B, 28 is A)",
              notes="Partners: A finds halfway (25). B sorts: less than 25 or more? 21 is close to 20; 24 is just before 25; 28 is close to 30."),
-        dict(wide=True, prompt="Ann draws an arrow. What could Ann's number be?", svg=nl(30, 50, 4, labels=[30, 40, 50], arrows=[(43, "")], W=W, fs=26),
+        dict(wide=True, prompt="Mariam draws an arrow. What could Mariam's number be?", svg=nl(30, 50, 4, labels=[30, 40, 50], arrows=[(43, "")], W=W, fs=26),
              work=fr("It could be {B}."), a="41, 42, 43 or 44 (between 40 and 45)",
              notes="ASK: 'The marks are 30, 35, 40, 45, 50. The arrow is between 40 and 45.' Accept 41 to 44. 'Can it be 48?' (no)."),
         dict(wide=True, prompt="The arrow is close to 40. What number could it be?", svg=nl(30, 40, 2, labels=[30, 40], arrows=[(39, "")], W=W, fs=26),
@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Insisting on one exact answer. Snapping every number onto a ten.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count (fluency), shape (last term), add together (last week), 1 more (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a number line to 50: 44.</li><li>Halfway between 0 and 10 is 5.</li><li>7 is to the right of 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if halfway is not secure, stay here. Run the TA pre-teach: mark 5 as halfway on 0 to 10; 1 to 4 are left of halfway, 6 to 9 are right.</div>""",
+<div class="dnm"><b>Gate:</b> if halfway is not secure, stay here. Run the instructional assistant pre-teach: mark 5 as halfway on 0 to 10; 1 to 4 are left of halfway, 6 to 9 are right.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>estimate</b> = a good guess</li><li><b>halfway</b> = the middle of the line</li><li><b>closer to</b> = nearer to</li></ul>
 <h4>Teacher words</h4><ul><li>“What are the two end numbers?”</li><li>“Where is halfway?”</li><li>“Is it less than or more than halfway? Which end is it closer to?”</li></ul>
 <h4>Routine</h4><p>Read the ends, mark halfway, say it, place it.</p>""",
@@ -126,7 +126,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Read a number line to 50.", say="“Count on from 43.”", ell="Touch each mark and say it together.", tier2="Put a counter on each mark from 41.",
         watch="Writing 45 (skipping a mark). Response: “Touch every mark.”"),
     _gd(point="Halfway between 0 and 10 is 5.", say="“Where is the middle?”", ell="Teach “halfway” with two hands meeting in the middle.", tier2="Fold a 0 to 10 paper strip in half.",
-        watch="Writing 10 or 1. Response: “Fold it in half. Which number is in the middle?”", stuck="Gate: if this breaks, run the TA pre-teach midpoint game first."),
+        watch="Writing 10 or 1. Response: “Fold it in half. Which number is in the middle?”", stuck="Gate: if this breaks, run the instructional assistant pre-teach midpoint game first."),
     _gd(point="Left or right of a point.", say="“Is 7 more or less than 5?”", ell="Teach left and right with hands.", tier2="Forced choice: point left or point right.",
         watch="Saying left. Response: “Bigger numbers are to the right.”"),
 ]): p["guide"] = g
@@ -189,7 +189,7 @@ def NL(a, b, marks=(), **k):
 add_intros(L,
     prereq=["In this problem we find the missing number.", "In this problem we find halfway between 0 and 10.", "In this problem we find where 7 is."],
     ido=["In this problem we use 4 and 9 to place 24 and 29.", "In this problem we draw an arrow to 32."],
-    wedo=["In this problem we find the arrow for 24.", "In this problem we find Ann's number.",
+    wedo=["In this problem we find the arrow for 24.", "In this problem we find Mariam's number.",
           "In this problem the arrow is close to 40. We estimate.", "In this problem we check Tiny. Where does 28 go?"],
     youdo=["In this problem we write the number at halfway: 20 to 40.", "In this problem we write a number between 30 and 35.",
            "In this problem we find where 43 goes.", "In this problem we draw arrows to 22 and 27.",
@@ -286,7 +286,7 @@ L["warm4_guides"] = [
         support=dict(concrete=["Give a square, triangle and circle block.", "Feel for corners.", "No corners: circle."], visual=["Dot each corner.", "The shape with no dots is the circle."],
                      say="“A circle is round. It has no corners.”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
     _gd(intro="In this box we put 4 apples and 3 apples together.", steps=["Count the first group: 4.", "Count on the second group: 5, 6, 7.", "Write 7."],
-        point="Altogether means both groups: 4 and 3 make 7.", ell="Frame: “4 and 3 make 7 altogether.”", tier2="Use 4 red and 3 yellow counters.",
+        point="In all means both groups: 4 and 3 make 7.", ell="Frame: “4 and 3 make 7 in all.”", tier2="Use 4 red and 3 yellow counters.",
         watch="Writing 4 or 3. Response: “Count both groups.”", tools=[{"k": "partwhole", "whole": 7, "parts": [4, 3]}],
         support=dict(concrete=["Put 4 red and 3 yellow counters on a ten frame.", "Count on from 4: 5, 6, 7."], visual=["Draw 4 dots and 3 dots.", "Count them all: 7."],
                      say="“4 and 3 more make 7.”", tools=[{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 7, "parts": [4, 3]}])),
@@ -398,7 +398,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the arrow that shows 24.', at=3, correct_when='Points to C (21 is B, 28 is A)', tool={'k': 'numberline', 'from': 20, 'to': 30, 'step': 1, 'labels': [20, 25, 30], 'marks': [21, 24, 28]}),
-        dict(mode='say', prompt="Tell me: what could Ann's number be?", frame='41, 42, 43 or ___', correct_when='Says it (or points while the adult says it): 41, 42, 43 or 44 (between 40 and 45)', tool={'k': 'numberline', 'from': 30, 'to': 50, 'step': 5, 'labels': [30, 40, 50], 'marks': [43]}),
+        dict(mode='say', prompt="Tell me: what could Mariam's number be?", frame='41, 42, 43 or ___', correct_when='Says it (or points while the adult says it): 41, 42, 43 or 44 (between 40 and 45)', tool={'k': 'numberline', 'from': 30, 'to': 50, 'step': 5, 'labels': [30, 40, 50], 'marks': [43]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[38, 39, 40], answer=39, correct_when='Shows the 39 card: about 39 (accept 38 or 39)', tool={'k': 'numberline', 'from': 30, 'to': 40, 'step': 1, 'labels': [30, 35, 40], 'marks': [39]}),
         dict(mode='say', prompt='Tell me: where does 28 go?', frame='___ of 25', correct_when='Says it (or points while the adult says it): right of 25 (28 is greater than 25)', tool={'k': 'numberline', 'from': 20, 'to': 30, 'step': 1, 'labels': [20, 25, 30], 'marks': [28]}),
     ],
@@ -417,3 +417,59 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[40, 41, 42], answer=41, correct_when='Points to or taps 41: about 41 (accept 41 or 42). It is closer to 40.', tool={'k': 'numberline', 'from': 40, 'to': 50, 'step': 1, 'labels': [40, 45, 50], 'marks': [41]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+_EL = lambda a, b, n: {"k": "estimateline", "from": a, "to": b, "half": True, "ticks": "none", "n": n}
+_NLm = lambda a, b, *m: {"k": "numberline", "from": a, "to": b, "step": 1, "labels": [a, (a + b) // 2, b], "marks": list(m)}
+# decision 7: a partly worked We Do 1 (the I Do 2 type): halfway (45) is found and 47 is "more, so right"; students draw the arrow
+add_problem(L, "wedo", dict(wide=True, prompt="Draw an arrow to 47.", svg=nl(40, 50, 2, labels=[40, 50], red=[45], room=44, draw=True, W=W, fs=26),
+                            work=fr("Halfway is 45.") + fr("47 is more than 45, so it goes right."), a="right of halfway, between 45 and 50",
+                            notes="Partly worked: halfway (45) is found, and 47 goes right of halfway. Students draw the arrow between 45 and 50."),
+            dict(intro="In this problem we finish the last step.", point="Halfway is 45. 47 is more than 45, so the arrow goes right of halfway, between 45 and 50.",
+                 steps=["Read the first line: halfway is 45.", "Read the second line: 47 goes right.", "Students draw the arrow between 45 and 50."],
+                 say="“Halfway is 45. 47 is more, so it goes right. Draw your arrow.”", student="“47 is to the right of halfway.”",
+                 ell="Frame: “___ is to the right of halfway.”", tier2="Put a finger on the red halfway mark, then move right a little.",
+                 watch="Drawing the arrow on 50. Response: “Is 47 exactly 50? A bit less.”",
+                 stuck="Reteach the prerequisite: halfway on 0 to 10. Fold a 0 to 10 strip in half: the fold is 5.", tools=[_NLm(40, 50, 47)]),
+            _half(40, 50, 47),
+            best=[_NLm(40, 50, 47), _EL(40, 50, 47), {"k": "rekenrek", "beads": 100, "show": 47}],
+            tools=({"k": "numcards", "from": 39, "to": 51}, _NLm(40, 50, 47)),
+            nopencil=dict(mode='point', prompt='Point to where 47 goes on the line.', correct_when='Points right of 45, between 45 and 50', tool=_NLm(40, 50, 47)),
+            at=0)
+
+
+def _where(a, b, n):
+    """a ★ You Do: "Where does n go? Circle." left or right of halfway (the youdo 3 type)."""
+    h = (a + b) // 2
+    side = "left" if n < h else "right"
+    return (dict(wide=True, stars=1, prompt=f"Where does {n} go? Circle.", svg=nl(a, b, 2, labels=[a, h, b], red=[h], W=W, fs=26),
+                 work=choices([f"left of {h}", f"right of {h}"]), a=f"{side} of {h}"),
+            dict(intro=f"In this problem we place {n} with halfway.", point=f"★ Left or right of halfway: {n} is {'less' if n < h else 'more'} than {h}.",
+                 steps=[f"Halfway is {h}.", f"Is {n} less or more than {h}? {'Less' if n < h else 'More'}.", f"{'Less goes left' if n < h else 'More goes right'}: circle {side} of {h}."],
+                 tell="“Less goes left. More goes right.”", ell="Point left for less, right for more.", tier2="Forced choice for each number.",
+                 watch=f"Circling {'right' if n < h else 'left'} of {h}. Response: “Is {n} more or less than {h}?”",
+                 stuck="Reteach the prerequisite: left and right on 0 to 10. Stand on 5 on a floor number line, walk to 7: right is bigger.", tools=[_NLm(a, b, n)]),
+            _half(a, b, n),
+            dict(best=[_NLm(a, b, n), _EL(a, b, n), {"k": "rekenrek", "beads": 100, "show": n}], tools=({"k": "numcards", "from": a - 1, "to": b + 1}, _NLm(a, b, n)),
+                 nopencil=dict(mode='say', prompt=f'Tell me: where does {n} go?', frame=f'___ of {h}', correct_when=f'Says it (or points while the adult says it): {side} of {h}', tool=_NLm(a, b, n))))
+
+
+# decision 7: 3 ★ of one type in a row ("Where does ___ go? Circle."): 43, and 2 new (23, 48); the halfway and between problems follow
+move(L, "youdo", 2, 0)
+for _i, (_a, _b, _n) in enumerate(((20, 30, 23), (40, 50, 48))):
+    _pr, _nt, _sp, _kw = _where(_a, _b, _n)
+    add_problem(L, "youdo", _pr, _nt, _sp, at=_i + 1, **_kw)
+_H = "Reteach the prerequisite: halfway on 0 to 10. Fold a 0 to 10 strip in half: the fold is 5."
+_R = "Reteach the prerequisite: left and right on 0 to 10. Stand on 5 on a floor number line, walk to 7: right is bigger."
+_O = "Reteach the prerequisite: count along a 30 to 40 number track, finger on each box."
+fill_teacher(L, {
+    "prereq": [("“Count along: 41, 42, 43 ...”", "Reteach the prerequisite: count 1 to 20 on a number track, finger on each box."), ("“Where do the 2 halves meet?”", None),
+               ("“Is 7 more or less than 5?”", "Reteach the prerequisite: count 0 to 10 on a track. The numbers get bigger as we go right.")],
+    "ido": [(None, _H), (None, _R)],
+    "wedo": [(None, None), (None, _R), (None, _O), (None, _H), (None, _R)],
+    "youdo": [(None, _R), (None, None), (None, None), (None, _H), (None, _O), (None, _R), (None, _O), (None, _R), (None, _H), (None, _H)],
+    "exit": [("“Read it yourself. Find halfway first.”", _R), ("“Read it yourself. Which end is it near?”", _O)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Where does ___ go? Circle." problems

@@ -86,7 +86,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The column method (next lesson). Saying a change “never” affects the next place.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: multiply, divide, fractions, rounding.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add tens to a 3-digit number: 627 + 30.</li><li>Read a 4-digit number on the chart: 1,340.</li><li>Partition: 5,830 = 5,000 + 800 + 30.</li></ul>
-<div class="dnm"><b>Gate:</b> if 627 + 30 is not secure, run the TA pre-teach: 627 + 3 tens on the chart, and 410 − 50 with an exchange.</div>""",
+<div class="dnm"><b>Gate:</b> if 627 + 30 is not secure, run the instructional assistant pre-teach: 627 + 3 tens on the chart, and 410 − 50 with an exchange.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>place value</b> = what a digit is worth from its place</li><li><b>digit</b> = 0 to 9, one symbol in a number</li><li><b>exchange</b> = swap 10 of one place for 1 of the next place</li></ul>
 <h4>Teacher words</h4><ul><li>“Which place am I changing?”</li><li>“Will the tens digit go up or down? By how much?”</li><li>“Which digits stay the same? Why?”</li><li>“Did we pass the next hundred? What happens then?”</li></ul>
 <h4>Routine</h4><p>Read the number, name the place, move counters in that place, say the stem, write the new number.</p>""",
@@ -121,7 +121,7 @@ _NOTES = {
              steps=["Find the tens digit: 2.", "Add 3 tens: 5 tens.", "Write 657."],
              ell="Frame: “I add 3 tens. The tens digit goes up by 3.”", tier2="Counters on a H T O chart.",
              watch="Writing 927 (adding to the hundreds). Response: “30 is 3 tens. Which place?”", tools=[PV(627)],
-             stuck="Gate: run the TA pre-teach first."),
+             stuck="Gate: run the instructional assistant pre-teach first."),
         dict(intro="In this problem we read the number on the chart.", point="1 thousand, 3 hundreds, 4 tens, 0 ones: 1,340.",
              steps=["Count the thousands: 1.", "Hundreds: 3. Tens: 4.", "Ones: none, write 0."],
              ell="Point and name each place.", tier2="Count the counters in each place aloud.",

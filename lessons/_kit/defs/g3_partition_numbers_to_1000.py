@@ -86,7 +86,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Comparing and ordering numbers. They are later steps. Do not skip the concrete base-10 stage.</p>""",
     "Warm-up": "",  # set by upgrade() below
     "Check": """<h4>Prerequisite check</h4><ul><li>Partition a 2-digit number: 47 = ___ + 40.</li><li>Part-whole with 2 parts: 93 = 90 + 3.</li><li>Value of a digit: the 3 in 38 is worth 30.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot do 47 = ___ + 40 or the 93 part-whole, 2-digit partitioning is not secure and 3-digit partitioning will not land. Run the TA pre-teach first: build 542 and 301 in base-10.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot do 47 = ___ + 40 or the 93 part-whole, 2-digit partitioning is not secure and 3-digit partitioning will not land. Run the instructional assistant pre-teach first: build 542 and 301 in base-10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split into parts</li><li><b>hundreds, tens, ones</b> = the three places</li><li><b>place holder</b> = a 0 that keeps a place</li></ul>
 <h4>Teacher words</h4><ul><li>“How many hundreds? How many tens? How many ones?”</li><li>“What is the 3 worth here?” (300, not 3)</li><li>“Now write the value of each part.”</li></ul>
 <h4>Routine</h4><p>Build it, say it (H, T, O), write the values, check. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -110,7 +110,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “47 is 40 and ___.” Point to the tens digit, then the ones digit.",
         tier2="Build 47 with 4 rods and 7 cubes.",
         watch="Writing 4 (the tens digit). Response: “40 is already there. How many ones are left?”",
-        stuck="Gate: if this is not secure, run the TA pre-teach (build 542 and 301 in base-10) before the main lesson."),
+        stuck="Gate: if this is not secure, run the instructional assistant pre-teach (build 542 and 301 in base-10) before the main lesson."),
     _gd(point="A part-whole model splits the whole into its parts.", say="“The whole is 93. One part is 90. What is the other part?”",
         ell="Point: “whole” (top), “part” (bottom). Students point and repeat.",
         tier2="Build 93 with rods and cubes; move 9 rods to one circle, the cubes to the other.",
@@ -422,3 +422,41 @@ set_support_tools(L, {
         ({"k": "pvchart", "digits": 250}, {"k": "pvchart", "digits": 250}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_B = lambda n: [{"k": "pvchart", "digits": n}, {"k": "base10", "a": n, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": n, "split": True}]
+_T = lambda n: ({"k": "base10", "a": n, "op": "show", "cols": ["H", "T", "O"]}, {"k": "pvchart", "digits": n})
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the hundreds, tens and ones are counted; students write the values
+add_problem(L, "wedo", dict(prompt="Partition 538.", svg=svg.base10_hto(5, 3, 8), work=fr("5 hundreds, 3 tens, 8 ones") + eqs("538 = [] + [] + []", split=False),
+                            a="538 = 500 + 30 + 8", notes="Partly worked: the hundreds, tens and ones are counted. Students write the value of each part."),
+            dict(intro="In this problem we finish the last step.", point="5 hundreds is 500, 3 tens is 30, 8 ones is 8: 538 = 500 + 30 + 8.",
+                 steps=["Read the first line together: 5 hundreds, 3 tens, 8 ones.", "Ask: what is each part worth?", "Students write 500 + 30 + 8."],
+                 say="“The counting is done. 5 hundreds is worth…? 3 tens is worth…?”", student="“538 = 500 + 30 + 8.”",
+                 ell="Frame: “5 hundreds is ___. 3 tens is ___.”", tier2="Build 538 with real flats, rods and cubes beside the picture.",
+                 watch="Writing 5 + 3 + 8. Response: “Is that 5, or 5 hundreds?”",
+                 stuck="Reteach the prerequisite: the value of a digit. Count 3 rods in tens: 10, 20, 30. 3 tens is 30.", tools=[PV(538), PWT(538, [500, 30, 8])]),
+            SP(538, 5, 3, 8), best=_B(538), tools=_T(538), at=0)
+# decision 7: 3 ★ problems of one type in a row (partition base 10, the I Do 1 type): 364 and new 452 and 173
+for _n, _h, _t, _o, _at in ((452, 4, 5, 2, 1), (173, 1, 7, 3, 2)):
+    add_problem(L, "youdo", dict(stars=1, prompt=f"Partition {_n}.", svg=svg.base10_hto(_h, _t, _o), work=ns(_n, 3, {0: _h * 100}), a=f"{_n} = {_h * 100} + {_t * 10} + {_o}"),
+                dict(intro=f"In this problem we partition {_n}.", point="★ Base 10 to number sentence.",
+                     steps=[f"Count the flats: {_h} hundred{'s' if _h > 1 else ''} = {_h * 100}.", f"Count the rods in tens: {_t * 10}.", f"Count the cubes: {_o}.", f"Write {_n} = {_h * 100} + {_t * 10} + {_o}."],
+                     tell="“Write what each part is worth, not just the digit.”", ell=f"Say the stem before writing: “{_h} hundred{'s' if _h > 1 else ''}, {_t} tens, {_o} ones.”",
+                     tier2="Build it with real blocks first.", watch=f"Writing {_t} for the tens part. Response: “Count the rods in tens.”",
+                     stuck=f"Reteach the prerequisite: count rods in tens. Touch each rod: 10, 20 … {_t * 10}.", tools=[PV(_n)]),
+                SP(_n, _h, _t, _o), best=_B(_n), tools=_T(_n), at=_at)
+_V = "Reteach the prerequisite: the value of a digit. Build the number with base 10 and point to each group: flats are hundreds, rods are tens."
+_Z = "Reteach the prerequisite: 0 holds a place. Build 507 with base 10: no rods, so a 0 card in the tens."
+_P = "Reteach the prerequisite: partition a 2-digit number. Build 47 with rods and cubes: 40 and 7."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: whole and parts. Build 93 and move the rods to one side: 90 and 3."),
+               (None, "Reteach the prerequisite: tens and ones. Build 38: 3 rods are 30, 8 cubes are 8.")],
+    "ido": [(None, _P), (None, _V), (None, _Z)],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: read the value on a counter. Sort real counters into 100s, 10s and 1s."), (None, _V), (None, _V), (None, None)],
+    "youdo": [(None, _V), (None, None), (None, None), (None, _V), (None, "Reteach the prerequisite: read the value on a counter. Sort real counters into 100s, 10s and 1s."),
+              (None, _Z), (None, _Z), (None, _V), (None, "Reteach the prerequisite: the hundreds digit comes first. Put the cards on a place value chart."), (None, _V)],
+    "exit": [("“Read it yourself. Write the value of each part.”", _V), ("“Read it yourself. Look for the 0.”", _Z)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Partition" base 10 problems
+for _p in L["wedo"][3:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the 3 ★ block fits

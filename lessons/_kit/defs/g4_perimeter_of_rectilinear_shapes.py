@@ -212,7 +212,7 @@ NOTES = {
         N("In this problem we find area and perimeter.", "Area counts squares inside: 9 × 3 = 27 square cm. Perimeter goes around: 9 + 3 + 9 + 3 = 24 cm.",
           ["Area: 9 × 3 = 27.", "Perimeter: 9 + 3 + 9 + 3 = 24.", "Write the units."], "Frame: “Area is inside. Perimeter is around.”",
           "Draw the rectangle on grid paper; shade inside, trace around.", "Swapping the two. Response: “Which one counts squares?”",
-          tell="“Area: square cm. Perimeter: cm.”", reveals="Separates area and perimeter (CCSS test item). Skip if overloaded.", tools=[G(9, 3)]),
+          tell="“Area: square cm. Perimeter: cm.”", reveals="Separates area and perimeter (CCSS assessment item). Skip if overloaded.", tools=[G(9, 3)]),
         N("In this problem we test Tiny's idea.", "A has a corner cut out, but the 2 cut sides move out to match: both are 20 cm.",
           ["Find A: 20 cm.", "Find B: 20 cm.", "Circle True. Explain: both are 20 cm."], "Frame: “A is ___ cm. B is ___ cm. So Tiny is ___.”",
           "Do one shape at a time; cover the other.", "Saying A is smaller. Response: “Work them out, then compare.”",
