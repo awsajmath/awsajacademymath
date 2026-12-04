@@ -14,7 +14,7 @@
   {"n": 12, "say": "Count how many 2s make 18.", "ask": "How many 2s make 18?", "look_for": {"right": "9", "mistake": "Writes 16, taking away 2."}},
   {"n": 13, "say": "Touch each column.", "ask": "How many columns are there?", "look_for": {"right": "5 × 2 = 10", "mistake": "Writes 7: adds 5 and 2."}},
   {"n": 14, "say": "10 groups of 2 is 20.", "ask": "What is 10 × 2?", "look_for": {"right": "20", "mistake": "Writes 12, adding 10 and 2."}},
-  {"n": 15, "say": "Sara has 2 times as many as Omar.", "ask": "What is 8 × 2?", "look_for": {"right": "1: 5 × 2 = 10 · 2: 20 · 3: 16", "mistake": "Writes 10: adds 8 and 2."}},
+  {"n": 15, "say": "Sara has 2 times as many as Omar.", "ask": "What is 8 × 2?", "look_for": {"right": "16", "mistake": "Writes 10: adds 8 and 2."}},
   {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "What is 5 × 2?", "look_for": {"right": "1: 5 × 2 = 10 · 2: 20 · 3: 16", "mistake": "Writes 7 for 5 × 2, adding."}},
   {"n": 17, "say": "Show me what you learned today on your own.", "ask": "What is 6 × 2?", "look_for": {"right": "1: 12 · 2: 7", "mistake": "2: writes 28: doubles 14 instead of finding how many 2s."}},
   {"n": 18, "say": "Count the columns, then count in 2s.", "ask": "How many columns are there?", "look_for": {"right": "5 × 2 = 10", "mistake": "Writes 5 × 2 = 7, adding 5 and 2."}},

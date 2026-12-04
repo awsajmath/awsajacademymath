@@ -79,7 +79,7 @@
    "ask": "What is 3/4 in twentieths?",
    "look_for": {
     "right": "15/20 − 8/20 = 7/20",
-    "mistake": "Subtracting tops and bottoms: 1/1."
+    "mistake": "Writes 1/20: changes to twentieths but subtracts the old tops, 3 − 2."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Tiny added the tops and added the bottoms.",
+   "say": "Let's check Tiny's answer with twelfths.",
    "ask": "Is 2/7 the right answer?",
    "look_for": {
     "right": "No. 3/12 + 4/12 = 7/12.",
@@ -205,7 +205,7 @@
    "ask": "What is 1/5 + 3/4?",
    "look_for": {
     "right": "4/20 + 15/20 = 19/20 liter",
-    "mistake": "Writing 4/9 liter."
+    "mistake": "Writes 4/9 liter: adds the tops and adds the bottoms."
    }
   },
   {

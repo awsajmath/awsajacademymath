@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "The angle is almost a straight line.",
+   "say": "Compare the angle with a right angle and a straight line.",
    "ask": "About how big is the angle?",
    "look_for": {
     "right": "165 (accept 150 to 175)",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "The angle is a bit more than a right angle.",
+   "say": "Name the type first, then pick the closest estimate.",
    "ask": "What is the best estimate?",
    "look_for": {
     "right": "b) 100°",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Name the type first: this angle is acute.",
+   "say": "Name the type first, then check Tiny's estimate.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. The angle is acute: less than 90°. It is about 30°.",
@@ -151,12 +151,12 @@
    "ask": "Which angles are about 90°?",
    "look_for": {
     "right": "A and C",
-    "mistake": "Circles only one angle: stops too early."
+    "mistake": "Circles only A: misses C, which is a bit more than 90°."
    }
   },
   {
    "n": 18,
-   "say": "The angle is bigger than a square corner.",
+   "say": "Compare the angle with a square corner first.",
    "ask": "Why is Mo wrong?",
    "look_for": {
     "right": "more (bigger); 120 (accept 110 to 130)",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "The angle is a small acute angle.",
+   "say": "Name the type first, then find the closest benchmark.",
    "ask": "About how big is the angle?",
    "look_for": {
     "right": "30 (accept 20 to 40)",

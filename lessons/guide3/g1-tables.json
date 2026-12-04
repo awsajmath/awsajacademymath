@@ -12,7 +12,7 @@
   {"n": 10, "say": "The biggest number is the most popular.", "ask": "Which is bigger, 16 or 8?", "look_for": {"right": "football (16 is the biggest)", "mistake": "Circles running: picks the smallest number."}},
   {"n": 11, "say": "How many more means take away.", "ask": "What is 16 − 8?", "look_for": {"right": "16 − 8 = 8 more", "mistake": "Writes 24, adding."}},
   {"n": 12, "say": "Cross off each shape as you count.", "ask": "How many squares are there?", "look_for": {"right": "square 7, triangle 5, circle 6", "mistake": "Counts a shape twice."}},
-  {"n": 13, "say": "Find the banana row in the table.", "ask": "How many children chose banana?", "look_for": {"right": "1: 4 · 2: banana (4) · 3: 7 + 4 + 9 + 5 = 25 children", "mistake": "Writes 7: reads the first row, not the banana row."}},
+  {"n": 13, "say": "Find the banana row in the table.", "ask": "How many children chose banana?", "look_for": {"right": "4", "mistake": "Writes 7: reads the first row, not the banana row."}},
   {"n": 14, "say": "The least popular has the smallest number.", "ask": "Which number is the smallest?", "look_for": {"right": "banana (4)", "mistake": "Circles orange: picks the biggest number, not the smallest."}},
   {"n": 15, "say": "Add the numbers in every row.", "ask": "What is 7 + 4 + 9 + 5?", "look_for": {"right": "7 + 4 + 9 + 5 = 25 children", "mistake": "Adds only some rows and writes a smaller number."}},
   {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "Which is the smallest number?", "look_for": {"right": "1: 4 · 2: banana (4) · 3: 7 + 4 + 9 + 5 = 25 children", "mistake": "2: circles orange, the most popular, not the least."}},

@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "6 = 2 × 3.",
+   "say": "Write the first few multiples of 6.",
    "ask": "Is a multiple of 6 always a multiple of 3?",
    "look_for": {
     "right": "always (6 = 2 × 3, so every multiple of 6 is a multiple of 3)",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "A square is a special rectangle.",
+   "say": "Draw a few rectangles and check their sides.",
    "ask": "Is a rectangle always a square?",
    "look_for": {
     "right": "sometimes (only when all 4 sides are equal)",
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "× 10 moves each digit 1 place to the left.",
+   "say": "Let's put 3.4 in a place value chart.",
    "ask": "Is Kim right?",
    "look_for": {
     "right": "False. Each digit moves 1 place to the left: 3.4 × 10 = 34.",
-    "mistake": "Agreeing with 3.40."
+    "mistake": "Circles True: adds a 0 at the end, as with whole numbers."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Is 3/4 greater than 2/3?",
    "look_for": {
     "right": "1: always · 2: True. 3/4 = 9/12 and 2/3 = 8/12 . · 3: d) 32 (the others are multiples of 6) · 4: always (each even number has a factor 2, so 2 × 2 = 4 is a factor) · 5: False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths. · 6: 0.25, 25/100 and 2/8 · 7: 8 and 12 (8 + 12 = 20, 8 × 12 = 96)",
-    "mistake": "Saying false without making the denominators the same."
+    "mistake": "Says false for 2: thinks 2/3 is greater because thirds are bigger than fourths."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Is the sum of 3 odd numbers always odd?",
    "look_for": {
     "right": "1: always · 2: True (0.60 > 0.58)",
-    "mistake": "Saying always even."
+    "mistake": "Says never for 1: thinks every sum of odd numbers is even, as with 2."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 1/2 becomes 2/3 , and 2/3 is not equal to 1/2 .",
-    "mistake": "Agreeing that the fraction stays equal."
+    "mistake": "Circles True: thinks doing the same to the top and bottom keeps it equal."
    }
   }
  ]

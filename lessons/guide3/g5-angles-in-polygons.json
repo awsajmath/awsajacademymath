@@ -25,7 +25,7 @@
    "ask": "How many grams is 2 kg 500 g?",
    "look_for": {
     "right": "1: 108 · 2: 70 · 3: 2,500 · 4: 4,245",
-    "mistake": "Writing 2,005 or 250."
+    "mistake": "Writes 250: thinks 1 kg is 100 g."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What do the angles in a quadrilateral add to?",
    "look_for": {
     "right": "5: 180 · 6: 360 · 7: 540",
-    "mistake": "Says 180 for B: uses the triangle sum for a 4-sided shape."
+    "mistake": "Says 180 for 6: uses the triangle sum for a 4-sided shape."
    }
   },
   {
@@ -43,16 +43,16 @@
    "ask": "What is 180 × 3?",
    "look_for": {
     "right": "5: 180 · 6: 360 · 7: 540",
-    "mistake": "Writes 340 for C: works 80 × 3 as 40, not 240."
+    "mistake": "Writes 360 for 7: works out 180 × 2, not 180 × 3."
    }
   },
   {
    "n": 6,
    "say": "Split the polygon into triangles from 1 vertex.",
-   "ask": "How many triangles does a hexagon make?",
+   "ask": "How many triangles does the pentagon make?",
    "look_for": {
-    "right": "4 triangles, because 6 − 2 = 4.",
-    "mistake": "Saying 6 triangles, one per side."
+    "right": "3 triangles, because 5 − 2 = 3.",
+    "mistake": "Says 5 triangles, one per side."
    }
   },
   {
@@ -61,13 +61,13 @@
    "ask": "How many triangles are in the pentagon?",
    "look_for": {
     "right": "3; 3, 540",
-    "mistake": "Counting 5 triangles."
+    "mistake": "Counts 5 triangles: draws lines from the center, not from 1 vertex."
    }
   },
   {
    "n": 8,
-   "say": "6 sides make 4 triangles.",
-   "ask": "What is 4 × 180°?",
+   "say": "Draw lines from 1 vertex and count the triangles.",
+   "ask": "How many triangles does the hexagon make?",
    "look_for": {
     "right": "4; 4, 720",
     "mistake": "Writing 1,080° from 6 × 180°."
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Lines from the center add an extra 360° in the middle.",
+   "say": "Let's check Tiny's way against lines from 1 vertex.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Lines from the center add 360° extra. From 1 vertex: 3 triangles, 540°.",
-    "mistake": "Agreeing with 900°."
+    "mistake": "Circles True: does not see the extra 360° around the center."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "A hexagon has 6 sides, so 4 triangles.",
+   "say": "Use sides − 2 to find the number of triangles.",
    "ask": "Which is the sum for a hexagon?",
    "look_for": {
     "right": "b) 720°",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "We can only share the sum equally when the shape is regular.",
+   "say": "Look at both pentagons before you choose.",
    "ask": "Which angle can you find?",
    "look_for": {
     "right": "a; 108 (A is regular: equal angles)",
@@ -187,7 +187,7 @@
    "ask": "How many triangles does a decagon make?",
    "look_for": {
     "right": "8; 8, 1,440",
-    "mistake": "Agreeing with 1,800°."
+    "mistake": "Agrees with Dani: uses 10 triangles, one per side."
    }
   }
  ]

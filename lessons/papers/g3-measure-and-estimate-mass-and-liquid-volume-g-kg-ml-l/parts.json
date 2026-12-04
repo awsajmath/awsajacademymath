@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/warmup-core.json",
+    "support": "lessons/papers/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/homework-core.json",
+    "support": "lessons/papers/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/homework-support.json"
+   }
+  }
+ ]
+}

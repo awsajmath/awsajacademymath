@@ -14,7 +14,7 @@
   {"n": 12, "say": "Look at both hands.", "ask": "Where is the minute hand at quarter to?", "look_for": {"right": "c) quarter to 2", "mistake": "Circles quarter to 1, using the hour it passed."}},
   {"n": 13, "say": "Say the next hour.", "ask": "Which hour comes next after 5?", "look_for": {"right": "False. 20 minutes to 6.", "mistake": "Agrees with Tiny that it is 20 minutes to 5."}},
   {"n": 14, "say": "The minute hand is on the left, so it is to.", "ask": "How many minutes from 10 to 12?", "look_for": {"right": "10 minutes to 4", "mistake": "Writes 10 minutes to 3, using the hour it passed."}},
-  {"n": 15, "say": "On 9 means quarter to.", "ask": "Which hour comes next?", "look_for": {"right": "1: 10 minutes to 4 · 2: 12 · 3: minute hand on 12; hour hand on 7 · 4: 20 minutes to 10 · 5: B and C", "mistake": "Writes quarter to 11, using the hour it passed."}},
+  {"n": 15, "say": "On 9 means quarter to.", "ask": "Which hour comes next?", "look_for": {"right": "12", "mistake": "Writes quarter to 11, using the hour it passed."}},
   {"n": 16, "say": "The long hand shows minutes and the short hand shows hours.", "ask": "Where does the long hand go?", "look_for": {"right": "minute hand on 12; hour hand on 7", "mistake": "Puts the long hand on 7."}},
   {"n": 17, "say": "Count back in 5s from 12.", "ask": "How many minutes from 8 to 12?", "look_for": {"right": "20 minutes to 10", "mistake": "Writes 20 minutes to 9, using the hour it passed."}},
   {"n": 18, "say": "To times have the minute hand on the left side.", "ask": "Which clocks have the minute hand on the left?", "look_for": {"right": "B and C", "mistake": "Circles a clock that shows a time past the hour."}},

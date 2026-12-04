@@ -13,7 +13,7 @@
   {"n": 11, "say": "Look for the bond to 10.", "ask": "Which two numbers make 10?", "look_for": {"right": "4 + 8 + 2 = 14", "mistake": "Leaves out one number and writes 12."}},
   {"n": 12, "say": "Add all 3 things Sara has.", "ask": "Which two numbers make 10?", "look_for": {"right": "3 + 5 + 7 = 15 (3 + 7 = 10, 10 + 5 = 15)", "mistake": "Writes 8: adds only the 3 pens and 5 pencils."}},
   {"n": 13, "say": "Look at the numbers on each side of the equals sign.", "ask": "What is 4 + 3 + 6?", "look_for": {"right": "True. Same numbers, same total: 13.", "mistake": "Says False because the order is different."}},
-  {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "Which two numbers make 10 first?", "look_for": {"right": "1: 15 · 2: 14 · 3: True (18 = 18). False (3 + 7 + 4 = 14).", "mistake": "Writes 13 for 2 + 5 + 8, adding only 5 + 8."}},
+  {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "Which two numbers make 10 first?", "look_for": {"right": "15", "mistake": "Writes 13 for 2 + 5 + 8, adding only 5 + 8."}},
   {"n": 15, "say": "Look for two numbers that are easy to add first.", "ask": "What is 9 + 2 + 3?", "look_for": {"right": "14", "mistake": "Writes 13, adding 9 + 2 + 2 by mistake."}},
   {"n": 16, "say": "Add each side, then circle True or False.", "ask": "What is 3 + 7 + 4?", "look_for": {"right": "True (18 = 18). False (3 + 7 + 4 = 14).", "mistake": "Circles True for 3 + 7 + 4 = 15 without adding."}},
   {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "What is 3 + 7 + 4?", "look_for": {"right": "1: 15 · 2: 14 · 3: True (18 = 18). False (3 + 7 + 4 = 14).", "mistake": "Item 1: writes 13 for 2 + 5 + 8, adding only 5 + 8."}},

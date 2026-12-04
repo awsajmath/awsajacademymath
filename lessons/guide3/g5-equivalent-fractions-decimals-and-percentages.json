@@ -7,7 +7,7 @@
    "ask": "What does 56% mean?",
    "look_for": {
     "right": "56 out of 100, which is 0.56.",
-    "mistake": "Writing 56% as 5.6."
+    "mistake": "Writes 56% as 5.6: puts the 5 tenths in the ones place."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What does 31% mean?",
    "look_for": {
     "right": "5: 100 · 6: 80 · 7: 10",
-    "mistake": "Saying 31 out of 10."
+    "mistake": "Says 31 out of 10 for 5: mixes up percent with tenths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many hundredths are in 0.1?",
    "look_for": {
     "right": "5: 100 · 6: 80 · 7: 10",
-    "mistake": "Says 1 for C: counts 1 tenth, not the 10 hundredths in it."
+    "mistake": "Says 1 for 7: counts 1 tenth, not the 10 hundredths in it."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "9% is 9 hundredths.",
+   "say": "Percent means out of 100.",
    "ask": "What is 9% as a decimal?",
    "look_for": {
     "right": "9/100 = 0.09 (not 0.9)",
@@ -97,7 +97,7 @@
    "ask": "Is Amir right?",
    "look_for": {
     "right": "No. 0.4 = 40%, and 14% is less than 40%.",
-    "mistake": "Agreeing because 14 > 4."
+    "mistake": "Says Yes: compares 14 and 4, not 14% and 40%."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Divide 44 and 100 by 4.",
+   "say": "Find a number that divides both 44 and 100.",
    "ask": "What is 44/100 in simplest form?",
    "look_for": {
     "right": "0.44. 44/100 = 11/25 (÷ 4).",

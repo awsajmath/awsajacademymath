@@ -12,7 +12,7 @@
   {"n": 10, "say": "Ones go under ones, tens under tens.", "ask": "What is 7 + 6?", "look_for": {"right": "33. 7 + 6 = 13: write 3 ones and move 1 ten.", "mistake": "Writes 213, not moving the ten to the tens column."}},
   {"n": 11, "say": "Split 7 into 5 and 2.", "ask": "What goes with 25 to make 30?", "look_for": {"right": "25 + 5 = 30, 30 + 2 = 32", "mistake": "Writes 25 + 7 = 31, counting the start number."}},
   {"n": 12, "say": "Jack used 2 of the 6.", "ask": "How many are left to add?", "look_for": {"right": "78 + 2 = 80, 80 + 4 = 84", "mistake": "Writes 86, adding all 6 after reaching 80."}},
-  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is 16 + 4?", "look_for": {"right": "1: 20 · 21 · 22 · 2: 43 · 3: No. 17 + 3 = 20, 20 + 2 = 22.", "mistake": "Writes 19 for 16 + 4, counting 16 as the first jump."}},
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is 16 + 4?", "look_for": {"right": "20 · 21 · 22", "mistake": "Writes 19 for 16 + 4, counting 16 as the first jump."}},
   {"n": 14, "say": "Add the ones first, then the tens.", "ask": "What is 8 + 5 in the ones?", "look_for": {"right": "43", "mistake": "Writes 33, not moving the new ten to the tens."}},
   {"n": 15, "say": "Check Max with a jump to 20 first.", "ask": "How much do we add to 17 to make 20?", "look_for": {"right": "No. 17 + 3 = 20, 20 + 2 = 22.", "mistake": "Circles Yes, counting 17 as the first jump."}},
   {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "What is 17 + 3?", "look_for": {"right": "1: 20 · 21 · 22 · 2: 43 · 3: No. 17 + 3 = 20, 20 + 2 = 22.", "mistake": "Writes 33 for 38 + 5, not regrouping the ten."}},

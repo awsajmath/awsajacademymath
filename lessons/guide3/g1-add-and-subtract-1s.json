@@ -13,7 +13,7 @@
   {"n": 11, "say": "Count back 13 from 19.", "ask": "What is 19 − 13?", "look_for": {"right": "6", "mistake": "Counts 19 as the first step and ends on 7."}},
   {"n": 12, "say": "Add the ones first, then the tens.", "ask": "What do the ones add up to?", "look_for": {"right": "48", "mistake": "Writes 93: adds the 5 to the 4 tens."}},
   {"n": 13, "say": "Only the ones change when we add 1.", "ask": "What is 23 + 1?", "look_for": {"right": "False. 23 + 1 = 24. Only the ones change.", "mistake": "Says True, adding a ten."}},
-  {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "Which digit changes when we add ones?", "look_for": {"right": "1: 45 · 2: 65 · 3: True; False (71); True", "mistake": "Changes the tens digit when adding ones."}},
+  {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "Which digit changes when we add ones?", "look_for": {"right": "45", "mistake": "Changes the tens digit when adding ones."}},
   {"n": 15, "say": "Subtract the ones first, then write the tens.", "ask": "What is 9 − 4 in the ones?", "look_for": {"right": "65", "mistake": "Writes 25, taking 4 from the tens."}},
   {"n": 16, "say": "Work out each one, then circle True or False.", "ask": "What is 74 − 3?", "look_for": {"right": "True; False (71); True", "mistake": "Says 74 − 3 = 44 is True, taking 3 from the tens."}},
   {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "Which one was False?", "look_for": {"right": "1: 45 · 2: 65 · 3: True; False (71); True", "mistake": "Says all three are True without checking."}},

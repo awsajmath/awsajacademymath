@@ -7,9 +7,9 @@
   {"n": 5, "say": "Let's check what we know.", "ask": "What does the denominator tell us?", "look_for": {"right": "5: Yes: 1/2 = 2/4 · 6: 6 equal parts, 2 shaded · 7: 5", "mistake": "Picks 3 for problem 7: mixes up top and bottom."}},
   {"n": 6, "say": "Split every part into the same number of equal parts.", "ask": "Does the shaded amount change when we split?", "look_for": {"right": "No, it stays the same, so the fractions are equivalent.", "mistake": "Thinks more parts means a bigger amount."}},
   {"n": 7, "say": "I split each fifth into 2 equal parts.", "ask": "How many small parts are shaded now?", "look_for": {"right": "6/10", "mistake": "Writes 3/10: counts the old shaded parts."}},
-  {"n": 8, "say": "Now I split each fifth into 3 equal parts.", "ask": "How many small parts are there now?", "look_for": {"right": "9/15; family: 3/5 = 6/10 = 9/15", "mistake": "Thinks we can only split in half."}},
+  {"n": 8, "say": "Now I split each fifth into 3 equal parts.", "ask": "How many small parts are there now?", "look_for": {"right": "9/15; family: 3/5 = 6/10 = 9/15", "mistake": "Writes 9/10: counts the new shaded parts but keeps 10 as the bottom."}},
   {"n": 9, "say": "I split every quarter into 3, not only the shaded one.", "ask": "How many parts are there in all?", "look_for": {"right": "3/12", "mistake": "Splits only the shaded quarter and writes 3/6."}},
-  {"n": 10, "say": "Split each part two ways to complete the family.", "ask": "How many small parts are shaded in the last bar?", "look_for": {"right": "2/4 = 4/8 = 6/12", "mistake": "Writes 4/12 for the last bar."}},
+  {"n": 10, "say": "Split each part two ways to complete the family.", "ask": "How many small parts are shaded in the last bar?", "look_for": {"right": "2/4 = 4/8 = 6/12", "mistake": "Writes 4/12 for the last bar: copies the 4 from 4/8."}},
   {"n": 11, "say": "Read the family straight down the fraction wall.", "ask": "How many sixths line up with 2 thirds?", "look_for": {"right": "2/3 = 4/6 = 8/12", "mistake": "Counts the white parts, not the shaded parts."}},
   {"n": 12, "say": "Read straight up the wall to bigger parts.", "ask": "How many thirds are shaded?", "look_for": {"right": "4/12 = 2/6 = 1/3", "mistake": "Writes 2/3: keeps the old numerator."}},
   {"n": 13, "say": "Ali says 2/5 is equal to 2/4.", "ask": "Are fifths and quarters the same size?", "look_for": {"right": "No, the shaded amounts are different: 2/5 is less than 2/4.", "mistake": "Says yes: both have 2 parts shaded."}},
@@ -19,7 +19,7 @@
   {"n": 17, "say": "Ali says 2/5 is equal to 2/4.", "ask": "Are fifths and quarters the same size?", "look_for": {"right": "No, the shaded amounts are different: 2/5 is less than 2/4.", "mistake": "Says yes: both have 2 parts shaded."}},
   {"n": 18, "say": "Shade the eighths under the shaded half.", "ask": "How many eighths make 1 half?", "look_for": {"right": "4/8", "mistake": "Writes 3/8: counts the lines, not the parts."}},
   {"n": 19, "say": "Shade the eighths under the shaded quarter.", "ask": "How many eighths make 1 quarter?", "look_for": {"right": "2/8", "mistake": "Writes 1/8: shades only 1 small part."}},
-  {"n": 20, "say": "Read the family of 1/5 down the wall.", "ask": "How many fifteenths are shaded?", "look_for": {"right": "1/5 = 2/10 = 3/15", "mistake": "Writes 2/15 for the last row."}},
+  {"n": 20, "say": "Read the family of 1/5 down the wall.", "ask": "How many fifteenths are shaded?", "look_for": {"right": "1/5 = 2/10 = 3/15", "mistake": "Writes 2/15 for the last row: copies the 2 from 2/10."}},
   {"n": 21, "say": "Count the shaded parts in each bar.", "ask": "How many tenths are shaded?", "look_for": {"right": "2/5 = 4/10 = 6/15", "mistake": "Writes 6/10: counts the parts that are not shaded."}},
   {"n": 22, "say": "Amir says we only ever split each part in half.", "ask": "Can we split each part into 3?", "look_for": {"right": "No: 1/3 = 3/9 comes from splitting each part into 3.", "mistake": "Agrees: thinks halves are the only way."}}
  ]}

@@ -12,7 +12,7 @@
   {"n": 10, "say": "Use the bond to 10.", "ask": "What is QR 10 − QR 6?", "look_for": {"right": "QR 4", "mistake": "Writes QR 16, adding."}},
   {"n": 11, "say": "Start with the ones.", "ask": "What is 100 − 45?", "look_for": {"right": "55 dh", "mistake": "Writes 145: takes the smaller digit from the bigger in each column."}},
   {"n": 12, "say": "Check by adding the change to the cost.", "ask": "What is 35 + 65?", "look_for": {"right": "False. 35 + 65 = 100, so the change is 65 dh.", "mistake": "Agrees with Tiny that the change is 75 dh."}},
-  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is 100 − 40?", "look_for": {"right": "1: 60 dh · 2: a) 28 dh · 3: False. 36 + 64 = 100, so the change is 64 dh.", "mistake": "1: writes 40 dh, giving the cost, not the change."}},
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is 100 − 40?", "look_for": {"right": "60 dh", "mistake": "Writes 40 dh, giving the cost, not the change."}},
   {"n": 14, "say": "Count on from 72 to 100.", "ask": "What goes with 72 to make 100?", "look_for": {"right": "a) 28 dh", "mistake": "Circles 38 dh for 100 − 72: forgets the ten moved to the ones."}},
   {"n": 15, "say": "Check by adding the change to the cost.", "ask": "What is 36 + 64?", "look_for": {"right": "False. 36 + 64 = 100, so the change is 64 dh.", "mistake": "Says True for Eva, not checking 36 + 74."}},
   {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "What is 100 − 72?", "look_for": {"right": "1: 60 dh · 2: a) 28 dh · 3: False. 36 + 64 = 100, so the change is 64 dh.", "mistake": "Circles 38 dh for 100 − 72: forgets the ten moved to the ones."}},

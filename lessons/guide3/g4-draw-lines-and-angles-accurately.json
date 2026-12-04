@@ -66,8 +66,8 @@
   },
   {
    "n": 8,
-   "say": "The vertex is on the right, so use the scale that starts at 0 there.",
-   "ask": "How do we draw 100° from the right?",
+   "say": "The line goes left from the vertex, so use the scale with 0 on the line.",
+   "ask": "Which scale starts at 0 on our line?",
    "look_for": {
     "right": "An obtuse angle of 100° (check with a protractor)",
     "mistake": "Draws 80°: reads the wrong scale."
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "30° is acute, but Tiny's angle is obtuse.",
+   "say": "Look at where Tiny's arm crosses each scale.",
    "ask": "What went wrong?",
    "look_for": {
     "right": "a) Tiny read the wrong scale. 30° is acute; this angle is 150°, obtuse.",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "The vertex is on the right, so use the 0 on that side.",
+   "say": "The line goes left from the vertex, so count from the 0 on the line.",
    "ask": "Is your 120° angle obtuse?",
    "look_for": {
     "right": "An obtuse angle of 120°",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: an acute angle of 60° · 2: a right angle (90°) · 3: acute · 4: an acute angle of 65° · 5: an obtuse angle of 145° · 6: a 6 cm line, a 50° angle, a 4 cm arm",
-    "mistake": "Reads the wrong scale on the protractor."
+    "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: an acute angle of 60° · 2: a right angle (90°) · 3: acute · 4: an acute angle of 65° · 5: an obtuse angle of 145° · 6: a 6 cm line, a 50° angle, a 4 cm arm",
-    "mistake": "Reads the wrong scale on the protractor."
+    "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "A small angle means a low dot near 20.",
+   "say": "Find the 0 on Omar's line, then read the dot.",
    "ask": "Is Omar right?",
    "look_for": {
     "right": "No. 20° is acute, so the dot must be low, near 20",

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-complete-a-symmetric-figure",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-complete-a-symmetric-figure/warmup-core.json",
+    "support": "lessons/papers/g3-complete-a-symmetric-figure/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-complete-a-symmetric-figure/homework-core.json",
+    "support": "lessons/papers/g3-complete-a-symmetric-figure/homework-support.json"
+   }
+  }
+ ]
+}

@@ -13,7 +13,7 @@
   {"n": 11, "say": "Use the times fact to help with the divide fact.", "ask": "What is 2 × 10?", "look_for": {"right": "2 × 10 = 20 · 20 ÷ 10 = 2", "mistake": "Writes 20 ÷ 10 = 20."}},
   {"n": 12, "say": "Count the jumps of 10 on the number line to 70.", "ask": "How many bags is 70 balls?", "look_for": {"right": "70 ÷ 10 = 7 bags", "mistake": "Writes 60, taking away 10."}},
   {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "How many packs is 60 crayons?", "look_for": {"right": "6 packs", "mistake": "Writes 10, the number in each pack."}},
-  {"n": 14, "say": "Count in 10s to find each missing number.", "ask": "What divided by 10 makes 2?", "look_for": {"right": "1: 6 packs · 2: 20 · 60 · 3: 30 ÷ 10 and 1 + 2", "mistake": "Writes 12 for ___ ÷ 10 = 2: adds 10 instead of making groups of 10."}},
+  {"n": 14, "say": "Count in 10s to find each missing number.", "ask": "What divided by 10 makes 2?", "look_for": {"right": "20 · 60", "mistake": "Writes 12 for ___ ÷ 10 = 2: adds 10 instead of making groups of 10."}},
   {"n": 15, "say": "Work out each one, then circle all that make 3.", "ask": "What is 30 ÷ 10?", "look_for": {"right": "30 ÷ 10 and 1 + 2", "mistake": "Circles only 30 ÷ 10 and misses 1 + 2."}},
   {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "What is 30 ÷ 10?", "look_for": {"right": "1: 6 packs · 2: 20 · 60 · 3: 30 ÷ 10 and 1 + 2", "mistake": "Writes 12 for ___ ÷ 10 = 2: adds 10 instead of making groups of 10."}},
   {"n": 17, "say": "Show me what you learned today on your own.", "ask": "What is 50 ÷ 10?", "look_for": {"right": "1: 5 · 2: 10 pages", "mistake": "Writes 90 pages, taking away 10."}},

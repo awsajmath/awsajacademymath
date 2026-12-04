@@ -34,7 +34,7 @@
    "ask": "What is 360 − 285?",
    "look_for": {
     "right": "5: 180 · 6: 60 · 7: 75",
-    "mistake": "Writes 125 for C: takes the smaller digit from the larger in each column."
+    "mistake": "Writes 125 for 7: takes the smaller digit from the larger in each column."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 2 × 180°?",
    "look_for": {
     "right": "360",
-    "mistake": "Counting 4 triangles from the center."
+    "mistake": "Says 720°: draws both diagonals and counts 4 triangles."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is x?",
    "look_for": {
     "right": "75 (90 + 90 + 105 = 285; 360 − 285 = 75)",
-    "mistake": "Taking from 180°."
+    "mistake": "Writes 165: forgets one 90° angle when adding."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is x?",
    "look_for": {
     "right": "80 (opposite angles are equal; 360 − 280 = 80)",
-    "mistake": "Writing x = 100°."
+    "mistake": "Writes 100: copies the 100° next to x, not the 80° across from it."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is the 4th angle?",
    "look_for": {
     "right": "False. 3 right angles are 270°. 360 − 270 = 90, so the 4th angle is a right angle too.",
-    "mistake": "Saying true, the shape can have exactly 3."
+    "mistake": "Circles True: does not work out the 4th angle."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is a?",
    "look_for": {
     "right": "1: 97 · 2: 50",
-    "mistake": "Adding wrong: 156 + 64 + 43 = 253."
+    "mistake": "Writes 107 for 1: adds 156 + 64 + 43 as 253."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is x?",
    "look_for": {
     "right": "85 + 95 + 120 = 300; 360 − 300 = 60",
-    "mistake": "Taking from 180°."
+    "mistake": "Writes 300: adds the 3 angles but does not take them from 360."
    }
   },
   {

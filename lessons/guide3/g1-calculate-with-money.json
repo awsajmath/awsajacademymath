@@ -12,7 +12,7 @@
   {"n": 10, "say": "Add the tens, then the ones.", "ask": "What is 20 + 15?", "look_for": {"right": "35 dh", "mistake": "Writes 30 dh: adds the tens and forgets the 5 ones."}},
   {"n": 11, "say": "Huda spends 20 dh, so take it away.", "ask": "What is 50 − 20?", "look_for": {"right": "30 dh", "mistake": "Writes 70, adding instead of taking away."}},
   {"n": 12, "say": "Pick 2 things that cost QR 9 or less.", "ask": "What is QR 5 + QR 2?", "look_for": {"right": "Any 2 that make QR 9 or less, like cap and pencil (QR 7).", "mistake": "Picks 2 things that cost more than QR 9."}},
-  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is QR 3 + QR 4?", "look_for": {"right": "1: QR 7 · 2: 40 dirhams · 3: Ali QR 15, Lina QR 13. Ali has QR 2 more. · 4: 20 + 15 = 35 dh. 50 − 35 = 15 dh left.", "mistake": "Writes QR 34, putting the digits side by side."}},
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is QR 3 + QR 4?", "look_for": {"right": "QR 7", "mistake": "Writes QR 34, putting the digits side by side."}},
   {"n": 14, "say": "Start with the coin worth the most.", "ask": "What is 25 + 10 + 5?", "look_for": {"right": "40 dirhams", "mistake": "Writes 3 dirhams, counting coins, not their value."}},
   {"n": 15, "say": "Find each total, then subtract to find how much more.", "ask": "How much money does Lina have?", "look_for": {"right": "Ali QR 15, Lina QR 13. Ali has QR 2 more.", "mistake": "Says Lina has more because she has more coins."}},
   {"n": 16, "say": "Add the 2 prices, then take the total from 50 dh.", "ask": "How much money is left?", "look_for": {"right": "20 + 15 = 35 dh. 50 − 35 = 15 dh left.", "mistake": "Writes 30 dh left, taking away only the juice."}},

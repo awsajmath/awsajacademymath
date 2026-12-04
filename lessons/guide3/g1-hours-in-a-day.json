@@ -14,7 +14,7 @@
   {"n": 12, "say": "Sleep is a long time.", "ask": "Is sleep minutes or hours?", "look_for": {"right": "hours", "mistake": "Circles minutes: thinks a night of sleep is a short time."}},
   {"n": 13, "say": "Think about the hour hand going round 2 times.", "ask": "How many hours are in a day?", "look_for": {"right": "False. 24 hours.", "mistake": "Agrees with Tiny that a day is 12 hours."}},
   {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "How many hours are in 1 day?", "look_for": {"right": "24 hours", "mistake": "Writes 12 hours, one time round the clock."}},
-  {"n": 15, "say": "The hour hand goes round 2 times.", "ask": "What is 12 + 12?", "look_for": {"right": "1: 24 hours · 2: 24 · 3: 7 hours", "mistake": "2: writes 14, adding 12 and 2."}},
+  {"n": 15, "say": "The hour hand goes round 2 times.", "ask": "What is 12 + 12?", "look_for": {"right": "24", "mistake": "Writes 14, adding 12 and 2."}},
   {"n": 16, "say": "Take away the sleep and the school hours from 24.", "ask": "What is 11 + 6?", "look_for": {"right": "7 hours", "mistake": "Writes 17, forgetting to take away from 24."}},
   {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "What is 11 + 6?", "look_for": {"right": "1: 24 hours · 2: 24 · 3: 7 hours", "mistake": "Writes 17 for Lina, forgetting to take away from 24."}},
   {"n": 18, "say": "Show me what you learned today on your own.", "ask": "When does a new day start?", "look_for": {"right": "1: 24 hours · 2: b) midnight", "mistake": "Circles a) noon: thinks the new day starts at 12 in the daytime."}},

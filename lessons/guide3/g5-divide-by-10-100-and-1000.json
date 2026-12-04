@@ -7,7 +7,7 @@
    "ask": "What happens to the digits when we divide by 10?",
    "look_for": {
     "right": "They move 1 place to the right.",
-    "mistake": "Moving the decimal point and the digits both, or the wrong way."
+    "mistake": "Moves the digits to the left, as when multiplying by 10."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 4,200 ÷ 100?",
    "look_for": {
     "right": "5: 320 · 6: 0.06 (6 hundredths) · 7: 42",
-    "mistake": "Circles 420 for C: moves the digits 1 place, not 2."
+    "mistake": "Circles 420 for 7: moves the digits 1 place, not 2."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the 6 worth in 5.06?",
    "look_for": {
     "right": "5: 320 · 6: 0.06 (6 hundredths) · 7: 42",
-    "mistake": "Circles 0.6 for B: thinks the 6 is in the tenths, but the 0 is."
+    "mistake": "Circles 0.6 for 6: thinks the 6 is in the tenths, but the 0 is."
    }
   },
   {
@@ -58,7 +58,7 @@
   {
    "n": 7,
    "say": "Move down 1 row for ÷ 10.",
-   "ask": "What is 3 ÷ 10?",
+   "ask": "What are 3 ÷ 10 and 80 ÷ 100?",
    "look_for": {
     "right": "0.3 and 0.8",
     "mistake": "Writes 30: multiplies by 10 instead of dividing."
@@ -115,7 +115,7 @@
    "ask": "Are 5.7 ÷ 10 and 57 ÷ 100 equal?",
    "look_for": {
     "right": "= (both are 0.57)",
-    "mistake": "Writing > because 5.7 > 57 ÷ 100 looks smaller."
+    "mistake": "Circles <: thinks 57 ÷ 100 is bigger because 57 is bigger than 5.7."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 506 ÷ 100?",
    "look_for": {
     "right": "1: 5.06 and 0.024 · 2: No. 63 ÷ 100 = 0.63. Both digits move 2 places to the right; 63.00 is still 63.",
-    "mistake": "Writing 5.6 and losing the 0."
+    "mistake": "Writes 5.6 for 506 ÷ 100: drops the 0 that holds the tenths."
    }
   },
   {
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "The zeros move too.",
+   "say": "Let's check Tiny's answer, digit by digit.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. Every digit moves 2 places right, the 0s too: 3 thousands → 3 tens, 6 ones → 6 hundredths. 30.06.",

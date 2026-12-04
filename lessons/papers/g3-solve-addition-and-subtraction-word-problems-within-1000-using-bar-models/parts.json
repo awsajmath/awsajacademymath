@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/warmup-core.json",
+    "support": "lessons/papers/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/homework-core.json",
+    "support": "lessons/papers/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/homework-support.json"
+   }
+  }
+ ]
+}

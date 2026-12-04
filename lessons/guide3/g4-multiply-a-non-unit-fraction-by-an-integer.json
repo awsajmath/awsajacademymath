@@ -60,7 +60,7 @@
    "say": "The denominator stays the same.",
    "ask": "How much does Ron drink?",
    "look_for": {
-    "right": "6/9. 6/9.",
+    "right": "Adding: 6/9. Multiplying: 6/9. Ron drinks 6/9 of a jug.",
     "mistake": "Writes 6/27: multiplies the denominator too."
    }
   },
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "7 halves make 3 wholes and 1 half.",
+   "say": "Multiply the numerator, then make a mixed number.",
    "ask": "What is 1/2 × 7?",
    "look_for": {
     "right": "7/2 = 3 1/2",
@@ -106,7 +106,7 @@
    "ask": "Which sentences are true?",
    "look_for": {
     "right": "False (6/5). True.",
-    "mistake": "Says True for 3/5 × 2 = 6/10."
+    "mistake": "Says True for 3/5 × 2 = 6/10: multiplies the denominator too."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 6/7 · 2: 15/8 = 1 7/8 · 3: No. Tiny multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7.",
-    "mistake": "Multiplies the denominator too."
+    "mistake": "Writes 6/21 for 2/7 × 3: multiplies the denominator too."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 6/7 · 2: 15/8 = 1 7/8 · 3: No. Tiny multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7.",
-    "mistake": "Multiplies the denominator too."
+    "mistake": "Writes 6/21 for 2/7 × 3: multiplies the denominator too."
    }
   },
   {

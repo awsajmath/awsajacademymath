@@ -15,7 +15,7 @@
   {"n": 13, "say": "Count the bottom row, then go up.", "ask": "How many cubes are there?", "look_for": {"right": "5 cubes", "mistake": "Misses a hidden cube and writes 4."}},
   {"n": 14, "say": "Go from corner to corner.", "ask": "Where does the line go?", "look_for": {"right": "a line from corner to corner", "mistake": "Draws the line across the middle and makes 2 rectangles."}},
   {"n": 15, "say": "Start at 1 star and go as far as you can.", "ask": "What do the 2 squares make?", "look_for": {"right": "rectangle", "mistake": "Circles circle, not looking at the straight sides."}},
-  {"n": 16, "say": "Count the small triangles, then the big ones.", "ask": "How many triangles are in the square?", "look_for": {"right": "1: rectangle · 2: 4 · 3: half circle · 4: rectangle", "mistake": "Writes 2, missing the small triangles."}},
+  {"n": 16, "say": "Count the small triangles, then the big ones.", "ask": "How many triangles are in the square?", "look_for": {"right": "4", "mistake": "Writes 2, missing the small triangles."}},
   {"n": 17, "say": "Put the 2 quarter circles side by side.", "ask": "What do the 2 quarter circles make?", "look_for": {"right": "half circle", "mistake": "Circles square, not seeing the curved side."}},
   {"n": 18, "say": "Put the 2 squares side by side.", "ask": "What do the 2 squares make?", "look_for": {"right": "rectangle", "mistake": "Circles triangle, thinking of the 2 triangles in each square."}},
   {"n": 19, "say": "Mark your own work with a colored pen.", "ask": "What do the 2 quarter circles make?", "look_for": {"right": "1: rectangle · 2: 4 · 3: half circle · 4: rectangle", "mistake": "Says circle: thinks any 2 curved pieces make a whole circle."}},

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-perimeter-of-a-rectangle",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-perimeter-of-a-rectangle/warmup-core.json",
+    "support": "lessons/papers/g3-perimeter-of-a-rectangle/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-perimeter-of-a-rectangle/homework-core.json",
+    "support": "lessons/papers/g3-perimeter-of-a-rectangle/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-sharing-and-grouping",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-sharing-and-grouping/warmup-core.json",
+    "support": "lessons/papers/g2-sharing-and-grouping/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-sharing-and-grouping/homework-core.json",
+    "support": "lessons/papers/g2-sharing-and-grouping/homework-support.json"
+   }
+  }
+ ]
+}

@@ -25,7 +25,7 @@
    "ask": "What is 2,345 × 6?",
    "look_for": {
     "right": "1: 42 · 2: > · 3: 14,070 · 4: 48 m²",
-    "mistake": "Forgetting to add the carried digits."
+    "mistake": "Writes 12,840 for 3: writes each product's ones digit and drops the carried digits."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How much does Max pay?",
    "look_for": {
     "right": "300. QR 3.00",
-    "mistake": "Writing QR 30."
+    "mistake": "Writes QR 30: uses 12 × 25 = 300 but puts 1 decimal place, not 2."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is 0.3 × 0.2 equal to 0.6?",
    "look_for": {
     "right": "1: False (0.09), True, True (20 hundredths = 0.2) · 2: 26. 0.26. · 3: No. 3 tenths × 2 tenths = 6 hundredths = 0.06. The answer must be smaller than 0.2.",
-    "mistake": "Agreeing with Kim."
+    "mistake": "Says yes for 3: thinks tenths × tenths gives tenths, so 0.6."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How much change does Ella get?",
    "look_for": {
     "right": "2.40 × 1.5 = QR 3.60. 5 − 3.60 = QR 1.40 change",
-    "mistake": "Stopping at QR 3.60."
+    "mistake": "Says QR 3.60: finds the cost but does not subtract it from QR 5."
    }
   }
  ]

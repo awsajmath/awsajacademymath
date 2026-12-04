@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 5 cm · 2: 11 lb · 3: 36 inches · 4: 8 inches · 5: c) 8.8 lb · 6: 20 kg ≈ 44 lb and 5 kg ≈ 11 lb, so 25 kg ≈ 55 lb.",
-    "mistake": "Thinks 1 inch is about 1 cm, or 1 kg is about 1 lb."
+    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 5 cm · 2: 11 lb · 3: 36 inches · 4: 8 inches · 5: c) 8.8 lb · 6: 20 kg ≈ 44 lb and 5 kg ≈ 11 lb, so 25 kg ≈ 55 lb.",
-    "mistake": "Thinks 1 inch is about 1 cm, or 1 kg is about 1 lb."
+    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Use the fact cards for each one.",
+   "say": "Use the right fact for each one, like 1 mile ≈ 1.6 km.",
    "ask": "Is 3 inches about 3 cm?",
    "look_for": {
     "right": "True · True · False (3 inches ≈ 7.5 cm)",

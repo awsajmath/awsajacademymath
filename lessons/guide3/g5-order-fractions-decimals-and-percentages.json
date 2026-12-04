@@ -52,7 +52,7 @@
    "ask": "What is 3/4 in hundredths?",
    "look_for": {
     "right": "75 hundredths.",
-    "mistake": "Writing 34 hundredths."
+    "mistake": "Writes 34 hundredths: puts the 3 and the 4 together."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "Where does 3 fourths go?",
    "look_for": {
     "right": "0.1 = D, 0.55 = A, 0.75 = C, 0.9 = B",
-    "mistake": "Putting 90% before 0.55."
+    "mistake": "Puts B before A: reads 90% as 0.09."
    }
   },
   {
@@ -88,12 +88,12 @@
    "ask": "Is Dora right?",
    "look_for": {
     "right": "No. 11% = 11 hundredths, 2 fifths = 40 hundredths, 0.6 = 60 hundredths. 0.6 is the greatest.",
-    "mistake": "Agreeing that 11% is greatest."
+    "mistake": "Agrees with Dora: compares 11 with 6 and 2 without changing to hundredths."
    }
   },
   {
    "n": 11,
-   "say": "3 fifths is 60 hundredths.",
+   "say": "Change 3 fifths to hundredths.",
    "ask": "Which sign goes in the box?",
    "look_for": {
     "right": "> (3 fifths = 60%)",
@@ -112,10 +112,10 @@
   {
    "n": 13,
    "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "Which is greater, 0.7 or 70%?",
+   "ask": "Which is greater, 0.7 or 65%?",
    "look_for": {
     "right": "1: > (0.7 = 70%) · 2: = · 3: 0.45, 2/5 , 9% · 4: 18%, 3/5 , 0.7 · 5: 0.8, 3/4 , 72% · 6: No. 40 fiftieths = 80 hundredths = 80%, and 80% is more than 78%.",
-    "mistake": "Choosing 70% because 70 > 7."
+    "mistake": "Writes < for 1: thinks 65 is more than 7."
    }
   },
   {

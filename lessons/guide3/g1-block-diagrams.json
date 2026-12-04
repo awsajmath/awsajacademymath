@@ -12,7 +12,7 @@
   {"n": 10, "say": "The tallest column is the most popular.", "ask": "Which color has the most blocks?", "look_for": {"right": "yellow (11)", "mistake": "Circles red: picks the shortest column, not the tallest."}},
   {"n": 11, "say": "Find the gap between yellow and red.", "ask": "What is 11 − 5?", "look_for": {"right": "11 − 5 = 6 more", "mistake": "Writes 16, adding the two columns."}},
   {"n": 12, "say": "Count each number in the table, then shade.", "ask": "How many blocks for football?", "look_for": {"right": "football 8, tennis 5, running 2 blocks", "mistake": "Shades 9 for football: counts the 0 line as a block."}},
-  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "How many chose a dog?", "look_for": {"right": "1: 8 · 2: fish (2) · 3: 4 blocks shaded · 4: 8 − 6 = 2 more · 5: 6 + 8 + 5 = 19 children", "mistake": "Writes 7, counting the top line as a block."}},
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "How many chose a dog?", "look_for": {"right": "8", "mistake": "Writes 7, counting the top line as a block."}},
   {"n": 14, "say": "The least popular pet has the shortest column.", "ask": "Which pet has the fewest blocks?", "look_for": {"right": "fish (2)", "mistake": "Circles dog, the tallest column, not the shortest."}},
   {"n": 15, "say": "Shade one block for each red vote.", "ask": "How many blocks do you shade for red?", "look_for": {"right": "4 blocks shaded", "mistake": "Shades 5 blocks, counting the 0 as a block."}},
   {"n": 16, "say": "Find the dog and cat columns, then subtract.", "ask": "How many more chose a dog than a cat?", "look_for": {"right": "8 − 6 = 2 more", "mistake": "Writes 14, adding 8 and 6 instead of subtracting."}},

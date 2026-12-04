@@ -14,7 +14,7 @@
   {"n": 12, "say": "Each number is 5 minutes.", "ask": "How many minutes past is the 1?", "look_for": {"right": "False. It is 5 minutes past 2.", "mistake": "Agrees with Tiny that it is 1 minute past."}},
   {"n": 13, "say": "Count in 5s from 12 to the minute hand.", "ask": "How many minutes past is the 2?", "look_for": {"right": "10 minutes past 4", "mistake": "Writes 2 minutes past 4: reads the number, not 5s."}},
   {"n": 14, "say": "Count in 5s from 12 to the minute hand.", "ask": "How many minutes past is the 4?", "look_for": {"right": "20 minutes past 11", "mistake": "Writes 20 minutes past 12, using the next hour."}},
-  {"n": 15, "say": "Count 5, 10 to find the minute hand place.", "ask": "Which number shows 10 minutes past?", "look_for": {"right": "1: 10 minutes past 4 · 2: 20 minutes past 11 · 3: 2; 10", "mistake": "Says the minute hand goes on 10, not on 2."}},
+  {"n": 15, "say": "Count 5, 10 to find the minute hand place.", "ask": "Which number shows 10 minutes past?", "look_for": {"right": "2; 10", "mistake": "Says the minute hand goes on 10, not on 2."}},
   {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "How many minutes past is the 4?", "look_for": {"right": "1: 10 minutes past 4 · 2: 20 minutes past 11 · 3: 2; 10", "mistake": "Writes 4 minutes past 11."}},
   {"n": 17, "say": "Show me what you learned today on your own.", "ask": "How many minutes past is the 4?", "look_for": {"right": "20 minutes past 2", "mistake": "Writes 4 minutes past 2."}},
   {"n": 18, "say": "Say minutes first, then the hour.", "ask": "How many minutes past is the 5?", "look_for": {"right": "25 minutes past 9", "mistake": "Writes 5 minutes past 9."}},

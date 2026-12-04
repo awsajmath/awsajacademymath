@@ -61,7 +61,7 @@
    "ask": "How many players are there in all?",
    "look_for": {
     "right": "480 players",
-    "mistake": "Adds 15 + 32."
+    "mistake": "Writes 47: adds 15 + 32 instead of multiplying."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How many players scored 0 points?",
    "look_for": {
     "right": "102 players",
-    "mistake": "Adds 480 + 378."
+    "mistake": "Writes 858: adds 480 + 378 instead of subtracting."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "How many bags can Ron fill?",
    "look_for": {
     "right": "153 bags",
-    "mistake": "Writes 154 bags or 153 r 3."
+    "mistake": "Writes 154 bags: counts the 3 left over as a full bag."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "The last 6 people need a table too.",
+   "say": "Think about the people left over.",
    "ask": "How many tables are needed?",
    "look_for": {
     "right": "19 tables",
@@ -106,7 +106,7 @@
    "ask": "How many bottles are there?",
    "look_for": {
     "right": "432 bottles",
-    "mistake": "Multiplies 6 × 24 and stops."
+    "mistake": "Writes 144: multiplies 6 × 24 and forgets the 3 packs."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How many eggs are in 7 boxes of 24?",
    "look_for": {
     "right": "1: 168 eggs · 2: 24 stickers · 3: 8 cars · 4: 15 cards each: 4 people share, not 3.",
-    "mistake": "Adds 24 + 7."
+    "mistake": "Writes 31 eggs in problem 1: adds 24 + 7 instead of multiplying."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many eggs are in 7 boxes of 24?",
    "look_for": {
     "right": "1: 168 eggs · 2: 24 stickers · 3: 8 cars · 4: 15 cards each: 4 people share, not 3.",
-    "mistake": "Adds 24 + 7."
+    "mistake": "Writes 31 eggs in problem 1: adds 24 + 7 instead of multiplying."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many tables are needed?",
    "look_for": {
     "right": "33 tables, 5 empty seats",
-    "mistake": "Writes 32 tables, or 3 empty seats."
+    "mistake": "Writes 3 empty seats: gives the remainder, not 8 − 3."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many bottles are there?",
    "look_for": {
     "right": "432 bottles",
-    "mistake": "Multiplies 6 × 24 and stops."
+    "mistake": "Writes 144: multiplies 6 × 24 and forgets the 3 packs."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "How much does Sara pay?",
    "look_for": {
     "right": "QR 28 (7 boxes)",
-    "mistake": "Uses 6 boxes: QR 24 is not enough cakes."
+    "mistake": "Writes QR 24: buys 6 boxes and forgets the 4 cakes left over."
    }
   },
   {

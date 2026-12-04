@@ -7,7 +7,8 @@ A paper built in the player (the form's `paper` is an awsaj-paper/1 .json, e.g. 
 JSON. paper = the item's choices there (its `work` choice spans, else `choices`); key = the choice(s) the player rings
 (lessons/paper/paper.js: the index in `answer`, else the choice whose words equal `answer`, or each of "A and B").
 Prints every failure and the counts; exit code 1 when anything fails.
-Usage: python3 lessons/_kit/tests/check_choice_agree.py [folder ...]"""
+Usage: python3 lessons/_kit/tests/check_choice_agree.py [folder ...]
+       python3 lessons/_kit/tests/check_choice_agree.py --papers [papers folder ...]   warm-up and homework papers"""
 import glob, html as H, json, os, re, sys
 
 T = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tests')
@@ -131,5 +132,38 @@ def main(only):
     return 1 if fails else 0
 
 
+def papers(dirs):
+    """Warm-up and homework papers (lessons/papers/<slug>/*.json, or a warmup.render out folder): every choice item
+    prints distinct choices and the key rings exactly one, the right one (the same reading as lessons/paper/paper.js)."""
+    n = 0; fails = []
+    for d in dirs:
+        for p in sorted(glob.glob(os.path.join(d, '*', '*.json'))):
+            if not re.search(r'(warmup|homework)-(core|support)\.json$', p): continue
+            raw = json.load(open(p, encoding='utf-8'))
+            items = {it['id']: it for s in raw.get('sections') or [] for it in s.get('items') or []}
+            for iid, (printed, ringed) in json_pages(p).items():
+                it = items[iid]
+                if it.get('kind') not in ('choice', 'circle') and not printed: continue
+                if not printed: continue
+                n += 1
+                ch = it.get('choices') or []
+                keys = [c if str(c).lstrip().startswith('<svg') else norm(c) for c in ch] if ch else printed
+                odd = isinstance(it.get('answer'), int) and 0 <= it['answer'] < len(keys) and keys.count(keys[it['answer']]) == 1 \
+                    and len(set(keys)) == 2 and len(keys) >= 3                     # "circle the one that is different"
+                if len(set(keys)) != len(keys) and not odd: fails.append(f'{p}: {iid}: two choices are the same')
+                if len(ringed) != 1 and not (ch and all(str(c).lstrip().startswith('<svg') for c in ch)):
+                    fails.append(f'{p}: {iid}: the key rings {ringed or "nothing"}')
+                a = it.get('answer')
+                if isinstance(a, int) and not 0 <= a < len(ch): fails.append(f'{p}: {iid}: answer index {a} of {len(ch)}')
+                if it.get('kind') == 'choice' and ch and it.get('paper_answer') != 'ABCDEFGH'[ch.index(a)] if a in ch else False:
+                    fails.append(f'{p}: {iid}: paper_answer {it.get("paper_answer")} is not the letter of {a!r}')
+    print(f'paper choice items {n}; failures {len(fails)}')
+    for x in fails[:100]: print('  FAIL', x)
+    return 1 if fails else 0
+
+
 if __name__ == '__main__':
+    if '--papers' in sys.argv:
+        ds = [a for a in sys.argv[1:] if a != '--papers'] or [os.path.join(T, '..', 'papers')]
+        sys.exit(papers(ds))
     sys.exit(main(set(sys.argv[1:])))

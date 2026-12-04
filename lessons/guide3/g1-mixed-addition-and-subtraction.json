@@ -12,7 +12,7 @@
   {"n": 10, "say": "Same numbers, different signs.", "ask": "What is 45 − 23?", "look_for": {"right": "68 · 22", "mistake": "Writes 68 for both: adds without reading the sign."}},
   {"n": 11, "say": "The whole is 48, so take away.", "ask": "What is 8 − 3?", "look_for": {"right": "35", "mistake": "Writes 61, adding."}},
   {"n": 12, "say": "Look at Omar's bar: it has 2 parts.", "ask": "What is 23 + 14?", "look_for": {"right": "23 + 14 = 37", "mistake": "Writes 9, taking away."}},
-  {"n": 13, "say": "Jump on the number line to add or take away.", "ask": "Do we jump forward or back for 44 − 3?", "look_for": {"right": "1: 39 · 41 · 2: 56 − 23 = 33 · 3: 34 + 17 = 51 green", "mistake": "Writes 47 for 44 − 3: jumps forward, not back."}},
+  {"n": 13, "say": "Jump on the number line to add or take away.", "ask": "Do we jump forward or back for 44 − 3?", "look_for": {"right": "39 · 41", "mistake": "Writes 47 for 44 − 3: jumps forward, not back."}},
   {"n": 14, "say": "The whole is 56 and one part is 23.", "ask": "Do we add or take away to find the part?", "look_for": {"right": "56 − 23 = 33", "mistake": "Writes 56 + 23 = 79: adds, but the whole is 56."}},
   {"n": 15, "say": "Green is 17 more than blue.", "ask": "What is 34 + 17?", "look_for": {"right": "34 + 17 = 51 green", "mistake": "Writes 34 − 17 = 17: takes away, but more means add."}},
   {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "What is 56 − 23?", "look_for": {"right": "1: 39 · 41 · 2: 56 − 23 = 33 · 3: 34 + 17 = 51 green", "mistake": "Writes 41 for 34 + 17, forgetting to regroup."}},

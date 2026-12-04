@@ -13,7 +13,7 @@
   {"n": 11, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. After 15 comes 20. 5s end in 5 or 0.", "mistake": "Circles True: thinks 21 comes after 15."}},
   {"n": 12, "say": "Turn to your page and start at 1 star.", "ask": "What do we say for each hand?", "look_for": {"right": "10, 15, 20", "mistake": "Writes 6, 7, 8 for 1: counts on by 1."}},
   {"n": 13, "say": "Let's find the missing numbers.", "ask": "What are the missing numbers?", "look_for": {"right": "20, 25", "mistake": "Writes 11: counts on by 1 after 10."}},
-  {"n": 14, "say": "Turn to your page and start at 1 star.", "ask": "What do we say for each hand?", "look_for": {"right": "1: 10, 15, 20 · 2: 20, 25 · 3: 25", "mistake": "Writes 6, 7, 8 for 1: counts on by 1."}},
+  {"n": 14, "say": "Count the counters in 5s.", "ask": "How many counters in all?", "look_for": {"right": "25", "mistake": "Writes 5: counts the groups, not the counters."}},
   {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 10, 15, 20 · 2: 20, 25 · 3: 25", "mistake": "Writes 6, 7, 8 for 1: counts on by 1."}},
   {"n": 16, "say": "Show me what you learned today.", "ask": "What are the missing numbers?", "look_for": {"right": "20, 30", "mistake": "Writes 16: counts on by 1 after 15."}},
   {"n": 17, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. After 15 comes 20. 5s end in 5 or 0.", "mistake": "Circles True: thinks 21 comes after 15."}},

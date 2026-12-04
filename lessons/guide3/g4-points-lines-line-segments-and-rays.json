@@ -106,7 +106,7 @@
    "ask": "How many line segments are there?",
    "look_for": {
     "right": "5 line segments",
-    "mistake": "Forgets the line segment inside the shape."
+    "mistake": "Writes 4: forgets the line segment inside the shape."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Which one is the line in problem 1?",
    "look_for": {
     "right": "1: B · 2: line (line EF) · 3: A straight segment from E to F, no arrows · 4: line segment GH (or HG) · 5: A line through J and K with an arrow at each end · 6: 3 rays",
-    "mistake": "Circles a curved path: it is not straight."
+    "mistake": "Circles the ray in problem 1: does not check for an arrow at both ends."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Which one is the line in problem 1?",
    "look_for": {
     "right": "1: B · 2: line (line EF) · 3: A straight segment from E to F, no arrows · 4: line segment GH (or HG) · 5: A line through J and K with an arrow at each end · 6: 3 rays",
-    "mistake": "Circles a curved path: it is not straight."
+    "mistake": "Circles the ray in problem 1: does not check for an arrow at both ends."
    }
   },
   {

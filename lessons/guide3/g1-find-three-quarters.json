@@ -12,7 +12,7 @@
   {"n": 10, "say": "Let's count the counters in each group first.", "ask": "What is 3 + 3 + 3?", "look_for": {"right": "No. 3 is 1 quarter of 12. 3 quarters is 3 + 3 + 3 = 9.", "mistake": "Agrees with Tiny that three quarters of 12 is 3."}},
   {"n": 11, "say": "Write the same number in each part.", "ask": "What is 5 + 5 + 5?", "look_for": {"right": "5 in each part. 15.", "mistake": "Writes 5, giving only 1 quarter."}},
   {"n": 12, "say": "Find 1 quarter first.", "ask": "What is a quarter of 8?", "look_for": {"right": "B. 6", "mistake": "Circles 2, giving only 1 quarter."}},
-  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is three quarters of 4?", "look_for": {"right": "1: 3 · 2: 6 in each part. 18. · 3: 30. 10 + 10 + 10 = 30, or 40 − 10 = 30.", "mistake": "1: writes 1, giving only 1 quarter."}},
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is three quarters of 4?", "look_for": {"right": "3", "mistake": "Writes 1, giving only 1 quarter."}},
   {"n": 14, "say": "Write the same number in each part.", "ask": "What is a quarter of 24?", "look_for": {"right": "6 in each part. 18.", "mistake": "Writes 6 for three quarters of 24, giving 1 quarter."}},
   {"n": 15, "say": "Use the quarter you know to find 3 quarters.", "ask": "What is 10 + 10 + 10?", "look_for": {"right": "30. 10 + 10 + 10 = 30, or 40 − 10 = 30.", "mistake": "Writes 10, giving only 1 quarter."}},
   {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "What is 10 + 10 + 10?", "look_for": {"right": "1: 3 · 2: 6 in each part. 18. · 3: 30. 10 + 10 + 10 = 30, or 40 − 10 = 30.", "mistake": "Writes 6 for three quarters of 24, giving 1 quarter."}},

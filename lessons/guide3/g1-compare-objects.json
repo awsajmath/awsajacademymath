@@ -16,7 +16,7 @@
   {"n": 14, "say": "Same tens, so look at the ones.", "ask": "How many ones are in 16?", "look_for": {"right": "16: 1 ten and 6 ones. 12: 1 ten and 2 ones.", "mistake": "Draws 16 rods instead of 1 rod and 6 ones."}},
   {"n": 15, "say": "Start at 1 star and go as far as you can.", "ask": "Which is greater, 10 or 7?", "look_for": {"right": "10 > 7", "mistake": "Writes < for 10 and 7 because 7 is bigger than 1."}},
   {"n": 16, "say": "Compare the tens first.", "ask": "Which is greater, 26 or 31?", "look_for": {"right": "26 < 31", "mistake": "Writes > for 26 and 31 because 6 is more than 1."}},
-  {"n": 17, "say": "Count A and B, then write the sign.", "ask": "Are A and B the same?", "look_for": {"right": "1: 10 > 7 · 2: 26 < 31 · 3: 15 = 15", "mistake": "Writes > or <, not seeing both are 15."}},
+  {"n": 17, "say": "Count A and B, then write the sign.", "ask": "Are A and B the same?", "look_for": {"right": "15 = 15", "mistake": "Writes > or <, not seeing both are 15."}},
   {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "Which is greater, 10 or 7?", "look_for": {"right": "1: 10 > 7 · 2: 26 < 31 · 3: 15 = 15", "mistake": "Writes < for 10 and 7 because 7 is bigger than 1."}},
   {"n": 19, "say": "Show me what you learned today on your own.", "ask": "How many is 5 tens 3 ones?", "look_for": {"right": "53 > 47", "mistake": "Writes < because 7 ones is more than 3."}},
   {"n": 20, "say": "Each bag is 10.", "ask": "How many does A have?", "look_for": {"right": "41 > 37", "mistake": "Writes 5 for A: counts each bag as 1."}},

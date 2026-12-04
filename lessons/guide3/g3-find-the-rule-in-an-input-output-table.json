@@ -9,7 +9,7 @@
   {"n": 7, "say": "I go from each input to its output.", "ask": "What changes 2 into 6?", "look_for": {"right": "add 4", "mistake": "Says add 1: reads along the output row."}},
   {"n": 8, "say": "Add 4 works for 1 to 5, so I check the next pair.", "ask": "Does add 4 change 2 into 10?", "look_for": {"right": "multiply by 5 (add 4 works for 1 → 5 only)", "mistake": "Stops at add 4 after one pair."}},
   {"n": 9, "say": "The rule is subtract 3.", "ask": "What is each input take away 3?", "look_for": {"right": "12, 17", "mistake": "Adds 3 instead of subtracting."}},
-  {"n": 10, "say": "Find the rule, then use it on 9.", "ask": "How much more is each output than its input?", "look_for": {"right": "add 10; 19", "mistake": "Writes 18 or 20 for the missing output."}},
+  {"n": 10, "say": "Find the rule, then use it on 9.", "ask": "How much more is each output than its input?", "look_for": {"right": "add 10; 19", "mistake": "Writes add 2 for the rule: reads along the output row, 13 to 15."}},
   {"n": 11, "say": "Check add, then check multiply.", "ask": "What is 6 × 3?", "look_for": {"right": "multiply by 3; 18", "mistake": "Writes 15: adds 3 along the output row."}},
   {"n": 12, "say": "Tiny says the rule is add 2.", "ask": "What is 3 + 2?", "look_for": {"right": "No: 3 + 2 = 5, not 6; the rule is multiply by 2.", "mistake": "Circles Yes after checking only 2 → 4."}},
   {"n": 13, "say": "Each table has 4 chairs.", "ask": "How many chairs do 3 tables have?", "look_for": {"right": "12, 16 (multiply by 4)", "mistake": "Writes 9, 10: adds 1 each time."}},

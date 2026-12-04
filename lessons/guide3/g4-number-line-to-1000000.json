@@ -16,7 +16,7 @@
    "ask": "What is 100 more than 83,950?",
    "look_for": {
     "right": "1: 63 · 2: 84,050 · 3: 950 · 4: 9",
-    "mistake": "Writes 83,1050: does not exchange 10 hundreds."
+    "mistake": "Writes 83,050: does not exchange 10 hundreds for 1 thousand."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 100 more than 83,950?",
    "look_for": {
     "right": "1: 63 · 2: 84,050 · 3: 950 · 4: 9",
-    "mistake": "Writes 83,1050: does not exchange 10 hundreds."
+    "mistake": "Writes 83,050: does not exchange 10 hundreds for 1 thousand."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What number does the arrow point to?",
    "look_for": {
     "right": "20,000; 260,000",
-    "mistake": "Counts in 10,000s, not 20,000s."
+    "mistake": "Writes 230,000: counts each space as 10,000, not 20,000."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What number does the arrow point to?",
    "look_for": {
     "right": "2,000; 64,000",
-    "mistake": "Divides by 10: does not count the spaces."
+    "mistake": "Writes 62,000: divides by 10, so counts each space as 1,000."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "4 spaces, so divide 1,000 by 4.",
+   "say": "Find the difference between the ends, then count the spaces.",
    "ask": "What numbers go on the marks?",
    "look_for": {
     "right": "250; 4,250, 4,500, 4,750",
@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Half of 100,000 is 50,000.",
+   "say": "Find the difference between the numbers, then halve it.",
    "ask": "What is the midpoint of 400,000 and 500,000?",
    "look_for": {
     "right": "b) 450,000",
@@ -151,7 +151,7 @@
    "ask": "What is each interval worth?",
    "look_for": {
     "right": "20,000",
-    "mistake": "Divides by the number of marks, not the spaces."
+    "mistake": "Writes 16,000: divides 80,000 by the 5 marks, not the 4 spaces."
    }
   },
   {
@@ -223,12 +223,12 @@
    "ask": "What number does the arrow point to?",
    "look_for": {
     "right": "53,000",
-    "mistake": "Writes 80,000: reads the wrong mark."
+    "mistake": "Writes 80,000: counts each space as 10,000, not 1,000."
    }
   },
   {
    "n": 26,
-   "say": "Half of 100,000 is 50,000.",
+   "say": "Find the difference between the numbers, then halve it.",
    "ask": "What is the midpoint of 400,000 and 500,000?",
    "look_for": {
     "right": "b) 450,000",
