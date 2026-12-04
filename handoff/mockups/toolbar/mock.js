@@ -64,5 +64,7 @@
     document.querySelectorAll('[data-toggle]').forEach(b => b.onclick = () => M.toggle(b.dataset.toggle));
     M.sync && M.sync();
     M.fit(); addEventListener('resize', M.fit);
+    // fonts change the bars' sizes: lay out again once they are in
+    if (document.fonts) document.fonts.ready.then(() => { M.sync && M.sync(); M.fit(); setTimeout(M.fit, 50); });
   };
 })();
