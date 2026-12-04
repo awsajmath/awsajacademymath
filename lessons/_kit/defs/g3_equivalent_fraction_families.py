@@ -32,7 +32,7 @@ def _clock(h, m, r=100):
 
 def _pvchart(digits, w=92, h=56):
     """a place value chart Th H T O with the digits written in."""
-    heads = ["Th", "H", "T", "O"]
+    heads = ["Th", "H", "T", "O"][-len(digits):]   # line the heads up with the digits (524 = H T O)
     b = ""
     for i, (t, d) in enumerate(zip(heads, digits)):
         x = 4 + i * w
@@ -40,7 +40,7 @@ def _pvchart(digits, w=92, h=56):
         b += f'<text x="{x + w/2}" y="{4 + h*0.5:.0f}" font-family="Andika, sans-serif" font-size="24" font-weight="700" text-anchor="middle">{t}</text>'
         b += f'<rect x="{x}" y="{4 + h*0.7:.0f}" width="{w}" height="{h}" fill="white" stroke="#222" stroke-width="2.5"/>'
         b += f'<text x="{x + w/2}" y="{4 + h*0.7 + h*0.72:.0f}" font-family="Andika, sans-serif" font-size="36" font-weight="700" text-anchor="middle">{d}</text>'
-    return svg._svg(8 + 4 * w, round(8 + h * 1.7), b)
+    return svg._svg(8 + len(heads) * w, round(8 + h * 1.7), b)
 
 
 CLOCK = _clock(6, 15)

@@ -239,9 +239,9 @@ def lesson_candidates(l, uid):
 # A lesson problem whose test key differs from the lesson's (assessment fix 6, curriculum lead 29 Nov): G3 Shape "Circle all
 # the isosceles triangles" is keyed A, C and D on the tests (D, the equilateral triangle, has 2 equal sides too). The lesson
 # itself still teaches "exactly 2 equal sides" (its sort problem and guide), so the lesson file is not changed here.
+# Picture fixes G3 (4 Dec): the lesson now draws D as a right triangle with no equal sides, so the lesson's key (A and C)
+# is right under either definition and this entry is no longer needed.
 TEST_FIX = {
-    ('G3_Triangles', 'You Do 5'): dict(module='g3_triangles', work='eval:fr("{S}, {S}, {S}")',
-                                       a='A, C and D (D has 3 equal sides, so it has 2 equal sides too)'),
 }
 
 

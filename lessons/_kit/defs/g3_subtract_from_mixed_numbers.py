@@ -225,7 +225,7 @@ upgrade(L, warm4=[
     W(f'Write the multiplication.{vis(svg.dot_array(4, 5, r=11, gap=30))}{fr(f"4 × 5 = {BOX}")}', "20", "4 rows of 5: 4 × 5 = ___", "Multiply", "last month"),
     W(f'Write the total.{vis(money_svg([1], [50, 10], grade="Grade 3"))}{fr(f"QR {BOX} and {BOX} dh")}', "QR 1 and 60 dh", "A QR 1 note, a 50 dh coin and a 10 dh coin. Total = QR ___ and ___ dh",
       "Money", "last term"),
-    W(f'Write the time.{vis(svg.clock(8, 15, r=70))}{fr(f"{BOX} : {BOX}")}', "8:15", "What time is it? (8:15)", "Time", "last term"),
+    W(f'Write the time.{vis(svg.clock(8, 15, r=70))}{fr(f"{BOX} : {BOX}")}', "8:15", "What time is it?", "Time", "last term"),
 ], student_intro="In this lesson we will subtract a whole number or a fraction from a mixed number.",
    warm_tier2="Read the boxes aloud. Have a 100 square, counters, play QR notes and coins, and a clock.",
    learn=dict(intro="In this lesson we will subtract from mixed numbers."),

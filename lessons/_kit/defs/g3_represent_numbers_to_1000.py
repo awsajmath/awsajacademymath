@@ -215,7 +215,7 @@ B10 = lambda n: {"k": "bundles", "tens": n // 10, "ones": n % 10}
 upgrade(L, warm4=[
     W(big("48 + 35 ="), "83", "48 + 35 = ___", "Add and subtract", "fluency", calc=True),
     W(f'Count in 5s.{big(f"35, 40, 45, {BOX}")}', "50", "35, 40, 45, ___", "Counting", "last week"),
-    W(f'Write the time.{vis(svg.clock(6, 30, r=70))}{fr(f"{BOX} : {BOX}")}', "6:30", "What time is it? (6:30)", "Time", "last month"),
+    W(f'Write the time.{vis(svg.clock(6, 30, r=70))}{fr(f"{BOX} : {BOX}")}', "6:30", "What time is it?", "Time", "last month"),
     W(f'Circle the heavier mass.{choices(["800 g", "1 kg"])}', "1 kg", "Circle the heavier mass: 800 g or 1 kg.", "Measurement", "last term"),
 ], student_intro="In this lesson we will show 3-digit numbers with base 10 and counters, and write the number.",
    warm_tier2="Read the boxes aloud. Have base 10 blocks, a 100 square, a clock and a 1 kg bag.",

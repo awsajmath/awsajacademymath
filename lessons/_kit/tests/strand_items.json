@@ -10837,7 +10837,7 @@
    "lesson_visual": "g3-triangles, I Do 3; defs/g3_triangles.py, tri(SCA, s=55, labels=[\"7 cm\", \"5 cm\", \"4 cm\"]): one triangle with a length written beside each side",
    "changed_in_rework": "New item: coordinates are in no Grade 3 lesson of this strand (there is no G3.G.2 unit); now the lesson's name-the-triangle problem",
    "render": {
-    "svg": "tri(SCA, s=55, labels=['8 cm', '6 cm', '5 cm'])"
+    "svg": "tri([(0, 1.248), (2.667, 1.248), (1.104, 0)], s=62, labels=['8 cm', '6 cm', '5 cm'])"
    },
    "gform": {
     "prompt": "Choose the name of this triangle.",
@@ -10966,7 +10966,7 @@
    "lesson_visual": "g3-triangles, I Do 3; defs/g3_triangles.py, tri(SCA, s=55, labels=[\"7 cm\", \"5 cm\", \"4 cm\"]): one triangle with a length written beside each side",
    "changed_in_rework": "New item: coordinates are in no Grade 3 lesson of this strand; Visual matched to lesson (now the I Do 3 triangle with new side lengths, so the answer is scalene; the earlier isosceles picture mixed I Do 2's shape with I Do 3's labels)",
    "render": {
-    "svg": "tri(SCA, s=55, labels=['9 cm', '6 cm', '4 cm'])"
+    "svg": "tri([(0, 0.708), (3, 0.708), (1.13, 0)], s=62, labels=['9 cm', '6 cm', '4 cm'])"
    },
    "gform": {
     "prompt": "Choose the name of this triangle.",
