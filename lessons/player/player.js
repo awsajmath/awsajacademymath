@@ -288,7 +288,9 @@
       return Math.max(1, Math.min(cap, W / b.w, H / Math.max(b.h, slideRect(e).h))); });
     const set = (g, f) => kids.forEach((e, i) => { const k = (1 + (top[i] - 1) * g) * f; e.style.zoom = k; e.style.width = (W / k) + 'px'; });
     const over = () => { const r = slideRect(inn), i = inkBox(inn) || r;
-      return Math.max(r.h / H, i.h / H, i.w / W, kids.some(e => e.scrollWidth > e.clientWidth + 2) ? 1.02 : 0); };
+      // the box and its ink together (stacked fractions hang past their line box), and nothing past the area's edges
+      const span = Math.max(i.y + i.h, r.y + r.h) - Math.min(i.y, r.y), past = Math.max(0, i.y + i.h - (A.y + A.h), A.y - i.y);
+      return Math.max(span / H, (i.h + 2 * past) / H, i.w / W, kids.some(e => e.scrollWidth > e.clientWidth + 2) ? 1.02 : 0); };
     set(1, 1); if (over() <= 1.005) return;
     set(0, 1);
     if (over() <= 1.005) {
