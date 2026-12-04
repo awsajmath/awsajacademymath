@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-count-in-2s-5s-and-10s",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-count-in-2s-5s-and-10s/warmup-core.json",
+    "support": "lessons/papers/g1-count-in-2s-5s-and-10s/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-count-in-2s-5s-and-10s/homework-core.json",
+    "support": "lessons/papers/g1-count-in-2s-5s-and-10s/homework-support.json"
+   }
+  }
+ ]
+}

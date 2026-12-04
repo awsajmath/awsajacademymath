@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-write-numbers-to-100-in-words",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-write-numbers-to-100-in-words/warmup-core.json",
+    "support": "lessons/papers/g1-write-numbers-to-100-in-words/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-write-numbers-to-100-in-words/homework-core.json",
+    "support": "lessons/papers/g1-write-numbers-to-100-in-words/homework-support.json"
+   }
+  }
+ ]
+}
