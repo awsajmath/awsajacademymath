@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What part goes with 6 to make 10?",
    "look_for": {
-    "right": "A: 4 · B: add · C: 20",
+    "right": "5: 4 · 6: add · 7: 20",
     "mistake": "Writing 16: adding."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 35 + what = 55?",
    "look_for": {
-    "right": "A: 4 · B: add · C: 20",
-    "mistake": "Writes 2 for C: counts 2 tens but writes 2."
+    "right": "5: 4 · 6: add · 7: 20",
+    "mistake": "Writes 2 for problem 7: counts 2 tens but writes 2."
    }
   },
   {

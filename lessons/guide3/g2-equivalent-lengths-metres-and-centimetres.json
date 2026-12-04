@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many cm are in 1 m?",
    "look_for": {
-    "right": "A: 100 · B: 45 · C: 400",
-    "mistake": "Writes 10 for A: mixes up cm in a meter with mm in a cm."
+    "right": "5: 100 · 6: 45 · 7: 400",
+    "mistake": "Writes 10 for problem 5: mixes up cm in a meter with mm in a cm."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 4 × 100?",
    "look_for": {
-    "right": "A: 100 · B: 45 · C: 400",
-    "mistake": "Writes 40 for C: multiplies by 10, not 100."
+    "right": "5: 100 · 6: 45 · 7: 400",
+    "mistake": "Writes 40 for problem 7: multiplies by 10, not 100."
    }
   },
   {

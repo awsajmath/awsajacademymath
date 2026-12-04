@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many tens does 345 have?",
    "look_for": {
-    "right": "A: 4 tens · B: 5 · C: 66",
+    "right": "5: 4 tens · 6: 5 · 7: 66",
     "mistake": "Writing 5: reading the ones."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 43 + 23?",
    "look_for": {
-    "right": "A: 4 tens · B: 5 · C: 66",
-    "mistake": "B: writes 13: adds 4 + 9, not finds the missing part."
+    "right": "5: 4 tens · 6: 5 · 7: 66",
+    "mistake": "6: writes 13: adds 4 + 9, not finds the missing part."
    }
   },
   {

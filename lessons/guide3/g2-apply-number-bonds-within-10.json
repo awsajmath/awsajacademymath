@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 10 − 7?",
    "look_for": {
-    "right": "A: 3 · B: 3 · C: 40",
+    "right": "5: 3 · 6: 3 · 7: 40",
     "mistake": "Writing 17 for 10 − 7: adding."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How much is 4 tens?",
    "look_for": {
-    "right": "A: 3 · B: 3 · C: 40",
+    "right": "5: 3 · 6: 3 · 7: 40",
     "mistake": "Writing 4 for 4 tens."
    }
   },

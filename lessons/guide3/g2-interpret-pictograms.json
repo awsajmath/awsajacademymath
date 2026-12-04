@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 10 × 4?",
    "look_for": {
-    "right": "A: 40 · B: 5 · C: 25",
+    "right": "5: 40 · 6: 5 · 7: 25",
     "mistake": "Writes 14 for 10 × 4: adds 10 and 4."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 40 − 15?",
    "look_for": {
-    "right": "A: 40 · B: 5 · C: 25",
+    "right": "5: 40 · 6: 5 · 7: 25",
     "mistake": "Writes 35 for 40 − 15: takes 0 from 5 in the ones."
    }
   },

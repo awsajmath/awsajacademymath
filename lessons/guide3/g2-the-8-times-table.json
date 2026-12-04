@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 2 × 8?",
    "look_for": {
-    "right": "A: 16 · B: 2 · C: 16",
+    "right": "5: 16 · 6: 2 · 7: 16",
     "mistake": "Writes 10 for 2 × 8: adds."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 16 ÷ 8?",
    "look_for": {
-    "right": "A: 16 · B: 2 · C: 16",
+    "right": "5: 16 · 6: 2 · 7: 16",
     "mistake": "Writes 8 for 16 ÷ 8: the size of each group."
    }
   },

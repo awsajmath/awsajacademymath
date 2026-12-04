@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 100 − 65?",
    "look_for": {
-    "right": "A: 35 · B: QR 6 · C: 90 dh",
+    "right": "5: 35 · 6: QR 6 · 7: 90 dh",
     "mistake": "Writes 45: counts up 65 to 70, then 70 to 100 as 40."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is QR 10 − QR 4?",
    "look_for": {
-    "right": "A: 35 · B: QR 6 · C: 90 dh",
+    "right": "5: 35 · 6: QR 6 · 7: 90 dh",
     "mistake": "Writes QR 14: adds the QR 4 to the QR 10."
    }
   },

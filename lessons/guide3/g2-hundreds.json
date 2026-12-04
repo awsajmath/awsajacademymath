@@ -33,7 +33,7 @@
    "say": "Show me what you already know about tens and hundreds.",
    "ask": "What is 10 more than 90?",
    "look_for": {
-    "right": "A: 40 · B: 100 · C: 300",
+    "right": "5: 40 · 6: 100 · 7: 300",
     "mistake": "Writing 91 for 10 more than 90."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many is 4 tens?",
    "look_for": {
-    "right": "A: 40 · B: 100 · C: 300",
+    "right": "5: 40 · 6: 100 · 7: 300",
     "mistake": "Writing 4 for 4 tens."
    }
   },

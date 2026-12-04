@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What comes next: 200, 300?",
    "look_for": {
-    "right": "A: 70 · B: 400 · C: 150",
-    "mistake": "Writes 301 for B: counts on in 1s, not 100s."
+    "right": "5: 70 · 6: 400 · 7: 150",
+    "mistake": "Writes 301 for problem 6: counts on in 1s, not 100s."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What comes next: 50, 100?",
    "look_for": {
-    "right": "A: 70 · B: 400 · C: 150",
-    "mistake": "Writes 200 for C: doubles 100, not adding 50."
+    "right": "5: 70 · 6: 400 · 7: 150",
+    "mistake": "Writes 200 for problem 7: doubles 100, not adding 50."
    }
   },
   {

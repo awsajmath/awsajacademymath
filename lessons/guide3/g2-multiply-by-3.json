@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes next: 6, 9?",
    "look_for": {
-    "right": "A: 12 · B: 4 · C: 9",
+    "right": "5: 12 · 6: 4 · 7: 9",
     "mistake": "Counting on in 1s: writing 10."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 3 + 3 + 3?",
    "look_for": {
-    "right": "A: 12 · B: 4 · C: 9",
+    "right": "5: 12 · 6: 4 · 7: 9",
     "mistake": "Writing 6: adding only two 3s."
    }
   },

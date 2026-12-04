@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How long is the crayon?",
    "look_for": {
-    "right": "A: 4 cm · B: 5 inches · C: 1 foot",
+    "right": "5: 4 cm · 6: 5 inches · 7: 1 foot",
     "mistake": "Counting the marks from 1 and writing 5."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "Is 12 inches 1 foot or 1 yard?",
    "look_for": {
-    "right": "A: 4 cm · B: 5 inches · C: 1 foot",
-    "mistake": "Circles yard for C: does not know 12 inches make 1 foot."
+    "right": "5: 4 cm · 6: 5 inches · 7: 1 foot",
+    "mistake": "Circles yard for problem 7: does not know 12 inches make 1 foot."
    }
   },
   {

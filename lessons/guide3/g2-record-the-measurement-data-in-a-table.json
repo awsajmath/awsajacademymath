@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many toys does Noor have?",
    "look_for": {
-    "right": "A: 6 · B: 3 inches · C: about 4 inches",
+    "right": "5: 6 · 6: 3 inches · 7: about 4 inches",
     "mistake": "Writing 4: reading Ali's row."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How long is the marker to the nearest inch?",
    "look_for": {
-    "right": "A: 6 · B: 3 inches · C: about 4 inches",
+    "right": "5: 6 · 6: 3 inches · 7: about 4 inches",
     "mistake": "Writing 3: the mark before."
    }
   },

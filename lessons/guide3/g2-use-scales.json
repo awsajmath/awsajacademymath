@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 100 ÷ 10?",
    "look_for": {
-    "right": "A: 10 · B: 80 · C: 70",
-    "mistake": "Writes 70 for B: counts in 10s, not 20s."
+    "right": "5: 10 · 6: 80 · 7: 70",
+    "mistake": "Writes 70 for problem 6: counts in 10s, not 20s."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What comes after 60 when we count in 20s?",
    "look_for": {
-    "right": "A: 10 · B: 80 · C: 70",
-    "mistake": "Writes 61 for C: counts in 1s."
+    "right": "5: 10 · 6: 80 · 7: 70",
+    "mistake": "Writes 61 for problem 7: counts in 1s."
    }
   },
   {

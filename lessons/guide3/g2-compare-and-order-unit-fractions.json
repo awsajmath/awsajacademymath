@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What fraction is shaded?",
    "look_for": {
-    "right": "A: 1/4 · B: 5 kg > 2 kg · C: 6",
+    "right": "5: 1/4 · 6: 5 kg > 2 kg · 7: 6",
     "mistake": "Writes 1/3: counts the parts not shaded, not all 4 parts."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many equal parts is the bar split into?",
    "look_for": {
-    "right": "A: 1/4 · B: 5 kg > 2 kg · C: 6",
+    "right": "5: 1/4 · 6: 5 kg > 2 kg · 7: 6",
     "mistake": "Counting the lines and writing 5."
    }
   },

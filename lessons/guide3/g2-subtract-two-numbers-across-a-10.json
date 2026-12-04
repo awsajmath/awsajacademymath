@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 11 ones − 5 ones?",
    "look_for": {
-    "right": "A: 6 ones · B: 12 · C: 111",
+    "right": "5: 6 ones · 6: 12 · 7: 111",
     "mistake": "Writing 16: adding."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 234 − 123?",
    "look_for": {
-    "right": "A: 6 ones · B: 12 · C: 111",
-    "mistake": "C: writes 357: adds 234 + 123 instead of subtracting."
+    "right": "5: 6 ones · 6: 12 · 7: 111",
+    "mistake": "7: writes 357: adds 234 + 123 instead of subtracting."
    }
   },
   {

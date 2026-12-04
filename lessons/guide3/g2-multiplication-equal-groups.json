@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "Are the groups equal or not equal?",
    "look_for": {
-    "right": "A: 6 · B: not equal (4, 4 and 3) · C: the same",
+    "right": "5: 6 · 6: not equal (4, 4 and 3) · 7: the same",
     "mistake": "Saying equal because there are 3 plates."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "Does equal mean the same or different?",
    "look_for": {
-    "right": "A: 6 · B: not equal (4, 4 and 3) · C: the same",
-    "mistake": "Says different for C: mixes up equal and not equal."
+    "right": "5: 6 · 6: not equal (4, 4 and 3) · 7: the same",
+    "mistake": "Says different for problem 7: mixes up equal and not equal."
    }
   },
   {

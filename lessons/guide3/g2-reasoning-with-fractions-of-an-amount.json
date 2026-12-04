@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 3/5 of 15?",
    "look_for": {
-    "right": "A: 9 · B: 2/5 · C: 50",
+    "right": "5: 9 · 6: 2/5 · 7: 50",
     "mistake": "Circling 3: one part."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 100 ÷ 2?",
    "look_for": {
-    "right": "A: 9 · B: 2/5 · C: 50",
+    "right": "5: 9 · 6: 2/5 · 7: 50",
     "mistake": "Circling 98: subtracting."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many groups of 4 are there?",
    "look_for": {
-    "right": "A: 5 · B: 6 · C: 24",
+    "right": "5: 5 · 6: 6 · 7: 24",
     "mistake": "Writing 20: counting all the counters."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is the multiple of 3 just below 25?",
    "look_for": {
-    "right": "A: 5 · B: 6 · C: 24",
-    "mistake": "Writes 27 for C: finds the multiple of 3 just above 25, not below."
+    "right": "5: 5 · 6: 6 · 7: 24",
+    "mistake": "Writes 27 for problem 7: finds the multiple of 3 just above 25, not below."
    }
   },
   {

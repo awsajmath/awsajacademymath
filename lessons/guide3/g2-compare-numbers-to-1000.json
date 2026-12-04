@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "Which is greater, 64 or 46?",
    "look_for": {
-    "right": "A: 64 · B: 305 · C: <",
+    "right": "5: 64 · 6: 305 · 7: <",
     "mistake": "Circling 46 because it has 6 ones."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "Which sign goes between 38 and 83?",
    "look_for": {
-    "right": "A: 64 · B: 305 · C: <",
-    "mistake": "Writes > for C: compares the ones, 8 and 3, not the tens."
+    "right": "5: 64 · 6: 305 · 7: <",
+    "mistake": "Writes > for problem 7: compares the ones, 8 and 3, not the tens."
    }
   },
   {

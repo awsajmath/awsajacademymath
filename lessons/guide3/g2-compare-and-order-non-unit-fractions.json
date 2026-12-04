@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What fraction is shaded?",
    "look_for": {
-    "right": "A: 3/7 · B: 5 (the top number) · C: 1/4 > 1/6",
+    "right": "5: 3/7 · 6: 5 (the top number) · 7: 1/4 > 1/6",
     "mistake": "Writes 7/3: puts the 7 parts on top."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "Which number is the numerator in 5 eighths?",
    "look_for": {
-    "right": "A: 3/7 · B: 5 (the top number) · C: 1/4 > 1/6",
-    "mistake": "Circles 8 for B: mixes up the numerator and the denominator."
+    "right": "5: 3/7 · 6: 5 (the top number) · 7: 1/4 > 1/6",
+    "mistake": "Circles 8 for problem 6: mixes up the numerator and the denominator."
    }
   },
   {

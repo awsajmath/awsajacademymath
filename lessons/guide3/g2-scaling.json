@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is 2 groups of 5?",
    "look_for": {
-    "right": "A: 10 · B: 30 · C: 3 parts",
+    "right": "5: 10 · 6: 30 · 7: 3 parts",
     "mistake": "Writing 7: adding."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many equal parts are there?",
    "look_for": {
-    "right": "A: 10 · B: 30 · C: 3 parts",
+    "right": "5: 10 · 6: 30 · 7: 3 parts",
     "mistake": "Writing 2: counting the lines."
    }
   },

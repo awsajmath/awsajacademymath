@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What is 6 + 6?",
    "look_for": {
-    "right": "A: 12 · B: 4 sides · C: 5 sides",
-    "mistake": "Writes 8 for B: counts the corners and sides."
+    "right": "5: 12 · 6: 4 sides · 7: 5 sides",
+    "mistake": "Writes 8 for problem 6: counts the corners and sides."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "How many sides does a pentagon have?",
    "look_for": {
-    "right": "A: 12 · B: 4 sides · C: 5 sides",
-    "mistake": "Writes 6 for C: counts the first side again at the end."
+    "right": "5: 12 · 6: 4 sides · 7: 5 sides",
+    "mistake": "Writes 6 for problem 7: counts the first side again at the end."
    }
   },
   {

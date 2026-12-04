@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes after 12 when we count in 4s?",
    "look_for": {
-    "right": "A: 20 · B: 16 · C: 6",
+    "right": "5: 20 · 6: 16 · 7: 6",
     "mistake": "Writing 13: counting in 1s."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 5 × 4?",
    "look_for": {
-    "right": "A: 20 · B: 16 · C: 6",
+    "right": "5: 20 · 6: 16 · 7: 6",
     "mistake": "Writing 9 for 5 × 4: adding."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is the value of the 5 in 252?",
    "look_for": {
-    "right": "A: 50 (5 tens) · B: 65 · C: 419",
+    "right": "5: 50 (5 tens) · 6: 65 · 7: 419",
     "mistake": "Writing 5 for the value of the 5 in 252."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 45 + 20?",
    "look_for": {
-    "right": "A: 50 (5 tens) · B: 65 · C: 419",
+    "right": "5: 50 (5 tens) · 6: 65 · 7: 419",
     "mistake": "Writing 47: adding 2 ones, not 2 tens."
    }
   },

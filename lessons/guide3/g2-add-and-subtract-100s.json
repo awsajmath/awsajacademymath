@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many hundreds does 461 have?",
    "look_for": {
-    "right": "A: 3 · B: 4 · C: 520",
+    "right": "5: 3 · 6: 4 · 7: 520",
     "mistake": "Writes 6: reads the tens digit, not the hundreds digit."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What number is 5 hundreds and 2 tens?",
    "look_for": {
-    "right": "A: 3 · B: 4 · C: 520",
-    "mistake": "Writes 52 for C: forgets the 0 in the ones place."
+    "right": "5: 3 · 6: 4 · 7: 520",
+    "mistake": "Writes 52 for problem 7: forgets the 0 in the ones place."
    }
   },
   {

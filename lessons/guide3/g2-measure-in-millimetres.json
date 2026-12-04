@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How long is the line?",
    "look_for": {
-    "right": "A: 9 cm · B: 15 cm · C: 70",
-    "mistake": "A: writes 10: reads the last number on the ruler, not the line's end."
+    "right": "5: 9 cm · 6: 15 cm · 7: 70",
+    "mistake": "5: writes 10: reads the last number on the ruler, not the line's end."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What comes after 60 when we count in 10s?",
    "look_for": {
-    "right": "A: 9 cm · B: 15 cm · C: 70",
-    "mistake": "Writes 61 for C: counts on in 1s, not 10s."
+    "right": "5: 9 cm · 6: 15 cm · 7: 70",
+    "mistake": "Writes 61 for problem 7: counts on in 1s, not 10s."
    }
   },
   {

@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What is double 6?",
    "look_for": {
-    "right": "A: 16 · B: 12 · C: 3",
+    "right": "5: 16 · 6: 12 · 7: 3",
     "mistake": "Writing 8: adding 2."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "How many groups of 4 are there?",
    "look_for": {
-    "right": "A: 16 · B: 12 · C: 3",
+    "right": "5: 16 · 6: 12 · 7: 3",
     "mistake": "Answering 12: the total."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many tens are in 47?",
    "look_for": {
-    "right": "A: 4 tens · B: 15 · C: 60",
+    "right": "5: 4 tens · 6: 15 · 7: 60",
     "mistake": "Says 7 tens: reads the ones digit, not the tens digit."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What are 6 tens worth?",
    "look_for": {
-    "right": "A: 4 tens · B: 15 · C: 60",
-    "mistake": "Writes 6 for C: counts the rods, not their value."
+    "right": "5: 4 tens · 6: 15 · 7: 60",
+    "mistake": "Writes 6 for problem 7: counts the rods, not their value."
    }
   },
   {

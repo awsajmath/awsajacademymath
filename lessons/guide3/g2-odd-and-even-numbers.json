@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "What comes next: 2, 4, 6?",
    "look_for": {
-    "right": "A: 8 · B: 10 · C: Yes (3 and 3)",
+    "right": "5: 8 · 6: 10 · 7: Yes (3 and 3)",
     "mistake": "Writing 7: counting in 1s."
    }
   },
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "Are 3 counters and 3 counters equal groups?",
    "look_for": {
-    "right": "A: 8 · B: 10 · C: Yes (3 and 3)",
-    "mistake": "Says No for C: does not count the counters in each group."
+    "right": "5: 8 · 6: 10 · 7: Yes (3 and 3)",
+    "mistake": "Says No for problem 7: does not count the counters in each group."
    }
   },
   {

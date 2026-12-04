@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many milliliters are in the jug?",
    "look_for": {
-    "right": "A: 400 mL · B: 1,000 · C: 900",
+    "right": "5: 400 mL · 6: 1,000 · 7: 900",
     "mistake": "Writing 4, counting the marks."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 300 + 600?",
    "look_for": {
-    "right": "A: 400 mL · B: 1,000 · C: 900",
+    "right": "5: 400 mL · 6: 1,000 · 7: 900",
     "mistake": "Writing 100 for 1 liter in milliliters."
    }
   },

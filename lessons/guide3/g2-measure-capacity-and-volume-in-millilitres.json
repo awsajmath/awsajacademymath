@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "How many milliliters are in 1 liter?",
    "look_for": {
-    "right": "A: 1,000 · B: 100 · C: b) 200",
-    "mistake": "Writes 100 for A: thinks 1 liter is 100 mL, like 1 m = 100 cm."
+    "right": "5: 1,000 · 6: 100 · 7: b) 200",
+    "mistake": "Writes 100 for problem 5: thinks 1 liter is 100 mL, like 1 m = 100 cm."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 1,000 ÷ 10?",
    "look_for": {
-    "right": "A: 1,000 · B: 100 · C: b) 200",
-    "mistake": "Writes 10 for B: takes off two zeros, not one."
+    "right": "5: 1,000 · 6: 100 · 7: b) 200",
+    "mistake": "Writes 10 for problem 6: takes off two zeros, not one."
    }
   },
   {

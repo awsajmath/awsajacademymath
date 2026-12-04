@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What comes next: 320, 310?",
    "look_for": {
-    "right": "A: 300, 290 · B: 60 · C: 50",
-    "mistake": "Writes 300, 200 for A: counts back in 100s after 300."
+    "right": "5: 300, 290 · 6: 60 · 7: 50",
+    "mistake": "Writes 300, 200 for problem 5: counts back in 100s after 300."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What is 100 − 40?",
    "look_for": {
-    "right": "A: 300, 290 · B: 60 · C: 50",
-    "mistake": "Writes 6 for B: counts 6 tens but writes 6."
+    "right": "5: 300, 290 · 6: 60 · 7: 50",
+    "mistake": "Writes 6 for problem 6: counts 6 tens but writes 6."
    }
   },
   {

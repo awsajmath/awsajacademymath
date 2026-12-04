@@ -33,8 +33,8 @@
    "say": "Show me what you already know.",
    "ask": "What do 4 quarter turns make?",
    "look_for": {
-    "right": "A: full · B: 4 · C: half",
-    "mistake": "Says half for A: counts 2 quarters, not all 4."
+    "right": "5: full · 6: 4 · 7: half",
+    "mistake": "Says half for problem 5: counts 2 quarters, not all 4."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Let's check A, B and C.",
    "ask": "What do 2 quarter turns make?",
    "look_for": {
-    "right": "A: full · B: 4 · C: half",
-    "mistake": "Says full for C: thinks any 2 turns go all the way round."
+    "right": "5: full · 6: 4 · 7: half",
+    "mistake": "Says full for problem 7: thinks any 2 turns go all the way round."
    }
   },
   {
