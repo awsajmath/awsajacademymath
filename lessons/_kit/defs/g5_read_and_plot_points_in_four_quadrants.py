@@ -12,6 +12,7 @@ Q4 = mc(["1st", "2nd", "3rd", "4th"])
 G = lambda **k: qgrid(5, cell=48, fs=30, **({"write": True} if "pts" in k else {}), **k)   # write=True: sized like the plot grids (a picture-sized grid printed tiny)
 # picture fixes (G5): grids print large on paper (they were a quarter of the card with 1 mm numbers)
 from defs._yb56 import big_pic  # noqa: E402
+from defs._yb17 import coord as _coord  # noqa: E402  the grid and its ( , ) side by side, as on the G5 warm-ups
 _G0 = G
 G = lambda **k: big_pic(_G0(**k), 5)
 CG = lambda pts: {"k": "grid", "cols": 10, "rows": 10}
@@ -41,7 +42,7 @@ L = dict(
     wrm="WRM Year 6 · Summer Block 2 · Step 2",
     prereq=[
         dict(q=wq("Write the number at the arrow.", nline(-6, 6, unit=40, fs=24, arrow=-3), "{B}"), a="−3", slide="The arrow points to ___"),
-        dict(q=wq("Write the coordinates of A.", big_pic(qgrid1(5, cell=40, pts={"A": (4, 2)}, fs=26), 4.5), "({B}, {B})"), a="(4, 2)", slide="A = (___, ___)"),
+        dict(q=wq("Write the coordinates of A.", _coord(4, 2, "A", xmax=5, ymax=5)), a="(4, 2)", slide="A = (___, ___)"),
         dict(q='<p class="big">3 − 5 =</p>', a="−2", slide="3 − 5 = ___", calc=True),
     ],
     intro=dict(

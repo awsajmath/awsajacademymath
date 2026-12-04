@@ -66,7 +66,7 @@ L = dict(
         dict(stars=1, prompt="Multiply. Use the column method.", work=big("4,958 × 26 ="), calc=True, a="128,908 (29,748 + 99,160)"),
         dict(stars=2, prompt="Which is the best estimate for 2,031 × 29? Circle.", work=mc(["600", "6,000", "60,000", "600,000"]),
              a="c) 60,000 (2,000 × 30)"),
-        dict(stars=2, prompt="Write &lt;, &gt; or =.", work=fr("1,247 × 37 {B} 2,031 × 29"), a="&lt;. The first product is less.", multistep=True),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", work=fr("1,247 × 37 {B} 2,031 × 29"), a="&lt;", multistep=True),
         dict(stars=2, prompt="A car park has 230 rows of 17 spaces. 1,250 cars are parked. Find the number of empty spaces.",
              work=frs("230 × 17 = {B}", "Empty spaces: {B}"), a="3,910; 2,660", multistep=True),
         dict(stars=3, prompt="A floor has 25 rows of 25 tiles. Each tile costs QR 18. Find the cost of all the tiles.",

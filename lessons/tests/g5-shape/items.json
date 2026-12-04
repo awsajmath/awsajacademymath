@@ -143,7 +143,7 @@
       "level": "WARN",
       "where": "G5.G.1 Standard pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Draw_shapes_accurately as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Draw_shapes_accurately as the lesson has it"
      },
      {
       "level": "WARN",
@@ -227,7 +227,7 @@
       "level": "WARN",
       "where": "G5.G.1 Standard post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Draw_shapes_accurately as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Draw_shapes_accurately as the lesson has it"
      },
      {
       "level": "WARN",
@@ -438,12 +438,12 @@
        "paper_answer": "A 6 cm line with a 60° angle at one end",
        "answer_full": "A 6 cm line with a 60° angle at one end.",
        "points": 1,
-       "help": "Say: \"Draw a line 6 cm long. Draw an angle of 60° at one end.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a line 6 cm long. Draw an angle of 60° at one end.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw a line 6 cm long. Draw an angle of 60° at one end.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a line 6 cm long. Draw an angle of 60° at one end.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
@@ -451,7 +451,7 @@
         "url": "/lessons/g5-draw-shapes-accurately/",
         "week": "W28",
         "problem": "You Do 3",
-        "helper": "Constant"
+        "helper": "ruler_mm"
        },
        "how": "numbers changed",
        "numbers_changed": {
@@ -468,32 +468,32 @@
        ],
        "review": true,
        "ccss_label": "Review · 4.G.A.1 · 4.MD.C.6",
-       "prompt": "Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.",
-       "form_prompt": "Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°. The 3rd angle is ___ °.",
-       "form": "as on paper",
+       "prompt": "Draw a square with sides of 5 squares.",
+       "form_prompt": "Draw a square with sides of 5 squares. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "65",
+       "answer": "1",
        "accept": [
-        "65"
+        "1"
        ],
-       "paper_answer": "65",
-       "answer_full": "65",
+       "paper_answer": "A 5 by 5 square on the squares",
+       "answer_full": "A 5 by 5 square on the squares.",
        "points": 1,
-       "help": "Say: \"Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.\" Read the answer line: \"The 3rd angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.\" Read the answer line: \"The 3rd angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw a square with sides of 5 squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a square with sides of 5 squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The 3rd angle is ___ °.",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
         "title": "Draw shapes accurately",
         "url": "/lessons/g5-draw-shapes-accurately/",
         "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "sqgrid"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -788,15 +788,15 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "An 8 cm line with an 80° angle at one end",
-       "answer_full": "An 8 cm line with an 80° angle at one end.",
+       "paper_answer": "A 8 cm line with a 80° angle at one end",
+       "answer_full": "A 8 cm line with a 80° angle at one end.",
        "points": 1,
-       "help": "Say: \"Draw a line 8 cm long. Draw an angle of 80° at one end.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a line 8 cm long. Draw an angle of 80° at one end.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw a line 8 cm long. Draw an angle of 80° at one end.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a line 8 cm long. Draw an angle of 80° at one end.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
@@ -804,7 +804,7 @@
         "url": "/lessons/g5-draw-shapes-accurately/",
         "week": "W28",
         "problem": "You Do 3",
-        "helper": "Constant"
+        "helper": "ruler_mm"
        },
        "how": "numbers changed",
        "numbers_changed": {
@@ -821,38 +821,32 @@
        ],
        "review": true,
        "ccss_label": "Review · 4.G.A.1 · 4.MD.C.6",
-       "prompt": "Which tool do you use to draw a 45° angle? Circle.",
-       "form_prompt": "Which tool do you use to draw a 45° angle? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) a ruler",
-        "b) a protractor",
-        "c) squared paper"
-       ],
-       "answer": "b) a protractor",
+       "prompt": "Draw a right-angled triangle. The 2 short sides are 4 squares and 6 squares.",
+       "form_prompt": "Draw a right-angled triangle. The 2 short sides are 4 squares and 6 squares. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
        "accept": [
-        "b) a protractor",
-        "b",
-        "a protractor"
+        "right"
        ],
-       "paper_answer": "b) a protractor",
-       "answer_full": "b) a protractor",
+       "paper_answer": "A right triangle with sides 4 and 6 squares",
+       "answer_full": "A right triangle with sides 4 and 6 squares.",
        "points": 1,
-       "help": "Say: \"Which tool do you use to draw a 45° angle? Circle.\" Read the choices: \"a) a ruler\", \"b) a protractor\", \"c) squared paper\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which tool do you use to draw a 45° angle? Circle.\" Read the choices: \"a) a ruler\", \"b) a protractor\", \"c) squared paper\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw a right-angled triangle. The 2 short sides are 4 squares and 6 squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a right-angled triangle. The 2 short sides are 4 squares and 6 squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) a ruler b) a protractor c) squared paper",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Draw_shapes_accurately",
         "title": "Draw shapes accurately",
         "url": "/lessons/g5-draw-shapes-accurately/",
         "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "sqgrid"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -952,14 +946,7 @@
        "mistakes": {
         "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
         "square": "equal sides make it a square (a square also needs right angles)"
-       },
-       "form_answer": "quadrilateral and parallelogram and rhombus",
-       "key_answer": "quadrilateral and parallelogram and rhombus",
-       "form_accept": [
-        "quadrilateral",
-        "parallelogram",
-        "rhombus"
-       ]
+       }
       }
      ]
     }
@@ -1655,14 +1642,7 @@
        "mistakes": {
         "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
         "square": "equal sides make it a square (a square also needs right angles)"
-       },
-       "form_answer": "quadrilateral and parallelogram and rhombus",
-       "key_answer": "quadrilateral and parallelogram and rhombus",
-       "form_accept": [
-        "quadrilateral",
-        "parallelogram",
-        "rhombus"
-       ]
+       }
       }
      ]
     }
@@ -2358,14 +2338,7 @@
        "mistakes": {
         "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
         "square": "equal sides make it a square (a square also needs right angles)"
-       },
-       "form_answer": "quadrilateral and parallelogram and rhombus",
-       "key_answer": "quadrilateral and parallelogram and rhombus",
-       "form_accept": [
-        "quadrilateral",
-        "parallelogram",
-        "rhombus"
-       ]
+       }
       }
      ]
     }

@@ -53,6 +53,7 @@ L = dict(
              a="Area: 7 × 3 = 21 and 3 × 3 = 9, so 30 square cm. Perimeter: 7 + 3 + 4 + 3 + 3 + 6 = 26 cm.",
              notes="Area: split into 2 rectangles, 7 by 3 and 3 by 3. Add the areas. Perimeter: add all 6 sides, tick each one."),
         dict(wide=True, work=True, prompt="A rectangle has an area of 32 square cm. It is 8 cm long. 1. Find the width. 2. Find the perimeter.",
+             svg=rect(8, 4, "8 cm", "?", unit=46, fs=28, letter="32 square cm"),  # picture fixes (G5): the rectangle the words describe
              a="8 × ___ = 32, so the width is 4 cm. Perimeter: 8 + 4 + 8 + 4 = 24 cm.", notes="Work back from the area: 32 ÷ 8 = 4. Then add the 4 sides."),
     ],
     wedo=[
@@ -75,12 +76,14 @@ L = dict(
         dict(stars=2, wide=True, prompt="Find the area and the perimeter of the rectilinear shape.", svg=LC, work=AP("m"),
              a="Area: 9 × 3 = 27 and 5 × 3 = 15, so 42 square m. Perimeter: 9 + 3 + 4 + 3 + 5 + 6 = 30 m."),
         dict(stars=2, wide=True, work=True, prompt="A rectangle has an area of 36 square cm. It is 9 cm long. 1. Find the width. 2. Find the perimeter.",
+             svg=rect(9, 4, "9 cm", "?", unit=44, fs=28, letter="36 square cm"),
              a="36 ÷ 9 = 4 cm. 9 + 4 + 9 + 4 = 26 cm."),
         dict(stars=2, wide=True, prompt="Which rectangles have an area of 24 square cm AND a perimeter of 20 cm? Circle all that apply.",
              work=mc(["6 cm by 4 cm", "8 cm by 3 cm", "12 cm by 2 cm", "4 cm by 6 cm"]), a="a) and d)"),
         dict(stars=3, wide=True, work=True, prompt="A farmer has 20 m of fence. The farmer makes a rectangle. The sides are whole meters. 1. Find 2 ways. 2. Which way has the greatest area?",
              a="Length + width = 10: e.g. 9 by 1 (9), 7 by 3 (21), 5 by 5 (25 square m, the greatest)."),
         dict(stars=3, wide=True, work=True, prompt="A classroom is 9 feet long and 8 feet wide. 1. Find the area. 2. Find the perimeter.",
+             svg=rect(9, 8, "9 feet", "8 feet", unit=30, fs=28),
              a="Area: 9 × 8 = 72 square feet. Perimeter: 9 + 8 + 9 + 8 = 34 feet."),
     ],
     exit=[

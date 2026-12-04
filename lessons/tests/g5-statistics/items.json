@@ -362,13 +362,13 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "22; 8; 14",
+       "answer": "25; 10; 15",
        "accept": [
-        "22; 8; 14",
-        "22, 8, 14"
+        "25; 10; 15",
+        "25, 10, 15"
        ],
-       "paper_answer": "22 − 8 = 14",
-       "answer_full": "22 − 8 = 14",
+       "paper_answer": "25 − 10 = 15",
+       "answer_full": "25 − 10 = 15",
        "points": 1,
        "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
@@ -844,13 +844,13 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "22; 8; 14",
+       "answer": "25; 10; 15",
        "accept": [
-        "22; 8; 14",
-        "22, 8, 14"
+        "25; 10; 15",
+        "25, 10, 15"
        ],
-       "paper_answer": "22 − 8 = 14",
-       "answer_full": "22 − 8 = 14",
+       "paper_answer": "25 − 10 = 15",
+       "answer_full": "25 − 10 = 15",
        "points": 1,
        "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
@@ -1250,13 +1250,13 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "22; 8; 14",
+       "answer": "25; 10; 15",
        "accept": [
-        "22; 8; 14",
-        "22, 8, 14"
+        "25; 10; 15",
+        "25, 10, 15"
        ],
-       "paper_answer": "22 − 8 = 14",
-       "answer_full": "22 − 8 = 14",
+       "paper_answer": "25 − 10 = 15",
+       "answer_full": "25 − 10 = 15",
        "points": 1,
        "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",

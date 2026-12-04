@@ -459,3 +459,7 @@ _sst(L, {
         ({"k": "pvchart", "digits": "12.25", "cols": ["T", "O", "t", "h"]}, {"k": "column", "op": "-", "a": "12.25", "b": "3.09", "mode": "steps"}),
     ],
 })
+
+# picture fixes (G5): the You Do list slide shows the calculation (the prompt was blanked above)
+from defs._g5_pics import ylist_prompts  # noqa: E402
+ylist_prompts(L, "Work out", "Line up the decimal points.")

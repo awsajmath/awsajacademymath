@@ -22,7 +22,7 @@ def MODEL(s):
 
 def A(s):
     """answer text for a layer strip: the value of each layer, then the answer."""
-    return " · ".join(f"{o} {OPEN[o]} = {v}" for o, v in groups(s)) + f" · Answer {ev(s)}"
+    return "; ".join(f"{o} {OPEN[o]} = {v}" for o, v in groups(s)) + f"; Answer {ev(s)}"   # picture fixes (G5): ";" not "·" (reads as times)
 
 
 def steps_blank(s):

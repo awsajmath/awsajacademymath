@@ -13,8 +13,9 @@ BIKE = lambda hl=None: lgraph(H6, [([0, 4, 8, 8, 12, 16], RED)], 20, 4, "Time (h
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun"]
 # picture fixes (G5): every value read in a problem sits on a labeled line (TEMP: data on the 5s, labels every 5;
 # PLANT: a label on every line). The old answers (27°C, 11°C, 22 − 8, 9 cm) sat between labeled lines.
-TEMP = lgraph(MON, [([20, 20, 25, 30, 35, 35], RED), ([5, 5, 10, 15, 20, 20], BLU)], 40, 5, "Month", "Temperature (°C)", minor=5, key=["Doha", "London"], ph=270, fs=28, cw=80)
-PLANT = lambda hl=None: lgraph(H6, [([2, 4, 7, 9, 12, 14], "#3f9b3a")], 16, 1, "Time (weeks)", "Height (cm)", title="A bean plant", minor=1, hl=hl, ph=380, fs=22, cw=80)
+from defs._yb56 import big_pic  # noqa: E402  picture fixes (G5): the graphs print large on paper
+TEMP = big_pic(lgraph(MON, [([20, 20, 25, 30, 35, 35], RED), ([5, 5, 10, 15, 20, 20], BLU)], 40, 5, "Month", "Temperature (°C)", minor=5, key=["Doha", "London"], ph=270, fs=28, cw=80), 5.5)
+PLANT = lambda hl=None: big_pic(lgraph(H6, [([2, 4, 7, 9, 12, 14], "#3f9b3a")], 16, 1, "Time (weeks)", "Height (cm)", title="A bean plant", minor=1, hl=hl, ph=380, fs=22, cw=80), 6)
 TANK = lgraph(H6, [([50, 40, 30, 30, 20, 10], BLU)], 50, 10, "Time (minutes)", "Water (liters)", title="A water tank", minor=5, ph=170, fs=30, cw=80)
 RUN_T = ttable(["Day", "Distance (km)"], [["1", 8], ["2", 6], ["3", 7], ["4", 9], ["5", 5]], cw=[90, 220], rh=56, fs=36)
 RUN_G = lgraph(["1", "2", "3", "4", "5"], [([8, 6, 7, 9, 5], RED)], 10, 2, minor=1, blank=True, title_boxes=True, cw=90, ph=260)

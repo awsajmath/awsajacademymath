@@ -407,7 +407,7 @@
         "url": "/lessons/g5-area-of-a-triangle-counting-squares/",
         "week": "W22",
         "problem": "Exit ticket 1",
-        "helper": "G"
+        "helper": "GB"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -505,13 +505,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 3 × 2 × 4 = 24 cm³",
+       "answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
        "accept": [
-        "A: 3 × 2 × 4 = 24 cm³",
-        "a: 3 × 2 × 4 = 24 cm³"
+        "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+        "A: 3 × 2 × 4 = 24 cm³, B: 2 × 2 × 2 = 8 cm³, Total: 32 cm³",
+        "a: 3 × 2 × 4 = 24 cm³; b: 2 × 2 × 2 = 8 cm³; total: 32 cm³"
        ],
-       "paper_answer": "A: 3 × 2 × 4 = 24 cm³",
-       "answer_full": "A: 3 × 2 × 4 = 24 cm³ · B: 2 × 2 × 2 = 8 cm³ · Total: 32 cm³",
+       "paper_answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+       "answer_full": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
        "points": 1,
        "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -672,10 +673,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "39; 28",
+       "answer": "28 cm",
        "accept": [
-        "39; 28",
-        "39, 28"
+        "28 cm"
        ],
        "paper_answer": "28 cm",
        "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
@@ -732,7 +732,7 @@
         "url": "/lessons/g5-area-of-a-triangle-counting-squares/",
         "week": "W22",
         "problem": "Exit ticket 2",
-        "helper": "G"
+        "helper": "GB"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -830,13 +830,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 5 × 3 × 2 = 30 cm³",
+       "answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
        "accept": [
-        "A: 5 × 3 × 2 = 30 cm³",
-        "a: 5 × 3 × 2 = 30 cm³"
+        "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+        "A: 5 × 3 × 2 = 30 cm³, B: 3 × 3 × 2 = 18 cm³, Total: 48 cm³",
+        "a: 5 × 3 × 2 = 30 cm³; b: 3 × 3 × 2 = 18 cm³; total: 48 cm³"
        ],
-       "paper_answer": "A: 5 × 3 × 2 = 30 cm³",
-       "answer_full": "A: 5 × 3 × 2 = 30 cm³ · B: 3 × 3 × 2 = 18 cm³ · Total: 48 cm³",
+       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
        "points": 1,
        "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -869,12 +870,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1 1/2",
+       "answer": "1¾ − ¼ = 1½",
        "accept": [
-        "1 1/2",
-        "1½",
-        "1.5",
-        "3/2"
+        "1¾ − ¼ = 1½"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",
@@ -1221,7 +1219,7 @@
         "url": "/lessons/g5-area-of-a-triangle-counting-squares/",
         "week": "W22",
         "problem": "Exit ticket 1",
-        "helper": "G"
+        "helper": "GB"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1319,13 +1317,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 3 × 2 × 4 = 24 cm³",
+       "answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
        "accept": [
-        "A: 3 × 2 × 4 = 24 cm³",
-        "a: 3 × 2 × 4 = 24 cm³"
+        "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+        "A: 3 × 2 × 4 = 24 cm³, B: 2 × 2 × 2 = 8 cm³, Total: 32 cm³",
+        "a: 3 × 2 × 4 = 24 cm³; b: 2 × 2 × 2 = 8 cm³; total: 32 cm³"
        ],
-       "paper_answer": "A: 3 × 2 × 4 = 24 cm³",
-       "answer_full": "A: 3 × 2 × 4 = 24 cm³ · B: 2 × 2 × 2 = 8 cm³ · Total: 32 cm³",
+       "paper_answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+       "answer_full": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
        "points": 1,
        "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1444,10 +1443,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "39; 28",
+       "answer": "28 cm",
        "accept": [
-        "39; 28",
-        "39, 28"
+        "28 cm"
        ],
        "paper_answer": "28 cm",
        "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
@@ -1504,7 +1502,7 @@
         "url": "/lessons/g5-area-of-a-triangle-counting-squares/",
         "week": "W22",
         "problem": "Exit ticket 2",
-        "helper": "G"
+        "helper": "GB"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1602,13 +1600,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 5 × 3 × 2 = 30 cm³",
+       "answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
        "accept": [
-        "A: 5 × 3 × 2 = 30 cm³",
-        "a: 5 × 3 × 2 = 30 cm³"
+        "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+        "A: 5 × 3 × 2 = 30 cm³, B: 3 × 3 × 2 = 18 cm³, Total: 48 cm³",
+        "a: 5 × 3 × 2 = 30 cm³; b: 3 × 3 × 2 = 18 cm³; total: 48 cm³"
        ],
-       "paper_answer": "A: 5 × 3 × 2 = 30 cm³",
-       "answer_full": "A: 5 × 3 × 2 = 30 cm³ · B: 3 × 3 × 2 = 18 cm³ · Total: 48 cm³",
+       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
        "points": 1,
        "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1641,12 +1640,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1 1/2",
+       "answer": "1¾ − ¼ = 1½",
        "accept": [
-        "1 1/2",
-        "1½",
-        "1.5",
-        "3/2"
+        "1¾ − ¼ = 1½"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",
@@ -2019,13 +2015,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 3 × 2 × 4 = 24 cm³",
+       "answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
        "accept": [
-        "A: 3 × 2 × 4 = 24 cm³",
-        "a: 3 × 2 × 4 = 24 cm³"
+        "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+        "A: 3 × 2 × 4 = 24 cm³, B: 2 × 2 × 2 = 8 cm³, Total: 32 cm³",
+        "a: 3 × 2 × 4 = 24 cm³; b: 2 × 2 × 2 = 8 cm³; total: 32 cm³"
        ],
-       "paper_answer": "A: 3 × 2 × 4 = 24 cm³",
-       "answer_full": "A: 3 × 2 × 4 = 24 cm³ · B: 2 × 2 × 2 = 8 cm³ · Total: 32 cm³",
+       "paper_answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+       "answer_full": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
        "points": 1,
        "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -2144,10 +2141,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "39; 28",
+       "answer": "28 cm",
        "accept": [
-        "39; 28",
-        "39, 28"
+        "28 cm"
        ],
        "paper_answer": "28 cm",
        "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
@@ -2263,13 +2259,14 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A: 5 × 3 × 2 = 30 cm³",
+       "answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
        "accept": [
-        "A: 5 × 3 × 2 = 30 cm³",
-        "a: 5 × 3 × 2 = 30 cm³"
+        "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+        "A: 5 × 3 × 2 = 30 cm³, B: 3 × 3 × 2 = 18 cm³, Total: 48 cm³",
+        "a: 5 × 3 × 2 = 30 cm³; b: 3 × 3 × 2 = 18 cm³; total: 48 cm³"
        ],
-       "paper_answer": "A: 5 × 3 × 2 = 30 cm³",
-       "answer_full": "A: 5 × 3 × 2 = 30 cm³ · B: 3 × 3 × 2 = 18 cm³ · Total: 48 cm³",
+       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+       "answer_full": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
        "points": 1,
        "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -2302,12 +2299,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1 1/2",
+       "answer": "1¾ − ¼ = 1½",
        "accept": [
-        "1 1/2",
-        "1½",
-        "1.5",
-        "3/2"
+        "1¾ − ¼ = 1½"
        ],
        "paper_answer": "1¾ − ¼ = 1½ feet",
        "answer_full": "1¾ − ¼ = 1½ feet",
