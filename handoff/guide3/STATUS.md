@@ -3,6 +3,15 @@
 Rules, slide order and the checker: `handoff/guide3/README.md`. Run `PYTHONDONTWRITEBYTECODE=1 python3 lessons/guide3/check_guide3.py` (must show 0 failures) before every push.
 One section per grade; each grade's agent edits only its own section.
 
+## Final (4 Dec): all grades done
+
+- **935 of 935 lessons, 19,372 slides** have hand-written lines (`--coverage`: PK4 110, K 119, G1 128, G2 149, G3 144, G4 150, G5 135).
+- Checker over every file: 1 failure, the deliberate one (g4-decimals-up-to-2-decimal-places slide 12, wrong lesson key b) 5.3; the right answer is c) 0.53). It clears when the lesson def is fixed.
+- origin/main merged into guide3 after all grades were done (clean merge).
+- menus_test: not run in this session (the session's permission rules blocked starting the local web server). guide3 only adds `lessons/guide3/*.json` and this handoff folder, which no site page reads, so the site menus are unchanged.
+- Lesson errors found this round are listed in each grade's section below (PK4 "altogether" and pk-sharing slide 14; G2 missing "<, >" and sentence frames; G3 "100ths", g3-translate-on-a-grid stray "3", g3-hours-minutes-and-seconds slide 18 cut text; G4 and G5 wording "test" on slides). None were changed; the lines follow the correct math.
+- Still for a person: read a sample of the KG lines (drafted by script, then fixed by hand).
+
 ## Pilot summary (PK4 + G3; for Tim and the coordinator)
 
 **PK4 and G3 pilot lines are ready.** The simplify-player session can read `lessons/guide3/<slug>.json` first and fall back to its own derivation when a lesson has no file (format and slide numbering: `handoff/guide3/README.md`; slide n = the n-th `<section>` of `lessons/<slug>/index.html`, the player's `#slide=n`).
