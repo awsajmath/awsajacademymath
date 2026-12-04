@@ -66,3 +66,12 @@ Tim opened a **coordinator session** from `handoff/ORCHESTRATOR_PROMPT.md`. It r
 - `fix-answer-choices`
 
 It shows Tim their screenshots, then hands each branch to the coordinator to merge.
+
+## 4 Dec, end: the first account has STOPPED all work
+Tim moved all work to the new session. The first account's helpers were told to push their WIP with a `handoff/<branch>/STATUS.md` and stop:
+- `assessment-player`
+- `weekly-quiz-pilot`
+- `cpv-lesson-fixes`
+- `fix-answer-choices`
+
+Finished branches: `warmup-audit`, `preskills-pilot`, `regenerate-mockups`, `answer-boxes-joined`, `audit-reports-4dec`. **The new session owns all of these.** See `handoff/MASTER_PROMPT.md` section 7.
