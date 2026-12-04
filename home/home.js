@@ -174,7 +174,7 @@
   }
 
   // ---------- the home page: the class card (no setup yet: a short setup card)
-  function ClassCard() {
+  function ClassCard(props) {
     var c = useClass();
     var pd = React.useState(pending), p = pd[0], setP = pd[1];
     React.useEffect(function () { var f = function () { setP(pending); }; window.addEventListener("awsaj-setup-link", f); return function () { window.removeEventListener("awsaj-setup-link", f); }; }, []);
@@ -189,10 +189,121 @@
         h("div", null, h("h2", { className: "serif" }, "Set up my class"),
           h("p", null, "Choose your grade, your pacing and the assessments you give, once. Then the home page opens on today's lesson.")),
         h("button", { type: "button", className: "hm-btn pri", "data-act": "setup", onClick: openSetup }, Ic("gear", 20), "Set up my class")));
-    return h("section", { id: "maClass", className: "hm-wrap", "data-class": c.grade }, banner,
-      h("div", { className: "hm-classline" }, h("span", null, "My class: ", h("b", null, gradeOf(c.grade).name), " · " + c.pace + " pacing" + (c.iv.strand ? " · Intervention: " + gradeOf(c.iv.rung).name + " rung" : "")),
-        h("button", { type: "button", className: "hm-link-btn", "data-act": "setup", onClick: openSetup }, "change")));
+    return h("section", { id: "maClass", className: "hm-wrap", "data-class": c.grade }, banner, h(Today, { c: c, onGo: props.onGo }));
   }
 
-  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, PACES: PACES, ASSESS: ASSESS };
+  // ---------- Today + This week (Tim, 4 Dec, Simplify 1): today's lesson for each pathway the class has, one big Teach button
+  var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  function iso(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function dayName(s) { var d = new Date(s + "T00:00:00"); return DAYS[d.getDay()] + " " + d.getDate() + " " + MONTHS[d.getMonth()]; }
+  // where today falls in the pacing calendar: the week (trkCurrentWeek, as the lesson list's "This week"), the school day in it
+  function when() {
+    var wd = (window.PACING || {}).weekDates || {}, w = curWeek(), W = wd[w] || {}, t = iso(new Date());
+    var days = W.days || 5, inWeek = W.start && W.start <= t && t <= W.end;
+    var d = inWeek ? Math.round((new Date(t + "T00:00:00") - new Date(W.start + "T00:00:00")) / 864e5) : 0;
+    return { wk: w, start: W.start, end: W.end, days: days, inWeek: !!inWeek, day: Math.max(0, Math.min(days - 1, d)), today: t,
+      head: inWeek ? "Today · " + dayName(t) : "This week starts " + (W.start ? dayName(W.start) : "soon") };
+  }
+  // the lesson for the school day: the week's lessons spread over its days in order
+  function dayLesson(n, w) { return n ? Math.min(n - 1, Math.floor(w.day * n / w.days)) : -1; }
+  function useIU() {
+    var s = React.useState(null);
+    React.useEffect(function () { var on = true; if (window.AwsajAssess) window.AwsajAssess.load("").then(function (x) { if (on) s[1](x || {}); }, function () { if (on) s[1]({}); }); else s[1]({}); return function () { on = false; }; }, []);
+    return s[0];
+  }
+  // the grade level pathway: the week's lessons for the class's grade and pacing, as the lesson list shows them
+  function gradeWeek(c, w, as) {
+    var pg = (window.PACING || {}).grades && PACING.grades[c.grade]; if (!pg || typeof maGradePlan !== "function") return [];
+    var IU = (as && as.IU) || {}, LU = (IU.lesson_unit || {})[c.grade] || {}, UN = IU.units || {};
+    var plan = maGradePlan(pg, c.pace.toLowerCase(), LU, UN), out = [];
+    plan.order.forEach(function (b) {
+      var B = plan.blocks[b], u = B.u;
+      B.rows.forEach(function (r) {
+        if (r.wk !== w.wk) return;
+        var st = r.st, cl = typeof customLesson === "function" ? customLesson(st.g || c.grade, st.n, u.kind ? (st.b == null ? undefined : st.b) : b, st.s, st.wk) : null;
+        var bits = []; if (r.id) bits.push("Unit: " + ((UN[r.id] || {}).name || r.id)); (st.c || []).forEach(function (x) { bits.push(x); }); if (u.n) bits.push(u.n);
+        out.push({ title: st.n, sub: bits, unitName: r.id ? (UN[r.id] || {}).name || "" : "", path: cl ? cl.path : "", sheet: cl ? cl.sheet : "", extra: cl ? cl.extra : "", why: r.other ? r.why : "", unit: r.id || "", block: b });
+      });
+    });
+    return out;
+  }
+  // the Intervention pathway: no rung calendar yet, so the rung's core steps for the pacing, 2 lessons a week, from the start week
+  var RUNG_PER_WEEK = 2;
+  function rungWeek(c, w, pw, ix) {
+    if (!c.iv.strand || !pw) return { n: 0, list: [] };
+    var S = (pw.strands || []).find(function (s) { return s.id === c.iv.strand; }), R = S && S.rungs.find(function (r) { return r.grade === c.iv.rung; });
+    if (!R) return { n: 0, list: [] };
+    var p = c.iv.pace.toLowerCase(), steps = R.steps.filter(function (st) { return st.kind === "core" && (!st.pacings || st.pacings.indexOf(p) >= 0); });
+    var wks = weeks(), n = Math.max(1, wks.indexOf(w.wk) - Math.max(0, wks.indexOf(c.iv.start || w.wk)) + 1);
+    var list = steps.slice((n - 1) * RUNG_PER_WEEK, n * RUNG_PER_WEEK).map(function (st) {
+      var L = (st.lessons || []).map(function (id) { return ix[id]; }).filter(Boolean)[0] || {};
+      return { title: st.title, sub: [st.unit_name ? "Unit: " + st.unit_name : "", st.ccss || ""].filter(Boolean), path: L.path || "", sheet: L.sheet || "", extra: L.extra || "", step: st.step };
+    });
+    return { n: n, of: Math.ceil(steps.length / RUNG_PER_WEEK), list: list, strand: S.name, rung: R.name || gradeOf(R.grade).name };
+  }
+  var IX = null;
+  function useLessonIndex() {
+    var s = React.useState(null);
+    React.useEffect(function () { var on = true; if (!IX) IX = fetch("lessons/index.json").then(function (r) { return r.ok ? r.json() : { lessons: [] }; }).catch(function () { return { lessons: [] }; })
+      .then(function (d) { var by = {}; (d.lessons || []).forEach(function (l) { by[l.id] = l; }); return by; });
+      IX.then(function (x) { if (on) s[1](x); }); return function () { on = false; }; }, []);
+    return s[0];
+  }
+  // a lesson picked from This week stays on the Today card for the rest of the day
+  function usePick(key, today) {
+    var k = "awsaj_today_" + key;
+    var s = React.useState(function () { try { var v = JSON.parse(get(k, "null")); return v && v.d === today ? v.i : null; } catch (e) { return null; } });
+    return [s[0], function (i) { s[1](i); put(k, i == null ? null : JSON.stringify({ d: today, i: i })); }];
+  }
+  function TodayCard(props) {
+    var list = props.list, w = props.w, pk = usePick(props.id, w.today), auto = dayLesson(list.length, w);
+    var i = pk[0] != null && pk[0] < list.length ? pk[0] : auto, L = list[i];
+    return h("article", { className: "hm-today", "data-today": props.id, "data-week": w.wk },
+      h("div", { className: "hm-big", style: { background: props.color, color: props.tone } }, h("span", null, props.big), h("small", null, props.bigSub)),
+      h("div", { className: "hm-main" },
+        h("p", { className: "hm-k" }, props.kicker),
+        h("div", { className: "hm-pills" }, props.pills.map(function (x, j) { return h("span", { key: j, className: "hm-pill" + (/pacing$/.test(x) ? " pace" : /^Rung week/.test(x) ? " now" : "") }, x); }),
+          L ? h("span", { className: "hm-pill now" }, w.wk + " · lesson " + (i + 1) + " of " + list.length) : null),
+        L ? h(React.Fragment, null,
+          h("h2", { className: "hm-title", "data-today-title": 1 }, L.title),
+          h("p", { className: "hm-sub2" }, L.sub.map(function (x, j) { return h(React.Fragment, { key: j }, j ? " · " : "", j === 0 && /^Unit: /.test(x) ? h("b", null, x) : x); })),
+          h("div", { className: "hm-acts" },
+            h("div", { className: "hm-teachcol" },
+              L.path ? h("a", { className: "hm-teach", href: L.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": L.path, "data-act": "teach" }, Ic("play", 26), "Teach")
+                : h("span", { className: "hm-none" }, "This lesson is not built yet"),
+              h("button", { type: "button", className: "hm-link-btn", "data-act": "choose", onClick: props.onChoose }, "Choose another lesson")),
+            props.extra ? props.extra(L, list) : null))
+          : h("p", { className: "hm-sub2", "data-today-none": 1 }, props.empty || "No lessons this week."),
+        list.length ? h("div", { className: "hm-week", "data-this-week": props.id },
+          h("p", { className: "hm-k" }, "This week"),
+          h("div", { className: "hm-chips" }, list.map(function (x, j) {
+            return h("button", { key: j, type: "button", className: "hm-chip", "aria-pressed": j === i, "data-week-lesson": j, title: x.title, onClick: function () { pk[1](j === auto ? null : j); } },
+              h("b", null, "Lesson " + (j + 1)), " · " + x.title + (x.why ? " (" + x.why.toLowerCase() + ")" : ""), j === auto && w.inWeek ? h("span", { className: "hm-tag" }, "today") : null);
+          }))) : null,
+        props.after || null));
+  }
+  function Today(props) {
+    var c = props.c, w = when(), as = useIU(), pw = usePathways(), ix = useLessonIndex();
+    var g = gradeOf(c.grade), hr = new Date().getHours();
+    var gl = as ? gradeWeek(c, w, as) : null, iv = c.iv.strand && pw && ix ? rungWeek(c, w, pw, ix) : null;
+    var choose = function (gid) { if (typeof maOpenGrade === "function" && props.onGo) maOpenGrade(props.onGo, gid); };
+    var chooseIv = function () { put("awsaj_pathway", "intervention"); put("awsaj_strand", c.iv.strand); window.dispatchEvent(new Event("awsaj-pathway"));
+      setTimeout(function () { var e = document.getElementById("maLessons"); if (e) e.scrollIntoView({ block: "start" }); }, 80); };
+    return h("div", { id: "maToday" },
+      h("div", { className: "hm-head" },
+        h("div", null, h("p", { className: "hm-k" }, hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening"), h("h2", { className: "serif" }, "Today")),
+        h("p", { className: "hm-classline" }, h("span", null, w.head + " · Week " + parseInt(w.wk.slice(1), 10) + " · My class: ", h("b", null, g.name), " · " + c.pace + " pacing"),
+          h("button", { type: "button", className: "hm-link-btn", "data-act": "setup", onClick: openSetup }, "change"))),
+      gl == null ? h("p", { className: "hm-sub2" }, "Loading today's lesson…")
+        : h(TodayCard, { id: "grade", w: w, list: gl, big: short(c.grade), bigSub: "My class", color: g.color, tone: g.tone, kicker: "Grade level pathway", pills: [g.name, c.pace + " pacing"],
+          onChoose: function () { choose(c.grade); }, empty: "No lessons on this pacing this week.", extra: props.extra && props.extra.grade, after: props.after && props.after.grade }),
+      c.iv.strand ? (iv == null ? h("p", { className: "hm-sub2" }, "Loading the intervention lesson…")
+        : h(TodayCard, { id: "intervention", w: w, list: iv.list, big: short(c.iv.rung), bigSub: "Intervention", color: "#6B4FBB", tone: "#fff", kicker: "Intervention pathway · " + (iv.strand || ""),
+          pills: [(iv.rung || "") + " rung", c.iv.pace + " pacing", "Rung week " + iv.n + (iv.of ? " of " + iv.of : "")], onChoose: chooseIv,
+          empty: iv.of && iv.n > iv.of ? "The rung's lessons are done. Give the rung assessment, then choose the next rung in My class." : "No lessons on this rung yet.",
+          extra: props.extra && props.extra.intervention, after: props.after && props.after.intervention })) : null);
+  }
+
+  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, PACES: PACES, ASSESS: ASSESS };
 })();

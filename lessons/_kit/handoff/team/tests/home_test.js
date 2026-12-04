@@ -82,9 +82,61 @@ async function setup(b) {
   await noErr(p, 'link'); await ctx.close();
 }
 
+const CLASS = { grade: 'G3', pace: 'Standard', iv: { strand: 'counting-place-value', rung: 'G1', pace: 'Standard', start: 'W12' }, assess: { strand: true, unit: true, intervention: true, quiz: true, ccss: true } };
+async function withClass(b, cls, when) {
+  const r = await open(b);
+  if (when) await r.p.clock.setFixedTime(new Date(when));
+  await r.ctx.addInitScript(c => { try { if (!sessionStorage.getItem('hmInit')) { localStorage.clear(); localStorage.setItem('awsaj_class', JSON.stringify(c)); sessionStorage.setItem('hmInit', '1'); } } catch (e) { } }, cls);
+  return r;
+}
+async function today(b) {
+  // Tuesday 8 December 2026: Week 13, the third school day (Sunday is day 1)
+  let { ctx, p } = await withClass(b, CLASS, '2026-12-08T08:00:00');
+  await home(p); await p.waitForSelector('#maToday [data-today=intervention]', { timeout: 15000 }); await p.waitForTimeout(300);
+  const T = await p.evaluate(() => {
+    const card = id => { const e = document.querySelector(`#maToday [data-today=${id}]`); if (!e) return null; const t = e.querySelector('[data-act=teach]');
+      return { wk: e.dataset.week, title: (e.querySelector('[data-today-title]') || {}).textContent, teach: t ? { href: t.getAttribute('href'), h: t.getBoundingClientRect().height, w: t.getBoundingClientRect().width, b: t.getBoundingClientRect().bottom } : null,
+        week: [...e.querySelectorAll('[data-week-lesson]')].map(x => ({ t: x.title, on: x.getAttribute('aria-pressed') === 'true', today: /today/.test(x.textContent) })), text: e.innerText }; };
+    const w = AwsajHome.when(), as = null;
+    return { head: document.querySelector('#maToday .hm-head').innerText, w, grade: card('grade'), iv: card('intervention'), teachN: document.querySelectorAll('#maToday [data-act=teach]').length };
+  });
+  ok(T.w.wk === 'W13' && T.w.inWeek && T.w.day === 2, 'Tue 8 Dec is W13, day 3 ' + JSON.stringify(T.w));
+  ok(/Today · Tuesday 8 December · Week 13/.test(T.head) && /Grade 3/.test(T.head) && /Standard pacing/.test(T.head), 'Today heading: date, week, class ' + T.head.replace(/\n/g, ' '));
+  const exp = await p.evaluate(() => { const W = AwsajHome.when(); return new Promise(r => AwsajAssess.load('').then(as => { const l = AwsajHome.gradeWeek(AwsajHome.load(), W, as); r({ titles: l.map(x => x.title), i: AwsajHome.dayLesson(l.length, W) }); })); });
+  ok(T.grade && T.grade.wk === 'W13' && T.grade.week.map(x => x.t).join('|') === exp.titles.join('|'), 'This week (grade): the W13 lessons on Standard, in order ' + exp.titles.join(', '));
+  ok(exp.titles.length >= 3 && T.grade.title === exp.titles[exp.i] && T.grade.week[exp.i].on && T.grade.week[exp.i].today, `Today (grade): lesson ${exp.i + 1} of ${exp.titles.length} (${T.grade.title})`);
+  ok(T.grade.teach && T.grade.teach.h >= 60 && T.grade.teach.w >= 180 && /^lessons\/[^/]+\/#slides$/.test(T.grade.teach.href), 'one big Teach button to the slides ' + JSON.stringify(T.grade.teach));
+  ok(T.grade.teach.b <= 768, 'Teach is on the first screen');
+  ok(T.grade.teach && require('fs').existsSync(require('path').join(__dirname, '../../../../..', T.grade.teach.href.split('#')[0], 'index.html')), 'Teach opens a real lesson');
+  ok(/Choose another lesson/.test(T.grade.text), '"Choose another lesson" is there');
+  ok(T.iv && T.iv.week.length === 2 && /Rung week 2 of/.test(T.iv.text) && /Grade 1 rung/.test(T.iv.text), 'Intervention: rung week 2 (started W12), 2 lessons ' + JSON.stringify(T.iv && T.iv.week.map(x => x.t)));
+  ok(T.iv && T.iv.teach && /^lessons\/g1-/.test(T.iv.teach.href), 'Intervention Teach opens a Grade 1 rung lesson ' + (T.iv.teach || {}).href);
+  ok(!/\btest\b|\u2014/i.test(T.grade.text + T.iv.text), 'Today wording: no "test", no em dashes');
+  // a lesson picked from This week stays on the card
+  await p.click('#maToday [data-today=grade] [data-week-lesson="0"]'); await p.waitForTimeout(150);
+  ok(await p.evaluate(t => document.querySelector('#maToday [data-today=grade] [data-today-title]').textContent === t, exp.titles[0]), 'picking a This week lesson puts it on the Today card');
+  await p.reload(); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(300);
+  ok(await p.evaluate(t => document.querySelector('#maToday [data-today=grade] [data-today-title]').textContent === t, exp.titles[0]), 'and stays there after a reload');
+  // Choose another lesson: the class's grade, on its lessons
+  await p.click('#maToday [data-today=grade] [data-act=choose]'); await p.waitForSelector('#maUnits'); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => document.querySelector('[data-grade-lessons]').dataset.gradeLessons === 'G3'), '"Choose another lesson" opens Grade 3 lessons');
+  await noErr(p, 'today'); await sideways(p, 'today'); await ctx.close();
+  // a weekend: the week ahead, its first lesson
+  ({ ctx, p } = await withClass(b, Object.assign({}, CLASS, { iv: { strand: '' } }), '2026-12-04T08:00:00'));
+  await home(p); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]', { timeout: 15000 });
+  ok(await p.evaluate(() => /This week starts Sunday 6 December · Week 13/.test(document.querySelector('#maToday').innerText) && !document.querySelector('#maToday [data-today=intervention]')), 'Friday: "This week starts Sunday 6 December"; no intervention card without a strand');
+  ok(await p.evaluate(() => document.querySelector('#maToday [data-week-lesson="0"]').getAttribute('aria-pressed') === 'true'), 'Friday: the first lesson of the week');
+  await noErr(p, 'weekend'); await ctx.close();
+  // narrow screen
+  ({ ctx, p } = await withClass(b, CLASS, '2026-12-08T08:00:00')); await p.setViewportSize({ width: 390, height: 844 });
+  await home(p); await p.waitForSelector('#maToday [data-today=intervention]', { timeout: 15000 });
+  await sideways(p, 'today 390'); await noErr(p, 'today 390'); await ctx.close();
+}
+
 (async () => {
   const b = await chromium.launch(); const t0 = Date.now();
   try { await setup(b); } catch (e) { ok(false, 'crashed: ' + e.message); }
+  try { await today(b); } catch (e) { ok(false, 'today crashed: ' + e.message); }
   await b.close();
   console.log(`\nhome_test: ${pass} passed, ${fail} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   process.exit(fail ? 1 : 0);
