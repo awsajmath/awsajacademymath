@@ -34,6 +34,25 @@ Decided (Tim): story names and contexts are **Qatar names and Qatar settings**, 
 3. Column multiplication by a 2-digit number: should the key show the partial products? Recommendation: yes; the steps already list them, so the key can show them too.
 
 ## Fractions (`fractions`)
+Files: `lessons/regen/strands/fractions.js` (28 types), `fractions_test.js` (solvers), `fractions_rules.json` (coverage rules).
+- **Fraction box: stacked (Tim, 4 Dec).** `meta.format: 'fraction'` = `ans [numerator, denominator]`; `'mixed'` = `ans [whole, numerator, denominator]` (whole box to the left, centered beside the stacked fraction). `'fractions'` (ordering a list) = `ans [n1, d1, n2, d2, ...]` with `meta.groups = [[0,1],[2,3],...]`: **the demo does not draw this one stacked yet** (it shows the boxes in a row); please add it in `demo_strands.html` (shared owner). Every type also sets `meta.answerText` (the answer as a teacher reads it: `2 3/4`, `1/9, 3/9, 5/9`), because `p.answer` for a mixed number reads `2/3/4` (one `join` string). Recommendation for the coordinator: when merging, let `finish()` use `meta.answerText` for `p.answer` and `key.answer`.
+- Decimal answers use the engine's circles (`'0.47'`). Decimal points in given numbers are big and bold in pictures (a bold tspan); in prompt and frame text the renderer should do the same.
+- Types and grades:
+  - Pictures and models: `fractions_parts` (how many equal parts, G1 to G3), `fractions_shaded` (what fraction is shaded, bars and circles, G1 to G4), `fractions_numline` (fraction or mixed number at the arrow, G3 to G5), `fractions_dec_shaded` (tenths bars and hundred squares as a decimal or a fraction, G3 to G5), `fractions_dec_numline` (tenths, hundredths, thousandths, G3 to G5), `fractions_dec_pv` (place value chart with counters, G3 to G5).
+  - Fractions: `fractions_of_amount` (G1 to G5, bar model at the easier levels), `fractions_whole` (find the whole, G1, G4, G5), `fractions_equiv` (missing number, bars at the easier levels, G3 to G5), `fractions_simplify` (G4, G5), `fractions_compare` (same denominator, same numerator, related, any, greater than 1; G3 to G5), `fractions_order` (G3 to G5), `fractions_improper_to_mixed` (G3 to G5, circles at the easier levels), `fractions_mixed_to_improper` (G4, G5), `fractions_addsub` (same, related and any denominators, totals over 1, mixed numbers with and without breaking a whole; `op` + or −; G4, G5), `fractions_times_whole` (G4, G5), `fractions_times_fraction` (area model at the easiest level, G5), `fractions_div_whole` (G5), `fractions_div_unit` (G5).
+  - Decimals: `fractions_dec_convert` (fraction to decimal, words to decimal with `form: 'words'`, decimal to fraction with `dir: 'tofrac'`), `fractions_dec_compare`, `fractions_dec_order`, `fractions_dec_round` (whole number, 1 or 2 decimal places; G5 says "nearest tenth"), `fractions_dec_addsub` (exchange, different decimal places), `fractions_dec_complement` (make 1 or 10; G3, G4), `fractions_dec_muldiv` (decimal × whole number or decimal, decimal ÷ whole number; G5), `fractions_dec_shift` (× and ÷ by 10, 100, 1,000 with hops, `exp: true` writes 10² ...), `fractions_dec_partition`.
+- Every picture is drawn from parts the checker counts: bar parts have exactly equal widths and touch, circle parts have exactly equal angles, grids have equal squares. Easier levels add the picture (bars, circles, bar model) and smaller numbers; Harder removes it or adds an exchange, a second whole or a new denominator.
+- Not word problems. No percentages: the strand's lessons have no percentage problems.
+- Tests: `node lessons/regen/strands/fractions_test.js 60`: 20,865 problems, 360,639 checks, **0 failed**. The shared runner (`node lessons/regen/strands_test.js 60`) with all three strands: 0 failed.
+- Coverage (`coverage_strands.py`): **985 of 2,274 lesson problems (43%)**: G1 60 of 177, G2 2 of 39, G3 180 of 486, G4 452 of 922, G5 291 of 650. Not yet: True or False, Tiny's mistakes, circle/shade/draw, word problems with measures or money, fraction families and walls, decompose in two ways, sequences, missing-value × and ÷, value of a digit in a decimal.
+- Left: screenshots of each type from `demo_strands.html` (`handoff/regen-strands/fractions-*.png`).
+
+## Questions for Tim (multdiv)
+1. Factors: the number of boxes shows how many factors there are. Keep it, or ask for factor pairs instead? Recommendation: keep it for G3-G4 (it is a helpful check), and use factor pairs for G5.
+2. Division with remainders in G5: write the answer as `6 r 3` only, or also as a fraction or decimal? Recommendation: `6 r 3` only for now; fractions and decimals belong to the Fractions strand.
+3. Column multiplication by a 2-digit number: should the key show the partial products? Recommendation: yes; the steps already list them, so the key can show them too.
+
+## Fractions (`fractions`)
 - (teammate)
 
 ## Questions for Tim

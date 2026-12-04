@@ -1,0 +1,146 @@
+{
+ "strand": "fractions-decimals-percentages",
+ "not_yet": "True or False|True False|Tiny|says|Explain|why\\b|Draw|Match|Sort|Colou?r|agree|correct\\?|Is .* right|Circle|Shade\\b|Mark |Yes No|yes no|Which|word form|How much|How far|How long|How tall|How many more|left\\?|QR|\\bkg\\b|\\bkm\\b|\\bcm\\b|\\bml\\b|liters?|feet|in tall|seconds|perimeter|area|What is the same|different|Split each|two ways|2 ways|in two|Decompose|Find 2 ways|Use each card|Complete the table|family|wall|part-whole|Estimate|pattern|rule|another way|in \\d+ ways|Then check",
+ "rules": [
+  {
+   "type": "fractions_dec_shift",
+   "pattern": "\\d ?(×|÷) ?(10|100|1,000)\\b(?!\\d)|10[¹²³]",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_dec_round",
+   "pattern": "Round \\d+\\.\\d|rounds to|nearest whole|decimal place|nearest (tenth|hundredth)",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_dec_complement",
+   "pattern": "\\d\\.\\d+ ?\\+ ?= ?1\\b|complement|Complete to make 1\\b(?! whole)",
+   "grades": "G3 G4"
+  },
+  {
+   "type": "fractions_dec_muldiv",
+   "pattern": "\\d\\.\\d+ ?× ?\\d|\\d\\.\\d+ ?÷ ?\\d(?![.\\d])",
+   "grades": "G5"
+  },
+  {
+   "type": "fractions_dec_addsub",
+   "pattern": "\\d\\.\\d+ ?[+−] ?\\d|\\d ?[+−] ?\\d\\.\\d|Subtract in columns|Add\\. (Line up|Exchange)",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_dec_compare",
+   "pattern": "\\d\\.\\d.*Write [<>]|Write [<>,].*\\d\\.\\d|Compare\\. Write < or >\\. \\| [\\d.]+ [\\d.]+",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_dec_order",
+   "pattern": "(ascending|descending) order|Order .*\\d\\.\\d",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_dec_partition",
+   "pattern": "Partition \\d+\\.\\d|Write the number\\. Use a zero",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_dec_numline",
+   "pattern": "number (at|the) .*arrow|arrow pointing|decimal for each arrow|number at the arrow|Count in tenths\\. Complete the number line",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_dec_pv",
+   "pattern": "Write the number shown|number on the (place value )?chart|The number is|Write the number\\.? \\|",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_dec_convert",
+   "pattern": "Write \\d+/\\d+ as a decimal|Write [\\d.]+ as a fraction|Write \\d+ (tenths|hundredths|thousandths) as a decimal|as a decimal\\. Make the denominator|Write \\d+ \\d+ as a decimal|Write as (a )?decimals?\\b|Write as a fraction",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_dec_shaded",
+   "pattern": "shaded.*decimal|decimal.*shaded|Write the decimal|Write the fraction and the decimal|Each hundred square|Each ten frame is 1 whole",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_div_unit",
+   "pattern": "÷ ?1/\\d+|How many (halves|thirds|quarters|fifths|sixths|eighths|tenths) are in \\d|hops of 1/\\d+",
+   "grades": "G5"
+  },
+  {
+   "type": "fractions_div_whole",
+   "pattern": "\\d+/\\d+ ?÷ ?\\d|Share \\d+/\\d+ between",
+   "grades": "G5"
+  },
+  {
+   "type": "fractions_times_fraction",
+   "pattern": "\\d+/\\d+ ?× ?\\d+/\\d+|Use the grid\\. Find the product",
+   "grades": "G5"
+  },
+  {
+   "type": "fractions_times_whole",
+   "pattern": "\\d+/\\d+ ?× ?\\d|\\d ?× ?\\d+/\\d+|Multiply (each part|the mixed)",
+   "grades": "G4 G5"
+  },
+  {
+   "type": "fractions_of_amount",
+   "pattern": "\\b(\\d+/\\d+|half|a quarter|1 2|1 4) of \\d",
+   "grades": "G1 G2 G3 G4 G5"
+  },
+  {
+   "type": "fractions_whole",
+   "pattern": "of a number is|Find the whole|of = \\d|The whole is",
+   "grades": "G1 G4 G5"
+  },
+  {
+   "type": "fractions_mixed_to_improper",
+   "pattern": "improper fraction|Convert \\d+ \\d+/\\d+|Multiply, then add",
+   "grades": "G4 G5"
+  },
+  {
+   "type": "fractions_improper_to_mixed",
+   "pattern": "to a mixed number|as a mixed number|Convert \\d+/\\d+|Find how many wholes|Write the improper fraction shown",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_addsub",
+   "pattern": "\\d+/\\d+ ?[+−] ?\\d|[+−] ?\\d+ \\d+/\\d+|^(Add|Subtract)\\.|Find the answer\\. Make the denominators",
+   "grades": "G4 G5"
+  },
+  {
+   "type": "fractions_simplify",
+   "pattern": "Simplify|simplest form",
+   "grades": "G4 G5"
+  },
+  {
+   "type": "fractions_equiv",
+   "pattern": "equivalent fraction|Complete the equivalent|missing (numerators?|denominators?)|Multiply the numerator and the denominator",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_compare",
+   "pattern": "Write <|Write >|or =|Compare \\d+/\\d+",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_order",
+   "pattern": "\\bOrder\\b|smallest to greatest|greatest to smallest|Start with the (smallest|greatest)",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_numline",
+   "pattern": "fraction at the (arrow|point)|Write the point|fraction .*arrow",
+   "grades": "G3 G4 G5"
+  },
+  {
+   "type": "fractions_parts",
+   "pattern": "Count the equal parts|How many equal parts",
+   "grades": "G1 G2 G3"
+  },
+  {
+   "type": "fractions_shaded",
+   "pattern": "fraction (that )?is shaded|What fraction is shaded|Write the fraction shaded|fraction shaded",
+   "grades": "G1 G2 G3 G4"
+  }
+ ]
+}
