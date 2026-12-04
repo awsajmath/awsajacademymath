@@ -126,6 +126,20 @@ These are errors or odd wording **on the lesson slides themselves** (lessons/<sl
 
 Checker fix (4 Dec): check_guide3.py now reads answers marked `class="answer inbox"` (143 slides in 30 re-rendered lessons were unchecked); the 108 guide lines this exposed are fixed.
 
+### Added by the G4 full read (picture checks)
+| lesson | slide(s) | problem |
+|---|---|---|
+| 31 lessons K to G5 (list: `git grep -l -e '&amp;lt;' -e '&amp;gt;' -- 'lessons/*/index.html'`) | various | Comparison signs escaped twice: the slide shows literal "&lt;" / "&gt;" (e.g. g4-compare-fractions-less-than-1 6, g4-roman-numerals-to-1000 16 answer "&lt; (240 &lt; 260)", g3-compare-decimals 6). |
+| g4-multiply-a-2-digit-number-by-a-2-digit-number | 18 | Extra Practice shows only "Use the column method." with no problem; the answer is 356 × 47 (3-digit by 2-digit). |
+| g4-decimals-up-to-2-decimal-places | 13 | You Do problem 1's chart is not shown. |
+| g4-recognise-equivalent-fractions | 4 | Box A "1/2 = []/6" is drawn twice. |
+| g4-compare-and-order-numbers-to-100000 | 15, You Do 3 | Overview shows "Write <, > or =." three times with no numbers; problem 3 (726,189 vs 725,189) is 6-digit in a "to 100,000" lesson. |
+| g4-percentages-as-decimals | 16 | Sign answer boxes are drawn as decimal-digit boxes (dashed dividers, point circles). |
+| g4-area-of-compound-shapes | 6 to 9, 21, Exit | Side labels overlap ("3 cm" on "6 cm"); slide 21's four calculations run together with no spacing. |
+| g4-multiply-a-mixed-number-by-an-integer (14), g4-subtract-fractions (14) | You Do | Item text wraps badly ("A / ribbon / is"). |
+| g4-subtract-from-a-mixed-number-breaking-the-whole (6), g4-compare-and-order-fractions-greater-than-1 (6), g4-draw-line-graphs (6, Exit 2), g4-line-plots-with-fractions (Exit) | | Pictures render very small. |
+| g4-numbers-to-100000, g4-decimals-up-to-2-decimal-places, g4-solve-problems-with-multiplication-and-division, g4-compare-and-order-numbers-to-100000, g4-measure-angles-up-to-180, g4-recognise-equivalent-fractions, g4-find-fractions-equivalent-to-a-non-unit-fraction, g4-draw-line-graphs | 4, 5 | Check boxes still labeled A, B, C (not renumbered to 5, 6, 7); the guide matches the slides. |
+
 ### Added by the sweep (G1 to G5)
 | lesson | slide(s) | problem |
 |---|---|---|
