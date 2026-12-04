@@ -34,12 +34,12 @@
    "ask": "What is 200 + 50?",
    "look_for": {
     "right": "5: 250 · 6: 80 · 7: 5",
-    "mistake": "Writes 2050 for A: writes 200 and 50 side by side."
+    "mistake": "Writes 2050: writes 200 and 50 side by side."
    }
   },
   {
    "n": 5,
-   "say": "Let's check A, B and C.",
+   "say": "Let's check 5, 6 and 7.",
    "ask": "What is the 8 in 384 worth?",
    "look_for": {
     "right": "5: 250 · 6: 80 · 7: 5",
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "2 hundreds, 4 tens and 9 ones.",
+   "say": "Count the counters in each column.",
    "ask": "What number is shown?",
    "look_for": {
     "right": "249",
@@ -169,7 +169,7 @@
    "ask": "How many tens do you draw?",
    "look_for": {
     "right": "4 hundreds, 7 tens, 6 ones",
-    "mistake": "Drawing 6 tens."
+    "mistake": "Draws 6 tens: mixes up the tens digit and the ones digit."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How many tens does 832 have?",
    "look_for": {
     "right": "3 · 4",
-    "mistake": "Writing 8 for the tens."
+    "mistake": "Writes 8 for the tens: reads the first digit."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "The counters are in the hundreds and ones, with 0 tens.",
+   "say": "Look at the value on each counter, not just the column.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. The 100 counters are in the tens column. The number is 501",
-    "mistake": "Agreeing with 51."
+    "mistake": "Says yes: counts 5 counters in the tens, not their value."
    }
   },
   {
@@ -223,7 +223,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. The number is 326",
-    "mistake": "Agreeing with 263."
+    "mistake": "Says yes: writes the digits in the order Tiny says them."
    }
   },
   {

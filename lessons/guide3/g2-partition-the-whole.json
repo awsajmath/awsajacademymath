@@ -7,7 +7,7 @@
    "ask": "What is 3/7 + 4/7?",
    "look_for": {
     "right": "1 whole",
-    "mistake": "Adding the denominators."
+    "mistake": "Says 7/14: adds the denominators too."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many more sevenths does 3/7 need to make 1?",
    "look_for": {
     "right": "4/7",
-    "mistake": "Adding the denominators."
+    "mistake": "Says 10/7: adds 3 and 7, not counts on from 3 to 7."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What fraction does Dora eat?",
    "look_for": {
     "right": "4/7",
-    "mistake": "Writing 3/7 again."
+    "mistake": "Writes 3/7: copies Mo's part, not finds the rest."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "All 6 sixths make 1 whole.",
+   "say": "Count the shaded sixths in the bar.",
    "ask": "Is 6/6 = 1 true?",
    "look_for": {
     "right": "True: all 6 sixths make 1 whole.",
@@ -115,7 +115,7 @@
    "ask": "What are the ways to make 1 with quarters?",
    "look_for": {
     "right": "1/4 + 3/4, 2/4 + 2/4, 3/4 + 1/4",
-    "mistake": "Writing the same way twice."
+    "mistake": "Stops after 1/4 + 3/4: misses 2/4 + 2/4 and 3/4 + 1/4."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "6 sixths make 1 whole, so 6 − 3 is 3.",
+   "say": "Count the sixths that are not shaded.",
    "ask": "What is the missing part?",
    "look_for": {
     "right": "3/6",
-    "mistake": "Adding the denominators."
+    "mistake": "Writes 3/12: adds the denominators."
    }
   },
   {

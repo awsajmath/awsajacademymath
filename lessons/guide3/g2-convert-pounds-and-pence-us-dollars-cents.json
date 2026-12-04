@@ -16,7 +16,7 @@
    "ask": "What comes after 300 when we count in 100s?",
    "look_for": {
     "right": "1: 100 · 2: 400, 500 · 3: 345 · 4: 20",
-    "mistake": "Writing 310 after 300."
+    "mistake": "Writes 310 after 300: counts on in 10s, not 100s."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 50 + ___ = 100?",
    "look_for": {
     "right": "A: 50 · B: 85 dh · C: 55",
-    "mistake": "Writing 5, not 50."
+    "mistake": "Writes 5: knows 5 tens are missing but writes 5 ones."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is QR 1 and 65 dh in dirhams?",
    "look_for": {
     "right": "165 dh",
-    "mistake": "Writing 65 or 1,065."
+    "mistake": "Writes 65 dh: forgets to change QR 1 into 100 dh."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "QR 3 is 300 dh, and then add 7 dh.",
+   "say": "Change the riyals into dirhams first.",
    "ask": "What is QR 3 and 7 dh in dirhams?",
    "look_for": {
     "right": "307 dh",
@@ -93,16 +93,16 @@
   },
   {
    "n": 11,
-   "say": "150 dh is 100 dh and 50 dh.",
+   "say": "Remember, QR 1 is 100 dh.",
    "ask": "Which is equal to 150 dh?",
    "look_for": {
     "right": "a) QR 1 and 50 dh",
-    "mistake": "Circling QR 15."
+    "mistake": "Circles QR 15: drops the 0 from 150."
    }
   },
   {
    "n": 12,
-   "say": "QR 5 is 500 dh.",
+   "say": "Tiny writes QR 5 and 1 dh as 51 dh.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. QR 5 is 500 dh, so it is 501 dh.",
@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Start at the first star and go as far as you can.",
-   "ask": "What is QR 7 and 18 dh in dirhams?",
+   "ask": "What is 718 dh in riyals and dirhams?",
    "look_for": {
     "right": "1: 352 dh · 2: QR 7 and 18 dh · 3: 160 dh = QR 1 and 60 dh · 4: QR 6 and 86 dh = 686 dh · 5: QR 4 and 9 dh · 6: The game. 165 dh and 650 dh: 650 − 165 = 485 dh more.",
     "mistake": "Writing QR 71 and 8 dh."
@@ -133,12 +133,12 @@
    "ask": "What is 645 dh in riyals and dirhams?",
    "look_for": {
     "right": "1: 224 dh · 2: QR 6 and 45 dh",
-    "mistake": "Writing 26 dh for QR 2 and 24 dh."
+    "mistake": "Writes 26 dh for QR 2 and 24 dh: adds 2 and 24, not 200."
    }
   },
   {
    "n": 16,
-   "say": "QR 5 is 500 dh.",
+   "say": "Tiny writes QR 5 and 1 dh as 51 dh.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. QR 5 is 500 dh, so it is 501 dh.",
@@ -147,20 +147,20 @@
   },
   {
    "n": 17,
-   "say": "QR 5 is 500 dh, and then add 50 dh.",
+   "say": "Change QR 5 into dirhams first.",
    "ask": "Which is equal to QR 5 and 50 dh?",
    "look_for": {
     "right": "b) 550 dh",
-    "mistake": "Circling 505 dh."
+    "mistake": "Circles 505 dh: reads 50 dh as 5 dh."
    }
   },
   {
    "n": 18,
-   "say": "2 coins of 50 dh make QR 1.",
+   "say": "Think about how many 50 dh coins make QR 1.",
    "ask": "How many 50 dh coins make QR 3?",
    "look_for": {
     "right": "6 coins. 2 coins make QR 1, so QR 3 needs 3 × 2 = 6.",
-    "mistake": "Writing 3 coins."
+    "mistake": "Writes 3 coins: gives one coin for each riyal."
    }
   }
  ]

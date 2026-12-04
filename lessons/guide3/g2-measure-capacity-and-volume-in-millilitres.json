@@ -7,7 +7,7 @@
    "ask": "If 1,000 mL has 10 parts, what is each worth?",
    "look_for": {
     "right": "100 mL",
-    "mistake": "Calling the volume the capacity."
+    "mistake": "Says 10: gives the number of parts, not the mL in each."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 1,000 ÷ 10?",
    "look_for": {
     "right": "A: 1,000 · B: 100 · C: b) 200",
-    "mistake": "Writing 10 for 1,000 ÷ 10."
+    "mistake": "Writes 10 for B: takes off two zeros, not one."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is the volume?",
    "look_for": {
     "right": "100 mL; 700 mL",
-    "mistake": "Writing 7: counting the marks."
+    "mistake": "Writes 7 mL: counts the marks, not 100 mL for each."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is the volume?",
    "look_for": {
     "right": "650 mL",
-    "mistake": "Reading 600 or 700."
+    "mistake": "Writes 600: reads the mark below, not halfway to 700."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is the volume?",
    "look_for": {
     "right": "600 mL",
-    "mistake": "Reading 300: counting the marks."
+    "mistake": "Writes 300: counts each mark as 100 mL, not 200 mL."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is the volume?",
    "look_for": {
     "right": "80 mL",
-    "mistake": "Reading 400 or 8."
+    "mistake": "Writes 90: counts each small mark as 10 mL, not 20 mL."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Where do you shade to?",
    "look_for": {
     "right": "Shade up to the 3rd mark (300 mL).",
-    "mistake": "Shading from the top."
+    "mistake": "Shades from the top down, not up from the bottom."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is the volume in problem 1?",
    "look_for": {
     "right": "1: 300 mL · 2: 800 mL · 3: 500 mL · 4: 500 mL (halfway between 400 and 600)",
-    "mistake": "Writing 3 for 300 mL."
+    "mistake": "Writes 3 for 1: counts the marks, not 100 mL for each."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is the volume in problem 4?",
    "look_for": {
     "right": "1: 300 mL · 2: 800 mL · 3: 500 mL · 4: 500 mL (halfway between 400 and 600)",
-    "mistake": "Writing 400 or 450 for halfway."
+    "mistake": "Writes 450 for 4: thinks halfway is 50 more, not 100 more."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the volume?",
    "look_for": {
     "right": "400 mL",
-    "mistake": "Writing 4 for 400 mL."
+    "mistake": "Writes 4: counts the marks, not 100 mL for each."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is the volume?",
    "look_for": {
     "right": "140 mL",
-    "mistake": "Writes 700: counts the 7 marks in 100s and misses the 200 mL top."
+    "mistake": "Writes 120: counts each mark as 10 mL, not 20 mL."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is each interval worth?",
    "look_for": {
     "right": "b) 250 mL",
-    "mistake": "Circling 100 mL."
+    "mistake": "Circles a) 100 mL: thinks every mark is 100 mL."
    }
   },
   {

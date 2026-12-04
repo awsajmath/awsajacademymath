@@ -16,7 +16,7 @@
    "ask": "Which is greater, 384 or 348?",
    "look_for": {
     "right": "1: 90 · 2: > · 3: 60 dh · 4: 40",
-    "mistake": "Comparing the ones first."
+    "mistake": "Writes <: compares the ones, 4 and 8, first."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is QR 4 + QR 3?",
    "look_for": {
     "right": "A: 85 dh · B: 80 dh · C: QR 7",
-    "mistake": "Writing 43 for QR 4 + QR 3."
+    "mistake": "Writes QR 43: puts the 4 and the 3 side by side."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How much does Dana spend?",
    "look_for": {
     "right": "QR 4 and 35 dh",
-    "mistake": "Writing QR 37: adding 2 + 20 + 15."
+    "mistake": "Writes QR 39: adds the riyals and dirhams as one number."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is the total?",
    "look_for": {
     "right": "QR 10 and 0 dh (QR 10)",
-    "mistake": "Writing QR 9 and 100 dh."
+    "mistake": "Writes QR 9 and 100 dh: does not exchange 100 dh for QR 1."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is the total?",
    "look_for": {
     "right": "QR 8 and 32 dh",
-    "mistake": "Writing QR 40 and 0 dh."
+    "mistake": "Writes QR 40: adds 3 + 5 + 12 + 20 as one number."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is QR 6 and 30 dh + QR 1 and 41 dh?",
    "look_for": {
     "right": "QR 7 and 71 dh",
-    "mistake": "Writing 61 dh."
+    "mistake": "Writes 71 dh only: forgets to add the riyals."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How much money do they have altogether?",
    "look_for": {
     "right": "QR 8 and 80 dh",
-    "mistake": "Subtracting."
+    "mistake": "Writes QR 4 and 30 dh: takes away, not adds."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is the total?",
    "look_for": {
     "right": "QR 10 and 25 dh",
-    "mistake": "Writing QR 9 and 125 dh."
+    "mistake": "Writes QR 9 and 125 dh: does not exchange 100 dh for QR 1."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is the total?",
    "look_for": {
     "right": "QR 6 and 55 dh",
-    "mistake": "Writing QR 61."
+    "mistake": "Writes QR 61: adds 4 + 2 + 25 + 30 as one number."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the total cost?",
    "look_for": {
     "right": "QR 5 and 60 dh",
-    "mistake": "Writing QR 65."
+    "mistake": "Writes QR 65: adds 3 + 2 + 20 + 40 as one number."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Does Mariam have enough money?",
    "look_for": {
     "right": "QR 9 and 50 dh. Yes, it is less than QR 10.",
-    "mistake": "Saying no because the prices look big."
+    "mistake": "Writes QR 8 and 150 dh: does not exchange 100 dh for QR 1."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "How much money is there?",
    "look_for": {
     "right": "QR 5 and 85 dh",
-    "mistake": "Writing QR 8: counting the notes and coins."
+    "mistake": "Writes QR 4: counts the note and coins, not their value."
    }
   }
  ]

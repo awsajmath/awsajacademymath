@@ -25,7 +25,7 @@
    "ask": "Half past 7 is 7 and what?",
    "look_for": {
     "right": "1: 83 · 2: 12 · 3: 8 · 4: 30",
-    "mistake": "Writing 7:6."
+    "mistake": "Writes 7:6: reads the 6 the minute hand points to, not 30 minutes."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 16 × 10?",
    "look_for": {
     "right": "100 · 60 · 160",
-    "mistake": "Writing 60: only the 6."
+    "mistake": "Writes 60: uses only the 6 tens and forgets the 10 tens."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "70, 90, 110",
-    "mistake": "Writing 200 after 100."
+    "mistake": "Writes 200 after 100: jumps to the next hundred, not 10 more."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How many packs are there?",
    "look_for": {
     "right": "10 × 4 = 40. 4 packs",
-    "mistake": "Answering 40."
+    "mistake": "Writes 40 packs: gives the number of pencils, not packs."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What are the missing numbers on the track?",
    "look_for": {
     "right": "1: 220, 240, 250 · 2: 100 · 100 · 70 · 270 · 3: 23 · 58",
-    "mistake": "Writing 2100 for 210."
+    "mistake": "Writes 211 after 210 for 1: counts in 1s, not 10s."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How much money is there?",
    "look_for": {
     "right": "60 dh",
-    "mistake": "Writing 6 dh."
+    "mistake": "Writes 6 dh: counts the notes, not their value."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "330, 350, 370",
-    "mistake": "Writing 33 or 3,300."
+    "mistake": "Writes 303: counts each jump as 1, not 10."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "How many weeks does Omar save?",
    "look_for": {
     "right": "10 × 12 = 120. 12 weeks",
-    "mistake": "Answering 120 dirhams."
+    "mistake": "Writes 120: gives the money, not the number of weeks."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "How many packs are there?",
    "look_for": {
     "right": "10 × 4 = 40. 4 packs",
-    "mistake": "Answering 40."
+    "mistake": "Writes 40 packs: gives the number of pencils, not packs."
    }
   },
   {

@@ -34,7 +34,7 @@
    "ask": "How many sides does a triangle have?",
    "look_for": {
     "right": "A: 3 · B: B (the hexagon) · C: 4",
-    "mistake": "Counting a side twice."
+    "mistake": "Says 4 for A: counts the first side again at the end."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many vertices does a square have?",
    "look_for": {
     "right": "A: 3 · B: B (the hexagon) · C: 4",
-    "mistake": "Circling the circle as closed with straight sides."
+    "mistake": "Circles A, the circle: thinks any closed shape is a polygon."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is the name of the shape in problem 2?",
    "look_for": {
     "right": "1: Join the top vertex to the bottom left vertex. · 2: rectangle · 3: Any 3 dots, not in a line, joined with 3 straight sides. · 4: A 2 by 2 square. · 5: Any closed shape with 6 straight sides and 6 vertices. · 6: A and C · 7: Any rectangle with 2 long and 2 short sides (e.g. 4 by 2). · 8: straight (it has a curved side)",
-    "mistake": "Drawing a free-hand line."
+    "mistake": "Writes square for 2: does not compare the long and short sides."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Which shapes are polygons?",
    "look_for": {
     "right": "1: Join the top vertex to the bottom left vertex. · 2: rectangle · 3: Any 3 dots, not in a line, joined with 3 straight sides. · 4: A 2 by 2 square. · 5: Any closed shape with 6 straight sides and 6 vertices. · 6: A and C · 7: Any rectangle with 2 long and 2 short sides (e.g. 4 by 2). · 8: straight (it has a curved side)",
-    "mistake": "Writing square for the rectangle."
+    "mistake": "Circles the circle in 6: thinks any closed shape is a polygon."
    }
   },
   {
