@@ -34,7 +34,7 @@
    "ask": "How many cubes in the tower?",
    "look_for": {
     "right": "5: < · 6: 4 · 7: 12",
-    "mistake": "Counts only the cubes it can see."
+    "mistake": "Says 5 for the tower: counts the top face as one more cube."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many cubes in the tower?",
    "look_for": {
     "right": "5: < · 6: 4 · 7: 12",
-    "mistake": "Counts only the cubes it can see."
+    "mistake": "Says 5 for the tower: counts the top face as one more cube."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What are the volumes of A and B?",
    "look_for": {
     "right": "A = 5 cm³; B = 7 cm³. B has the greater volume.",
-    "mistake": "Says A is bigger because it looks taller."
+    "mistake": "Writes A = 6: counts the corner cube twice, in the column and the row."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Which sign goes between A and B?",
    "look_for": {
     "right": "=",
-    "mistake": "Writes >: picks the taller shape."
+    "mistake": "Writes >: thinks the full box looks bigger, and does not count."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Which sign goes between A and B?",
    "look_for": {
     "right": "<",
-    "mistake": "Counts only the cubes it can see."
+    "mistake": "Writes >: thinks the longer shape A has the greater volume."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Which shape has the greatest volume?",
    "look_for": {
     "right": "b) B (7 cm³; A is 4 cm³, C is 6 cm³)",
-    "mistake": "Picks the tallest shape without counting."
+    "mistake": "Picks c) C: misses the 2 cubes between the towers of B."
    }
   },
   {
@@ -124,25 +124,25 @@
    "ask": "How many cubes are in the shape?",
    "look_for": {
     "right": "6 cm³",
-    "mistake": "Writes 5: counts only the cubes it can see."
+    "mistake": "Writes 5: misses the bottom cube under the tall tower."
    }
   },
   {
    "n": 15,
    "say": "Taller is not always greater.",
-   "ask": "What is your answer?",
+   "ask": "Which sign goes between A and B?",
    "look_for": {
     "right": "<",
-    "mistake": "Writing > (A is taller)."
+    "mistake": "Writes >: thinks the taller shape A has the greater volume."
    }
   },
   {
    "n": 16,
    "say": "Write each volume first.",
-   "ask": "What is your answer?",
+   "ask": "Which shape has the greater volume?",
    "look_for": {
     "right": "B (9 cm³; A is 7 cm³)",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Picks A: does not count, and thinks the cube on top makes A bigger."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Many answers are right.",
-   "ask": "What is your answer?",
+   "say": "Find a volume between 12 cm³ and 18 cm³.",
+   "ask": "What volume could Tom's shape be?",
    "look_for": {
     "right": "13, 14, 15, 16 or 17 cm³",
-    "mistake": "Writing 12 or 18."
+    "mistake": "Writes 12 or 18: thinks between includes the end numbers."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "In this problem we find the greatest.",
-   "ask": "What is your answer?",
+   "say": "Count the cubes in each shape.",
+   "ask": "Which shape has the greatest volume?",
    "look_for": {
     "right": "b) B (7 cm³; A is 4 cm³, C is 6 cm³)",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Picks c) C: misses the 2 cubes between the towers of B."
    }
   },
   {
@@ -214,7 +214,7 @@
    "ask": "Which sign goes between A and B?",
    "look_for": {
     "right": ">",
-    "mistake": "Picks the taller shape without counting."
+    "mistake": "Writes =: both shapes are 2 cubes tall, so thinks they are the same."
    }
   },
   {
