@@ -467,7 +467,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>', correct_when='Shows >: 20 − 5 > 20 − 6', tool={'k': 'compare', 'a': 15, 'b': 14}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 10 + 5 = 15, not 16.', tool={'k': 'compare', 'a': 16, 'b': 15}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. 20 − 7 = 13 and 8 + 5 = 13.', tool={'k': 'compare', 'a': 13, 'b': 13}),
-        dict(mode='say', prompt='Say greater than, less than or equal to for each one.', frame='___ is ___ ___.', correct_when='Says it (or shows the sign cards): 50 · 26 · 38 + 12 > 38 − 12', tool={'k': 'compare', 'a': 50, 'b': 26}),
+        dict(mode='hold_up', card='number', prompt='Show each answer, one at a time.', steps=[{'prompt': '38 + 12 = ___', 'choices': [40, 50, 60], 'answer': 50, 'card': 'number'}, {'prompt': '38 − 12 = ___', 'choices': [24, 26, 36], 'answer': 26, 'card': 'number'}, {'prompt': '38 + 12 is ___ 38 − 12.', 'choices': ['less than', 'greater than', 'equal to'], 'answer': 'greater than', 'card': 'word'}], correct_when='Says 50, 26, then greater than: 38 + 12 > 38 − 12', tool={'k': 'compare', 'a': 50, 'b': 26}),
         dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Sam', 'Mo'], answer='Sam', correct_when='Points to or taps Sam: Sam. 65 + 17 > 65 + 16', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Sam', 'value': 82}, {'label': 'Mo', 'value': 81}]}),
     ],
     "exit": [

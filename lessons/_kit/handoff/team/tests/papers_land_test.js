@@ -14,7 +14,9 @@ const nItems = d => (d.sections || [{ items: d.items || [] }]).reduce((a, s) => 
   const dir = path.join(ROOT, 'lessons/papers'), slugs = fs.readdirSync(dir).filter(x => x !== 'fluency' && fs.statSync(path.join(dir, x)).isDirectory()); // fluency/: the grade ladders (warmups-all), not a lesson
   const papers = [];
   for (const s of slugs) {
-    const P = JSON.parse(fs.readFileSync(path.join(dir, s, 'parts.json'), 'utf8'));
+    // every lesson folder in lessons/papers has a parts.json (an Exit-only lesson too: land_papers.py --parts-only writes it)
+    const pj = path.join(dir, s, 'parts.json'); if (!fs.existsSync(pj)) { ok(false, `${s}: has a parts.json (run land_papers.py --parts-only)`); continue; }
+    const P = JSON.parse(fs.readFileSync(pj, 'utf8'));
     ok(P.format === 'awsaj-parts/1' && P.lesson === s && fs.existsSync(path.join(ROOT, 'lessons', s, 'index.html')), `${s}: parts.json names its lesson`);
     for (const pt of P.parts) for (const [lv, f] of Object.entries(pt.levels)) {
       const d = JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'));
