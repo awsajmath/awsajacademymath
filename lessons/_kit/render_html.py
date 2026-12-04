@@ -1,6 +1,6 @@
 """Render each lesson as ONE self-contained HTML slide deck for the Awsaj site.
 Same slides as the pptx, plus built-in writing, highlighting and math tools."""
-import os, re, sys, json, base64, html as H
+import math, os, re, sys, json, base64, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lessons import LESSONS, FRESH
 
@@ -161,13 +161,16 @@ def annotated(p):
     return p
 
 
-def slide_box_below(text, p, key=False):
+def slide_box_below(text, p, key=False, strict=False):
     """the joined box for a Check or warm-up slide whose text has no blank while the paper has one number box
     ("Round 583 to the nearest 100." [ ][ ][ ]): the slide shows the same box, under the text."""
     if re.search(r"_{3,}|\u27e6", text): return ""
     q = annotated(dict(p))
     ans = re.findall(r'data-an="([^"]*)"', "".join(v for v in (q.get("q"), q.get("work")) if isinstance(v, str)))
     if len(ans) != 1 or not is_num_answer(ans[0]): return ""
+    a = H.unescape(str(p.get("a", ""))).strip()
+    if strict and ("/" in a or not re.match(re.escape(ans[0]) + r"(?![\d,.:/])", a)   # warm-ups: the answer is that number,
+                   or re.search(r"fraction|shaded", plain(text), re.I)): return ""          # never a fraction's part
     return f'<div class="sbelow" style="text-align:center;font-size:44px;margin-top:10px">\u27e6{"!" if key else ""}{ans[0]}\u27e7</div>'
 
 
@@ -185,6 +188,35 @@ def fill_blanks(text, p, key=False):
     it = iter(ans)
     k = "!" if key else ""
     return re.sub(pat, lambda m: (lambda a: f"\u27e6{k}{a}\u27e7" if is_num_answer(a) else m.group(0))(next(it)), text)
+
+
+_HAND = re.compile(r'<line x1="([\d.]+)" y1="([\d.]+)" x2="([\d.]+)" y2="([\d.]+)" stroke="(#222|#1f4e8c)" stroke-width="(6|4)" stroke-linecap="round"/>')
+def warm_clock(v):
+    """a warm-up picture that is one old small clock (svg.clock): the shared clock (clock.py, blue hour, red minute) at
+    70% of the warm-up card (Tim, 4 Dec). Anything else: unchanged."""
+    svgs = re.findall(r"<svg\b.*?</svg>", v or "", re.S)
+    if len(svgs) != 1 or 'stroke="#1f4e8c" stroke-width="4"' not in svgs[0]: return v
+    hands = {w: (float(a), float(b), float(c), float(d)) for a, b, c, d, col, w in _HAND.findall(svgs[0])}
+    if set(hands) != {"6", "4"}: return v
+    ang = lambda x1, y1, x2, y2: (math.degrees(math.atan2(x2 - x1, y1 - y2)) + 360) % 360
+    m = round(ang(*hands["4"]) / 6) % 60
+    h = int(((ang(*hands["6"]) - m * 0.5) % 360 + 15) // 30) % 12 or 12
+    import clock as _C
+    return v.replace(svgs[0], _C.clock_svg(h, m, size="238px")).replace('class="wvis"', 'class="wvis wclock"').replace('class="avis"', 'class="avis wclock"')
+
+
+WSIDE_CSS = ('.wside{display:flex;align-items:center;justify-content:center;gap:28px}'
+             '.wside>.wtxt{display:flex;flex-direction:column;align-items:center;gap:10px;margin:0}.wside .sch{display:block}'
+             '.wside>.sbelow{margin:0!important}.w4grid .wvis.wclock svg{height:190px;max-height:none;width:auto}.wside>.wtxt{font-size:34px}')
+def warm_side(c):
+    """a warm-up cell with a picture and an answer part (the choices to circle, or the box under a word problem): the
+    answer part goes beside the picture, so the picture keeps its size (the clock: 70% of the card, Tim, 4 Dec)."""
+    vis = re.search(r'<div class="wvis[^"]*">(?:(?!<div).)*?</div>', c, re.S)
+    txts = list(re.finditer(r'<div class="wtxt">(?:(?!</div>).)*</div>', c, re.S))
+    ans = re.search(r'<div class="sbelow"[^>]*>.*?</div>', c, re.S) or next((t for t in txts[1:] if 'class="sch"' in t.group(0)), None)
+    if not vis or not ans: return c
+    c = c.replace(ans.group(0), '', 1)
+    return c.replace(vis.group(0), f'<div class="wside">{vis.group(0)}{ans.group(0)}</div>', 1)
 
 
 def visual(p, cls="vis"):
@@ -259,6 +291,10 @@ def slide_text(t, has_pic):
         if o: return "Circle.", pr + "<br>" + _boxes(o)          # "5 + 5 + 5 = ___: circle 10, 15 or 555."
         ins = ins[0].upper() + ins[1:]
         return esc(ins if ins[-1] in ".?!" else ins + "."), pr     # "38 ___ 83: write < or >"
+    m = re.match(r"^((?:circle|choose|tick)\b[^:?]*?)\s*:\s*(.+?)\s*[.?]?$", t, re.I)
+    if m and "___" not in t:                                     # "Circle the time: 2 o'clock or half past 2?" (Tim, 4 Dec)
+        o = _opts(m.group(2))
+        if o and re.search(r"\bor\b", m.group(2)): return esc(m.group(1)) + ".", _boxes(o)
     if re.match(r"which\b", t, re.I) and not _HOW.search(t) and "___" not in t:
         m = re.match(r"^(Which\b[^:?]*?)\s*:\s*(.+?)\?$", t) or re.match(r"^(Which\b[^:?]*?),\s*(.+\bor\b.+?)\?$", t)
         if m:
@@ -406,6 +442,7 @@ W4_CSS = ('<style>.w4grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 24
           '.w4grid .wtag{position:absolute;right:18px;top:14px;font:400 22px Lexend;color:#8a6a4a}'
           '.w4grid .wtxt{flex:none;font-size:42px;text-align:center;margin:0 40px}.w4grid .wcalc .wtxt{font-size:72px;font-weight:700}'
           '.w4grid .wvis svg,.w4grid .wvis img{max-height:170px;max-width:640px}'
+          + WSIDE_CSS +
           '.w4ans .acell{height:340px}.w4ans .avis svg,.w4ans .avis img{max-height:120px;max-width:520px}</style>')
 
 
@@ -610,17 +647,18 @@ def build(L, youdo=None, extra=None, exits=None):
         return f'<div class="wtxt">{ins}</div>' + (f'<div class="wtxt">{pr}</div>' if pr else "")
     cells = ""
     for i, w in enumerate(W4):
-        v = visual(w, "wvis")
+        v = warm_clock(visual(w, "wvis"))
         big = " wcalc" if w.get("calc") else ""
         span = " span2" if w.get("full") else ""
-        cells += (f'<div class="wcell{big}{span}"><b class="badge">{i + 1}</b><span class="wtag">{esc(w.get("strand", ""))}</span>'
-                  f'{fill_blanks(_wt(w, v), w)}{v}</div>')
+        cells += warm_side(f'<div class="wcell{big}{span}"><b class="badge">{i + 1}</b><span class="wtag">{esc(w.get("strand", ""))}</span>'
+                           f'{fill_blanks(_wt(w, v), w)}{v}{slide_box_below(_wt(w, v), w, strict=True)}</div>')
     S.append(slide("Warm-up", W4_CSS + bar("Warm-up", T, "Warm-up") + f'<div class="w4grid">{cells}</div>',
                    notes_text(intro=f"In this warm-up we will practice {len(W4)} problems from earlier lessons.",
                               do=("Students do box 1, then try box 2." if len(W4) <= 2 else "Students do all 4 boxes on page 1: 1 and 2 first, then 3 and 4. 4 minutes."),
                               watch="Anyone stuck on box 1 or 2: work it with them on the board.")))
-    acells = "".join(f'<div class="acell"><b class="badge">{i + 1}</b><div class="atxt">{fill_blanks(" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x), w, key=True)}</div>'
-                     f'{visual(w, "avis")}'
+    acells = "".join(f'<div class="acell"><b class="badge">{i + 1}</b><div class="atxt">{fill_blanks(" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x), w, key=True)}'
+                     f'{slide_box_below(" ".join(x for x in slide_text(w["slide"], bool(visual(w, "avis"))) if x), w, key=True, strict=True)}</div>'
+                     f'{warm_clock(visual(w, "avis"))}'
                      f'<div class="aval">= {esc(w["a"])}</div></div>' for i, w in enumerate(W4))
     S.append(slide("Warm-up", W4_CSS + bar("Warm-up answers", T, "Warm-up") + f'<div class="agrid w4ans">{acells}</div>',
                    notes_text(intro="Let's check the warm-up.", do="Students check each box. Work any missed problem out in its box.")))
