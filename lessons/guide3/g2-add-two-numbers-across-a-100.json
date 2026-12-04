@@ -79,7 +79,7 @@
    "ask": "What is 254 + 162?",
    "look_for": {
     "right": "11 tens · 254 + 162 = 416",
-    "mistake": "Writing 3116."
+    "mistake": "Writes 3116: writes 11 tens without exchanging 10 tens for a hundred."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 392 + 144?",
    "look_for": {
     "right": "536",
-    "mistake": "Writing 4136."
+    "mistake": "Writes 4136: writes 13 tens without exchanging 10 tens for a hundred."
    }
   },
   {

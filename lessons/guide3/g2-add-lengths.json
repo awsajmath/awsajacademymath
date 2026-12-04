@@ -70,12 +70,12 @@
    "ask": "What is 20 mm + 10 cm?",
    "look_for": {
     "right": "20 mm = 2 cm. 2 cm + 10 cm = 12 cm.",
-    "mistake": "Writing 30."
+    "mistake": "Writes 30 cm: adds 20 and 10 without changing mm to cm."
    }
   },
   {
    "n": 9,
-   "say": "108 cm is 1 m and 8 cm.",
+   "say": "I add 45 cm and 63 cm, then change it to m and cm.",
    "ask": "What is the total length?",
    "look_for": {
     "right": "108 cm = 1 m and 8 cm",
@@ -88,7 +88,7 @@
    "ask": "What is 36 cm + 47 cm?",
    "look_for": {
     "right": "83 cm",
-    "mistake": "Writing 713."
+    "mistake": "Writes 713: writes 13 ones without exchanging 10 ones for a ten."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 40 mm + 5 cm?",
    "look_for": {
     "right": "4 cm. 9 cm.",
-    "mistake": "Writing 45."
+    "mistake": "Writes 45 cm: adds 40 and 5 without changing mm to cm."
    }
   },
   {

@@ -97,7 +97,7 @@
    "ask": "What is 25 + 13 + 32 + 18?",
    "look_for": {
     "right": "Ones 18 (8 + 2 = 10, + 5 + 3). Tens 7. 70 + 18 = 88",
-    "mistake": "Writing 718."
+    "mistake": "Writes 718: writes 7 tens and 18 ones without exchanging a ten."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 34 + 12 + 21 + 23?",
    "look_for": {
     "right": "Tens 30 + 10 + 20 + 20 = 80. Ones 4 + 2 + 1 + 3 = 10. 90",
-    "mistake": "Writing 810."
+    "mistake": "Writes 810: writes 8 tens and 10 ones without exchanging a ten."
    }
   },
   {

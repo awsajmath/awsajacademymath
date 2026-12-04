@@ -106,7 +106,7 @@
    "ask": "Is 300 mL + 2 L = 302 mL true or false?",
    "look_for": {
     "right": "False. Liters and milliliters stay apart: 2 L 300 mL.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: adds 300 and 2 as if liters and milliliters are the same."
    }
   },
   {
