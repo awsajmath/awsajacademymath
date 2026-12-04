@@ -16,7 +16,9 @@ Enrichment weeks, in the order given (the old site's order; CCSS builds where th
 Only the first copy that is not a review moves; a title not on a pacing is skipped on that pacing.
 Same edits to handoff/scripts/pacing.json (the kit's copy); schedule.json is rebuilt from it (spaced.build_schedule).
 PK4 (Patterns and relationships, W39) and Grade 5 Projects & Taskmaster (W38) are already last: no week changes; their
-strand changes in lessons/_kit/strands/units.json. The run log goes to handoff/ops-algebra-strand/pacing_moves.json.
+strand changes in lessons/_kit/strands/units.json.
+The site's Units tab (CURRICULUM) gets the same change: a core unit "Operations and Algebra" in each grade's OA domain
+(see patch_curriculum). The run log goes to handoff/ops-algebra-strand/pacing_moves.json.
 """
 import base64, gzip, json, os, re, sys
 
@@ -191,6 +193,46 @@ def patch(P, log):
     return changed
 
 
+# Units tab (CURRICULUM): a core unit "Operations and Algebra" in each grade's OA domain holds the moved steps, so the
+# unit map (handoff/team/tests/build_unit_map.py), the strand mapping and the unit assessments see the new unit.
+# Its number is the unit id's last part (grade.domain.num): free numbers, so no id is reused. Grade 5's "Algebra" unit
+# (G5.OA.2) is renamed and takes the steps; "Add or multiply?" stays the one step of Ratio (G5.OA.1). Units left with
+# no step (supplement units) are removed.
+CUR_UNIT = {'G2': 4, 'G3': 4, 'G4': 3, 'G5': 2}
+CUR_KEEP = {('G5', norm('Add or multiply?'))}
+
+
+def patch_curriculum(C, log):
+    changed = False
+    for g, num in CUR_UNIT.items():
+        oa = [d for d in C['grades'][g]['domains'] if d.get('code') == 'OA'][0]
+        if any(u['name'] == NAME for u in oa['coreUnits']):
+            log.append(f'{g} Units tab: already done'); continue
+        keys = [norm(t) for t in MOVE[g] if (g, norm(t)) not in CUR_KEEP]
+        found = {}
+        for d in C['grades'][g]['domains']:
+            for u in d['coreUnits']:
+                for s in list(u['steps']):
+                    k = norm(s.get('title'))
+                    if k in keys and k not in found:
+                        found[k] = s; u['steps'].remove(s)
+                        log.append(f'{g} Units tab: "{s["title"]}" from {d["code"]} unit {u["num"]} {u["name"]}')
+        steps = [found[k] for k in keys if k in found]
+        for i, s in enumerate(steps, 1):
+            s['num'] = i
+        tgt = [u for u in oa['coreUnits'] if u['num'] == num]
+        if tgt:
+            tgt[0]['name'] = NAME; tgt[0]['steps'] = steps + tgt[0]['steps']
+            for i, s in enumerate(tgt[0]['steps'], 1): s['num'] = i
+        else:
+            oa['coreUnits'].append({'num': num, 'name': NAME, 'steps': steps})
+        for d in C['grades'][g]['domains']:
+            d['coreUnits'] = [u for u in d['coreUnits'] if u['steps']]
+            d['coreUnits'].sort(key=lambda u: u['num'])
+        changed = True
+    return changed
+
+
 def main():
     dry = '--dry' in sys.argv
     s = open(SITE, encoding='utf-8').read()
@@ -198,6 +240,8 @@ def main():
     D = json.loads(gzip.decompress(base64.b64decode(m.group(2).strip())))
     log = []
     site_changed = patch(D['PACING'], log)
+    clog = []
+    site_changed |= patch_curriculum(D['CURRICULUM'], clog)
     P = json.load(open(PJ, encoding='utf-8'))
     log2 = []
     pj_changed = patch(P, log2)
@@ -208,7 +252,11 @@ def main():
         blob = base64.b64encode(gzip.compress(json.dumps(D, ensure_ascii=False, separators=(',', ':')).encode('utf-8'), 9, mtime=0)).decode()
         open(SITE, 'w', encoding='utf-8').write(s[:m.start(2)] + blob + s[m.end(2):])
         os.makedirs(os.path.dirname(LOG), exist_ok=True)
-        json.dump({'site': log, 'pacing_json': log2}, open(LOG, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+        old = json.load(open(LOG, encoding='utf-8')) if os.path.exists(LOG) else {}
+        done = lambda L: [x for x in L if not (isinstance(x, str) and x.endswith('already done'))]
+        for k, L in (('site', log), ('pacing_json', log2), ('units_tab', clog)):
+            if done(L): old[k] = L
+        json.dump(old, open(LOG, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     if pj_changed:
         json.dump(P, open(PJ, 'w', encoding='utf-8'), ensure_ascii=False)
         sys.path.insert(0, HERE)
