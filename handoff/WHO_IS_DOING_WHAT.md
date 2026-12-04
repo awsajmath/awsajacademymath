@@ -23,6 +23,7 @@ cpv-lesson-fixes, fix-answer-choices. Tables above are history; this section is 
 - Tim answered 21 open questions on 4 Dec: all in SPED_ELL_DECISIONS.md. Tool window: A, docked as a tab in the teacher wording panel (decided 4 Dec; mockup to confirm).
 - us-titles-wording (session_013pHDnLBYZBJyVRUj2os8uE): US lesson titles, builder wording pass, G1 split Q8 shape numbers. Merged on main 4 Dec: slide fill (slide-size-audit), audit-assessments + fix-answer-choices.
 - papers-in-player (Tim's separate session, branch assessment-player): print on demand, weekly quizzes as JSON only. Brief: handoff/subsessions/papers-in-player.md.
+- regen-engine (Tim's other account, branch regen-engine): Regenerate engine for CPV, new files in lessons/regen/ only. Brief: handoff/subsessions/regen-engine.md. (drive-export brief kept for later.)
 
 ## First account (helpers, GitHub branches only, no Cloudflare)
 | Work | Branch | Notes |

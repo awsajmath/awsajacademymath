@@ -177,3 +177,15 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - K practice sheets: allow a 5th page, as in G1 to G5.
 - PK4 and K: use "in all" everywhere (not "altogether").
 - PK4 sheets: put the pictures back to full size; the 3rd star goes to Extra Practice.
+- Tool size (Tim, 4 Dec): the size of layout B (handoff/tools-frame/base10-layout-b.png), but the tool stays a TAB beside the teacher directions in one panel (tab row: Guide, Additional supports, Contents, the tool). No collapsed icon strip. The picture (blocks, dots) fills the tool area.
+- Base-ten blocks (Tim, 4 Dec): keep the tens upright but make the rods and cubes wider and chunkier so they fill the tool. They look too plain: 3 style mockups for Tim to choose from. Each tool's layout is fitted to its model type (tall, wide or grid) and to the problem type where it matters, for the best fit.
+
+## Decimal answers and place-value shifts (Tim, 4 Dec)
+- Decimal answers in joined boxes (circles must be BIG: diameter at least 40% of the digit height; the key fills it solid red; the decimal point on place value charts about 3x today's size): a blank circle sits between every pair of digit spaces, and the student fills the one where the point goes. On the key the right circle is filled red; on slides the Answer step fills it. Decimal points in given numbers are printed big and bold. Whole-number answers keep comma marks, with no circles.
+- Every place-value shift (×/÷ 10, 100, 1,000) uses the hops (variant 1b), never the old diagonal arrows: assessments, keys, sheets and slides.
+- G5 FDP rung key faults to fix everywhere: "1 tens" must be singular; Answer notes must read clearly; readable column headings and counter labels; the footer must not touch the page number; shorter titles.
+- Base-ten style (Tim, 4 Dec): A, the slide look (handoff/tools-frame/base10-style-a.png): bright yellow tens and red ones with 3D faces, matching the slides and paper, used wherever the tools draw base-ten pieces. Layout per model type: tall models with the controls beside, wide models with the controls under, grids and arrays square.
+
+## Picture fixes (Tim, 4 Dec)
+- The picture audit is done (3,546 rows; branch picture-audit-all). Fix now, grade by grade, PK4 first. Any picture where you can't tell what the object is counts as misleading. Order: wrong, then misleading, then cosmetic. Every picture must be clearly recognizable, named in the words, and show the math (e.g. objects on a balance for heavier and lighter; no third figure between the choices). Before/after screenshots after each grade. Session: picture audits (session_013pHDnM4DJcYiH5ifWqzeCt), branch picture-fixes.
+- Commas in joined boxes (Tim, 4 Dec): as big as the decimal circles. Each comma is bold, at least 40% of the digit height, on the baseline between digit spaces, on paper, keys and slides.
