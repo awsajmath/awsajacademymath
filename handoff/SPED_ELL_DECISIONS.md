@@ -107,3 +107,5 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - **In the player,** the teacher moves **up or down** between the parts in that order (for example, the end of the Warm-up leads into the Lesson, and the end of the Lesson into the Exit ticket), and can print the current part from anywhere.
 - All four parts open in the same player (see "One player for every paper").
 - The warm-up includes the old Check as its prerequisite card. The exit ticket keeps its own No-writing card and decision point.
+- **Lesson row layout: Option A, the part switch** (Tim, 4 Dec). The row keeps today's look. A 4-part switch (Warm-up | Lesson | Exit ticket | Homework, Lesson selected by default) replaces Sheet and Slides. Tapping a part pops up PDF, Slides and Print. Group stays. Mockup: `handoff/mockups/lesson-parts/lesson-row-options.png` (top row).
+- **PK and K homework:** Core has 6 facts + 3 This year + 3 Before; Support has 4 + 3 + 2. One page, with 2 cm boxes.
