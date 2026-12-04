@@ -125,19 +125,31 @@ def two_pencils(a, b, lined):
 
 
 def num_line_arrow(lo, hi, step, at, ticks=10):
-    """A number line from lo to hi with `ticks` intervals, end labels and the middle label; an arrow to `at`."""
-    W, x0, y = 460, 30, 40
+    """A number line from lo to hi with `ticks` intervals, end labels and the middle label; an arrow to `at`.
+    Drawn compact (330 wide) with big labels, so it still reads at homework-card size."""
+    W, x0, y = 330, 34, 44
     X = lambda v: x0 + W * (v - lo) / (hi - lo)
-    b = f'<line x1="{x0 - 8}" y1="{y}" x2="{x0 + W + 8}" y2="{y}" stroke="#222" stroke-width="3"/>'
+    b = f'<line x1="{x0 - 10}" y1="{y}" x2="{x0 + W + 10}" y2="{y}" stroke="#222" stroke-width="3.5"/>'
     for i in range(ticks + 1):
-        x = x0 + W * i / ticks; big = i in (0, ticks // 2, ticks)
-        b += f'<line x1="{x:.1f}" y1="{y - (13 if big else 8)}" x2="{x:.1f}" y2="{y + (13 if big else 8)}" stroke="#222" stroke-width="{2.6 if big else 1.6}"/>'
+        x = x0 + W * i / ticks; big_ = i in (0, ticks // 2, ticks)
+        b += f'<line x1="{x:.1f}" y1="{y - (15 if big_ else 10)}" x2="{x:.1f}" y2="{y + (15 if big_ else 10)}" stroke="#222" stroke-width="{3 if big_ else 2}"/>'
     for v in (lo, (lo + hi) // 2, hi):
-        b += f'<text x="{X(v):.1f}" y="{y + 40}" font-family="Andika, sans-serif" font-size="22" text-anchor="middle">{v:,}</text>'
+        b += f'<text x="{X(v):.1f}" y="{y + 44}" font-family="Andika, sans-serif" font-size="26" text-anchor="middle">{v:,}</text>'
     xv = X(at)
-    b += (f'<line x1="{xv:.1f}" y1="{y + 70}" x2="{xv:.1f}" y2="{y + 20}" stroke="{BLUE}" stroke-width="3.5"/>'
-          f'<polygon points="{xv - 8:.1f},{y + 26} {xv + 8:.1f},{y + 26} {xv:.1f},{y + 12}" fill="{BLUE}"/>')
-    return svg._svg(W + 2 * x0, y + 76, b)
+    b += (f'<line x1="{xv:.1f}" y1="{y - 62}" x2="{xv:.1f}" y2="{y - 24}" stroke="{BLUE}" stroke-width="4"/>'
+          f'<polygon points="{xv - 9:.1f},{y - 30} {xv + 9:.1f},{y - 30} {xv:.1f},{y - 14}" fill="{BLUE}"/>')
+    return svg._svg(W + 2 * x0, y + 54, b).replace(f'viewBox="0 0 {W + 2 * x0} {y + 54}"', f'viewBox="0 -22 {W + 2 * x0} {y + 76}"').replace(f'height="{y + 54}"', f'height="{y + 76}"')
+
+
+def seq_track(cells):
+    """Number cards in a row for 'What comes next?' (the last one empty), big enough to read on a homework card."""
+    w = max(70, 22 + 17 * max(len(c) for c in cells)); h = 70
+    b = ''
+    for i, c in enumerate(cells):
+        x = 4 + i * (w + 10)
+        b += f'<rect x="{x}" y="4" width="{w}" height="{h}" rx="8" fill="{"#fff" if c else "#f3f6fb"}" stroke="#222" stroke-width="2.5"{"" if c else " stroke-dasharray=\"7 5\""}/>'
+        if c: b += f'<text x="{x + w / 2}" y="{4 + h / 2 + 11}" font-family="Andika, sans-serif" font-size="30" text-anchor="middle">{c}</text>'
+    return svg._svg(8 + len(cells) * (w + 10) - 10, h + 8, b)
 
 
 def b10(n, s=7):
@@ -277,7 +289,7 @@ def cpv(skill, grade, level, bound, rng, title=''):
         if back: start = rng.randint(4, 9) * st
         seq = [start + (-i if back else i) * st for i in range(4)]
         cells = [f'{x:,}' for x in seq[:3]] + ['']
-        return item(skill, grade, level, 'What comes next?', _digits(seq[3]), scale(svg.track(cells, 70, 50), 1.2),
+        return item(skill, grade, level, 'What comes next?', _digits(seq[3]), seq_track(cells),
                     mistakes=f'{seq[2] + (1 if not back else -1):,}: counted on in 1s, not {st}s.', say=f'Count in {st}s.',
                     stuck=f'Count in {st}s on a number line or a hundred square.', calc=dict(shown=seq[:3]))
     if skill == 'numline':

@@ -1,0 +1,185 @@
+{
+ "slug": "g4-kilograms-and-kilometres",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to convert kilograms and grams, and kilometers and meters.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to convert kilograms and grams, and kilometers and meters.",
+    "mistake": "Multiplies when going from a small unit to a big unit: says 7,000 m = 7,000,000 km."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 45/100 as a decimal?",
+   "look_for": {
+    "right": "1: 63 · 2: 0.45 · 3: 4 · 4: 337",
+    "mistake": "Writes 4.5: puts the point in the wrong place."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 45/100 as a decimal?",
+   "look_for": {
+    "right": "1: 63 · 2: 0.45 · 3: 4 · 4: 337",
+    "mistake": "Writes 4.5: puts the point in the wrong place."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many cm are in 1 m?",
+   "look_for": {
+    "right": "A: 6,000 · B: 4 · C: 100",
+    "mistake": "Writes 1,000: mixes up cm and mm."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many cm are in 1 m?",
+   "look_for": {
+    "right": "A: 6,000 · B: 4 · C: 100",
+    "mistake": "Writes 1,000: mixes up cm and mm."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we change kg to g?",
+   "look_for": {
+    "right": "Multiply by 1,000, because kilo means 1,000.",
+    "mistake": "Divides by 1,000 instead of multiplying."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Big unit to small unit means a bigger number.",
+   "ask": "How many grams are in 4 kg?",
+   "look_for": {
+    "right": "4,000 g",
+    "mistake": "Writes 400 g: multiplies by 100."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Small unit to big unit: divide by 1,000.",
+   "ask": "How many km is 7,000 m?",
+   "look_for": {
+    "right": "7 km",
+    "mistake": "Multiplies by 1,000 instead of dividing."
+   }
+  },
+  {
+   "n": 9,
+   "say": "2 kg is 2,000 g, then add 300 g.",
+   "ask": "How many grams is 2 kg 300 g?",
+   "look_for": {
+    "right": "2,300 g",
+    "mistake": "Writes 2,300 kg or 302 g."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Multiply or divide by 1,000.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "3,000 g; 8,000 g; 5 kg",
+    "mistake": "Writes 5,000,000 kg: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 11,
+   "say": "km to m: multiply. m to km: divide.",
+   "ask": "What are 9 km in m and 12,000 m in km?",
+   "look_for": {
+    "right": "9,000 m; 12 km",
+    "mistake": "Writes 900 m: multiplies by 100."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Change 3 kg to grams before you compare.",
+   "ask": "Which mass is greater?",
+   "look_for": {
+    "right": "3,000 g; 3 kg",
+    "mistake": "Picks 2,800 g: compares 2,800 and 3."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Grams to kilograms is small to big, so divide.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Grams to kilograms: divide by 1,000.",
+    "mistake": "Agrees with Tiny: multiplies by 1,000."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 6,000 g · 2: 4 km · 3: False, True, True · 4: 2,000 g; 1,250 g",
+    "mistake": "Multiplies when it should divide, or divides when it should multiply."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6,000 g · 2: 4 km · 3: False, True, True · 4: 2,000 g; 1,250 g",
+    "mistake": "Multiplies when it should divide, or divides when it should multiply."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many grams are in 5 kg?",
+   "look_for": {
+    "right": "1: 5,000 g · 2: 3 km",
+    "mistake": "Writes 500 g: multiplies by 100, not 1,000."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check that there are more meters than km.",
+   "ask": "How many meters is 15 km?",
+   "look_for": {
+    "right": "15,000 m",
+    "mistake": "Writes 1,500 m: multiplies by 100."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Think about lifting a bag of rice.",
+   "ask": "What is the best estimate?",
+   "look_for": {
+    "right": "b) 5 kg",
+    "mistake": "Picks a) 5 g: does not picture the size."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find the whole kg first.",
+   "ask": "What is 4,750 g in kg and g?",
+   "look_for": {
+    "right": "4 kg 750 g",
+    "mistake": "Writes 47 kg 50 g."
+   }
+  },
+  {
+   "n": 20,
+   "say": "0.5 means half, and half of 1,000 g is 500 g.",
+   "ask": "Why is Tiny wrong?",
+   "look_for": {
+    "right": "500 g. 0.5 kg is half of 1 kg, and half of 1,000 g is 500 g.",
+    "mistake": "Agrees with Tiny: writes 50 g."
+   }
+  }
+ ]
+}

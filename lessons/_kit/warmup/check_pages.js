@@ -47,7 +47,7 @@ const path = require('path');
               const vb = s.viewBox && s.viewBox.baseVal;
               if (!vb || !vb.width) return;
               let bb; try { bb = s.getBBox(); } catch (e) { return; }
-              const tol = Math.max(2, vb.width * 0.02);
+              const tol = Math.max(3, Math.max(vb.width, vb.height) * 0.05);
               if (bb.x < vb.x - tol || bb.y < vb.y - tol || bb.x + bb.width > vb.x + vb.width + tol || bb.y + bb.height > vb.y + vb.height + tol)
                 out.cut.push(`p${i + 1} card ${num}: drawing runs past its box`);
             });

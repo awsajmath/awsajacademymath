@@ -55,6 +55,8 @@ def check_item(slug, i):
     if not prompt and nb: prompt = 'Fill in the box.' if nb == 1 else 'Fill in the boxes.'
     if not prompt: return None
     work = re.sub(r'<span style="display:inline-block;border:[^"]*">', '<span class="pick">', work)
+    # a drawing that is not inside a picture box gets one (so it is sized like every other picture)
+    work = re.sub(r'(?<!<div class="vis">)(<svg\b.*?</svg>)', lambda m: m.group(1) if '<p' in work[:m.start()].split('</p>')[-1] else f'<div class="vis">{m.group(1)}</div>', work, flags=re.S)
     a_plain = plain(a)
     nbox = len(re.findall(r'<span class="box', work))
     chs = [plain(x) for x in re.findall(r'<span class="ch">(.*?)</span>', work, re.S)]

@@ -1,0 +1,176 @@
+{
+ "slug": "g4-efficient-division",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to choose an efficient way to divide, such as splitting the divisor into two steps.",
+    "mistake": "Splits the divisor with plus, not times: does ÷ 3 then ÷ 3 for ÷ 6."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which is the greater number: 508 or 580?",
+   "look_for": {
+    "right": "1: 42 · 2: 7 · 3: 580 · 4: QR 1.20",
+    "mistake": "Circles 508: compares the ones, 8 and 0."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which is the greater number: 508 or 580?",
+   "look_for": {
+    "right": "1: 42 · 2: 7 · 3: 580 · 4: QR 1.20",
+    "mistake": "Circles 508: compares the ones, 8 and 0."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 852 ÷ 4?",
+   "look_for": {
+    "right": "A: 20 · B: 4 · C: 213",
+    "mistake": "Forgets to exchange the remainder ten."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 852 ÷ 4?",
+   "look_for": {
+    "right": "A: 20 · B: 4 · C: 213",
+    "mistake": "Forgets to exchange the remainder ten."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How can we divide by 8 in steps?",
+   "look_for": {
+    "right": "Divide by 2, then by 4.",
+    "mistake": "Divides by 4, then by 4: that is ÷ 16."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Cut the array in half, then share it into 4 rows.",
+   "ask": "What is 40 ÷ 8?",
+   "look_for": {
+    "right": "40 ÷ 8 = 5",
+    "mistake": "Divides by 4, then by 4: that is ÷ 16."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Halve first, then divide by 3.",
+   "ask": "What is 138 ÷ 6?",
+   "look_for": {
+    "right": "138 ÷ 6 = 23",
+    "mistake": "Divides by 3 twice: that is ÷ 9."
+   }
+  },
+  {
+   "n": 9,
+   "say": "6 is 2 times 3, not 3 plus 3.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 252 ÷ 6 = 42",
+    "mistake": "Agrees with Tiny: splits 6 as 3 + 3."
+   }
+  },
+  {
+   "n": 10,
+   "say": "9 is 3 times 3.",
+   "ask": "What is 36 ÷ 9?",
+   "look_for": {
+    "right": "36 ÷ 9 = 4",
+    "mistake": "Divides by 3 only: writes 12."
+   }
+  },
+  {
+   "n": 11,
+   "say": "8 is 2 × 4 and also 2 × 2 × 2.",
+   "ask": "Who is right?",
+   "look_for": {
+    "right": "Both: Mo gets 84, then 21. Rosie gets 84, 42, then 21. 8 = 2 × 4 = 2 × 2 × 2",
+    "mistake": "Thinks only one way can be right."
+   }
+  },
+  {
+   "n": 12,
+   "say": "150 is 15 tens.",
+   "ask": "What is 1,500 ÷ 5?",
+   "look_for": {
+    "right": "30 · 300 · 303",
+    "mistake": "Writes 30 for 1,500 ÷ 5: loses a place."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Halve, then halve again.",
+   "ask": "What is 468 ÷ 4?",
+   "look_for": {
+    "right": "117",
+    "mistake": "Halves only once: writes 234."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 4 · 2: ÷ 2, then ÷ 4 · 3: 48, then 16 · 4: 216 ÷ 8 = 27 · 5: 806 and 63",
+    "mistake": "Splits the divisor with plus, not times."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 4 · 2: ÷ 2, then ÷ 4 · 3: 48, then 16 · 4: 216 ÷ 8 = 27 · 5: 806 and 63",
+    "mistake": "Splits the divisor with plus, not times."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 396 ÷ 6?",
+   "look_for": {
+    "right": "1: 396 ÷ 6 = 66 · 2: 300",
+    "mistake": "Divides by 3 and then by 3: that is ÷ 9."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Halve first, then divide by 3.",
+   "ask": "What is 342 ÷ 6?",
+   "look_for": {
+    "right": "171, then 57",
+    "mistake": "Stops after halving: writes 171."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Use 18 ÷ 3 = 6 each time.",
+   "ask": "What is 1,818 ÷ 3?",
+   "look_for": {
+    "right": "60 · 600 · 606",
+    "mistake": "Writes 66: forgets the 0 in the middle."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check 6 with ÷ 2 and ÷ 3.",
+   "ask": "Which digits divide 2,436 with no remainder?",
+   "look_for": {
+    "right": "2, 3, 4, 6 and 7",
+    "mistake": "Circles 5: 2,436 does not end in 0 or 5."
+   }
+  }
+ ]
+}

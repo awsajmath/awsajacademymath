@@ -1,0 +1,194 @@
+{
+ "slug": "g4-calculate-a-fraction-of-a-quantity",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find a fraction of an amount.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find a fraction of an amount.",
+    "mistake": "Divides by the denominator but forgets to multiply by the numerator."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 482 rounded to the nearest 100?",
+   "look_for": {
+    "right": "1: 56 · 2: 500 · 3: 16 cm · 4: 783",
+    "mistake": "Writes 480: rounds to the nearest 10, not 100."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 482 rounded to the nearest 100?",
+   "look_for": {
+    "right": "1: 56 · 2: 500 · 3: 16 cm · 4: 783",
+    "mistake": "Writes 480: rounds to the nearest 10, not 100."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "In 3 fifths, which number is the denominator?",
+   "look_for": {
+    "right": "A: 4 · B: 5 · C: 24",
+    "mistake": "Says 3: mixes up the numerator and the denominator."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "In 3 fifths, which number is the denominator?",
+   "look_for": {
+    "right": "A: 4 · B: 5 · C: 24",
+    "mistake": "Says 3: mixes up the numerator and the denominator."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find 2/5 of 20?",
+   "look_for": {
+    "right": "Divide 20 by 5 to get 4, then multiply by 2: 8.",
+    "mistake": "Stops at 4 and forgets to multiply by 2."
+   }
+  },
+  {
+   "n": 7,
+   "say": "1/3 of 15 means 15 shared into 3 equal groups.",
+   "ask": "What is 1/3 of 15?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Writes 45: multiplies 15 by 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find 1/5 first, then double it for 2/5.",
+   "ask": "What is 2/5 of 20?",
+   "look_for": {
+    "right": "4. 8.",
+    "mistake": "Writes 4: stops at 1/5."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Share the tens, then share the ones.",
+   "ask": "What is 1/4 of 84?",
+   "look_for": {
+    "right": "21. 21.",
+    "mistake": "Shares only the tens: writes 20."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find 1/3 of 12, then take 2 of those parts.",
+   "ask": "What is 2/3 of 12?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Writes 4: forgets to multiply by 2."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find 1/4 of 28, then take 3 of those parts.",
+   "ask": "What is 3/4 of 28?",
+   "look_for": {
+    "right": "7. 21.",
+    "mistake": "Writes 7: stops at 1/4."
+   }
+  },
+  {
+   "n": 12,
+   "say": "4/8 is the same as 1/2.",
+   "ask": "What is 4/8 of 20?",
+   "look_for": {
+    "right": "No. 4/8 is the same as 1/2. Half of 20 is 10.",
+    "mistake": "Agrees with Ron: divides 20 by 4."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Divide by the bottom number, then multiply by the top number.",
+   "ask": "Is 3/5 of 10 equal to 2?",
+   "look_for": {
+    "right": "False (10 ÷ 5 = 2, × 3 = 6). True.",
+    "mistake": "Says True: forgets to multiply by 3."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 6 · 2: 6. 18. · 3: 32 ÷ 8 = 4. 4 × 3 = 12 students. · 4: 60 ÷ 3 = 20. Spent 2 × 20 = QR 40. Left: QR 20.",
+    "mistake": "Divides by the denominator but forgets to multiply by the numerator."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6 · 2: 6. 18. · 3: 32 ÷ 8 = 4. 4 × 3 = 12 students. · 4: 60 ÷ 3 = 20. Spent 2 × 20 = QR 40. Left: QR 20.",
+    "mistake": "Divides by the denominator but forgets to multiply by the numerator."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 2/5 of 15?",
+   "look_for": {
+    "right": "6 (2 parts of 3)",
+    "mistake": "Writes 3: forgets to multiply by 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use a times fact: 5 times what is 35.",
+   "ask": "What is 1/5 of 35?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Writes 175: multiplies 35 by 5."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Work it out first, then circle.",
+   "ask": "What is 2/7 of 21?",
+   "look_for": {
+    "right": "b) 6 (21 ÷ 7 = 3, 3 × 2 = 6)",
+    "mistake": "Picks a) 3: forgets to multiply by 2."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Divide by 6, then multiply by 5.",
+   "ask": "What is 5/6 of 42?",
+   "look_for": {
+    "right": "7. 35.",
+    "mistake": "Writes 7: stops at 1/6."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find both answers first, then compare.",
+   "ask": "Which is more: 3/4 of 20 or 2/3 of 24?",
+   "look_for": {
+    "right": "15 and 16. 2/3 of 24 is more.",
+    "mistake": "Compares the fractions only: picks 3/4 of 20 because 3/4 is bigger."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Divide by 5, then multiply by 3.",
+   "ask": "Is 3/5 of 15 equal to 5?",
+   "look_for": {
+    "right": "False. 15 ÷ 5 = 3, 3 × 3 = 9. 3/5 is more than half, so it must be more than 7.",
+    "mistake": "Circles True: divides 15 by 3."
+   }
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "slug": "g5-fractions-as-division",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we see that a fraction is a division.",
+   "ask": "What division is 3/4?",
+   "look_for": {
+    "right": "3 ÷ 4",
+    "mistake": "Writing 4 ÷ 3."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 1,476 ÷ 4?",
+   "look_for": {
+    "right": "1: 7 · 2: 7 ninths · 3: 9 · 4: 369",
+    "mistake": "Writing 319 or 36.9."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3 quarters of 12?",
+   "look_for": {
+    "right": "1: 7 · 2: 7 ninths · 3: 9 · 4: 369",
+    "mistake": "Writing 4 or 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many tenths are in 1 one?",
+   "look_for": {
+    "right": "A: 3 · B: 10 · C: 0.75",
+    "mistake": "Saying 100."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 3/4 as a decimal?",
+   "look_for": {
+    "right": "A: 3 · B: 10 · C: 0.75",
+    "mistake": "Writing 3.4 or 0.34."
+   }
+  },
+  {
+   "n": 6,
+   "say": "The numerator is divided by the denominator.",
+   "ask": "If 4 children share 3 pizzas, how much does each get?",
+   "look_for": {
+    "right": "3/4 of a pizza",
+    "mistake": "Writing 4/3 of a pizza."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each child gets 1 slice of each pizza.",
+   "ask": "What is 3 ÷ 4?",
+   "look_for": {
+    "right": "3/4 of a pizza",
+    "mistake": "Writing 4/3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Exchange 1 one for 10 tenths.",
+   "ask": "What is 1 ÷ 2?",
+   "look_for": {
+    "right": "0.5",
+    "mistake": "Writing 2 or 0.2."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Exchange, then keep dividing.",
+   "ask": "What is 3 ÷ 4?",
+   "look_for": {
+    "right": "0.75",
+    "mistake": "Writing 0.34 or 1.3."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The top is divided by the bottom.",
+   "ask": "What is 2/3 as a division?",
+   "look_for": {
+    "right": "2 ÷ 3. 4 ÷ 7. 3/5 .",
+    "mistake": "Writing 3 ÷ 2."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Use short division.",
+   "ask": "What is 4 ÷ 5?",
+   "look_for": {
+    "right": "0.8",
+    "mistake": "Writing 1.25 by doing 5 ÷ 4."
+   }
+  },
+  {
+   "n": 12,
+   "say": "22 ÷ 4 is 5 with 2 left.",
+   "ask": "How many dates does each child get?",
+   "look_for": {
+    "right": "5 2/4 = 5 1/2 dates. Between 5 and 6.",
+    "mistake": "Writing 5 r 2 and stopping."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The numerator is divided by the denominator.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. The numerator is divided by the denominator: 3/5 = 3 ÷ 5.",
+    "mistake": "Agreeing with 5 ÷ 3."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 1/3 as a division?",
+   "look_for": {
+    "right": "1: 1 ÷ 3. 5 ÷ 8. · 2: 2/9 . 7/10 . · 3: 0.25 · 4: 0.375 · 5: 12 ÷ 5 = 12/5 = 2 2/5 cakes. Between 2 and 3.",
+    "mistake": "Writing 3 ÷ 1."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 12 ÷ 5 as a mixed number?",
+   "look_for": {
+    "right": "1: 1 ÷ 3. 5 ÷ 8. · 2: 2/9 . 7/10 . · 3: 0.25 · 4: 0.375 · 5: 12 ÷ 5 = 12/5 = 2 2/5 cakes. Between 2 and 3.",
+    "mistake": "Writing 5/12."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 1 ÷ 8 as a decimal?",
+   "look_for": {
+    "right": "1: 1 ÷ 8 = 0.125 · 2: 7 ÷ 3 = 2 1/3 dates",
+    "mistake": "Writing 8 or 0.8."
+   }
+  },
+  {
+   "n": 17,
+   "say": "22 ÷ 4 is 5 with 2 left.",
+   "ask": "How many dates does each child get?",
+   "look_for": {
+    "right": "5 2/4 = 5 1/2 dates. Between 5 and 6.",
+    "mistake": "Writing 5 r 2 and stopping."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The numerator is divided by the denominator.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. The numerator is divided by the denominator: 3/5 = 3 ÷ 5.",
+    "mistake": "Agreeing with 5 ÷ 3."
+   }
+  },
+  {
+   "n": 19,
+   "say": "7 ÷ 8 is a fraction with 7 on top.",
+   "ask": "Which is the same as 7 ÷ 8?",
+   "look_for": {
+    "right": "b) 7/8",
+    "mistake": "Choosing 8/7."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check each one.",
+   "ask": "What is 5 ÷ 8?",
+   "look_for": {
+    "right": "True. False (5 ÷ 8 = 0.625). True.",
+    "mistake": "Saying true for 1.6 by doing 8 ÷ 5."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find each share as a decimal.",
+   "ask": "Who gets more pizza each?",
+   "look_for": {
+    "right": "3 ÷ 4 = 0.75. 4 ÷ 5 = 0.8. The 5 friends each get more (0.8 > 0.75).",
+    "mistake": "Choosing the 4 friends because 3/4 has smaller numbers."
+   }
+  }
+ ]
+}

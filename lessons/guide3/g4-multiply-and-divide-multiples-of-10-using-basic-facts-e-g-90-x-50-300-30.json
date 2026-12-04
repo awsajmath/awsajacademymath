@@ -1,0 +1,239 @@
+{
+ "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to use a basic fact to multiply and divide multiples of 10.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to use a basic fact to multiply and divide multiples of 10.",
+    "mistake": "Loses the place: says 90 × 50 = 450, not 4,500."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which sign goes between the two numbers?",
+   "look_for": {
+    "right": "1: 7 · 2: 45,099 < 45,909 · 3: 326 · 4: 7/8",
+    "mistake": "Writes >: compares the last digits."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which sign goes between the two numbers?",
+   "look_for": {
+    "right": "1: 7 · 2: 45,099 < 45,909 · 3: 326 · 4: 7/8",
+    "mistake": "Writes >: compares the last digits."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 10 × 45?",
+   "look_for": {
+    "right": "A: 42 · B: 450 · C: 9",
+    "mistake": "Writes 45 or 4,500: moves the digits the wrong number of places."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 10 × 45?",
+   "look_for": {
+    "right": "A: 42 · B: 450 · C: 9",
+    "mistake": "Writes 45 or 4,500: moves the digits the wrong number of places."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find 3 × 40?",
+   "look_for": {
+    "right": "Use the fact 3 × 4 = 12, then say the place: 12 tens is 120.",
+    "mistake": "Writes 12: forgets the tens."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each counter is 10, so we have 12 tens.",
+   "ask": "What is 3 × 40?",
+   "look_for": {
+    "right": "12; 12 tens; 120",
+    "mistake": "Writes 12: forgets the tens."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Tens times tens is hundreds.",
+   "ask": "What is 90 × 50?",
+   "look_for": {
+    "right": "45; 45 hundreds; 4,500",
+    "mistake": "Writes 450: says tens, not hundreds."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count how many 30s make 300.",
+   "ask": "What is 300 ÷ 30?",
+   "look_for": {
+    "right": "10; 10",
+    "mistake": "Writes 100 or 1."
+   }
+  },
+  {
+   "n": 10,
+   "say": "15 tens is 150.",
+   "ask": "What is 3 × 50?",
+   "look_for": {
+    "right": "150",
+    "mistake": "Writes 15: forgets the tens."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Say the fact, then say the place.",
+   "ask": "What is 4 × 60?",
+   "look_for": {
+    "right": "24; 24 tens; 240",
+    "mistake": "Writes 24: forgets the tens."
+   }
+  },
+  {
+   "n": 12,
+   "say": "7 × 8 is 56, and tens times tens is hundreds.",
+   "ask": "What is 70 × 80?",
+   "look_for": {
+    "right": "56; 56 hundreds; 5,600",
+    "mistake": "Writes 560: says tens, not hundreds."
+   }
+  },
+  {
+   "n": 13,
+   "say": "2,400 is 24 hundreds.",
+   "ask": "What is 2,400 ÷ 6?",
+   "look_for": {
+    "right": "4; 4 hundreds; 400",
+    "mistake": "Writes 40: says tens, not hundreds."
+   }
+  },
+  {
+   "n": 14,
+   "say": "The fact ends in 0, so keep it.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 20 hundreds = 2,000.",
+    "mistake": "Agrees with Tiny: forgets the 0 in 20."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 6 tens; 60 · 2: 24; 24 tens; 240 · 3: 28; 28 tens; 280",
+    "mistake": "Forgets the place: writes 6 for 3 × 20."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6 tens; 60 · 2: 24; 24 tens; 240 · 3: 28; 28 tens; 280",
+    "mistake": "Forgets the place: writes 6 for 3 × 20."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 70 × 60?",
+   "look_for": {
+    "right": "42; 42 hundreds; 4,200",
+    "mistake": "Writes 420: tens times tens is hundreds."
+   }
+  },
+  {
+   "n": 18,
+   "say": "2,400 is 24 hundreds.",
+   "ask": "What is 2,400 ÷ 6?",
+   "look_for": {
+    "right": "4; 4 hundreds; 400",
+    "mistake": "Writes 40: says tens, not hundreds."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Divide the tens.",
+   "ask": "What is 80 ÷ 4?",
+   "look_for": {
+    "right": "2; 2 tens; 20",
+    "mistake": "Writes 2: forgets the tens."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Two tens make the answer hundreds.",
+   "ask": "What is 40 × 30?",
+   "look_for": {
+    "right": "12; 12 hundreds; 1,200",
+    "mistake": "Writes 120: says tens, not hundreds."
+   }
+  },
+  {
+   "n": 21,
+   "say": "3,500 is 35 hundreds.",
+   "ask": "What is 3,500 ÷ 7?",
+   "look_for": {
+    "right": "5; 5 hundreds; 500",
+    "mistake": "Writes 50: says tens, not hundreds."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The fact ends in 0, so keep it.",
+   "ask": "What is 50 × 60?",
+   "look_for": {
+    "right": "30; 30 hundreds; 3,000",
+    "mistake": "Writes 300: forgets the 0 in 30."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Make both numbers tens.",
+   "ask": "What is 4,800 ÷ 80?",
+   "look_for": {
+    "right": "6; 60; 60",
+    "mistake": "Writes 6 or 600."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Equal groups means multiply.",
+   "ask": "How many pens are there in all?",
+   "look_for": {
+    "right": "12; 1,200 pens",
+    "mistake": "Writes 70: adds 30 + 40."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Make both numbers tens.",
+   "ask": "What is 5,400 ÷ 90?",
+   "look_for": {
+    "right": "6; 60; 60",
+    "mistake": "Writes 6 or 600."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The fact ends in 0, so keep it.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 20 hundreds = 2,000.",
+    "mistake": "Agrees with Tiny: forgets the 0 in 20."
+   }
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "slug": "g2-multiply-by-4",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we multiply by 4 using equal groups and doubling.",
+   "ask": "What is 3 × 4?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Doubling only once."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 36 + 20?",
+   "look_for": {
+    "right": "1: 56 · 2: 612 · 3: 63 dirhams · 4: 8 sides",
+    "mistake": "Writing 38: adding 2 ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "How many sides does the shape have?",
+   "look_for": {
+    "right": "1: 56 · 2: 612 · 3: 63 dirhams · 4: 8 sides",
+    "mistake": "Writing 7 or 9."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is double 6?",
+   "look_for": {
+    "right": "A: 16 · B: 12 · C: 3",
+    "mistake": "Writing 8: adding 2."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many groups of 4 are there?",
+   "look_for": {
+    "right": "A: 16 · B: 12 · C: 3",
+    "mistake": "Answering 12: the total."
+   }
+  },
+  {
+   "n": 6,
+   "say": "To multiply by 4, double, then double again.",
+   "ask": "What is double double 3?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Doubling only once."
+   }
+  },
+  {
+   "n": 7,
+   "say": "8 groups of 4.",
+   "ask": "What is 8 × 4?",
+   "look_for": {
+    "right": "8 groups of 4. 8 × 4 = 32",
+    "mistake": "Writing 8: the number of groups."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Double 7 is 14, and double 14 is 28.",
+   "ask": "What is 7 × 4?",
+   "look_for": {
+    "right": "7 × 2 = 14, so 7 × 4 = 28",
+    "mistake": "Doubling once only: writing 14."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Each jump is 4, so count on in 4s.",
+   "ask": "What is 5 × 4?",
+   "look_for": {
+    "right": "12, 16, 20. 5 × 4 = 20",
+    "mistake": "Writing 13 after 12: counting in 1s."
+   }
+  },
+  {
+   "n": 10,
+   "say": "4 rows of 10 is the same as 10 columns of 4.",
+   "ask": "What two facts match the array?",
+   "look_for": {
+    "right": "4 × 10 = 40, 10 × 4 = 40",
+    "mistake": "Writing 4 × 4 or 10 × 10."
+   }
+  },
+  {
+   "n": 11,
+   "say": "9 cards at 4 dirhams each.",
+   "ask": "How much money does Dora get?",
+   "look_for": {
+    "right": "9 × 4 = 36. 36 dirhams",
+    "mistake": "Adding 9 + 4 = 13."
+   }
+  },
+  {
+   "n": 12,
+   "say": "8 sets of 4 is 32, and 32 is more than 29.",
+   "ask": "Are there enough pencils?",
+   "look_for": {
+    "right": "8 × 4 = 32. Yes, 32 is more than 29",
+    "mistake": "Stopping at 32 and not answering yes or no."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 5 × 4?",
+   "look_for": {
+    "right": "1: 5 · 4 · 20 · 2: 12 · 12 · 3: 7 × 4 = 28 · 4: Yes. 5 → 10 → 20, and 5 × 4 = 20",
+    "mistake": "Mixing up the boxes and the total."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "Is Ron right about doubling twice?",
+   "look_for": {
+    "right": "1: 5 · 4 · 20 · 2: 12 · 12 · 3: 7 × 4 = 28 · 4: Yes. 5 → 10 → 20, and 5 × 4 = 20",
+    "mistake": "Saying yes without trying it."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What two facts match the array?",
+   "look_for": {
+    "right": "4 × 5 = 20, 5 × 4 = 20",
+    "mistake": "Writing the same fact twice."
+   }
+  },
+  {
+   "n": 16,
+   "say": "9 cards at 4 dirhams each.",
+   "ask": "How much money does Dora get?",
+   "look_for": {
+    "right": "9 × 4 = 36. 36 dirhams",
+    "mistake": "Adding 9 + 4 = 13."
+   }
+  },
+  {
+   "n": 17,
+   "say": "8 sets of 4 is 32, and 32 is more than 29.",
+   "ask": "Are there enough pencils?",
+   "look_for": {
+    "right": "8 × 4 = 32. Yes, 32 is more than 29",
+    "mistake": "Stopping at 32 and not answering yes or no."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Double 11 is 22, and double 22 is 44.",
+   "ask": "What is 11 × 4?",
+   "look_for": {
+    "right": "22, 44. 11 × 4 = 44",
+    "mistake": "Stopping at 22."
+   }
+  },
+  {
+   "n": 19,
+   "say": "7 bottles of 4 liters is 28 liters.",
+   "ask": "Are 7 bottles enough?",
+   "look_for": {
+    "right": "7 × 4 = 28. No, 28 is less than 30",
+    "mistake": "Saying yes because 28 is close to 30."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Double 6 is 12, and double 12 is 24.",
+   "ask": "What is 6 × 4?",
+   "look_for": {
+    "right": "6 → 12 → 24. 6 × 4 = 24",
+    "mistake": "Writing 12 for 6 × 4."
+   }
+  }
+ ]
+}
