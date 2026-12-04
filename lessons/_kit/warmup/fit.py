@@ -16,10 +16,10 @@ before a paper spills onto a second page. What it follows from paper.js:
   * a card's widest line (Card.min_width: the number and the prompt's longest unbreakable run, the widest answer box or
     word) decides its span too: a quick fact wider than its column spans 2 (or the row), a review card the full row
     (paper.js lay(), from 5 Dec: before that a 4-digit box in a quarter-width card printed past its border);
-  * a card: number and prompt (Andika 700 15 pt, line-height 1.2, wrapped at ordinary spaces at the card's width with
-    the font's own advance widths, fit_fonts.json), each drawing at its minimum height (15 mm, a clock 45 mm, its labels
-    at 3.5 mm), picture choices at 2.5 cm wide (paper.js counts every <svg> in the choices, nested ones too), words to
-    circle at 27 pt, lettered choices, the joined digit box at the grade's size, a fraction's stacked boxes (frac_boxes);
+  * a card: number and prompt (Andika 700 15 pt, PK4 and K 17 pt, line-height 1.2, wrapped at ordinary spaces at the
+    card's width with the font's own advance widths, fit_fonts.json), each drawing at its minimum height (15 mm, a clock
+    45 mm, its labels at 3.5 mm), picture choices at 2.5 cm wide (paper.js counts every <svg> in the choices, nested ones
+    too), the answer line at 17 pt (PK4 and K 19 pt), words to circle at 1.6 times that, lettered choices, the joined digit box at the grade's size, a fraction's stacked boxes (frac_boxes);
   * paper.js measures each card's height in its grid row, so a card counts at its row's height (CAL stretch): a drawing
     adds its height on top of the row's tallest card without drawings, not on top of its own card;
   * the paper goes onto 2 pages when no mix of columns fits (need > room + 1 mm) or a drawing is too narrow to keep its
@@ -29,6 +29,9 @@ Checked against the 1,684 G1 to G3 papers measured in a browser at e2cc3a63a (ha
 (98.5%; before this round 1,530, 90.9%), need minus room is off by 1.5 mm on average (before: 11.2 mm). Of the 401
 papers the browser put within 10 mm of the page or over it, the model is under by 3 mm or more on 16, by 10 mm or more
 on 10, so the scheduler keeps LEAN mm to spare: at 5 mm, 3 of the 1,363 papers it would accept spilled (at 8 mm still 3).
+Then, unchanged, against the measured G4 and G5 papers (pagecount-g4-all.txt, -g5-all.txt): 1,126 of 1,140 agree (98.8%),
+off by 1.9 mm on average, 1 spilled paper predicted to fit; and the 476 K papers (pagecount-k-all.txt), once a card took
+the young fonts: 473 agree (99.4%; at the older fonts 452, 95.0%), off by 2.1 mm (5.8), none spilled that it calls fit.
 
 paper_fit(paper) -> {'need', 'room', 'over' (need - room, mm; over 0 = a second page), 'narrow', 'cols', 'fits'};
 over_mm(paper) and tightness(paper) for the scheduler. fit_fonts.json is written by fit_fonts.py from the player's fonts.
