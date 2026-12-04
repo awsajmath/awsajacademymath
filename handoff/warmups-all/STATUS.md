@@ -11,6 +11,7 @@ screenshots were NOT run. Tim runs them in his own Claude Code before anything g
 |---|---|---|---|
 | G2 | verify 0 failures (2,233 bank items, 3,576 facts, 0 fallback); choice 0 on G2 papers; land 0 problems; publish OK | NOT RUN | this commit |
 | G3 | verify 0 failures (2,164 bank items, 3,456 facts, 2,736 items, 576 papers, 0 fallback); choice 0 on G2 and G3 papers; land 0 problems (419 lessons, 1,676 papers); publish OK (0.90 of 1 GB) | One page measured in a real browser (raw.githack.com, paper player print view): 202 of 576 papers over one page, list in over-one-page-g3.txt, every paper in pagecount-g3-all.txt. paper_player_test, menus_test, lessonlist_test, check_pages.js, drawing audit NOT RUN. Screenshots: screens/G3/ | this commit |
+| G1 | verify 0 failures (1,924 bank items, 3,072 facts, 2,428 items, 512 papers, 0 fallback); choice 0 on G1 papers (the only FAIL lines are the old K pilot papers); land 0 problems (530 lessons, 2,120 papers); publish OK (0.905 of 1 GB) | One page measured in a real browser at 3a5321f9d: 155 of 512 papers over one page (123 homework Core, 20 homework Support, 7 warm-up Core, 5 warm-up Support), by up to 119 mm; list in over-one-page-g1.txt, every paper in pagecount-g1-all.txt. paper_player_test, menus_test, lessonlist_test, check_pages.js, drawing audit NOT RUN. Screenshots: screens/G1/ | this commit |
 
 G2: paper_player_test fixture moved from g2-compare-numbers-to-1000 (the re-landed paper has no clock, and its answers
 changed) to g2-tell-the-time-to-the-minute homework Core (two "What time is it?" clocks; strip answers 1: 81, 9: 9:36).
@@ -25,6 +26,12 @@ does not model the player's real layout (2-column Fill in the box facts, wrapped
 Next: fit.py is being matched to the player, then G2 and G3 are re-rendered, re-landed and measured again. Papers
 that still do not fit after the swaps the generator already does need a content decision from Tim.
 Page count tool: handoff/warmups-all/pagecount.html?list=pagecount-g3.txt&n=8&all=1 (served from a pushed commit).
+
+G1: all banks written (no fallback). Fixes in this grade: a Support quarter-turn question no longer has two right
+answers (no way is named, so only one choice is a quarter turn, and the choices are shuffled); the homework answer
+strip reads a stacked fraction choice as 1/2 (it read 12). Lesson data noted, not changed: the tell-time-to-the-hour
+Check is about minutes past, and its if_stuck names Order lengths and heights (from prereq.json). One page is still the
+open item, as for G3: fit.py is being matched to the player, then G1 to G3 are re-rendered and measured again.
 
 ## Done
 - **Shared generator** (`lessons/_kit/warmup/`):
