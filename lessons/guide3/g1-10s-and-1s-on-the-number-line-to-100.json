@@ -22,10 +22,10 @@
   {"n": 20, "say": "Write the number above each arrow you draw.", "ask": "How many marks after 24 is 29?", "look_for": {"right": "25: 1 mark after 24. 29: 5 marks after 24. 30: 6 marks after 24.", "mistake": "Puts the arrow in a gap, not on a mark."}},
   {"n": 21, "say": "Look at the end of the line first.", "ask": "Can 45 be on a line that ends at 25?", "look_for": {"right": "No. Each interval is 1, not 10. The arrow is on 18.", "mistake": "Agrees with Tiny, counting each interval as 10."}},
   {"n": 22, "say": "Read the number yourself and write it first.", "ask": "What 10s is 59 between?", "look_for": {"right": "4 marks after 55 (1 mark before 60). 59 is between 50 and 60.", "mistake": "Says 59 is between 40 and 50."}},
-  {"n": 23, "say": "Write the numerals first, then find the two 10s.", "ask": "Where is 68 on the line?", "look_for": {"right": "61: 1 mark after 60. 68: 2 marks before 70.", "mistake": "Puts 68 2 marks after 60, counting from the wrong 10."}},
-  {"n": 24, "say": "Look for the 10 on this line.", "ask": "What comes after 50?", "look_for": {"right": "48, 49 · 51, 52, 53, 54", "mistake": "Skips 50 and writes 51 after 49."}},
-  {"n": 25, "say": "Tiny counted in 10s, but each interval is 1.", "ask": "What is each interval worth?", "look_for": {"right": "Tiny counted in 10s. Each interval is 1, so the arrow is on 31.", "mistake": "Agrees with Tiny and says 58."}},
-  {"n": 26, "say": "Find the two 10s first.", "ask": "Is 72 nearer to 70 or 80?", "look_for": {"right": "72 and 78", "mistake": "Writes 82, counting jumps of 10."}},
+  {"n": 23, "say": "Write the numeral first, then find the two 10s.", "ask": "How do we write sixty-one?", "look_for": {"right": "61: 1 mark after 60. 68: 2 marks before 70.", "mistake": "Writes 601 or 16 for sixty-one."}},
+  {"n": 24, "say": "Look for where the 10 is on this line.", "ask": "What number comes after 49?", "look_for": {"right": "48, 49 · 51, 52, 53, 54", "mistake": "Writes 410 or 59 after 49."}},
+  {"n": 25, "say": "Tiny counted in 10s, but each interval is 1.", "ask": "Is each interval worth 10 or 1?", "look_for": {"right": "Tiny counted in 10s. Each interval is 1, so the arrow is on 31.", "mistake": "Agrees with Tiny and says 58."}},
+  {"n": 26, "say": "Find the two 10s, then count on.", "ask": "Is 78 nearer to 70 or 80?", "look_for": {"right": "72 and 78", "mistake": "Writes 77 and 79, counting one mark too few or too many."}},
   {"n": 27, "say": "Write the numerals before you draw.", "ask": "How do we write eighty-seven?", "look_for": {"right": "80: 2 marks after 78. 83: 5 marks after 78. 87: 1 mark before 88.", "mistake": "Writes 807 or 78 for eighty-seven."}},
   {"n": 28, "say": "The arrows are near 100, so count back.", "ask": "What is 4 less than 100?", "look_for": {"right": "91 and 96", "mistake": "Writes 94, counting back one too many."}}
  ]}

@@ -19,8 +19,8 @@
   {"n": 17, "say": "Fill the ten, and what is left goes in the box.", "ask": "For 8 + 7, how many are left after 8 + 2?", "look_for": {"right": "1 · 5 · 3", "mistake": "Writes 7 in the box for 8 + 7, not taking away the 2."}},
   {"n": 18, "say": "Make two jumps, to 80 and then on.", "ask": "How many from 76 to 80?", "look_for": {"right": "76 + 4 = 80, 80 + 4 = 84", "mistake": "Writes 76 + 8 = 83, counting 76 as a jump."}},
   {"n": 19, "say": "Make 20 first, then add the rest.", "ask": "What goes with 18 to make 20?", "look_for": {"right": "22 (make 20 first)", "mistake": "Writes 21, counting 18 again."}},
-  {"n": 20, "say": "Jack used 2 of the 6.", "ask": "How many are left to add after 80?", "look_for": {"right": "78 + 2 = 80, 80 + 4 = 84", "mistake": "Writes 86, adding all 6 again."}},
-  {"n": 21, "say": "Split 7 into 5 and 2.", "ask": "What is 30 + 2?", "look_for": {"right": "25 + 5 = 30, 30 + 2 = 32", "mistake": "Writes 31, losing one in the split."}},
+  {"n": 20, "say": "Jack used 2 of the 6.", "ask": "How many are left to add?", "look_for": {"right": "78 + 2 = 80, 80 + 4 = 84", "mistake": "Writes 86, adding all 6 after reaching 80."}},
+  {"n": 21, "say": "Split 7 into 5 and 2.", "ask": "What goes with 25 to make 30?", "look_for": {"right": "25 + 5 = 30, 30 + 2 = 32", "mistake": "Writes 25 + 7 = 31, counting the start number."}},
   {"n": 22, "say": "Fill the ten, then add 2 more.", "ask": "What goes with 47 to make 50?", "look_for": {"right": "47 + 3 = 50, 50 + 2 = 52", "mistake": "Writes 42, forgetting to move to the next ten."}},
   {"n": 23, "say": "For 4 + 19, start with the bigger number, 19.", "ask": "What is 19 + 1?", "look_for": {"right": "21 · 22 · 25 · 23", "mistake": "Writes 13 + 9 = 21, losing one in the bond."}},
   {"n": 24, "say": "Write 1 and 5 in the circles.", "ask": "What goes with 9 to make 10?", "look_for": {"right": "9 + 1 = 10, 10 + 5 = 15", "mistake": "Writes 10 + 6 = 16, forgetting 1 was used."}}

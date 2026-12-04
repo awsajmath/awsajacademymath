@@ -21,7 +21,7 @@
   {"n": 19, "say": "Check the ones digit of 56.", "ask": "What goes with 6 to make 10?", "look_for": {"right": "No. The bond to 10 for 6 is 4. 56 + 4 = 60.", "mistake": "Says Yes because 5 is close to 4."}},
   {"n": 20, "say": "The box is first, so say the bond.", "ask": "What goes with 3 to make 10?", "look_for": {"right": "7", "mistake": "Writes 3, copying the ones digit."}},
   {"n": 21, "say": "The box is first, but it still asks the same thing.", "ask": "What goes with 26 to make 30?", "look_for": {"right": "4", "mistake": "Writes 56, adding 26 and 30."}},
-  {"n": 22, "say": "Look at the ones digit of 72.", "ask": "What goes with 2 to make 10?", "look_for": {"right": "Yes. 72 has 2 ones. 2 + 8 = 10, so 72 + 8 = 80.", "mistake": "Says No because 72 + 8 seems too big."}},
+  {"n": 22, "say": "Look at the ones digit of 72.", "ask": "What goes with 2 to make 10?", "look_for": {"right": "Yes. 72 has 2 ones. 2 + 8 = 10, so 72 + 8 = 80.", "mistake": "Says No because 8 seems small."}},
   {"n": 23, "say": "Check each choice, and only one makes 70.", "ask": "What goes with 4 to make 10?", "look_for": {"right": "b) 6", "mistake": "Circles a) 4, copying the ones digit."}},
   {"n": 24, "say": "The next ten is bigger than the number.", "ask": "What is the next 10 after 27?", "look_for": {"right": "30 · 20 · 50 · 90", "mistake": "Writes 20, the 10 before."}}
  ]}

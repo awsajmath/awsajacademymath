@@ -15,7 +15,7 @@
   {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "How many packs is 60 crayons?", "look_for": {"right": "1: 6 packs · 2: 20 · 60 · 3: 30 ÷ 10 and 1 + 2", "mistake": "Circles only 30 ÷ 10 and misses 1 + 2."}},
   {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "What is 30 ÷ 10?", "look_for": {"right": "1: 6 packs · 2: 20 · 60 · 3: 30 ÷ 10 and 1 + 2", "mistake": "Writes 50 or 70 for the missing numbers, adding 10."}},
   {"n": 15, "say": "Show me what you learned today on your own.", "ask": "What is 50 ÷ 10?", "look_for": {"right": "1: 5 · 2: 10 pages", "mistake": "Writes 90 pages, taking away 10."}},
-  {"n": 16, "say": "Divide goes back.", "ask": "What is 20 ÷ 10?", "look_for": {"right": "2 × 10 = 20 · 20 ÷ 10 = 2", "mistake": "Writes 20 ÷ 10 = 20."}},
+  {"n": 16, "say": "Divide goes back.", "ask": "What is 2 × 10?", "look_for": {"right": "2 × 10 = 20 · 20 ÷ 10 = 2", "mistake": "Writes 20 ÷ 10 = 20."}},
   {"n": 17, "say": "We know the balls and the bag size.", "ask": "How many bags is 70 balls?", "look_for": {"right": "70 ÷ 10 = 7 bags", "mistake": "Writes 60, taking away 10."}},
   {"n": 18, "say": "Put one in each box, then go round again.", "ask": "How many are in each box?", "look_for": {"right": "4 in each box · 40 ÷ 10 = 4", "mistake": "Writes 10, the number of boxes."}},
   {"n": 19, "say": "Count in 10s to find the answer.", "ask": "How many 10s make 50?", "look_for": {"right": "5", "mistake": "Writes 40, taking away 10."}},

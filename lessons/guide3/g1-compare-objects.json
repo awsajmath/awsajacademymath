@@ -22,9 +22,9 @@
   {"n": 20, "say": "Draw a rod as a line and a one as a dot.", "ask": "How many tens are in 21?", "look_for": {"right": "11: 1 ten and 1 one. 21: 2 tens and 1 one.", "mistake": "Draws 21 dots."}},
   {"n": 21, "say": "Compare the tens before the ones.", "ask": "How many tens does Khalid have?", "look_for": {"right": "No. Khalid has 3 tens, Omar has 2 tens. 30 > 29, so Khalid has more.", "mistake": "Agrees with Omar because 9 is more than 0."}},
   {"n": 22, "say": "Count the tens.", "ask": "How many is 4 tens?", "look_for": {"right": "Sara. 40 is greater than 36.", "mistake": "Picks Ali because 6 ones looks like more."}},
-  {"n": 23, "say": "Same tens, so look at the ones.", "ask": "How many ones are in 12?", "look_for": {"right": "16: 1 ten and 6 ones. 12: 1 ten and 2 ones.", "mistake": "Draws 12 rods."}},
-  {"n": 24, "say": "Rami compared the ones, but we compare tens first.", "ask": "Who has more tens?", "look_for": {"right": "False. Noor has 42, Rami has 39. Noor has more.", "mistake": "Agrees with Rami because 9 is more than 2."}},
-  {"n": 25, "say": "Count the tens in each group.", "ask": "Which is greater, 45 or 54?", "look_for": {"right": "45 < 54", "mistake": "Writes > because 5 is more than 4 in the ones."}},
+  {"n": 23, "say": "Same tens, so look at the ones.", "ask": "How many ones are in 16?", "look_for": {"right": "16: 1 ten and 6 ones. 12: 1 ten and 2 ones.", "mistake": "Draws 16 rods instead of 1 rod and 6 ones."}},
+  {"n": 24, "say": "Rami compared the ones, but we compare tens first.", "ask": "How many tens does Noor have?", "look_for": {"right": "False. Noor has 42, Rami has 39. Noor has more.", "mistake": "Agrees with Rami because 9 is more than 2."}},
+  {"n": 25, "say": "Count the tens in each group.", "ask": "Which has more tens?", "look_for": {"right": "45 < 54", "mistake": "Writes > because 5 is more than 4 in the ones."}},
   {"n": 26, "say": "Fewer means less.", "ask": "Who has fewer tens?", "look_for": {"right": "Omar. Mona has 40, Omar has 38. 38 is less than 40.", "mistake": "Picks Mona because 0 is less than 8."}},
   {"n": 27, "say": "Write each number first.", "ask": "How many is 4 tens?", "look_for": {"right": "25 < 52 · 40 = 40, so =", "mistake": "Writes 4 tens < 40 ones because 4 is less than 40."}}
  ]}

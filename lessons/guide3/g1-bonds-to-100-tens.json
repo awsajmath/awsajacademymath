@@ -22,6 +22,6 @@
   {"n": 20, "say": "One number goes up 10 and the other goes down 10.", "ask": "What goes with 20 to make 100?", "look_for": {"right": "80 · 70 · 60: one number goes up 10, the other goes down 10.", "mistake": "Writes 90 for every line."}},
   {"n": 21, "say": "Make each bond different.", "ask": "What goes with 10 to make 100?", "look_for": {"right": "Any 3, e.g. 10 + 90, 50 + 50, 70 + 30", "mistake": "Writes a bond with ones, like 3 + 7."}},
   {"n": 22, "say": "8 + 2 = 10, so use tens.", "ask": "What goes with 80 to make 100?", "look_for": {"right": "20. 8 + 2 = 10, so 8 tens + 2 tens = 10 tens = 100.", "mistake": "Writes 2 instead of 20."}},
-  {"n": 23, "say": "Check which tens digits make 10.", "ask": "Does 2 + 9 make 10?", "look_for": {"right": "20 + 90 (2 + 9 is 11, not 10)", "mistake": "Circles 30 + 70 without checking."}},
-  {"n": 24, "say": "Both numbers must become tens.", "ask": "What goes with 30 to make 100?", "look_for": {"right": "Tiny only made one number into tens. 30 + 70 = 100.", "mistake": "Agrees with Tiny that 30 + 7 = 100."}}
+  {"n": 23, "say": "Check which tens digits make 10.", "ask": "Does 2 + 9 make 10?", "look_for": {"right": "20 + 90 (2 + 9 is 11, not 10)", "mistake": "Circles 60 + 40 because 60 is the biggest."}},
+  {"n": 24, "say": "Both numbers must become tens.", "ask": "Is 30 + 7 really 100?", "look_for": {"right": "Tiny only made one number into tens. 30 + 70 = 100.", "mistake": "Agrees with Tiny because 3 + 7 = 10."}}
  ]}

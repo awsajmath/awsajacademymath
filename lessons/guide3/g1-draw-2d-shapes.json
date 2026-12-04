@@ -21,6 +21,6 @@
   {"n": 19, "say": "Read all three before you start.", "ask": "What goes above the rectangle?", "look_for": {"right": "a rectangle in the middle, a triangle above it and a square below it", "mistake": "Puts the square above and the triangle below."}},
   {"n": 20, "say": "Two rectangles can be the same.", "ask": "Can you draw the same rectangle twice?", "look_for": {"right": "Yes (true): draw the same rectangle twice.", "mistake": "Says No because each shape must be different."}},
   {"n": 21, "say": "Count the sides you can see.", "ask": "Can a triangle have 4 sides?", "look_for": {"right": "No. I can see 4 sides, so it could be a pentagon.", "mistake": "Says Yes because the paint hides part."}},
-  {"n": 22, "say": "More than one answer can be right.", "ask": "What shape has 4 vertices but is not a square?", "look_for": {"right": "Any 4-sided shape that is not a square or rectangle, like a kite.", "mistake": "Draws a rectangle."}},
+  {"n": 22, "say": "More than one answer can be right.", "ask": "What shape has 4 vertices but is not a square?", "look_for": {"right": "Any 4-sided shape that is not a square or rectangle, like a kite.", "mistake": "Draws a square."}},
   {"n": 23, "say": "Look at the bottom and count the sides.", "ask": "How many sides does it have?", "look_for": {"right": "No. It has 4 sides, so it is not a triangle.", "mistake": "Agrees with Sam because it looks like a triangle."}}
  ]}

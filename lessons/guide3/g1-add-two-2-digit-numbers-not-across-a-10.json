@@ -15,9 +15,9 @@
   {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is 32 + 15?", "look_for": {"right": "1: 32 + 15 = 47 · 2: No. 31 + 14 = 45 · 3: Any tens that make 6: 12 + 53, 22 + 43, 32 + 33, 42 + 23, 52 + 13", "mistake": "Agrees with Tiny that 31 + 14 = 54."}},
   {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "What is 31 + 14?", "look_for": {"right": "1: 32 + 15 = 47 · 2: No. 31 + 14 = 45 · 3: Any tens that make 6: 12 + 53, 22 + 43, 32 + 33, 42 + 23, 52 + 13", "mistake": "Writes 54, swapping tens and ones."}},
   {"n": 15, "say": "Show me what you learned today on your own.", "ask": "What is 3 ones + 5 ones?", "look_for": {"right": "8 ones · 6 tens · 43 + 25 = 68", "mistake": "Writes 86, adding 4 + 2 and 3 + 5 crossed."}},
-  {"n": 16, "say": "Add both ways and compare.", "ask": "Does the order matter?", "look_for": {"right": "47 · 47. The order does not matter.", "mistake": "Says 36 + 11 is bigger because 36 comes first."}},
+  {"n": 16, "say": "Add both ways and compare.", "ask": "What is 11 + 36?", "look_for": {"right": "47 · 47. The order does not matter.", "mistake": "Says the order changes the answer."}},
   {"n": 17, "say": "The second one has no picture, so use base 10 if you need it.", "ask": "What is 21 + 13?", "look_for": {"right": "34 · 49", "mistake": "Writes 44, adding tens to ones."}},
   {"n": 18, "say": "Find Noor first, then find how many in all.", "ask": "How many does Noor have?", "look_for": {"right": "Noor has 25 · altogether 36", "mistake": "Says Noor has 14."}},
   {"n": 19, "say": "Find the missing ones, then the missing tens.", "ask": "What goes with 4 ones to make 6 ones?", "look_for": {"right": "42 (4 tens and 2 ones)", "mistake": "Writes 110, adding 34 and 76."}},
-  {"n": 20, "say": "Khalid has 13 more than Mariam.", "ask": "How many do they have in all?", "look_for": {"right": "Khalid has 25 · altogether 12 + 25 = 37", "mistake": "Writes 25 for in all, forgetting Mariam's 12."}}
+  {"n": 20, "say": "Khalid has 13 more than Mariam, not 13.", "ask": "How many does Khalid have?", "look_for": {"right": "Khalid has 25 · altogether 12 + 25 = 37", "mistake": "Says Khalid has 13."}}
  ]}

@@ -21,5 +21,5 @@
   {"n": 19, "say": "A hexagon can look strange, so count the sides.", "ask": "How many sides does shape A have?", "look_for": {"right": "A, C and D", "mistake": "Circles only the regular hexagon."}},
   {"n": 20, "say": "One stick is one side, so use all 15 sticks.", "ask": "What is 5 + 5 + 5?", "look_for": {"right": "e.g. 5 + 5 + 5 (3 pentagons), 3 + 4 + 8, 4 + 5 + 6 or 3 + 6 + 6", "mistake": "Uses fewer than 15 sticks."}},
   {"n": 21, "say": "Count the sides to be sure.", "ask": "How many sides are there?", "look_for": {"right": "No. It has 6 sides. It is a hexagon.", "mistake": "Agrees with Kim without counting."}},
-  {"n": 22, "say": "Count the sides to be sure.", "ask": "How many sides are there?", "look_for": {"right": "No. It has 5 sides. It is a pentagon.", "mistake": "Agrees with Kim because it looks like a square."}}
+  {"n": 22, "say": "Do not guess from the look, so count.", "ask": "How many sides are there?", "look_for": {"right": "No. It has 5 sides. It is a pentagon.", "mistake": "Agrees with Kim because it looks like a square."}}
  ]}

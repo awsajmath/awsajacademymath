@@ -15,7 +15,7 @@
   {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "How many groups of 2 are there?", "look_for": {"right": "1: 4 equal groups of 2 · 2 + 2 + 2 + 2 = 8 · 2: 4 + 4 + 4 · 3: 6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3", "mistake": "Writes 2 equal groups of 4, swapping groups and size."}},
   {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "Which additions make 12?", "look_for": {"right": "1: 4 equal groups of 2 · 2 + 2 + 2 + 2 = 8 · 2: 4 + 4 + 4 · 3: 6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3", "mistake": "Circles only one addition that makes 12."}},
   {"n": 15, "say": "Show me what you learned today on your own.", "ask": "What is 6 + 6 + 6?", "look_for": {"right": "1: 6 + 6 + 6 = 18 · 2: 5 + 5 + 5 = 15", "mistake": "Writes 3 + 6 = 9, adding the groups and the size."}},
-  {"n": 16, "say": "Count each side and check the totals.", "ask": "What does each side make?", "look_for": {"right": "True. Both make 10.", "mistake": "Says False because the numbers are different."}},
+  {"n": 16, "say": "Count each side and check the totals.", "ask": "What is 2 + 2 + 2 + 2 + 2?", "look_for": {"right": "True. Both make 10.", "mistake": "Says False because the additions look different."}},
   {"n": 17, "say": "2 plates means 2 numbers to add.", "ask": "How many are on each plate?", "look_for": {"right": "6 + 6 = 12", "mistake": "Writes 6 + 2 = 8, adding the plates."}},
   {"n": 18, "say": "Count in 10s.", "ask": "What is 10, 20, 30?", "look_for": {"right": "30", "mistake": "Writes 3, counting the 10s."}},
   {"n": 19, "say": "Count the 3s to find the groups.", "ask": "How many 3s are there?", "look_for": {"right": "4 equal groups of 3", "mistake": "Writes 3 equal groups of 4."}},

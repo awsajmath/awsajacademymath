@@ -21,7 +21,7 @@
   {"n": 19, "say": "Check if the last row is full.", "ask": "How many full rows are there?", "look_for": {"right": "46", "mistake": "Counts the last row as a full 10."}},
   {"n": 20, "say": "4 groups of 10 is 40.", "ask": "How many groups of 10 are there?", "look_for": {"right": "No. 4 groups of 10 is 40, and 2 more: 42.", "mistake": "Agrees with Tiny, swapping tens and ones."}},
   {"n": 21, "say": "Check if the last row is full.", "ask": "How many full rows of 10 are there?", "look_for": {"right": "48", "mistake": "Counts the last row as 10."}},
-  {"n": 22, "say": "Count the groups in tens.", "ask": "How many groups of 10 are there?", "look_for": {"right": "4 groups of 10 and 5 more. 45.", "mistake": "Writes 54, swapping tens and ones."}},
+  {"n": 22, "say": "Count the groups in tens.", "ask": "How many groups of 10 are there?", "look_for": {"right": "4 groups of 10 and 5 more. 45.", "mistake": "Writes 9, adding 4 and 5."}},
   {"n": 23, "say": "10 more makes 1 more group of 10.", "ask": "How many groups of 10 is 9 and 1 more?", "look_for": {"right": "No. 10 more is 1 more group of 10. 10 groups of 10 is 100.", "mistake": "Agrees with Ali that it is 910."}},
   {"n": 24, "say": "Count in tens.", "ask": "How many is 8 groups of 10?", "look_for": {"right": "True. False: 8 groups of 10 is 80.", "mistake": "Says True for 8 groups of 10 is 18."}},
   {"n": 25, "say": "Count the tens first, then the ones.", "ask": "How many tens are there?", "look_for": {"right": "b) 67", "mistake": "Circles 76 or 607, mixing up tens and ones."}}

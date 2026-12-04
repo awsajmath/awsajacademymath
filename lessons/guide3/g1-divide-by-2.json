@@ -20,5 +20,5 @@
   {"n": 18, "say": "Check with a 2 times fact.", "ask": "What is 7 × 2?", "look_for": {"right": "True. False (14 ÷ 2 = 7). True.", "mistake": "Says True for 14 ÷ 2 = 6."}},
   {"n": 19, "say": "Add first, then make pairs.", "ask": "What is 10 + 6?", "look_for": {"right": "10 + 6 = 16. 16 ÷ 2 = 8 pairs.", "mistake": "Makes pairs from only Jo's grapes."}},
   {"n": 20, "say": "2 equal groups means sharing.", "ask": "How many are in each group?", "look_for": {"right": "5 in each group. Sharing.", "mistake": "Circles grouping because it says groups."}},
-  {"n": 21, "say": "Multiply and divide use the same numbers.", "ask": "What is 2 × 5?", "look_for": {"right": "2 × 5 = 10. 10 ÷ 2 = 5.", "mistake": "Writes 10 ÷ 2 = 8, taking away 2."}}
+  {"n": 21, "say": "Multiply and divide use the same numbers.", "ask": "What is 10 ÷ 2?", "look_for": {"right": "2 × 5 = 10. 10 ÷ 2 = 5.", "mistake": "Writes 10 ÷ 2 = 8, taking away 2."}}
  ]}

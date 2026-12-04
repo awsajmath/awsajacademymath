@@ -21,6 +21,6 @@
   {"n": 19, "say": "The top bar is the whole.", "ask": "What goes with 11 to make 18?", "look_for": {"right": "7 · 11 · 7 · 11", "mistake": "Writes 18 − 11 = 11, copying a number."}},
   {"n": 20, "say": "Use the fact family to help.", "ask": "What goes with 13 to make 15?", "look_for": {"right": "2 · 2", "mistake": "Writes 28, adding 13 and 15."}},
   {"n": 21, "say": "The top bar is the whole.", "ask": "How many children in all?", "look_for": {"right": "15 · 6", "mistake": "Writes 15 − 9 = 9, copying a part."}},
-  {"n": 22, "say": "Find the whole first.", "ask": "Which number is the whole?", "look_for": {"right": "5 · 7 · 5 · 7", "mistake": "Writes 12 − 5 = 5, copying a number."}},
+  {"n": 22, "say": "Find the whole first.", "ask": "Which number is the whole?", "look_for": {"right": "5 · 7 · 5 · 7", "mistake": "Writes 12 − 7 = 7, copying a number."}},
   {"n": 23, "say": "Add 10 to one part only.", "ask": "What is 13 + 7?", "look_for": {"right": "20 · 13", "mistake": "Writes 30, adding 10 to both parts."}}
  ]}

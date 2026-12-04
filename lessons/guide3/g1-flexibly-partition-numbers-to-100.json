@@ -23,7 +23,7 @@
   {"n": 21, "say": "Count it, do not just write the digits.", "ask": "What is 20 + 15?", "look_for": {"right": "b) 35", "mistake": "Circles 215, writing the digits side by side."}},
   {"n": 22, "say": "Count back in tens.", "ask": "What goes with 21 to make 81?", "look_for": {"right": "60", "mistake": "Writes 102, adding 81 and 21."}},
   {"n": 23, "say": "Count it all.", "ask": "What is 20 + 13?", "look_for": {"right": "False. It is 33.", "mistake": "Agrees with Tiny that it is 213."}},
-  {"n": 24, "say": "Build 40 and 6 and check.", "ask": "What goes with 40 to make 56?", "look_for": {"right": "False. It is 16.", "mistake": "Writes 6, forgetting a ten."}},
-  {"n": 25, "say": "64 has 6 tens, and we use 5 tens.", "ask": "What goes with 50 to make 64?", "look_for": {"right": "14", "mistake": "Writes 4, forgetting a ten."}},
-  {"n": 26, "say": "Count every cube.", "ask": "What goes with 30 to make 42?", "look_for": {"right": "12", "mistake": "Writes 2, forgetting a ten."}}
+  {"n": 24, "say": "Build 40 and 6 and check.", "ask": "Is 40 + 6 the same as 56?", "look_for": {"right": "False. It is 16.", "mistake": "Says True without building it."}},
+  {"n": 25, "say": "64 has 6 tens, and we use 5 tens.", "ask": "Where is the 6th ten?", "look_for": {"right": "14", "mistake": "Writes 4, forgetting the other ten."}},
+  {"n": 26, "say": "Count every cube.", "ask": "How many ones are there?", "look_for": {"right": "12", "mistake": "Writes 2, counting only the loose ones."}}
  ]}

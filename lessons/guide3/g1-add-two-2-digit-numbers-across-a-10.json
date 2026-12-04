@@ -21,5 +21,5 @@
   {"n": 19, "say": "Swap only if the ones make 10 or more.", "ask": "Do the ones make 10 or more?", "look_for": {"right": "34 · 84", "mistake": "Adds a ten when the ones are less than 10."}},
   {"n": 20, "say": "Think about where an extra ten can come from.", "ask": "What is 46 + 27?", "look_for": {"right": "No. Use an exchange: e.g. 46 + 27 = 73 (any ones digit 4 to 9)", "mistake": "Agrees with Tiny because 4 + 2 is only 6."}},
   {"n": 21, "say": "Look at the ones to decide.", "ask": "What is 7 + 5?", "look_for": {"right": "No (3 + 1 = 4 ones) · Yes (7 + 5 = 12 ones)", "mistake": "Says Yes for 43 + 21 because the numbers are big."}},
-  {"n": 22, "say": "Add the ones first.", "ask": "What is 6 + 7?", "look_for": {"right": "63. 6 + 7 = 13 ones: 1 ten and 3 ones. 3 + 2 + 1 = 6 tens.", "mistake": "Writes 53, forgetting the new ten."}}
+  {"n": 22, "say": "Add the ones first.", "ask": "What is 6 + 7?", "look_for": {"right": "63. 6 + 7 = 13 ones: 1 ten and 3 ones. 3 + 2 + 1 = 6 tens.", "mistake": "Writes 513, not moving the ten."}}
  ]}
