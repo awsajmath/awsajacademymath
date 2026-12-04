@@ -232,7 +232,7 @@
    "ask": "Which numbers does Mona say?",
    "look_for": {
     "right": "500, 900, 1,000",
-    "mistake": "Circling 50 or 10."
+    "mistake": "Circles 50: counts in 50s, not in 100s."
    }
   }
  ]

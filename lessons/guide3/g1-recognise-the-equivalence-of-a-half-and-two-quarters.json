@@ -10,7 +10,7 @@
   {"n": 8, "say": "2 quarters means color 2 parts.", "ask": "How many parts do you color?", "look_for": {"right": "Color 2 of the 4 parts. Same amount as 1/2 .", "mistake": "Colors 4 parts."}},
   {"n": 9, "say": "1/2 of 8 is 4, and 2/4 of 8 is also 4.", "ask": "What is half of 8?", "look_for": {"right": "1/2 of 8 = 4 and 2/4 of 8 = 4. Same answer.", "mistake": "Writes 2 for 2/4 of 8, taking only 1 group."}},
   {"n": 10, "say": "Look at how much is shaded.", "ask": "Is the same amount shaded?", "look_for": {"right": "Yes. 1/2 and 2/4 cover the same amount.", "mistake": "Says No because the parts are different."}},
-  {"n": 11, "say": "2/4 is the same as 1/2.", "ask": "How many equal parts are there?", "look_for": {"right": "1/2", "mistake": "Circles 1/4."}},
+  {"n": 11, "say": "Count the equal parts and the shaded parts.", "ask": "How many equal parts are there?", "look_for": {"right": "1/2", "mistake": "Circles 1/4: sees 4 parts and forgets that 2 are shaded."}},
   {"n": 12, "say": "Take 2 of the 4 groups.", "ask": "What is 1/4 of 16?", "look_for": {"right": "8", "mistake": "Writes 4, taking only 1 group."}},
   {"n": 13, "say": "The parts are smaller, so it is the same amount.", "ask": "Are quarters smaller than halves?", "look_for": {"right": "No. The parts are smaller. 2/4 and 1/2 cover the same amount.", "mistake": "Agrees with Tiny because 2/4 has more parts."}},
   {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "What is half of 12?", "look_for": {"right": "1: A, B and D (B and D show 2/4 , the same amount as 1/2 ) · 2: 6 · 3: Color 1 part (1 half). 2 quarters is the same amount as 1 half.", "mistake": "For 3 stars, colors 2 halves."}},
@@ -23,5 +23,5 @@
   {"n": 21, "say": "Halves and 2 quarters give the same.", "ask": "What is half of 20?", "look_for": {"right": "10 and 10: the same.", "mistake": "Writes 5 for 2/4 of 20."}},
   {"n": 22, "say": "The parts are smaller, so it is the same amount.", "ask": "Are quarters smaller than halves?", "look_for": {"right": "No. The parts are smaller. 2/4 and 1/2 cover the same amount.", "mistake": "Agrees with Tiny because 2/4 has more parts."}},
   {"n": 23, "say": "Take 2 of the 4 groups.", "ask": "What is 1/4 of 16?", "look_for": {"right": "8", "mistake": "Writes 4, taking only 1 group."}},
-  {"n": 24, "say": "Count the shaded quarters.", "ask": "How many quarters make 1 half?", "look_for": {"right": "2", "mistake": "Writes 1."}}
+  {"n": 24, "say": "Count the shaded quarters.", "ask": "How many quarters make 1 half?", "look_for": {"right": "2", "mistake": "Writes 1: copies the 1 from 1/2, not counting the shaded quarters."}}
  ]}

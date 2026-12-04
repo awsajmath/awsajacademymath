@@ -14,6 +14,6 @@
   {"n": 12, "say": "Do the problems on page 2.", "ask": "What do we do at night?", "look_for": {"right": "1: the pajamas (on the right) · 2: the bed to night (moon); the school to day (sun)", "mistake": "Circles the school for night."}},
   {"n": 13, "say": "Let's check our answers.", "ask": "Is school in the day or at night?", "look_for": {"right": "1: the pajamas (on the right) · 2: the bed to night (moon); the school to day (sun)", "mistake": "Draws both lines to the same sky."}},
   {"n": 14, "say": "Find the things we do at night.", "ask": "What do we do at night?", "look_for": {"right": "The pajamas and the bed.", "mistake": "Circles only one night picture."}},
-  {"n": 15, "say": "Find what we do in the day.", "ask": "When do we eat breakfast?", "look_for": {"right": "The breakfast bowl (on the right).", "mistake": "Circles the bed."}},
+  {"n": 15, "say": "Find what we do in the day.", "ask": "When do we eat breakfast?", "look_for": {"right": "The breakfast bowl (on the right).", "mistake": "Circles the bed: mixes up day and night."}},
   {"n": 16, "say": "Draw what you do at night.", "ask": "What do you do at night?", "look_for": {"right": "A night picture: sleeping, pajamas or a story.", "mistake": "Draws a day thing, like school."}}
  ]}

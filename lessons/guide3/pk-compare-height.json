@@ -1,7 +1,7 @@
 {"slug": "pk-compare-height",
  "slides": [
   {"n": 1, "say": "Today we find taller and shorter.", "ask": "How do we find the taller one?", "look_for": {"right": "Stand them on the same ground and look at the tops.", "mistake": "Says bigger, not taller."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 5, 6, 7?", "look_for": {"right": "1: 8 · 2: the square · 3: the brick · 4: 5", "mistake": "Says 6 or 9."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 5, 6, 7?", "look_for": {"right": "1: 8 · 2: the square · 3: the brick · 4: 5", "mistake": "Says 9: skips 8 when counting on."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many fruits in all?", "look_for": {"right": "1: 8 · 2: the square · 3: the brick · 4: 5", "mistake": "Counts only the apples and says 3."}},
   {"n": 4, "say": "Show me what you know.", "ask": "Which tower is tall?", "look_for": {"right": "A: the blue tower · B: the pink flower", "mistake": "Circles the short tower."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Which flower is short?", "look_for": {"right": "A: the blue tower · B: the pink flower", "mistake": "Circles the tall flower."}},

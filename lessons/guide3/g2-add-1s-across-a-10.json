@@ -25,7 +25,7 @@
    "ask": "What is 300 + 40 + 2?",
    "look_for": {
     "right": "1: 10 · 2: 48 · 3: 342 · 4: 40 dh",
-    "mistake": "Writing 30042."
+    "mistake": "Writes 30042 for box 3: writes the parts side by side, not 342."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 36 + 8?",
    "look_for": {
     "right": "40; 44",
-    "mistake": "Writing 314."
+    "mistake": "Writes 314: writes 3 tens and 14 ones without making a new ten."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 536 + 6?",
    "look_for": {
     "right": "+4 to 540, +2 to 542. 542.",
-    "mistake": "Writing 546."
+    "mistake": "Writes 546: jumps +4 to 540, then adds all 6 again."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 348 + 7?",
    "look_for": {
     "right": "+2 to 350, +5 to 355. 355.",
-    "mistake": "Writing 345 or 358."
+    "mistake": "Writes 3415: makes 15 ones but does not exchange 10 ones for a ten."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 58 + 5?",
    "look_for": {
     "right": "60; 63",
-    "mistake": "Writing 513."
+    "mistake": "Writes 513: writes 5 tens and 13 ones without making a new ten."
    }
   },
   {

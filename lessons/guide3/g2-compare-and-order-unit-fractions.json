@@ -79,7 +79,7 @@
    "ask": "Which is greater, 1 seventh or 1 fifth?",
    "look_for": {
     "right": "1/7 < 1/5",
-    "mistake": "Writing >."
+    "mistake": "Writes >: thinks 7 is more than 5, so 1/7 is bigger."
    }
   },
   {

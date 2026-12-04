@@ -34,7 +34,7 @@
    "ask": "What is 5 − 8?",
    "look_for": {
     "right": "5: −2 · 6: −3 · 7: −3 °C",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: does 8 − 5 instead and does not go past 0."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 1 − 4?",
    "look_for": {
     "right": "−3",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: does 4 − 1 instead and does not go past 0."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 1 − 4?",
    "look_for": {
     "right": "−3",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: does 4 − 1 instead and does not go past 0."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is −3 + 5?",
    "look_for": {
     "right": "2. 0.",
-    "mistake": "Writing −8."
+    "mistake": "Writes −8: counts 5 to the left, but adding moves right."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is −3 + 5?",
    "look_for": {
     "right": "2",
-    "mistake": "Writing −8 or 8."
+    "mistake": "Writes −8: counts 5 to the left, but adding moves right."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 2 − 6?",
    "look_for": {
     "right": "1: −4. 3. · 2: 10 degrees. 7 to 0 is 7, 0 to −3 is 3.",
-    "mistake": "Writing 4."
+    "mistake": "Writes 4: does 6 − 2 instead and does not go past 0."
    }
   },
   {

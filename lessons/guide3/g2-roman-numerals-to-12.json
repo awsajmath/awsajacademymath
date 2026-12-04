@@ -43,7 +43,7 @@
    "ask": "What is 1 less than 10?",
    "look_for": {
     "right": "A: 4 o’clock · B: half past 2 · C: 9",
-    "mistake": "Writing 11."
+    "mistake": "Writes 11 for C: counts on 1, not back."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "9 is 1 before 10, so the I goes first.",
+   "say": "Think about whether 9 is 1 more or 1 less than 10.",
    "ask": "Which Roman numeral is 9?",
    "look_for": {
     "right": "IX",
-    "mistake": "Circling XI."
+    "mistake": "Circles XI: thinks the I can go before or after the X."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Is IIII the right way to write 4?",
    "look_for": {
     "right": "1: 2, 5, 10 · 2: 8 · 3: 9 o’clock · 4: IV, VI, XI · 5: False · 4 = IV",
-    "mistake": "Writing IIII."
+    "mistake": "Circles True for 5: thinks 4 is 4 Is, like 3 is III."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "4 is IV and 6 is VI.",
+   "say": "Count along the number line, then write each numeral.",
    "ask": "What are the missing Roman numerals?",
    "look_for": {
     "right": "IV and VI",
-    "mistake": "Writing IIII."
+    "mistake": "Writes IIII for 4: adds 4 Is, not 1 before V."
    }
   },
   {

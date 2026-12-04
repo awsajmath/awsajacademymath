@@ -8,7 +8,7 @@
   {"n": 6, "say": "Count the intervals, not the marks; 4 equal intervals make quarters.", "ask": "What is 3 hops of 1/4 from 0?", "look_for": {"right": "3/4", "mistake": "Counts the marks and names fifths."}},
   {"n": 7, "say": "I hop the spaces from 0 to 1.", "ask": "How many hops from 0 to 1?", "look_for": {"right": "4 equal intervals; each interval is 1/4.", "mistake": "Says 5: counts all the marks."}},
   {"n": 8, "say": "I count the marks between 0 and 1, then the spaces.", "ask": "How many spaces do 4 marks make?", "look_for": {"right": "4 marks, 5 intervals: each is 1/5.", "mistake": "Writes 1/4: counts the marks."}},
-  {"n": 9, "say": "Each interval is 1 quarter, so I hop 3 from 0.", "ask": "How many intervals make the whole?", "look_for": {"right": "3/4", "mistake": "Writes 3/3 or 1/3."}},
+  {"n": 9, "say": "Each interval is 1 quarter, so I hop 3 from 0.", "ask": "How many intervals make the whole?", "look_for": {"right": "3/4", "mistake": "Writes 3/3: uses the 3 hops for both numbers, not the 4 intervals."}},
   {"n": 10, "say": "Label each interval with its fraction.", "ask": "How many equal intervals are there?", "look_for": {"right": "1/3 over each interval", "mistake": "Writes 1/3, 2/3, 3/3: counts up instead."}},
   {"n": 11, "say": "Draw marks at the dots to make 4 equal intervals.", "ask": "How many marks make 4 spaces?", "look_for": {"right": "3 marks, one at each dot.", "mistake": "Draws 4 marks and makes 5 spaces."}},
   {"n": 12, "say": "Mo says each interval is 1/5.", "ask": "Are the spaces the same size?", "look_for": {"right": "No, the intervals are not equal.", "mistake": "Says yes: counts 5 intervals but ignores their size."}},

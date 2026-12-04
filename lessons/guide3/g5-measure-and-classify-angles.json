@@ -34,7 +34,7 @@
    "ask": "How many degrees is a right angle?",
    "look_for": {
     "right": "5: 90 · 6: 180 · 7: 34",
-    "mistake": "Saying 180."
+    "mistake": "Says 180: mixes up a right angle with a straight line."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 180 − 146?",
    "look_for": {
     "right": "5: 90 · 6: 180 · 7: 34",
-    "mistake": "Writing 44."
+    "mistake": "Writes 44: counts on 4 to 150, then 40 more instead of 30."
    }
   },
   {
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "An acute angle is less than 90°.",
+   "say": "Let's remember how big an acute angle can be.",
    "ask": "Why is Mo wrong?",
    "look_for": {
     "right": "90; scale (the angle is 40°)",

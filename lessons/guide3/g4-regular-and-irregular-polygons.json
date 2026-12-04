@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "A regular octagon has 8 equal sides.",
+   "say": "A regular octagon has equal sides of 4 cm.",
    "ask": "How many sides, and what is the perimeter?",
    "look_for": {
     "right": "8 sides; 32 cm",

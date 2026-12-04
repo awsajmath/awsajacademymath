@@ -16,6 +16,6 @@
   {"n": 14, "say": "Let's check our answers.", "ask": "Which tree has zero apples?", "look_for": {"right": "1: the empty bowl (on the right) · 2: the tree with no apples (on the left)", "mistake": "Circles the tree with apples."}},
   {"n": 15, "say": "Find the picture that shows zero.", "ask": "Which picture shows zero?", "look_for": {"right": "The empty plate. There are zero dates.", "mistake": "Circles the full plate."}},
   {"n": 16, "say": "Look at each plate.", "ask": "Which plate has zero dates?", "look_for": {"right": "The empty plate (on the right).", "mistake": "Circles the plate with 3 dates."}},
-  {"n": 17, "say": "Find the number that means none.", "ask": "Which one is 0?", "look_for": {"right": "0 (in the middle)", "mistake": "Circles 5 or 3."}},
+  {"n": 17, "say": "Find the number that means none.", "ask": "Which one is 0?", "look_for": {"right": "0 (in the middle)", "mistake": "Circles 3: does not know 0 means none."}},
   {"n": 18, "say": "Find every picture that shows zero.", "ask": "How many fingers are up on the fist?", "look_for": {"right": "The empty five frame and the closed hand.", "mistake": "Misses the closed hand."}}
  ]}

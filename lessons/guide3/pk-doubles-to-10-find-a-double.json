@@ -17,6 +17,6 @@
   {"n": 15, "say": "Let's check our answers.", "ask": "What is double 5?", "look_for": {"right": "1: 6 · 2: 8 · 3: 10", "mistake": "Circles 8 for double 5."}},
   {"n": 16, "say": "Show double 4, then find the double card.", "ask": "What is double 4?", "look_for": {"right": "Double 4 is 8; 2 and 2 is a double.", "mistake": "Shows 4 and 1 more."}},
   {"n": 17, "say": "Look at the ladybugs.", "ask": "Which one is a double?", "look_for": {"right": "The ladybug with 3 and 3 (on the left).", "mistake": "Circles the one with more spots."}},
-  {"n": 18, "say": "Find every double.", "ask": "Which ones are doubles?", "look_for": {"right": "1 and 1, and 5 and 5.", "mistake": "Circles 2 and 3."}},
+  {"n": 18, "say": "Find every double.", "ask": "Which ones are doubles?", "look_for": {"right": "1 and 1, and 5 and 5.", "mistake": "Circles 2 and 3: does not check both sides are the same."}},
   {"n": 19, "say": "Find 2 cards that make a double.", "ask": "Which 2 cards are the same?", "look_for": {"right": "The two 5 cards: double 5 is 10.", "mistake": "Circles 2 and 3: next to each other."}}
  ]}

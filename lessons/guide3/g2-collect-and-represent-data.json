@@ -106,7 +106,7 @@
    "ask": "Is Dev's sentence true or false?",
    "look_for": {
     "right": "False. One key is for the whole graph.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: thinks the bus row and the car row need different keys."
    }
   },
   {

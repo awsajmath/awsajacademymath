@@ -25,7 +25,7 @@
    "ask": "Which number is the arrow at?",
    "look_for": {
     "right": "1: 75 dirhams · 2: 60 · 3: 600 · 4: 48",
-    "mistake": "Writing 6."
+    "mistake": "Writes 6 for box 3: reads the label without the hundreds."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How much shorter is the eraser?",
    "look_for": {
     "right": "7 − 3 = ? · ? = 4 inches",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: gives the eraser's length, not the difference."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How much shorter is the strip?",
    "look_for": {
     "right": "Bars: strip 55, board 90 · 90 − 55 = ? · ? = 35 cm",
-    "mistake": "Writing 45."
+    "mistake": "Writes 45: counts on from 55 to 100, not to 90."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "How much shorter is the card?",
    "look_for": {
     "right": "Bars: card 38, poster 75 · 75 − 38 = ? · ? = 37 cm",
-    "mistake": "Writing 43."
+    "mistake": "Writes 43: takes 5 from 8 in the ones, not regrouping."
    }
   },
   {

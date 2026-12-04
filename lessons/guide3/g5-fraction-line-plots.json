@@ -34,7 +34,7 @@
    "ask": "What is 1/4 + 1/4 + 1/4?",
    "look_for": {
     "right": "5: 3/4 inch · 6: 3/4 · 7: 4 (4 eighths)",
-    "mistake": "Writing 3/12."
+    "mistake": "Writes 3/12 for B: adds the tops and adds the bottoms."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 3 × 1/2?",
    "look_for": {
     "right": "3 × 1/2 = 1 1/2 liters",
-    "mistake": "Writing 3/6."
+    "mistake": "Writes 3/6: multiplies the top and the bottom by 3."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 4 × 1/4?",
    "look_for": {
     "right": "4 × 1/4 = 1 liter",
-    "mistake": "Writing 4/16."
+    "mistake": "Writes 4/16: multiplies the top and the bottom by 4."
    }
   },
   {

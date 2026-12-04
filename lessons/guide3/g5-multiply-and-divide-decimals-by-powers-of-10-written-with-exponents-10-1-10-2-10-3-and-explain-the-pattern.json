@@ -34,7 +34,7 @@
    "ask": "What is 10 × 10 × 10?",
    "look_for": {
     "right": "5: 1,000 · 6: 390 · 7: 0.73",
-    "mistake": "Writing 30."
+    "mistake": "Writes 30: adds 10 + 10 + 10 instead of multiplying."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 4.6 × 10²?",
    "look_for": {
     "right": "4.6 × 100 = 460",
-    "mistake": "Writing 4.600."
+    "mistake": "Writes 4.600: adds zeros after the point instead of moving the digits 2 places."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 7.25 × 10³?",
    "look_for": {
     "right": "72.5, 725, 7,250. Each time the exponent goes up by 1, the digits move 1 more place left.",
-    "mistake": "Writing 7.250."
+    "mistake": "Writes 7.250: adds a zero on the end instead of moving the digits 3 places."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Which is equal to 10³?",
    "look_for": {
     "right": "1: c) 1,000 (10 × 10 × 10) · 2: 750, 0.091, 20.6 · 3: True. False (149.3 ÷ 10¹ = 14.93). True.",
-    "mistake": "Choosing 30."
+    "mistake": "Chooses 30: reads 10³ as 10 × 3, not 10 × 10 × 10."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 6.3 × 10²?",
    "look_for": {
     "right": "1: 630 · 2: 0.045. 3 places to the right.",
-    "mistake": "Writing 6.300."
+    "mistake": "Writes 6.300: adds zeros after the point instead of moving the digits 2 places."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 3.4 × 10²?",
    "look_for": {
     "right": "340",
-    "mistake": "Writing 3.400."
+    "mistake": "Writes 34: moves the digits only 1 place, not 2."
    }
   },
   {

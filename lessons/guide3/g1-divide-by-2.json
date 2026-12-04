@@ -7,7 +7,7 @@
   {"n": 5, "say": "Tick each answer that matches.", "ask": "Are these groups of 2?", "look_for": {"right": "A: 6 · B: 12 · C: Yes", "mistake": "B: writes 8, adding 6 and 2."}},
   {"n": 6, "say": "Make groups of 2 or share into 2 equal groups.", "ask": "What is 8 ÷ 2?", "look_for": {"right": "4. 4 groups of 2, or 2 groups of 4.", "mistake": "Writes 6, taking away 2."}},
   {"n": 7, "say": "8 in groups of 2 makes 4 groups.", "ask": "How many bags are there?", "look_for": {"right": "4 groups of 2. 8 ÷ 2 = 4 bags.", "mistake": "Writes 2, the number in each bag."}},
-  {"n": 8, "say": "6 shared into 2 equal teams is 3 each.", "ask": "How many are in each team?", "look_for": {"right": "3 in each team. 6 ÷ 2 = 3.", "mistake": "Writes 2, the number of teams."}},
+  {"n": 8, "say": "Let's share the 6 children into 2 teams, one at a time.", "ask": "How many are in each team?", "look_for": {"right": "3 in each team. 6 ÷ 2 = 3.", "mistake": "Writes 2, the number of teams."}},
   {"n": 9, "say": "Count the jumps of 2 to 12.", "ask": "How many jumps of 2 make 12?", "look_for": {"right": "6 jumps. 12 ÷ 2 = 6.", "mistake": "Counts the marks and gets 12."}},
   {"n": 10, "say": "Circle groups of 2, then count the groups.", "ask": "How many groups of 2 are there?", "look_for": {"right": "7 groups of 2. 14 ÷ 2 = 7.", "mistake": "Writes 14, counting all the counters."}},
   {"n": 11, "say": "Multiply and divide use the same numbers.", "ask": "What is 10 ÷ 2?", "look_for": {"right": "2 × 5 = 10. 10 ÷ 2 = 5.", "mistake": "Writes 10 ÷ 2 = 8, taking away 2."}},

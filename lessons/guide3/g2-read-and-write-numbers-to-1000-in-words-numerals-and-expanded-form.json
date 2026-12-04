@@ -34,7 +34,7 @@
    "ask": "How many tens make 100?",
    "look_for": {
     "right": "A: 36 · B: 10 tens · C: 342",
-    "mistake": "Writing 100."
+    "mistake": "Writes 100 for B: copies the number, not counting the tens."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What number is 3 hundreds, 4 tens and 2 ones?",
    "look_for": {
     "right": "A: 36 · B: 10 tens · C: 342",
-    "mistake": "Writing 243."
+    "mistake": "Writes 243 for C: writes the ones first, reading the parts backward."
    }
   },
   {
@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "2 hundreds, 4 tens and 6 ones.",
+   "say": "Let's count the flats, the rods and the cubes.",
    "ask": "What is the number in expanded form?",
    "look_for": {
     "right": "246 · 200 + 40 + 6",
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "317 is three hundred and then seventeen.",
+   "say": "Say the hundreds first, then the last two digits.",
    "ask": "How do you write 317 in words?",
    "look_for": {
     "right": "three hundred seventeen",
@@ -79,7 +79,7 @@
    "ask": "What is the numeral?",
    "look_for": {
     "right": "508 · 500 + 8",
-    "mistake": "Writing 58."
+    "mistake": "Writes 58: leaves out the 0 that holds the tens place."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "4 hundreds, 2 tens and 3 ones.",
+   "say": "Listen for each place in the number words.",
    "ask": "What is four hundred twenty-three as a numeral?",
    "look_for": {
     "right": "423",
-    "mistake": "Writing 40023."
+    "mistake": "Writes 40023: writes 400 and 23 side by side."
    }
   },
   {
@@ -115,16 +115,16 @@
    "ask": "What is the numeral for 600 + 5?",
    "look_for": {
     "right": "605",
-    "mistake": "Writing 65."
+    "mistake": "Writes 65: leaves out the 0 that holds the tens place."
    }
   },
   {
    "n": 14,
-   "say": "Six hundred fifty is 6 hundreds and 5 tens.",
+   "say": "Listen for the tens word in six hundred fifty.",
    "ask": "Which numeral is six hundred fifty?",
    "look_for": {
     "right": "650",
-    "mistake": "Circling 615."
+    "mistake": "Circles 615: hears fifty as fifteen."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is the numeral in problem 1?",
    "look_for": {
     "right": "1: 153 · 2: 406 · 3: 271",
-    "mistake": "Writing 351."
+    "mistake": "Writes 351 for 1: reads the chart from the right."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the numeral in problem 2?",
    "look_for": {
     "right": "1: 153 · 2: 406 · 3: 271",
-    "mistake": "Writing 46."
+    "mistake": "Writes 46 for 2: leaves out the 0 that holds the tens place."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "4 hundreds, 2 tens and 3 ones.",
+   "say": "Listen for each place in the number words.",
    "ask": "What is four hundred twenty-three as a numeral?",
    "look_for": {
     "right": "423",
-    "mistake": "Writing 40023."
+    "mistake": "Writes 40023: writes 400 and 23 side by side."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "2 hundreds, 3 tens and 9 ones.",
+   "say": "Listen for each place in the number words.",
    "ask": "What is two hundred thirty-nine as a numeral?",
    "look_for": {
     "right": "239",
-    "mistake": "Writing 20039."
+    "mistake": "Writes 20039: writes 200 and 39 side by side."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "What is the numeral for 40 + 7 + 900?",
    "look_for": {
     "right": "947",
-    "mistake": "Writing 479."
+    "mistake": "Writes 479: writes the parts in the order given, not by place."
    }
   },
   {
@@ -232,7 +232,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. Three hundred four is 304.",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: writes 300 and 4 side by side."
    }
   },
   {
@@ -246,7 +246,7 @@
   },
   {
    "n": 28,
-   "say": "3 hundreds, 5 tens and 9 ones.",
+   "say": "Find what each digit in 359 is worth.",
    "ask": "What is 359 in expanded form?",
    "look_for": {
     "right": "300 + 50 + 9 · three hundred fifty-nine",
@@ -255,11 +255,11 @@
   },
   {
    "n": 29,
-   "say": "Six hundred fifty is 6 hundreds and 5 tens.",
+   "say": "Listen for the tens word in six hundred fifty.",
    "ask": "Which numeral is six hundred fifty?",
    "look_for": {
     "right": "650",
-    "mistake": "Circling 615."
+    "mistake": "Circles 615: hears fifty as fifteen."
    }
   },
   {
@@ -268,7 +268,7 @@
    "ask": "What is the numeral for 600 + 5?",
    "look_for": {
     "right": "605",
-    "mistake": "Writing 65."
+    "mistake": "Writes 65: leaves out the 0 that holds the tens place."
    }
   }
  ]

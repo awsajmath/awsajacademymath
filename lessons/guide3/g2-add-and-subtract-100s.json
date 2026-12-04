@@ -43,7 +43,7 @@
    "ask": "What number is 5 hundreds and 2 tens?",
    "look_for": {
     "right": "A: 3 · B: 4 · C: 520",
-    "mistake": "Writing 52 or 7."
+    "mistake": "Writes 52 for C: forgets the 0 in the ones place."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 434 + 200?",
    "look_for": {
     "right": "634",
-    "mistake": "Writing 454 or 436."
+    "mistake": "Writes 454: adds 2 tens, not 2 hundreds."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 634 − 400?",
    "look_for": {
     "right": "234",
-    "mistake": "Writing 594 or 630."
+    "mistake": "Writes 630: takes away 4 ones, not 4 hundreds."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is the missing number in 148 + ___ = 648?",
    "look_for": {
     "right": "500 · 200",
-    "mistake": "Writing 5 or 600."
+    "mistake": "Writes 5: gives the hundreds digit, not the number 500."
    }
   },
   {

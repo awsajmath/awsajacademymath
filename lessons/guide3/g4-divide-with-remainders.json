@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "The 6 students left need a bus too.",
+   "say": "Let's divide, then think about the students left over.",
    "ask": "How many minibuses are needed?",
    "look_for": {
     "right": "254 ÷ 8 = 31 r 6, so 32 minibuses",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "The 6 students left need a bus too.",
+   "say": "Let's divide, then think about the students left over.",
    "ask": "How many minibuses are needed?",
    "look_for": {
     "right": "254 ÷ 8 = 31 r 6, so 32 minibuses",

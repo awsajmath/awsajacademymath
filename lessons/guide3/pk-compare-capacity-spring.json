@@ -12,7 +12,7 @@
   {"n": 10, "say": "Let's fill the big glass with cups.", "ask": "How many cups fill it?", "look_for": {"right": "3 cupfuls.", "mistake": "Loses count of the cupfuls."}},
   {"n": 11, "say": "Look at the cupfuls for each glass.", "ask": "Which holds the most?", "look_for": {"right": "The big glass: 3 cupfuls is the most.", "mistake": "Picks the tall glass."}},
   {"n": 12, "say": "Put them in order, least to most.", "ask": "Which holds the least?", "look_for": {"right": "Mug (1 cupful), bottle (2), bucket (4).", "mistake": "Puts them in order by height."}},
-  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which one holds more?", "look_for": {"right": "1: the bucket · 2: the bowl (4 cupfuls)", "mistake": "Circles the mug."}},
+  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which one holds more?", "look_for": {"right": "1: the bucket · 2: the bowl (4 cupfuls)", "mistake": "Circles the mug: mixes up holds more and holds less."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "Which one holds the most?", "look_for": {"right": "1: the bucket · 2: the bowl (4 cupfuls)", "mistake": "Circles the tall glass."}},
   {"n": 15, "say": "Count the cups for each one.", "ask": "Which one holds the most?", "look_for": {"right": "The jug holds the most (4 cupfuls).", "mistake": "Picks the bottle because it is tallest."}},
   {"n": 16, "say": "Count the cups that fill the bowl.", "ask": "How many cups?", "look_for": {"right": "3.", "mistake": "Circles 2 or 4: misses or adds a cup."}},

@@ -34,7 +34,7 @@
    "ask": "What is 2 + 2 + 2?",
    "look_for": {
     "right": "A: 6 · B: 6 · C: 16",
-    "mistake": "Writing 222."
+    "mistake": "Writes 222 for A: writes the 2s side by side instead of adding."
    }
   },
   {

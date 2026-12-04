@@ -16,7 +16,7 @@
   {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "Which shape has the fewest sides?", "look_for": {"right": "1: A pentagon has 5 sides. A triangle has 3 sides. · 2: No. It has 4 sides. A triangle has 3 sides. · 3: A 6 · B 5 · C 8 · D 3. Order: D, B, A, C", "mistake": "Orders the shapes from most sides first."}},
   {"n": 15, "say": "Show me what you learned today on your own.", "ask": "How many sides are there?", "look_for": {"right": "It has 5 sides. It is a pentagon.", "mistake": "Says hexagon for a 5-sided shape."}},
   {"n": 16, "say": "Write the name and the number.", "ask": "How many sides does a square have?", "look_for": {"right": "A square has 4 sides.", "mistake": "Writes the number but not the name."}},
-  {"n": 17, "say": "6 sides has a special name.", "ask": "What do we call a shape with 6 sides?", "look_for": {"right": "A hexagon has 6 sides.", "mistake": "Calls it a pentagon."}},
+  {"n": 17, "say": "Count each side, then name the shape.", "ask": "What do we call a shape with 6 sides?", "look_for": {"right": "A hexagon has 6 sides.", "mistake": "Calls it a pentagon."}},
   {"n": 18, "say": "Some shapes with 4 sides do not look like squares.", "ask": "Does a tilted shape still have 4 sides?", "look_for": {"right": "B, C and F", "mistake": "Circles only the squares."}},
   {"n": 19, "say": "A hexagon can look strange, so count the sides.", "ask": "How many sides does shape A have?", "look_for": {"right": "A, C and D", "mistake": "Circles only the regular hexagon."}},
   {"n": 20, "say": "One stick is one side, so use all 15 sticks.", "ask": "What is 5 + 5 + 5?", "look_for": {"right": "e.g. 5 + 5 + 5 (3 pentagons), 3 + 4 + 8, 4 + 5 + 6 or 3 + 6 + 6", "mistake": "Uses fewer than 15 sticks."}},

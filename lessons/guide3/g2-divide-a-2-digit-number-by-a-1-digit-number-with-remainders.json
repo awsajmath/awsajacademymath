@@ -43,7 +43,7 @@
    "ask": "What is the multiple of 3 just below 25?",
    "look_for": {
     "right": "A: 5 · B: 6 · C: 24",
-    "mistake": "Writing 25."
+    "mistake": "Writes 27 for C: finds the multiple of 3 just above 25, not below."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "A remainder of 8 can make another group of 5.",
+   "say": "Look at Tiny's remainder and see if it makes another group of 5.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 8 is more than 5: make 1 more group. 23 ÷ 5 = 4 r 3.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: does not see that 8 left over makes another group of 5."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Which remainder is not possible?",
    "look_for": {
     "right": "c) 5 (5 is more than 4: it makes another group)",
-    "mistake": "Circling 3."
+    "mistake": "Circles 3: thinks 3 is too big, but 3 is less than 4."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Which remainder is not possible?",
    "look_for": {
     "right": "c) 5 (5 is more than 4: it makes another group)",
-    "mistake": "Circling 3."
+    "mistake": "Circles 3: thinks 3 is too big, but 3 is less than 4."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which remainders are possible?",
    "look_for": {
     "right": "a) 1 and b) 3 (a remainder is less than 4)",
-    "mistake": "Circling 5."
+    "mistake": "Circles 5 too: does not see that 5 makes another group of 4."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What is the missing number?",
    "look_for": {
     "right": "32 (6 × 5 = 30, 30 + 2 = 32)",
-    "mistake": "Writing 30."
+    "mistake": "Writes 30: finds 6 × 5 but forgets to add the remainder 2."
    }
   }
  ]

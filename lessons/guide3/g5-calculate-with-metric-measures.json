@@ -16,7 +16,7 @@
    "ask": "What is 1 fourth of 1,000?",
    "look_for": {
     "right": "1: 63 · 2: 5,213 · 3: 250 · 4: 426",
-    "mistake": "Writing 25 or 400."
+    "mistake": "Writes 4,000 for 3: multiplies 1,000 by 4 instead of dividing."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 1,704 ÷ 4?",
    "look_for": {
     "right": "1: 63 · 2: 5,213 · 3: 250 · 4: 426",
-    "mistake": "Writing 416 or 46."
+    "mistake": "Writes 401 for 4: drops the remainder 1 after 17 ÷ 4."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Change 0.5 L to 500 mL.",
+   "say": "Change both amounts into mL first.",
    "ask": "How much water is left?",
    "look_for": {
     "right": "0.5 L = 500 mL. 1,000 − 250 − 500 = 250 mL.",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "1 fourth of a liter is 250 mL.",
+   "say": "Change 1 fourth of a liter into mL first.",
    "ask": "How much in all?",
    "look_for": {
     "right": "1 fourth of a liter = 250 mL. 220 + 250 = 470 mL.",

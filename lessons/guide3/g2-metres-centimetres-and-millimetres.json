@@ -34,7 +34,7 @@
    "ask": "How many cm are in 1 m?",
    "look_for": {
     "right": "A: 10 mm · B: 100 cm · C: 1 m",
-    "mistake": "Writing 10."
+    "mistake": "Writes 10 for B: mixes up 1 m = 100 cm with 1 cm = 10 mm."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is the best unit for the field?",
    "look_for": {
     "right": "m",
-    "mistake": "Circling cm."
+    "mistake": "Circles cm: does not see the field is far longer than a ruler."
    }
   },
   {
@@ -97,21 +97,21 @@
    "ask": "What is the best unit for the ant?",
    "look_for": {
     "right": "mm",
-    "mistake": "Circling cm."
+    "mistake": "Circles cm: does not see the ant is shorter than 1 cm."
    }
   },
   {
    "n": 12,
-   "say": "10 mm make 1 cm.",
+   "say": "Count the small mm marks in 1 cm on a ruler.",
    "ask": "How many cm is 10 mm?",
    "look_for": {
     "right": "1",
-    "mistake": "Writing 10 or 100."
+    "mistake": "Writes 10: copies the mm number and does not change the unit."
    }
   },
   {
    "n": 13,
-   "say": "4 cm is 40 mm, and 40 is more than 6.",
+   "say": "Change 4 cm into mm, then compare.",
    "ask": "Which animal is longer?",
    "look_for": {
     "right": "40 mm, so the worm is longer",
@@ -124,7 +124,7 @@
    "ask": "What is the best unit for the door?",
    "look_for": {
     "right": "1: m · 2: cm · 3: > · 4: 100 · 5: 1 m = 100 cm, so Omar is taller",
-    "mistake": "Circling cm."
+    "mistake": "Circles cm for 1: does not see a door is about 2 m."
    }
   },
   {

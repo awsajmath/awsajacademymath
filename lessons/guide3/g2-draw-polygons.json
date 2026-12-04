@@ -106,7 +106,7 @@
    "ask": "What is the name of the shape?",
    "look_for": {
     "right": "pentagon (5 sides)",
-    "mistake": "Writing hexagon."
+    "mistake": "Writes hexagon: counts the side where it started twice."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. It makes a rectangle: 2 sides are 4 squares, 2 sides are 2 squares.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: thinks any shape with 4 square corners is a square."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is the name of the shape?",
    "look_for": {
     "right": "hexagon",
-    "mistake": "Writing pentagon."
+    "mistake": "Writes pentagon: misses one side when counting."
    }
   }
  ]

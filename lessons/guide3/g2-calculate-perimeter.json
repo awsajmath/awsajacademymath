@@ -97,7 +97,7 @@
    "ask": "Who is right, Rosie or Eva?",
    "look_for": {
     "right": "Eva. Rosie added only 2 sides. 6 + 4 + 6 + 4 = 20 cm.",
-    "mistake": "Choosing Rosie."
+    "mistake": "Chooses Rosie: adds only the 2 labeled sides, not all 4."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "The two long sides are 12 cm, so the short sides share 6 cm.",
+   "say": "Add the two long sides, then share what is left between the short sides.",
    "ask": "What is side a?",
    "look_for": {
     "right": "6 + 6 = 12. 18 − 12 = 6. 6 = 3 + 3, so a = 3 cm.",
@@ -151,7 +151,7 @@
    "ask": "What is the perimeter?",
    "look_for": {
     "right": "28 m (7 + 7 + 7 + 7)",
-    "mistake": "Writing 7 or 14."
+    "mistake": "Writes 14 m: adds only 2 sides, 7 + 7."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Change 20 mm to 2 cm first.",
+   "say": "Change mm to cm first, then add all 4 sides.",
    "ask": "What is the perimeter in cm?",
    "look_for": {
     "right": "20 mm = 2 cm. 5 + 2 + 5 + 2 = 14 cm.",

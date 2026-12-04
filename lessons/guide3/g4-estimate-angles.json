@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "Half of a right angle is 45°.",
+   "say": "The line cuts the right angle into 2 equal parts.",
    "ask": "What is angle a?",
    "look_for": {
     "right": "45",
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "135° is a right angle and half a right angle.",
+   "say": "I look for a right angle inside this angle first.",
    "ask": "About how big is the angle?",
    "look_for": {
     "right": "135 (accept 125 to 145)",

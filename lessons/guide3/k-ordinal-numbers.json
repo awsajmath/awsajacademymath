@@ -1,7 +1,7 @@
 {"slug": "k-ordinal-numbers",
  "slides": [
   {"n": 1, "say": "Today we will say positions in a line.", "ask": "What will we learn today?", "look_for": {"right": "I can say the position of a thing in a line.", "mistake": "Circles 3 cubes for “3rd”."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 3 + 3?", "look_for": {"right": "1: 6 · 2: the circle · 3: the apple · 4: 5", "mistake": "Writes 33."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 3 + 3?", "look_for": {"right": "1: 6 · 2: the circle · 3: the apple · 4: 5", "mistake": "Writes 33: writes 3 twice, not 3 + 3."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is lighter: the book or the apple?", "look_for": {"right": "1: 6 · 2: the circle · 3: the apple · 4: 5", "mistake": "Circles the book (the low side)."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "How many cubes are there?", "look_for": {"right": "A: 6 · B: 6 · C: the red car", "mistake": "Writes 5 or 7: skips a cube or counts one twice."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Which car is at the front?", "look_for": {"right": "A: 6 · B: 6 · C: the red car", "mistake": "Circles the green car."}},

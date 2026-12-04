@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we add more.", "ask": "What will we learn today?", "look_for": {"right": "Start with a group, add more and find how many now.", "mistake": "Counts all from 1 instead of counting on."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many counters are there?", "look_for": {"right": "1: 8 · 2: the triangle (3rd shape) · 3: 7 · 4: 27", "mistake": "Counts a counter twice."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the greater number: 7 or 4?", "look_for": {"right": "1: 8 · 2: the triangle (3rd shape) · 3: 7 · 4: 27", "mistake": "Circles 4."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the greater number: 7 or 4?", "look_for": {"right": "1: 8 · 2: the triangle (3rd shape) · 3: 7 · 4: 27", "mistake": "Circles 4: mixes up greater and smaller."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "A: 8 · B: 7 · C: 6", "mistake": "Starts again at 1."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "What is 1 more than 5?", "look_for": {"right": "A: 8 · B: 7 · C: 6", "mistake": "Writes 4 (1 less)."}},
   {"n": 6, "say": "Let's add more.", "ask": "What does “more” mean?", "look_for": {"right": "More means a bigger amount.", "mistake": "Thinks the new group is the answer."}},

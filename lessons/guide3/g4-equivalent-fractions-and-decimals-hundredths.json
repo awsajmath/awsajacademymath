@@ -79,7 +79,7 @@
    "ask": "What is 1 51/100 as a decimal?",
    "look_for": {
     "right": "1.51",
-    "mistake": "Writes 1.051 or 151."
+    "mistake": "Writes 151: drops the point between the whole and the hundredths."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What is 2 55/100 as a decimal?",
    "look_for": {
     "right": "2.55",
-    "mistake": "Writes 255 or 2.055."
+    "mistake": "Writes 2.055: adds a 0, so 55 hundredths becomes thousandths."
    }
   }
  ]

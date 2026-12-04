@@ -61,7 +61,7 @@
    "ask": "8 is how many more than 2?",
    "look_for": {
     "right": "6",
-    "mistake": "Saying 4."
+    "mistake": "Says 4: links 2 and 8 by multiplying (2 × 4 = 8), not adding."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "B has 4 bars of 3, and A has 1.",
+   "say": "Count how many copies of A fit in B.",
    "ask": "How many times the size of A is B?",
    "look_for": {
     "right": "4",

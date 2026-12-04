@@ -16,7 +16,7 @@
    "ask": "Which is greatest: 0.6, 0.06 or 0.66?",
    "look_for": {
     "right": "1: 36 · 2: 7/8 · 3: 0.66 · 4: 864",
-    "mistake": "Choosing 0.06 or 0.6."
+    "mistake": "Circles 0.6 for 3: sees 6 tenths in both and ignores the hundredths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How do you change 2/3 into twelfths?",
    "look_for": {
     "right": "5: 1 4/15 · 6: 8/12 · 7: 11/12",
-    "mistake": "Writing 2/12."
+    "mistake": "Writes 2/12 for B: changes the denominator but not the numerator."
    }
   },
   {

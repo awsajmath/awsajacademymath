@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we copy a shape picture.", "ask": "How do we make a copy?", "look_for": {"right": "The same shapes in the same places, turned the same way.", "mistake": "Uses the right shapes in the wrong places."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many stars?", "look_for": {"right": "1: 6 · 2: 5 ducks · 3: 20 · 4: the feather", "mistake": "Counts a star twice and says 7."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after 19?", "look_for": {"right": "1: 6 · 2: 5 ducks · 3: 20 · 4: the feather", "mistake": "Says 10 after 19."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "Which shape is the circle?", "look_for": {"right": "A: the circle (on the right) · B: the red triangle (at the top)", "mistake": "Circles the square."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which shape is the circle?", "look_for": {"right": "A: the circle (on the right) · B: the red triangle (at the top)", "mistake": "Circles the square: does not check if it is round."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Which shape is above the square?", "look_for": {"right": "A: the circle (on the right) · B: the red triangle (at the top)", "mistake": "Circles the circle below the square."}},
   {"n": 6, "say": "Use the same shapes in the same places.", "ask": "What does turn mean?", "look_for": {"right": "Spin the shape around.", "mistake": "Thinks a turned shape is a new shape."}},
   {"n": 7, "say": "I look at the dog.", "ask": "What shapes can you see?", "look_for": {"right": "A rectangle body, a circle head, triangle ears and tail.", "mistake": "Names the animal parts, not the shapes."}},

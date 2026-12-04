@@ -34,7 +34,7 @@
    "ask": "Which is greatest: 234, 432 or 324?",
    "look_for": {
     "right": "A: > · B: 432 · C: 5",
-    "mistake": "Circling 324."
+    "mistake": "Circles 324 for B: compares the ones digits, not the hundreds."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which numbers are greater than 450?",
    "look_for": {
     "right": "504, 499 and 540",
-    "mistake": "Circling 450."
+    "mistake": "Circles 450: thinks equal to 450 counts as greater."
    }
   },
   {
