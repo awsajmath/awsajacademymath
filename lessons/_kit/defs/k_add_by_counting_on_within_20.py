@@ -48,7 +48,7 @@ L = dict(
         dict(q=wq("How many?", nc(tfn(7, cell=34, frames=1)), "{B}"), a="7", slide="5 on the top row and 2 more. How many?"),
     ],
     intro=dict(
-        vocab=[("count on", "start at a number, say the next numbers"), ("more", "added on"), ("altogether", "all of them")],
+        vocab=[("count on", "start at a number, say the next numbers"), ("more", "added on"), ("in all", "all of them")],
         svg=line(3, 8, start=4, jumps=3, unit=70, fs=36),
         rule="Start on the first number. Do not count it again. Say the next number. One jump for each more.",
         stem="To work out ___ + ___, I will count on from ___.",
@@ -115,7 +115,7 @@ L["guide"] = guide(
     strands=["counting (fluency)", "take away (last week)", "number bonds (last month)", "shape (last term)"],
     checks=["Say the number after 6: 7.", "Count on: 6, 7, 8, 9.", "5 on the top row and 2 more: 7."],
     gate="if a child restarts at 1, stop. “Start at 4. Say the next 3 numbers.” Run the TA pre-teach (First, Then, Now with ten frames) before any adding.",
-    vocab=[("count on", "start at a number, say the next numbers"), ("more", "added on"), ("altogether", "all of them")],
+    vocab=[("count on", "start at a number, say the next numbers"), ("more", "added on"), ("in all", "all of them")],
     words=["“First there were ___. Then ___ more. What is the calculation?”", "“Which number will you count on from?”",
            "“Touch the start. Now say the NEXT number.”", "“Is it quicker to start at 2 or at 7? Why?”"],
     routine="See it → touch the start → say the next number → count on, one jump each → write it.",
@@ -130,12 +130,12 @@ L["guide"] = guide(
     skip="Protect: count on from a given number with the line or bar. Leave the ★★★ problems (Ali's error, missing number) for later.",
     exits=["7 + 3 = 10 on the line: counts on, one jump each.", "Counts on from 6 (the greater number): 8."],
     show="Show 5 + 4 on the line. Mo says 5, 6, 7, 8. Ron says 6, 7, 8, 9. “Who counted on correctly?” (Ron: 9.)",
-    stems="“To work out ___ + ___, I will count on from ___.” “I start on ___ and count on: ___, ___, ___.” “Now there are ___ altogether.”",
+    stems="“To work out ___ + ___, I will count on from ___.” “I start on ___ and count on: ___, ___, ___.” “Now there are ___ in all.”",
     support="0 to 10 number line, a ten frame with red and yellow counters, a bead string.",
 )
-L["learn_guide"] = gd(intro="In this part we learn 3 words: count on, more, altogether.",
-                      point="The first group is already counted, so we keep that number and only count the more. The last number we say is how many altogether.",
-                      ell="Pre-teach 3 words: count on (finger walks forward), more (hands add), altogether (arms around all).",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: count on, more, in all.",
+                      point="The first group is already counted, so we keep that number and only count the more. The last number we say is how many in all.",
+                      ell="Pre-teach 3 words: count on (finger walks forward), more (hands add), in all (arms around all).",
                       student="“To work out 4 + 3, I will count on from 4.” Choral, partner, alone.",
                       tier2="Number line on the desk. Ring the start number first. One finger up for each jump.")
 
@@ -201,7 +201,7 @@ attach(L, {
         N("In this problem Sam gets more shells.", "★ The bar shows 5 and 2 more: 7.",
           ["The blue part is 5.", "Count the yellow: 6, 7.", "Write 7."],
           "Point to “first” (blue) and “more” (yellow).", "Cubes: a stick of 5, then 2 loose.",
-          "Writing 2. Response: “How many altogether?”", tell="“Keep 5 in your head.”", tools=[NL(0, 10)]),
+          "Writing 2. Response: “How many in all?”", tell="“Keep 5 in your head.”", tools=[NL(0, 10)]),
         N("In this problem we draw 4 jumps from 4.", "★★ One jump for each more: 4 jumps land on 8.",
           ["4 is ringed.", "Draw 4 jumps.", "Say 5, 6, 7, 8.", "Write 8."],
           "Frame: “I will count on from 4.”", "Count the jumps on fingers.",

@@ -3,7 +3,7 @@ Sources: WRM Y3 Autumn Block 1 Step 9 teaching slides, worksheet, TA pre-teach a
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: a big hundreds / tens / ones
 chart with place value counters and base-10 blocks; one counter added or taken away in one column."""
 import svg
-from lessons import BOX, SBOX, _gd, coins_svg
+from lessons import BOX, SBOX, _gd, coins_svg, yes_no
 from defs._yb07 import (w4, fr, big, choices, vis, PV, warm_guide, guide_url, hto_chart, TF)
 
 W4, WARM = w4([
@@ -37,34 +37,34 @@ L = dict(
         stem="___ more than ___ is ___. The ___ digit changes.",
     ),
     ido=[
-        dict(prompt="Find 10 more and 100 more than 132.", svg=hto_chart(1, 3, 2),
+        dict(prompt="What is 10 more than 132? What is 100 more than 132?", svg=hto_chart(1, 3, 2),
              work=fr(f'10 more: {BOX}') + fr(f'100 more: {BOX}'), a="142 · 232",
              notes="DO: Add one 1 counter: 133. Take it off. Add one 10 counter: 142. Take it off. Add one 100 counter: 232. ASK each time: “Which digit changed?” SAY: “Always start from 132.”"),
-        dict(prompt="Find 1 less and 10 less than 354.", svg=hto_chart(3, 5, 4),
+        dict(prompt="What is 1 less than 354? What is 10 less than 354?", svg=hto_chart(3, 5, 4),
              work=fr(f'1 less: {BOX}') + fr(f'10 less: {BOX}'), a="353 · 344",
              notes="DO: Take away one counter from the right column each time, then put it back. SAY: “10 less than 354 is 344. The tens digit changes.”"),
-        dict(wide=True, prompt="Find 1 more than 239.", svg=hto_chart(2, 3, 9), work=fr(f'1 more than 239 is {BOX}'), a="240",
+        dict(wide=True, prompt="What is 1 more than 239?", svg=hto_chart(2, 3, 9), work=fr(f'1 more than 239 is {BOX}'), a="240",
              notes="THINK ALOUD: “Add 1 one: now there are 10 ones. 10 ones make 1 ten. Exchange: 4 tens, 0 ones.” SAY: “1 more than 239 is 240, not 2310.”"),
     ],
     wedo=[
-        dict(prompt="Find 10 more than 461.", svg=hto_chart(4, 6, 1), work=fr(f'10 more: {BOX}'), a="471",
+        dict(prompt="What is 10 more than 461?", svg=hto_chart(4, 6, 1), work=fr(f'10 more: {BOX}'), a="471",
              notes="ASK: “10 more. Which column?” (tens.) Add one 10 counter. “Which digit changed?”"),
-        dict(prompt="Find 100 less than 586.", svg=svg.base10_hto(5, 8, 6, s=6), work=fr(f'100 less: {BOX}'), a="486",
+        dict(prompt="What is 100 less than 586?", svg=svg.base10_hto(5, 8, 6, s=6), work=fr(f'100 less: {BOX}'), a="486",
              notes="ASK: “100 less. Which block do we take away?” (a flat.) Cross one out. Read 486."),
-        dict(prompt="Find 10 less than 208.", svg=hto_chart(2, 0, 8), work=fr(f'10 less: {BOX}'), a="198",
+        dict(prompt="What is 10 less than 208?", svg=hto_chart(2, 0, 8), work=fr(f'10 less: {BOX}'), a="198",
              notes="ASK: “Are there any tens?” (No.) “Exchange 1 hundred for 10 tens. Now take 1 ten away: 1 hundred, 9 tens, 8 ones: 198.”"),
-        dict(prompt="Find 1 less than 400.", work=big("400") + fr(f'1 less: {BOX}'), a="399",
+        dict(prompt="What is 1 less than 400?", work=big("400") + fr(f'1 less: {BOX}'), a="399",
              notes="Partners: “No ones, no tens. Exchange 1 hundred for 9 tens and 10 ones, then take 1 one.” Or count back: 400, 399."),
     ],
     youdo=[
-        dict(stars=1, prompt="Find 1 more than 325.", svg=hto_chart(3, 2, 5), work=fr(f'1 more: {BOX}'), a="326"),
-        dict(stars=1, prompt="Find 10 less than 547.", svg=svg.base10_hto(5, 4, 7, s=6), work=fr(f'10 less: {BOX}'), a="537"),
-        dict(stars=1, prompt="Find 100 more than 362.", svg=svg.base10_hto(3, 6, 2, s=6), work=fr(f'100 more: {BOX}'), a="462"),
+        dict(stars=1, prompt="What is 1 more than 325?", svg=hto_chart(3, 2, 5), work=fr(f'1 more: {BOX}'), a="326"),
+        dict(stars=1, prompt="What is 10 less than 547?", svg=svg.base10_hto(5, 4, 7, s=6), work=fr(f'10 less: {BOX}'), a="537"),
+        dict(stars=1, prompt="What is 100 more than 362?", svg=svg.base10_hto(3, 6, 2, s=6), work=fr(f'100 more: {BOX}'), a="462"),
         dict(stars=2, wide=True, prompt="Complete.", work=fr(f'1 more than 299 is {BOX}'), a="300"),
         dict(stars=2, wide=True, prompt="Complete.", work=fr(f'10 less than 504 is {BOX}'), a="494"),
-        dict(stars=2, prompt="Find 100 more than 718. Circle the digit that changes.", work=fr(f'100 more: {BOX}') + choices(["ones", "tens", "hundreds"]), a="818 · hundreds"),
+        dict(stars=2, prompt="What is 100 more than 718? Circle the digit that changes.", work=fr(f'100 more: {BOX}') + choices(["ones", "tens", "hundreds"]), a="818 · hundreds"),
         dict(stars=3, wide=True, prompt="Complete.", work=fr(f'10 more than {BOX} is 297'), a="287"),
-        dict(stars=3, wide=True, prompt="Circle True or False. Tiny says 1 more than 459 is 4510.", work=TF + fr(f'1 more than 459 is {BOX}'), a="False · 460"),
+        dict(stars=3, wide=True, prompt="Tiny says: “1 more than 459 is 4510.” Is Tiny right? Circle Yes or No.", work=yes_no() + fr(f'1 more than 459 is {BOX}'), a="No · 460"),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", work=fr(f'10 less than 109 is {BOX}'), a="99"),
@@ -82,7 +82,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Column addition or subtraction (this is place value). Changing more than one digit (except at a boundary).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, time, money, subtract tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1 more across a ten: 49 to 50.</li><li>10 less than a tens number.</li><li>Read a number on a hundreds / tens / ones chart.</li></ul>
-<div class="dnm"><b>Gate:</b> if 10 ones = 1 ten is not automatic, run the TA pre-teach: make 49 with counters, add 1, exchange 10 ones for a ten.</div>""",
+<div class="dnm"><b>Gate:</b> if 10 ones = 1 ten is not automatic, run the instructional assistant pre-teach: make 49 with counters, add 1, exchange 10 ones for a ten.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>more</b> = add: the number gets bigger</li><li><b>less</b> = take away: the number gets smaller</li><li><b>digit</b> = one symbol in a number: 0 to 9</li></ul>
 <h4>Teacher words</h4><ul><li>“Is it more or less? So do we add or take away?”</li><li>“1, 10 or 100: which column changes?”</li><li>“Which digit changed? Which stayed the same?”</li></ul>
 <h4>Routine</h4><p>Build it, decide more or less, find the column, add or take one counter, read the new number.</p>""",
@@ -101,7 +101,7 @@ L["warm_guide"] = warm_guide("Read every box aloud. Help: make 10 (6 + 4 + 4); t
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find 1 more than 49.", steps=["Add 1 one: 10 ones.", "Exchange 10 ones for 1 ten.", "Write 50."], tools=[PV(49)],
         point="1 more across a ten.", say="“10 ones make 1 ten.”", ell="Frame: “1 more than 49 is ___.”", tier2="Use 4 rods and 9 cubes. Add 1 cube.",
-        watch="Writing 410. Response: “10 ones make a ten. Exchange.”", stuck="Gate: run the TA pre-teach (49 + 1) with counters."),
+        watch="Writing 410. Response: “10 ones make a ten. Exchange.”", stuck="Gate: run the instructional assistant pre-teach (49 + 1) with counters."),
     _gd(intro="In this problem we find 10 less than 70.", steps=["Count back 10.", "7 tens take away 1 ten: 6 tens.", "Write 60."], tools=[PV(70)],
         point="10 less: the tens digit changes.", say="“Take away 1 ten.”", ell="Frame: “10 less than 70 is ___.”", tier2="Take 1 rod from 7 rods.", watch="Writing 69. Response: “10 less, not 1 less.”"),
     _gd(intro="In this problem we find the number with 2 hundreds, 4 tens and 1 one.", steps=["Hundreds: 2.", "Tens: 4. Ones: 1.", "Circle 241."], tools=[PV(241)],
@@ -153,9 +153,9 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we know the answer: 297.", steps=["297 is 10 more than the number.", "So the number is 10 less than 297.", "Write 287."], tools=[PV(297)],
         point="★★★ Work backwards.", tell="“The answer is 297. What was the start?”", ell="Frame: “10 more than ___ is 297.”", tier2="Build 297. Take away 1 ten.",
         watch="Writing 307. Response: “Check: is 10 more than 307 equal to 297?”", reveals="Uses the inverse. Skip if overloaded."),
-    _gd(intro="In this problem Tiny says 1 more than 459 is 4510.", steps=["Add 1 one: 10 ones.", "Exchange: 6 tens, 0 ones.", "Circle False. Write 460."], tools=[PV(459)],
+    _gd(intro="In this problem Tiny says 1 more than 459 is 4510.", steps=["Add 1 one: 10 ones.", "Exchange: 6 tens, 0 ones.", "Circle No. Write 460."], tools=[PV(459)],
         point="★★★ Spot the exchange mistake.", tell="“A place holds only one digit.”", ell="Frame: “Tiny is wrong. It is 460.”", tier2="Do it with counters.",
-        watch="Circling True. Response: “Is 4510 near 459?”", reveals="Exchanges at a boundary. Skip if overloaded."),
+        watch="Circling Yes. Response: “Is 4510 near 459?”", reveals="Exchanges at a boundary. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we find 10 less than 109.", steps=["No tens: exchange 1 hundred.", "Take away 1 ten: 99."], tools=[PV(109)],
@@ -370,10 +370,39 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[493, 494, 495], answer=494, correct_when='Shows 494 (number cards, arrow cards or base ten): 494', tool={'k': 'pvchart', 'digits': 504, 'show': 'hidden'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[817, 818, 819], answer=818, correct_when='Shows 818 (number cards, arrow cards or base ten): 818 · hundreds', tool={'k': 'pvchart', 'digits': 718, 'show': 'hidden'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[286, 287, 288], answer=287, correct_when='Shows 287 (number cards, arrow cards or base ten): 287', tool={'k': 'pvchart', 'digits': 297, 'show': 'hidden'}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False · 460', tool={'k': 'pvchart', 'digits': 459, 'show': 'hidden'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No · 460', tool={'k': 'pvchart', 'digits': 459, 'show': 'hidden'}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[98, 99, 100], answer=99, correct_when='Shows 99 (the number cards): 99', tool={'k': 'pvchart', 'digits': 109, 'show': 'hidden'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to part 1 with your number cards.', choices=[697, 698, 699], answer=698, correct_when='Shows 698 (number cards, arrow cards or base ten): 698 · ones', tool={'k': 'pvchart', 'digits': 699, 'show': 'hidden'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the changing digit is named; students write the new number
+add_problem(L, "wedo", dict(prompt="What is 10 more than 245?", svg=hto_chart(2, 4, 5),
+                            work=fr("Add 1 ten: 4 tens become 5 tens.") + fr(f'10 more: {BOX}'), a="255",
+                            notes="Partly worked: the first step (which digit changes) is done. Students write the new number."),
+            dict(intro="In this problem we finish the last step.", point="10 more adds 1 ten. The first line is done: 4 tens become 5 tens. The hundreds and ones stay: 255.",
+                 steps=["Read the first line together: add 1 ten.", "4 tens become 5 tens.", "The hundreds and ones stay the same. Students write 255."],
+                 say="“The first step is done. 4 tens become 5 tens. What is the new number?”", student="“10 more than 245 is 255.”",
+                 ell="Frame: “10 more than 245 is ___.”", tier2="Add one 10 counter to 245 on a chart.", watch="Writing 345 or 246. Response: “10 more. Which column?”",
+                 stuck="Reteach the prerequisite: 10 more on a hundred square: go down 1 row. Then do it on the chart.", tools=[PV(245)]),
+            dict(concrete=["Make 245 with counters on a chart.", "Add one 10 counter: 255."], visual=["Draw the chart. Change only the tens digit."],
+                 say="“Only the tens digit changes.”", tools=[PV(255)]),
+            best=[{"k": "pvchart", "digits": 245}, {"k": "base10", "a": 245, "b": 10, "op": "+"}],
+            tools=({"k": "base10", "a": 245, "b": 10, "op": "+"}, {"k": "pvchart", "digits": 255}),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the right number.', choices=[246, 255, 345], answer=255, correct_when='Points to or taps 255: 255', tool={'k': 'pvchart', 'digits': 245}),
+            at=0)
+_M = "Reteach the prerequisite: which column changes. 1 is ones, 10 is tens, 100 is hundreds. Add or take one counter in that column."
+_X = "Reteach the prerequisite: 10 ones make 1 ten (and 10 tens make 1 hundred). Make 49 with counters, add 1, exchange."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: count back in 10s on a hundred square."), (None, "Reteach the prerequisite: the order of the places. Put digit cards on an H T O chart.")],
+    "ido": [(None, _M), (None, _M), (None, _X)],
+    "wedo": [(None, None), (None, _M), (None, _M), (None, _X), (None, _X)],
+    "youdo": [(None, _M), (None, _M), (None, _M), (None, _X), (None, _X), (None, _M), (None, "Reteach the prerequisite: 10 less is the opposite of 10 more. Count back 10 on a hundred square."), (None, _X)],
+    "exit": [("“Read it yourself. Which column changes?”", _X), ("“Read it yourself. Which column changes?”", _X)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "What is ... more / less than ...?" problems

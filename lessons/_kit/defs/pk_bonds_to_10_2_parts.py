@@ -65,7 +65,7 @@ L = dict(
         dict(prompt="Count the strawberries. Show 2 parts for 2 children.",
              svg=stack(line_of("strawberry", 10, s=56, gap=12), plates2(6, 4, "strawberry", s=200, ps=44), gap=26),
              a="10 strawberries. 6 and 4: “6 and 4 are a bond to 10.”",
-             notes="Count the strawberries together: 10. SAY: 'Omar and Huda share them.' Move 6 onto one plate and 4 onto the other. "
+             notes="Count the strawberries together: 10. SAY: 'Omar and Mona share them.' Move 6 onto one plate and 4 onto the other. "
                    "'The whole is 10. 6 is a part and 4 is a part. 6 and 4 are a bond to 10.' Count all to check."),
         dict(prompt="Find a different way.", svg=plates2(8, 2, "strawberry", s=200, ps=44),
              a="8 and 2: “8 and 2 are a bond to 10.”",
@@ -81,7 +81,7 @@ L = dict(
              a="3 and 7 are a bond to 10",
              notes="10 strawberries to share. Put 3 on one plate. ASK: 'If 3 is a part, then the other part must be ...?' Count on from 3 to 10: 7. "
                    "All say: '3 and 7 are a bond to 10.'"),
-        dict(prompt="Count the gaps. Find how many more make 10.", svg=eggbox(6, total=10, per=5, s=66),
+        dict(prompt="Count the gaps. How many more make 10?", svg=eggbox(6, total=10, per=5, s=66),
              a="4 more: 6 and 4 are a bond to 10",
              notes="SAY: 'This egg box has 10 holes. 6 are full.' ASK: 'How many more to make 10?' Count the empty holes: 4. "
                    "Put them in: 'Now it is full. 6 and 4 are a bond to 10.'"),
@@ -400,3 +400,72 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Say: “___ and ___ make 10.” 8 and ___ make 10?', steps=[{'prompt': '___ and ... make 10.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': '8 and ___ make 10.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}], correct_when='Says it (or points while the adult says it): any two parts that make 10 (for example 6 and 4); the other part of 8 is 2', tool={'k': 'tenframe', 'count': 6, 'count2': 4}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+from defs._w07_k import _place as _pl, _size as _sz  # noqa: E402
+
+
+def _counted(pic, xs, labels, fs=30):
+    """the picture with numbers under it (x centers xs); a None label is a dashed ? box: the step children do."""
+    w, h = _sz(pic)
+    body = _pl(pic, 0, 0)
+    for x, t in zip(xs, labels):
+        if t is None:
+            body += (f'<rect x="{x-22}" y="{h+6}" width="44" height="44" rx="8" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="7 5"/>'
+                     f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>')
+        else:
+            body += f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{BLU}" text-anchor="middle">{t}</text>'
+    return svg._svg(w, h + 56, body)
+
+
+# decision 7: a partly worked We Do 1 (the I Do type): 10 strawberries are shared and the first plate is counted (7); children count the other part
+add_problem(L, "wedo", dict(prompt="10 strawberries on 2 plates. 7 and ___ make 10.", svg=_counted(plates2(7, 3, "strawberry", s=200, ps=44), [104, 342], ["7", None]),
+                            a="7 and 3 are a bond to 10",
+                            notes="Partly worked: the 10 strawberries are shared and the first plate is counted: 7. Children count the other plate. "
+                                  "SAY: 'This plate has 7. Count that plate.' (3) All say: '7 and 3 are a bond to 10.'"),
+            dict(intro="In this problem we finish the last step.", point="The whole is 10. One part is 7. Count the other part: 3. 7 and 3 are a bond to 10.",
+                 steps=["The whole is 10 strawberries.", "This plate is counted: 7.", "Children count the other plate: 3."],
+                 say="“This plate has 7. How many on that plate? What is the bond?”", student="“7 and 3 are a bond to 10.”",
+                 ell="Frame: “___ and ___ are a bond to 10.”", tier2="Put 10 cubes on 2 plates: 7 and 3. Count each plate.",
+                 watch="Saying 10 (counts both plates). Response: “10 is the whole. Count only that plate: 3.”",
+                 stuck="Reteach the prerequisite: a full ten frame is 10: fill a ten frame with counters, one in each box, and count to 10.",
+                 tools=[PW(7, 3), TF(7, 3)]),
+            _S(["Count 10 cubes.", "Put 7 on one plate.", "Put the rest on the other plate. Count: 3."], ["Color 7 boxes red and 3 yellow on a ten frame.", "The full frame is 10."],
+               "“7 and 3 are a bond to 10.”", [PW(7, 3), DC(7, 3)]),
+            best=[_M(7), _P(7, 3), _TF(7)], tools=(_M(7, kind="cube"), _TF(7)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show the other part on your fingers.', choices=[2, 3, 4], answer=3,
+                          correct_when='Shows 3 (fingers or the 3 card): 7 and 3 are a bond to 10', tool={'k': 'partmat', 'whole': 10, 'parts': [7, 3], 'start': 'whole'}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row: draw counters to make 10 (6, then 7 and 4 new)
+def _make10(n, at):
+    prob = dict(stars=1, prompt="Draw counters to make 10.", svg=_w(tenframe(n, s=66)), a=f"{10 - n} counters drawn; the ten frame is full")
+    note = dict(intro=f"In this problem we draw counters to make 10. There are {n}.", point=f"★ {n} and {10 - n} make 10. Draw 1 counter in each empty box.",
+                steps=[f"Count the counters: {n}.", "Draw 1 counter in each empty box.", f"Count the new counters: {10 - n}.", "The ten frame is full: 10."],
+                tell="“Draw 1 in each empty box.”", ell=f"Frame: “{n} and {10 - n} make 10.”", tier2=f"Put {n} real counters on a ten frame. Fill the empty boxes.",
+                watch="Drawing too many or too few. Response: “Is every box full? 1 counter in each box. No more.”",
+                stuck="Reteach the prerequisite: count on to 10: put a finger on the last counter and count the empty boxes on to 10.",
+                tools=[TF(n), PW(n, 10 - n)])
+    sup = _S([f"Put {n} counters on a ten frame.", "Put 1 counter in each empty box.", "Count all: 10."], ["Point to each empty box in the picture.", "Draw 1 counter in each."],
+             f"“{n} and {10 - n} make 10.”", [TF(n), {"k": "partwhole", "whole": 10, "parts": [n, "?"], "answer": 10 - n}])
+    add_problem(L, "youdo", prob, note, sup, best=[b.TF(n), _P(n), b.FG(n)], tools=(_TF(n), b.TF(n)),
+                nopencil=dict(mode='build', prompt='Put counters to make 10.', correct_when=f'Builds it: {10 - n} counters drawn; the ten frame is full', tool={'k': 'tenframe', 'count': n}),
+                at=at)
+
+
+_make10(7, 1)
+_make10(4, 2)
+# PK4 sheet page 2 holds 2 You Do problems beside the exit ticket: the first 2 ★ are on the sheet, the third ★ starts Extra Practice
+_T = "Reteach the prerequisite: a full ten frame is 10: fill a ten frame with counters, one in each box, and count to 10."
+_O = "Reteach the prerequisite: count on to 10: put a finger on the last counter and count the empty boxes on to 10."
+_W = "Reteach the prerequisite: parts and whole: put 6 cubes on 2 plates (4 and 2). Push them together and count all: 6."
+fill_teacher(L, {
+    "prereq": [(None, _W), (None, None)],
+    "ido": [(None, _T), (None, _W)],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: share fairly: give one cube to you, one to me, until all 10 are gone."), (None, _O), (None, _O), (None, _W)],
+    "youdo": [(None, _O), (None, None), (None, None), (None, _O), (None, _W), (None, _T)],
+    "exit": [("“Show me 2 parts of 10. Now 8 and how many make 10?”", _O)],
+})
+for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "Draw counters to make 10" (all that fit beside the exit ticket)

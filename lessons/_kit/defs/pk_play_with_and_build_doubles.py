@@ -45,7 +45,7 @@ L = dict(
              a="4", slide="Count 2 apples and 2 apples. Find how many."),
     ],
     intro=dict(
-        vocab=[("double", "the same number 2 times"), ("the same", "equal: no more, no fewer"), ("altogether", "put them together and count")],
+        vocab=[("double", "the same number 2 times"), ("the same", "equal: no more, no fewer"), ("in all", "put them together and count")],
         svg=side(_double(4, s=40), arrow(), tower(8, s=40, col=GRN), gap=24),
         rule="A double is 2 equal groups. Put them together and count.",
         stem="Double ___ is ___.",
@@ -80,7 +80,7 @@ L = dict(
         dict(stars=1, prompt="Circle the domino that shows a double.",
              svg=_w(stack(domino(2, 3, s=110), domino(4, 4, s=110), domino(1, 5, s=110), gap=30)),
              a="the middle domino (4 and 4)"),
-        dict(stars=2, prompt="Color the same tower. Circle how many altogether.",
+        dict(stars=2, prompt="Color the same tower. Circle how many in all.",
              svg=_w(stack(side(tower(3, s=68, col=RED), tower(0, s=68, empty=3), gap=50), numcards([5, 6, 7], **NC), gap=30)),   # s=68: the cubes to color stay at the PK number space in a half cell (sheet keeps its 2-page cap)
              a="3 cubes colored; circle 6 (double 3 is 6)"),
         dict(stars=3, prompt="Circle the number doubled to make 10.",
@@ -113,9 +113,9 @@ L["guide"] = {
 <h4>Key model</h4><p>2 equal cube towers, a ten frame with 5 and 5, ladybug wings and dominoes.</p>
 <h4>Avoid</h4><p>The × sign and “times 2”. Build and recall doubles with objects.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting dots (fluency), shapes (last term), length (last month), grouping (last week).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Find 2 towers that are the same.</li><li>2 and 2: how many altogether?</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Find 2 towers that are the same.</li><li>2 and 2: how many in all?</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot make 2 equal groups, recap Step 5: share between 2.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same number 2 times</li><li><b>the same</b> = equal: no more, no fewer</li><li><b>altogether</b> = put them together and count</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same number 2 times</li><li><b>the same</b> = equal: no more, no fewer</li><li><b>in all</b> = put them together and count</li></ul>
 <h4>Teacher words</h4><ul><li>“What is a double?”</li><li>“What is double ___?”</li><li>“How can you show me double ___?”</li></ul>
 <h4>Routine</h4><p>Build one group, build the same, join, count, say “Double ___ is ___”.</p>
 <h4>Resources</h4><p>Multilink cubes, ten frames and counters, dominoes, a 1 to 5 dice or spinner, bingo boards (1, 2, 3, 4), numeral cards 2 to 10, a caterpillar track (2, 4, 6, 8, 10).</p>""",
@@ -128,7 +128,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes, cubes or a ten frame)</h4><ul><li>“Show me double 4.” The child builds 4 and 4: “Double 4 is 8.”</li><li>If time: “This is 6. Which number was doubled?” “3. Double 3 is 6.”</li></ul>
 <h4>Show call</h4><p>Hold up a numeral card. “How can you show me this double? Which number was doubled?” A child builds it with cubes.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“Double ___ is ___.” “I can see ___ and ___.” “I can see ___ altogether.” “This is double ___.”</p>
+<h4>Sentence stems</h4><p>“Double ___ is ___.” “I can see ___ and ___.” “I can see ___ in all.” “This is double ___.”</p>
 <h4>Resources</h4><p>WRM Reception Summer Block 4 Step 6 slides (double bingo) and adult-led ideas (spinner and towers, caterpillar doubles, a doubles town), redrawn.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
@@ -137,7 +137,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; run a finger round each shape; lay 2 real pencils side by side; push real seeds into pairs.")
 L["learn_guide"] = _gd(intro="In this lesson we will build doubles.",
                        point="A double is 2 equal groups joined together.",
-                       ell="Pre-teach 3 words: double (hold up the same fingers on both hands), the same (two hands level), altogether (sweep hands together).",
+                       ell="Pre-teach 3 words: double (hold up the same fingers on both hands), the same (two hands level), in all (sweep hands together).",
                        student="“Double ___ is ___.” Rehearse: choral, partner, on your own.",
                        tier2="Keep the 2 towers side by side while children answer.")
 attach(L,
@@ -149,7 +149,7 @@ attach(L,
             watch="Circling the 2 and a 3. Response: “Count each one. Is 2 the same as 3?”"),
         _gd(intro="In this problem we put 2 and 2 together.", steps=["Count the first group: 2.", "Count the next group: 2.", "Count them all: 4. Circle 4."],
             tools=[{"k": "counters", "n": 4, "color": "red", "rows": 2}],
-            point="Push the 2 groups together. Count them all to find how many altogether.", say="“How many altogether?”", ell="Frame: “There are 4 altogether.”",
+            point="Push the 2 groups together. Count them all to find how many in all.", say="“How many in all?”", ell="Frame: “There are 4 in all.”",
             tier2="Push 2 and 2 real counters together and count.",
             watch="Circling 2. Response: “Count both groups. Touch each one.”",
             stuck="Gate: if combining 2 groups is not secure, count 2 hoops of objects together first."),
@@ -174,7 +174,7 @@ attach(L,
             tools=[{"k": "counters", "n": 6, "color": "red", "rows": 3}, {"k": "tenframe", "count": 6}],
             point="Both wings have 3, the same. 3 and 3 is 6, so double 3 is 6.", say="“Is it the same on both wings?”", student="“Double 3 is 6. I can see 3 and 3.”",
             ell="Frame: “I can see ___ and ___.”", tier2="Put a counter on each spot.",
-            watch="Counting one wing only. Response: “Count both wings. Altogether?”"),
+            watch="Counting one wing only. Response: “Count both wings. In all?”"),
         _gd(intro="In this problem we play bingo. The card is 8.",
             steps=["Look at the card: 8.", "Build 8 cubes.", "Make 2 equal towers: 4 and 4.", "Cover 4 on the board."],
             tools=[{"k": "objects", "kind": "cube", "n": 8, "color": "red"}, {"k": "counters", "n": 8, "color": "red", "rows": 4}],
@@ -206,7 +206,7 @@ attach(L,
             tools=[{"k": "objects", "kind": "cube", "n": 6, "color": "red"}, {"k": "tenframe", "count": 6}],
             point="★★ 2 towers of 3 are the same, a double. Count them all: 6.", ell="Frame: “I can see 3 and 3. Double 3 is 6.”", tier2="Build 2 real towers of 3.",
             tell="“Make it the same. Then count all.”",
-            watch="Circling 3. Response: “Count both towers. Altogether?”"),
+            watch="Circling 3. Response: “Count both towers. In all?”"),
         _gd(intro="In this problem we work back. This is 10. What was doubled?",
             steps=["Count out 10 cubes.", "Make 2 equal towers.", "Each tower has 5.", "Circle 5."],
             tools=[{"k": "tenframe", "count": 10}, {"k": "objects", "kind": "cube", "n": 10, "color": "red"}],

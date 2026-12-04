@@ -36,7 +36,7 @@ L = dict(
         dict(q=f'Count the apples.{V(line_of("apple", 5, s=62, gap=18))}', a="5", slide="Count the apples."),
     ],
     intro=dict(
-        vocab=[("whole", "all of them together"), ("part", "some of the whole"), ("altogether", "all together")],
+        vocab=[("whole", "all of them together"), ("part", "some of the whole"), ("in all", "count all of them")],
         svg=_loops(2, 3, "apple"),
         rule="A whole is made of parts.",
         stem="The whole is ___. ___ is a part and ___ is a part.",
@@ -49,7 +49,7 @@ L = dict(
         dict(prompt="Find the parts. The whole is 4.", svg=_loops(1, 3, "pear", s=80),
              a="1 is a part and 3 is a part. The whole is 4.",
              notes="SHOW the pears. ASK: 'How do you see it?' SAY: 'I see 1 and 3.' Loop each group. "
-                   "SAY: 'There are 4 altogether. The whole is 4.'"),
+                   "SAY: 'There are 4 in all. The whole is 4.'"),
     ],
     wedo=[
         dict(prompt="Count the bean bags in and out.", svg=bucket_in(3, 2),
@@ -101,7 +101,7 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes, 3 minutes. Read each question aloud; children point first, then circle. Review: 0, the rectangle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Flash 3 dots: “How many? Do not count.”</li><li>Count 5 apples.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot subitise small amounts, go back to Step 3 dot plates, 1 to 3 first.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of them together</li><li><b>part</b> = some of the whole</li><li><b>altogether</b> = all together</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of them together</li><li><b>part</b> = some of the whole</li><li><b>in all</b> = count all of them</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“What is the whole?”</li><li>“What are the parts?”</li></ul>
 <h4>Resources</h4><p>Real fruit or toys, hoops or string loops, 5 bean bags and a bucket (cauldron), two-color beans or counters in a cup, dabbers and paper, Room on the Broom (book).</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>5 apples: 2 and 3.</li><li>4 pears: 1 and 3.</li><li>Loop each part, say the stem.</li></ol>
@@ -129,7 +129,7 @@ for p, g in zip(L["prereq"], [
         tier2="Put a counter on each apple.", watch="Missing one. Response: “Put a counter on each one as you count. Is every apple covered?”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="A whole is made of parts.",
-                       ell="Pre-teach 3 words: whole (arms in a big circle), part (one hand), altogether (clap hands together).",
+                       ell="Pre-teach 3 words: whole (arms in a big circle), part (one hand), in all (clap hands together).",
                        student="“The whole is ___. ___ is a part and ___ is a part.” Rehearse: choral, partner, on your own.",
                        tier2="Move real objects into 2 hoops.")
 for p, g in zip(L["ido"], [
@@ -156,7 +156,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="We drop 5 beans and find the parts.",
         steps=["Shake and drop.", "Count the red: 4.", "Count the yellow: 1.", "Say: “The whole is 5.”"],
         tools=[{"k": "counters", "n": 5}],
-        point="Colors show the parts: 4 red and 1 yellow. All the beans are still 5, the whole.", say="“How many red? How many yellow? How many altogether?”", student="“4 is a part and 1 is a part.”",
+        point="Colors show the parts: 4 red and 1 yellow. All the beans are still 5, the whole.", say="“How many red? How many yellow? How many in all?”", student="“4 is a part and 1 is a part.”",
         ell="Frame: “___ red and ___ yellow.”", tier2="Sort the beans into 2 lines.",
         watch="Thinking the whole changed. Response: “We only dropped them. Count them all. Still 5.”"),
     _gd(intro="We find 3 parts.",
@@ -370,10 +370,81 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3', tool={'k': 'partwhole', 'whole': 3, 'parts': [1, 2]}),
         dict(mode='point', prompt='Point to each part.', correct_when='Points to or traces a loop round each group of 2', tool={'k': 'partmat', 'whole': 4, 'parts': [2, 2], 'start': 'whole'}),
-        dict(mode='build', prompt='Put a counter on 1 red.', correct_when='Builds it: 1 red and 4 yellow; the whole is 5', tool={'k': 'tenframe', 'count': 1, 'count2': 4, 'five': True}),
+        dict(mode='build', prompt='Build 1 red and 4 yellow.', correct_when='Builds it: 1 red and 4 yellow; the whole is 5', tool={'k': 'tenframe', 'count': 1, 'count2': 4, 'five': True}),
         dict(mode='build', prompt='Use counters on the ten frame to show the other part.', correct_when='Builds it: 4 dates drawn (1 and 4 make 5)', tool={'k': 'tenframe', 'count': 1, 'five': True}),
     ],
     "exit": [
         dict(mode='build', prompt='Show the parts of 5.', correct_when='Builds it: any 2 parts, for example 3 and 2: “The whole is 5. 3 is a part and 2 is a part.”', tool={'k': 'partmat', 'whole': 5, 'parts': [3, 2], 'start': 'whole'}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+from defs._pk_a import grid_of, loop_around, BLU  # noqa: E402
+from defs._w07_k import _place, _size  # noqa: E402
+
+
+def _counted(pic, xs, labels, fs=30):
+    """the picture with numbers under it (x centers xs); a None label is a dashed ? box: the step children do."""
+    w, h = _size(pic)
+    body = _place(pic, 0, 0)
+    for x, t in zip(xs, labels):
+        if t is None:
+            body += (f'<rect x="{x-22}" y="{h+6}" width="44" height="44" rx="8" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="7 5"/>'
+                     f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>')
+        else:
+            body += f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{BLU}" text-anchor="middle">{t}</text>'
+    return svg._svg(w, h + 56, body)
+
+
+# decision 7: a partly worked We Do 1 (the I Do type): the 2 parts are looped and the first part is counted (4); children count the other part
+_w1 = _size(loop_around(grid_of("plum", 4, per=2, s=80, gap=10)))[0]
+_w2 = _size(loop_around(grid_of("plum", 1, per=1, s=80, gap=10)))[0]
+add_problem(L, "wedo", dict(prompt="Find the parts. The whole is 5.", svg=_counted(_loops(4, 1, "plum", s=80), [_w1 / 2, _w1 + 40 + _w2 / 2], ["4", None]),
+                            a="4 is a part and 1 is a part. The whole is 5.",
+                            notes="Partly worked: the 2 parts are looped and the first part is counted: 4. Children count the other part. "
+                                  "SAY: 'The whole is 5. 4 is a part. How many in this part?' (1) All say: 'The whole is 5. 4 is a part and 1 is a part.'"),
+            dict(intro="In this problem we finish the last step.", point="The whole is 5. One part is 4. Count the other part: 1. 4 and 1 make 5.",
+                 steps=["The whole is 5 plums.", "Each part has a loop. This part is counted: 4.", "Children count the other part: 1."],
+                 say="“The whole is 5. 4 is a part. How many in the other part?”", student="“4 is a part and 1 is a part.”",
+                 ell="Frame: “___ is a part and ___ is a part.” One hand for each part.", tier2="Put 5 counters in 2 hoops: 4 and 1. Count each hoop.",
+                 watch="Saying 5 (counts the whole). Response: “5 is the whole. Count only this loop: 1.”",
+                 stuck="Reteach the prerequisite: count a small group: touch each one once and say one number for each. The last number is how many.",
+                 tools=[PW(5, 4, 1), DC(4, 1)]),
+            HOOP(4, 1, 5),
+            best=[_M(5, [4, 1]), _P(5, [4, 1]), b.FV(4, 1)], tools=(_M(5, [4, 1]), _DL(5, [4, 1])),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show the other part on your fingers.', choices=[1, 2, 3], answer=1,
+                          correct_when='Shows 1 (fingers or the 1 card): 4 is a part and 1 is a part. The whole is 5.', tool={'k': 'partwhole', 'whole': 5, 'parts': [4, 1]}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row: count the whole, circle the number (1 and 2, then 2 and 2, 3 and 2 new)
+def _whole(a, c, kind, nums, at):
+    w = a + c
+    prob = dict(stars=1, prompt="Count the whole. Circle the number.", svg=stack(_loops(a, c, kind, s=56), numcards(nums, w=56, h=70, fs=50, gap=14, write=False), gap=20), a=f"{w}")
+    note = dict(intro=f"In this problem we count 2 parts: {a} and {c}. How many in all?", point=f"★ {a} is a part and {c} is a part. Count all of them: the whole is {w}.",
+                steps=[f"Count this part: {a}.", f"Count that part: {c}.", f"Count all: {w}.", f"Circle {w}."],
+                tell="“Count all of them.”", ell=f"Frame: “The whole is {w}.”", tier2="Put a counter on each one, then count the counters.",
+                watch=f"Circling {max(a, c)} (one part). Response: “That is one part. The whole is all of them.”",
+                stuck="Reteach the prerequisite: count a small group: touch each one once and say one number for each. The last number is how many.",
+                tools=[PW(w, a, c), DC(a, c)])
+    add_problem(L, "youdo", prob, note, HOOP(a, c, w), best=[_P(w, [a, c]), _M(w, [a, c], start="parts"), b.FV(a, c)], tools=(_M(w, [a, c]), _DL(w, [a, c])),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=list(nums), answer=w,
+                              correct_when=f'Points to or taps {w}: {w}', tool={'k': 'partwhole', 'whole': w, 'parts': [a, c]}),
+                at=at)
+
+
+_whole(2, 2, "pear", [3, 4, 5], 1)
+_whole(3, 2, "plum", [4, 5, 6], 2)
+# PK4 sheet page 2 holds 2 You Do problems beside the exit ticket: the first 2 ★ are on the sheet, the third ★ starts Extra Practice
+_C = "Reteach the prerequisite: count a small group: touch each one once and say one number for each. The last number is how many."
+_S3 = "Reteach the prerequisite: see small groups without counting: flash 1, 2 and 3 dots on dice cards. Say how many."
+_Z = "Reteach the prerequisite: zero: an empty plate has 0. Show an empty hand: none."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, _C)],
+    "ido": [(None, _S3), (None, _S3)],
+    "wedo": [(None, None), (None, _C), (None, _C), (None, _S3), (None, _Z)],
+    "youdo": [(None, _C), (None, None), (None, None), (None, _S3), (None, _C), (None, "Reteach the prerequisite: count on to 5: put 1 counter down and add counters, 2, 3, 4, 5.")],
+    "exit": [("“Show me 2 parts of 5. What is the whole? What are the parts?”", _C)],
+})
+for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "Count the whole. Circle the number." (all that fit beside the exit ticket)

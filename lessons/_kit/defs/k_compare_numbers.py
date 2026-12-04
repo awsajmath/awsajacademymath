@@ -89,7 +89,7 @@ L["guide"] = guide(
     avoid="Ordering 3 or more numbers (next step). Only “bigger” or “smaller”: use greater than, less than, equal to.",
     strands=["counting (fluency)", "shape (last term)", "1 more (last month)", "number line (last week)"],
     checks=["Count a tower of 6 cubes.", "Circle the tower with more cubes (7, not 3).", "Name the sign for less than: &lt;."],
-    gate="if a child cannot say what &lt;, &gt; and = mean, stop. Run the TA pre-teach: build 2 towers, put a sign between them, read it aloud.",
+    gate="if a child cannot say what &lt;, &gt; and = mean, stop. Run the instructional assistant pre-teach: build 2 towers, put a sign between them, read it aloud.",
     vocab=[("greater than", "more"), ("less than", "fewer"), ("equal to", "the same")],
     words=["“Count each tower. Which is greater?”", "“The open side faces the greater number.”", "“Say it in words first, then write the sign.”",
            "“If 3 is less than 6, what else do we know?”"],
@@ -124,7 +124,7 @@ attach(L, {
           ["Count the first tower: 3.", "Count the second tower: 7.", "7 is more.", "Circle the 7 tower."],
           "Arms wide for “more”. Frame: “This tower has more.”", "Build both towers with real cubes and stand them side by side.",
           "Circling the shorter tower. Response: “Count each tower. Which number is more?”",
-          stuck="Gate: if “more” is not secure, run the TA pre-teach before the lesson.", tools=[{"k": "compare", "a": 3, "b": 7}]),
+          stuck="Gate: if “more” is not secure, run the instructional assistant pre-teach before the lesson.", tools=[{"k": "compare", "a": 3, "b": 7}]),
         N("In this problem we find the sign for less than.", "&lt; is less than: the small, closed side is next to the smaller number.",
           ["Look at each sign.", "Find the one that opens to the right: &lt;.", "Say: “less than.”", "Circle it."],
           "Read each sign aloud with you: less than, greater than, equal to.", "Match sign cards to word cards first.",
@@ -152,9 +152,9 @@ attach(L, {
           ["Count each frame: 8 and 6.", "Say: “8 is greater than 6.”", "Draw &gt; in the circle."],
           "Partner A says the sentence. Partner B writes the sign.", "Put real counters on 2 ten frames.",
           "Drawing &lt;. Response: “Point to 8. Is it greater? Open side to 8.”", tools=[{"k": "tenframe", "count": 8, "frames": 2, "count2": 6}, {"k": "compare", "a": 8, "b": 6}]),
-        N("In this problem we find the card that is not true.", "We test each card with cubes. A card is true only when the sign matches the towers.",
+        N("In this problem we find the card that is not true.", "We check each card with cubes. A card is true only when the sign matches the towers.",
           ["Build 8 and 4. Is 8 greater? Yes.", "Build 3 and 6. Is 3 greater? No.", "Build 7 and 10. Is 7 less? Yes.", "Circle 3 &gt; 6."],
-          "Thumbs up for true, thumbs down for false.", "Give cubes; test one card at a time, cover the others.",
+          "Thumbs up for true, thumbs down for false.", "Give cubes; check one card at a time, cover the others.",
           "Circling 7 &lt; 10 (thinks 7 is greater). Response: “Build 7 and 10. Which tower is taller?”", tools=[{"k": "compare", "a": 3, "b": 6}]),
         N("In this problem we compare 3 cars and 5 cars.", "Match the cars one to one: the row with cars left over has more, so 5 is greater.",
           ["Count the top row: 3.", "Count the bottom row: 5.", "Match the cars. 2 are left over.", "Write &lt;: 3 &lt; 5."],
@@ -450,3 +450,57 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the numbers it could be.', choices=[9, 7, 8, 2], answers=[7, 2], correct_when='Points to 7 and 2', tool={'k': 'numbertrack', 'from': 0, 'to': 10, 'marker': 8}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+
+
+def _tw(a, b, stars=None, done=False):
+    """the I Do 1 type: 2 cube towers with a write-in circle; write <, > or =. done: the words are written, students write the sign."""
+    word = "less than" if a < b else "greater than" if a > b else "equal to"
+    sign = "&lt;" if a < b else "&gt;" if a > b else "="
+    work = (fr(f"{a} is {word} {b}.") if done else "") + big(f"{a} {{B}} {b}")
+    p = dict(prompt="Count the cubes. Write &lt;, &gt; or =." if done else "Count. Write &lt;, &gt; or =.", svg=towers_sym(a, b), work=work, a=f"{a} {sign} {b}")
+    if stars: p["stars"] = stars
+    best = [CMP(a, b), {"k": "matchline", "a": a, "b": b, "kind_a": "apple", "kind_b": "apple", "mode": "towers"}, {"k": "cube", "towers": [a, b]}]
+    tools = ({"k": "cube", "towers": [a, b]}, CMP(a, b))
+    np = dict(mode='say', prompt='Say greater than, less than or equal to.', frame=f'{a} is ___ {b}.',
+              correct_when=f'Says it: {a} {sign.replace("&lt;", "<").replace("&gt;", ">")} {b} ({a} is {word} {b})', tool=CMP(a, b))
+    return p, TW(a, b, word), best, tools, np, word
+
+
+_MORE = "Reteach the prerequisite: more and fewer. Build 2 real towers side by side: which is taller?"
+_SIGN = "Reteach the prerequisite: the signs. Match sign cards to word cards: less than, greater than, equal to."
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 6 and 9 cubes, “6 is less than 9.” is written; students write the sign
+p, sup, best, tools, np, word = _tw(6, 9, done=True)
+p["notes"] = "Partly worked: the towers are counted and “6 is less than 9.” is written. Students draw &lt; in the circle."
+add_problem(L, "wedo", p,
+            dict(intro="In this problem we finish the last step.", point="6 is less than 9. The open side of the sign faces 9: 6 < 9.",
+                 steps=["Read the first line together: 6 is less than 9.", "Point to the greater number: 9. The open side faces 9.", "Students draw < in the circle."],
+                 say="“6 is less than 9. Which way does the sign open?”", student="“6 is less than 9.”",
+                 ell="Frame: “6 is less than 9.” Show the open side with your hands.", tier2="Build both towers with real cubes.",
+                 watch="Drawing >. Response: “Which number is greater? The open side faces it.”", stuck=_SIGN, tools=[CMP(6, 9)]),
+            sup, best=best, tools=tools, nopencil=np, at=0)
+# decision 7: 3 ★ problems of one type in a row (2 towers, write <, > or =): 5 and 9, and new 8 and 3, 2 and 6
+move(L, "youdo", 1, 0)
+for (a, b), at in (((8, 3), 1), ((2, 6), 2)):
+    p, sup, best, tools, np, word = _tw(a, b, stars=1)
+    add_problem(L, "youdo", p,
+                dict(intro=f"In this problem we compare {a} cubes and {b} cubes.", point=f"★ {a} is {word} {b}. The open side faces the greater number.",
+                     steps=[f"Count each tower: {a} and {b}.", f"Say: “{a} is {word} {b}.”", "Draw the sign."],
+                     tell="“Say it first. Then draw the sign.”", ell=f"Frame: “{a} is {word} {b}.”", tier2="Build both towers with real cubes.",
+                     watch="Drawing the sign the wrong way. Response: “Which number is greater? The open side faces it.”", stuck=_SIGN, tools=[CMP(a, b)]),
+                sup, best=best, tools=tools, nopencil=np, at=at)
+fill_teacher(L, {
+    "prereq": [("“Touch each cube once. How many?”", "Reteach the prerequisite: touch and count. Move each cube as you count."), ("“Count each tower. Which has more?”", None),
+               ("“Which sign is less than?”", "Reteach the prerequisite: the words greater and less. Point to the taller tower: greater.")],
+    "ido": [(None, _MORE), (None, "Reteach the prerequisite: number words. Match the word cards one to ten to number cards."), (None, _MORE)],
+    "wedo": [(None, None), ("“Count each frame. Say it, then write the sign.”", _MORE), ("“Build each card with cubes. Is it true?”", _SIGN),
+             ("“Match the cars. Which row has more?”", "Reteach the prerequisite: 1 to 1 matching. Draw lines from the top row to the bottom row."),
+             ("“4 is greater than what? Find a number less than 4.”", "Reteach the prerequisite: numbers less than 4. Count back on a track: 3, 2, 1, 0.")],
+    "youdo": [(None, _SIGN), (None, None), (None, None), (None, _MORE), (None, _MORE), (None, "Reteach the prerequisite: 0 means none. Show an empty ten frame."),
+              (None, _SIGN), (None, "Reteach the prerequisite: number words. Match seven to 7 with a word card."),
+              (None, "Reteach the prerequisite: numbers less than 5. Count back on a track from 5."), (None, _SIGN)],
+    "exit": [("“Read it yourself. Say it, then write the sign.”", _SIGN), ("“Read it yourself. Which numbers are less than 8?”", "Reteach the prerequisite: count back from 8 on a 0 to 10 track.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ “2 towers, write the sign” problems

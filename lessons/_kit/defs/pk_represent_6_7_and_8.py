@@ -30,7 +30,7 @@ L = dict(
     warm=[],
     prereq=[
         dict(q=f'Count the cars.{V(stack(line_of("car", 4, s=78, gap=18), line_of("car", 3, s=78, gap=18), gap=14))}', a="7", slide="Count the cars."),
-        dict(q=f'Find how many. Do not count.{V(tenframe(5, s=64))}', a="5 (a full row)", slide="Find how many. Do not count."),
+        dict(q=f'How many? Do not count.{V(tenframe(5, s=64))}', a="5 (a full row)", slide="How many? Do not count."),
     ],
     intro=dict(
         vocab=[("ten frame", "2 rows of 5 boxes"), ("row", "one line across"), ("represent", "show it another way")],
@@ -58,13 +58,13 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Count the counters. Circle the number.", svg=_w(side(tenframe(6, s=56), _nums(6, 7, 8), gap=40)), a="6"),
-        dict(stars=1, prompt="Color 7. Fill the top row first.", svg=_w(tenframe(0, s=64)), a="the top row (5) and 2 in the bottom row colored"),
+        dict(stars=1, prompt="Color 7. Fill the top row first.", svg=tenframe(0, s=64), a="the top row (5) and 2 in the bottom row colored"),
         dict(stars=2, prompt="Match the plate to the ten frame.", svg=match([dotplate(P8["4and4"], s=100), dotplate(P6["ring"], s=100)], [tenframe(6, s=40), tenframe(8, s=40)], gap=40, vgap=20),
              a="the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6"),
         dict(stars=3, prompt="Make 8. Draw more counters.", svg=_w(tenframe(6, s=64)), a="2 counters drawn in the bottom row (5 and 3 more = 8)"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Build 7 on the ten frame. 2. Find how many in the top row.", multistep=False, svg=side(dotplate(P7["flower"], s=170), arrow(70, 36), tenframe(0, s=70), gap=30),
+        dict(wide=True, prompt="1. Build 7 on the ten frame. 2. How many are in the top row?", multistep=False, svg=side(dotplate(P7["flower"], s=170), arrow(70, 36), tenframe(0, s=70), gap=30),
              work="", a="7: top row 5 and 2 below; the full top row is 5"),
     ],
 )
@@ -330,3 +330,52 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7: top row 5 and 2 below; the full top row is 5', tool={'k': 'tenframe', 'count': 7}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+
+# decision 7: a partly worked We Do 1 (the I Do type): the top row of the ten frame is already full (5); children put the last 3
+add_problem(L, "wedo", dict(prompt="Show the dots on the ten frame.", svg=side(dotplate(P8["4and4"], s=180), arrow(70, 36), tenframe(5, s=66), gap=24),
+                            a="8: the top row is full (5). Put 3 more: 6, 7, 8. “There are 8. 5 and 3 more.”",
+                            notes="Partly worked: the 8 dots are counted and the top row is full (5). Children put the last 3 counters below and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="The top row is full: 5. 8 dots, so count on 3 more below: 6, 7, 8.",
+                 steps=["Point to the full top row: “5.”", "A child puts 1 counter below for each number: 6, 7, 8.", "All say: “There are 8. 5 and 3 more.”"],
+                 say="“The top row is full. That is 5. We need 8. Count on: 6 ...”", student="“There are 8. 5 and 3 more.”",
+                 ell="Frame: “5 and ___ more.”", tier2="A real ten frame with 5 counters already on the top row.",
+                 watch="Counting the top row again from 1. Response: “A full row is 5. Start at 6.”",
+                 stuck="Reteach the prerequisite: a full row is 5. Fill one row with the child and say “5” without counting.", tools=[TFn(8)]),
+            _tf(8), best=F(8), tools=(TF(8), RK(8)),
+            nopencil=dict(mode='build', prompt='Put the last counters on the ten frame to show 8.', correct_when='Builds it: the top row (5) and 3 more below: 8', tool={'k': 'tenframe', 'count': 5}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row (color n, top row first): the 7, then a new 6 and a new 8
+move(L, "youdo", 1, 0)
+
+
+def _color(n, at):
+    m = n - 5
+    add_problem(L, "youdo", dict(stars=1, prompt=f"Color {n}. Fill the top row first.", svg=tenframe(0, s=64),
+                                 a=f"the top row (5) and {m} in the bottom row colored"),
+                dict(intro=f"In this problem we color {n} on the ten frame.", steps=["Color the top row: 5.", f"Color {m} more below.", f"Count: {n}."],
+                     point="★ Fill the top row first, left to right, so we can see 5.", ell=f"Frame: “5 and {m} more.”", tier2="Put real counters on the boxes first.",
+                     tell="“Top row first, left to right.”", watch="Coloring the bottom row first. Response: “Start at the top. Left to right.”",
+                     stuck="Reteach the prerequisite: a full row is 5. Fill the top row with counters, say “5”, then count on.", tools=[{"k": "tenframe", "count": n}]),
+                _tf(n), best=[TF(n), RK(n), NW(n)], tools=(TF(n), RK(n)),
+                nopencil=dict(mode='build', prompt=f'Use counters on the ten frame to show {n}.', correct_when=f'Builds it: the top row (5) and {m} in the bottom row', tool={'k': 'tenframe', 'count': n}),
+                at=at)
+
+
+_color(6, 1)
+_color(8, 2)
+_R5 = "Reteach the prerequisite: a full row is 5. Fill one row of a ten frame with the child and say “5” without counting."
+_C = "Reteach the prerequisite: touch and count to 8. Move each counter as you count it."
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: touch and count to 7. Move each counter as you count it."), (None, None)],
+    "ido": [(None, _R5), (None, _R5)],
+    "wedo": [(None, None), (None, _R5), (None, _C), (None, "Reteach the prerequisite: count in a ring. Put a sticker on the first dot, then count round to it."), (None, _R5)],
+    "youdo": [(None, _R5), (None, None), (None, None), (None, _R5), (None, _C), (None, "Reteach the prerequisite: count on from 6. Put 6 counters, then add 1 at a time: 7, 8.")],
+    "exit": [("“Build 7. The top row is full. How many is that?”", None)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Color n. Fill the top row first." problems

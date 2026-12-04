@@ -334,3 +334,55 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 (the slant), then 5 (the scattered plate), shown on fingers without ...', tool={'k': 'fingers', 'n': 5}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+# decision 7: a partly worked We Do 1 (the I Do type): the first plate is done (5 dots, 5 fingers); children show the second plate
+add_problem(L, "wedo", dict(prompt="Look at the dots. Show how many on your fingers.", svg=side(frame(side(P("5dice", 190), hand(5, 150), gap=24), pad=10), P("4sq", 220), gap=80),
+                            a="4. “I can see 4 without counting.”",
+                            notes="Partly worked: the first plate is done: 5 dots, 5 fingers. Flash the second plate (4 like a dice) for 2 seconds. Children show 4 fingers and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="The first plate is done: 5. We look at the next plate and just know: 2 and 2 is 4.",
+                 steps=["Point to the first plate and hand: “5 dots. 5 fingers.”", "Flash the second plate for 2 seconds.", "Children show 4 fingers. All say: “I can see 4 without counting.”"],
+                 say="“This one is done: 5. Look at the next plate. Do not count. How many?”", student="“4. I can see 4 without counting.”",
+                 ell="Frame: “I can see ___ without counting.”", tier2="Flash a real plate with 4 counters like a dice.",
+                 watch="Showing 5 (copies the first plate). Response: “Look again. 2 on top, 2 below.”",
+                 stuck="Reteach the prerequisite: see 1, 2 and 3 without counting. Flash dot plates of 2 and 3, then 2 and 2.", tools=[_F(4, "dice", [2, 2]), _FG(4)]),
+            _S(["Put 4 counters on a plate like a dice.", "Show it for 2 seconds. Hide it.", "Show 4 fingers."], ["Point to the first plate and hand: 5 and 5.", "Look at the next plate: 2 and 2."],
+               "“2 on top and 2 below. I just know: 4.”", [_F(4), _FG(4)]),
+            best=[FD(4, "dice", parts=[2, 2]), DC(4, "dice", parts=[2, 2]), FG(4)], tools=(FG(4), DC(4, "dice", parts=[2, 2])),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[3, 4, 5], answer=4,
+                          correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'dotcards', 'n': 4, 'layout': 'dice'}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row (color the plate with n dots): the 4, then a new 5 and a new 4
+def _color_plate(n, keys, pos, at):
+    add_problem(L, "youdo", dict(stars=1, prompt=f"Color the plate with {n} dots.", svg=side(*[P(k, 120) for k in keys], gap=40),
+                                 a=f"the {pos} plate ({n} dots)"),
+                dict(intro=f"In this problem we find the plate with {n} dots.", steps=["Look at each plate.", f"Find {n} without counting.", "Color that plate."],
+                     point=f"★ Look at the shape of the dots. {'2 and 2 is 4' if n == 4 else '5 can be 3 and 2'}. Then check by counting.",
+                     ell=f"Frame: “This plate has {n} dots.”", tier2="Cover all but one plate. Flash each one.", tell="“Look first. Then check.”",
+                     watch=f"Coloring the plate with {5 if n == 4 else 4}. Response: “Look again. How many on this plate?”",
+                     stuck="Reteach the prerequisite: see 1, 2 and 3 without counting. Then show 4 as 2 and 2, and 5 as 3 and 2.", tools=[_F(n), _FG(n)]),
+                _S([f"Put {n} counters on a real plate.", "Flash it. Show the fingers."], ["Point to each plate.", f"Find the one with {n}."], f"“I can see {n} without counting.”", [_F(n), _FG(n)]),
+                best=[DC(n), FD(n, "random"), FG(n)], tools=(bt.CT(n), DC(n)),
+                nopencil=dict(mode='point', prompt=f'Point to the plate with {n} dots.', choices=['left', 'right'], answer=pos, at=pos,
+                              correct_when=f'Points to the {pos} plate ({n} dots)', tool={'k': 'dotcards', 'n': n, 'layout': 'dice'}),
+                at=at)
+
+
+_color_plate(5, ["4sq", "5pyr"], "right", 1)
+_color_plate(4, ["4L", "5W"], "left", 2)
+_S45 = "Reteach the prerequisite: see 1, 2 and 3 without counting. Then show 4 as 2 and 2, and 5 as 3 and 2."
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: see 3 without counting. Flash a plate of 3 in a triangle."), (None, None)],
+    "ido": [(None, _S45), (None, _S45)],
+    "wedo": [(None, None), (None, _S45), (None, _S45), (None, "Reteach the prerequisite: the numerals 4 and 5. Match each card to that many fingers."),
+             (None, "Reteach the prerequisite: the numerals 1 to 5. Lay the cards in order and count along them.")],
+    "youdo": [(None, _S45), (None, None), (None, None), (None, "Reteach the prerequisite: show 3 and 5 on fingers. One hand is 5."), (None, _S45),
+              (None, "Reteach the prerequisite: make 5 with counters on a plate, then draw the same.")],
+    "exit": [("“Look. How many? Show me on your fingers.”", None)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Color the plate with ... dots" problems

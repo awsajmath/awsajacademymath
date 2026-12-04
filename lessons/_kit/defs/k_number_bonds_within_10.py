@@ -39,7 +39,7 @@ L = dict(
     prereq=[
         dict(q=f'Count the cubes.<div class="vis">{tower(4, 0, s=34)}</div><p class="big">{SBOX}</p>', a="4", slide="Count the cubes."),
         dict(q=f'Find the whole.<div class="vis">{svg.part_whole(None, [5, 3], r=24)}</div>', a="8", slide="The parts are 5 and 3. Find the whole."),
-        dict(q=f'Count them all.<div class="vis">{tf2(3, 7, cell=24)}</div><p class="big">{SBOX}</p>', a="10", slide="3 red and 7 yellow. How many altogether?"),
+        dict(q=f'Count them all.<div class="vis">{tf2(3, 7, cell=24)}</div><p class="big">{SBOX}</p>', a="10", slide="3 red and 7 yellow. How many in all?"),
     ],
     intro=dict(
         vocab=[("part", "some of it"), ("whole", "all of it"), ("number bond", "2 parts that make the whole")],
@@ -283,7 +283,7 @@ add_support(L, {
         S(["Put a counter on each dot: 4 and 5.", "Push all the counters together. Count: 9."], BV(4, 5), "“4 is a part. 5 is a part. The whole is 9.”", [{"k": "dotcards", "n": 9, "parts": [4, 5]}, PWT(9, 4, 5)]),
         S(["Put 8 red and 1 yellow counter on a ten frame.", "Count the counters, not the squares: 9."], ["Draw the ten frame.", "Cross the empty square. Count the dots: 9."], "“8 and 1 are a number bond to 9. The whole is 9, not 10.”", [{"k": "tenframe", "count": 9}, PWT(9, 8, 1)]),
         S(["Take 4 two-color counters.", "Turn some over. Say the parts.", "Turn them again: a new bond. Still 4."], ["Draw 4 circles.", "Color some red and some yellow.", "Draw 4 more and color them a new way."], "“The counters move between the parts. The whole stays 4.”", [{"k": "counters", "n": 4}, PWT(4, "?", "?")]),
-        S(["Build each sentence with 2 colors of cubes.", "Count each tower. Keep the towers of 5."], ["Draw dots for each sentence.", "Ring the ones with 5 dots."], "“A bond to 5 must make 5 altogether.”", [{"k": "counters", "n": 5}, PWT(5, "?", "?")]),
+        S(["Build each sentence with 2 colors of cubes.", "Count each tower. Keep the towers of 5."], ["Draw dots for each sentence.", "Ring the ones with 5 dots."], "“A bond to 5 must make 5 in all.”", [{"k": "counters", "n": 5}, PWT(5, "?", "?")]),
     ],
     "youdo": [
         S(["Put a counter on each dot: 4 and 3.", "Push them together. Count: 7."], BV(4, 3), "“4 and 3 are a number bond to 7.”", [{"k": "dotcards", "n": 7, "parts": [4, 3]}, PWT(7, 4, 3)]),

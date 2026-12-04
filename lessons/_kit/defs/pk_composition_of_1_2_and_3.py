@@ -29,7 +29,7 @@ L = dict(
         dict(q=f'How many dots? Show me on your fingers.{V(dplate(2, s=150))}', a="2 (shows 2 fingers)", slide="How many dots? Show me on your fingers."),
     ],
     intro=dict(
-        vocab=[("part", "one of the groups"), ("whole", "all of them together"), ("altogether", "how many in all")],
+        vocab=[("part", "one of the groups"), ("whole", "all of them together"), ("in all", "count all of them")],
         svg=fields(2, 1, s=60),
         rule="3 is made up of 2 and 1.",
         stem="___ is made up of ___ and ___.",
@@ -38,10 +38,10 @@ L = dict(
         dict(prompt="2 sheep. How many could go in each field?", svg=fields(1, 1, s=70),
              a="1 and 1. “2 is made up of 1 and 1.”",
              notes="Use 2 toy animals and 2 fields (paper or hoops). Count the whole first: 1, 2. Put 1 in each field. "
-                   "SAY: 'There is 1 here and 1 there, so there must be 2 altogether. 2 is made up of 1 and 1.' Then move one: 2 and 0."),
+                   "SAY: 'There is 1 here and 1 there, so there must be 2 in all. 2 is made up of 1 and 1.' Then move one: 2 and 0."),
         dict(prompt="3 sheep. How many could go in each field?", svg=fields(2, 1, s=70),
              a="2 and 1. “3 is made up of 2 and 1.”",
-             notes="Count 3 sheep. Put 2 in one field and 1 in the other. SAY: '3 is made up of 2 and 1.' Count them all again: 'Still 3 altogether.' "
+             notes="Count 3 sheep. Put 2 in one field and 1 in the other. SAY: '3 is made up of 2 and 1.' Count them all again: 'Still 3 in all.' "
                    "Move 1 sheep across: '1 and 2. Still 3.'"),
     ],
     wedo=[
@@ -60,7 +60,7 @@ L = dict(
         dict(prompt="3 children. Give 1 apple to each child.", svg=row(["apple"] * 3, s=90, gap=60),
              a="3 is made up of 1 and 1 and 1",
              notes="Show 3 apples. Give 1 apple to each of 3 children. SAY: '1 and 1 and 1. 3 is made up of 1 and 1 and 1.' "
-                   "Count all the apples: 'Still 3 altogether.'"),
+                   "Count all the apples: 'Still 3 in all.'"),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Draw 3 sheep in the 2 fields.", svg=fields(0, 0, w=300, h=125),
@@ -89,19 +89,19 @@ L["guide"] = guide(
     rotate="compare amounts, size",
     check=["Touch and count 3 cubes.", "See 2 dots and show 2 fingers."],
     gate="if a child cannot count 3 objects reliably, count real objects one by one and match to fingers first.",
-    words=["<b>part</b> = one of the groups", "<b>whole</b> = all of them together", "<b>altogether</b> = how many in all"],
-    tw=["“How many in each field?”", "“How many altogether?”", "“Can you find another way?”"],
+    words=["<b>part</b> = one of the groups", "<b>whole</b> = all of them together", "<b>in all</b> = count all of them"],
+    tw=["“How many in each field?”", "“How many in all?”", "“Can you find another way?”"],
     routine="Count the whole, split it into 2 groups, say the stem, move one, count the whole again.",
     ido_route=["2 sheep in 2 fields: 1 and 1, then 2 and 0.", "3 sheep: 2 and 1, then 1 and 2."],
     ido_watch=["<b>New way, new total:</b> “Count them all again. Still 3.”"],
     wedo="All 3 in one field (3 and 0), beanbags in 2 hoops, shake and drop counters, then 1 apple for each of 3 children.",
-    wedo_watch=["<b>Says a part, not the whole:</b> “That is one part. How many altogether?”"],
+    wedo_watch=["<b>Says a part, not the whole:</b> “That is one part. How many in all?”"],
     youdo="Read each prompt aloud. Counters (red and yellow) and toy animals on the tables. Check every child's first ★ problem.",
     skip="Protect: put 3 in 2 fields. Leave the new way (★★★) until 1 split of 3 is secure.",
-    exit_items=["Child puts 3 cubes in 2 hoops and says: “3 is made up of ___ and ___.”", "“Now make 3 a different way. Is it still 3 altogether?” (yes)"],
+    exit_items=["Child puts 3 cubes in 2 hoops and says: “3 is made up of ___ and ___.”", "“Now make 3 a different way. Is it still 3 in all?” (yes)"],
     showcall="Show 2 and 1, then 1 and 2. “Are they both 3? How do you know?”",
     sheet="Page 1: warm-up and check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
-    stems="“___ is made up of ___ and ___.” “There is ___ here and ___ there, so there must be ___ altogether.”",
+    stems="“___ is made up of ___ and ___.” “There is ___ here and ___ there, so there must be ___ in all.”",
     support="Real animals and 2 paper fields; count the whole again after each move.",
     resources="WRM Reception Autumn Block 3 Step 6 slides and adult-led ideas (a small world scene with 2 fields, shake and drop counters, hidden items, dominoes). "
               "Get ready: toy animals and 2 paper fields, 2 hoops, beanbags, double-sided counters, cubes, dominoes.",
@@ -109,7 +109,7 @@ L["guide"] = guide(
 L["warm_guide"] = WARM_GUIDE
 L["learn_guide"] = _gd(intro="In this lesson we will find the parts that make 2 and 3.",
                        point="A whole is made up of parts.",
-                       ell="Pre-teach 3 words: part (one hand), whole (both hands together), altogether (sweep over all).",
+                       ell="Pre-teach 3 words: part (one hand), whole (both hands together), in all (sweep over all).",
                        student="“___ is made up of ___ and ___.” Rehearse: choral, partner, on your own.",
                        tier2="Real objects in 2 hoops; count the whole every time.")
 PW = lambda w, a, b: [{"k": "partwhole", "whole": w, "parts": [a, b]}, {"k": "counters", "n": w, "color": "red"}]
@@ -125,11 +125,11 @@ attach(L, {
     ],
     "ido": [
         _gd(intro="There are 2 sheep and 2 fields.", steps=["Count the whole: 2.", "Put 1 in each field.", "Say: “2 is made up of 1 and 1.”"],
-            tools=PW(2, 1, 1), point="2 is made up of 1 and 1. Each field has a part; both fields together are the whole.", say="“How many in each field? How many altogether?”", student="“2 is made up of 1 and 1.”",
+            tools=PW(2, 1, 1), point="2 is made up of 1 and 1. Each field has a part; both fields together are the whole.", say="“How many in each field? How many in all?”", student="“2 is made up of 1 and 1.”",
             ell="One hand for each part, both hands for the whole.", tier2="Real animals in 2 hoops.",
-            watch="Saying 1 for the whole. Response: “That is one part. The whole is both fields. How many altogether?”"),
+            watch="Saying 1 for the whole. Response: “That is one part. The whole is both fields. How many in all?”"),
         _gd(intro="There are 3 sheep and 2 fields.", steps=["Count the whole: 3.", "Put 2 here and 1 there.", "Say: “3 is made up of 2 and 1.”", "Count all again: 3."],
-            tools=PW(3, 2, 1), point="3 is made up of 2 and 1. The sheep moved, but the whole is still 3.", say="“How many altogether? How do you know?”", student="“3 is made up of 2 and 1.”",
+            tools=PW(3, 2, 1), point="3 is made up of 2 and 1. The sheep moved, but the whole is still 3.", say="“How many in all? How do you know?”", student="“3 is made up of 2 and 1.”",
             ell="Frame: “___ is made up of ___ and ___.”", tier2="Move the animals by hand.",
             watch="Thinking a new split is a new total. Response: “Did any sheep go away? Count them all again. Still 3.”"),
     ],
@@ -141,28 +141,28 @@ attach(L, {
         _gd(intro="There are 3 beanbags and 2 hoops.", steps=["Throw the beanbags in.", "Count each hoop.", "Count all: 3.", "Say the stem."],
             tools=PW(3, 1, 2), point="Same whole, new parts: 1 and 2 also make 3.", say="“Can you find another way? Is it still 3? How do you know?”", student="“3 is made up of 1 and 2.”",
             ell="Partners say the frame together.", tier2="Place the beanbags by hand.",
-            watch="Counting only one hoop. Response: “That is one part. How many altogether?”"),
+            watch="Counting only one hoop. Response: “That is one part. How many in all?”"),
         _gd(intro="Shake and drop 3 counters.", steps=["Shake and drop.", "Count the red: 1.", "Count the yellow: 2.", "Say: “3 is made up of 1 and 2.”"],
-            tools=PW(3, 1, 2), point="The colors show the parts of 3: 1 red and 2 yellow. All the counters are the whole.", say="“How many red? How many yellow? How many altogether?”", student="“3 is made up of 1 and 2.”",
+            tools=PW(3, 1, 2), point="The colors show the parts of 3: 1 red and 2 yellow. All the counters are the whole.", say="“How many red? How many yellow? How many in all?”", student="“3 is made up of 1 and 2.”",
             ell="Name the colors first: red, yellow.", tier2="Sort the counters into 2 lines.",
             watch="Recounting all as red. Response: “Only the red ones are that part. How many red?”"),
         _gd(intro="There are 3 children. Each one gets 1 apple.", steps=["Give 1 apple to each child.", "Count: 1 and 1 and 1.", "Say: “3 is made up of 1 and 1 and 1.”"],
-            tools=[{"k": "partwhole", "whole": 3, "parts": [1, 1, 1]}, {"k": "counters", "n": 3, "color": "red"}], point="3 can have 3 parts: 1 and 1 and 1. Each child is a part; all the apples are the whole.", say="“How many apples altogether? How do you know?”",
+            tools=[{"k": "partwhole", "whole": 3, "parts": [1, 1, 1]}, {"k": "counters", "n": 3, "color": "red"}], point="3 can have 3 parts: 1 and 1 and 1. Each child is a part; all the apples are the whole.", say="“How many apples in all? How do you know?”",
             student="“3 is made up of 1 and 1 and 1.”", ell="Point to each child: “1 and 1 and 1.”", tier2="Act it out with real apples.",
             watch="Saying 1 for the whole. Response: “1 is one child's part. Count all the apples: 3.”"),
     ],
     "youdo": [
         _gd(intro="There are 3 sheep. Draw them in 2 fields.", steps=["Draw some sheep in the first field.", "Draw the rest in the next field.", "Count all: 3."],
-            tools=PW(3, 2, 1), point="Split 3 into 2 parts. Any split works if there are 3 sheep altogether.", ell="Frame: “3 is made up of ___ and ___.”", tier2="Draw dots for sheep; use counters first.",
+            tools=PW(3, 2, 1), point="Split 3 into 2 parts. Any split works if there are 3 sheep in all.", ell="Frame: “3 is made up of ___ and ___.”", tier2="Draw dots for sheep; use counters first.",
             tell="“3 sheep in all. Count them at the end.”", watch="Drawing 3 in each field. Response: “The whole is 3 sheep. Count them all.”"),
-        _gd(intro="Here are 2 plates of apples. How many altogether?", steps=["Count this plate: 1.", "Count that plate: 2.", "Count all: 3. Circle 3."],
+        _gd(intro="Here are 2 plates of apples. How many in all?", steps=["Count this plate: 1.", "Count that plate: 2.", "Count all: 3. Circle 3."],
             tools=PW(3, 1, 2), point="The whole is both parts together: 1 and 2 make 3.", ell="Frame: “There is 1 here and 2 there, so there are 3.”", tier2="Put a counter on each apple.",
-            tell="“Count all the apples.”", watch="Circling 2. Response: “That is one plate, one part. How many altogether?”"),
+            tell="“Count all the apples.”", watch="Circling 2. Response: “That is one plate, one part. How many in all?”"),
         _gd(intro="Here are 3 counters. Color them red and yellow.", steps=["Color some red.", "Color the rest yellow.", "Say: “3 is made up of ___ and ___.”"],
             tools=PW(3, 2, 1), point="★★ Make your own split of 3: each color is a part.", ell="Frame: “2 red and 1 yellow.”", tier2="Shake and drop real counters, then copy.",
             tell="“Use 2 colors.”", watch="Coloring all one color. Response: “That is 3 and 0. Can you use 2 colors to make 2 parts?”"),
         _gd(intro="Show 3 a different way.", steps=["Draw some dots on 1 plate.", "Draw the rest on the next plate.", "Count all: 3."],
-            tools=PW(3, 1, 2), point="★★★ Same whole, a new way: a new split, still 3 altogether.", ell="Frame: “3 is made up of ___ and ___.”", tier2="Use 3 counters on 2 paper plates.",
+            tools=PW(3, 1, 2), point="★★★ Same whole, a new way: a new split, still 3 in all.", ell="Frame: “3 is made up of ___ and ___.”", tier2="Use 3 counters on 2 paper plates.",
             tell="“3 dots in all.”", watch="Drawing 3 on each plate. Response: “3 is the whole. Count all the dots.”",
             reveals="Finds a second split of 3. Skip if overloaded."),
     ],
@@ -213,7 +213,7 @@ _add26(L, {
         (None, _S(["Put 2 toy sheep and 2 paper fields on the table.", "Put 1 sheep in each field.", "Count all: 2."], ["Draw 2 fields with 1 dot in each.", "Count all the dots: 2."],
                   "“1 here and 1 there. 2 is made up of 1 and 1.”", [PWT(2, 1, 1), DC(1, 1)])),
         (None, _S(["Put 3 toy sheep in 2 fields: 2 and 1.", "Move 1 sheep across: 1 and 2.", "Count all again: still 3."], ["Draw 2 dots and 1 dot.", "Loop each part. Count all: 3."],
-                  "“3 is made up of 2 and 1. Still 3 altogether.”", [PWT(3, 2, 1), DC(2, 1)])),
+                  "“3 is made up of 2 and 1. Still 3 in all.”", [PWT(3, 2, 1), DC(2, 1)])),
     ],
     "wedo": [
         (None, _S(["Put all 3 sheep in one field.", "Point to the empty field: none, 0."], ["Draw 3 dots in one field.", "Write 0 under the empty field."],
@@ -227,13 +227,13 @@ _add26(L, {
     ],
     "youdo": [
         (None, _S(["Put 3 counters in 2 paper fields.", "Count all: 3."], ["Draw a dot for each sheep.", "Count all the dots: 3."],
-                  "“Any way works. There are 3 sheep altogether.”", [PWT(3, 2, 1), PWT(3, 3, 0)])),
+                  "“Any way works. There are 3 sheep in all.”", [PWT(3, 2, 1), PWT(3, 3, 0)])),
         (None, _S(["Put 1 counter and 2 counters on 2 plates.", "Count all: 1, 2, 3."], ["Draw 1 dot and 2 dots.", "Count all the dots: 3."],
-                  "“1 and 2 make 3 altogether.”", [PWT(3, 1, 2), DC(1, 2)])),
+                  "“1 and 2 make 3 in all.”", [PWT(3, 1, 2), DC(1, 2)])),
         (None, _S(["Shake and drop 3 two-color counters.", "Copy the colors onto the circles."], ["Color some red and the rest yellow.", "Count each color, then all: 3."],
                   "“Each color is a part. 3 is the whole.”", [PWT(3, 2, 1), DC(2, 1)])),
         (None, _S(["Put 3 counters on 2 paper plates.", "Move one across to make a new way."], ["Draw dots on the plates: a new split.", "Count all: 3."],
-                  "“A new way. Still 3 altogether.”", [PWT(3, 1, 2), PWT(3, 0, 3)])),
+                  "“A new way. Still 3 in all.”", [PWT(3, 1, 2), PWT(3, 0, 3)])),
     ],
     "exit": [
         (None, _S(["Give the child 3 cubes and 2 hoops.", "Put the cubes in. Count each hoop, then all.", "Move one: still 3."], ["Draw 2 hoops.", "Draw the cubes in them. Count all: 3."],
@@ -342,10 +342,83 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='build', prompt='Put 3 counters in the 2 fields.', correct_when='Builds it: any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3', tool={'k': 'partmat', 'whole': 3, 'parts': [2, 1], 'start': 'whole', 'kind': 'sheep'}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many apples.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3', tool={'k': 'partwhole', 'whole': 3, 'parts': [1, 2]}),
-        dict(mode='build', prompt='Use counters to show the counters red and yellow.', correct_when='Builds it: any split of 3 into red and yellow, e.g. 2 red and 1 yellow', tool={'k': 'counters', 'n': 3}),
+        dict(mode='build', prompt='Show 3 counters as a red part and a yellow part.', correct_when='Builds it: any split of 3 into red and yellow, e.g. 2 red and 1 yellow', tool={'k': 'counters', 'n': 3}),
         dict(mode='build', prompt='Show 3 a different way.', correct_when='Builds it: a different split of 3 from the ★★ problem, e.g. 1 and 2', tool={'k': 'partmat', 'whole': 3, 'parts': [1, 2], 'start': 'whole'}),
     ],
     "exit": [
         dict(mode='build', prompt='Put 3 cubes in the 2 hoops.', correct_when='Builds it: any split, e.g. “3 is made up of 1 and 2.”', tool={'k': 'partmat', 'whole': 3, 'parts': [1, 2], 'start': 'whole', 'kind': 'cube'}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+import svg  # noqa: E402
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+from defs._w07_k import _place, _size  # noqa: E402
+_BLUE = "#2f6fd1"
+
+
+def _counted(pic, xs, labels, fs=30):
+    """the picture with numbers under it (x centers xs); a None label is a dashed ? box: the step children do."""
+    w, h = _size(pic)
+    body = _place(pic, 0, 0)
+    for x, t in zip(xs, labels):
+        if t is None:
+            body += (f'<rect x="{x-22}" y="{h+6}" width="44" height="44" rx="8" fill="white" stroke="{_BLUE}" stroke-width="3" stroke-dasharray="7 5"/>'
+                     f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{_BLUE}" text-anchor="middle">?</text>')
+        else:
+            body += f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{_BLUE}" text-anchor="middle">{t}</text>'
+    return svg._svg(w, h + 56, body)
+
+
+# decision 7: a partly worked We Do 1 (the I Do type): 3 sheep are in 2 fields and the first field is counted (1); children count the other field
+add_problem(L, "wedo", dict(prompt="3 sheep. How many are in each field?", svg=_counted(fields(1, 2, s=70), [119, 238 + 30 + 119], ["1", None]),
+                            a="1 and 2. “3 is made up of 1 and 2.”",
+                            notes="Partly worked: the 3 sheep are in 2 fields and the first field is counted: 1. Children count the other field. "
+                                  "SAY: '1 sheep here. How many there?' (2) All say: '3 is made up of 1 and 2.'"),
+            dict(intro="In this problem we finish the last step.", point="The whole is 3 sheep. 1 is in this field. Count the other field: 2. 3 is made up of 1 and 2.",
+                 steps=["The whole is 3 sheep.", "This field is counted: 1.", "Children count the other field: 2."],
+                 say="“1 sheep here. How many there? What is 3 made up of?”", student="“3 is made up of 1 and 2.”",
+                 ell="Frame: “3 is made up of ___ and ___.”", tier2="Put 3 toy animals in 2 paper fields: 1 and 2. Count each field.",
+                 watch="Saying 3 (counts the whole). Response: “3 is the whole. Count only that field: 2.”",
+                 stuck="Reteach the prerequisite: count to 3: touch each one once and say one number for each. The last number is how many.",
+                 tools=[PWT(3, 1, 2), DC(1, 2)]),
+            _S(["Put 3 toy sheep in 2 paper fields: 1 and 2.", "Count each field.", "Count all: still 3."], ["Draw 1 dot and 2 dots.", "Loop each part. Count all: 3."],
+               "“1 here and 2 there. 3 is made up of 1 and 2.”", [PWT(3, 1, 2), DC(1, 2)]),
+            best=[_M(3, [1, 2], kind="sheep"), _P(3, [1, 2]), _DL(3, [1, 2])], tools=(_M(3, [1, 2], kind="sheep"), _DL(3, [1, 2])),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many sheep are in the other field on your fingers.', choices=[1, 2, 3], answer=2,
+                          correct_when='Shows 2 (fingers or the 2 card): “3 is made up of 1 and 2.”', tool={'k': 'partmat', 'whole': 3, 'parts': [1, 2], 'start': 'whole', 'kind': 'sheep'}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row: count all the apples, circle the number (1 and 2, then 1 and 1, 2 and 1 new)
+def _apples(a, c, at):
+    w = a + c
+    prob = dict(stars=1, prompt="Count all the apples. Circle the number.", svg=stack(two_plates(a, c, kind="apple", s=56, pw=160), numcards([1, 2, 3], w=70, h=80, fs=56, gap=20), gap=24), a=f"{w}")
+    note = dict(intro=f"Here are 2 plates of apples. How many in all?", steps=[f"Count this plate: {a}.", f"Count that plate: {c}.", f"Count all: {w}. Circle {w}."],
+                point=f"★ The whole is both parts together: {a} and {c} make {w}.", ell=f"Frame: “There is {a} here and {c} there, so there are {w}.”", tier2="Put a counter on each apple.",
+                tell="“Count all the apples.”", watch=f"Circling {max(a, c)}. Response: “That is one plate, one part. How many in all?”",
+                stuck="Reteach the prerequisite: count to 3: touch each one once and say one number for each. The last number is how many.",
+                tools=[PWT(w, a, c), DC(a, c)])
+    sup = _S([f"Put {a} counter{'s' if a > 1 else ''} and {c} counter{'s' if c > 1 else ''} on 2 plates.", f"Count all: {', '.join(str(i + 1) for i in range(w))}."],
+             [f"Draw {a} dot{'s' if a > 1 else ''} and {c} dot{'s' if c > 1 else ''}.", f"Count all the dots: {w}."], f"“{a} and {c} make {w} in all.”", [PWT(w, a, c), DC(a, c)])
+    add_problem(L, "youdo", prob, note, sup, best=[_P(w, [a, c]), b.FV(a, c), _M(w, [a, c], kind="apple", start="parts")],
+                tools=(_M(w, [a, c], kind="apple", start="parts"), _DL(w, [a, c])),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many apples.', choices=[1, 2, 3], answer=w,
+                              correct_when=f'Points to or taps {w}: {w}', tool={'k': 'partwhole', 'whole': w, 'parts': [a, c]}),
+                at=at)
+
+
+move(L, "youdo", 1, 0)             # "Count all the apples" (★) first; "Draw 3 sheep in the 2 fields" (★, a whole row) follows the 3 of one type
+_apples(1, 1, 1)
+_apples(2, 1, 2)
+# PK4 sheet page 2 holds 2 You Do problems beside the exit ticket: the first 2 ★ are on the sheet, the third ★ starts Extra Practice
+_C = "Reteach the prerequisite: count to 3: touch each one once and say one number for each. The last number is how many."
+_Z = "Reteach the prerequisite: zero: an empty field has 0. Show an empty hand: none."
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: one touch, one number: count 3 cubes, moving each one as you say its number."), (None, None)],
+    "ido": [(None, _C), (None, _C)],
+    "wedo": [(None, None), (None, _Z), (None, _C), (None, _C), (None, "Reteach the prerequisite: one for each: give 1 cube to each child. Count the cubes.")],
+    "youdo": [(None, _C), (None, None), (None, None), (None, _C), (None, _C), (None, _C)],
+    "exit": [("“Put 3 cubes in the 2 hoops. How many here? How many there? What is 3 made up of?”", _C)],
+})
+for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "Count all the apples. Circle the number." (all that fit beside the exit ticket)

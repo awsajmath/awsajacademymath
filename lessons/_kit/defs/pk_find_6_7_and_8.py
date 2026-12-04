@@ -25,14 +25,14 @@ L = dict(
         dict(q=f'Circle the 5.{V(numcards([4, 5, 2], w=70, h=80, fs=56, gap=30, write=False))}', a="the middle card (5)", slide="Circle the 5."),
     ],
     intro=dict(
-        vocab=[("how many", "count them: the last number we say"), ("altogether", "all of them"), ("same", "an equal amount")],
+        vocab=[("how many", "count them: the last number we say"), ("in all", "all of them"), ("same", "an equal amount")],
         svg=side(tenframe(6, s=70), F(grid_of("chick", 7, per=4, s=48, gap=10)), hands(8, s=100), gap=40),
         rule="Touch and count. The last number tells how many.",
         stem="There are ___.",
     ),
     ido=[
         dict(prompt="How many can you see?", svg=tenframe(8, s=100), a="8. “I can see 8.”",
-             notes="SAY: 'How many counters?' Touch and count: 1 to 8. SAY: 'The last number is 8. There are 8 altogether.' "
+             notes="SAY: 'How many counters?' Touch and count: 1 to 8. SAY: 'The last number is 8. There are 8 in all.' "
                    "All say: 'I can see 8.' Point out the full top row: 5, then 6, 7, 8."),
         dict(prompt="There are 6 chicks. Is the dice 6 too?", svg=side(F(grid_of("chick", 6, per=3, s=70, gap=16)), F(die(6, s=150), pad=8), gap=60),
              a="Yes. 6 chicks and 6 dots: both 6.",
@@ -43,7 +43,7 @@ L = dict(
         dict(prompt="Count the fingers. How many?", svg=hands(7, s=150), a="7. “There are 7 fingers.”",
              notes="Children hold up 5 fingers, then 2 more. Count together: 1 to 7. All say: 'There are 7 fingers.'"),
         dict(prompt="Count the pencils. How many?", svg=pot(8, s=70), a="8. “There are 8 pencils.”",
-             notes="A child points to each pencil while the class counts. ASK: 'How many altogether?' All say: 'There are 8 pencils.'"),
+             notes="A child points to each pencil while the class counts. ASK: 'How many in all?' All say: 'There are 8 pencils.'"),
         dict(prompt="Sort the cards: 6, 7 or 8?", svg=stack(side(card(tenframe(7, s=40), size=170), card(die(6, s=110), size=170), card(grid_of("chick", 8, per=4, s=36, gap=8), size=170), gap=30),
                                                              numcards([6, 7, 8], w=80, h=90, fs=60, gap=110, write=False), gap=30),
              a="ten frame: 7; dice: 6; chicks: 8",
@@ -91,20 +91,20 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: dots (fluency), see 5 as 3 and 2 (last week), day and night (last month), position (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 5 ducks.</li><li>Point to the numeral 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count 5 objects with one touch each, stay inside 5: count 5 objects into a bowl together.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>how many</b> = count them: the last number we say</li><li><b>altogether</b> = all of them</li><li><b>same</b> = an equal amount</li></ul>
-<h4>Teacher words</h4><ul><li>“How many can you see?”</li><li>“How many altogether?”</li><li>“Where else can you find 7?”</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>how many</b> = count them: the last number we say</li><li><b>in all</b> = all of them</li><li><b>same</b> = an equal amount</li></ul>
+<h4>Teacher words</h4><ul><li>“How many can you see?”</li><li>“How many in all?”</li><li>“Where else can you find 7?”</li></ul>
 <h4>Routine</h4><p>Touch, count, say the last number, say the stem.</p>
 <h4>Resources</h4><p>Ten frames, counters, dice, picture cards of 6, 7 and 8, 3 hoops, numeral cards 6, 7, 8, a pencil pot, buttons.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Count 8 on a ten frame: “I can see 8.”</li><li>6 chicks and a dice of 6: both 6.</li></ol>
 <h4>Watch for</h4><ul><li><b>Recounts to answer “how many”:</b> “You said 8 last. There are 8.”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Count 7 fingers, 8 pencils, sort cards into 6, 7 and 8 hoops, count out 6 from a pile.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>We Do 1 is partly worked: the top row of a ten frame is counted (1 to 5); children count on 6, 7 and circle 7. Then count 7 fingers, 8 pencils, sort cards into 6, 7 and 8 hoops, count out 6 from a pile.</p>
 <h4>Watch for</h4><ul><li><b>Spread out means more:</b> spread 6 buttons, then bunch them. “Count: still 6.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Counters and a ten frame on each table.</p>
-<h4>Skip if overloaded</h4><p>Protect: count and circle the number. Leave the coloring (★★) and matching (★★★) until counting to 8 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>The child counts the dots on the plate and points to 6.</li><li>The child counts out 8 cubes from a pile: “There are 8 altogether.”</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (count, then circle the number). Leave the ten frame of 8, the coloring and the matching (Extra Practice) until counting to 8 is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>The child counts the dots on the plate and points to 6.</li><li>The child counts out 8 cubes from a pile: “There are 8 in all.”</li></ul>
 <h4>Show call</h4><p>Flash a dot plate of 7. “How many? Where else can you find 7 in the room?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“There are ___.” “I can see ___.” “There are ___ altogether.”</p>
+<h4>Sentence stems</h4><p>“There are ___.” “I can see ___.” “There are ___ in all.”</p>
 <h4>Resources</h4><p>WRM Reception Spring Block 3 Step 1 slides and adult-led ideas (picture cards and three hoops), redrawn.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
@@ -113,7 +113,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; cover the 2 and say 3; look out of the window; use a real table and a toy cat.")
 L["learn_guide"] = _gd(intro="In this lesson we will find 6, 7 and 8.",
                        point="We count to find how many. The last number tells how many.",
-                       ell="Pre-teach 3 words: how many (open hands, shrug), altogether (sweep arms round all of them), same (two hands level).",
+                       ell="Pre-teach 3 words: how many (open hands, shrug), in all (sweep arms round all of them), same (two hands level).",
                        student="“There are ___.” Rehearse: choral, partner, on your own.",
                        tier2="Real objects to touch and move. Say “six”, “seven”, “eight” before showing the numeral card.")
 attach(L,
@@ -150,7 +150,7 @@ attach(L,
             watch="Counting the thumb twice. Response: “Touch each finger once. One hand is 5. Then 6, 7.”"),
         _gd(intro="In this problem we count the pencils.", steps=["Point to each pencil.", "Count: 1 to 8.", "Say: “There are 8 pencils.”"],
             tools=[{"k": "counters", "n": 8, "color": "red"}],
-            point="Count to 8, one touch each. Moving each pencil shows it is counted.", say="“How many altogether? How do you know you got them all?”", student="“There are 8 pencils.”",
+            point="Count to 8, one touch each. Moving each pencil shows it is counted.", say="“How many in all? How do you know you got them all?”", student="“There are 8 pencils.”",
             ell="Frame: “There are ___ pencils.”", tier2="Take each pencil out of a real pot as you count.",
             watch="Losing track. Response: “Move each pencil as you count it, so you know it is counted.”"),
         _gd(intro="In this problem we sort the cards into 6, 7 and 8.", steps=["Count the card.", "Say the number.", "Put it with its number."],
@@ -229,7 +229,7 @@ _add26(L, {
         _S(["Hold up 5 fingers on one hand and 2 on the other.", "Count each finger: 1 to 7."], ["Put a counter in a ten frame for each finger.", "5 on top, 2 below: 7."],
            "“5 and 2 more: 7 fingers.”", [{"k": "fingers", "n": 7}, _TF(7)]),
         _S(["Take the 8 pencils out of the pot.", "Lay them in a line and count: 1 to 8."], ["Put a counter on each pencil.", "Move the counters to a ten frame: 8."],
-           "“There are 8 pencils altogether.”", [_TF(8), {"k": "counters", "n": 8, "color": "red"}]),
+           "“There are 8 pencils in all.”", [_TF(8), {"k": "counters", "n": 8, "color": "red"}]),
         _S(["Put 3 hoops with the cards 6, 7 and 8.", "Put a counter on each thing on a card and count.", "Put the card in its hoop."], ["Point to each card and count.", "Point to the number you said last."],
            "“Count it, then sort it: 7, 6, 8.”", [_TF(7), {"k": "dice", "n": 1, "value": 6}, _NC]),
         _S(["Put a pile of 10 real buttons on a tray.", "Move 1 button at a time into a ten frame.", "Stop when you say 6."], ["Put 6 counters in a ten frame: 5 and 1 more.", "Stop at 6."],
@@ -339,3 +339,83 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 (points to the 6 card); then counts out 8 cubes from a pile', tool={'k': 'dotcards', 'n': 6, 'layout': 'scatter'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+from defs import _pk_a as _A  # noqa: E402
+
+
+def _tf_counted(n, k, s=70):
+    """a ten frame of n counters; the first k already counted (their numbers written on them, white on the counter)."""
+    t = tenframe(n, s=s)
+    nums = "".join(f'<text x="{4+(i%5)*s+s/2}" y="{4+(i//5)*s+s/2+s*0.15}" {_A._F} font-size="{s*0.42:.0f}" font-weight="700" fill="white" text-anchor="middle">{i+1}</text>'
+                   for i in range(k))
+    return t[:t.rfind("</svg>")] + nums + "</svg>"
+
+
+_CC = lambda pic: stack(pic, numcards([6, 7, 8], w=64, h=72, fs=50, gap=26, write=False), gap=22)
+# decision 7: a partly worked We Do 1 (the I Do 1 type, how many on a ten frame): the top row is counted 1 to 5, children count on 6, 7 and circle 7
+add_problem(L, "wedo", dict(prompt="How many can you see? Circle the number.", svg=_CC(_tf_counted(7, 5, s=90)),
+                            a="7. “I can see 7.”", notes="Partly worked: the top row is counted (1 to 5). Children count on: 6, 7, and circle 7."),
+            dict(intro="In this problem we finish the last step.", point="The top row is counted: 1 to 5. Count on the bottom row: 6, 7. The last number tells how many: 7.",
+                 steps=["Read the numbers with me: 1, 2, 3, 4, 5.", "Touch the bottom row: 6, 7.", "Children circle 7."],
+                 say="“The top row is counted: 5. Touch the next counter. What comes next? How many can you see?”", student="“I can see 7.”",
+                 ell="Frame: “I can see ___.”", tier2="Build 7 on a real ten frame: 5 on top, 2 below.",
+                 watch="Starting again at 1 on the bottom row. Response: “The top row is 5. Count on: 6, 7.”",
+                 stuck="Reteach the prerequisite: count 5 with one touch each. Fill the top row of a ten frame together: 1 to 5.",
+                 tools=[{"k": "tenframe", "count": 7}]),
+            _S(["Put 7 counters in a real ten frame: 5 on top, 2 below.", "Count the top row with the class: 1 to 5.", "Children count on: 6, 7. Find the card 7."],
+               ["Point to the numbers 1 to 5 on the top row.", "Point to the bottom row: 6, 7. Circle 7."], "“5 and 2 more: 6, 7. The last number is 7.”",
+               [_TF(7), _NC]),
+            best=[TF(7), RK(7), NC(6, 8)], tools=(bt.CT(7), TF(7)),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[6, 7, 8], answer=7,
+                          correct_when='Points to or taps 7: 7', tool={'k': 'tenframe', 'count': 7}),
+            at=0)
+# decision 7: 3 ★ problems of one type in a row (count, then circle the number): a new ten frame (7), new ducks (8) and new apples (6); the strawberries (6) follow
+add_problem(L, "youdo", dict(stars=1, prompt="Count the counters. Circle the number.", svg=_CC(tenframe(7, s=56)), a="7"),
+            dict(intro="In this problem we count the counters on the ten frame.", steps=["Touch the top row: 1 to 5.", "Count on: 6, 7.", "Circle 7."],
+                 point="★ The full top row is 5. Count on: 6, 7.", ell="Frame: “There are 7.”", tier2="Build 7 on a real ten frame.", tell="“The top row is 5. Count on.”",
+                 watch="Circling 8. Response: “Touch each counter once. 5, then 6, 7.”",
+                 stuck="Reteach the prerequisite: count 5 with one touch each. Fill the top row of a ten frame together: 1 to 5.", tools=[{"k": "tenframe", "count": 7}]),
+            _S(["Put 7 counters in a real ten frame: 5 on top, 2 below.", "Count: 5, then 6, 7."], ["Point to the full top row: 5.", "Count on: 6, 7. Circle 7."],
+               "“5 and 2 more: 7.”", [_TF(7), _NC]),
+            best=[TF(7), RK(7), NC(6, 8)], tools=(bt.CT(7), TF(7)),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[6, 7, 8], answer=7,
+                          correct_when='Points to or taps 7: 7', tool={'k': 'tenframe', 'count': 7}), at=1)
+add_problem(L, "youdo", dict(stars=1, prompt="Count the ducks. Circle the number.", svg=_CC(grid_of("duck", 8, per=4, s=56, gap=14)), a="8"),
+            dict(intro="In this problem we count the ducks.", steps=["Touch each duck.", "Count: 1 to 8.", "Circle 8."],
+                 point="★ Count 8 ducks, one touch each, and find the number 8.", ell="Frame: “There are 8 ducks.”", tier2="Put a counter on each duck.",
+                 tell="“Touch each one once.”", watch="Circling 7 (missed a duck). Response: “Count again. One touch each.”",
+                 stuck="Reteach the prerequisite: one touch, one number. Move 8 counters into a ten frame, one at a time.", tools=[{"k": "counters", "n": 8, "color": "yellow"}]),
+            _S(["Put a counter on each duck.", "Move them to a ten frame: 5 and 3 more."], ["Cross off each duck as you count.", "Circle the last number you say."],
+               "“The last number tells how many: 8.”", [_TF(8), _NC]),
+            best=[CM(8, "duck", "line"), TF(8), NC(6, 8)], tools=(TF(8), NC(6, 8)),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many ducks.', choices=[6, 7, 8], answer=8,
+                          correct_when='Points to or taps 8: 8', tool={'k': 'countmat', 'n': 8, 'kind': 'duck', 'layout': 'line'}), at=2)
+add_problem(L, "youdo", dict(stars=1, prompt="Count the apples. Circle the number.", svg=_CC(line_of("apple", 6, s=56, gap=12)), a="6"),
+            dict(intro="In this problem we count the apples.", steps=["Touch each apple.", "Count: 1 to 6.", "Circle 6."],
+                 point="★ Count 6 apples, one touch each, and find the number 6.", ell="Frame: “There are 6 apples.”", tier2="Put a counter on each apple.",
+                 tell="“Touch each one once.”", watch="Circling 7. Response: “Count again. One touch each.”",
+                 stuck="Reteach the prerequisite: one touch, one number. Move 6 counters into a ten frame, one at a time.", tools=[{"k": "counters", "n": 6, "color": "red"}]),
+            _S(["Put a counter on each apple.", "Move them to a ten frame: 5 and 1 more."], ["Cross off each apple as you count.", "Circle the last number you say."],
+               "“The last number tells how many: 6.”", [_TF(6), _NC]),
+            best=[CM(6, "apple", "line"), TF(6), NC(6, 8)], tools=(TF(6), NC(6, 8)),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many apples.', choices=[5, 6, 7], answer=6,
+                          correct_when='Points to or taps 6: 6', tool={'k': 'countmat', 'n': 6, 'kind': 'apple', 'layout': 'line'}), at=3)
+move(L, "youdo", 0, 3)               # the strawberries (tall, with the numbers down the side) go fourth: ★, Extra Practice
+set_stars(L["youdo"][4], 2)          # "Circle the ten frame with 8" (compare 2 ten frames) follows as ★★
+_O = "Reteach the prerequisite: one touch, one number. Move 6 counters into a ten frame, one at a time."
+fill_teacher(L, {
+    "prereq": [(None, _O), (None, None)],
+    "ido": [(None, "Reteach the prerequisite: count 5 with one touch each. Fill the top row of a ten frame together: 1 to 5."),
+            (None, "Reteach the prerequisite: same amount. Put a counter on each chick and each dot. Match them: none left over.")],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: one hand is 5. Show 5 fingers, then count on: 6, 7."), (None, _O),
+             (None, "Reteach the prerequisite: count a set, then find the number. Count 6 counters, then point to the card 6."),
+             (None, "Reteach the prerequisite: count out and stop. Give me 3 buttons from a pile, then 5.")],
+    "youdo": [(None, None), (None, None), (None, None), (None, _O), (None, "Reteach the prerequisite: the full top row is 5. Fill it together: 1 to 5, then count on."),
+              (None, "Reteach the prerequisite: count out and stop. Color 3 circles, then 5."),
+              (None, "Reteach the prerequisite: count a set, then find the number. Match one card at a time.")],
+    "exit": [("“Count the dots. Point to the number.” Then: “Give me 8 cubes.”", _O)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count, then circle the number" problems

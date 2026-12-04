@@ -110,7 +110,7 @@ L = dict(
              notes="Act it out: 8 students stand in a hoop (the pool), 3 step out. ASK: 'How many are left in the pool?' 8 − 3 = 5."),
         dict(wide=True, prompt="7 cookies. Tiny eats 3. Ron eats 2. Write how many are left.", svg=rowx("cookie", 7, 5, s=40),
              work=sub(7), a="7 − 5 = 2. 2 cookies are left.",
-             notes="ASK: 'How many did Tiny eat? Ron? How many were eaten altogether?' 3 and 2 make 5. 'Take away 5.' 7 − 5 = 2."),
+             notes="ASK: 'How many did Tiny eat? Ron? How many were eaten in all?' 3 and 2 make 5. 'Take away 5.' 7 − 5 = 2."),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="9 counters. 4 are taken away. Write the subtraction.", svg=tfx(9, 4), work=sub(), a="9 − 4 = 5"),
@@ -150,7 +150,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Tell the First, Then, Now story (birds fly away).</li><li>Cross out the part taken away.</li><li>Count how many are left.</li><li>Say which number was first: the whole goes at the start.</li><li>Write whole − taken away = left.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts the crossed out ones:</b> “Point to the ones still there. Count those.”</li><li><b>Writes 3 − 5 = 2:</b> “Which number was there first? Start with the whole.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says “First there were ___. Then ___ were taken away.” Partner B says “Now there are ___.” and writes the subtraction. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Box first (2 = 6 − 4) read as wrong:</b> “The = means the same as. 2 is the same as 6 take away 4.”</li><li><b>Two parts taken away (cookies):</b> “How many gone altogether? 3 and 2 make 5.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Box first (2 = 6 − 4) read as wrong:</b> “The = means the same as. 2 is the same as 6 take away 4.”</li><li><b>Two parts taken away (cookies):</b> “How many gone in all? 3 and 2 make 5.”</li></ul>
 <h4>If stuck</h4><p>Use smaller numbers (5 − 2) with cubes first, then come back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: story, cross out, count left, write whole − taken away = left. Leave the two-step story and Tiny's mistake (★★★, Extra Practice) until one take away is secure.</p>""",
@@ -228,9 +228,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem Tiny and Ron eat some cookies.",
         steps=["First there were 7 cookies.", "Tiny eats 3. Ron eats 2.", "3 and 2 make 5: 5 were taken away.", "Count the cookies left: 2. Write 7 − 5 = 2."],
         tools=[CTR(7), PWT(7, 5, 2)],
-        point="Two parts can be taken away in one story: put them together first.", say="“How many were eaten altogether? 3 and 2 make 5.”",
+        point="Two parts can be taken away in one story: put them together first.", say="“How many were eaten in all? 3 and 2 make 5.”",
         ell="Point to Tiny's 3, then Ron's 2. Frame: “___ were eaten.”", tier2="Use 7 real cubes: Tiny takes 3, Ron takes 2. Count what is left.",
-        watch="Writing 7 − 3 = 4 and stopping. Response: “Ron ate some too. How many were eaten altogether?”"),
+        watch="Writing 7 − 3 = 4 and stopping. Response: “Ron ate some too. How many were eaten in all?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem 4 of the 9 counters are taken away.", tools=[TFR(9), PWT(9, 4, 5)],
@@ -259,9 +259,9 @@ for p, g in zip(L["youdo"], [
         watch="Writing 2 − 9 = 7. Response: “Which number was there first? Start with the whole.”"),
     _gd(intro="In this problem 2 balloons pop. Then 1 more pops.", tools=[CTR(9), PWT(9, 3, 6)],
         point="★★★ Two parts taken away: 2 and 1 make 3.", steps=["First there were 9 balloons.", "Cross out 2. Then cross out 1 more.", "3 were taken away. Count the balloons left: 6.", "Write 9 − 3 = 6."],
-        tell="“Cross out both parts before you count.”", ell="Read the story twice. Frame: “___ popped altogether.”", tier2="Use 9 real counters; take 2, then 1.",
+        tell="“Cross out both parts before you count.”", ell="Read the story twice. Frame: “___ popped in all.”", tier2="Use 9 real counters; take 2, then 1.",
         reveals="Combines two parts taken away. Skip if overloaded.",
-        watch="Writing 9 − 2 = 7. Response: “1 more popped. How many popped altogether?”"),
+        watch="Writing 9 − 2 = 7. Response: “1 more popped. How many popped in all?”"),
     _gd(intro="In this problem we check Tiny. Tiny writes 3 − 8 = 5.", tools=[TFR(8), PWT(8, 3, 5)],
         point="★★★ The whole goes first: 8 − 3 = 5, not 3 − 8.", steps=["First there were 8.", "3 were taken away.", "The whole, 8, goes first.", "Circle no. Write 8 − 3 = 5."],
         tell="“Look at the first number. Is it the whole?”", ell="Thumbs down for wrong. Frame: “Tiny is wrong. The whole goes first.”", tier2="Forced choice: “Was 3 or 8 there first?”",

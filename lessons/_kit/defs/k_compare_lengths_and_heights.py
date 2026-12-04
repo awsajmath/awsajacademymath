@@ -300,7 +300,7 @@ L["warm4_guides"] = [
     WG("In this box we add 3 and 2.", ["Show 3 fingers.", "Show 2 more fingers.", "Count all: 5."], "Add means put together: 3 and 2 make 5.",
        "Frame: “3 and 2 make 5.”", "Use 3 red and 2 yellow counters.", "Writing 32. Response: “Put them together and count.”",
        [{"k": "fingers", "n": 5}, {"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}],
-       S(["Put 3 red and 2 yellow counters together.", "Count all: 5."], ["Draw 3 dots and 2 dots.", "Count all the dots: 5."], "“3 and 2 make 5 altogether.”", [{"k": "tenframe", "count": 5}])),
+       S(["Put 3 red and 2 yellow counters together.", "Count all: 5."], ["Draw 3 dots and 2 dots.", "Count all the dots: 5."], "“3 and 2 make 5 in all.”", [{"k": "tenframe", "count": 5}])),
     WG("In this box we compare 8 and 5.", ["Build 8 cubes and 5 cubes.", "Which tower is taller?", "Circle 8."], "8 is greater than 5: 8 cubes make a taller tower.",
        "Frame: “8 is greater than 5.”", "Build the two cube towers.", "Circling 5. Response: “Which has more?”",
        [{"k": "compare", "a": 8, "b": 5}],
