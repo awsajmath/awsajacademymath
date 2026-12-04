@@ -6,30 +6,30 @@ Report: `handoff/picture-audit/G5.md`. Branch: `picture-audit-g5`. Report only: 
 
 Assessments and keys: done (section 1 of the report).
 
-Lessons: 90 of 135 checked by eye (all slides with answers shown, every sheet and Extra Practice page).
+Lessons: 100 of 135 checked by eye (all slides with answers shown, every sheet and Extra Practice page).
 
 ## Left
 
-45 lessons: g5-pie-charts-with-percentages, g5-place-value-integers-and-decimals, g5-place-value-within-1, g5-powers-of-10, g5-primes-to-100, g5-problem-solving-across-strands, g5-proportion-problems, g5-ratio-and-fractions, g5-ratio-problems, g5-read-and-interpret-pie-charts, g5-read-and-plot-points-in-four-quadrants, g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form, g5-read-and-write-numbers-to-10000000, g5-reason-from-known-facts, g5-reasoning-tasks, g5-recipes, g5-reflections, g5-round-any-integer, g5-round-decimals, g5-rules-of-divisibility, g5-scale-drawing, g5-shapes-same-area, g5-short-division, g5-similar-shapes, g5-solve-1-step-equations, g5-solve-2-step-equations, g5-solve-multi-step-problems, g5-solve-problems-with-coordinates, g5-solve-problems-with-division, g5-solve-problems-with-multiplication, g5-solve-problems-with-two-unknowns, g5-square-and-cube-numbers, g5-substitution, g5-subtract-mixed-numbers, g5-the-first-quadrant, g5-the-mean, g5-translations, g5-understand-percentages, g5-use-ratio-language, g5-use-scale-factors, g5-vertically-opposite-angles, g5-volume-counting-cubes, g5-volume-of-a-cuboid, g5-volume-of-composite-solids, g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words
+35 lessons: g5-read-and-plot-points-in-four-quadrants, g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form, g5-read-and-write-numbers-to-10000000, g5-reason-from-known-facts, g5-reasoning-tasks, g5-recipes, g5-reflections, g5-round-any-integer, g5-round-decimals, g5-rules-of-divisibility, g5-scale-drawing, g5-shapes-same-area, g5-short-division, g5-similar-shapes, g5-solve-1-step-equations, g5-solve-2-step-equations, g5-solve-multi-step-problems, g5-solve-problems-with-coordinates, g5-solve-problems-with-division, g5-solve-problems-with-multiplication, g5-solve-problems-with-two-unknowns, g5-square-and-cube-numbers, g5-substitution, g5-subtract-mixed-numbers, g5-the-first-quadrant, g5-the-mean, g5-translations, g5-understand-percentages, g5-use-ratio-language, g5-use-scale-factors, g5-vertically-opposite-angles, g5-volume-counting-cubes, g5-volume-of-a-cuboid, g5-volume-of-composite-solids, g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words
 
 ## Counts (whole grade)
 
 | Severity | Assessments | Lessons | Total |
 |---|---|---|---|
 | wrong | 1 | 9 | 10 |
-| misleading | 14 | 110 | 124 |
-| cosmetic | 28 | 91 | 119 |
-| all | 43 | 210 | 253 |
+| misleading | 14 | 116 | 130 |
+| cosmetic | 28 | 95 | 123 |
+| all | 43 | 220 | 263 |
 
 | Fault type | Assessments | Lessons | Total |
 |---|---|---|---|
-| Cut off | 0 | 46 | 46 |
-| Box not matching answer | 5 | 27 | 32 |
-| Overlap | 12 | 19 | 31 |
+| Cut off | 0 | 47 | 47 |
+| Box not matching answer | 5 | 30 | 35 |
+| Overlap | 12 | 20 | 32 |
 | Too small | 8 | 22 | 30 |
-| Picture not matching words | 2 | 22 | 24 |
-| Answer box missing | 2 | 18 | 20 |
-| Layout (choices) | 0 | 20 | 20 |
+| Picture not matching words | 2 | 23 | 25 |
+| Layout (choices) | 0 | 22 | 22 |
+| Answer box missing | 2 | 19 | 21 |
 | Layout | 0 | 14 | 14 |
 | Answer wrong | 0 | 7 | 7 |
 | Stacked choices | 5 | 1 | 6 |
@@ -39,9 +39,9 @@ Lessons: 90 of 135 checked by eye (all slides with answers shown, every sheet an
 | Answer box too small | 1 | 2 | 3 |
 | Wrong or unclear count | 2 | 1 | 3 |
 | Value between gridlines | 1 | 1 | 2 |
+| Not to scale | 0 | 2 | 2 |
 | Wrap | 1 | 0 | 1 |
 | Key format | 1 | 0 | 1 |
-| Not to scale | 0 | 1 | 1 |
 
 ## Screenshots and examples
 
