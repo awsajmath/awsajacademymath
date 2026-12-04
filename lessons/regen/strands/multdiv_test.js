@@ -1,0 +1,294 @@
+// Checker for the Multiplication and Division strand (lessons/regen/strands/multdiv.js).
+//   node lessons/regen/strands/multdiv_test.js [runs]
+// Every answer is worked out here on its own, from the student-facing text and by counting
+// the objects drawn in the picture, never from the engine's values. The solvers, the sweep
+// (PARAMS) and checkProblem are exported so the shared strand runner can call them.
+'use strict';
+const R = require('../regen.js');
+require('./multdiv.js');
+
+let pass = 0, fail = 0;
+const fails = {};
+function ok(cond, what) {
+  if (cond) { pass++; return true; }
+  fail++; fails[what] = (fails[what] || 0) + 1;
+  if (fails[what] <= 3) console.log('FAIL', what);
+  return false;
+}
+
+// ---------------------------------------------------------- independent helpers
+const num = (s) => Number(String(s).replace(/,/g, ''));
+const digits = (n) => String(Math.floor(Math.abs(n))).length;
+function fmt(n) { return Number(n).toLocaleString('en-US', { maximumFractionDigits: 6 }); }
+function count(svg, re) { return (String(svg).match(re) || []).length; }
+function texts(svg, attr) {
+  const re = new RegExp('<text[^>]*' + attr + '[^>]*>([^<]*)</text>', 'g');
+  return [...String(svg).matchAll(re)].map((m) => m[1]);
+}
+// counters by color (circles with a dark outline), plates and boxes
+const BLUE = '#2f86d6', RED = '#e04a3a', YEL = '#f2c300', DOT = '#2f6fd1', PLATE = '#fff8e1';
+const counters = (svg, col) => count(svg, new RegExp('<circle[^>]*fill="' + col + '"', 'g'));
+const plates = (svg) => count(svg, new RegExp('<(circle|rect)[^>]*fill="' + PLATE + '"', 'g'));
+function circlesAt(svg, col) {
+  return [...String(svg).matchAll(new RegExp('<circle cx="([\\d.]+)" cy="([\\d.]+)"[^>]*fill="' + col + '"', 'g'))].map((m) => [+m[1], +m[2]]);
+}
+const factorsOf = (n) => { const f = []; for (let i = 1; i <= n; i++) if (n % i === 0) f.push(i); return f; };
+const aClass = (a) => (a <= 5 ? 0 : a <= 10 ? 1 : 2);
+// evaluate an expression with × ÷ + − and ( ) [ ] by a small recursive parser (no eval)
+function evaluate(expr) {
+  const tk = expr.replace(/\[/g, '(').replace(/\]/g, ')').match(/\d+|[()+−×÷]/g);
+  let i = 0;
+  function factor() { const t = tk[i++]; if (t === '(') { const v = sum(); i++; return v; } return Number(t); }
+  function prod() { let v = factor(); while (tk[i] === '×' || tk[i] === '÷') { const o = tk[i++], w = factor(); v = o === '×' ? v * w : v / w; } return v; }
+  function sum() { let v = prod(); while (tk[i] === '+' || tk[i] === '−') { const o = tk[i++], w = prod(); v = o === '+' ? v + w : v - w; } return v; }
+  return sum();
+}
+function shortDivExchanges(n, d) {
+  const s = String(n); let rem = 0;
+  for (let i = 0; i < s.length; i++) { const x = rem * 10 + Number(s[i]); if (i === 0 && x < d) return true; rem = x % d; if (rem && i < s.length - 1) return true; }
+  return false;
+}
+
+// ---------------------------------------------------------- independent solvers
+// Each returns { answer: [display strings], score: [difficulty tuple] }
+const solve = {
+  mdgroups(p) {
+    const n = plates(p.picture), tot = counters(p.picture, BLUE);
+    const m = /^(\d+) groups of (\d+) = \[\]$/.exec(p.frame);
+    ok(m && +m[1] === n && +m[2] * n === tot, 'mdgroups: the picture shows the groups in the frame');
+    ok(tot % n === 0, 'mdgroups: the groups are equal');
+    return { answer: [String(tot)], score: [tot] };
+  },
+  mdarray(p) {
+    const pts = circlesAt(p.picture, RED), rows = new Set(pts.map((q) => q[1])).size, cols = new Set(pts.map((q) => q[0])).size;
+    ok(rows * cols === pts.length, 'mdarray: the array is full (equal rows)');
+    return { answer: [String(rows), String(cols), String(pts.length)], score: [pts.length] };
+  },
+  mdshare(p) {
+    const tot = counters(p.picture, RED);
+    let m = /^Share (\d+) counters onto (\d+) plates\. How many on each plate\?$/.exec(p.prompt);
+    if (m) {
+      ok(+m[1] === tot && +m[2] === plates(p.picture), 'mdshare: the picture shows the counters and the plates');
+      ok(tot % +m[2] === 0, 'mdshare: shares equally');
+      return { answer: [String(tot / +m[2])], score: [tot] };
+    }
+    m = /^Put (\d+) counters in groups of (\d+)\. How many groups\?$/.exec(p.prompt);
+    ok(+m[1] === tot && tot % +m[2] === 0, 'mdshare: the picture shows the counters, groups are equal');
+    return { answer: [String(tot / +m[2])], score: [tot] };
+  },
+  mddouble(p) {
+    let n, m;
+    const cls = (x) => (x <= 5 ? 0 : x <= 10 ? 1 : x <= 19 ? 2 : x % 10 === 0 ? 3 : 4);
+    if ((m = /^Double (\d+)\.$/.exec(p.prompt))) {
+      n = +m[1];
+      if (p.picture) ok(counters(p.picture, RED) === n && counters(p.picture, YEL) === n, 'mddouble: the picture shows n and n more');
+      ok(n < 20 || n % 10 <= 4, 'mddouble: no regrouping in a 2-digit double');
+      return { answer: [String(2 * n)], score: [cls(n)] };
+    }
+    m = /^Find half of (\d+)\.$/.exec(p.prompt);
+    const w = +m[1];
+    ok(w % 2 === 0, 'mddouble: the whole is even');
+    if (p.picture) ok(counters(p.picture, RED) === w, 'mddouble: the picture shows the whole');
+    return { answer: [String(w / 2)], score: [cls(w / 2)] };
+  },
+  mdfact(p) {
+    let m = /^Find (\d+) (×|÷) (\d+)\.$/.exec(p.prompt), a = +m[1], b = +m[3];
+    const ans = m[2] === '×' ? a * b : a / b, other = m[2] === '×' ? a : ans;
+    ok(Number.isInteger(ans), 'mdfact: division is exact');
+    if (p.picture) ok(counters(p.picture, DOT) === (m[2] === '×' ? a * b : a), 'mdfact: the array shows the numbers');
+    return { answer: [String(ans)], score: [aClass(other), p.picture ? 0 : 1] };
+  },
+  mdmissing(p) {
+    let m;
+    if ((m = /^\[\] × (\d+) = (\d+)$/.exec(p.frame))) { const a = +m[2] / +m[1]; ok(Number.isInteger(a), 'mdmissing: exact'); return { answer: [String(a)], score: [aClass(a), 0] }; }
+    if ((m = /^(\d+) ÷ \[\] = (\d+)$/.exec(p.frame))) { const t = +m[1] / +m[2]; ok(Number.isInteger(t), 'mdmissing: exact'); return { answer: [String(t)], score: [aClass(+m[2]), 1] }; }
+    m = /^\[\] ÷ (\d+) = (\d+)$/.exec(p.frame);
+    return { answer: [String(+m[1] * +m[2])], score: [aClass(+m[2]), 1] };
+  },
+  mdcompare(p) {
+    const m = /^(\d+) (×|÷) (\d+) \[\] (\d+) (×|÷) (\d+)$/.exec(p.frame);
+    const f = (x, o, y) => (o === '×' ? x * y : x / y);
+    const L = f(+m[1], m[2], +m[3]), Rv = f(+m[4], m[5], +m[6]);
+    ok(Number.isInteger(L) && Number.isInteger(Rv), 'mdcompare: whole-number answers');
+    let kind = 3;
+    if (m[2] === '×' && m[5] === '×' && m[1] === m[6] && m[3] === m[4]) kind = 0;
+    else if (m[2] === '×' && m[5] === '×' && [m[1], m[3]].some((x) => x === m[4] || x === m[6])) kind = 1;
+    else if (m[2] === '÷' && m[5] === '÷' && m[1] === m[4]) kind = 2;
+    return { answer: [L > Rv ? '>' : L < Rv ? '<' : '='], score: [kind] };
+  },
+  mdtens(p) {
+    const m = /^Find ([\d,]+) (×|÷) ([\d,]+)\.$/.exec(p.prompt), x = num(m[1]), y = num(m[3]);
+    const z = /0+$/.exec(String(y))[0].length;
+    const a = m[2] === '×' ? x : x / y;
+    ok(Number.isInteger(a) && a % 10 !== 0, 'mdtens: the other factor is not a multiple of 10');
+    return { answer: [fmt(m[2] === '×' ? x * y : a)], score: [digits(a), z] };
+  },
+  mdcolumn(p) {
+    const m = /^Find ([\d,]+) × (\d+)\.$/.exec(p.prompt), a = num(m[1]), b = +m[2];
+    ok(texts(p.picture, 'data-row="a"').join('') === String(a) && texts(p.picture, 'data-row="b"').join('') === String(b), 'mdcolumn: the columns show the numbers');
+    const carry = b < 10 && String(a).split('').some((d) => +d * b >= 10) ? 1 : 0;
+    return { answer: [fmt(a * b)], score: [digits(b), digits(a), carry] };
+  },
+  mdarea(p) {
+    const m = /^Find (\d+) × (\d+)\. Use the area model\.$/.exec(p.prompt), a = +m[1], b = +m[2];
+    const cs = texts(p.picture, 'data-h="c"').map(num), rs = texts(p.picture, 'data-h="r"').map(num);
+    ok(cs.reduce((x, y) => x + y, 0) === a && rs.reduce((x, y) => x + y, 0) === b, 'mdarea: the grid splits the two numbers');
+    ok(cs.length === 2 && cs[0] % 10 === 0 && cs[1] < 10 && cs[1] > 0, 'mdarea: the columns are tens and ones');
+    let total = 0; rs.forEach((u) => cs.forEach((c) => { total += u * c; }));
+    const cls = rs.length === 1 ? (a >= 20 ? 1 : 0) : (a % 10 <= 3 && b % 10 <= 3 ? 0 : 1);
+    return { answer: [fmt(total)], score: [rs.length, cls] };
+  },
+  mddivide(p) {
+    const m = /^Find ([\d,]+) ÷ (\d+)\.$/.exec(p.prompt), n = num(m[1]), d = +m[2];
+    ok(texts(p.picture, 'data-dvd').join('') === String(n) && texts(p.picture, 'data-dvs').join('') === String(d), 'mddivide: the bus stop shows the numbers');
+    ok(n % d === 0, 'mddivide: no remainder');
+    return { answer: [fmt(n / d)], score: [digits(d), digits(n), d < 10 && shortDivExchanges(n, d) ? 1 : 0] };
+  },
+  mdremainder(p) {
+    const m = /^Find ([\d,]+) ÷ (\d+)\.$/.exec(p.prompt), n = num(m[1]), d = +m[2];
+    ok(p.frame === m[1] + ' ÷ ' + d + ' = [] r []', 'mdremainder: frame has a box for the remainder');
+    if (p.picture) ok(counters(p.picture, RED) === n, 'mdremainder: the picture shows the counters');
+    const q = Math.floor(n / d), r = n - q * d;
+    ok(r > 0 && r < d, 'mdremainder: a real remainder, less than the divisor');
+    return { answer: [fmt(q), String(r)], score: [digits(d), digits(n), p.picture ? 0 : 1] };
+  },
+  mdfactors(p) {
+    const n = +/^Find all the factors of (\d+)\.$/.exec(p.prompt)[1];
+    return { answer: factorsOf(n).map(String), score: [n <= 20 ? 0 : n <= 50 ? 1 : 2] };
+  },
+  mdorderops(p) {
+    const e = /^(.*) = \[\]$/.exec(p.frame)[1], v = evaluate(e);
+    ok(Number.isInteger(v) && v > 0, 'mdorderops: a whole-number answer');
+    const depth = /\[/.test(e) ? 2 : /\(/.test(e) ? 1 : 0, ops = (e.match(/[+−×÷]/g) || []).length;
+    return { answer: [fmt(v)], score: [depth, ops] };
+  },
+  mdmachine(p) {
+    const inp = texts(p.picture, 'data-m="in"')[0], out = texts(p.picture, 'data-m="out"')[0];
+    const rules = texts(p.picture, 'data-m="rule"').map((s) => { const m = /^(×|\+|−) (\d+)$/.exec(s); return [m[1], +m[2]]; });
+    let ans;
+    if (out === '?') {
+      ok(/^Find the output\.$/.test(p.prompt), 'mdmachine: asks for the output');
+      ans = rules.reduce((x, r) => (r[0] === '×' ? x * r[1] : r[0] === '+' ? x + r[1] : x - r[1]), num(inp));
+    } else {
+      ok(inp === '?' && /^Find the input\.$/.test(p.prompt), 'mdmachine: asks for the input');
+      ans = rules.slice().reverse().reduce((x, r) => (r[0] === '×' ? x / r[1] : r[0] === '+' ? x - r[1] : x + r[1]), num(out));
+    }
+    ok(Number.isInteger(ans) && ans > 0, 'mdmachine: a whole-number answer');
+    return { answer: [fmt(ans)], score: [out === '?' ? 0 : 1, rules.length] };
+  }
+};
+
+// ---------------------------------------------------------- what to sweep
+const tables = (op) => [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((t) => (op ? { table: t, op } : { table: t }));
+const PARAMS = {
+  mdgroups: [{}], mdarray: [{}], mdshare: [{ kind: 'share' }, { kind: 'group' }], mddouble: [{ op: 'double' }, { op: 'half' }],
+  mdfact: tables('×').concat(tables('÷')), mdmissing: tables(), mdcompare: [{}], mdtens: [{ op: '×' }, { op: '÷' }],
+  mdcolumn: [{}], mdarea: [{}], mddivide: [{}], mdremainder: [{}], mdfactors: [{}], mdorderops: [{}], mdmachine: [{}]
+};
+const BOX_CM = { PK: 2.0, K: 2.0, G1: 1.5, G2: 1.5, G3: 1.2, G4: 1.2, G5: 1.2 };
+const BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|behaviour|neighbour/i;
+const NAMES = /^(Omar|Noor|Mariam|Ali|Fatima|Hamad|Aisha|Yousef|Sara|Khalid|Maha|Saad) /;
+const PICTURE = { mdgroups: 'always', mdarray: 'always', mdshare: 'always', mdcolumn: 'always', mdarea: 'always', mddivide: 'always', mdmachine: 'always', mdtens: 'never', mdmissing: 'never', mdcompare: 'never', mdfactors: 'never', mdorderops: 'never' };
+
+function lt(a, b) { for (let i = 0; i < Math.max(a.length, b.length); i++) { if ((a[i] || 0) < (b[i] || 0)) return true; if ((a[i] || 0) > (b[i] || 0)) return false; } return false; }
+
+function checkProblem(p, what) {
+  const s = solve[p.type](p);
+  // the answer: every part, digit for digit
+  ok(s.answer.length === p.answerParts.length && s.answer.every((a, i) => a.replace(/,/g, '') === p.answerParts[i]), what + ': answer is correct');
+  // joined boxes: one space per digit, commas between spaces, no decimal circles
+  p.answerParts.forEach((part, i) => {
+    const shown = s.answer[i] || '', b = p.boxes[i];
+    if (b.symbol) { ok(b.n === 1 && /^[<>=]$/.test(part), what + ': symbol box'); return; }
+    ok(b.n === shown.replace(/,/g, '').length, what + ': box has one space per digit');
+    ok((shown.match(/,/g) || []).length === b.commas.length, what + ': commas sit between the spaces');
+    ok(!b.point, what + ': no decimal circles for whole numbers');
+  });
+  ok(p.boxSize === BOX_CM[p.grade], what + ': box size for the grade');
+  // pictures where the type always or never has one
+  if (PICTURE[p.type] === 'always') ok(/^<svg/.test(p.picture), what + ': picture shown');
+  if (PICTURE[p.type] === 'never') ok(!p.picture, what + ': no picture');
+  // the answer is not on the student page
+  const text = R.studentText(p), toks = (text.match(/\d[\d,.]*\d|\d/g) || []).map((x) => x.replace(/,/g, ''));
+  if (p.type === 'mdcompare') ok(!/[<>=]/.test(p.frame), what + ': answer not on the student page');
+  else if (p.type === 'mdfactors') ok(text.replace(/\s+/g, ' ').indexOf(p.answer) < 0, what + ': answer not on the student page');
+  else ok(!s.answer.some((a) => toks.includes(a.replace(/,/g, ''))), what + ': answer not on the student page');
+  // steps: 2 to 6, short, teacher words, the last one gives the answer
+  ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
+  ok(p.steps.every((st) => st.text && st.text.split(' ').length <= 12 && st.say && st.change), what + ': each step is short, with teacher words');
+  ok(p.steps[p.steps.length - 1].change.indexOf(s.answer[s.answer.length - 1]) >= 0, what + ': the last step fills the answer');
+  // wording and names
+  const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
+  ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
+  ok(!/<svg|<[a-z]/i.test(p.prompt + p.frame + p.story), what + ': text has no markup');
+  if (p.story) ok(NAMES.test(p.story), what + ': story uses a name from the checked list');
+  ok(p.key.mistake && p.key.mistake.length > 5, what + ': the key names a mistake');
+  // pictures: arrow ends meet their heads (function machine), nothing outside the view box
+  if (p.picture) {
+    const w = +/viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(p.picture)[1], h = +/viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(p.picture)[2];
+    const xs = [...p.picture.matchAll(/c?x="([\d.-]+)"/g)].map((m) => +m[1]), ys = [...p.picture.matchAll(/c?y="([\d.-]+)"/g)].map((m) => +m[1]);
+    ok(xs.every((x) => x >= 0 && x <= w) && ys.every((y) => y >= 0 && y <= h), what + ': picture fits its frame');
+    for (const m of p.picture.matchAll(/<line x1="[\d.]+" y1="([\d.]+)" x2="([\d.]+)" y2="[\d.]+" stroke="#555" stroke-width="3"\/><polygon points="([\d.]+),/g)) ok(Math.abs(+m[2] - +m[3]) < 0.01, what + ': arrow end meets its head');
+  }
+  return s;
+}
+
+// run every type, grade and parameter set
+function run(RUNS) {
+  RUNS = RUNS || 60;
+  let problems = 0;
+  for (const type of Object.keys(PARAMS)) {
+    for (const grade of R.TYPES[type].grades) {
+      for (const params of PARAMS[type]) {
+        const P = Object.assign({ grade }, params), what = type + ' ' + grade + ' ' + JSON.stringify(params);
+        for (let seed = 1; seed <= RUNS; seed++) {
+          const e = R.generate(type, P, 'easier', seed), s = R.generate(type, P, 'same', seed), h = R.generate(type, P, 'harder', seed);
+          problems += 3;
+          const se = checkProblem(e, what), ss = checkProblem(s, what), sh = checkProblem(h, what);
+          if (seed <= 5) ok(JSON.stringify(R.generate(type, P, 'same', 'v' + seed)) === JSON.stringify(s), what + ': same code, same problem');
+          ok(lt(se.score, ss.score), what + ': easier is easier than same');
+          ok(lt(ss.score, sh.score), what + ': harder is harder than same');
+        }
+        const sigs = new Set(); for (let seed = 1; seed <= 20; seed++) sigs.add(R.signature(R.generate(type, P, 'same', seed)));
+        ok(sigs.size >= 3, what + ': codes give new problems');
+        const ex = R.example(type, P, 7);
+        ok(ex.example && ex.steps.length >= 2 && ex.type === type, what + ': example twin');
+        checkProblem(ex, what + ' example');
+        // the lesson's own problem rebuilds from its values (Original)
+        const s1 = R.generate(type, P, 'same', 1), o = R.build(type, P, s1.values);
+        ok(o.answer === s1.answer && o.prompt === s1.prompt && o.picture === s1.picture, what + ': original rebuilds');
+        checkProblem(o, what + ' original');
+      }
+    }
+  }
+  // practice pages
+  const pages = [
+    [[{ type: 'mdfact', params: { grade: 'G3', table: 6, op: '×' } }], { count: 8, level: 'mixed' }],
+    [[{ type: 'mdgroups', params: { grade: 'G2' } }, { type: 'mdarray', params: { grade: 'G2' } }, { type: 'mdshare', params: { grade: 'G2' } }], { count: 9, layout: 'sections' }],
+    [[{ type: 'mdcolumn', params: { grade: 'G4' } }, { type: 'mddivide', params: { grade: 'G4' } }, { type: 'mdremainder', params: { grade: 'G4' } }], { count: 12, layout: 'mixed' }],
+    [[{ type: 'mddouble', params: { grade: 'G1', op: 'half' } }], { count: 4, level: 'easier' }],
+    [[{ type: 'mdorderops', params: { grade: 'G5' } }, { type: 'mdmachine', params: { grade: 'G5' } }], { count: 10, level: 'harder' }]
+  ];
+  for (const [items, opts] of pages) for (let seed = 1; seed <= Math.max(5, RUNS / 4); seed++) {
+    const pg = R.practicePage(items, opts, seed), what = 'practice ' + items.map((i) => i.type).join('+');
+    ok(pg.problems.length === opts.count && pg.key.length === opts.count, what + ': count');
+    const sigs = pg.problems.map((p) => R.signature(p));
+    ok(new Set(sigs).size === sigs.length, what + ': no duplicate problems');
+    ok(pg.problems.every((p, i) => pg.key[i].answer === p.answer), what + ': key matches page');
+    pg.problems.forEach((p) => { problems++; checkProblem(p, what); });
+    ok(JSON.stringify(R.practicePage(items, opts, 'v' + seed)) === JSON.stringify(pg), what + ': same code, same page');
+  }
+  // speed
+  const t1 = Date.now(); for (let i = 0; i < 200; i++) R.generate('mdcolumn', { grade: 'G5' }, 'harder', i);
+  ok((Date.now() - t1) / 200 < 50, 'speed: under 50 ms a problem');
+  return problems;
+}
+
+module.exports = { strand: 'multiplication-division-operations', solve, PARAMS, checkProblem, run, ok, stats: () => ({ pass, fail, fails }) };
+
+if (require.main === module) {
+  const t0 = Date.now(), problems = run(+(process.argv[2] || 60));
+  console.log(`multdiv: ${problems} problems, ${pass} checks passed, ${fail} failed (${((Date.now() - t0) / 1000).toFixed(1)} s)`);
+  for (const k in fails) console.log('  ' + fails[k] + ' x ' + k);
+  process.exit(fail ? 1 : 0);
+}

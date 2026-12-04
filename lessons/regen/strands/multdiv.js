@@ -1,0 +1,796 @@
+/* Awsaj Academy: Regenerate engine, Multiplication and Division strand
+ * (strand id multiplication-division-operations in lessons/intervention/pathways.json).
+ *
+ * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def)
+ * and uses the helpers in Regen.kit. In node: require('./strands/multdiv.js') after
+ * require('./regen.js'); in the browser: <script src="strands/multdiv.js"> after regen.js.
+ *
+ * Types (all number, picture or model problems; word problems come later from checked banks):
+ *   mdgroups    equal groups: how many in all?                       G1 to G3
+ *   mdarray     arrays: write the multiplication for the rows          G2 to G3
+ *   mdshare     share into equal groups / put into groups of           G1 to G3
+ *   mddouble    double and halve                                       K to G2
+ *   mdfact      times-table facts, × and ÷ (tables 2 to 12)            G2 to G4
+ *   mdmissing   missing number in a × or ÷ fact                        G2 to G4
+ *   mdcompare   <, > or = with × and ÷ (reasoning about multiplication) G2 to G3
+ *   mdtens      × and ÷ with multiples of 10, 100, 1,000 (2 steps)     G3 to G5
+ *   mdcolumn    column multiplication (up to 4-digit × 2-digit)        G3 to G5
+ *   mdarea      area model multiplication                              G3 to G4
+ *   mddivide    short division, then long division (no remainder)      G3 to G5
+ *   mdremainder division with a remainder                              G3 to G5
+ *   mdfactors   find all the factors                                   G3 to G5
+ *   mdorderops  order of operations, with brackets                     G5
+ *   mdmachine   function machines (1 and 2 steps, forward and back)    G4 to G5
+ * × and ÷ by 10, 100, 1,000 use the CPV type times10 (hops); counting in steps uses sequence.
+ *
+ * Pictures follow the lessons' own models (lessons/_kit/defs/_g2_mult.py groups and plates,
+ * _w10_g2g3.py arrays, g4 area model grid, _w07_g4.py short division, model_colors.py).
+ */
+(function (root) {
+  'use strict';
+  var Regen = (root && root.Regen) || (typeof require !== 'undefined' ? require('../regen.js') : null);
+  if (!Regen || !Regen.register) throw new Error('multdiv.js: load regen.js first');
+  var K = Regen.kit, ri = K.ri, pick = K.pick, shuffle = K.shuffle, mulberry = K.mulberry, fmt = K.fmt, nd = K.nd,
+    digitAt = K.digitAt, randD = K.randD, svgWrap = K.svgWrap, storyName = K.storyName;
+
+  // ------------------------------------------------------------ colors (lessons/_kit/model_colors.py, _g2_mult.py)
+  var C = {
+    plate: '#fff8e1', blue: '#2f86d6', red: '#e04a3a', yel: '#f2c300', dot: '#2f6fd1', ink: '#222',
+    tens: '#dbeaf7', ones: '#fde3c0', corner: '#e9eef4',
+    head: { 3: '#d3e3f8', 2: '#d6ecd0', 1: '#fdeebd', 0: '#f8cfca', 4: '#e8d9f0', 5: '#f6dcc8' },
+    rule: '#fdeebd', io: '#ffffff'
+  };
+  var FONT = 'font-family="Andika,sans-serif"';
+  var PLACE_SHORT = K.PLACE_SHORT;
+  function T(x, y, s, fs, extra) {
+    return '<text x="' + x + '" y="' + y + '" text-anchor="middle" font-size="' + (fs || 26) + '" font-weight="700" ' + FONT + (extra ? ' ' + extra : '') + '>' + s + '</text>';
+  }
+  function ctr(x, y, r, fill) { return '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="' + fill + '" stroke="#222" stroke-width="1.3"/>'; }
+  function plural(n, one, many) { return n === 1 ? one : (many || one + 's'); }
+
+  // dice positions inside one group (as in _g2_mult.py), as fractions of the group box
+  var POS = {
+    1: [[.5, .5]], 2: [[.3, .5], [.7, .5]], 3: [[.29, .66], [.5, .3], [.71, .66]],
+    4: [[.31, .31], [.69, .31], [.31, .69], [.69, .69]], 5: [[.27, .27], [.73, .27], [.5, .5], [.27, .73], [.73, .73]],
+    6: [[.27, .25], [.73, .25], [.27, .5], [.73, .5], [.27, .75], [.73, .75]]
+  };
+  // n equal groups of k counters: plates (k up to 6) or boxes with 2 rows of 5 places (k 7 to 10)
+  function groupsPic(n, k) {
+    var r = 10, gap = 16, body = '', W, H, perRow;
+    if (k <= 6) { W = H = 5 * r + 16; perRow = 5; } else { W = 5 * 2.3 * r + 16; H = 2 * 2.3 * r + 16; perRow = 4; }
+    for (var g = 0; g < n; g++) {
+      var x0 = 4 + (g % perRow) * (W + gap), y0 = 4 + Math.floor(g / perRow) * (H + gap);
+      if (k <= 6) {
+        body += '<circle cx="' + (x0 + W / 2) + '" cy="' + (y0 + H / 2) + '" r="' + (W / 2) + '" fill="' + C.plate + '" stroke="#222" stroke-width="2"/>';
+        POS[k].forEach(function (p) { body += ctr(x0 + p[0] * W, y0 + p[1] * H, r, C.blue); });
+      } else {
+        body += '<rect x="' + x0 + '" y="' + y0 + '" width="' + W + '" height="' + H + '" rx="10" fill="' + C.plate + '" stroke="#222" stroke-width="2"/>';
+        for (var i = 0; i < k; i++) body += ctr(x0 + 8 + ((i % 5) + .5) / 5 * (W - 16), y0 + 8 + (Math.floor(i / 5) + .5) / 2 * (H - 16), r, C.blue);
+      }
+    }
+    var cols = Math.min(n, perRow), rows = Math.ceil(n / perRow);
+    return svgWrap(8 + cols * W + (cols - 1) * gap, 8 + rows * H + (rows - 1) * gap, body, 'equal groups');
+  }
+  // an array of counters: rows by cols
+  function arrayPic(rows, cols, color, label) {
+    var r = 12, gap = 32, body = '';
+    for (var i = 0; i < rows; i++) for (var j = 0; j < cols; j++) body += ctr(8 + r + j * gap, 8 + r + i * gap, r, color || C.red);
+    return svgWrap(16 + 2 * r + (cols - 1) * gap, 16 + 2 * r + (rows - 1) * gap, body, label || 'array');
+  }
+  // loose counters in rows of 10 (a small gap after 5), color per block
+  function rowsBlock(n, color, y0, r) {
+    r = r || 11; var gap = 2 * r + 7, body = '';
+    for (var i = 0; i < n; i++) {
+      var c = i % 10, row = Math.floor(i / 10);
+      body += ctr(6 + r + c * gap + (c >= 5 ? 12 : 0), y0 + r + row * gap, r, color);
+    }
+    return { body: body, w: 12 + 2 * r + 9 * gap + 12, h: Math.ceil(n / 10) * gap - 7 + 2 };
+  }
+  function loosePic(n, color) {
+    var b = rowsBlock(n, color || C.red, 4);
+    return svgWrap(b.w, b.h + 8, b.body, 'counters');
+  }
+  // counters to share (on top) and n empty plates (below)
+  function sharePic(total, n) {
+    var b = rowsBlock(total, C.red, 4), R = 32, gap = 18, y = b.h + 30 + R, body = b.body;
+    var pw = n * 2 * R + (n - 1) * gap, W = Math.max(b.w, pw + 8), x0 = (W - pw) / 2;
+    for (var i = 0; i < n; i++) body += '<circle cx="' + (x0 + R + i * (2 * R + gap)) + '" cy="' + y + '" r="' + R + '" fill="' + C.plate + '" stroke="#222" stroke-width="2"/>';
+    return svgWrap(W, y + R + 4, body, 'counters and plates');
+  }
+  // double: n red, then n yellow (two-color counters)
+  function doublePic(n) {
+    var a = rowsBlock(n, C.red, 4), b = rowsBlock(n, C.yel, a.h + 22);
+    return svgWrap(a.w, a.h + b.h + 30, a.body + '<line x1="4" y1="' + (a.h + 13) + '" x2="' + (a.w - 4) + '" y2="' + (a.h + 13) + '" stroke="#bbb" stroke-width="2" stroke-dasharray="5 5"/>' + b.body, 'double');
+  }
+  // area model grid: columns = parts of a, rows = parts of b; product cells left empty
+  function areaPic(colsParts, rowsParts) {
+    var cw = 130, rh = 76, hw = 96, fs = 32, body = '', x0 = 4, y0 = 4;
+    body += '<rect x="' + x0 + '" y="' + y0 + '" width="' + hw + '" height="' + rh + '" fill="' + C.corner + '" stroke="#555" stroke-width="2.4"/>' + T(x0 + hw / 2, y0 + rh / 2 + fs * .36, '×', fs);
+    colsParts.forEach(function (v, i) {
+      var x = x0 + hw + i * cw;
+      body += '<rect x="' + x + '" y="' + y0 + '" width="' + cw + '" height="' + rh + '" fill="' + (v >= 10 ? C.tens : C.ones) + '" stroke="#555" stroke-width="2.4"/>' + T(x + cw / 2, y0 + rh / 2 + fs * .36, fmt(v), fs, 'data-h="c"');
+    });
+    rowsParts.forEach(function (u, j) {
+      var y = y0 + (j + 1) * rh;
+      body += '<rect x="' + x0 + '" y="' + y + '" width="' + hw + '" height="' + rh + '" fill="' + (u >= 10 ? C.tens : C.ones) + '" stroke="#555" stroke-width="2.4"/>' + T(x0 + hw / 2, y + rh / 2 + fs * .36, fmt(u), fs, 'data-h="r"');
+      colsParts.forEach(function (v, i) {
+        body += '<rect x="' + (x0 + hw + i * cw) + '" y="' + y + '" width="' + cw + '" height="' + rh + '" fill="#fff" stroke="#555" stroke-width="2.4"/>';
+      });
+    });
+    return svgWrap(8 + hw + colsParts.length * cw, 8 + (rowsParts.length + 1) * rh, body, 'area model');
+  }
+  // column multiplication layout: place value headers, the two numbers, the answer line
+  function columnPic(a, b, width) {
+    var cw = 52, hh = 34, fs = 32, body = '', sa = String(a), sb = String(b), n = width;
+    var x0 = 4 + cw; // one spare column on the left for the × sign
+    for (var i = 0; i < n; i++) {
+      var k = n - 1 - i, x = x0 + i * cw;
+      body += '<rect x="' + x + '" y="4" width="' + cw + '" height="' + hh + '" fill="' + (C.head[k] || '#eee') + '" stroke="#555" stroke-width="1.5"/>' +
+        '<text x="' + (x + cw / 2) + '" y="' + (4 + hh * .7) + '" text-anchor="middle" font-size="16" font-weight="700" fill="#333" ' + FONT + '>' + PLACE_SHORT[k] + '</text>';
+    }
+    function row(s, y, tag) {
+      var out = '';
+      for (var i = 0; i < s.length; i++) out += T(x0 + (n - s.length + i) * cw + cw / 2, y, s[i], fs, 'data-row="' + tag + '"');
+      return out;
+    }
+    var y1 = 4 + hh + 44, y2 = y1 + 50;
+    body += row(sa, y1, 'a') + row(sb, y2, 'b') + T(4 + cw / 2, y2, '×', fs);
+    var yl = y2 + 16;
+    body += '<line x1="4" y1="' + yl + '" x2="' + (x0 + n * cw) + '" y2="' + yl + '" stroke="#222" stroke-width="3"/>' +
+      '<line x1="4" y1="' + (yl + 62) + '" x2="' + (x0 + n * cw) + '" y2="' + (yl + 62) + '" stroke="#222" stroke-width="3"/>';
+    for (i = 0; i <= n; i++) body += '<line x1="' + (x0 + i * cw) + '" y1="' + (4 + hh) + '" x2="' + (x0 + i * cw) + '" y2="' + (yl + 62) + '" stroke="#ccc" stroke-width="1.2"/>';
+    return svgWrap(x0 + n * cw + 6, yl + 68, body, 'column multiplication');
+  }
+  // short division (bus stop): divisor, bracket, dividend digits; empty cells for the answer above
+  function busPic(dividend, divisor) {
+    var d = String(dividend), s = String(divisor), cell = 52, fs = 32, n = d.length, dw = s.length * 26 + 30;
+    var ox = 4 + dw, oy = 30, body = '';
+    for (var i = 0; i < n; i++) {
+      var k = n - 1 - i;
+      body += '<text x="' + (ox + i * cell + cell / 2) + '" y="22" text-anchor="middle" font-size="16" font-weight="700" fill="#666" ' + FONT + '>' + (PLACE_SHORT[k] || '') + '</text>';
+      for (var j = 0; j < 2; j++) body += '<rect x="' + (ox + i * cell) + '" y="' + (oy + j * cell) + '" width="' + cell + '" height="' + cell + '" fill="#fff" stroke="#c9d3dd" stroke-width="1.2"/>';
+      body += T(ox + i * cell + cell / 2, oy + cell * 1.5 + fs * .36, d[i], fs, 'data-dvd="1"');
+    }
+    body += '<path d="M ' + ox + ' ' + (oy + 2 * cell - 4) + ' L ' + ox + ' ' + (oy + cell) + ' L ' + (ox + n * cell) + ' ' + (oy + cell) + '" fill="none" stroke="#222" stroke-width="3.5"/>';
+    body += T(4 + dw / 2 - 4, oy + cell * 1.5 + fs * .36, s, fs, 'data-dvs="1"');
+    return svgWrap(ox + n * cell + 6, oy + 2 * cell + 6, body, 'short division');
+  }
+  // function machine: input → rule boxes → output; '?' marks the unknown end
+  function machinePic(input, rules, output) {
+    var bw = 96, rw = 104, h = 62, ag = 46, fs = 28, x = 4, y = 6, body = '';
+    function box(w, s, fill, tag, dashed) {
+      var out = '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="10" fill="' + fill + '" stroke="#222" stroke-width="2.5"' + (dashed ? ' stroke-dasharray="7 5"' : '') + '/>' +
+        T(x + w / 2, y + h / 2 + fs * .36, s, fs, 'data-m="' + tag + '"' + (s === '?' ? ' fill="#1F4E8C"' : ''));
+      x += w; return out;
+    }
+    function arrow() {
+      var x1 = x + 6, x2 = x + ag - 6, cy = y + h / 2;
+      x += ag;
+      return '<line x1="' + x1 + '" y1="' + cy + '" x2="' + (x2 - 10) + '" y2="' + cy + '" stroke="#555" stroke-width="3"/>' +
+        '<polygon points="' + (x2 - 10) + ',' + (cy - 7) + ' ' + x2 + ',' + cy + ' ' + (x2 - 10) + ',' + (cy + 7) + '" fill="#555"/>';
+    }
+    body += box(bw, input == null ? '?' : fmt(input), C.io, 'in', input == null);
+    rules.forEach(function (rl) { body += arrow() + box(rw, rl[0] + ' ' + fmt(rl[1]), C.rule, 'rule'); });
+    body += arrow() + box(bw, output == null ? '?' : fmt(output), C.io, 'out', output == null);
+    return svgWrap(x + 4, h + 12, body, 'function machine');
+  }
+
+  // ------------------------------------------------------------ small helpers
+  function inRange(r, lo, hi, test) {
+    for (var t = 0; t < 600; t++) { var v = ri(r, lo, hi); if (!test || test(v)) return v; }
+    throw new Error('multdiv: no number in range');
+  }
+  function storyOn(P, r, line) { return P.story ? line.replace('{name}', storyName(r)) : ''; }
+  function countList(step, n) { var a = []; for (var i = 1; i <= n; i++) a.push(fmt(i * step)); return a.join(', '); }
+  function factorsOf(n) { var f = []; for (var i = 1; i <= n; i++) if (n % i === 0) f.push(i); return f; }
+
+  var D = {};
+
+  // ---- 1. equal groups: how many in all?
+  // tiers: the total grows (2 to 10 groups of 2 to 10)
+  D.mdgroups = {
+    label: 'Equal groups: how many in all?', grades: ['G1', 'G2', 'G3'],
+    defaults: { G1: 1, G2: 2, G3: 3 },
+    tiers: function () {
+      return [{ lo: 4, hi: 10, ks: [2, 5], simple: 1 }, { lo: 11, hi: 20, ks: [2, 5, 10], simple: 1 }, { lo: 21, hi: 36, ks: [3, 4, 5, 6], simple: 1 },
+        { lo: 37, hi: 60, ks: [5, 6, 7, 8, 9, 10], simple: 1 }, { lo: 61, hi: 100, ks: [7, 8, 9, 10], simple: 1 }];
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        var k = pick(r, t.ks), n = ri(r, 2, 10), tot = n * k;
+        if (tot < t.lo || tot > t.hi || n === k) continue;
+        return { n: n, k: k, ctx: Math.floor(r() * 1e9) };
+      }
+      throw new Error('mdgroups');
+    },
+    build: function (v, P) {
+      var tot = v.n * v.k, r = mulberry(v.ctx || 1), box = v.k > 6;
+      var where = box ? 'box' : 'plate';
+      var steps = [
+        { text: 'Count the groups.', change: v.n + ' groups', say: 'Point to each ' + where + '. How many ' + (box ? 'boxes' : 'plates') + '?' },
+        { text: 'Count in one group.', change: v.k + ' in each group', say: 'Every group has the same number.' },
+        { text: 'Count in ' + v.k + 's.', change: countList(v.k, v.n), say: 'Count in ' + v.k + 's with me. One number for each group.' },
+        { text: 'Write the multiplication.', change: v.n + ' × ' + v.k + ' = ' + tot, say: v.n + ' groups of ' + v.k + ' is ' + tot + '.' }];
+      return {
+        prompt: 'How many counters in all?', frame: v.n + ' groups of ' + v.k + ' = []', picture: groupsPic(v.n, v.k), ans: [String(tot)],
+        story: storyOn(P, r, '{name} puts counters ' + (box ? 'in boxes.' : 'on plates.')), steps: steps,
+        mistake: (v.n + v.k) + ' = added the numbers, not groups of ' + v.k + '.', meta: { n: v.n, k: v.k, total: tot }
+      };
+    }
+  };
+
+  // ---- 2. arrays: write the multiplication for the rows
+  D.mdarray = {
+    label: 'Arrays: write the multiplication', grades: ['G2', 'G3'],
+    defaults: { G2: 1, G3: 2 },
+    tiers: function () {
+      return [{ lo: 4, hi: 12, simple: 1 }, { lo: 13, hi: 24, simple: 1 }, { lo: 25, hi: 40, simple: 1 }, { lo: 41, hi: 72, simple: 1 }, { lo: 73, hi: 144, simple: 1 }];
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        var rows = ri(r, 2, 12), cols = ri(r, 2, 12), tot = rows * cols;
+        if (tot < t.lo || tot > t.hi || rows === cols || rows > 10) continue;
+        return { rows: rows, cols: cols };
+      }
+      throw new Error('mdarray');
+    },
+    build: function (v) {
+      var tot = v.rows * v.cols;
+      var steps = [
+        { text: 'Count the rows.', change: v.rows + ' rows', say: 'A row goes across. How many rows?' },
+        { text: 'Count in one row.', change: v.cols + ' in each row', say: 'Every row has the same number.' },
+        { text: 'Count in ' + v.cols + 's, one row at a time.', change: countList(v.cols, v.rows), say: v.rows + ' rows of ' + v.cols + '.' },
+        { text: 'Write the multiplication.', change: v.rows + ' × ' + v.cols + ' = ' + tot, say: v.rows + ' times ' + v.cols + ' is ' + tot + '.' }];
+      return {
+        prompt: 'Write the multiplication for the rows.', frame: '[] × [] = []', picture: arrayPic(v.rows, v.cols), ans: [String(v.rows), String(v.cols), String(tot)], join: ', ',
+        steps: steps, mistake: (v.rows + v.cols) + ' = added the rows and the columns.', meta: { rows: v.rows, cols: v.cols, total: tot }
+      };
+    }
+  };
+
+  // ---- 3. share into equal groups (kind share) or put into groups of k (kind group)
+  D.mdshare = {
+    label: 'Share or group equally', grades: ['G1', 'G2', 'G3'],
+    defaults: { G1: 1, G2: 2, G3: 3 },
+    tiers: function () {
+      return [{ lo: 4, hi: 10, simple: 1 }, { lo: 11, hi: 20, simple: 1 }, { lo: 21, hi: 30, simple: 1 }, { lo: 31, hi: 50, simple: 1 }, { lo: 51, hi: 72, simple: 1 }];
+    },
+    pick: function (r, t, P) {
+      var kind = P.kind || 'share';
+      for (var tries = 0; tries < 400; tries++) {
+        var n = ri(r, 2, kind === 'share' ? 6 : 10), k = ri(r, 2, 10), tot = n * k;
+        if (tot < t.lo || tot > t.hi || n === k) continue;
+        return { n: n, k: k, kind: kind, ctx: Math.floor(r() * 1e9) };
+      }
+      throw new Error('mdshare');
+    },
+    build: function (v, P) {
+      var tot = v.n * v.k, r = mulberry(v.ctx || 1), steps;
+      if (v.kind === 'share') {
+        steps = [
+          { text: 'Count the plates.', change: v.n + ' plates', say: 'We share ' + tot + ' counters onto ' + v.n + ' plates.' },
+          { text: 'Put 1 on each plate. Do it again.', change: 'one each, again and again', say: 'Give one to each plate, then one more each.' },
+          { text: 'Stop when all are shared.', change: tot + ' ÷ ' + v.n, say: 'Each plate must have the same number.' },
+          { text: 'Count one plate.', change: tot + ' ÷ ' + v.n + ' = ' + v.k, say: 'Each plate has ' + v.k + '.' }];
+        return {
+          prompt: 'Share ' + tot + ' counters onto ' + v.n + ' plates. How many on each plate?', frame: tot + ' ÷ ' + v.n + ' = []',
+          picture: sharePic(tot, v.n), ans: [String(v.k)], story: storyOn(P, r, '{name} shares counters with friends.'), steps: steps,
+          mistake: (tot - v.n) + ' = took away ' + v.n + ' instead of sharing.', meta: { n: v.n, k: v.k, total: tot, kind: 'share' }
+        };
+      }
+      steps = [
+        { text: 'Make a group of ' + v.k + '.', change: 'ring ' + v.k, say: 'Ring ' + v.k + ' counters.' },
+        { text: 'Make more groups of ' + v.k + '.', change: countList(v.k, Math.min(v.n, 3)) + ' ...', say: 'Count in ' + v.k + 's as you ring.' },
+        { text: 'Stop when none are left.', change: tot + ' ÷ ' + v.k, say: 'No counters are left over.' },
+        { text: 'Count the groups.', change: tot + ' ÷ ' + v.k + ' = ' + v.n, say: 'There are ' + v.n + ' groups of ' + v.k + '.' }];
+      return {
+        prompt: 'Put ' + tot + ' counters in groups of ' + v.k + '. How many groups?', frame: tot + ' ÷ ' + v.k + ' = []',
+        picture: loosePic(tot), ans: [String(v.n)], story: storyOn(P, r, '{name} puts counters in groups.'), steps: steps,
+        mistake: v.k + ' = wrote the group size, not the number of groups.', meta: { n: v.n, k: v.k, total: tot, kind: 'group' }
+      };
+    }
+  };
+
+  // ---- 4. double and halve (params.op 'double' | 'half')
+  function dclass(n) { return n <= 5 ? 0 : n <= 10 ? 1 : n <= 19 ? 2 : n % 10 === 0 ? 3 : 4; }
+  D.mddouble = {
+    label: 'Double and halve', grades: ['K', 'G1', 'G2'],
+    defaults: { K: 1, G1: 2, G2: 3 },
+    tiers: function () {
+      return [{ c: 0, lo: 2, hi: 5, pic: true, simple: 1 }, { c: 1, lo: 6, hi: 10, pic: true, simple: 1 }, { c: 2, lo: 11, hi: 19, pic: true, simple: 1 },
+        { c: 3, lo: 20, hi: 50, simple: 1 }, { c: 4, lo: 21, hi: 49, simple: 1 }];
+    },
+    pick: function (r, t, P) {
+      var n = inRange(r, t.lo, t.hi, function (x) {
+        if (dclass(x) !== t.c) return false;
+        return t.c !== 4 || x % 10 <= 4; // no regrouping when doubling a 2-digit number
+      });
+      return { n: n, op: P.op || 'double', ctx: Math.floor(r() * 1e9) };
+    },
+    build: function (v, P) {
+      var n = v.n, m = 2 * n, steps, pic = dclass(n) <= 2, r = mulberry(v.ctx || 1);
+      if (v.op === 'half') {
+        steps = [{ text: 'Share ' + m + ' into 2 equal groups.', change: m + ' ÷ 2', say: 'Half means 2 equal parts.' }];
+        if (n >= 20) steps.push({ text: 'Halve the tens, then the ones.', change: Math.floor(m / 10) + ' tens → ' + (Math.floor(m / 10) / 2) + ' tens', say: 'Half of the tens, then half of the ones.' });
+        else steps.push({ text: 'Find the double that makes ' + m + '.', change: '? + ? = ' + m, say: 'Which number added to itself makes ' + m + '?' });
+        steps.push({ text: 'Each half is the same.', change: 'half of ' + m + ' = ' + n, say: 'Half of ' + m + ' is ' + n + '.' });
+        return {
+          prompt: 'Find half of ' + m + '.', frame: 'Half of ' + m + ' = []', picture: pic ? loosePic(m) : '', ans: [String(n)],
+          story: storyOn(P, r, '{name} shares ' + m + ' counters with a friend.'), steps: steps,
+          mistake: (m - 2) + ' = took away 2, not half.', meta: { n: n, op: 'half', pic: pic }
+        };
+      }
+      steps = [{ text: 'Double means the same number again.', change: n + ' + ' + n, say: 'Double ' + n + ' is ' + n + ' and ' + n + ' more.' }];
+      if (n >= 20) steps.push({ text: 'Double the tens, then the ones.', change: Math.floor(n / 10) + ' tens → ' + 2 * Math.floor(n / 10) + ' tens', say: 'Double the tens. Then double the ones.' });
+      else steps.push({ text: 'Count on ' + n + ' from ' + n + '.', change: n + ', then ' + n + ' more', say: 'Start at ' + n + '. Count on ' + n + '.' });
+      steps.push({ text: 'Write the double.', change: 'double ' + n + ' = ' + m, say: 'Double ' + n + ' is ' + m + '.' });
+      return {
+        prompt: 'Double ' + n + '.', frame: 'Double ' + n + ' = []', picture: pic ? doublePic(n) : '', ans: [String(m)],
+        story: storyOn(P, r, '{name} has ' + n + ' red counters and ' + n + ' yellow counters.'), steps: steps,
+        mistake: (n + 2) + ' = added 2, not ' + n + '.', meta: { n: n, op: 'double', pic: pic }
+      };
+    }
+  };
+
+  // ---- 5. times-table facts (params.table 2..12, params.op '×' | '÷')
+  function aClass(a) { return a <= 5 ? 0 : a <= 10 ? 1 : 2; }
+  D.mdfact = {
+    label: 'Times-table facts', grades: ['G2', 'G3', 'G4'],
+    defaults: { G2: 1, G3: 2, G4: 2 },
+    tiers: function () {
+      return [{ lo: 2, hi: 5, pic: true, simple: 1 }, { lo: 2, hi: 5, simple: 1 }, { lo: 6, hi: 10, simple: 1 }, { lo: 11, hi: 12, simple: 1 }];
+    },
+    pick: function (r, t, P) {
+      var tb = P.table || 3;
+      return { a: inRange(r, t.lo, t.hi, function (a) { return a !== tb; }), t: tb, op: P.op || '×', pic: !!t.pic };
+    },
+    build: function (v) {
+      var p = v.a * v.t, steps, mul = v.op === '×';
+      var near = v.a > 10 ? '10 × ' + v.t + ' = ' + 10 * v.t : v.a >= 6 ? '5 × ' + v.t + ' = ' + 5 * v.t : '';
+      if (mul) {
+        steps = [{ text: v.a + ' × ' + v.t + ' means ' + v.a + ' groups of ' + v.t + '.', change: v.a + ' groups of ' + v.t, say: 'Read it as ' + v.a + ' groups of ' + v.t + '.' }];
+        if (near) steps.push({ text: 'Start from a fact you know.', change: near, say: 'Use a fact you know, then count on in ' + v.t + 's.' });
+        else steps.push({ text: 'Count in ' + v.t + 's.', change: countList(v.t, v.a), say: 'Count in ' + v.t + 's with me.' });
+        steps.push({ text: 'Write the answer.', change: v.a + ' × ' + v.t + ' = ' + p, say: v.a + ' times ' + v.t + ' is ' + p + '.' });
+        return {
+          prompt: 'Find ' + v.a + ' × ' + v.t + '.', frame: v.a + ' × ' + v.t + ' = []', picture: v.pic ? arrayPic(v.a, v.t, C.dot) : '', ans: [String(p)], steps: steps,
+          mistake: (v.a + v.t) + ' = added, not multiplied.', meta: { a: v.a, t: v.t, op: '×' }
+        };
+      }
+      steps = [
+        { text: p + ' ÷ ' + v.t + ': how many groups of ' + v.t + '?', change: '? × ' + v.t + ' = ' + p, say: 'Division is the inverse of multiplication.' },
+        { text: 'Count in ' + v.t + 's to ' + p + '.', change: v.a > 6 ? '..., ' + countList(v.t, v.a).split(', ').slice(-2).join(', ') : countList(v.t, v.a), say: 'Count in ' + v.t + 's. Keep track with your fingers.' },
+        { text: 'Write the answer.', change: p + ' ÷ ' + v.t + ' = ' + v.a, say: p + ' divided by ' + v.t + ' is ' + v.a + '.' }];
+      return {
+        prompt: 'Find ' + p + ' ÷ ' + v.t + '.', frame: p + ' ÷ ' + v.t + ' = []', picture: v.pic ? arrayPic(v.a, v.t, C.dot) : '', ans: [String(v.a)], steps: steps,
+        mistake: (p - v.t) + ' = subtracted, not divided.', meta: { a: v.a, t: v.t, op: '÷' }
+      };
+    }
+  };
+
+  // ---- 6. missing number in a fact (params.table)
+  D.mdmissing = {
+    label: 'Missing number in a × or ÷ fact', grades: ['G2', 'G3', 'G4'],
+    defaults: { G2: 1, G3: 2, G4: 3 },
+    tiers: function () {
+      return [{ lo: 2, hi: 5, form: 'mul', simple: 1 }, { lo: 2, hi: 5, form: 'div' }, { lo: 6, hi: 10, form: 'mul', simple: 1 }, { lo: 6, hi: 10, form: 'div' }, { lo: 11, hi: 12, form: 'div' }];
+    },
+    pick: function (r, t, P) {
+      var tb = P.table || 4, a = inRange(r, t.lo, t.hi, function (x) { return x !== tb; });
+      var form = t.form === 'mul' ? 'mul' : pick(r, ['divisor', 'dividend']);
+      return { a: a, t: tb, form: form };
+    },
+    build: function (v) {
+      var p = v.a * v.t, frame, ans, steps;
+      if (v.form === 'mul') {
+        frame = '[] × ' + v.t + ' = ' + p; ans = v.a;
+        steps = [{ text: 'How many groups of ' + v.t + ' make ' + p + '?', change: '? × ' + v.t + ' = ' + p, say: 'Count in ' + v.t + 's until you reach ' + p + '.' },
+          { text: 'Use the inverse.', change: p + ' ÷ ' + v.t, say: 'Divide to find the missing factor.' },
+          { text: 'Write the missing number.', change: v.a + ' × ' + v.t + ' = ' + p, say: v.a + ' groups of ' + v.t + ' is ' + p + '.' }];
+      } else if (v.form === 'divisor') {
+        frame = p + ' ÷ [] = ' + v.a; ans = v.t;
+        steps = [{ text: p + ' shared into how many groups gives ' + v.a + '?', change: p + ' ÷ ? = ' + v.a, say: 'Think of the fact family.' },
+          { text: 'Use the inverse.', change: v.a + ' × ? = ' + p, say: v.a + ' times what is ' + p + '?' },
+          { text: 'Write the missing number.', change: p + ' ÷ ' + v.t + ' = ' + v.a, say: p + ' divided by ' + v.t + ' is ' + v.a + '.' }];
+      } else {
+        frame = '[] ÷ ' + v.t + ' = ' + v.a; ans = p;
+        steps = [{ text: 'Something shared by ' + v.t + ' gives ' + v.a + '.', change: '? ÷ ' + v.t + ' = ' + v.a, say: 'What number did we start with?' },
+          { text: 'Use the inverse: multiply.', change: v.a + ' × ' + v.t, say: 'Multiply to undo the division.' },
+          { text: 'Write the missing number.', change: p + ' ÷ ' + v.t + ' = ' + v.a, say: v.a + ' times ' + v.t + ' is ' + p + '.' }];
+      }
+      return {
+        prompt: 'Find the missing number.', frame: frame, picture: '', ans: [String(ans)], steps: steps,
+        mistake: v.form === 'dividend' ? (v.a + v.t) + ' = added, not multiplied.' : (p - (v.form === 'mul' ? v.t : v.a)) + ' = subtracted, not divided.',
+        meta: { a: v.a, t: v.t, form: v.form }
+      };
+    }
+  };
+
+  // ---- 7. <, > or = with × and ÷
+  D.mdcompare = {
+    label: 'Compare × and ÷ with <, > or =', grades: ['G2', 'G3'],
+    defaults: { G2: 1, G3: 2 },
+    tiers: function () { return [{ kind: 'swap', simple: 1 }, { kind: 'shared', simple: 1 }, { kind: 'whole' }, { kind: 'calc' }]; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        var L, R;
+        if (t.kind === 'swap') { var a = ri(r, 2, 10), b = ri(r, 2, 10); if (a === b) continue; L = [a, '×', b]; R = [b, '×', a]; }
+        else if (t.kind === 'shared') {
+          var f = ri(r, 2, 10), x = ri(r, 2, 10), y = ri(r, 2, 10); if (x === y || x === f || y === f) continue;
+          L = r() < 0.5 ? [x, '×', f] : [f, '×', x]; R = r() < 0.5 ? [y, '×', f] : [f, '×', y];
+          if (L[0] === R[2] && L[2] === R[0]) continue;
+        } else if (t.kind === 'whole') {
+          var ds = shuffle(r, [2, 3, 4, 5, 6, 10]).slice(0, 2), lcm = ds[0] * ds[1] / gcd(ds[0], ds[1]), w = lcm * ri(r, 1, Math.max(1, Math.floor(60 / lcm)));
+          if (w / ds[0] === ds[1] || w > 60 || w < 6) continue;
+          L = [w, '÷', ds[0]]; R = [w, '÷', ds[1]];
+        } else {
+          var p = ri(r, 2, 10), q = ri(r, 2, 10), m = ri(r, 2, 10), n = ri(r, 2, 10);
+          if (p * q === m * n && r() < 0.6) continue; // mostly < or >
+          if (p === m || p === n || q === m || q === n) continue;
+          L = [p, '×', q]; R = [m, '×', n];
+        }
+        return { L: L, R: R };
+      }
+      throw new Error('mdcompare');
+    },
+    build: function (v) {
+      var lv = val(v.L), rv = val(v.R), sym = lv > rv ? '>' : lv < rv ? '<' : '=';
+      var ls = v.L.join(' '), rs = v.R.join(' '), steps;
+      if (v.L[1] === '×' && v.L[0] === v.R[2] && v.L[2] === v.R[0]) {
+        steps = [{ text: 'Look at the numbers.', change: 'the same numbers, swapped', say: 'The factors are the same, in a new order.' },
+          { text: 'Swapping the factors does not change the answer.', change: lv + ' and ' + rv, say: 'An array turned around has the same number.' }];
+      } else if (v.L[1] === '÷') {
+        steps = [{ text: 'The same whole: ' + v.L[0] + '.', change: 'share into ' + v.L[2] + ' or ' + v.R[2], say: 'More groups means fewer in each group.' },
+          { text: 'Work out each side.', change: lv + ' and ' + rv, say: ls + ' is ' + lv + '. ' + rs + ' is ' + rv + '.' }];
+      } else {
+        steps = [{ text: 'Work out the left side.', change: ls + ' = ' + lv, say: ls + ' is ' + lv + '.' },
+          { text: 'Work out the right side.', change: rs + ' = ' + rv, say: rs + ' is ' + rv + '.' }];
+      }
+      steps.push({ text: 'Write the sign.', change: ls + ' ' + sym + ' ' + rs, say: lv + (sym === '>' ? ' is greater than ' : sym === '<' ? ' is less than ' : ' is equal to ') + rv + '.' });
+      return {
+        prompt: 'Write <, > or =.', frame: ls + ' [] ' + rs, picture: '', ans: [sym], steps: steps,
+        mistake: (sym === '=' ? '>' : sym === '>' ? '<' : '>') + ' = compared the numbers, not the answers.', meta: { L: v.L, R: v.R }
+      };
+    }
+  };
+  function gcd(a, b) { return b ? gcd(b, a % b) : a; }
+  function val(e) { return e[1] === '×' ? e[0] * e[2] : e[0] / e[2]; }
+
+  // ---- 8. × and ÷ with multiples of 10, 100, 1,000, in 2 steps (params.op)
+  D.mdtens = {
+    label: '× and ÷ with multiples of 10, 100, 1,000', grades: ['G3', 'G4', 'G5'],
+    defaults: { G3: 1, G4: 2, G5: 3 },
+    defaultTier: function (P) { return { G3: 1, G4: 2, G5: 3 }[P.grade]; },
+    tiers: function () {
+      return [{ D: 1, z: 1, simple: 1 }, { D: 1, z: 2, simple: 1 }, { D: 1, z: 3, simple: 1 }, { D: 2, z: 1, simple: 1 }, { D: 2, z: 2, simple: 1 }];
+    },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 400; tries++) {
+        var a = t.D === 1 ? ri(r, 2, 9) : ri(r, 11, 25), b = ri(r, 2, 9);
+        if (a % 10 === 0 || a === b) continue;
+        return { a: a, b: b, z: t.z, op: P.op || '×' };
+      }
+      throw new Error('mdtens');
+    },
+    build: function (v) {
+      var f = Math.pow(10, v.z), B = v.b * f, prod = v.a * B, hop = v.z + (v.z > 1 ? ' places' : ' place');
+      if (v.op === '÷') {
+        var steps = [
+          { text: 'Split ' + fmt(B) + ' into ' + v.b + ' × ' + fmt(f) + '.', change: '÷ ' + fmt(f) + ', then ÷ ' + v.b, say: 'Divide by ' + fmt(f) + ' first. Then divide by ' + v.b + '.' },
+          { text: '÷ ' + fmt(f) + ': the digits move ' + hop + ' right.', change: fmt(prod) + ' ÷ ' + fmt(f) + ' = ' + fmt(prod / f), say: 'Each digit moves ' + hop + ' to the right.' },
+          { text: 'Now divide by ' + v.b + '.', change: fmt(prod / f) + ' ÷ ' + v.b + ' = ' + v.a, say: 'Use a times-table fact.' }];
+        return {
+          prompt: 'Find ' + fmt(prod) + ' ÷ ' + fmt(B) + '.', frame: fmt(prod) + ' ÷ ' + fmt(B) + ' = []', picture: '', ans: [fmt(v.a)], steps: steps,
+          mistake: fmt(prod / v.b) + ' = divided by ' + v.b + ' only.', meta: { a: v.a, b: v.b, z: v.z, op: '÷' }
+        };
+      }
+      var s2 = [
+        { text: 'Split ' + fmt(B) + ' into ' + v.b + ' × ' + fmt(f) + '.', change: '× ' + v.b + ', then × ' + fmt(f), say: 'Multiply by ' + v.b + ' first. Then multiply by ' + fmt(f) + '.' },
+        { text: 'Multiply by ' + v.b + '.', change: v.a + ' × ' + v.b + ' = ' + v.a * v.b, say: 'Use a fact you know.' },
+        { text: '× ' + fmt(f) + ': the digits move ' + hop + ' left.', change: fmt(v.a * v.b) + ' × ' + fmt(f) + ' = ' + fmt(prod), say: 'Each digit moves ' + hop + ' to the left. Zeros hold the places.' }];
+      return {
+        prompt: 'Find ' + v.a + ' × ' + fmt(B) + '.', frame: v.a + ' × ' + fmt(B) + ' = []', picture: '', ans: [fmt(prod)], steps: s2,
+        mistake: fmt(v.a * v.b) + ' = forgot to multiply by ' + fmt(f) + '.', meta: { a: v.a, b: v.b, z: v.z, op: '×' }
+      };
+    }
+  };
+
+  // ---- 9. column multiplication
+  function carries(a, m) { // does a × m (1 digit) regroup?
+    var s = String(a); for (var i = 0; i < s.length; i++) if (Number(s[i]) * m >= 10) return true; return false;
+  }
+  D.mdcolumn = {
+    label: 'Column multiplication', grades: ['G3', 'G4', 'G5'],
+    defaults: { G3: 1, G4: 3, G5: 5 },
+    tiers: function () {
+      return [{ A: 2, B: 1, carry: false, simple: 1 }, { A: 2, B: 1, carry: true, simple: 1 }, { A: 3, B: 1, carry: true, simple: 1 }, { A: 4, B: 1, carry: true, simple: 1 },
+        { A: 2, B: 2, simple: 1 }, { A: 3, B: 2, simple: 1 }, { A: 4, B: 2, simple: 1 }];
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 600; tries++) {
+        var a = randD(r, t.A), b = t.B === 1 ? ri(r, 2, 9) : ri(r, 12, 59);
+        if (String(a).indexOf('0') >= 0 && r() < 0.7) continue;
+        if (t.B === 1 && carries(a, b) !== t.carry) continue;
+        if (t.B === 2 && b % 10 === 0) continue;
+        return { a: a, b: b };
+      }
+      throw new Error('mdcolumn');
+    },
+    build: function (v) {
+      var p = v.a * v.b, width = nd(p), steps = [];
+      if (v.b < 10) {
+        var s = String(v.a), carry = 0;
+        for (var k = 0; k < s.length && steps.length < 4; k++) {
+          var d = digitAt(v.a, k), x = d * v.b + carry, last = k === s.length - 1;
+          steps.push({
+            text: K.PLACE[k][0].toUpperCase() + K.PLACE[k].slice(1) + ': ' + d + ' × ' + v.b + (carry ? ' + ' + carry : '') + ' = ' + x + '.',
+            change: last ? fmt(x) + ' ' + K.PLACE[k] : (x >= 10 ? 'write ' + (x % 10) + ', carry ' + Math.floor(x / 10) : 'write ' + x),
+            say: x >= 10 && !last ? 'Exchange ' + Math.floor(x / 10) + ' into the next place.' : 'Write it in the ' + K.PLACE[k] + ' place.'
+          });
+          carry = Math.floor(x / 10);
+        }
+        if (s.length > 4) steps = steps.slice(0, 4);
+      } else {
+        var o = v.b % 10, tn = v.b - o;
+        steps.push({ text: 'Multiply by the ones: ' + fmt(v.a) + ' × ' + o + '.', change: fmt(v.a * o), say: 'First multiply by the ones digit.' });
+        steps.push({ text: 'Multiply by the tens: ' + fmt(v.a) + ' × ' + tn + '.', change: fmt(v.a * tn), say: 'Put a 0 in the ones first. Then multiply by ' + tn / 10 + '.' });
+        steps.push({ text: 'Add the two rows.', change: fmt(v.a * o) + ' + ' + fmt(v.a * tn), say: 'Line up the places and add.' });
+      }
+      steps.push({ text: 'Read the answer.', change: fmt(v.a) + ' × ' + v.b + ' = ' + fmt(p), say: fmt(v.a) + ' times ' + v.b + ' is ' + fmt(p) + '.' });
+      return {
+        prompt: 'Find ' + fmt(v.a) + ' × ' + v.b + '.', frame: fmt(v.a) + ' × ' + v.b + ' = []', picture: columnPic(v.a, v.b, width), ans: [fmt(p)], steps: steps,
+        mistake: v.b < 10 ? fmt(noCarry(v.a, v.b)) + ' = forgot to add the carried digits.' : fmt(v.a * (v.b % 10) + v.a * Math.floor(v.b / 10)) + ' = forgot the 0 in the tens row.',
+        meta: { a: v.a, b: v.b }
+      };
+    }
+  };
+  function noCarry(a, b) { var s = String(a), out = ''; for (var i = 0; i < s.length; i++) out += String((Number(s[i]) * b) % 10); return Number(out); }
+
+  // ---- 10. area model
+  D.mdarea = {
+    label: 'Area model multiplication', grades: ['G3', 'G4'],
+    defaults: { G3: 1, G4: 2 },
+    tiers: function () {
+      return [{ a: [11, 19], b: [2, 9], simple: 1 }, { a: [21, 99], b: [2, 9], simple: 1 }, { a: [11, 99], b: [11, 99], small: true, simple: 1 }, { a: [11, 99], b: [11, 99], small: false, simple: 1 }];
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 600; tries++) {
+        var a = ri(r, t.a[0], t.a[1]), b = ri(r, t.b[0], t.b[1]);
+        if (a % 10 === 0 || b % 10 === 0) continue;
+        if (b >= 10) {
+          var sm = a % 10 <= 3 && b % 10 <= 3;
+          if (sm !== t.small) continue;
+        }
+        return { a: a, b: b };
+      }
+      throw new Error('mdarea');
+    },
+    build: function (v) {
+      var ta = v.a - v.a % 10, oa = v.a % 10, cols = [ta, oa], rows = v.b >= 10 ? [v.b - v.b % 10, v.b % 10] : [v.b];
+      var parts = [], steps = [{ text: 'Split ' + v.a + ' into ' + ta + ' + ' + oa + '.', change: ta + ' and ' + oa, say: 'Partition into tens and ones.' }];
+      rows.forEach(function (u) { cols.forEach(function (c) { parts.push(u * c); }); });
+      if (rows.length === 1) {
+        steps.push({ text: 'Multiply each part by ' + v.b + '.', change: ta + ' × ' + v.b + ' = ' + ta * v.b + ', ' + oa + ' × ' + v.b + ' = ' + oa * v.b, say: 'Fill each box: tens first.' });
+      } else {
+        steps.push({ text: 'Multiply the tens row.', change: fmt(rows[0] * ta) + ' and ' + fmt(rows[0] * oa), say: rows[0] + ' times each part.' });
+        steps.push({ text: 'Multiply the ones row.', change: fmt(rows[1] * ta) + ' and ' + fmt(rows[1] * oa), say: rows[1] + ' times each part.' });
+      }
+      steps.push({ text: 'Add all the parts.', change: parts.map(fmt).join(' + ') + ' = ' + fmt(v.a * v.b), say: 'Add the boxes to find the total.' });
+      return {
+        prompt: 'Find ' + v.a + ' × ' + v.b + '. Use the area model.', frame: v.a + ' × ' + v.b + ' = []', picture: areaPic(cols, rows), ans: [fmt(v.a * v.b)], steps: steps,
+        mistake: rows.length === 1 ? fmt(ta * v.b) + ' = forgot the ones part.' : fmt(ta * rows[0] + oa * rows[1]) + ' = multiplied only tens by tens and ones by ones.', meta: { a: v.a, b: v.b }
+      };
+    }
+  };
+
+  // ---- 11. short and long division, no remainder
+  function exchanges(dividend, d) { // short division: any remainder carried between places?
+    var s = String(dividend), rem = 0, any = false;
+    for (var i = 0; i < s.length; i++) { var x = rem * 10 + Number(s[i]); rem = x % d; if (rem && i < s.length - 1) any = true; if (i === 0 && x < d) any = true; }
+    return any;
+  }
+  D.mddivide = {
+    label: 'Short and long division', grades: ['G3', 'G4', 'G5'],
+    defaults: { G3: 1, G4: 3, G5: 5 },
+    tiers: function () {
+      return [{ A: 2, B: 1, ex: false, simple: 1 }, { A: 2, B: 1, ex: true, simple: 1 }, { A: 3, B: 1, ex: true, simple: 1 }, { A: 4, B: 1, ex: true, simple: 1 },
+        { A: 5, B: 1, ex: true, simple: 1 }, { A: 3, B: 2, simple: 1 }, { A: 4, B: 2, simple: 1 }];
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 800; tries++) {
+        var d = t.B === 1 ? ri(r, 2, 9) : ri(r, 12, 48), lo = Math.pow(10, t.A - 1), hi = Math.pow(10, t.A) - 1;
+        var q = ri(r, Math.ceil(lo / d), Math.floor(hi / d)), n = q * d;
+        if (n < lo || n > hi || q < 2 || q === d) continue;
+        if (t.B === 1 && exchanges(n, d) !== t.ex) continue;
+        if (t.B === 2 && d % 10 === 0) continue;
+        return { n: n, d: d };
+      }
+      throw new Error('mddivide');
+    },
+    build: function (v) {
+      var q = v.n / v.d, s = String(v.n), steps = [], rem = 0, started = false;
+      if (v.d < 10) {
+        for (var i = 0; i < s.length; i++) {
+          var x = rem * 10 + Number(s[i]), qd = Math.floor(x / v.d); rem = x % v.d;
+          if (!started && qd === 0 && i < s.length - 1) { steps.push({ text: x + ' ÷ ' + v.d + ' = 0 r ' + rem + '. Exchange.', change: 'carry ' + rem, say: x + ' is less than ' + v.d + '. Move it to the next place.' }); continue; }
+          started = true;
+          if (steps.length < 4) steps.push({ text: x + ' ÷ ' + v.d + ' = ' + qd + (rem ? ' r ' + rem + '.' : '.'), change: 'write ' + qd + (rem ? ', carry ' + rem : ''), say: rem ? 'Exchange the ' + rem + ' into the next place.' : 'Write ' + qd + ' above.' });
+        }
+        if (steps.length > 4) steps = steps.slice(0, 4);
+      } else {
+        steps.push({ text: 'List some multiples of ' + v.d + '.', change: countList(v.d, 5), say: 'Multiples help us divide.' });
+        steps.push({ text: 'Divide, multiply, subtract, bring down.', change: 'D, M, S, B', say: 'Repeat the 4 steps for each place.' });
+        steps.push({ text: 'Check: multiply the answer by ' + v.d + '.', change: fmt(q) + ' × ' + v.d + ' = ' + fmt(v.n), say: 'The inverse checks our answer.' });
+      }
+      steps.push({ text: 'Read the answer.', change: fmt(v.n) + ' ÷ ' + v.d + ' = ' + fmt(q), say: fmt(v.n) + ' divided by ' + v.d + ' is ' + fmt(q) + '.' });
+      return {
+        prompt: 'Find ' + fmt(v.n) + ' ÷ ' + v.d + '.', frame: fmt(v.n) + ' ÷ ' + v.d + ' = []', picture: busPic(v.n, v.d), ans: [fmt(q)], steps: steps,
+        mistake: 'Forgetting a 0 in the answer, or the exchanged ones.', meta: { n: v.n, d: v.d }
+      };
+    }
+  };
+
+  // ---- 12. division with a remainder
+  D.mdremainder = {
+    label: 'Division with remainders', grades: ['G3', 'G4', 'G5'],
+    defaults: { G3: 1, G4: 3, G5: 4 },
+    tiers: function () {
+      return [{ A: 2, B: 1, hi: 30, pic: true, simple: 1 }, { A: 2, B: 1, simple: 1 }, { A: 3, B: 1, simple: 1 }, { A: 4, B: 1, simple: 1 }, { A: 3, B: 2, simple: 1 }, { A: 4, B: 2, simple: 1 }];
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 800; tries++) {
+        var d = t.B === 1 ? (t.pic ? ri(r, 2, 5) : ri(r, 3, 9)) : ri(r, 12, 36);
+        var lo = Math.max(Math.pow(10, t.A - 1), t.pic ? 11 : 0), hi = t.hi || Math.pow(10, t.A) - 1, n = ri(r, lo, hi);
+        var q = Math.floor(n / d), rm = n % d;
+        if (!rm || q < 2 || q === d || q === rm) continue;
+        if (t.A === 2 && !t.pic && q > 12) continue;
+        return { n: n, d: d, pic: !!t.pic };
+      }
+      throw new Error('mdremainder');
+    },
+    build: function (v) {
+      var q = Math.floor(v.n / v.d), rm = v.n % v.d, steps;
+      if (v.pic) {
+        steps = [{ text: 'Ring groups of ' + v.d + '.', change: countList(v.d, Math.min(q, 3)) + ' ...', say: 'Count in ' + v.d + 's as you ring.' },
+          { text: 'Count the groups.', change: q + ' groups', say: 'There are ' + q + ' full groups.' },
+          { text: 'Count the counters left over.', change: rm + ' left over', say: rm + ' is less than ' + v.d + ', so it is the remainder.' }];
+      } else {
+        steps = [{ text: 'Divide each place, from the left.', change: fmt(v.n) + ' ÷ ' + v.d, say: 'Use short division, or long division for a 2-digit number.' },
+          { text: 'Find the biggest multiple of ' + v.d + ' you can.', change: fmt(q) + ' × ' + v.d + ' = ' + fmt(q * v.d), say: 'How many whole groups?' },
+          { text: 'Find what is left over.', change: fmt(v.n) + ' − ' + fmt(q * v.d) + ' = ' + rm, say: 'The remainder must be less than ' + v.d + '.' }];
+      }
+      steps.push({ text: 'Write the answer and the remainder.', change: fmt(q) + ' r ' + rm, say: fmt(v.n) + ' divided by ' + v.d + ' is ' + fmt(q) + ' remainder ' + rm + '.' });
+      return {
+        prompt: 'Find ' + fmt(v.n) + ' ÷ ' + v.d + '.', frame: fmt(v.n) + ' ÷ ' + v.d + ' = [] r []', picture: v.pic ? loosePic(v.n) : '', ans: [fmt(q), String(rm)], join: ' r ',
+        steps: steps, mistake: fmt(q - 1) + ' r ' + (rm + v.d) + ' = the remainder is bigger than ' + v.d + '.', meta: { n: v.n, d: v.d, q: q, r: rm, pic: v.pic }
+      };
+    }
+  };
+
+  // ---- 13. all the factors of a number
+  D.mdfactors = {
+    label: 'Find all the factors', grades: ['G3', 'G4', 'G5'],
+    defaults: { G3: 1, G4: 1, G5: 2 },
+    tiers: function () { return [{ lo: 6, hi: 20, simple: 1 }, { lo: 21, hi: 50, simple: 1 }, { lo: 51, hi: 100, simple: 1 }]; },
+    pick: function (r, t) {
+      var n = inRange(r, t.lo, t.hi, function (x) { var f = factorsOf(x).length; return f >= 3 && f <= 8; });
+      return { n: n };
+    },
+    build: function (v) {
+      var f = factorsOf(v.n), pairs = [];
+      for (var i = 0; i < f.length && f[i] * f[i] <= v.n; i++) pairs.push(f[i] + ' × ' + v.n / f[i]);
+      var steps = [
+        { text: 'Start with 1 × ' + v.n + '.', change: '1 × ' + v.n, say: '1 and the number itself are always factors.' },
+        { text: 'Try 2, 3, 4 and so on.', change: pairs.join(', '), say: 'Does it divide with none left over?' },
+        { text: 'Stop when the pairs meet.', change: f.length + ' factors', say: 'When the pairs turn around, we have them all.' },
+        { text: 'List them from smallest to greatest.', change: f.join(', '), say: 'The factors of ' + v.n + ' are ' + f.join(', ') + '.' }];
+      return {
+        prompt: 'Find all the factors of ' + v.n + '.', frame: '', picture: '', ans: f.map(String), join: ', ', leak: 'joined', steps: steps,
+        mistake: 'Missing a pair (for example ' + pairs[pairs.length - 1] + ').', meta: { n: v.n, count: f.length }
+      };
+    }
+  };
+
+  // ---- 14. order of operations (G5)
+  D.mdorderops = {
+    label: 'Order of operations', grades: ['G5'],
+    defaults: { G5: 1 },
+    tiers: function () { return [{ kind: 'mix2', simple: 1 }, { kind: 'mix3', simple: 1 }, { kind: 'br2', simple: 1 }, { kind: 'br3', simple: 1 }]; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        var a = ri(r, 2, 20), b = ri(r, 2, 9), c = ri(r, 2, 9), d = ri(r, 2, 9), e, s, steps;
+        if (t.kind === 'mix2') {
+          if (r() < 0.5) { e = a + ' + ' + b + ' × ' + c; s = [[b + ' × ' + c, b * c], [a + ' + ' + b * c, a + b * c]]; }
+          else { if (a < b * c) a = b * c + ri(r, 1, 20); e = a + ' − ' + b + ' × ' + c; s = [[b + ' × ' + c, b * c], [a + ' − ' + b * c, a - b * c]]; }
+        } else if (t.kind === 'mix3') {
+          var p = b * c; e = a + ' + ' + p + ' ÷ ' + c + ' × ' + d; s = [[p + ' ÷ ' + c, b], [b + ' × ' + d, b * d], [a + ' + ' + b * d, a + b * d]];
+        } else if (t.kind === 'br2') {
+          if (r() < 0.5) { e = '(' + a + ' + ' + b + ') × ' + c; s = [[a + ' + ' + b, a + b], [(a + b) + ' × ' + c, (a + b) * c]]; }
+          else { a = b + ri(r, 2, 9); e = '(' + a + ' − ' + b + ') × ' + c; s = [[a + ' − ' + b, a - b], [(a - b) + ' × ' + c, (a - b) * c]]; }
+        } else {
+          var x = ri(r, 2, 9), y = ri(r, 1, 9), m = ri(r, 2, 5), z = ri(r, 1, 9), in1 = x + y, mid = in1 * m;
+          if (mid - z <= 0) continue;
+          e = '[(' + x + ' + ' + y + ') × ' + m + '] − ' + z; s = [[x + ' + ' + y, in1], [in1 + ' × ' + m, mid], [mid + ' − ' + z, mid - z]];
+        }
+        var ans = s[s.length - 1][1];
+        if (ans <= 0 || ans > 400) continue;
+        return { e: e, s: s, kind: t.kind };
+      }
+      throw new Error('mdorderops');
+    },
+    build: function (v) {
+      var first = /\(/.test(v.e) ? 'Brackets first, from the inside out.' : '× and ÷ first, from left to right.';
+      var steps = [{ text: first, change: 'step 1: ' + v.s[0][0], say: /\(/.test(v.e) ? 'Work out the brackets before anything else.' : 'Multiply and divide before you add or subtract.' }];
+      v.s.forEach(function (st, i) {
+        steps.push({ text: 'Step ' + (i + 1) + ': ' + st[0] + '.', change: st[0] + ' = ' + st[1], say: st[0] + ' is ' + st[1] + '.' });
+      });
+      var ans = v.s[v.s.length - 1][1];
+      var naive = leftToRight(v.e);
+      return {
+        prompt: 'Find the value.', frame: v.e + ' = []', picture: '', ans: [fmt(ans)], steps: steps,
+        mistake: (naive !== ans && naive > 0 ? fmt(naive) + ' = worked from left to right only.' : 'Working from left to right only.'), meta: { e: v.e, kind: v.kind }
+      };
+    }
+  };
+  function leftToRight(e) {
+    var t = e.replace(/[\[\]()]/g, '').split(' '), acc = Number(t[0]);
+    for (var i = 1; i < t.length; i += 2) {
+      var n = Number(t[i + 1]), o = t[i];
+      acc = o === '+' ? acc + n : o === '−' ? acc - n : o === '×' ? acc * n : acc / n;
+    }
+    return Math.round(acc * 100) / 100;
+  }
+
+  // ---- 15. function machines (G4, G5)
+  D.mdmachine = {
+    label: 'Function machines', grades: ['G4', 'G5'],
+    defaults: { G4: 1, G5: 1 },
+    tiers: function () { return [{ steps: 1, back: false, simple: 1 }, { steps: 2, back: false, simple: 1 }, { steps: 1, back: true, simple: 1 }, { steps: 2, back: true, simple: 1 }]; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        var input = ri(r, 2, 12), rules = [], x = input;
+        for (var i = 0; i < t.steps; i++) {
+          var op = i === 0 ? pick(r, ['×', '+', '−', '×']) : pick(r, ['+', '−']), n;
+          if (op === '×') n = ri(r, 2, 10); else n = ri(r, 2, 20);
+          if (op === '−' && x - n <= 0) { op = '+'; }
+          x = op === '×' ? x * n : op === '+' ? x + n : x - n;
+          rules.push([op, n]);
+        }
+        if (t.steps === 2 && rules[0][0] !== '×') continue;
+        if (x === input || x > 200) continue;
+        if (rules.some(function (rl) { return rl[1] === (t.back ? input : x); })) continue;
+        return { input: input, rules: rules, output: x, back: t.back };
+      }
+      throw new Error('mdmachine');
+    },
+    build: function (v) {
+      var steps = [], chain = [v.input];
+      v.rules.forEach(function (rl) { var x = chain[chain.length - 1]; chain.push(rl[0] === '×' ? x * rl[1] : rl[0] === '+' ? x + rl[1] : x - rl[1]); });
+      if (!v.back) {
+        v.rules.forEach(function (rl, i) {
+          steps.push({ text: 'Do ' + rl[0] + ' ' + rl[1] + '.', change: chain[i] + ' ' + rl[0] + ' ' + rl[1] + ' = ' + chain[i + 1], say: 'Put ' + chain[i] + ' into the machine. Do ' + rl[0] + ' ' + rl[1] + '.' });
+        });
+        steps.unshift({ text: 'Start with the input.', change: 'input ' + v.input, say: 'The input goes in on the left.' });
+        steps.push({ text: 'Write the output.', change: 'output ' + v.output, say: 'The output is ' + v.output + '.' });
+      } else {
+        steps.push({ text: 'Start with the output. Work backwards.', change: 'output ' + v.output, say: 'Undo the last box first.' });
+        var inv = { '×': '÷', '+': '−', '−': '+' };
+        for (var i = v.rules.length - 1; i >= 0; i--) {
+          var rl = v.rules[i];
+          steps.push({ text: 'Undo ' + rl[0] + ' ' + rl[1] + ': do ' + inv[rl[0]] + ' ' + rl[1] + '.', change: chain[i + 1] + ' ' + inv[rl[0]] + ' ' + rl[1] + ' = ' + chain[i], say: 'Do the inverse.' });
+        }
+        steps.push({ text: 'Write the input.', change: 'input ' + v.input, say: 'The input is ' + v.input + '.' });
+      }
+      return {
+        prompt: v.back ? 'Find the input.' : 'Find the output.', frame: '', picture: machinePic(v.back ? null : v.input, v.rules, v.back ? v.output : null),
+        ans: [String(v.back ? v.input : v.output)], steps: steps,
+        mistake: v.back ? 'Doing the rule forward, not the inverse.' : 'Doing the steps in the wrong order.', meta: { rules: v.rules, back: v.back }
+      };
+    }
+  };
+
+  Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
+  var api = { strand: 'multiplication-division-operations', types: Object.keys(D), defs: D };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  if (root) { root.RegenStrands = root.RegenStrands || {}; root.RegenStrands.multdiv = api; }
+})(typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : this));
