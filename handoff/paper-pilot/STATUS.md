@@ -1,5 +1,41 @@
 # paper-pilot: status
 
+## Where it stands (4 Dec, evening; stopped at the coordinator's request, usage limit)
+**Done**
+- Joined digit boxes rolled out to **G3, G4, G5**: lessons (sheets, Extra Practice, slides) and assessments (unit, rung,
+  and the FDP strand for the hop charts). Scans: 0 plain boxes left where the answer is a known number (G4, G5; G3:
+  10 slide blanks with several numbers left, see below).
+- Tim's review of the G5 FDP rung key: decimal answers get a blank circle on every divider (0.42 x the box; the key and
+  the slide Answer step fill the right one red; whole-number answers in decimal problems get blank circles too); big
+  bold commas; given decimals with a bold round point; place value chart point about 3x; old arrows redrawn as hops
+  (hops_swap.py, keys show the answer row); key Answer notes off the boxes; footers wrap; slide Answer step fills the
+  digits in red and the answer card goes when the boxes show the answer.
+- Generators: rung title without the grade; "Tens: [ ]" sentences and readable answer notes (G5 place value defs);
+  full column names in decimal charts when they fit, bigger decimal counters, bigger chart point.
+- G3-G5 pages link the site fonts (unembed_fonts.py: 1,357 pages, 125.7 MB saved); 1,361 PDFs re-printed.
+- Merged: origin/main (CPV lesson fixes, assessment player, us-titles-wording, lesson errors, clock) and
+  origin/cpv-lesson-fixes (it uses this branch's slide boxes). Conflicted CPV and lesson-error lessons redone from
+  main's pages with rollout_boxes.py.
+- Tests (port 8978): menus 110/0, paper_pilot 953/0 (updated for the circles), checker 2082/0.
+
+**Not done / known**
+- cards_test: 26936 passed, 34 failed, all PK4 pages (pk-1-less, pk-continue-patterns..., pk-conceptual-subitising...):
+  their defs changed in the cpv-lesson-fixes merge and the pages are not re-rendered yet (K and PK4 lessons belong
+  to cpv-lesson-fixes).
+- The G5 FDP rung assessment is NOT re-rendered with the generator fixes yet (title, "Tens: [ ]", notes, headings):
+  run `python3 lessons/_kit/render_rung_test.py --strand fractions-decimals-percentages`, then answer_boxes.py
+  --digits (students first, keys last), hops_swap.py, --points, --pdf, paper_cutouts.py; screenshot the key.
+- 2 G4 lessons (decimals-up-to-2-decimal-places, measure-angles-up-to-180): sheets re-printed, slides still main's
+  (the merged builder now makes one slide per You Do, so the slide count differs; rebuild those decks).
+- Other chart helpers still draw the small decimal point (_cc_b3, _yb38, _yb50_money, _yb58, _pk_*).
+- G3: 10 multi-number slide blanks (e.g. number line slides) left plain; cpv-lesson-fixes' map_blanks fixes these.
+
+**Next (split agreed with cpv-lesson-fixes)**
+- paper-pilot: G2 and G1 lessons, then the K and PK4 assessments (lessons for K and PK4: cpv-lesson-fixes).
+  Use /tmp-free tools on the branch: rollout_boxes.py (-j 4 PREFIX, then --fill for "converted in place"),
+  hops_swap.py, answer_boxes.py --digits / --points / --pdf (4 parallel parts), unembed_fonts.py --only, paper_cutouts.py,
+  scan_boxes.py; layout checks against a baseline before each grade.
+
 ## Grade 4 rollout (Tim approved 4 Dec): DONE, waiting for the coordinator's go before Grade 5
 - **Assessments:** 13 unit + 7 rung folders (180 papers). Answers the boxes lacked are read from each key's "Answer:"
   note; key digits red (also on strips main printed without them); PDFs re-printed (page counts unchanged); 701 Form

@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Find 1, 10 or 100 more or less",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Find_1_10_or_100_more_or_less-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "number",
+   "answer_line": "10 less than 109 is ___",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "2.NBT.B.8",
+   "source_lesson": {
+    "title": "Find 1, 10 or 100 more or less",
+    "url": "lessons/g2-find-1-10-or-100-more-or-less/",
+    "problem": "Exit 1"
+   },
+   "answer": "99",
+   "answer_full": "99",
+   "work": "<p class=\"frame\">10 less than 109 is <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find 10 less than 109.",
+    "say": "“Read it yourself. Which column changes?”",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow counters.",
+    "if_stuck": "Reteach the prerequisite: 10 ones make 1 ten (and 10 tens make 1 hundred). Make 49 with counters, add 1, exchange."
+   }
+  },
+  {
+   "id": "G2_Find_1_10_or_100_more_or_less-exit-2",
+   "n": 2,
+   "prompt": "1. Complete. 2. Circle the digit that changes.",
+   "kind": "text",
+   "answer_line": "___ is 1 less than 699\nones tens hundreds",
+   "read_aloud": "Say: \"1. Complete. 2. Circle the digit that changes.\"",
+   "ccss": "2.NBT.B.8",
+   "source_lesson": {
+    "title": "Find 1, 10 or 100 more or less",
+    "url": "lessons/g2-find-1-10-or-100-more-or-less/",
+    "problem": "Exit 2"
+   },
+   "answer": "698 · ones",
+   "answer_full": "698 · ones",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> is 1 less than 699</p><p class=\"choices\"><span class=\"ch\">ones</span><span class=\"ch\">tens</span><span class=\"ch\">hundreds</span></p>",
+   "teacher": {
+    "introduce": "In this problem 699 is the bigger number.",
+    "say": "“Read it yourself. Which column changes?”",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow counters.",
+    "if_stuck": "Reteach the prerequisite: 10 ones make 1 ten (and 10 tens make 1 hundred). Make 49 with counters, add 1, exchange."
+   }
+  }
+ ]
+}
