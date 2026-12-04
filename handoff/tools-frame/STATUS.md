@@ -47,7 +47,16 @@ again stops it).
 `handoff/tools-frame/screens/`: for each tool `<tool>_normal.png`, `<tool>_aplus.png` (A+ pressed twice) and
 `<tool>_gear.png` (the gear's panel open). Tools: fractionbar, numberline, pvchart, barmodel, tenframe, base10.
 
-## Tool window placement: 3 mockups for Tim (asked 4 Dec, not decided)
+## Tool window: Tim's choice (4 Dec), mockup for his approval
+Layout A, but the tool docks INTO the teacher wording (Guide) panel as a tab: a tab row (Guide, then one tab per open
+tool); a tab swaps the panel's content; the panel widens only for a tool that needs more room (364 px for the Guide,
+560 px for base-ten blocks) and the slide shrinks to match; the current problem is never covered.
+- `handoff/tools-frame/tool-window-tabs-1.png`: the Base-ten tab on (the panel at 560 px, the slide smaller).
+- `handoff/tools-frame/tool-window-tabs-2.png`: the Guide tab on, the Base-ten tab still there (364 px, the slide back
+  to full size); in the narrow panel Hide is its arrow only, and the CHECK A tag shows on the wide panel only.
+Source: `handoff/tools-frame/mockups/tool-window.html?v=t1|t2`. Not built yet: waits for Tim's OK on this mockup.
+
+## Tool window placement: the 3 first mockups (4 Dec; Tim chose A, with the tool as a Guide tab)
 1366 × 768, the Option 1 tool bar (chosen), the real base-ten blocks with problem A of Check A loaded (100 − 70); the
 red dashed box is problem A, which nothing covers (checked by measuring each mockup).
 - `handoff/tools-frame/tool-window-a.png`: the slide shrinks and moves left, the tool docks on the right, the teacher

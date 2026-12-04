@@ -16,7 +16,12 @@
 #tb .lbl{font:700 11px Lexend;color:var(--c-star);writing-mode:vertical-rl;transform:rotate(180deg);margin-right:2px}
 #tw{position:fixed;right:12px;top:148px;bottom:calc(var(--bar) + 12px);width:364px;background:var(--c-panel);border:1.5px solid var(--c-line);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;z-index:14;overflow:hidden}
 #tw .th{display:flex;align-items:center;white-space:nowrap;gap:6px;padding:8px 10px;border-bottom:1px solid var(--c-line);font-weight:700}
-#tw .th .sp{flex:1} #tw .tbody{padding:8px 10px;overflow:auto}
+#tw .th .sp{flex:1}
+#tw .tabs{display:flex;gap:6px;align-items:flex-end}
+#tw .tab{min-height:56px;display:inline-flex;align-items:center;gap:8px;padding:0 14px;border:2px solid var(--c-line);border-radius:14px;background:var(--c-panel2);font:700 15px Lexend;color:var(--c-mute)}
+#tw .tab.on{background:var(--c-acc-soft);border-color:var(--c-acc);color:var(--c-acc)}
+#tw .tab .x{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;margin-right:-6px}
+#host{position:absolute;inset:0} #host > .wyt{position:absolute;inset:0} #tw .tbody{padding:8px 10px;overflow:auto}
 #twClosed{position:fixed;right:12px;top:148px;width:56px;height:250px;writing-mode:vertical-rl;padding:12px 0;z-index:14;box-shadow:var(--shadow)}
 /* the tool's box (the real kit tool mounts inside) */
 #win{position:fixed;z-index:16;background:var(--c-panel);border:1.5px solid var(--c-line);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden}
@@ -51,7 +56,8 @@
 <script src="../../../lessons/player/tk/base10.js"></script>
 <script>
 const I = M.I, V = (new URLSearchParams(location.search).get('v') || 'a');
-const LBL = { a: 'Mockup A · the slide moves left, the tool docks on the right', b: 'Mockup B · the tool docks under the problem', c: 'Mockup C · a floating window beside the problem' };
+const TAB = V === 't1' || V === 't2';
+const LBL = { t1: 'Tabs 1 · the tool is a tab in the Guide panel (Tool tab on)', t2: 'Tabs 2 · the Guide tab on, the tool tab still there', a: 'Mockup A · the slide moves left, the tool docks on the right', b: 'Mockup B · the tool docks under the problem', c: 'Mockup C · a floating window beside the problem' };
 document.getElementById('mlabel').textContent = LBL[V];
 document.getElementById('best').innerHTML = M.tools.map((t, i) => `<button class="ti best${i ? '' : ' on'}" title="${t[1]}"><span class="kbd">${i + 1}</span>${I(t[0])}${t[2]}</button>`).join('');
 document.getElementById('all').innerHTML = I('toolbox') + 'All tools';
@@ -71,7 +77,22 @@ const put = (el, l, t, w, h) => Object.assign(el.style, { left: l + 'px', top: t
 // problem A on the slide image (fractions of the slide: card A)
 const A = { l: 0.031, t: 0.154, r: 0.332, b: 0.93 };
 const boxOf = () => { const r = slide.getBoundingClientRect(); return { l: r.left + A.l * r.width, t: r.top + A.t * r.height, w: (A.r - A.l) * r.width, h: (A.b - A.t) * r.height }; };
+function tabs() {
+  // Tim, 4 Dec: layout A, but the tool docks INTO the teacher wording (Guide) panel as a tab. The panel widens only when
+  // the tool needs more room (its own tab), and the slide shrinks to match
+  const tw = document.getElementById('tw'), on = V === 't1', w = on ? 560 : 364;
+  document.getElementById('twClosed').style.display = 'none';
+  tw.style.width = w + 'px';
+  document.getElementById('twh').innerHTML = `<div class="tabs" role="tablist"><button role="tab" class="tab${on ? '' : ' on'}" aria-selected="${!on}">${I('notebook-text')} Guide${on ? ' <span class="tag">CHECK A</span>' : ''}</button>` +
+    `<button role="tab" class="tab${on ? ' on' : ''}" aria-selected="${on}">🧱 Base-ten <span class="x" aria-label="Close the tool">${I('x')}</span></button></div><span class="sp"></span><button class="ctl" aria-label="Hide the panel" title="Hide the panel">${I('chevron-right')}${on ? ' Hide' : ''}</button>`;
+  const body = document.getElementById('twBody');
+  if (on) { body.innerHTML = ''; body.id = 'twTool'; body.style.cssText = 'flex:1;min-height:0;position:relative;padding:0;overflow:hidden'; body.appendChild(document.getElementById('host')); document.getElementById('win').style.display = 'none'; }
+  else document.getElementById('win').style.display = 'none';
+  M.fit();
+  const b = boxOf(); put(pbox, b.l - 3, b.t - 3, b.w + 6, b.h + 6);
+}
 function layout() {
+  if (TAB) return tabs();
   const tw = document.getElementById('tw'), twc = document.getElementById('twClosed');
   if (V === 'a') {
     // the wording is hidden (its tab on the right edge); the tool docks on the right under the tool bar; the slide moves left
@@ -97,6 +118,6 @@ if (V === 'b') document.body.insertAdjacentHTML('beforeend', '<div id="card"><sp
 layout();
 window.LESSON = window.LESSON || { id: 'mock', grade: '1' };
 window.ctx = AwsajTK.mount('base10', document.getElementById('host'), { k: 'base10', a: 100, b: 70, op: '-', cols: ['H', 'T', 'O'] }, { problem: 'mock', store: 'mock', offer: { k: 'base10', a: 100, b: 70, op: '-', cols: ['H', 'T', 'O'] } });
-if (document.fonts) document.fonts.ready.then(() => setTimeout(() => { layout(); window.ctx.draw(); }, 120));
+if (document.fonts) document.fonts.ready.then(() => setTimeout(() => { if (TAB) { M.fit(); const b = boxOf(); put(pbox, b.l - 3, b.t - 3, b.w + 6, b.h + 6); } else layout(); window.ctx.draw(); }, 120));
 </script>
 </body></html>
