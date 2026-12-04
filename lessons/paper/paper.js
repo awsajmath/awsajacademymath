@@ -539,7 +539,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         // warmups-all mental skills): two of the facts' columns (2), so the Facts block stays 4 to a row
         const plain = !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline, .pp-chs');
         const fill = (c.querySelector('.pp-pr') || {}).textContent === 'Fill in the box.';
-        c.dataset.fact = plain && line <= 18 ? 1 : plain && fill && line <= 40 ? 2 : '';
+        c.dataset.fact = plain && !fill && line <= 18 ? 1 : plain && fill && line <= 40 ? 2 : '';     // a Fill in the box fact: always 2 columns, so its sentence stays on one line
         // a clock: a circle with 12, 3, 6 and 9 on it
         c.querySelectorAll('.pp-fig').forEach(fg => { const h = fg.innerHTML; fg.dataset.min = isClockSvg(h) ? 45 : 15;
           // its labels' size (the biggest font-size of its text, in drawing units) and its height in drawing units
