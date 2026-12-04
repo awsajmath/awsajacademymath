@@ -1,6 +1,6 @@
 {
  "problems": 2833,
- "covered": 992,
+ "covered": 983,
  "lessons": 147,
  "skipped_lessons": [
   [
@@ -17,30 +17,30 @@
   ]
  ],
  "by_type": {
-  "not yet": 1841,
-  "count": 198,
+  "not yet": 1850,
+  "count": 195,
   "sequence": 175,
   "round": 96,
   "compare": 95,
   "moreless": 92,
-  "tensones": 90,
+  "tensones": 89,
   "partition": 66,
   "numberline": 60,
-  "order": 52,
+  "order": 51,
   "times10": 32,
   "digitvalue": 28,
-  "numwords": 8
+  "numwords": 4
  },
  "lessons_by_type": {
-  "count": 64,
+  "count": 63,
   "sequence": 40,
-  "numwords": 3,
-  "order": 8,
   "moreless": 16,
   "compare": 16,
+  "order": 7,
   "numberline": 15,
   "tensones": 17,
   "partition": 15,
+  "numwords": 2,
   "digitvalue": 12,
   "times10": 6,
   "round": 7
@@ -53,21 +53,20 @@
   },
   "K": {
    "sequence": 96,
-   "count": 70,
-   "not yet": 500,
-   "numwords": 4,
-   "order": 18,
+   "count": 68,
+   "not yet": 507,
    "moreless": 57,
    "compare": 32,
+   "order": 17,
    "numberline": 12,
    "tensones": 10,
    "partition": 8
   },
   "G1": {
    "sequence": 43,
-   "not yet": 208,
-   "count": 18,
-   "tensones": 40,
+   "not yet": 210,
+   "count": 17,
+   "tensones": 39,
    "partition": 13,
    "moreless": 1,
    "numberline": 18,
@@ -149,18 +148,6 @@
    "PK PK_1_less wedo: Count back: 5, 4, 3, 2, 1, blast off! What number is before 3? |",
    "PK PK_Introduce_zero wedo: Count back: 3, 2, 1, 0. |"
   ],
-  "numwords": [
-   "K K_Recognise_numbers_as_words youdo: Write the numeral for each word. | one ten",
-   "K K_Recognise_numbers_as_words youdo: Write the numeral for each word. | four six",
-   "K K_Recognise_numbers_as_words youdo: Write the numeral for each word. | two nine",
-   "K K_Recognise_numbers_as_words exit: Write the numeral for each word. | eight three"
-  ],
-  "order": [
-   "K K_Recognise_numbers_as_words youdo: Write the numerals in order. | , ,",
-   "K K_Order_objects_and_numbers ido: Order the cube trains from greatest to smallest. | , ,",
-   "K K_Order_objects_and_numbers wedo: Order from smallest to greatest. | , ,",
-   "K K_Order_objects_and_numbers youdo: Order the cube trains from smallest to greatest. | , ,"
-  ],
   "moreless": [
    "K K_1_more ido: Use the track. Find 1 more than 8. | 1 more than 8 is .",
    "K K_1_more wedo: Circle 1 more than 6. |",
@@ -172,6 +159,12 @@
    "K K_Less_than_greater_than_equal_to prereq: | Which number is smaller? Circle it. 4 7",
    "K K_Less_than_greater_than_equal_to ido: Count. Write <, > or =. | 4 4",
    "K K_Less_than_greater_than_equal_to wedo: Count. Write <, > or =. | 7 9"
+  ],
+  "order": [
+   "K K_Order_objects_and_numbers ido: Order the cube trains from greatest to smallest. | , ,",
+   "K K_Order_objects_and_numbers wedo: Order from smallest to greatest. | , ,",
+   "K K_Order_objects_and_numbers youdo: Order the cube trains from smallest to greatest. | , ,",
+   "K K_Order_objects_and_numbers youdo: Order from smallest to greatest. | , ,"
   ],
   "numberline": [
    "K K_The_number_line_to_20 youdo: Write the number at the arrow. |",
@@ -190,6 +183,12 @@
    "K K_Partition_into_tens_and_ones wedo: Partition 26 into tens and ones. Write the parts. | 20 is a part and is a part.",
    "K K_Partition_into_tens_and_ones wedo: Partition 35 into tens and ones. |",
    "K K_Partition_into_tens_and_ones wedo: Partition 50 into tens and ones. |"
+  ],
+  "numwords": [
+   "G2 G2_Read_write_numbers_to_1000 wedo: Write the numeral for four hundred twenty-three. |",
+   "G2 G2_Read_write_numbers_to_1000 wedo: Circle the numeral for six hundred fifty. | 615 650 6050",
+   "G2 G2_Read_write_numbers_to_1000 youdo: Write the numeral for two hundred thirty-nine. |",
+   "G4 G4_Numbers_to_1000000 exit: Write the numeral for three hundred thousand, forty-two. |"
   ],
   "digitvalue": [
    "G2 G2_Partition_numbers_to_1000 prereq: | What is the 3 worth in 38? 3 30",

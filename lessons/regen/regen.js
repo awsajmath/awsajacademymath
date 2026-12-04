@@ -514,16 +514,22 @@
   T.compare = {
     label: 'Compare with < > =', grades: ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: { PK: { D: 1, kind: 'far' }, K: { D: 2, kind: 'digits' }, G1: { D: 2, kind: 'lead' }, G2: { D: 3, kind: 'lead' }, G3: { D: 3, kind: 'inner' }, G4: { D: 5, kind: 'lead' }, G5: { D: 6, kind: 'inner' } },
-    tiers: function () {
-      var list = [{ D: 1, kind: 'far', simple: 1 }, { D: 1, kind: 'near' }, { D: 2, kind: 'digits', simple: 1 }];
+    tiers: function (P) {
+      // PK and K start with numbers to 5 (match audit, 4 Dec); K also compares two teens, like its lessons
+      var early = P && (P.grade === 'PK' || P.grade === 'K');
+      var list = (early ? [{ D: 1, kind: 'small', simple: 1 }] : []).concat([{ D: 1, kind: 'far', simple: 1 }, { D: 1, kind: 'near' }, { D: 2, kind: 'digits', simple: 1 }]);
+      if (P && P.grade === 'K') list.push({ D: 2, kind: 'teen' });
       for (var D = 2; D <= 7; D++) { list.push({ D: D, kind: 'lead', simple: 1 }); list.push({ D: D, kind: 'inner' }); }
       return list;
     },
     pick: function (r, t) {
       for (var tries = 0; tries < 400; tries++) {
         var a, b;
-        if (t.D === 1) {
+        if (t.kind === 'small') { a = ri(r, 1, 5); b = ri(r, 1, 5); }
+        else if (t.kind === 'teen') { a = ri(r, 11, 20); b = ri(r, 11, 20); }
+        else if (t.D === 1) {
           a = ri(r, 1, 9); b = ri(r, 1, 9);
+          if (Math.max(a, b) < 6) continue;
           if (t.kind === 'far' && Math.abs(a - b) < 4) continue;
           if (t.kind === 'near' && Math.abs(a - b) !== 1) continue;
         } else if (t.kind === 'digits') { a = randD(r, t.D); b = randD(r, t.D - 1); if (t.D === 2 && b < 3) continue; }
@@ -673,6 +679,7 @@
     defaults: { G2: 1, G3: 1, G4: 4, G5: 7 },
     tiers: function (P) {
       var p = P.place || 10, k = Math.round(Math.log10(p)), list = [];
+      if (k >= 2) list.push({ D: k, kind: 'under', simple: 1 });  // e.g. 31 to the nearest 100 is 0 (G3 lessons)
       for (var D = k + 1; D <= 7; D++) { list.push({ D: D, kind: 'clear', simple: 1 }); list.push({ D: D, kind: 'half' }); list.push({ D: D, kind: 'bridge' }); }
       return list;
     },
@@ -686,6 +693,7 @@
       var p = P.place || 10, k = Math.round(Math.log10(p));
       for (var tries = 0; tries < 600; tries++) {
         var n = randD(r, t.D), dd = digitAt(n, k - 1), below = n % p;
+        if (t.kind === 'under') { if (n * 2 >= p || n < 10) continue; return { n: n, ans: 0 }; }
         if (below === 0) continue;
         if (t.kind === 'clear') { if (dd === 5 || digitAt(n, k) === 9) continue; }
         if (t.kind === 'half') { if (dd !== 5 || digitAt(n, k) === 9) continue; }
@@ -747,14 +755,23 @@
     label: '× and ÷ by 10, 100, 1,000 (hops)', grades: ['G3', 'G4', 'G5'],
     defaults: { G3: 1, G4: 1, G5: 2 },
     tiers: function (P) {
-      var div = (P.op || '×') !== '×';
-      return [div ? { D: 2, lo: 11, hi: 49, kind: 'whole', simple: 1 } : { D: 1, kind: 'whole', simple: 1 }, div ? { D: 2, lo: 51, hi: 99, kind: 'whole', simple: 1 } : { D: 2, kind: 'whole', simple: 1 }, { D: 3, kind: 'whole' }, { D: 3, kind: 'zero' },
-        { D: 2, kind: 'dec' }, { D: 3, kind: 'dec' }];
+      var div = (P.op || '×') !== '×', p = P.power || 1, top = { G4: 1000000, G5: 10000000 }[P.grade] || 0;
+      var list = [div ? { D: 2, lo: 11, hi: 49, kind: 'whole', simple: 1 } : { D: 1, kind: 'whole', simple: 1 }, div ? { D: 2, lo: 51, hi: 99, kind: 'whole', simple: 1 } : { D: 2, kind: 'whole', simple: 1 }, { D: 3, kind: 'whole' }, { D: 3, kind: 'zero' }];
+      // big round numbers, as on the G4 and G5 number line lessons (100,000 ÷ 10, 5,241 × 100): only where they fit the grade
+      for (var e = 3 + p; Math.pow(10, e) <= top; e++) list.push({ kind: 'big', e: e, top: top });
+      return list.concat([{ D: 2, kind: 'dec' }, { D: 3, kind: 'dec' }]);
     },
     pick: function (r, t, P) {
       var op = P.op || '×', p = P.power || 1, f = Math.pow(10, p);
       for (var tries = 0; tries < 400; tries++) {
         var a, ans, dp = 0;
+        if (t.kind === 'big') {
+          // the bigger number (a for ÷, the answer for ×) has more digits than any 3-digit tier, and stays in the grade
+          var big = ri(r, 1, Math.min(9, Math.floor(t.top / Math.pow(10, t.e)))) * Math.pow(10, t.e);
+          a = op === '×' ? big / f : big; ans = op === '×' ? big : big / f;
+          if (a < 1 || a % 1) continue;
+          return { a: decStr(a, 6), ans: decStr(ans, 6) };
+        }
         if (t.kind === 'dec') {
           if (op === '×') { dp = ri(r, 1, Math.min(2, t.D - 1)); var digits = randD(r, t.D); if (digits % 10 === 0) continue; a = digits / Math.pow(10, dp); ans = Math.round(a * f * 1e6) / 1e6; }
           else { a = randD(r, t.D); if (a % 10 === 0) continue; dp = p; ans = a / f; }
@@ -795,9 +812,12 @@
   T.sequence = {
     label: 'Count in steps: complete the number track', grades: ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: { PK: 1, K: 1, G1: 1, G2: 1, G3: 1, G4: 1, G5: 1 },
+    // Same is the plain count-on tier (not from 0, not the PK to-5 tier)
+    defaultTier: function (P, list) { for (var i = 0; i < list.length; i++) if (list[i].simple && !list[i].from0 && !list[i].upto) return i; return 1; },
     tiers: function (P) {
-      var all = [{ from0: true, back: false, simple: 1 }, { back: false, simple: 1 }, { back: true }, { back: false, cross: true }, { back: true, cross: true },
-        { back: false, cross: true, offset: true }, { back: true, cross: true, offset: true }, { back: false, upto: 10, grades: 'K' }, { back: false, upto: 100, grades: 'K PK' }];
+      var all = [{ back: false, upto: 5, len: 5, grades: 'PK', simple: 1 }, { from0: true, back: false, simple: 1 }, { back: false, simple: 1 }, { back: true }, { back: false, cross: true }, { back: true, cross: true },
+        { back: false, cross: true, offset: true }, { back: true, cross: true, offset: true }, { back: false, upto: 10, grades: 'K' }, { back: false, upto: 100, grades: 'K PK' },
+        { back: false, teen: true, grades: 'PK G1' }];  // PK to 5 and the teens (PK, G1): match audit, 4 Dec
       // only the tiers that can be made for this step and grade (an offset needs a step of 10 or more,
       // crossing needs room under the grade's top number), so Harder never asks for an impossible problem
       var key = P.grade + '|' + (P.step || 1);
@@ -805,11 +825,20 @@
       return all.filter(function (t, i) { return SEQ_OK[key][i]; });
     },
     pick: function (r, t, P) {
-      var s = P.step || 1, cap = Math.max(s * 12, [10, 20, 120, 1000, 1000, 100000, 1000000][gi(P.grade)]), len = 6;
-      if (t.upto) { if (t.grades.split(' ').indexOf(P.grade) < 0) throw new Error('sequence'); cap = P.grade === 'PK' ? 40 : t.upto; }  // K works to 10 and counts to 100; PK counts past 20
+      var s = P.step || 1, cap = Math.max(s * 12, [10, 20, 120, 1000, 1000, 100000, 1000000][gi(P.grade)]), len = t.len || 6;
+      if (t.grades && t.grades.split(' ').indexOf(P.grade) < 0) throw new Error('sequence');
+      if (t.upto) cap = P.grade === 'PK' && t.upto === 100 ? 40 : t.upto;  // K works to 10 and counts to 100; PK counts past 20, and to 5
+      if (t.upto === 5 && s !== 1) throw new Error('sequence');
+      if (t.teen) {  // a track that ends in the teens: 8, 9, ... 13; 10, 12, ... 20; 3, 6, ... 18
+        var lo = Math.max(s, 11 - (len - 1) * s), hi = 20 - (len - 1) * s;
+        if (Math.ceil(lo / s) > Math.floor(hi / s)) throw new Error('sequence');
+        var f0 = s * ri(r, Math.ceil(lo / s), Math.floor(hi / s)), tseq = [];
+        for (var q = 0; q < len; q++) tseq.push(f0 + q * s);
+        return { seq: tseq, blanks: P.grade === 'PK' ? [ri(r, 3, len - 1)] : shuffle(r, [2, 3, 4, 5]).slice(0, 2).sort(), back: false };
+      }
       var unit = s < 10 ? (cap <= 20 ? 10 : 100) : s < 100 ? 1000 : s < 1000 ? 10000 : 100000;
       for (var tries = 0; tries < 600; tries++) {
-        var first = t.from0 ? ri(r, 0, 2) * s : ri(r, t.cross ? 1 : 3, Math.floor(cap / s) - len) * s;
+        var first = t.upto === 5 ? ri(r, 0, 1) : t.from0 ? ri(r, 0, 2) * s : ri(r, t.cross ? 1 : 3, Math.floor(cap / s) - len) * s;
         if (t.offset) { if (s < 10) continue; first += ri(r, 1, s - 1); }
         var seq = []; for (var i = 0; i < len; i++) seq.push(first + i * s);
         if (seq[len - 1] > cap) continue;
@@ -818,7 +847,7 @@
         if (!t.cross && !t.from0 && crosses && unit < cap) continue;
         if (t.back) seq.reverse();
         var blanks = shuffle(r, [2, 3, 4, 5]).slice(0, 2).sort();
-        if (P.grade === 'PK' || P.grade === 'K') blanks = [ri(r, 3, 5)];
+        if (P.grade === 'PK' || P.grade === 'K') blanks = [ri(r, 3, len - 1)];
         return { seq: seq, blanks: blanks, back: t.back };
       }
       throw new Error('sequence');

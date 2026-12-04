@@ -50,6 +50,7 @@ EXCLUDE = {
         r"jumps|intervals|in (2|3|5|10)s\b|on each plate|points for each|\d+ = (10|20) \+|greatest first",                            # other skills
         r"Circle the words?\b|Write the numbers\.|could \w+ have|Jar B|more than \d+ cubes",                                          # words, sequences, reasoning
         r"How many \w+\? How many dots|1\. Count .* 2\. Find|Count the cars\. Count the counters",                                    # two counts to match
+        r"Count the straws",                                                                                                         # bundles of ten (place value)
     ],
     "sequence": [
         r"Count on \d+\.|How many (cubes|crabs|pencils)|10 \+ = \d+|What number is shown|\d+ hundreds =",                             # count on n, count, place value
@@ -60,7 +61,7 @@ EXCLUDE = {
         r"^(?!.*arrow).*halfway|Which arrow|Circle the arrow|Where does \d+ go|could it be|could each arrow|can the number be|closer|left or right|close to",  # halfway, estimating
         r"Compare them|Circle the greater|smallest to greatest|Count in \d+s|missing numbers|1 more and 1 less|where do the numbers go|Is the arrow at",      # other skills
     ],
-    "order": [r"Circle all the numbers that fit|ascending order\? Circle|missing digit|Use two cards|Make 3 different|Count each group"],
+    "order": [r"Write the numerals in order|Circle all the numbers that fit|ascending order\? Circle|missing digit|Use two cards|Make 3 different|Count each group"],
     "compare": [r"make (it|each one) true|Make \d+ > ___ true|Circle the sign|\d \+ \d|\+ \d"],
     "moreless": [r"(more|less) than is \d|digit (that )?changes?|digit changed|1 less each time|1 more each time|more ten than"],
     "partition": [r"in \d ways|\d ways to|new ways?|Break 1 ten|Exchange 1 hundred|= \+ \d[1-9]\b|Find the whole|^\| *= \d|\| \d+ \+ \d+ =|Use (2|all 3) cards"],
@@ -68,9 +69,11 @@ EXCLUDE = {
                  r"\d+ is tens|\d+ has tens|is tens and|tens and ones in \d+|How many counters\? Write the number|space is empty"],
     "times10": [r"arrow|is times the size|Circle all|Is .* the same as|\| *[×÷] \d"],
     "round": [r"smallest and|greatest whole|What could the number be|digits that work|round to \d|rounds to [\d,]+ \(|rounds to [\d,]+ to the|Which (number )?rounds|Does \d"],
-    "numwords": [r"numeral for [\d, +]+\."],
+    "numwords": [r"numeral for [\d, +]+\.|numeral for each word"],  # K word pairs to 10: two asks, below the teens tier
 }
 EXCLUDE = {t: re.compile("|".join("(?:%s)" % p for p in v), re.I) for t, v in EXCLUDE.items()}
+# the same, read from the lesson's own answer (match audit, 4 Dec): "0 tens and 9 ones" is a 1-digit number, not tens and ones
+EXCLUDE_ANSWER = {"tensones": re.compile(r"^\s*0 tens", re.I)}
 
 
 # Problem families (lessons/regen/types/<family>_rules.json), checked BEFORE NOT_YET and RULES, because their
@@ -134,7 +137,7 @@ GRADES = {"count": "PK K G1", "moreless": "K G1 G2 G3 G4 G5", "tensones": "K G1 
           "digitvalue": "G1 G2 G3 G4 G5", "times10": "G3 G4 G5", "sequence": "PK K G1 G2 G3 G4 G5", "numwords": "K G1 G2 G3 G4 G5"}
 
 
-def classify(text, grade):
+def classify(text, grade, answer=""):
     fr = family_rule(text, grade)
     if fr:
         return fr["type"]
@@ -145,6 +148,8 @@ def classify(text, grade):
     for t, rx in RULES:
         if rx.search(text):
             if t in EXCLUDE and EXCLUDE[t].search(text):
+                return None
+            if t in EXCLUDE_ANSWER and EXCLUDE_ANSWER[t].search(answer or ""):
                 return None
             return t if grade in GRADES[t].split() else None
     return None
@@ -170,6 +175,14 @@ def key_number(t, text, answer):
         m = re.search(r" in ([\d,]+)", text)
     elif t == "partition":
         m = re.search(r"(?:Partition|Write) ([\d,]+)", text)
+    elif t == "times10":  # the first ask: the bigger of its start number and its answer
+        P = wording_params(t, text)
+        m = re.search(r"(?:times|one-tenth|one tenth|one-hundredth) the size of ([\d,]+)|([\d,]+) ?[×÷] ?(?:10|100|1,000)\b", text, re.I)
+        if m:
+            n = int((m.group(1) or m.group(2)).replace(",", ""))
+            f = 10 ** P.get("power", 1)
+            return max(n, n * f) if P.get("op") == "×" else n
+        m = None
     if m:
         return int(m.group(1).replace(",", ""))
     m = t == "tensones" and re.search(r"(?:(\d+) hundreds?\W+)?(\d+) tens?\W+(?:and )?(\d+) ones?", answer)
@@ -204,8 +217,17 @@ def wording_params(t, text):
     elif t == "round":
         m = re.search(r"nearest (10|100|1,000|10,000|100,000)\b", text)
         P["place"] = int(m.group(1).replace(",", "")) if m else 10
-    elif t == "times10":
-        m = re.search(r"(×|÷) ?(10|100|1,000)\b", text)
+    elif t == "times10":  # the prompt's own words first, then its work line ("361 × 10 = 3,610. 361 × 100 =")
+        prompt = text.split(" | ")[0]
+        m = re.search(r"(×|÷) ?(10|100|1,000)\b", prompt)
+        w = re.search(r"\b(10|100|1,000) times the size", prompt)
+        if w and not m:
+            P.update(op="×", power=len(w.group(1).replace(",", "")) - 1)
+            return P
+        if not m and re.search(r"one-?tenth|one tenth|one-hundredth", prompt, re.I):
+            P.update(op="÷", power=2 if "hundredth" in prompt else 1)
+            return P
+        m = m or re.search(r"(×|÷) ?(10|100|1,000)\b", text)
         if m:
             P.update(op=m.group(1), power=len(m.group(2).replace(",", "")) - 1)
         elif re.search(r"one-?tenth|one tenth", text, re.I):
@@ -255,7 +277,7 @@ def main():
     by_type, by_grade, total_grade, lessons = Counter(), defaultdict(Counter), Counter(), defaultdict(set)
     samples = defaultdict(list)
     for r in rs:
-        t = classify(r["text"], r["grade"])
+        t = classify(r["text"], r["grade"], r["answer"])
         total_grade[r["grade"]] += 1
         key = t or "not yet"
         by_type[key] += 1

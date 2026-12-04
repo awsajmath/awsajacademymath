@@ -181,7 +181,9 @@ def all_params(items):
 
 
 def key_number(t, r):
-    """the original's number to compare ranges by"""
+    """the original's number to compare ranges by (the same reading coverage.py uses for the tier)"""
+    if hasattr(C, "key_number"):
+        return C.key_number(t, r["text"], r["answer"])
     text, a = r["text"], r["answer"]
     m = None
     if t == "moreless":
@@ -218,7 +220,7 @@ def audit():
     rs, skipped = C.rows()
     items = []
     for r in rs:
-        t = C.classify(r["text"], r["grade"])
+        t = C.classify(r["text"], r["grade"], r["answer"])
         if t:
             items.append((t, r))
     req = [{"type": t, "params": P} for (t, r), P in zip(items, all_params(items))]
@@ -235,7 +237,9 @@ def audit():
             row["wrong"] = wrong
         else:
             kn, gn = key_number(t, r), gen_number(t, g)
-            if kn is not None and gn is not None and band(kn) != band(gn):
+            # a number line arrow anywhere from 1 to 10 sits on the same 0 to 10 line
+            same_line = t == "numberline" and kn is not None and gn is not None and max(kn, gn) <= 10
+            if kn is not None and gn is not None and band(kn) != band(gn) and not same_line:
                 row["issues"].append(("range", f"original {kn:,}, regenerated {gn:,}"))
             if r["pic"] != bool(g.get("pic")):
                 row["issues"].append(("picture", "original has a picture, regenerated has none" if r["pic"] else "regenerated has a picture, original has none"))

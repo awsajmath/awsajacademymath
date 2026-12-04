@@ -126,7 +126,7 @@ const solve = {
     const m = /^([\d,]+) \[\] ([\d,]+)$/.exec(p.frame), a = num(m[1]), b = num(m[2]);
     const sa = String(a), sb = String(b);
     let pre = 0; if (sa.length === sb.length) while (sa[pre] === sb[pre]) pre++;
-    return { answer: [a > b ? '>' : a < b ? '<' : '='], score: [Math.max(digits(a), digits(b)), sa.length === sb.length ? 1 : 0, pre, -Math.abs(a - b) / Math.pow(10, Math.max(sa.length, sb.length) - 1)] };
+    return { answer: [a > b ? '>' : a < b ? '<' : '='], score: [Math.max(digits(a), digits(b)), Math.max(a, b) > 5 ? 1 : 0, sa.length === sb.length ? 1 : 0, pre, -Math.abs(a - b) / Math.pow(10, Math.max(sa.length, sb.length) - 1)] };
   },
   order(p) {
     const nums = p.frame.split(/\s{2,}/).map(num), up = /smallest to greatest/.test(p.prompt);
@@ -166,8 +166,9 @@ const solve = {
     const hops = countFill(p.picture, /<path d="M[^"]*Q[^"]*" fill="none" stroke="#C45500"/g);
     ok(hops === pw, 'times10: one hop per power of 10');
     ok(!svgTexts(p.picture).some((t) => /^\d{2,}/.test(t)), 'times10: hop labels never give the answer');
-    const big = m[2] === '×' ? m[1] : a, sig = big.replace(/[.,]/g, '').replace(/0+$/, '');
-    return { answer: [ans], score: [/\./.test(m[1] + a) ? 1 : 0, sig.length, innerZero(sig) ? 1 : 0, num(big)] };
+    const big = m[2] === '×' ? a : m[1], sig = big.replace(/[.,]/g, '').replace(/0+$/, '');
+    // whole numbers: the size of the bigger number first, then the digits that move, then a 0 inside
+    return { answer: [ans], score: [/\./.test(m[1] + a) ? 1 : 0, /\./.test(m[1] + a) ? 0 : digits(num(big)), sig.length, innerZero(sig) ? 1 : 0, num(big)] };
   },
   sequence(p) {
     const cells = svgTexts(p.picture);
