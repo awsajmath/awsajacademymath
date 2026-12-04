@@ -936,6 +936,7 @@
   function tokens(s) { return (String(s).match(/\d[\d,.]*\d|\d/g) || []).map(function (x) { return x.replace(/,/g, ''); }); }
   function leaks(p) {
     var text = studentText(p), tk = tokens(text);
+    if (p.choices) return false; // the choices are on the page by design; the checker proves exactly one is right
     if (p.boxes.some(function (b) { return b.symbol; })) return (p.frame || '').indexOf(p.answer) >= 0;
     if (p.leak === 'joined') return text.replace(/\s+/g, ' ').indexOf(p.answer) >= 0 || text.replace(/\s+/g, ' ').indexOf(p.answer.replace(/, /g, ' ')) >= 0;
     return p.answerParts.some(function (part, i) {
@@ -953,7 +954,21 @@
       steps: core.steps, meta: core.meta, leak: core.leak || '', readAloud: [core.story, core.prompt, (core.frame || '').replace(/\[\]/g, 'blank')].filter(Boolean).join(' ')
     };
     p.key = { answer: a.answer, parts: a.answerParts, mistake: core.mistake || '' };
+    if (core.choices) choiceAnswer(p, core.choices);
     return p;
+  }
+  // Lettered choices (DESIGN_RULES 2, option 5): blue letter circles A, B, C (D), one choice per line as a
+  // list at the bottom of the card. core.choices = { items: [strings], right: index, why?: [the mistake each
+  // wrong choice shows] }. The answer is the letter; there are no digit boxes. Circle-in-place is not built yet.
+  var LETTERS = ['A', 'B', 'C', 'D'];
+  function choiceAnswer(p, ch) {
+    if (!ch.items || ch.items.length < 2 || ch.items.length > 4) throw new Error('choices need 2 to 4 items');
+    if (!(ch.right >= 0 && ch.right < ch.items.length)) throw new Error('choices.right is out of range');
+    var L = LETTERS[ch.right];
+    p.choices = { style: 'list', items: ch.items.map(String), letters: LETTERS.slice(0, ch.items.length), right: ch.right, why: ch.why || [] };
+    p.answer = L; p.answerParts = [L]; p.answerDigits = []; p.boxes = [];
+    p.key = { answer: L + ' (' + ch.items[ch.right] + ')', parts: [L], mistake: p.key.mistake };
+    p.readAloud = [p.readAloud].concat(p.choices.letters.map(function (l, i) { return l + ': ' + ch.items[i] + '.'; })).join(' ');
   }
   function norm(P) { P = Object.assign({}, P || {}); if (!P.grade) throw new Error('params.grade is required'); gi(P.grade); return P; }
 
@@ -1024,8 +1039,11 @@
     util: { fmt: fmt, words: words, roundTo: roundTo, mulberry: mulberry, fnv: fnv }
   };
   // Plug-in hook for other strands (lessons/regen/strands/*.js): register a type with
-  // { label, grades, defaults, tiers(P), pick(r, tier, P), build(values, P), defaultTier? }.
-  // build() returns { prompt, story?, frame?, picture?, focus?, ans: [strings], join?, leak?, steps, mistake, meta }.
+  // { label, grades, defaults, tiers(P), pick(r, tier, P), build(values, P), defaultTier?, demo? }.
+  // build() returns { prompt, story?, frame?, picture?, focus?, ans: [strings], join?, leak?, steps, mistake, meta, choices? }.
+  // demo: [{ label, params, values, src }] adds the type to demo.html (Original is Regen.build(type, params, values)).
+  // CPV problem families (true or false, Tiny's mistakes, matching, sorting, estimating, story banks) live in
+  // lessons/regen/types/<family>.js, with their solvers in <family>_solve.js (run by regen_test.js).
   Regen.register = function (type, def) {
     if (T[type]) throw new Error('Type already registered: ' + type);
     T[type] = def; return Regen;
@@ -1036,7 +1054,7 @@
     unitWord: unitWord, storyName: storyName, NAMES: NAMES, OBJECTS: OBJECTS, answerFrom: answerFrom, numBox: numBox,
     svgWrap: svgWrap, blocks: blocks, counters: counters, numPicture: numPicture, tenFrames: tenFrames, rowsOf: rowsOf,
     scatter: scatter, numberLine: numberLine, hopsChart: hopsChart, placeDigits: placeDigits, pvChart: pvChart,
-    track: track, sideBySide: sideBySide, decStr: decStr
+    track: track, sideBySide: sideBySide, decStr: decStr, LETTERS: LETTERS, roundTo: roundTo, GRADE_LABEL: GRADE_LABEL
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = Regen;
   else root.Regen = Regen;

@@ -98,6 +98,23 @@ To open the demo, serve the repository root and go to `/lessons/regen/demo.html`
 
 ## Known limits
 - The demo's 4-card row is narrow, so long answers (for example a 3-part partition) shrink the boxes below the grade size to stay on one line. Full slides and the A4 page have room for the full size.
-- When a lesson problem is already at the lowest tier (for example ordering 3, 6 and 9 in KG), Easier gives another problem at the same tier. The menu should gray out Easier there.
+- Easier on the lowest tier: fixed in round 2. `Regen.canEasier` hides the button (no gray-out).
 - Show steps gives the words and the number change for each step. Lighting up the blocks on the picture is left to the player's step engine.
-- The "count" pictures use counters, cubes, stars and balls. The lessons' own objects (pencils, fish) need the checked picture set.
+- The "count" pictures: fixed in round 2. 26 of the lessons' own objects, drawn with the lessons' own code (`lessons/regen/pictures/`).
+
+## Round 2 (branch `regen-engine-2`): coverage after the match audit (Job 1)
+The first numbers above came from looser rules and an older lesson set (2,476 problems). The lessons now have **2,833 CPV problems**. After the match audit (`MATCH_AUDIT.md`) the rules are tighter: 318 wrong or doubtful matches moved to "not yet", and every matched problem carries its own tier.
+
+**992 of 2,833 (35%) match a generator, with 0 of the wrong type** (`coverage.json`, 4 Dec).
+
+| Grade | Before (first report, loose rules) | After the audit (Job 1) |
+|---|---|---|
+| PK4 | 141 of 589 (24%) | 132 of 724 (18%) |
+| KG | 367 of 716 (51%) | 307 of 807 (38%) |
+| G1 | 189 of 329 (57%) | 164 of 372 (44%) |
+| G2 | 140 of 294 (48%) | 101 of 320 (32%) |
+| G3 | 81 of 120 (68%) | 82 of 131 (63%) |
+| G4 | 136 of 292 (47%) | 134 of 328 (41%) |
+| G5 | 71 of 136 (52%) | 72 of 151 (48%) |
+
+The share fell because the old count included 311 wrong matches, and the lessons gained 357 problems. Job 2 (below) adds the new problem types.

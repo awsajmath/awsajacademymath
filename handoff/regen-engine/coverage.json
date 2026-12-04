@@ -1,6 +1,6 @@
 {
- "problems": 2476,
- "covered": 1125,
+ "problems": 2833,
+ "covered": 992,
  "lessons": 147,
  "skipped_lessons": [
   [
@@ -17,119 +17,118 @@
   ]
  ],
  "by_type": {
-  "not yet": 1351,
-  "count": 252,
-  "sequence": 209,
-  "round": 101,
-  "moreless": 97,
-  "compare": 96,
-  "numberline": 92,
-  "tensones": 88,
-  "partition": 69,
-  "order": 53,
+  "not yet": 1841,
+  "count": 198,
+  "sequence": 175,
+  "round": 96,
+  "compare": 95,
+  "moreless": 92,
+  "tensones": 90,
+  "partition": 66,
+  "numberline": 60,
+  "order": 52,
   "times10": 32,
   "digitvalue": 28,
   "numwords": 8
  },
  "lessons_by_type": {
-  "count": 80,
-  "sequence": 51,
-  "tensones": 21,
+  "count": 64,
+  "sequence": 40,
   "numwords": 3,
   "order": 8,
-  "moreless": 19,
+  "moreless": 16,
   "compare": 16,
-  "numberline": 23,
-  "partition": 16,
+  "numberline": 15,
+  "tensones": 17,
+  "partition": 15,
   "digitvalue": 12,
   "times10": 6,
   "round": 7
  },
  "by_grade": {
   "PK": {
-   "not yet": 448,
-   "count": 119,
+   "not yet": 592,
+   "count": 110,
    "sequence": 22
   },
   "K": {
-   "sequence": 103,
-   "count": 104,
-   "not yet": 349,
-   "tensones": 15,
-   "numwords": 2,
-   "order": 17,
-   "moreless": 60,
-   "compare": 31,
-   "numberline": 27,
+   "sequence": 96,
+   "count": 70,
+   "not yet": 500,
+   "numwords": 4,
+   "order": 18,
+   "moreless": 57,
+   "compare": 32,
+   "numberline": 12,
+   "tensones": 10,
    "partition": 8
   },
   "G1": {
-   "sequence": 41,
-   "not yet": 140,
-   "count": 29,
+   "sequence": 43,
+   "not yet": 208,
+   "count": 18,
    "tensones": 40,
-   "partition": 16,
+   "partition": 13,
    "moreless": 1,
-   "numberline": 30,
-   "compare": 21,
-   "order": 11
+   "numberline": 18,
+   "compare": 22,
+   "order": 9
   },
   "G2": {
-   "sequence": 34,
-   "not yet": 154,
-   "tensones": 16,
-   "partition": 20,
-   "moreless": 20,
-   "numwords": 5,
+   "not yet": 219,
+   "tensones": 13,
+   "partition": 15,
+   "moreless": 18,
+   "sequence": 13,
+   "numwords": 3,
    "digitvalue": 6,
    "compare": 13,
    "order": 14,
-   "numberline": 12
+   "numberline": 6
   },
   "G3": {
-   "not yet": 39,
-   "sequence": 5,
-   "tensones": 12,
-   "partition": 10,
+   "not yet": 49,
+   "tensones": 15,
+   "partition": 12,
    "moreless": 1,
    "times10": 1,
-   "numberline": 7,
-   "round": 45
+   "numberline": 8,
+   "sequence": 1,
+   "round": 44
   },
   "G4": {
-   "not yet": 156,
+   "not yet": 194,
    "digitvalue": 13,
-   "partition": 10,
-   "moreless": 15,
-   "numberline": 10,
-   "sequence": 3,
-   "compare": 21,
+   "partition": 13,
+   "numberline": 9,
+   "tensones": 1,
+   "compare": 19,
    "numwords": 1,
-   "times10": 15,
+   "times10": 16,
+   "moreless": 15,
    "order": 7,
-   "round": 41
+   "round": 40
   },
   "G5": {
-   "tensones": 5,
-   "not yet": 65,
+   "tensones": 11,
+   "not yet": 79,
    "digitvalue": 9,
    "partition": 5,
-   "compare": 10,
-   "times10": 16,
-   "numberline": 6,
+   "compare": 9,
+   "times10": 15,
+   "numberline": 7,
    "order": 4,
-   "sequence": 1,
-   "round": 15
+   "round": 12
   }
  },
  "total_by_grade": {
-  "PK": 589,
-  "K": 716,
-  "G1": 329,
-  "G2": 294,
-  "G3": 120,
-  "G4": 292,
-  "G5": 136
+  "PK": 724,
+  "K": 807,
+  "G1": 372,
+  "G2": 320,
+  "G3": 131,
+  "G4": 328,
+  "G5": 151
  },
  "samples": {
   "not yet": [
@@ -142,7 +141,7 @@
    "PK PK_Compare_amounts prereq: | How many? Touch and count. [PIC]",
    "PK PK_Find_1_2_and_3 prereq: | Touch and count the balls. [PIC]",
    "PK PK_Find_1_2_and_3 ido: Count the pencils. |",
-   "PK PK_Find_1_2_and_3 youdo: Count the fish. Circle the number. |"
+   "PK PK_Find_1_2_and_3 wedo: Count the ducks. Circle the number. |"
   ],
   "sequence": [
    "PK PK_1_more prereq: | Which number comes next? [PIC][PIC][PIC] [PIC]",
@@ -150,17 +149,11 @@
    "PK PK_1_less wedo: Count back: 5, 4, 3, 2, 1, blast off! What number is before 3? |",
    "PK PK_Introduce_zero wedo: Count back: 3, 2, 1, 0. |"
   ],
-  "tensones": [
-   "K K_Count_objects exit: 1 space is empty. How many counters? | There are counters.",
-   "K K_Represent_objects youdo: How many counters? Write the number. |",
-   "K K_Represent_objects exit: How many counters? Write the number. |",
-   "K K_Understand_20 exit: Complete the sentence. | 20 is tens and ones."
-  ],
   "numwords": [
    "K K_Recognise_numbers_as_words youdo: Write the numeral for each word. | one ten",
-   "K K_Recognise_numbers_as_words exit: Write the numeral for each word. | eight three",
-   "G2 G2_Read_write_numbers_to_1000 wedo: Write the numeral for four hundred twenty-three. |",
-   "G2 G2_Read_write_numbers_to_1000 wedo: Write the numeral for 600 + 5. |"
+   "K K_Recognise_numbers_as_words youdo: Write the numeral for each word. | four six",
+   "K K_Recognise_numbers_as_words youdo: Write the numeral for each word. | two nine",
+   "K K_Recognise_numbers_as_words exit: Write the numeral for each word. | eight three"
   ],
   "order": [
    "K K_Recognise_numbers_as_words youdo: Write the numerals in order. | , ,",
@@ -171,8 +164,8 @@
   "moreless": [
    "K K_1_more ido: Use the track. Find 1 more than 8. | 1 more than 8 is .",
    "K K_1_more wedo: Circle 1 more than 6. |",
-   "K K_1_more wedo: Write the missing number. | 1 more than is 5.",
-   "K K_1_more youdo: Circle 1 more than 1. |"
+   "K K_1_more youdo: Circle 1 more than 1. |",
+   "K K_1_more youdo: Which is 1 more than 7? Circle it. | 6 8 9"
   ],
   "compare": [
    "K K_Fewer_more_same prereq: | Which number is bigger? Circle it. 2 5",
@@ -184,11 +177,17 @@
    "K K_The_number_line_to_20 youdo: Write the number at the arrow. |",
    "K K_Use_a_number_line_to_20 ido: What number is the arrow pointing to? | The arrow points to .",
    "K K_Use_a_number_line_to_20 wedo: What number is the arrow pointing to? | The arrow points to .",
-   "K K_Use_a_number_line_to_20 youdo: What number is the arrow pointing to? | The arrow points to ."
+   "K K_Use_a_number_line_to_20 wedo: What number is the arrow pointing to? | The arrow points to ."
+  ],
+  "tensones": [
+   "K K_Groups_of_tens_and_ones ido: Count the pencils. Complete. | tens and ones",
+   "K K_Groups_of_tens_and_ones ido: Count the tens and ones. Complete. | tens and ones",
+   "K K_Groups_of_tens_and_ones wedo: Count the pencils. Complete. | 10, 20, 30: 3 tens. 3 tens and ones",
+   "K K_Groups_of_tens_and_ones wedo: Count the counters. Complete. | tens and ones"
   ],
   "partition": [
    "K K_Partition_into_tens_and_ones ido: Partition 47 into tens and ones. Write the parts. | is a part and is a part.",
-   "K K_Partition_into_tens_and_ones ido: The parts are 1 and 30. Find the whole. | is the whole.",
+   "K K_Partition_into_tens_and_ones wedo: Partition 26 into tens and ones. Write the parts. | 20 is a part and is a part.",
    "K K_Partition_into_tens_and_ones wedo: Partition 35 into tens and ones. |",
    "K K_Partition_into_tens_and_ones wedo: Partition 50 into tens and ones. |"
   ],
@@ -201,14 +200,14 @@
   "times10": [
    "G3 G3_Number_line_to_1000 prereq: | 1,000 \u00f7 10 =",
    "G4 G4_Powers_of_10 prereq: | Complete. 6 \u00d7 10 =",
-   "G4 G4_Powers_of_10 ido: Find 10 times the size of 513. Then 100 times the size. | 513 \u00d7 10 = 513 \u00d7 100 =",
-   "G4 G4_Powers_of_10 wedo: Complete. | 430 is times the size of 43."
+   "G4 G4_Powers_of_10 ido: What is 10 times the size of 513? What is 100 times the size? | 513 \u00d7 10 = 513 \u00d7 100 =",
+   "G4 G4_Powers_of_10 wedo: What is 100 times the size of 361? | 361 \u00d7 10 = 3,610. 361 \u00d7 100 ="
   ],
   "round": [
    "G3 G3_Round_to_the_nearest_10 ido: Round 73 to the nearest 10. | 73 rounds to",
    "G3 G3_Round_to_the_nearest_10 ido: Round 75 to the nearest 10. | 75 rounds to",
    "G3 G3_Round_to_the_nearest_10 ido: Round 144 to the nearest 10. | 144 rounds to",
-   "G3 G3_Round_to_the_nearest_10 wedo: Round 78 to the nearest 10. | 78 is between and . 78 rounds to"
+   "G3 G3_Round_to_the_nearest_10 wedo: Round 86 to the nearest 10. | 86 is between 80 and 90. It is after halfway. 86 rounds to"
   ]
  }
 }

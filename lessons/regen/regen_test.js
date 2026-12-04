@@ -80,6 +80,7 @@ function shift(str, p) {
 
 // ---------------------------------------------------------- independent solvers
 // Each returns { answer: [strings], score: [difficulty tuple] }
+const FAMILY_PARAMS = {};
 const solve = {
   count(p) {
     const n = countObjects(p.picture), lo = lessonObjs(p.picture);
@@ -187,6 +188,27 @@ const solve = {
     return { answer: [fmt(n)], score: [digits(n), innerZero(n) ? 1 : 0, n] };
   }
 };
+// ---------------------------------------------------------- problem families (lessons/regen/types/)
+// <family>.js registers its types with Regen.register; <family>_solve.js exports
+//   { solve: { type(p, H) -> {answer, score, correct?} }, PARAMS: { type: [params] }, extra?(H, R) }.
+// A choice problem's solver returns correct: the indexes of every choice that is right (exactly one must be).
+const fs = require('fs'), path = require('path');
+const H = { ok, num, fmt, digits, innerZero, svgTexts, countFill, readBlocks, lessonObjs, countObjects, parseWords, shift, OBJ, R };
+const FAMILIES = [], EXTRA = [];
+{
+  const dir = path.join(__dirname, 'types');
+  const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => /^[a-z0-9]+\.js$/.test(f)).sort() : [];
+  for (const f of files) require(path.join(dir, f));
+  for (const f of files) {
+    const sf = path.join(dir, f.replace(/\.js$/, '_solve.js'));
+    if (!fs.existsSync(sf)) { ok(false, 'family ' + f + ': has a _solve.js checker'); continue; }
+    const m = require(sf);
+    FAMILIES.push(f.replace(/\.js$/, ''));
+    for (const t of Object.keys(m.solve || {})) solve[t] = (p) => m.solve[t](p, H);
+    if (m.extra) EXTRA.push(m.extra);
+    Object.assign(FAMILY_PARAMS, m.PARAMS || {});
+  }
+}
 function lt(a, b) { for (let i = 0; i < Math.max(a.length, b.length); i++) { if ((a[i] || 0) < (b[i] || 0)) return true; if ((a[i] || 0) > (b[i] || 0)) return false; } return false; }
 
 // ---------------------------------------------------------- what to sweep
@@ -199,11 +221,36 @@ const PARAMS = {
   times10: [{ op: '×', power: 1 }, { op: '÷', power: 1 }, { op: '×', power: 2 }, { op: '÷', power: 2 }, { op: '×', power: 3 }, { op: '÷', power: 3 }],
   sequence: [{ step: 1 }, { step: 2 }, { step: 5 }, { step: 10 }, { step: 3 }, { step: 50 }, { step: 100 }]
 };
+Object.assign(PARAMS, FAMILY_PARAMS);
+for (const t of Object.keys(R.TYPES)) ok(!!solve[t], 'type ' + t + ': has an independent solver');
 const BOX_CM = { PK: 2.0, K: 2.0, G1: 1.5, G2: 1.5, G3: 1.2, G4: 1.2, G5: 1.2 };
 const BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|behaviour/i;
 
+// lettered choices (DESIGN_RULES 2, option 5): 2 to 4 different items, exactly one right, the answer is its letter
+function checkChoices(p, s, what) {
+  const c = p.choices;
+  ok(c.style === 'list' && c.items.length >= 2 && c.items.length <= 4, what + ': 2 to 4 lettered choices');
+  ok(JSON.stringify(c.letters) === JSON.stringify(['A', 'B', 'C', 'D'].slice(0, c.items.length)), what + ': choices lettered A, B, C');
+  ok(new Set(c.items).size === c.items.length, what + ': the choices are all different');
+  ok(Array.isArray(s.correct) && s.correct.length === 1, what + ': exactly one choice is right');
+  ok(s.correct && s.correct[0] === c.right && p.answer === c.letters[c.right], what + ': answer is correct');
+  ok(p.boxes.length === 0 && p.answerParts.length === 1, what + ': a choice problem has no digit boxes');
+  ok(c.items.every((x) => !/<svg/.test(x)), what + ': choices are plain text');
+}
 function checkProblem(p, what) {
   const s = solve[p.type](p);
+  if (p.choices) {
+    checkChoices(p, s, what);
+    ok(p.boxSize === BOX_CM[p.grade], what + ': box size for the grade');
+    ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
+    ok(p.steps.every((st) => st.text && st.text.split(' ').length <= 12 && st.say), what + ': each step is short, with teacher words');
+    const last = p.steps[p.steps.length - 1].change;
+    ok(last.indexOf(p.choices.items[p.choices.right]) >= 0 || new RegExp('\\b' + p.answer + '\\b').test(last), what + ': the last step gives the answer');
+    const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.choices.items, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
+    ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
+    ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
+    return s;
+  }
   ok(JSON.stringify(s.answer) === JSON.stringify(p.answer.split(p.answerParts.length > 1 ? (p.type === 'partition' ? ' + ' : ', ') : '\u0000')),
     what + ': answer is correct');
   // joined boxes: one space per digit, commas between spaces, decimal circles for a point
@@ -237,7 +284,7 @@ const t0 = Date.now();
 let problems = 0;
 for (const type of Object.keys(R.TYPES)) {
   for (const grade of R.TYPES[type].grades) {
-    for (const params of PARAMS[type]) {
+    for (const params of PARAMS[type] || [{}]) {
       const P = Object.assign({ grade }, params), what = type + ' ' + grade + ' ' + JSON.stringify(params);
       for (let seed = 1; seed <= RUNS; seed++) {
         const e = R.generate(type, P, 'easier', seed), s = R.generate(type, P, 'same', seed), h = R.generate(type, P, 'harder', seed);
@@ -309,6 +356,9 @@ for (const [items, opts] of pages) for (let seed = 1; seed <= Math.max(5, RUNS /
 }
 let threw = false; try { R.practicePage([{ type: 'count', params: { grade: 'K' } }], { count: 3 }, 1); } catch (e) { threw = true; }
 ok(threw, 'practice: count under 4 is refused');
+
+// each family's own extra checks (banks, demo entries ...)
+for (const fn of EXTRA) fn(H, R, RUNS);
 
 // speed: one problem in well under a second
 const t1 = Date.now(); for (let i = 0; i < 200; i++) R.generate('moreless', { grade: 'G4', delta: 1000, dir: 'less' }, 'harder', i);

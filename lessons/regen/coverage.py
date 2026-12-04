@@ -73,6 +73,28 @@ EXCLUDE = {
 EXCLUDE = {t: re.compile("|".join("(?:%s)" % p for p in v), re.I) for t, v in EXCLUDE.items()}
 
 
+# Problem families (lessons/regen/types/<family>_rules.json), checked BEFORE NOT_YET and RULES, because their
+# wording ("True or False", "Tiny", "Match", "Sort", "Estimate") is what NOT_YET holds back. Each file:
+#   {"rules": [{"type": t, "match": regex, "exclude"?: regex, "grades": "K G1 ...",
+#               "number"?: regex with one group (the problem's own number, for its tier),
+#               "params"?: {name: [regex, group, "int" | "str"]} (or a fixed value)}]}
+FAMILY_RULES = []
+for _f in sorted((Path(__file__).resolve().parent / "types").glob("*_rules.json")):
+    for _r in json.loads(_f.read_text())["rules"]:
+        FAMILY_RULES.append(dict(_r, family=_f.stem.replace("_rules", ""), match_rx=re.compile(_r["match"], re.I),
+                                 exclude_rx=re.compile(_r["exclude"], re.I) if _r.get("exclude") else None))
+FAMILY_BY_TYPE = {}
+for _r in FAMILY_RULES:
+    FAMILY_BY_TYPE.setdefault(_r["type"], []).append(_r)
+
+
+def family_rule(text, grade):
+    for r in FAMILY_RULES:
+        if r["match_rx"].search(text) and not (r["exclude_rx"] and r["exclude_rx"].search(text)):
+            return r if grade in r["grades"].split() else None
+    return None
+
+
 def cpv_lessons():
     d = json.loads((ROOT / "lessons/intervention/pathways.json").read_text())
     cpv = [s for s in d["strands"] if s["id"] == "counting-place-value"][0]
@@ -113,6 +135,11 @@ GRADES = {"count": "PK K G1", "moreless": "K G1 G2 G3 G4 G5", "tensones": "K G1 
 
 
 def classify(text, grade):
+    fr = family_rule(text, grade)
+    if fr:
+        return fr["type"]
+    if any(r["match_rx"].search(text) for r in FAMILY_RULES):
+        return None  # a family's wording, but not its grade or excluded
     if NOT_YET.search(text):
         return None
     for t, rx in RULES:
@@ -130,6 +157,11 @@ def _ints(s):
 def key_number(t, text, answer):
     """the lesson problem's own number, to pick its tier (the count, the start number, the number to round ...)"""
     m = None
+    for r in FAMILY_BY_TYPE.get(t, []):
+        if r.get("number") and r["match_rx"].search(text):
+            m = re.search(r["number"], text, re.I)
+            if m:
+                return int(m.group(1).replace(",", ""))
     if t == "moreless":
         m = re.search(r"than ([\d,]+)", text)
     elif t == "round":
@@ -154,6 +186,17 @@ def key_number(t, text, answer):
 def wording_params(t, text):
     """the parameters the wording gives: 10 more, nearest 100, × 1,000, count in 5s, greatest first"""
     P = {}
+    for r in FAMILY_BY_TYPE.get(t, []):
+        if r["match_rx"].search(text):
+            for name, how in (r.get("params") or {}).items():
+                if not isinstance(how, list):
+                    P[name] = how
+                    continue
+                m = re.search(how[0], text, re.I)
+                if m:
+                    v = m.group(how[1])
+                    P[name] = int(v.replace(",", "")) if how[2] == "int" else v
+            return P
     if t == "moreless":
         m = re.search(r"\b(1|10|100|1,000|10,000|100,000) (more|less)\b", text)
         if m:

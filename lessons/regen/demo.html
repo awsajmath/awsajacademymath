@@ -94,6 +94,12 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
   .pages{display:block}.pagewrap{--s:1!important;box-shadow:none;page-break-after:always}
   @page{size:A4;margin:0}
 }
+.choices{display:flex;flex-direction:column;gap:.35em;align-items:flex-start;width:100%}
+.choices .ch{display:flex;align-items:center;gap:.55em;line-height:1.2}
+.choices .lt{display:inline-flex;align-items:center;justify-content:center;width:1.6em;height:1.6em;border-radius:50%;background:#2f6fbd;color:#fff;font-weight:700;font-size:.85em;flex:none}
+.choices .ch.right .lt{background:#c0392b}
+.choices .ch.right>span:last-child{color:#c0392b;font-weight:700}
+.ans.list{justify-content:flex-start;white-space:normal}
 </style>
 </head>
 <body>
@@ -113,6 +119,14 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 <main id="main"></main>
 <script src="pictures/objects.js"></script>
 <script src="regen.js"></script>
+<!-- CPV problem families (each file registers its types; a missing file is skipped) -->
+<script src="banks/banks.js" onerror="this.remove()"></script>
+<script src="types/truefalse.js" onerror="this.remove()"></script>
+<script src="types/tiny.js" onerror="this.remove()"></script>
+<script src="types/match.js" onerror="this.remove()"></script>
+<script src="types/sort.js" onerror="this.remove()"></script>
+<script src="types/estimate.js" onerror="this.remove()"></script>
+<script src="types/story.js" onerror="this.remove()"></script>
 <script>
 'use strict';
 // The lesson's own problems (Original), drawn by the same engine from their numbers.
@@ -146,6 +160,8 @@ const DEMO = [
   { type: 'numwords', opts: [{ label: 'G2, words to numerals', params: { grade: 'G2' }, values: { n: 947 }, src: 'Grade 2 · Read and write numbers to 1,000 in words (modeled)' },
                              { label: 'G5, millions', params: { grade: 'G5' }, values: { n: 4505604 }, src: 'Grade 5 · Read and write numbers to 10,000,000 (modeled)' }] }
 ];
+// types registered by lessons/regen/types/*.js bring their own demo options (def.demo)
+Object.keys(Regen.TYPES).forEach((t) => { if (Regen.TYPES[t].demo && !DEMO.some((d) => d.type === t)) DEMO.push({ type: t, opts: Regen.TYPES[t].demo }); });
 const LEVEL_NAME = { original: 'Original', same: 'Same', easier: 'Easier', harder: 'Harder' };
 const q = new URLSearchParams(location.search);
 const st = { type: q.get('type') || 'moreless', opt: +(q.get('opt') || 0), code: q.get('code') || 'v7', view: q.get('view') || 'types', key: q.get('key') === '1', step: +(q.get('step') || 1) };
@@ -164,7 +180,13 @@ function boxHTML(b, fill, cm, key) {
   }
   return h + '</span>';
 }
+// lettered choices (DESIGN_RULES 2, option 5): blue letter circles, the bare choice, one per line at the bottom
+function choicesHTML(p, key, cm) {
+  return '<div class="choices" style="font-size:' + (cm * 22).toFixed(1) + 'px">' + p.choices.items.map((it, i) =>
+    '<div class="ch' + (key && i === p.choices.right ? ' right' : '') + '"><span class="lt">' + p.choices.letters[i] + '</span><span>' + esc(it) + '</span></div>').join('') + '</div>';
+}
 function answerHTML(p, key, scale, avail) {
+  if (p.choices) return choicesHTML(p, key, p.boxSize * (scale || 1) / 1.2);
   const total = p.boxes.reduce((a, b) => a + b.n, 0) + (p.boxes.length - 1) * 0.8;
   let cm = p.boxSize * (scale || 1);
   if (avail) cm = Math.min(cm, avail / total / 37.8);
@@ -195,7 +217,7 @@ function problemHTML(p, opts) {
   return (p.story ? '<div class="story">' + esc(p.story) + '</div>' : '') +
     '<div class="prompt">' + esc(p.prompt) + '</div>' + (big ? '' : fr) +
     (p.picture ? '<div class="pic">' + p.picture + '</div>' : '<div class="pic focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="frame">' + esc(p.focus) + '</div>' : '') + '</div>') +
-    (inFrame(p) ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, opts.avail) + '</div>') +
+    (inFrame(p) && !p.choices ? '' : '<div class="ans' + (p.choices ? ' list' : '') + '">' + answerHTML(p, opts.key, cm, opts.avail) + '</div>') +
     (opts.key && p.key.mistake ? '<div class="keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '');
 }
 function current() { const d = DEMO.find((x) => x.type === st.type); return d.opts[Math.min(st.opt, d.opts.length - 1)]; }
@@ -209,7 +231,7 @@ function renderTypes() {
     return '<div class="card"><div class="bar ' + (lv === 'original' ? 'orig' : lv) + '"><span>' + LEVEL_NAME[lv] + ' <small>' + esc(p.gradeLabel) + '</small></span>' +
       (lv === 'original' ? '<small>lesson problem</small>' : '<span class="code">' + esc(p.code) + '</span>') + '</div>' +
       '<div class="body">' + problemHTML(p, { key: st.key, scale: 0.85, avail: 290 }) +
-      '<div class="src">' + (lv === 'original' ? '<b>Source:</b> ' + esc(o.src) : '<b>Answer:</b> ' + esc(p.answer) + ' · <b>boxes:</b> ' + p.answerDigits.join(' + ') + ' · tier ' + p.tier) + '</div></div></div>';
+      '<div class="src">' + (lv === 'original' ? '<b>Source:</b> ' + esc(o.src) : '<b>Answer:</b> ' + esc(p.answer) + (p.choices ? ' · <b>choices:</b> ' + p.choices.items.length : ' · <b>boxes:</b> ' + p.answerDigits.join(' + ')) + ' · tier ' + p.tier) + '</div></div></div>';
   }).join('') + '</div>';
 }
 function renderExample() {
