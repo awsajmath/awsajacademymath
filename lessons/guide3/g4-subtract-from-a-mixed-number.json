@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 3 4/5 as a whole and a fraction?",
    "look_for": {
-    "right": "A: 3 + 4/5 · B: 3/5 · C: 2/8",
+    "right": "5: 3 + 4/5 · 6: 3/5 · 7: 2/8",
     "mistake": "Writes 3 + 4 in box A: forgets the fifths."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 3 4/5 as a whole and a fraction?",
    "look_for": {
-    "right": "A: 3 + 4/5 · B: 3/5 · C: 2/8",
+    "right": "5: 3 + 4/5 · 6: 3/5 · 7: 2/8",
     "mistake": "Writes 3 + 4 in box A: forgets the fifths."
    }
   },

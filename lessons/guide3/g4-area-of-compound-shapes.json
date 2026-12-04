@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the area of a 5 by 3 rectangle on a cm grid?",
    "look_for": {
-    "right": "A: 15 cm² · B: 42 · C: 36 m²",
+    "right": "5: 15 cm² · 6: 42 · 7: 36 m²",
     "mistake": "Writes 16 cm: finds the perimeter, not the area."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the area of a 5 by 3 rectangle on a cm grid?",
    "look_for": {
-    "right": "A: 15 cm² · B: 42 · C: 36 m²",
+    "right": "5: 15 cm² · 6: 42 · 7: 36 m²",
     "mistake": "Writes 16 cm: finds the perimeter, not the area."
    }
   },

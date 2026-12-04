@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many more does Dora have?",
    "look_for": {
-    "right": "A: 5,105 · B: 15 · C: 280",
+    "right": "5: 5,105 · 6: 15 · 7: 280",
     "mistake": "Writes 75: adds instead of finding the difference."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many more does Dora have?",
    "look_for": {
-    "right": "A: 5,105 · B: 15 · C: 280",
+    "right": "5: 5,105 · 6: 15 · 7: 280",
     "mistake": "Writes 75: adds instead of finding the difference."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "About how many students are in a class?",
    "look_for": {
-    "right": "A: 6 · B: 24 · C: 25",
+    "right": "5: 6 · 6: 24 · 7: 25",
     "mistake": "Picks 500: does not picture the size."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "About how many students are in a class?",
    "look_for": {
-    "right": "A: 6 · B: 24 · C: 25",
+    "right": "5: 6 · 6: 24 · 7: 25",
     "mistake": "Picks 500: does not picture the size."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the value of the 2 in 214,254?",
    "look_for": {
-    "right": "A: three hundred eighty-four · B: 200,000 · C: 4,010",
+    "right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010",
     "mistake": "Writes 2 in box B: gives the digit, not its value."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the value of the 2 in 214,254?",
    "look_for": {
-    "right": "A: three hundred eighty-four · B: 200,000 · C: 4,010",
+    "right": "5: three hundred eighty-four · 6: 200,000 · 7: 4,010",
     "mistake": "Writes 2 in box B: gives the digit, not its value."
    }
   },

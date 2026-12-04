@@ -7,7 +7,7 @@ with marbles, ten frames to color. All drawings are our own."""
 import svg
 import pictures
 from defs._w07_k import _place, _size, _w
-from defs._pk_a import (pkpic, one, frame, side, stack, caption, numcard, numcards, line_of, track, drawbox,
+from defs._pk_a import (lettered, pkpic, one, frame, side, stack, caption, numcard, numcards, line_of, track, drawbox,
                         INK, BLU, RED, YEL, GRN, PUR, ORG, K, _F)
 
 V = lambda s: f'<div class="vis">{s}</div>'
@@ -306,7 +306,7 @@ def arrow(w=70, h=40):
 
 def opts(*svgs, gap=26, pad=10, write=False):
     """pictures side by side, each in its own box (to circle one)."""
-    out = side(*[frame(s, pad=pad) for s in svgs], gap=gap)
+    out = lettered(*[frame(s, pad=pad) for s in svgs], gap=gap)
     return _w(out) if write else out
 
 

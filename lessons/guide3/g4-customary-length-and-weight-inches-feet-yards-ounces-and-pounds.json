@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "1 foot = ___ inches: 10, 12 or 100?",
    "look_for": {
-    "right": "A: 36 · B: 32 · C: 12",
+    "right": "5: 36 · 6: 32 · 7: 12",
     "mistake": "Says 10: thinks 1 foot is 10 inches."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "1 foot = ___ inches: 10, 12 or 100?",
    "look_for": {
-    "right": "A: 36 · B: 32 · C: 12",
+    "right": "5: 36 · 6: 32 · 7: 12",
     "mistake": "Says 10: thinks 1 foot is 10 inches."
    }
   },

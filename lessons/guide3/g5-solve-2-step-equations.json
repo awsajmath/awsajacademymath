@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is a if 3a = 30?",
    "look_for": {
-    "right": "A: 16 · B: 10 · C: b) − 5",
-    "mistake": "Writing 24 for A: adds 4."
+    "right": "5: 16 · 6: 10 · 7: b) − 5",
+    "mistake": "Writing 24 for problem 5: adds 4."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What undoes + 5?",
    "look_for": {
-    "right": "A: 16 · B: 10 · C: b) − 5",
-    "mistake": "Writing 27 for B: takes away 3."
+    "right": "5: 16 · 6: 10 · 7: b) − 5",
+    "mistake": "Writing 27 for problem 6: takes away 3."
    }
   },
   {

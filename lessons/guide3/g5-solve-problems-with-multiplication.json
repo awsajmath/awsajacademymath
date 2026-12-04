@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What times 4 makes 28?",
    "look_for": {
-    "right": "A: 340 · B: 600 · C: 7",
-    "mistake": "Writing 3,400 for A: adds two zeros."
+    "right": "5: 340 · 6: 600 · 7: 7",
+    "mistake": "Writing 3,400 for problem 5: adds two zeros."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 6 × 100?",
    "look_for": {
-    "right": "A: 340 · B: 600 · C: 7",
-    "mistake": "Writing 60 for B."
+    "right": "5: 340 · 6: 600 · 7: 7",
+    "mistake": "Writing 60 for problem 6."
    }
   },
   {

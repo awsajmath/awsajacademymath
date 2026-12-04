@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which part of 3 + 4 × 2 do we do first?",
    "look_for": {
-    "right": "A: 42 · B: 275 · C: 4 × 2",
+    "right": "5: 42 · 6: 275 · 7: 4 × 2",
     "mistake": "Says 3 + 4: works left to right."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 400 − 125?",
    "look_for": {
-    "right": "A: 42 · B: 275 · C: 4 × 2",
+    "right": "5: 42 · 6: 275 · 7: 4 × 2",
     "mistake": "Writes 325: takes the smaller digit from the bigger one."
    }
   },

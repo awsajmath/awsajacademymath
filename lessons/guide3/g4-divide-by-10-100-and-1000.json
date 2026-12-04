@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the value of the 5 in 2,050?",
    "look_for": {
-    "right": "A: 6 · B: 10 · C: 50 (5 tens)",
+    "right": "5: 6 · 6: 10 · 7: 50 (5 tens)",
     "mistake": "Writes 5: gives the digit, not its value."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the value of the 5 in 2,050?",
    "look_for": {
-    "right": "A: 6 · B: 10 · C: 50 (5 tens)",
+    "right": "5: 6 · 6: 10 · 7: 50 (5 tens)",
     "mistake": "Writes 5: gives the digit, not its value."
    }
   },

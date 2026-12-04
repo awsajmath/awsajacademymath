@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many blue pencils are there?",
    "look_for": {
-    "right": "A: 9 · B: 34 · C: 19",
+    "right": "5: 9 · 6: 34 · 7: 19",
     "mistake": "Writes 8 in box A: reads the pens row."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many blue pencils are there?",
    "look_for": {
-    "right": "A: 9 · B: 34 · C: 19",
+    "right": "5: 9 · 6: 34 · 7: 19",
     "mistake": "Writes 8 in box A: reads the pens row."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many squares is it from A to B?",
    "look_for": {
-    "right": "A: 5 · B: left · C: the point 3 squares below A",
+    "right": "5: 5 · 6: left · 7: the point 3 squares below A",
     "mistake": "Writes 6 in box A: counts the square A is on."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many squares is it from A to B?",
    "look_for": {
-    "right": "A: 5 · B: left · C: the point 3 squares below A",
+    "right": "5: 5 · 6: left · 7: the point 3 squares below A",
     "mistake": "Writes 6 in box A: counts the square A is on."
    }
   },

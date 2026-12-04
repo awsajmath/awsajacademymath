@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 47 × 3?",
    "look_for": {
-    "right": "A: 210 · B: 141 · C: 644",
+    "right": "5: 210 · 6: 141 · 7: 644",
     "mistake": "Writes 121: forgets the exchanged 2 tens."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 47 × 3?",
    "look_for": {
-    "right": "A: 210 · B: 141 · C: 644",
+    "right": "5: 210 · 6: 141 · 7: 644",
     "mistake": "Writes 121: forgets the exchanged 2 tens."
    }
   },
