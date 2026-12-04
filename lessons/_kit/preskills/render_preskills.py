@@ -53,6 +53,11 @@ CSS = """
   color: #fff; font: 700 10.5pt Lexend, sans-serif; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 1.6mm #fff; }
 .core .kline { font: 10pt Andika, sans-serif; color: #c62828; padding: 1mm 3mm; border-top: 1px dashed #c62828; }
 .bar.sec-core { background: #1f5fa8; border-color: #1f5fa8; color: #fff; }
+.tw { font: 9.5pt Lexend, Andika, sans-serif; color: #222; margin: 1mm 0 2mm; }
+.tw h3 { font: 700 12pt Lexend, sans-serif; margin: 0 0 1.5mm; color: #0F7C7A; }
+.tw ul { margin: .5mm 0 1.5mm 5mm; padding: 0; } .tw p { margin: 1mm 0; }
+.twt { border-collapse: collapse; width: 100%; font-size: 8.5pt; } .twt th, .twt td { border: 0.7px solid #9aa3ad; padding: .8mm 1.2mm; vertical-align: top; text-align: left; }
+.twt th { background: #e6f2f1; }
 .psintro { font: 10.5pt Andika, sans-serif; color: #333; border: 1.2px solid #9aa3ad; border-radius: 2mm; padding: 1.2mm 3mm; }
 """
 
@@ -226,6 +231,27 @@ def build(t, L, d, key=False):
         rs = RT.rows_of(cells, G_)
         blk(bar + dec + rs[0])
         for x in rs[1:]: blk(x)
+    if key:
+        T_ = d['teacher']
+        li = lambda xs: ''.join(f'<li>{H.escape(x)}</li>' for x in xs)
+        blk(f'<div class="tw"><h3>Teacher wording: how to give the short pre-assessment</h3>'
+            f'<p><b>Launch</b></p><ul>{li(T_["launch"])}</ul><p><b>Routine</b></p><ul>{li(T_["routine"])}</ul>'
+            f'<p><b>Point, say or write.</b> {H.escape(T_["access"])}</p><p><b>Recording.</b> {H.escape(T_["recording"])}</p></div>')
+        rows = []
+        k = 0
+        for row in t['preskills']:
+            for q in L[row['preskill']]['questions']:
+                k += 1
+                rows.append(f'<tr><td>{k}</td><td>{H.escape(q["read_aloud"])}</td><td>{H.escape(q["no_writing"])}</td>'
+                            f'<td>{H.escape(q["if_stuck"])}</td><td>{H.escape(", ".join(q["accept"]))}</td></tr>')
+        for c in core:
+            k += 1
+            rows.append(f'<tr><td>{k}</td><td>{H.escape(c.get("read_aloud") or c["prompt"])}</td><td>Say it, or point or show it; the adult writes it.</td>'
+                        f'<td>Read it again. Do not teach now. Record what the student does (key idea: {H.escape(c["key_idea"])}).</td>'
+                        f'<td>{H.escape(c["answer"])}</td></tr>')
+        blk('<div class="tw"><table class="twt"><tr><th>#</th><th>Say (read aloud)</th><th>No-writing way</th><th>If stuck, say or show</th>'
+            '<th>Counts as right</th></tr>' + ''.join(rows) + '</table></div>')
+        blk(f'<div class="tw"><p><b>Going over answers.</b> {H.escape(T_["going_over"])}</p><p><b>What to do next</b></p><ul>{li(T_["next"])}</ul></div>')
     style = css + R2.LAYOUT_CSS + R2.GRADE_CSS + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + ST.CSS4 + CSS
     return (f'<!doctype html><html><head><meta charset="utf-8"><title>{title}</title><style>{style}</style></head>'
             f'<body class="fillg {R2.GRADE_SCALE[G_]}"><template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'

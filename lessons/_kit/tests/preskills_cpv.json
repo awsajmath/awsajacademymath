@@ -1,5 +1,24 @@
 {
  "about": "Preskills pilot, Counting and Place Value (handoff/PRESKILLS_PLAN.md). Built by lessons/_kit/preskills/build_preskills_cpv.py: do not hand-edit. preskills = the library (2 questions each, section \"preskills\"); targets = every Counting and Place Value unit and Intervention rung with its 2 to 4 preskills, in pathway order (earliest needed first), each with the critical-path step(s) that need it; review_lessons = one short review lesson per preskill. New file only: no existing assessment is changed. Blank items and keys only: no student data.",
+ "teacher": {
+  "launch": [
+   "Say: \"This is a short check. It helps me plan. Try your best. It is OK not to know yet.\"",
+   "Say: \"I will read every question. You can point, say or write.\""
+  ],
+  "routine": [
+   "Part 1, Preskills: read each question aloud, point to the picture, wait. One question at a time.",
+   "Part 2, unit questions: read each one aloud. Stop a student who is upset; record what they did.",
+   "About 10 minutes. No timer. No teaching during the assessment."
+  ],
+  "access": "Point, say or write: every answer counts. The adult may write what the student says or shows. The No-writing way for each question is in the table.",
+  "recording": "Mark each question right or wrong. Write the Preskills score (right out of 2) for each preskill and the unit score (right out of 3). Enter the paper in the Google Form (\"Teacher entered paper copy\").",
+  "going_over": "Do not go over the answers with the class before the unit. The review lessons and the unit teach them.",
+  "next": [
+   "For each preskill: 2 right: no review needed. 1 wrong: weak, best to do the review lesson. 2 wrong: do the review lesson before the unit. The teacher decides.",
+   "Most of the class misses a preskill: teach its review lesson to the whole class.",
+   "Unit questions 3 of 3: may already know this unit; check with the post-assessment and consider faster pacing."
+  ]
+ },
  "strand": "counting-place-value",
  "miss_rule": {
   "1": "suggest",
@@ -86,6 +105,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Match objects\" (review lesson review-cpv-match-objects).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     },
     {
@@ -130,6 +151,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Match objects\" (review lesson review-cpv-match-objects).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     }
    ]
@@ -198,6 +221,8 @@
      "how": "reused: strand item CPV-PK-A1 (the same question as the strand assessment, Form A)",
      "reuse_of": "CPV-PK-A1",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-A1.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Find the group with more\" (review lesson review-cpv-more).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     },
     {
@@ -246,6 +271,8 @@
      "how": "reused: strand item CPV-PK-B1 (the same question as the strand assessment, Form B)",
      "reuse_of": "CPV-PK-B1",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-B1.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Find the group with more\" (review lesson review-cpv-more).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     }
    ]
@@ -311,6 +338,8 @@
      "how": "reused: strand item CPV-PK-A3 (the same question as the strand assessment, Form A)",
      "reuse_of": "CPV-PK-A3",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-A3.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"1 more (to 5)\" (review lesson review-cpv-1-more).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     },
     {
@@ -356,6 +385,8 @@
      "how": "reused: strand item CPV-PK-B3 (the same question as the strand assessment, Form B)",
      "reuse_of": "CPV-PK-B3",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-B3.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"1 more (to 5)\" (review lesson review-cpv-1-more).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     }
    ]
@@ -427,6 +458,8 @@
      "how": "reused: strand item CPV-K-A1 (the same question as the strand assessment, Form A)",
      "reuse_of": "CPV-K-A1",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-A1.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"1 less (to 10)\" (review lesson review-cpv-1-less).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -464,6 +497,8 @@
      "how": "reused: strand item CPV-K-B1 (the same question as the strand assessment, Form B)",
      "reuse_of": "CPV-K-B1",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-B1.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"1 less (to 10)\" (review lesson review-cpv-1-less).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -531,6 +566,8 @@
       "3": "skipped a counter",
       "5": "counted the empty box"
      },
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Count to 5\" (review lesson review-cpv-count-to-5).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     },
     {
@@ -578,6 +615,8 @@
       "3": "skipped stars",
       "4": "missed the last star"
      },
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Count to 5\" (review lesson review-cpv-count-to-5).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     }
    ]
@@ -642,6 +681,8 @@
      "how": "reused: strand item CPV-PK-A2 (the same question as the strand assessment, Form A)",
      "reuse_of": "CPV-PK-A2",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-A2.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Count 6, 7 and 8\" (review lesson review-cpv-count-6-7-8).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     },
     {
@@ -686,6 +727,8 @@
      "how": "reused: strand item CPV-PK-B2 (the same question as the strand assessment, Form B)",
      "reuse_of": "CPV-PK-B2",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-B2.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Count 6, 7 and 8\" (review lesson review-cpv-count-6-7-8).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     }
    ]
@@ -760,6 +803,8 @@
       "8": "skipped a counter",
       "10": "counted the empty box"
      },
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Count to 10\" (review lesson review-cpv-count-to-10).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     },
     {
@@ -807,6 +852,8 @@
       "8": "skipped balls",
       "9": "missed the last ball"
      },
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Count to 10\" (review lesson review-cpv-count-to-10).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     }
    ]
@@ -877,6 +924,8 @@
      "mistakes": {
       "top": "chose the shorter row"
      },
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Compare numbers to 10\" (review lesson review-cpv-compare-to-10).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     },
     {
@@ -922,6 +971,8 @@
      "mistakes": {
       "6": "chose the smaller number"
      },
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Compare numbers to 10\" (review lesson review-cpv-compare-to-10).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     }
    ]
@@ -989,6 +1040,8 @@
       "13": "missed 1 of the 4",
       "15": "counted the full frame as 11"
      },
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Count to 20\" (review lesson review-cpv-count-to-20).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     },
     {
@@ -1027,6 +1080,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Count to 20\" (review lesson review-cpv-count-to-20).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -1085,6 +1140,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Count past 20\" (review lesson review-cpv-count-past-20).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -1122,6 +1179,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Count past 20\" (review lesson review-cpv-count-past-20).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -1183,6 +1242,8 @@
      "how": "reused: strand item CPV-K-A3 (the same question as the strand assessment, Form A)",
      "reuse_of": "CPV-K-A3",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-A3.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Compare numbers to 20\" (review lesson review-cpv-compare-to-20).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     },
     {
@@ -1224,6 +1285,8 @@
      "how": "reused: strand item CPV-K-B3 (the same question as the strand assessment, Form B)",
      "reuse_of": "CPV-K-B3",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-B3.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Compare numbers to 20\" (review lesson review-cpv-compare-to-20).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     }
    ]
@@ -1283,6 +1346,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Count in 10s to 100\" (review lesson review-cpv-count-in-10s).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -1321,6 +1386,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Count in 10s to 100\" (review lesson review-cpv-count-in-10s).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -1378,6 +1445,8 @@
      "how": "reused: strand item CPV-K-A2 (the same question as the strand assessment, Form A)",
      "reuse_of": "CPV-K-A2",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-A2.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Teen numbers: 10 and some more\" (review lesson review-cpv-teen-numbers).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -1415,6 +1484,8 @@
      "how": "reused: strand item CPV-K-B2 (the same question as the strand assessment, Form B)",
      "reuse_of": "CPV-K-B2",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-B2.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Teen numbers: 10 and some more\" (review lesson review-cpv-teen-numbers).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -1474,6 +1545,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Tens and ones\" (review lesson review-cpv-tens-and-ones).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -1513,6 +1586,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Tens and ones\" (review lesson review-cpv-tens-and-ones).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -1571,6 +1646,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Split a number into tens and ones\" (review lesson review-cpv-split-tens-ones).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -1609,6 +1686,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Split a number into tens and ones\" (review lesson review-cpv-split-tens-ones).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -1676,6 +1755,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Number line to 100\" (review lesson review-cpv-number-line-100).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -1715,6 +1796,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Number line to 100\" (review lesson review-cpv-number-line-100).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -1780,6 +1863,8 @@
      "how": "reused: strand item CPV-G1-A3 (the same question as the strand assessment, Form A)",
      "reuse_of": "CPV-G1-A3",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G1-A3.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Compare numbers to 100\" (review lesson review-cpv-compare-to-100).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     },
     {
@@ -1825,6 +1910,8 @@
      "how": "reused: strand item CPV-G1-B3 (the same question as the strand assessment, Form B)",
      "reuse_of": "CPV-G1-B3",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G1-B3.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Compare numbers to 100\" (review lesson review-cpv-compare-to-100).",
+     "no_writing": "Point to the answer (A, B or C) or say it.",
      "points": 1
     }
    ]
@@ -1890,6 +1977,8 @@
      "how": "reused: strand item CPV-G2-A2 (the same question as the strand assessment, Form A)",
      "reuse_of": "CPV-G2-A2",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G2-A2.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Hundreds, tens and ones\" (review lesson review-cpv-hundreds-tens-ones).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -1928,6 +2017,8 @@
      "how": "reused: strand item CPV-G2-B2 (the same question as the strand assessment, Form B)",
      "reuse_of": "CPV-G2-B2",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G2-B2.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Hundreds, tens and ones\" (review lesson review-cpv-hundreds-tens-ones).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -1987,6 +2078,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Number line to 1,000\" (review lesson review-cpv-number-line-1000).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -2026,6 +2119,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Number line to 1,000\" (review lesson review-cpv-number-line-1000).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -2086,6 +2181,8 @@
      "how": "reused: strand item CPV-G3-A1 (the same question as the strand assessment, Form A)",
      "reuse_of": "CPV-G3-A1",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-A1.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Read 3-digit numbers\" (review lesson review-cpv-read-3-digit).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -2126,6 +2223,8 @@
      "how": "reused: strand item CPV-G3-B1 (the same question as the strand assessment, Form B)",
      "reuse_of": "CPV-G3-B1",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-B1.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Read 3-digit numbers\" (review lesson review-cpv-read-3-digit).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -2183,6 +2282,8 @@
      "how": "reused: strand item CPV-G3-A2 (the same question as the strand assessment, Form A)",
      "reuse_of": "CPV-G3-A2",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-A2.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Round to the nearest 100\" (review lesson review-cpv-round-to-100).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -2220,6 +2321,8 @@
      "how": "reused: strand item CPV-G3-B2 (the same question as the strand assessment, Form B)",
      "reuse_of": "CPV-G3-B2",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-B2.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Round to the nearest 100\" (review lesson review-cpv-round-to-100).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -2279,6 +2382,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Value of a digit to 1,000,000\" (review lesson review-cpv-digit-value).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -2318,6 +2423,8 @@
      "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
      "reuse_of": null,
      "image": null,
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Value of a digit to 1,000,000\" (review lesson review-cpv-digit-value).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -2378,6 +2485,8 @@
      "how": "reused: strand item CPV-G4-A3 (the same question as the strand assessment, Form A)",
      "reuse_of": "CPV-G4-A3",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-A3.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Find 10,000 more\" (review lesson review-cpv-10000-more).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -2418,6 +2527,8 @@
      "how": "reused: strand item CPV-G4-B3 (the same question as the strand assessment, Form B)",
      "reuse_of": "CPV-G4-B3",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-B3.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Find 10,000 more\" (review lesson review-cpv-10000-more).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]
@@ -2478,6 +2589,8 @@
      "how": "reused: strand item CPV-G4-A1 (the same question as the strand assessment, Form A)",
      "reuse_of": "CPV-G4-A1",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-A1.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Number line to 1,000,000\" (review lesson review-cpv-number-line-big).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     },
     {
@@ -2518,6 +2631,8 @@
      "how": "reused: strand item CPV-G4-B1 (the same question as the strand assessment, Form B)",
      "reuse_of": "CPV-G4-B1",
      "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-B1.png",
+     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Number line to 1,000,000\" (review lesson review-cpv-number-line-big).",
+     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
      "points": 1
     }
    ]

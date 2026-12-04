@@ -14,6 +14,28 @@ GN = {'PK': 'PK4', 'K': 'Kindergarten', 'G1': 'Grade 1', 'G2': 'Grade 2', 'G3': 
 L = {p['id']: p for p in D['preskills']}
 
 
+def teacher(r, p):
+    """teacher wording in the lesson guide format (launch, routine, a prompt and "if stuck" per part, going over answers,
+    what next) and the 4 support options, for the instructional assistant (Group view)."""
+    w = r['words']
+    prev = ', '.join(s['title'] for s in p['steps'])
+    return ['**Teacher wording (Group view, instructional assistant)**', '',
+            f'- **Launch:** "Today we practice one thing: {r["title"].lower()}." Read the I can line: "{r["goal"]}" Students echo.',
+            f'- **Key words:** point and say {", ".join(w)}; students echo each word.',
+            '- **Routine:** with objects (I Do), with pictures (We Do), with numbers (You Do), then the 2 check problems alone.',
+            f'- **With objects:** {r["concrete"][0]} Say: "Watch me. Now you." If stuck, say or show: "Touch each one and count with me."',
+            f'- **With pictures:** {r["pictures"][0]} Say: "Point with me." If stuck, say or show: go back to the objects.',
+            f'- **With numbers:** {r["numbers"][0]} Say: "Now with numbers only." If stuck, say or show: draw it, or build it again.',
+            f'- **If still stuck:** {r["still_stuck"]} This review lesson is the Intervention step "{prev}"; if it is still hard, teach the step before it on the pathway.',
+            '- **Going over answers:** for each check problem: "Show me how you know." The student shows it with objects or the picture.',
+            '- **What to do next:** 2 of 2 right: ready for the unit. 1 of 2: start the unit; reteach with objects on day 1. 0 of 2: teach this review lesson again with objects only, and tell the teacher.',
+            '', '**Support options (same as every lesson)**', '',
+            f'- **ELL access:** teach the words {", ".join(w)} with a gesture or picture; one sentence frame for the whole lesson; students echo, then say it to a partner.',
+            f'- **Tier 2-3 access:** {r["still_stuck"]}',
+            f'- **Concrete / visual access:** objects: {"; ".join(r["objects"])}. No objects: {r["picture_only"]}',
+            '- **No-writing access:** point, say, or hold up a number card or fingers for every answer; the adult writes it.', '']
+
+
 def specs():
     o = ['# Review lesson specs: Counting and Place Value (pilot)', '',
          'One short review lesson per preskill. Generated from `lessons/_kit/tests/preskills_cpv.json` by '
@@ -38,7 +60,7 @@ def specs():
               f'- **No objects (picture-only option):** {r["picture_only"]}', '',
               '**1. With objects**', ''] + [f'- {x}' for x in r['concrete']] + ['', '**2. With pictures**', ''] + \
              [f'- {x}' for x in r['pictures']] + ['', '**3. With numbers**', ''] + [f'- {x}' for x in r['numbers']] + \
-             ['', '**Check (2 problems)**', ''] + [f'- {x}' for x in r['check']] + ['', f'**Still stuck:** {r["still_stuck"]}', '']
+             ['', '**Check (2 problems)**', ''] + [f'- {x}' for x in r['check']] + ['', f'**Still stuck:** {r["still_stuck"]}', ''] + teacher(r, p)
     return '\n'.join(o)
 
 

@@ -302,6 +302,10 @@ def make_item(pid, k, n, strand_items, steps):
                   how='new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed', reuse_of=None,
                   image=None)
         if s.get('mistakes'): it['mistakes'] = s['mistakes']
+    it['if_stuck'] = (f'Read it again and point to the picture. Do not teach now. Still stuck: record it. '
+                      f'The prerequisite is "{title}" (review lesson {REVIEW[pid]["slug"]}).')
+    it['no_writing'] = ('Point to the answer (A, B or C) or say it.' if it['kind'] == 'choice' else
+                        'Say the number, or show it with number cards or fingers; the adult writes it.')
     if it['kind'] == 'choice':          # students may circle the letter (A, B, C) or the choice itself
         it['accept'] = list(dict.fromkeys(it['accept'] + ['ABCDE'[it['choices'].index(it['answer'])]]))
     it['points'] = 1
@@ -359,6 +363,24 @@ def core_questions(t, kind, tsteps, steps, assess):
     return pick, how
 
 
+# Teacher wording for the short pre-assessment (Tim, 4 Dec: the same parts as the lesson teacher guide).
+TEACHER = dict(
+    launch=['Say: "This is a short check. It helps me plan. Try your best. It is OK not to know yet."',
+            'Say: "I will read every question. You can point, say or write."'],
+    routine=['Part 1, Preskills: read each question aloud, point to the picture, wait. One question at a time.',
+             'Part 2, unit questions: read each one aloud. Stop a student who is upset; record what they did.',
+             'About 10 minutes. No timer. No teaching during the assessment.'],
+    access='Point, say or write: every answer counts. The adult may write what the student says or shows. '
+           'The No-writing way for each question is in the table.',
+    recording='Mark each question right or wrong. Write the Preskills score (right out of 2) for each preskill and the '
+              'unit score (right out of 3). Enter the paper in the Google Form ("Teacher entered paper copy").',
+    going_over='Do not go over the answers with the class before the unit. The review lessons and the unit teach them.',
+    next=['For each preskill: 2 right: no review needed. 1 wrong: weak, best to do the review lesson. 2 wrong: do the review lesson before the unit. The teacher decides.',
+          'Most of the class misses a preskill: teach its review lesson to the whole class.',
+          'Unit questions 3 of 3: may already know this unit; check with the post-assessment and consider faster pacing.'],
+)
+
+
 def build():
     steps, order = load_pathway()
     uorder, umeta = unit_order()
@@ -411,7 +433,7 @@ def build():
               'order (earliest needed first), each with the critical-path step(s) that need it; review_lessons = one '
               'short review lesson per preskill. New file only: no existing assessment is changed. Blank items and keys '
               'only: no student data.',
-        strand=STRAND, miss_rule=MISS_RULE, miss_guidance=MISS_GUIDANCE, core_rule=CORE_RULE,
+        teacher=TEACHER, strand=STRAND, miss_rule=MISS_RULE, miss_guidance=MISS_GUIDANCE, core_rule=CORE_RULE,
         key_line='Per preskill: 0 wrong: no review needed. 1 wrong: weak, best to do the review lesson "{title}". 2 wrong: do the review lesson "{title}" before the unit. Most of the class misses it: teach it to the whole class.',
         choice_rule='Critical path first (critical = power standard, or connection) in lessons/intervention/pathways.json; '
                     'earlier grades (PK4: earlier units); ordered earliest needed to latest.',
