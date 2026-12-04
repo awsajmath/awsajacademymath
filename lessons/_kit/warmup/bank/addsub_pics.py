@@ -7,7 +7,8 @@ count what the picture really shows (count_value). Fonts are 18 or more in the d
 wide (about 2.5 to 4.5 wide to 1 high) so they fill the warm-up and homework cards.
 
 Grade 3 adds a place value chart with counters (pv_chart), fraction bars for subtracting from whole amounts
-(frac_wholes) and a comparison bar model (compare_bars).
+(frac_wholes) and a comparison bar model (compare_bars, used by Grade 1 too). Grade 1 adds small groups of cubes
+(cube_groups).
 """
 import re
 
@@ -419,3 +420,22 @@ def compare_bars(top, bot, diff, names=('', ''), W=380, h=50, fs=26):
     b += (f'<rect x="{x0 + X(bv):.1f}" y="{y2}" width="{X(dv):.1f}" height="{h}" fill="#fff" stroke="{BLUE}" stroke-width="2.4" stroke-dasharray="7 5"/>'
           + lab(x0 + X(bv), y2, X(dv), diff[1], 'diff'))
     return svg(W, y2 + h + 6, b)
+
+
+# ---------------------------------------------------------------- Grade 1: small groups of cubes
+def cube_groups(nums, s=24, op='+'):
+    """1-digit groups of cubes (columns of up to 5, from the bottom), one color per group, with + between: 6 + 4 + 3.
+    Only 5 cubes high, so it stays compact. Every cube has data-v="1"."""
+    cols = [CUBE, ROD, ADD, FLAT]
+    b, x = '', 4
+    H = 5 * (s + 5) + 8
+    for gi, n in enumerate(nums):
+        if gi:
+            b += text(x + 16, H / 2 + 14, op, 40)
+            x += 34
+        for i in range(n):
+            cx = x + (i // 5) * (s + 5)
+            cy = H - 4 - (i % 5 + 1) * (s + 5) + 5
+            b += _cube(cx, cy, s, cols[gi % len(cols)], False)
+        x += ((n + 4) // 5) * (s + 5) + 2
+    return svg(x + 4, H, b)

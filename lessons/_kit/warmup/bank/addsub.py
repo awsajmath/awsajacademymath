@@ -10,7 +10,8 @@ picture that shows the numbers. Question types are adapted from our lessons and 
 Long-term review (review): 'bonds' (PK: parts of 5 and 10; K: bonds to 10; G1: bonds to 20 and tens to 100; G2 on:
 complements to 100) and 'addsub' (K: within 10; G1: within 20 and 2-digit; G2 on: the G2 column skills).
 
-Phase 1 covers the G2 lessons. Phase 2 adds the G3 lessons (addsub_g3.py: their skills, Grade 3 review of 'bonds'
+Phase 1 covers the G2 lessons. Phase 2 adds the G1 lessons (addsub_g1.py: their skills and solve; the G1 review
+below is unchanged) and the G3 lessons (addsub_g3.py: their skills, Grade 3 review of 'bonds'
 as complements to 1,000 and 'addsub' as the G3 column skills, and their solve). A lesson of another grade raises
 NotImplementedError (the scheduler's fallback).
 """
@@ -70,6 +71,7 @@ NBSP = '\u00a0'                                     # keeps a number sentence on
 def skill_of(title, grade):
     if grade == 'G2' and title in G2_TITLES: return G2_TITLES[title]
     if grade == 'G3' and title in G3.TITLES: return G3.TITLES[title]
+    if grade == 'G1' and title in G1.TITLES: return G1.TITLES[title]
     return 'later'                                   # Phase 2: the other grades
 
 
@@ -643,7 +645,8 @@ MAKERS = {'as1': as_place, 'as10': as_place, 'as100': as_place, 'add1x': across,
 
 def make(skill, grade, level, rng, title=''):
     if grade == 'G3' and skill in G3.SKILLS: return G3.make(skill, grade, level, rng, title)
-    if grade != 'G2' or skill not in SKILLS or skill in G3.SKILLS: raise NotImplementedError(f'addsub {grade} {title!r}: Phase 2')
+    if grade == 'G1' and skill in G1.SKILLS: return G1.make(skill, grade, level, rng, title)
+    if grade != 'G2' or skill not in SKILLS or skill in G3.SKILLS or skill in G1.SKILLS: raise NotImplementedError(f'addsub {grade} {title!r}: Phase 2')
     if skill in COLUMN: return column(skill, grade, level, rng)
     return MAKERS[skill](skill, grade, level, rng)
 
@@ -746,6 +749,7 @@ def _fmt(v): return f'{v:,}' if v >= 1000 else str(v)
 
 def solve(it):
     if it['skill'] in G3.SOLVES: return G3.solve(it)
+    if it['skill'] in G1.SOLVES: return G1.solve(it)
     c, sk, pic = it['calc'], it['skill'], it.get('picture', '')
     kind = c.get('pic')
     if kind == 'total':                       # the picture shows the answer: count the pieces that are not crossed out
@@ -795,5 +799,7 @@ def solve(it):
 
 # ---------------------------------------------------------------- Grade 3 (Phase 2): its own module, loaded last
 from . import addsub_g3 as G3  # noqa: E402
+from . import addsub_g1 as G1  # noqa: E402
 
 SKILLS.update(G3.SKILLS)
+SKILLS.update(G1.SKILLS)
