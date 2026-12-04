@@ -32,6 +32,7 @@ SKILLS = {
     'turns': 'where the arrow faces after a quarter, half or three-quarter turn; the turn of the minute hand',
     'turnsize': 'quarter, half or three-quarter turn: before and after arrows (G1)',
     'parallel': 'circle the parallel lines; circle the perpendicular lines',
+    'hv': 'circle the horizontal or vertical line; horizontal, vertical or neither',
     'ruler': 'how long is the line? (cm, mm, not starting at 0)',
     'where': 'circle the ball on, under or next to the table (PK)',
     'rel': 'the star is above, below or next to the square (K, G1)',
@@ -39,6 +40,12 @@ SKILLS = {
 }
 REVIEW = {'shape2d': 'PK', 'shape3d': 'K', 'position': 'PK', 'symmetry': 'G1'}
 DOMAIN_NAME = {'shape2d': '2D shapes', 'shape3d': '3D shapes', 'position': 'Position and turns', 'symmetry': 'Symmetry'}
+
+MIN_H = {   # the smallest readable print height of each skill's picture, mm (bank contract: the one-page fit)
+    'sides2d': 22, 'name2d': 18, 'polygon': 24, 'fev': 26, 'name3d': 22, 'make3d': 26, 'rightangle': 20, 'acuteobtuse': 22,
+    'turns': 30, 'turnsize': 22, 'parallel': 20, 'ruler': 24, 'where': 20, 'rel': 22, 'symmetry': 22, 'hv': 18,
+}
+CLOCK_MM = 45
 
 FEV = {   # faces, edges, vertices (the lesson table); solve() counts them from the 3D model instead
     'cube': (6, 12, 8), 'rectangular prism': (6, 12, 8), 'square pyramid': (5, 8, 5), 'triangular prism': (5, 9, 6),
@@ -68,6 +75,8 @@ def mk(skill, grade, level, prompt, answer, picture='', focus=True, read=None, m
     it = I.item(skill, grade, level, prompt, answer, picture, focus, read, mistakes, say, stuck, calc)
     it['teacher'].update(ell=ell, tier2=tier2)
     it['steps'] = steps or []
+    if picture or any(str(o).lstrip().startswith('<svg') for o in answer.get('options', [])):
+        it['min_h_mm'] = CLOCK_MM if 'aclock' in picture else MIN_H.get(skill, 24)
     return it
 
 
@@ -100,6 +109,7 @@ def skill_of(title, grade):
     t = title.lower()
     if gi(grade) > gi('G2'): raise NotImplementedError    # G3 to G5: phase 2
     rules = [('symmetr', 'symmetry'), ('parallel', 'parallel'), ('perpendicular', 'parallel'), ('right angle', 'rightangle'),
+             ('horizontal', 'hv'), ('vertical', 'hv'),
              ('compare angles', 'acuteobtuse'), ('turns and angles', 'turns'), ('turn', 'turns'), ('measure and draw', 'ruler'),
              ('make 3d', 'make3d'), ('polygon', 'polygon'), ('edges', 'fev'), ('faces', 'fev'), ('vertices on 3d', 'fev'),
              ('3d', 'fev'), ('3-d', 'fev'), ('position', 'position'), ('movement', 'position'), ('above', 'position'),
@@ -135,7 +145,7 @@ def make(skill, grade, level, rng, title=''):
         if grade in ('PK', 'K', 'G1'): return turnsize(grade, level, rng)
         return turns(grade, level, rng)
     fn = {'polygon': polygon, 'make3d': make3d, 'rightangle': rightangle, 'acuteobtuse': acuteobtuse, 'parallel': parallel,
-          'ruler': ruler, 'turnsize': turnsize, 'where': where, 'rel': rel}[skill]
+          'ruler': ruler, 'hv': hv, 'turnsize': turnsize, 'where': where, 'rel': rel}[skill]
     return fn(grade, level, rng)
 
 
@@ -421,7 +431,7 @@ def acuteobtuse(grade, level, rng):
     h = rng.choice([1, 2, 4, 5, 7, 8, 10, 11])
     a = min(30 * h, 360 - 30 * h)
     name = 'acute' if a < 90 else 'obtuse'
-    return mk('acuteobtuse', grade, level, 'Is the angle between the hands acute or obtuse?', choice(WORDS3, WORDS3.index(name)), D.clock(h, 250, 250),
+    return mk('acuteobtuse', grade, level, 'Is the angle between the hands acute or obtuse?', choice(WORDS3, WORDS3.index(name)), D.shared_clock(h, 0, 240),
               read=f"It is {h} o'clock. Is the angle between the hands acute, a right angle or obtuse?",
               mistakes="Right angle: thought every o'clock time makes a square corner (only 3:00 and 9:00 do).",
               say=f"{h} o'clock. Look at the angle between the 2 hands. Compare it with a right angle.",
@@ -443,8 +453,8 @@ def turns(grade, level, rng):
         end = rng.choice([3, 6, 9])
         q = end // 3
         opts = ['quarter turn', 'half turn', 'three-quarter turn']
-        return mk('turns', grade, level, f'The minute hand turns from 12 to {end}: which turn is it?', choice(opts, opts.index(QNAME[q])),
-                  D.minute_turn(end, 250, 250),
+        return mk('turns', grade, level, f'The red minute hand turned from 12 to {end}: which turn is it?', choice(opts, opts.index(QNAME[q])),
+                  D.shared_clock(rng.choice([1, 2, 4, 7, 10]), end * 5, 240),
                   read=f'The minute hand turns clockwise from 12 to {end}. Is it a quarter turn, a half turn or a three-quarter turn?',
                   mistakes='Counted the numbers it passed, not the quarters: 12 to 3 is a quarter, 12 to 6 a half, 12 to 9 three quarters.',
                   say='12 to 3 is a quarter turn. Count the quarters.',
@@ -464,9 +474,10 @@ def turns(grade, level, rng):
     else: wrong = [D.DIRS[(i0 + (-3 if cw else 3)) % 4], D.DIRS[(i0 + 2) % 4]]
     opts = sorted([right] + wrong, key=D.DIRS.index)
     way = 'clockwise' if cw else 'counterclockwise'
-    return mk('turns', grade, level, f'Circle where the arrow faces after a {QNAME[q]} {way}.',
-              circle([I.big(o, 44) for o in opts], opts.index(right)), '', focus=False,
-              read=f'The arrow faces {start}. It makes a {QNAME[q]} {way}. Circle where it faces now.',
+    full = {'N': 'N (north)', 'E': 'E (east)', 'S': 'S (south)', 'W': 'W (west)'}
+    return mk('turns', grade, level, f'The arrow makes a {QNAME[q]} {way}: where does it face now?',
+              choice([full[o] for o in opts], opts.index(right)), D.compass(start, 300, 250, turn=True, cw=cw),
+              read=f'The arrow faces {start}. It makes a {QNAME[q]} {way}. Where does it face now?',
               mistakes=f'{wrong[0]}: turned the wrong way.' + (f' {wrong[1]}: did not turn.' if wrong[1] == start else f' {wrong[1]}: turned the wrong amount.'),
               say=f'Start at {start}. {"Clockwise: the way clock hands go." if cw else "Counterclockwise: the other way to the clock hands."} Count {q} quarter{"s" if q > 1 else ""}.',
               stuck='Stand up and face the N sign in the room. Turn with the student. Reteach: describe turns (quarter, half).',
@@ -476,10 +487,6 @@ def turns(grade, level, rng):
               steps=[S(f'The arrow starts at {start}.', start), S(f'Turn {way}, {q} quarter{"s" if q > 1 else ""}.',
                                                                  ' → '.join(D.DIRS[(i0 + (j if cw else -j)) % 4] for j in range(q + 1))),
                      S(f'It faces {right} now.', right)])
-
-
-def turns_picture_item(it, rng):
-    return it
 
 
 def turnsize(grade, level, rng):
@@ -535,16 +542,47 @@ def parallel(grade, level, rng):
                      S(f'Circle the {want} lines.', want)])
 
 
+def hv(grade, level, rng):
+    sup = level == 'Support'
+    if sup or rng.random() < .6:
+        want = rng.choice(['horizontal', 'vertical'])
+        ks = shuffled(rng, ['horizontal', 'vertical', 'slant'])
+        slope = rng.choice([30, 40, 55, 125, 140])
+        opts = [D.one_line(k, slope, 180, 150) for k in ks]
+        return mk('hv', grade, level, f'Circle the {want} line.', circle(opts, ks.index(want)), '', focus=False,
+                  mistakes=('The slanted line: it slopes, so it is neither. ' if not sup else '') + 'Horizontal and vertical mixed up.',
+                  say='Horizontal: straight across, like the horizon. Vertical: straight up and down, like a flagpole.',
+                  stuck='Lay a pencil flat on the table (horizontal), then stand it up (vertical). Reteach: horizontal and vertical lines.',
+                  ell='Arms out flat: "horizontal". Arms up: "vertical". Student copies and says the word.',
+                  tier2='Hold a ruler along the paper edges: across is horizontal, up and down is vertical.',
+                  calc=dict(want=want),
+                  steps=[S('Horizontal goes straight across. Vertical goes straight up and down.', ''), S('Check each line.', ''),
+                         S(f'Circle the {want} line.', want)])
+    k = rng.choice(['horizontal', 'vertical', 'slant'])
+    opts = ['horizontal', 'vertical', 'neither']
+    name = 'neither' if k == 'slant' else k
+    return mk('hv', grade, level, 'Is the line horizontal, vertical or neither?', choice(opts, opts.index(name)),
+              D.one_line(k, rng.choice([25, 35, 50, 130, 145]), 260, 200),
+              mistakes='A slanted line is neither: it is not straight across and not straight up and down. Length does not matter.',
+              say='Straight across: horizontal. Straight up and down: vertical. Sloping: neither.',
+              stuck='Line up a pencil with the edge of the paper. Reteach: horizontal and vertical lines.',
+              ell='Arms out flat: "horizontal". Arms up: "vertical". Arms sloping: "neither".',
+              tier2='Put a ruler along the bottom edge of the page, then along the side edge. Does the line match either?',
+              calc=dict(),
+              steps=[S('Compare with the edges of the page.', ''), S({'horizontal': 'It goes straight across.', 'vertical': 'It goes straight up and down.',
+                                                                    'slant': 'It slopes.'}[k], ''), S(f'The line is {name}.', name)])
+
+
 # ---------------------------------------------------------------- measuring
 def ruler(grade, level, rng):
     sup = level == 'Support'
     r = rng.random()
     if sup or r < .65:
         if sup or r < .3:
-            start, L = 0, rng.randint(2, 7)
+            start, L = 0, rng.randint(2, 5 if sup else 6)
         else:
-            start = rng.randint(1, 3); L = rng.randint(2, 8 - start)
-        pic = D.ruler(start, L * 10, 8, 480, 150, mm=False)
+            start = rng.randint(1, 3); L = rng.randint(2, 6 - start)
+        pic = D.ruler(start, L * 10, 6, 360, 150, mm=False)
         return mk('ruler', grade, level, 'How long is the line?' if start == 0 else 'The line does not start at 0: how long is it?',
                   digits(L, 'cm'), pic,
                   read='How long is the line?' if start == 0 else 'The line does not start at 0. How long is the line?',
@@ -557,9 +595,9 @@ def ruler(grade, level, rng):
                   steps=[S('Find where the line starts.', start), S('Find where it ends.', start + L),
                          S('Count the centimeters between.' if start else 'Read the number at the end.', f'{start + L} − {start} = {L}' if start else f'{L}'),
                          S(f'The line is {L} cm long.', f'{L} cm')])
-    mm = rng.randint(21, 78)
+    mm = rng.randint(21, 57)
     if mm % 10 == 0: mm += 3
-    return mk('ruler', grade, level, 'How long is the line in millimeters?', digits(mm, 'mm'), D.ruler(0, mm, 8, 480, 150, mm=True),
+    return mk('ruler', grade, level, 'How long is the line in millimeters?', digits(mm, 'mm'), D.ruler(0, mm, 6, 360, 150, mm=True),
               mistakes=f'{mm // 10}: read only the centimeters. {mm // 10 * 10 + 10 - mm % 10}: counted the small marks the wrong way.',
               say='1 cm is 10 mm. Count the whole centimeters, then the small marks.',
               stuck='Count in 10s for each centimeter, then count on the small marks in 1s. Reteach: centimeters and millimeters.',
@@ -756,24 +794,30 @@ def solve(it):
     if sk == 'acuteobtuse':
         word = lambda d: 'acute' if d < 89.5 else 'obtuse' if d > 90.5 else 'right angle'
         if a['type'] == 'circle': return [word(_ray_angle(o)) for o in opts].index(c['want'])
-        if 'class="hand"' in pic:
-            h = int(_attr(_els(pic, 'line', 'hand')[0], 'data-h')); d = 30 * h % 360; d = min(d, 360 - d)
+        if 'aclock' in pic:
+            h = int(re.search(r'clock showing (\d+):00', pic).group(1)); d = 30 * h % 360; d = min(d, 360 - d)
         else:
             d = _ray_angle(pic)
         return opts.index(word(d))
     if sk == 'turns':
-        if a['type'] == 'choice':
-            q = int(_attr(_els(pic, 'line', 'minute')[0], 'data-end')) // 3
+        if 'aclock' in pic:
+            q = int(re.search(r'clock showing \d+:(\d+)', pic).group(1)) // 15
             return opts.index({1: 'quarter turn', 2: 'half turn', 3: 'three-quarter turn'}[q])
         dirs = ['N', 'E', 'S', 'W']
-        end = dirs[(dirs.index(c['start']) + (c['q'] if c['cw'] else -c['q'])) % 4]
-        return [plain(o) for o in opts].index(end)
+        start = _attr(_els(pic, 'line', 'arrow')[0], 'data-face')
+        end = dirs[(dirs.index(start) + (c['q'] if c['cw'] else -c['q'])) % 4]
+        return [plain(o)[0] for o in opts].index(end)
     if sk == 'turnsize':
         dirs = ['N', 'E', 'S', 'W']
         d0, d1 = [_attr(e, 'data-d') for e in _els(pic, 'line', 'arw')]
         q = (dirs.index(d1) - dirs.index(d0)) % 4
         if not c['cw']: q = (4 - q) % 4
         return opts.index({1: 'quarter turn', 2: 'half turn', 3: 'three-quarter turn'}[q])
+    if sk == 'hv':
+        def kind(o):
+            x1, y1, x2, y2 = _lines(o, 'ln')[0]
+            return 'horizontal' if abs(y2 - y1) < 1 else 'vertical' if abs(x2 - x1) < 1 else 'neither'
+        return [kind(o) for o in opts].index(c['want']) if a['type'] == 'circle' else opts.index(kind(pic))
     if sk == 'parallel':
         return [_pair_kind(o) for o in opts].index(c['want'])
     if sk == 'ruler':

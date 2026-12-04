@@ -11,6 +11,7 @@ Elements the answer is read from carry a class, so bank.geometry.solve can recom
   rect.top (the ball and the table top), line.mirror (a line of symmetry to check).
 """
 import math
+import re
 
 INK = '#222'
 FONT = 'font-family="Andika, sans-serif"'
@@ -55,7 +56,7 @@ SHAPES = {   # abstract corners, y up
     'pentagon': reg(5), 'hexagon': reg(6), 'octagon': reg(8),
     'right triangle': [(0, 0), (1.6, 0), (0, 1.2)],
     'thin triangle': [(0, 0), (2.0, 0), (1.4, 0.9)],
-    'house': [(0, 0), (1.4, 0), (1.4, 1), (0.7, 1.7), (0, 1)],                       # pentagon, 2 right angles at the bottom
+    'house': [(0, 0), (1.4, 0), (1.4, 1), (0.7, 1.9), (0, 1)],                       # pentagon, 2 right angles at the bottom
     'arrow pentagon': [(0, 0.3), (1.2, 0.3), (1.9, 0.75), (1.2, 1.2), (0, 1.2)],
     'tall hexagon': [(0.4, 0), (1.2, 0), (1.6, 0.9), (1.2, 1.8), (0.4, 1.8), (0, 0.9)],
     'L hexagon': [(0, 0), (1.6, 0), (1.6, 0.7), (0.7, 0.7), (0.7, 1.6), (0, 1.6)],
@@ -166,45 +167,21 @@ def angle(deg, rot=0.0, W=200, H=160, L=(1.0, 1.0), arc=True, checker=False, pad
     return svg(W, H, body)
 
 
-def clock(h, W=240, H=240):
-    """A clock at h o'clock (both hands drawn as lines, so the angle between them is clear)."""
-    r = min(W, H) / 2 - 10
-    cx, cy = W / 2, H / 2
-    body = f'<circle cx="{cx}" cy="{cy}" r="{r:.1f}" fill="#fff" stroke="{INK}" stroke-width="4"/>'
-    for i in range(12):
-        a = math.radians(90 - 30 * i)
-        body += f'<line x1="{cx + .9 * r * math.cos(a):.1f}" y1="{cy - .9 * r * math.sin(a):.1f}" x2="{cx + r * math.cos(a):.1f}" y2="{cy - r * math.sin(a):.1f}" stroke="{INK}" stroke-width="3"/>'
-        n = 12 if i == 0 else i
-        body += text(cx + .74 * r * math.cos(a), cy - .74 * r * math.sin(a) + 8, n, fs=22, bold=False)
-    am, ah = math.radians(90), math.radians(90 - 30 * (h % 12))
-    body += (f'<line class="hand" data-h="{h}" x1="{cx}" y1="{cy}" x2="{cx + .45 * r * math.cos(ah):.1f}" y2="{cy - .45 * r * math.sin(ah):.1f}" stroke="#1F4E8C" stroke-width="8" stroke-linecap="round"/>'
-             f'<line class="hand" x1="{cx}" y1="{cy}" x2="{cx + .68 * r * math.cos(am):.1f}" y2="{cy - .68 * r * math.sin(am):.1f}" stroke="#1F4E8C" stroke-width="5" stroke-linecap="round"/>'
-             f'<circle cx="{cx}" cy="{cy}" r="6" fill="{INK}"/>')
-    return svg(W, H, body)
+def shared_clock(h, m, size=240, key=False):
+    """The ONE clock (lessons/_kit/clock.py clock_svg) with plain numeric width and height, so the render can scale it."""
+    from clock import clock_svg
+    c = clock_svg(h, m, size=size, key=key)
+    return re.sub(r'(width|height)="([0-9.]+)px"', r'\1="\2"', c, count=2)
 
 
-def minute_turn(end, W=250, H=250):
-    """A clock face: the minute hand turned clockwise from 12 (dashed, where it started) to `end` (3, 6 or 9)."""
-    r = min(W, H) / 2 - 10
-    cx, cy = W / 2, H / 2
-    body = f'<circle cx="{cx}" cy="{cy}" r="{r:.1f}" fill="#fff" stroke="{INK}" stroke-width="4"/>'
-    for i in range(12):
-        a = math.radians(90 - 30 * i)
-        body += f'<line x1="{cx + .9 * r * math.cos(a):.1f}" y1="{cy - .9 * r * math.sin(a):.1f}" x2="{cx + r * math.cos(a):.1f}" y2="{cy - r * math.sin(a):.1f}" stroke="{INK}" stroke-width="3"/>'
-        body += text(cx + .76 * r * math.cos(a), cy - .76 * r * math.sin(a) + 8, 12 if i == 0 else i, fs=22, bold=False)
-    ae = math.radians(90 - 30 * end)
-    L = .62 * r
-    rr = .38 * r
-    big = 1 if end > 6 else 0
-    p0 = (cx, cy - rr); p1 = (cx + rr * math.cos(ae), cy - rr * math.sin(ae))
-    body += (f'<line x1="{cx}" y1="{cy}" x2="{cx}" y2="{cy - L:.1f}" stroke="#7d8790" stroke-width="5" stroke-dasharray="7 6" stroke-linecap="round"/>'
-             f'<path d="M{p0[0]:.1f},{p0[1]:.1f} A{rr:.1f},{rr:.1f} 0 {big} 1 {p1[0]:.1f},{p1[1]:.1f}" fill="none" stroke="{ORANGE}" stroke-width="4"/>'
-             f'<line class="minute" data-end="{end}" x1="{cx}" y1="{cy}" x2="{cx + L * math.cos(ae):.1f}" y2="{cy - L * math.sin(ae):.1f}" stroke="#1F4E8C" stroke-width="6" stroke-linecap="round"/>'
-             f'<circle cx="{cx}" cy="{cy}" r="6" fill="{INK}"/>')
-    tx, ty = math.sin(ae), math.cos(ae)
-    px, py = -ty, tx
-    body += f'<polygon points="{p1[0] + 9 * tx:.1f},{p1[1] + 9 * ty:.1f} {p1[0] - 4 * tx + 7 * px:.1f},{p1[1] - 4 * ty + 7 * py:.1f} {p1[0] - 4 * tx - 7 * px:.1f},{p1[1] - 4 * ty - 7 * py:.1f}" fill="{ORANGE}"/>'
-    return svg(W, H, body)
+def one_line(kind, rot=0.0, W=200, H=160, pad=18):
+    """One line (class ln): 'horizontal', 'vertical' or 'slant' (rot = its slope in degrees)."""
+    a = {'horizontal': 0, 'vertical': 90}.get(kind, rot)
+    c, s_ = math.cos(math.radians(a)), math.sin(math.radians(a))
+    L = min([(W - 2 * pad) / abs(c) for _ in [0] if abs(c) > .01] + [(H - 2 * pad) / abs(s_) for _ in [0] if abs(s_) > .01])
+    x1, y1 = W / 2 - L / 2 * c, H / 2 + L / 2 * s_
+    x2, y2 = W / 2 + L / 2 * c, H / 2 - L / 2 * s_
+    return svg(W, H, f'<line class="ln" x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#1F4E8C" stroke-width="7" stroke-linecap="round"/>')
 
 
 # ---------------------------------------------------------------- pairs of lines
@@ -476,8 +453,8 @@ SYM = {   # shape corners and its lines of symmetry (a, b points); wrong lines a
                       wrong=[((-.15, -.09), (2.15, 1.29)), ((0.7, -.25), (0.7, 1.45))]),
     'triangle': dict(pts=[(0, 0), (1.6, 0), (0.8, 1.5)], right=[((0.8, -.25), (0.8, 1.75))],
                      wrong=[((-.25, 0.55), (1.85, 0.55)), ((0.5, -.25), (0.5, 1.75))]),
-    'house': dict(pts=[(0, 0), (1.4, 0), (1.4, 1), (0.7, 1.7), (0, 1)], right=[((0.7, -.25), (0.7, 1.95))],
-                  wrong=[((-.25, 0.85), (1.65, 0.85)), ((0.45, -.25), (0.45, 1.95))]),
+    'house': dict(pts=[(0, 0), (1.4, 0), (1.4, 1), (0.7, 1.9), (0, 1)], right=[((0.7, -.25), (0.7, 2.15))],
+                  wrong=[((-.25, 0.85), (1.65, 0.85)), ((0.45, -.25), (0.45, 2.15))]),
     'arrow': dict(pts=[(0.55, 0), (1.05, 0), (1.05, 1), (1.6, 1), (0.8, 1.8), (0, 1), (0.55, 1)], right=[((0.8, -.25), (0.8, 2.05))],
                   wrong=[((-.25, 1.0), (1.85, 1.0)), ((0.55, -.25), (0.55, 2.05))]),
     'kite': dict(pts=[(0.8, 0), (1.6, 1.1), (0.8, 1.6), (0, 1.1)], right=[((0.8, -.25), (0.8, 1.85))],
