@@ -8,8 +8,8 @@
    number; tap a ? = show it (tap again: the ? comes back); tap a section = count to its end (tap the last jump's section
    again = take that jump away); drag along the stick from a mark = the jumps are drawn to where you stop. Under the
    picture: Jumps − / + and Count in − / + (the step, by 1, 0.1 or 1/4 as it is written). Behind the gear: Start − / +,
-   Hide all the numbers / Show all the numbers, The middle and the end ("5 × 7 = 35"). Show steps: count on to each ?
-   (or count in the step to the middle, then to the end). A mark that is the problem's answer loads as a "?". */
+   Hide all the numbers / Show all the numbers, The middle and the end ("5 × 7 = 35"). Show steps: one jump lit a step
+   with the count so far, to the last ? (or to the end). A mark that is the problem's answer loads as a "?". */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PB = window.AwsajPB; if (!TK || !W1 || !W2 || !PB) return;
@@ -96,16 +96,16 @@
       if (ask.length) cfg.ask = ask;
       return cfg;
     },
-    // Show steps: count on to each ? (or, with no ?, count in the step to the middle and then to the end)
+    // Show steps (Tim, 4 Dec): one jump a step, lit with its section, and the count so far ("11 + 11 = 22"), to the last ?
+    // (with no ?: to the end of the stick); a ? shows when the count reaches it
     steps(ctx) {
-      const s = ctx.s, sv = stepText(s), f0 = valText(s, 0), asks = s.m.map((x, i) => x === 'q' ? i : -1).filter(i => i > 0).slice(0, 9);
-      const out = [{ say: `Start at ${f0}. Count in ${sv}.`, run: S => { S.cnt = 0; if (S.m[0] === 'q') S.rev.m0 = true; } }];
-      const list = (a, b) => { const l = []; for (let i = a; i <= b; i++) l.push(valText(s, i)); return l.join(', '); };
-      if (asks.length) asks.forEach(i => out.push({ say: s.fa === 0 ? `${i} jump${i === 1 ? '' : 's'} of ${sv}: ${i} × ${sv} = ${valText(s, i)}` : `${i} jump${i === 1 ? '' : 's'} of ${sv} from ${f0}: ${valText(s, i)}`,
-        run: S => { S.cnt = i; S.rev['m' + i] = true; } }));
-      else {
-        out.push({ say: `Count in ${sv}: ${list(1, 5)}`, run: S => { S.cnt = 5; for (let i = 1; i <= 5; i++) if (S.m[i] === 'off') S.m[i] = 'on'; } });
-        out.push({ say: `Then ${list(6, s.N)}`, run: S => { S.cnt = S.N; S.m = S.m.map(x => x === 'off' ? 'on' : x); } });
+      const s = ctx.s, sv = stepText(s), f0 = valText(s, 0), asks = s.m.map((x, i) => x === 'q' ? i : -1).filter(i => i > 0);
+      const to = asks.length ? Math.max(...asks) : s.N, out = [];
+      for (let i = 1; i <= to; i++) {
+        const ii = i, ask = asks.includes(i);
+        out.push({ say: `${i === 1 ? `Start at ${f0}. ` : ''}+${sv}. ${valText(s, i - 1)} + ${sv} = ${valText(s, i)}${ask ? (s.fa ? `. That is ${i} jumps from ${f0}` : `. ${i} × ${sv} = ${valText(s, i)}`) : ''}`,
+          run: S => { S.cnt = ii; if (S.m[0] === 'q') S.rev.m0 = true; for (let k = 1; k <= ii; k++) { if (S.m[k] === 'off') S.m[k] = 'on'; if (S.m[k] === 'q') S.rev['m' + k] = true; } },
+          hi: [`[data-j="${i - 1}"]`, `.cs-sec[data-sec="${i - 1}"]`] });
       }
       return out;
     },

@@ -185,11 +185,22 @@
         { t: 'seg', k: 'lab', label: 'Numbers on the line', val: s.lmode, opt: true, opts: (s.setVals ? [['set', 'Some']] : []).concat([['all', 'All'], ['ends', 'Ends'], ['none', 'None']]), pick: v => { s.lmode = v; s.flip = {}; } },
       ];
     },
-    // Show steps: the problem's jumps one at a time (else its "?" marks)
+    // Show steps (Tim, 4 Dec): the start lit, then each jump lit in turn with its size and where it lands ("2 + 3 = 5");
+    // more than 9 jumps: the rest in one last step. No jumps: each "?" mark lit in turn
     steps(ctx) {
-      const s = ctx.s;
-      if (s.jumps.length) return s.jumps.map((j, i) => ({ say: `${i ? 'Then jump' : `Start at ${fmtV(s, j.a)}. Jump`} ${ansTxt(s, j)} to ${fmtV(s, j.b)}`, run: S => { S.shown = i + 1; S.rev['j' + i] = true; } }));
-      return s.marks.map((m, i) => m.q ? { say: `The mark is at ${m.ans != null ? m.ans : fmtV(s, m.v)}`, run: S => { S.rev['m' + i] = true; } } : null).filter(Boolean);
+      const s = ctx.s, J = s.jumps;
+      const tick = v => c => { const e = c.v.box.querySelector(`.nl-num[data-tick="${key(v)}"] .nl-tick`); return e ? [e] : ['.nl-line']; };
+      const arc = i => [`.nl-jump[data-jump="${i}"] .nl-arc`, `.nl-jump[data-jump="${i}"] .nl-head`];
+      if (J.length) {
+        const out = [{ say: `Start at ${fmtV(s, J[0].a)}`, run: S => { S.shown = 0; }, hi: tick(J[0].a) }], n = Math.min(J.length, 9);
+        for (let i = 0; i < n; i++) {
+          const j = J[i], d = j.b - j.a, sz = fmtV(s, Math.abs(d)).replace('−', ''), rest = i === n - 1 && J.length > n;
+          out.push(rest ? { say: `Then ${J.length - i} more jumps: land on ${fmtV(s, J[J.length - 1].b)}`, run: S => { S.shown = J.length; J.forEach((_, k) => { S.rev['j' + k] = true; }); }, hi: J.slice(i).map((_, k) => arc(i + k)).flat() }
+            : { say: `Jump ${d < 0 ? '−' : '+'}${sz}. ${fmtV(s, j.a)} ${d < 0 ? '−' : '+'} ${sz} = ${fmtV(s, j.b)}`, run: S => { S.shown = i + 1; S.rev['j' + i] = true; }, hi: arc(i) });
+        }
+        return out;
+      }
+      return s.marks.map((m, i) => m.q ? { say: `The mark is at ${m.ans != null ? m.ans : fmtV(s, m.v)}`, run: S => { S.rev['m' + i] = true; }, hi: `.nl-mk[data-mark="${i}"] .nl-mark` } : null).filter(Boolean).slice(0, 10);
     },
     range(s, o) {
       const a = o.a != null ? o.a : s.a, z = o.z != null ? o.z : s.z, st = o.step != null ? o.step : s.step, D = o.D != null ? o.D : s.D;

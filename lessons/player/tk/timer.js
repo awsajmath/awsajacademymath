@@ -4,7 +4,7 @@
    set the minutes; tap "Used ?" on the dial to see the time used. Under the picture: Start / Pause and Minutes − / +
    (while it runs, − / + take away or add a minute). Behind the gear: Seconds − / + (10 seconds), Back to the start time.
    The time left is drawn on the dial and in the middle; "Used ?" (the time used) shows on the dial once some time has gone.
-   Show steps: the time it was set to, the time left, then the time used. */
+   Show steps: the time it was set to, the time left, then the time used one minute (a wedge of the dial lit) a step. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, W4 = window.AwsajW4; if (!TK || !W1 || !W2 || !W4) return;
@@ -52,12 +52,25 @@
     set(ctx, t) { const s = ctx.s; if (!Number.isInteger(t) || t < 1 || t > 3600) return false; s.total = t; s.left = t; s.run = false; },
     // what the model shows (tools_touch_test): the minutes, the time left, the time used on show
     shows(ctx) { const s = ctx.s, out = [String(Math.floor(s.total / 60)), mmss(left(s))]; if (s.total % 60) out.push(mmss(s.total)); if (this.used(s) && ctx.shown('used')) out.push(mmss(s.total - left(s))); return out; },
-    // Show steps: the time it was set to, the time left, the time used
+    // Show steps (Tim, 4 Dec): the time it was set to (its mark lit), the time left (the red part lit), then the time used one
+    // minute a step, each minute's wedge of the dial lit with the time used so far ("1 + 1 = 2 minutes used"; more than 8:
+    // a few minutes a step); the last step gives the time used
     steps(ctx) {
       const s = ctx.s, t = left(s); if (t >= s.total) return [];
-      return [{ say: `The timer was set to ${mmss(s.total)}`, run: () => { } }, { say: `It shows ${mmss(t)} left`, run: () => { } },
-        { say: `${mmss(s.total)} − ${mmss(t)} = ${mmss(s.total - t)} used`, run: S => { S.rev.used = true; } }];
+      const big = s.total > 600, whole = !(t % 60) && !(s.total % 60), N = x => whole ? String(x / 60) : mmss(x), M = x => whole ? x / 60 + (x === 60 ? ' minute' : ' minutes') : mmss(x);
+      const cuts = this.usedCuts(s, t), k = Math.ceil(cuts.length / 8), out = [];
+      const mk = s.total % (big ? 300 : 60) ? '[data-dial] .w4-face' : `[data-num="${s.total / 60}"]`;
+      out.push({ say: `The timer was set to ${mmss(s.total)}`, run: () => { }, hi: mk });
+      out.push({ say: `It shows ${mmss(t)} left`, run: () => { }, hi: '.w4-sec' });
+      for (let i = 0; i < cuts.length; i += k) {
+        const j = Math.min(cuts.length, i + k), a = cuts[i][0], b = cuts[j - 1][1], last = j === cuts.length, u0 = a - t, u1 = b - t;
+        out.push({ say: `${M(b - a)}. ${u0 ? `${N(u0)} + ${N(b - a)} = ` : ''}${M(u1)} used${last ? `. ${mmss(s.total)} − ${mmss(t)} = ${mmss(s.total - t)}` : ''}`,
+          run: S => { if (last) S.rev.used = true; }, hi: cuts.slice(i, j).map((_, q) => `[data-um="${i + q}"]`) });
+      }
+      return out;
     },
+    // the time used split at the whole minutes: [from, to] in seconds (from the time left up to the time it was set to)
+    usedCuts(s, t) { const out = []; let a = t; while (a < s.total) { const b = Math.min(s.total, (Math.floor(a / 60) + 1) * 60); out.push([a, b]); a = b; } return out; },
     note(ctx) { const s = ctx.s; return !s.run && left(s) === 0 ? '<span class="w2-big">Time is up!</span>' : ''; },
     summary: ctx => { const s = ctx.s; return { total: s.total, left: left(s), run: s.run, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     ang(s, t) { return Math.min(360, t / 3600 * 360 * (s.total > 600 ? 1 : 6)); },
@@ -74,7 +87,10 @@
       if (t > 0) { const [x, y] = pt(a, R - 18), lg = a > 180 ? 1 : 0;
         g += a >= 359.9 ? `<circle cx="${CX}" cy="${CY}" r="${R - 18}" style="fill:${c}" class="w4-sec"/>` : `<path class="w4-sec" d="M${CX} ${CY} L${CX} ${CY - R + 18} A${R - 18} ${R - 18} 0 ${lg} 1 ${x.toFixed(1)} ${y.toFixed(1)} Z" style="fill:${c}"/>`; }
       for (let i = 0; i < max; i++) { const [x1, y1] = pt(i * 360 / max, R - 4), [x2, y2] = pt(i * 360 / max, R - 24); g += `<line class="w4-tk" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`; }
-      for (let i = 0; i < max; i += big ? 5 : 1) { const [x, y] = pt(i * 360 / max, R - 62); g += W4.txt(x, y, String(i), 40, 'w4-lab tm-num'); }
+      for (let i = 0; i < max; i += big ? 5 : 1) { const [x, y] = pt(i * 360 / max, R - 62); g += `<g data-num="${i || max}">` + W4.txt(x, y, String(i), 40, 'w4-lab tm-num') + '</g>'; }
+      // the time used, a see-through wedge a minute (Show steps lights them)
+      if (!s.run && t < s.total) this.usedCuts(s, t).forEach(([u0, u1], i) => { const a0 = this.ang(s, u0), a1 = this.ang(s, u1), [x0, y0] = pt(a0, R - 18), [x1, y1] = pt(a1, R - 18);
+        g += `<path data-um="${i}" d="M${CX} ${CY} L${x0.toFixed(1)} ${y0.toFixed(1)} A${R - 18} ${R - 18} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)} Z" fill="none" stroke="none" pointer-events="none"/>`; });
       g += side ? `<circle class="w4-mid" cx="${CX}" cy="${CY}" r="34"/></g>` + W4.txt(SX, this.used(s) ? CY - FS * 0.3 : CY + 4, mmss(t), FS, 'w4-t')
         : `<circle class="w4-mid" cx="${CX}" cy="${CY}" r="104"/>` + W4.txt(CX, CY + 4, mmss(t), 70, 'w4-t') + '</g>';
       // the time used: a "?" on the dial (tap to show), once some time has gone

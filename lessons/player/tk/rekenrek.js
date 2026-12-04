@@ -3,7 +3,7 @@
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a bead = slide it and every bead before it to the left (or
    back to the right), the real rekenrek move; drag along a row = slide as many as you like; tap a row's number box (left
    end) = show or hide how many are on the left in that row. Under the picture: "Beads on the left" (a ? until shown) and
-   Clear. Behind the gear: Beads 20 | 100, Slide 5 more. Show steps: each row (5 red and some white), then the total. */
+   Clear. Behind the gear: Beads 20 | 100, Slide 5 more. Show steps: the 5 red, then the white, of each row lit in turn with the count so far. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
@@ -33,17 +33,20 @@
     },
     // what the model shows (tools_touch_test): the beads (20 or 100), a row's count or the total once shown
     shows(ctx) { const s = ctx.s, out = [String(s.rows.length * 10)]; s.rows.forEach((c, i) => { if (ctx.shown('r' + i)) out.push(String(c)); }); if (ctx.shown('n')) out.push(String(total(s))); return out; },
-    // Show steps: each row with beads on the left (5 red, then the white ones), then the total
+    // Show steps (Tim, 4 Dec): one part lit a step with the count so far. Up to 2 rows in use: each 5 red, then the white
+    // ones ("10 + 3 = 13"); more rows: one row a step ("20 + 10 = 30")
     steps(ctx) {
-      const s = ctx.s, n = total(s), out = [], used = s.rows.map((c, i) => [c, i]).filter(x => x[0]);
+      const s = ctx.s, n = total(s), used = s.rows.map((c, i) => [c, i]).filter(x => x[0]);
       if (!n) return [];
-      if (used.length > 4) {
-        const full = used.filter(x => x[0] === 10), tens = full.map((_, j) => (j + 1) * 10);
-        if (full.length) out.push({ say: `Count the full rows in tens: ${tens.join(', ')}`, run: X => { full.forEach(([, i]) => { X.rev['r' + i] = true; }); } });
-        used.filter(x => x[0] < 10).forEach(([c, i]) => out.push({ say: `Row ${i + 1}: ${c > 5 ? `5 red and ${c - 5} white make ${c}` : `${c} red`}`, run: X => { X.rev['r' + i] = true; } }));
-      } else used.forEach(([c, i]) => out.push({ say: `Row ${i + 1}: ${c === 10 ? '5 red and 5 white make 10' : c > 5 ? `5 red and ${c - 5} white make ${c}` : `${c} red`}`, run: X => { X.rev['r' + i] = true; } }));
-      out.push({ say: used.length > 1 ? `${used.map(x => x[0]).join(' + ')} = ${n} beads on the left` : `${n} beads on the left`, run: X => { X.rev.n = true; } });
-      return out.slice(-10);
+      const units = [];
+      if (used.length <= 2) used.forEach(([c, i]) => { units.push([i, 0, Math.min(5, c), 'red']); if (c > 5) units.push([i, 5, c, 'white']); });
+      else used.forEach(([c, i]) => units.push([i, 0, c, '']));
+      let a = 0;
+      return units.map(([i, j0, j1, cw], k) => {
+        const m = j1 - j0, b = a, last = k === units.length - 1; a += m;
+        const what = cw ? `Row ${i + 1}: ${m} ${cw}` : `Row ${i + 1}: ${m}`, beads = []; for (let j = j0; j < j1; j++) beads.push(`[data-bead="${i}:${j}"]`);
+        return { say: `${what}. ${b ? `${b} + ${m} = ${a}` : a}${last ? `. ${n} beads on the left` : ''}`, run: X => { if (j1 === s.rows[i]) X.rev['r' + i] = true; if (last) X.rev.n = true; }, hi: beads };
+      });
     },
     summary: ctx => ({ rows: ctx.s.rows.slice(), total: total(ctx.s), beads: ctx.s.rows.length * 10, coloured: Object.keys(ctx.s.col).length, ink: ctx.s.ink.length }),
     draw(ctx) {

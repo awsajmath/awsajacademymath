@@ -6,8 +6,8 @@
    (a number on it: count them one at a time; tap it again = unmark it); tap a shape's name = show or hide the names.
    Under the picture: the picked shape's Faces · Edges · Vertices (each a "?" to show). Behind the gear: Faces, Edges,
    Vertices (count them all: a number on each, and the count shows; again = take the numbers away), Open it out
-   (No | 2D faces | Net), Hide the names / Show the names, Turn it back, Clear the marks. Show steps: count the faces (or
-   the edges, the vertices) half at a time, turning the shape round for the back, then how many. */
+   (No | 2D faces | Net), Hide the names / Show the names, Turn it back, Clear the marks. Show steps: one face (or edge,
+   or vertex) marked and lit a step with the count so far, turning the shape right round for the back, then how many. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
@@ -89,21 +89,38 @@
       const words = Object.keys(cnt).map(k => W3.plural(cnt[k], k)); if (/curved/.test(m.counts.f)) words.push('1 curved surface');
       return 'Faces: ' + (words.join(', ') || 'none');
     },
-    // Show steps (the picked shape): count the faces (edges, vertices) half at a time, turning it round for the back half,
-    // then how many; only what is asked (or every count that is a "?")
+    // Show steps (Tim, 4 Dec): one face (edge, vertex) marked and lit a step with the count so far ("Face 3: 3 faces so
+    // far"); the faces at the front first, then the shape turned right round (from the back and below) for the others; more
+    // than 9: two or more a step. Only what is asked (or every count that is a "?"), then the name when it is hidden
     steps(ctx) {
       const s = ctx.s, i = s.act, so = s.sols[i], m = mesh(so.name), L = [];
       const ks = s.ask ? [s.ask] : ['f', 'e', 'v'].filter(k => !ctx.shown(k + i));
+      const cell = `[data-sol="${i}"]`;
+      // the faces drawn at the front now (the picture on screen is this state)
+      const front = new Set([...ctx.v.box.querySelectorAll(`${cell} polygon[data-f], ${cell} circle[data-f]`)].map(e => +e.dataset.f));
+      const turn = S => { const x = S.sols[i]; x.yaw = so.yaw + Math.PI; x.pitch = -so.pitch; };
+      const unturn = S => { const x = S.sols[i]; x.yaw = so.yaw; x.pitch = so.pitch; };
+      // an edge's hit line is see-through: a copy of it, drawn, is what lights
+      const edgeHi = ids => c => ids.map(id => { const e = c.v.box.querySelector(`${cell} line[data-e="${id}"]`); if (!e) return null;
+        const q = e.cloneNode(); ['data-e', 'stroke-opacity', 'pointer-events'].forEach(a => q.removeAttribute(a)); q.setAttribute('stroke-width', '7'); q.setAttribute('pointer-events', 'none'); e.parentNode.appendChild(q); return q; }).filter(Boolean);
       ks.forEach(k => {
-        const [mk, nk, word, Word] = KIND[k], n = m[nk], c = String(m.counts[k]), done = { say: /^\d+$/.test(c) ? `It has ${c} ${n === 1 ? word.replace(/ices$/, 'ex').replace(/s$/, '') : word}` : `${Word}: ${c}`, run: S => { S.sols[i][mk] = all(n); S.rev[k + i] = true; } };
+        const [mk, nk, word] = KIND[k], n = m[nk], one = word.replace(/ices$/, 'ex').replace(/s$/, ''), c = String(m.counts[k]);
+        const done = /^\d+$/.test(c) ? `It has ${c} ${n === 1 ? one : word}` : `${KIND[k][3]}: ${c}`;
         if (!n) { L.push({ say: `It has no ${word}`, run: S => { S.rev[k + i] = true; } }); return; }
-        if (n <= 3) { L.push({ say: `Count the ${word}: ${all(n).map(x => x + 1).join(', ')}`, run: S => { S.sols[i][mk] = all(n); } }, done); return; }
-        const h = Math.ceil(n / 2);
-        L.push({ say: `Count the ${word}: 1 to ${h}`, run: S => { S.sols[i][mk] = all(h); } });
-        L.push({ say: `Turn it round and count on: ${h + 1} to ${n}`, run: S => { S.sols[i].yaw += Math.PI; S.sols[i][mk] = all(n); } });
-        L.push(done);
+        let ids = all(n);
+        if (k === 'f') ids = ids.filter(x => front.has(x)).concat(ids.filter(x => !front.has(x)));
+        const per = Math.ceil(n / Math.max(3, Math.floor(9 / ks.length))), nf = k === 'f' ? ids.filter(x => front.has(x)).length : n;
+        const cuts = []; [[0, nf], [nf, n]].forEach(([p0, p1]) => { for (let a = p0; a < p1; a += per) cuts.push([a, Math.min(p1, a + per)]); });
+        cuts.forEach(([a, b]) => {
+          const grp = ids.slice(a, b), last = b === n, back = k === 'f' && a >= nf && nf > 0;
+          const O1 = one[0].toUpperCase() + one.slice(1), Ws = word[0].toUpperCase() + word.slice(1);
+          const what = b - a === 1 ? `${O1} ${b}` : `${Ws} ${a + 1} to ${b}`;
+          L.push({ say: `${back && a === nf ? 'Turn it round. ' : ''}${what}: ${b} ${b === 1 ? one : word}${last ? `. ${done}` : ' so far'}`,
+            run: S => { S.sols[i][mk] = ids.slice(0, b); if (back) turn(S); else unturn(S); if (last) S.rev[k + i] = true; },
+            hi: k === 'e' ? edgeHi(grp) : grp.map(x => `${cell} [data-${k}="${x}"]`) });
+        });
       });
-      if (!ctx.shown('n')) L.push({ say: `It is a ${US(m.key)}`, run: S => { S.rev.n = true; } });
+      if (!ctx.shown('n')) L.push({ say: `It is a ${US(m.key)}`, run: S => { S.rev.n = true; }, hi: `[data-name="${i}"] text` });
       return L.slice(-10);
     },
     summary: ctx => { const s = ctx.s; return { shapes: s.sols.map(so => so.name), act: s.act, ex: s.ex, marked: s.sols.map(so => [so.fm.length, so.em.length, so.vm.length]), turned: s.sols.map(so => Math.round((so.yaw - YAW) * 100) / 100), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

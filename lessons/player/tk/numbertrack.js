@@ -4,7 +4,7 @@
    the marker hops there (or hide it / ring it, as the gear's "Tap a number to" says); drag the marker along (its hops are
    drawn under the track and counted in the note). Under the picture: Marker − / + (1 less, 1 more). Behind the gear: Tap a
    number to Hop there | Hide it | Ring it, Count hops from the marker, Track starts at − / +, Track ends at − / +, Show
-   every number. An answer on the track is a "?" there until Show answer. Show steps: each hidden number, 1 more than the one before. */
+   every number. An answer on the track is a "?" there until Show answer. Show steps: hop from the marker to the hidden number, one square lit a step, then each other hidden number. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
@@ -66,14 +66,25 @@
         { t: 'btn', k: 'unhide', label: 'Show every number', ic: 'eye', opt: true, dis: !s.hid.length, why: 'No number is hidden', run: () => { s.hid = []; s.all = false; } },
       ];
     },
-    // Show steps: each hidden number in track order, from the number before it
+    // Show steps (Tim, 4 Dec): one square lit a step. With the marker before a hidden number (up to 9 hops away): start at the
+    // marker, then hop on one square a step ("13 + 2 = 15") to it; then each other hidden number, 1 more than the one before
     steps(ctx) {
-      const s = ctx.s, G = geo(s), list = [];
-      for (let k = 0; k < G.n && list.length < 10; k++) { const x = val(s, k); if (s.hid.includes(x)) list.push(x); }
-      return list.map(x => {
+      const s = ctx.s, G = geo(s), hid = [], sq = x => `[data-v="${x}"] .nt-sq`;
+      for (let k = 0; k < G.n && hid.length < 10; k++) { const x = val(s, k); if (s.hid.includes(x)) hid.push(x); }
+      const out = [], m0 = s.mk, tg = m0 == null ? null : hid.slice().sort((a, b) => Math.abs(a - m0) - Math.abs(b - m0))[0];
+      if (tg != null && tg !== m0 && Math.abs(tg - m0) <= 9) {
+        const d = tg > m0 ? 1 : -1, op = d > 0 ? '+' : '−';
+        out.push({ say: `Start at ${fmt(m0)}`, run: S => { S.mk = m0; S.m0 = m0; }, hi: sq(m0) });
+        for (let x = m0 + d, k = 1; x !== tg + d; x += d, k++) {
+          const xx = x, kk = k;
+          out.push({ say: `Hop ${kk}: ${fmt(m0)} ${op} ${kk} = ${fmt(xx)}`, run: S => { S.m0 = m0; S.mk = xx; if (S.hid.includes(xx)) S.rev['q' + xx] = true; }, hi: sq(xx) });
+        }
+      }
+      hid.filter(x => x !== tg || !out.length).slice(0, 10 - out.length).forEach(x => {
         const p = x - s.dir, inside = inT(s, p);
-        return { say: inside ? `${s.dir > 0 ? '1 more than' : '1 less than'} ${fmt(p)} is ${fmt(x)}` : `The track starts at ${fmt(x)}`, run: S => { S.rev['q' + x] = true; } };
+        out.push({ say: inside ? `${s.dir > 0 ? '1 more than' : '1 less than'} ${fmt(p)} is ${fmt(x)}` : `The track starts at ${fmt(x)}`, run: S => { S.rev['q' + x] = true; }, hi: sq(x) });
       });
+      return out;
     },
     range(s, a, z) {
       if (a === z || Math.abs(z - a) > 119) return false;

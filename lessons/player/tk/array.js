@@ -102,11 +102,21 @@
       if (Number.isFinite(r) && A.hit(r)) cfg.rows = '?'; else if (Number.isFinite(c) && A.hit(c)) cfg.cols = '?';
       return cfg;
     },
-    // Show steps: each part's fact (a split), then the total; else counting by rows
+    // Show steps (Tim, 4 Dec): one part lit a step with its fact and the running total. A split: the left part, then the
+    // right part (15 + 6 = 21). Else row by row ("7 + 7 = 14"; more than 9 rows: rows together)
     steps(ctx) {
-      const s = ctx.s, out = [];
-      if (s.split) out.push({ say: `${s.r} × ${s.split} = ${s.r * s.split}`, run: S => { S.rev.s1 = true; } }, { say: `${s.r} × ${s.c - s.split} = ${s.r * (s.c - s.split)}`, run: S => { S.rev.s2 = true; } });
-      else { const l = []; for (let i = 1; i <= Math.min(s.r, 10); i++) l.push(i * s.c); out.push({ say: `Count the rows of ${s.c}: ${l.join(', ')}${s.r > 10 ? ' …' : ''}`, run: S => { S.rev.r = true; S.rev.c = true; } }); }
+      const s = ctx.s, T = s.r * s.c, dots = f => c => [...c.v.box.querySelectorAll('[data-d] .ar-dot')].filter(e => { const [i, j] = e.parentNode.dataset.d.split('_').map(Number); return f(i, j); });
+      if (s.split) {
+        const a = s.r * s.split, b = s.r * (s.c - s.split);
+        return [{ say: `${s.r} × ${s.split} = ${a}`, run: S => { S.rev.s1 = true; }, hi: dots((i, j) => j < s.split) },
+          { say: `${s.r} × ${s.c - s.split} = ${b}. ${a} + ${b} = ${T}`, run: S => { S.rev.s2 = true; S.rev.r = true; S.rev.c = true; S.rev.t = true; }, hi: dots((i, j) => j >= s.split) }];
+      }
+      const k = Math.ceil(s.r / 9), out = [];
+      for (let i0 = 0; i0 < s.r; i0 += k) {
+        const i1 = Math.min(s.r, i0 + k), n = (i1 - i0) * s.c, b = i0 * s.c, last = i1 === s.r;
+        out.push({ say: `${i1 - i0 === 1 ? `Row ${i0 + 1}` : `Rows ${i0 + 1} to ${i1}`}: ${n}. ${b ? `${b} + ${n} = ${b + n}` : n}${last ? `. ${s.r} × ${s.c} = ${T}` : ''}`,
+          run: S => { if (last) { S.rev.r = true; S.rev.c = true; S.rev.t = true; } }, hi: dots(i => i >= i0 && i < i1) });
+      }
       return out;
     },
     note(ctx) { const s = ctx.s; return s.split ? `${s.r} × ${s.c} = ${s.r} × ${s.split} + ${s.r} × ${s.c - s.split}` : ''; },

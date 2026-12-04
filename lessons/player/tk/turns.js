@@ -5,8 +5,8 @@
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap the picture = a quarter turn clockwise; tap a dot on the circle
    = turn clockwise to face it; drag the picture round = turn it (it settles on a quarter turn). Under the picture: Show the
    turn (when the problem has one), Quarter turn clockwise, Quarter turn counterclockwise; with hide, the turn's name (a ?).
-   Behind the gear: Half turn, Back to the start, Start facing up | right | down | left. Show steps: where it starts, then the
-   turn and where it faces. */
+   Behind the gear: Half turn, Back to the start, Start facing up | right | down | left. Show steps: where it starts, then one
+   quarter turn a step, the dot it faces lit, then the turn's name. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, W4 = window.AwsajW4; if (!TK || !W1 || !W2 || !W4) return;
@@ -59,17 +59,19 @@
     },
     // what the model shows (tools_touch_test): where it started, where it faces, the turn's name when shown
     shows(ctx) { const s = ctx.s, out = [word(s, s.start), word(s, head(s))]; if (s.last && ctx.shown('t')) out.push(turnTxt(s)); return out; },
-    // Show steps: where it starts; then the turn and where it faces (the turn done when the problem has not done it)
+    // Show steps (Tim, 4 Dec): where it starts (its dot lit), then one quarter turn a step, the dot it now faces lit with the
+    // turns so far ("2 quarter turns: it faces the board"); the last step names the turn
     steps(ctx) {
       const s = ctx.s; if (!s.q) return [];
-      const e = ((Math.round(endAng(s) / 90) % 4) + 4) % 4, nm = `a ${tName(s.q)} ${way(s, s.cw)}`;
-      if (s.ang === endAng(s) && s.last) return [
-        { say: `It started facing ${word(s, s.start)}`, run: S => { S.ghost = true; } },
-        { say: `Now it faces ${word(s, e)}`, run: S => { S.ghost = true; } },
-        { say: `That is ${nm}`, run: S => { S.rev.t = true; } }];
-      return [
-        { say: `It starts facing ${word(s, s.start)}`, run: S => { S.ang = S.start * 90; S.last = null; } },
-        { say: `Make ${nm}: it faces ${word(s, e)}`, run: S => { S.last = { q: S.q, cw: S.cw, from: S.start * 90 }; S.ang = endAng(S); S.rev.t = true; } }];
+      const dot = h => `[data-mark="${((h % 4) + 4) % 4}"] .w4-tdot`, nm = `a ${tName(s.q)} ${way(s, s.cw)}`, d = s.cw ? 1 : -1, out = [];
+      const done = s.ang === endAng(s) && s.last;
+      out.push({ say: `It ${done ? 'started' : 'starts'} facing ${word(s, s.start)}`, run: S => { S.ghost = true; if (!done) { S.ang = S.start * 90; S.last = null; } }, hi: dot(s.start) });
+      for (let k = 1; k <= Math.min(s.q, 8); k++) {
+        const kk = k, h = s.start + d * k, last = k === Math.min(s.q, 8);
+        out.push({ say: `${k === 1 ? `1 quarter turn ${way(s, s.cw)}` : `${k} quarter turns`}: it faces ${word(s, ((h % 4) + 4) % 4)}${last ? `. That is ${nm}` : ''}`,
+          run: S => { S.ghost = true; S.last = { q: last ? S.q : kk, cw: S.cw, from: S.start * 90 }; S.ang = last ? endAng(S) : S.start * 90 + d * kk * 90; if (last) S.rev.t = true; }, hi: dot(h) });
+      }
+      return out;
     },
     summary: ctx => { const s = ctx.s; return { start: s.start, ang: s.ang, faces: DIRS[head(s)], last: s.last ? { q: s.last.q, cw: s.last.cw } : null, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     charG(ctx, G, ang, ghost) {

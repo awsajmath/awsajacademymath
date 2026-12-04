@@ -4,7 +4,7 @@
    down = take one off; drag sideways = turn it; tap a layer = count it (its cubes, said under the picture); tap an edge's "?"
    = show it (tap again: ? again). Under the picture: Layers − / + (how many layers are built), Turn it, and the volume (a
    "?" to show). Behind the gear: Length, Width, Height − / +, Units (cm³ | m³ | cubes), Build it all.
-   Show steps: one layer (length × width), the layers (height), then the volume. */
+   Show steps: one layer built and lit a step with the cubes so far, then the volume. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, W4 = window.AwsajW4; if (!TK || !W1 || !W2 || !W4) return;
@@ -80,14 +80,16 @@
       if (k && !KEYS.some(x => W4.isQ(cfg[x]))) { const v = num(cfg[k]); cfg[k] = '?'; if (cfg.answers == null) cfg.answer = v; }
       return cfg;
     },
-    // Show steps: one layer (length × width), how many layers (the height), then the volume
+    // Show steps (Tim, 4 Dec): one layer built and lit a step with the cubes so far ("Layer 2: 12 more. 12 + 12 = 24"); the
+    // last layer gives the volume
     steps(ctx) {
-      const s = ctx.s, { l, w, h } = s.d, lw = l * w, V = lw * h;
-      return [
-        { say: `One layer: ${l} × ${w} = ${lw} cubes`, run: S => { S.rev.l = true; S.rev.w = true; S.built = 1; } },
-        { say: `${h} ${h === 1 ? 'layer' : 'layers'} of ${lw} cubes`, run: S => { S.rev.h = true; S.built = S.d.h; } },
-        { say: `Volume: ${lw} × ${h} = ${volTxt(s, V)}`, run: S => { S.rev.v = true; } },
-      ];
+      const s = ctx.s, { l, w, h } = s.d, lw = l * w, V = lw * h, out = [];
+      for (let y = 1; y <= h; y++) {
+        const yy = y, last = y === h;
+        out.push({ say: y === 1 ? `Layer 1: ${l} × ${w} = ${lw} cubes${last ? `. Volume: ${volTxt(s, V)}` : ''}` : `Layer ${y}: ${lw} more. ${(y - 1) * lw} + ${lw} = ${y * lw} cubes${last ? `. ${h} layers of ${lw}: ${lw} × ${h} = ${volTxt(s, V)}` : ''}`,
+          run: S => { S.rev.l = true; S.rev.w = true; S.built = yy; if (last) { S.rev.h = true; S.rev.v = true; } }, hi: `[data-layer="${y - 1}"]` });
+      }
+      return out;
     },
     setD(ctx, k, v) {
       const s = ctx.s; if (!(v >= 1 && v <= 10 && Number.isInteger(v))) return false;
