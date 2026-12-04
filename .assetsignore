@@ -1,0 +1,18 @@
+# Cloudflare Workers static assets. Made by lessons/_kit/publish.py --write: edit EXCLUDE there, not here.
+handoff/
+old/
+lessons/_kit/
+node_modules/
+.github
+lessons/tests/*/img/
+lessons/tests/*/paper/
+*.bundle
+*.lock
+README.md
+_config.yml
+.assetsignore
+.gitignore
+.nojekyll
+_*/
+**/_*/
+.*
