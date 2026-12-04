@@ -47,6 +47,22 @@ NEW = {
                     accept=['teddy', '2', 'the teddy'], read_aloud='Look at the teddy at the top. Find the same teddy. Circle it.',
                     picture='A teddy in a yellow box at the top; a ball, a teddy and a pencil in a row under it',
                     render=dict(svg="find_row('teddy', ['ball', 'teddy', 'pencil'], s=96, ts=110)", incircle=True)),
+    'count-3-1': dict(def_module='pk_represent_1_2_and_3', source_problem='You Do 1', mistakes={'2': 'missed one', '1': 'said the first number only'},
+                      prompt='How many stars? Circle the number.', kind='choice', choices=['1', '2', '3'], answer='3',
+                      accept=['3', 'three'], read_aloud='Count the stars. Touch each star. How many stars? Circle the number.',
+                      picture='3 yellow stars in a row', render=dict(svg="line_of('star', 3, s=70, gap=20)")),
+    'count-3-2': dict(def_module='pk_represent_1_2_and_3', source_problem='Exit ticket 1', mistakes={'3': 'counted one twice', '1': 'said the first number only'},
+                      prompt='How many balls? Circle the number.', kind='choice', choices=['1', '2', '3'], answer='2',
+                      accept=['2', 'two'], read_aloud='Count the balls. Touch each ball. How many balls? Circle the number.',
+                      picture='2 balls in a row', render=dict(svg="line_of('ball', 2, s=78, gap=24)")),
+    'same-diff-1': dict(def_module='pk_match_objects', source_problem='Readiness',
+                        prompt='Circle the word: same or different.', kind='choice', choices=['same', 'different'], answer='same',
+                        accept=['same', 'the same'], read_aloud='Look at the 2 balls. Are they the same or different? Point to the word.',
+                        picture='2 balls side by side, the same', render=dict(svg="side(one('ball', 110), one('ball', 110), gap=70)")),
+    'same-diff-2': dict(def_module='pk_match_objects', source_problem='Readiness',
+                        prompt='Circle the word: same or different.', kind='choice', choices=['same', 'different'], answer='different',
+                        accept=['different', 'not the same'], read_aloud='Look at the teddy and the pencil. Are they the same or different? Point to the word.',
+                        picture='A teddy and a pencil side by side', render=dict(svg="side(one('teddy', 110), one('pencil', 110), gap=70)")),
     'count-5-1': dict(mistakes={'3': 'skipped a counter', '5': 'counted the empty box'}, def_module='pk_represent_4_and_5', source_problem='Exit ticket 1',
                       prompt='How many counters? Circle the number.', kind='choice', choices=['3', '4', '5'], answer='4',
                       accept=['4', 'four'], read_aloud='Count the counters. How many counters? Circle the number.',
@@ -144,6 +160,72 @@ NEW = {
                             picture='A place value chart (HTh TTh Th | H T O) with the digits of 438,206', render=dict(svg="pvc(438206, C6, mode='digits')")),
 }
 
+# Decision 4 (Tim, 4 Dec): the reused strand questions keep their type and picture helper but get NEW numbers, so the
+# Preskills never repeat a placement question. id -> the changed fields (answers recomputed by hand, checked by check()).
+def _nc(prompt, answer, accept, read_aloud, picture, render, choices=None):
+    return dict(prompt=prompt, answer=answer, accept=accept, read_aloud=read_aloud, picture=picture, render=render,
+                choices=choices or [], gform=dict(prompt=prompt, help=read_aloud, rephrased=False))
+
+
+NEW_NUMBERS = {
+    'CPV-PK-A1': _nc('Circle the set with more.', 'bottom', ['bottom', 'the bottom set', 'the bottom row', 'the 6 apples', '6'],
+                     'Look at the two sets of apples. Circle the set with more.', 'Two boxed rows of apples: 3 on top, 6 below',
+                     dict(svg=None, picchoices=["row([('apple', None)] * 3, s=64, gap=18)", "row([('apple', None)] * 6, s=64, gap=18)"]), ['top', 'bottom']),
+    'CPV-PK-B1': _nc('Circle the set with more.', 'top', ['top', 'the top set', 'the top row', 'the 4 apples', '4'],
+                     'Look at the two sets of apples. Circle the set with more.', 'Two boxed rows of apples: 4 on top, 2 below',
+                     dict(svg=None, picchoices=["row([('apple', None)] * 4, s=64, gap=18)", "row([('apple', None)] * 2, s=64, gap=18)"]), ['top', 'bottom']),
+    'CPV-PK-A2': _nc('Circle the number of counters.', '6', ['6', 'six'], 'Look at the ten frame. How many counters? Circle the number.',
+                     'A ten frame with 6 counters; number cards 6, 7, 8 to circle', dict(svg='_w(side(tenframe(6, s=56), _nums(6, 7, 8), gap=40))', incircle=True), ['6', '7', '8']),
+    'CPV-PK-B2': _nc('Circle the number of counters.', '7', ['7', 'seven'], 'Look at the ten frame. How many counters? Circle the number.',
+                     'A ten frame with 7 counters; number cards 6, 7, 8 to circle', dict(svg='_w(side(tenframe(7, s=56), _nums(6, 7, 8), gap=40))', incircle=True), ['6', '7', '8']),
+    'CPV-PK-A3': _nc('Circle how many balls in all.', '3', ['3', 'three'], 'Here are 2 balls. Here is 1 more ball. How many balls now? Circle the number on the track.',
+                     '2 balls in a line and 1 green ball beside them; a number track 1 to 5',
+                     dict(svg="_w(stack(side(line_of('ball', 2, s=78, gap=20), one('ball', 78, '#3f9b3a'), gap=40), track(1, 5, s=72), gap=24))", incircle=True), ['1', '2', '3', '4', '5']),
+    'CPV-PK-B3': _nc('Circle how many balls in all.', '2', ['2', 'two'], 'Here is 1 ball. Here is 1 more ball. How many balls now? Circle the number on the track.',
+                     '1 ball and 1 green ball beside it; a number track 1 to 5',
+                     dict(svg="_w(stack(side(line_of('ball', 1, s=78, gap=20), one('ball', 78, '#3f9b3a'), gap=40), track(1, 5, s=72), gap=24))", incircle=True), ['1', '2', '3', '4', '5']),
+    'CPV-K-A1': _nc('Find 1 less than 8 on the track.', '7', ['7', 'seven'], 'Look at the number track. Find 8. What number is 1 less than 8?',
+                    'A number track 5 to 10 with 8 circled', dict(svg='TRK([5, 6, 7, 8, 9, 10], ring=(8,))')),
+    'CPV-K-B1': _nc('Find 1 less than 4 on the track.', '3', ['3', 'three'], 'Look at the number track. Find 4. What number is 1 less than 4?',
+                    'A number track 2 to 7 with 4 circled', dict(svg='TRK([2, 3, 4, 5, 6, 7], ring=(4,))')),
+    'CPV-K-A2': _nc('Write the number.', '17', ['17', 'seventeen'], 'One ten frame is full. That is 10. The other has 7. Write the number.',
+                    'Two ten frames: 10 and 7', dict(svg='teen(17, cell=56)')),
+    'CPV-K-B2': _nc('Write the number.', '16', ['16', 'sixteen'], 'One ten frame is full. That is 10. The other has 6. Write the number.',
+                    'Two ten frames: 10 and 6', dict(svg='teen(16, cell=56)')),
+    'CPV-K-A3': _nc('Circle the smaller number.', '11', ['11', 'eleven'], 'Look at 16 and 11. Which number is smaller? Circle it.',
+                    "Header cards '16' and '11' with their ten frames", dict(svg="nc(named([('16', 16), ('11', 11)], cell=22))"), ['16', '11']),
+    'CPV-K-B3': _nc('Circle the smaller number.', '13', ['13', 'thirteen'], 'Look at 13 and 18. Which number is smaller? Circle it.',
+                    "Header cards '13' and '18' with their ten frames", dict(svg="nc(named([('13', 13), ('18', 18)], cell=22))"), ['13', '18']),
+    'CPV-G1-A3': _nc('Write <, > or = for 52 □ 25.', '>', ['>', 'greater than', 'greater', 'more than'], 'Is 52 less than, greater than, or equal to 25? Choose the sign.',
+                     'Tens | Ones tables for 52 and 25', dict(svg='tabs(52, 25)', work="big('52 ', BS(A), ' 25')"), ['<', '>', '=']),
+    'CPV-G1-B3': _nc('Write <, > or = for 38 □ 83.', '<', ['<', 'less than', 'less', 'fewer than'], 'Is 38 less than, greater than, or equal to 83? Choose the sign.',
+                     'Tens | Ones tables for 38 and 83', dict(svg='tabs(38, 83)', work="big('38 ', BS(A), ' 83')"), ['<', '>', '=']),
+    'CPV-G2-A2': _nc('Write the number shown.', '506', ['506', 'five hundred six', 'five hundred and six'], 'Look at the place value chart. 5 hundreds, 0 tens and 6 ones. Write the number.',
+                     'A Hundreds | Tens | Ones chart: 5 hundreds, 0 tens, 6 ones', dict(svg='pv3(5, 0, 6)')),
+    'CPV-G2-B2': _nc('Write the number shown.', '380', ['380', 'three hundred eighty', 'three hundred and eighty'], 'Look at the place value chart. 3 hundreds, 8 tens and 0 ones. Write the number.',
+                     'A Hundreds | Tens | Ones chart: 3 hundreds, 8 tens, 0 ones', dict(svg='pv3(3, 8, 0)')),
+    'CPV-G3-A1': _nc('Write the number shown.', '417', ['417', 'four hundred seventeen', 'four hundred and seventeen'], 'Look at the counters. Write the number shown.',
+                     'Place value counters: 4 hundreds, 1 ten, 7 ones', dict(svg='svg.pv_counters(4, 1, 7, r=19)')),
+    'CPV-G3-B1': _nc('Write the number shown.', '265', ['265', 'two hundred sixty-five', 'two hundred sixty five', 'two hundred and sixty-five'], 'Look at the counters. Write the number shown.',
+                     'Place value counters: 2 hundreds, 6 tens, 5 ones', dict(svg='svg.pv_counters(2, 6, 5, r=19)')),
+    'CPV-G3-A2': _nc('Round 530 to the nearest 100.', '500', ['500', 'five hundred'], 'Round 530 to the nearest 100. Is it closer to 500 or 600?',
+                     'A rounding number line 500 to 600 with 550 marked halfway', dict(svg='half(500, 600, 530)')),
+    'CPV-G3-B2': _nc('Round 860 to the nearest 100.', '900', ['900', 'nine hundred'], 'Round 860 to the nearest 100. Is it closer to 800 or 900?',
+                     'A rounding number line 800 to 900 with 850 marked halfway', dict(svg='half(800, 900, 860)')),
+    'CPV-G4-A1': _nc('Write the number the arrow points to.', '47000', ['47000', '47,000', '47 000', 'forty-seven thousand', 'forty seven thousand'],
+                     'Look at the number line from 40,000 to 50,000. What number is the arrow pointing to?', 'A number line 40,000 to 50,000 in 1,000s; the arrow on 47,000',
+                     dict(svg='nline(40000, 50000, 1000, at=47000)')),
+    'CPV-G4-B1': _nc('Write the number the arrow points to.', '62000', ['62000', '62,000', '62 000', 'sixty-two thousand', 'sixty two thousand'],
+                     'Look at the number line from 60,000 to 70,000. What number is the arrow pointing to?', 'A number line 60,000 to 70,000 in 1,000s; the arrow on 62,000',
+                     dict(svg='nline(60000, 70000, 1000, at=62000)')),
+    'CPV-G4-A3': _nc('Find 10,000 more than 31,568.', '41568', ['41568', '41,568', '41 568', 'forty-one thousand, five hundred sixty-eight', 'forty-one thousand five hundred sixty-eight'],
+                     'Look at the place value chart. Find 10,000 more than 31,568.', 'A place value chart with the digits of 31,568, the ten thousands column marked',
+                     dict(svg="pvchart([31568], cols=COLS5, hot='TTh')")),
+    'CPV-G4-B3': _nc('Find 10,000 more than 72,305.', '82305', ['82305', '82,305', '82 305', 'eighty-two thousand, three hundred five', 'eighty-two thousand three hundred five'],
+                     'Look at the place value chart. Find 10,000 more than 72,305.', 'A place value chart with the digits of 72,305, the ten thousands column marked',
+                     dict(svg="pvchart([72305], cols=COLS5, hot='TTh')")),
+}
+
 # Picture choices (Tim, 4 Dec, DESIGN_RULES 2 / option 5): a letter circle beside each picture box, one per line.
 # A reused strand item whose 2 sets were drawn as one picture is split into its 2 sets here (same helper, same counts).
 RENDER_OVERRIDE = {
@@ -160,6 +242,10 @@ PRESKILLS = {
                       'Saying which group has more comes before counting and comparing numbers.'),
     '1-more':        ('1 more (to 5)', ['pk-1-more'], ['CPV-PK-A3', 'CPV-PK-B3'],
                       'Knowing the next number is 1 more is how every new number is built.'),
+    'count-3':       ('Count 1, 2 and 3', ['pk-represent-1-2-and-3'], ['count-3-1', 'count-3-2'],
+                      'Counting 1, 2 and 3 objects is the start of every larger number.'),
+    'same-diff':     ('Same or different', ['pk-match-objects'], ['same-diff-1', 'same-diff-2'],
+                      'Seeing that two things are the same or different comes before matching, sorting and counting.'),
     'count-5':       ('Count to 5', ['pk-represent-4-and-5'], ['count-5-1', 'count-5-2'],
                       'Counting a set to 5, one number for each object, with the last number telling how many.'),
     'count-8':       ('Count 6, 7 and 8', ['pk-represent-6-7-and-8'], ['CPV-PK-A2', 'CPV-PK-B2'],
@@ -207,14 +293,17 @@ PRESKILLS = {
 SAME_GRADE = ('PK4 has no earlier grade, and the pathway data has no "requires" links between PK4 units, so these are '
               'chosen by hand from earlier PK4 units (critical steps), earliest first.')
 NOCHAIN = 'hand-chosen'          # a flag starting with this word: needed_by cannot be computed from the pathway data
+READINESS = 'readiness'         # decision 1: the first skills get readiness checks RC1, RC2 (pre-math), not preskills
+READY_ONLY = {'same-diff'}     # pre-math readiness checks: never a preskill
+AUTO = None                     # decision 2: picked from the prerequisite links (pathways.json + cpv_preskills_links.json)
 TARGETS = [
-    ('PK.CC.1', 'unit', [], ['First unit of the strand: nothing comes before it. Suggest no Preskills section (Tim to decide).']),
-    ('PK.CC.2', 'unit', ['match', 'more'], [NOCHAIN + ': ' + SAME_GRADE]),
-    ('PK.CC.3', 'unit', ['more', '1-more'], [NOCHAIN + ': ' + SAME_GRADE]),
-    ('PK.CC.4', 'unit', ['1-more', 'count-5'], [NOCHAIN + ': ' + SAME_GRADE]),
-    ('PK.CC.5', 'unit', ['1-more', 'count-5'], [NOCHAIN + ': ' + SAME_GRADE]),
-    ('PK.CC.6', 'unit', ['1-more', 'count-5', 'count-8'], [NOCHAIN + ': ' + SAME_GRADE]),
-    ('PK.CC.7', 'unit', ['count-8', 'count-10', 'compare-10'], [NOCHAIN + ': ' + SAME_GRADE]),
+    ('PK.CC.1', 'unit', ['match', 'same-diff'], [READINESS]),
+    ('PK.CC.2', 'unit', AUTO, []),
+    ('PK.CC.3', 'unit', AUTO, []),
+    ('PK.CC.4', 'unit', AUTO, []),
+    ('PK.CC.5', 'unit', AUTO, []),
+    ('PK.CC.6', 'unit', AUTO, []),
+    ('PK.CC.7', 'unit', AUTO, []),
     ('K.CC.1', 'unit', ['1-more', 'count-10', 'compare-10'], []),
     ('K.CC.2', 'unit', ['1-less', 'compare-10', 'count-20'], ['The 2 "1 less" questions come from the K.CC.1 lesson "1 less" (same grade, the unit before).']),
     ('K.NBT.1', 'unit', ['1-less', 'count-20', 'past-20'], ['The 2 "1 less" questions come from the K.CC.1 lesson "1 less" (same grade, earlier unit).']),
@@ -223,11 +312,9 @@ TARGETS = [
     ('G2.NBT.1', 'unit', ['tens-ones', 'partition-100', 'nl-100'], []),
     ('G3.NBT.1', 'unit', ['hto', 'nl-100', 'nl-1000'], []),
     ('G4.NBT.1', 'unit', ['read-1000', 'nl-1000', 'round-100'], []),
-    ('G4.NBT.5', 'unit', ['1-less', 'compare-100', 'nl-1000'],
-     [NOCHAIN + ': Negative Numbers has no small steps on the Intervention pathway and no unit assessment yet, so "needed_by" '
-      'cannot be computed. Chosen by hand: counting back, comparing and number lines are what negative numbers use.']),
+    ('G4.NBT.5', 'unit', AUTO, ['Its 2 critical-path steps are new (cpv_preskills_links.json); its unit assessment and short pre are built from its 2 lessons.']),
     ('G5.NBT.1', 'unit', ['value-1000000', 'more-10000', 'nl-1000000'], []),
-    ('PK', 'rung', [], ['Bottom rung: nothing comes before it. Suggest no Preskills section (Tim to decide).']),
+    ('PK', 'rung', ['match', 'same-diff'], [READINESS]),
     ('K', 'rung', ['1-more', 'count-10', 'compare-10', 'count-20'], []),
     ('G1', 'rung', ['compare-20', 'tens-ones', 'tens-100'], ['Same preskills as G1.NBT.1 (Grade 1 has one unit in this strand).']),
     ('G2', 'rung', ['tens-ones', 'partition-100', 'nl-100'], ['Same preskills as G2.NBT.1 (one unit in this strand).']),
@@ -235,6 +322,14 @@ TARGETS = [
     ('G4', 'rung', ['read-1000', 'nl-1000', 'round-100'], ['Same preskills as G4.NBT.1.']),
     ('G5', 'rung', ['value-1000000', 'more-10000', 'nl-1000000'], ['Same preskills as G5.NBT.1 (one unit in this strand).']),
 ]
+
+
+def auto_pick(steps, tsteps, t, kind, unit_of):
+    """the library preskills whose step a critical step of the target needs directly (requires), from before the target,
+    in pathway order, at most 4 (decision 2)."""
+    need = {r for s_ in tsteps for r in (steps[s_].get('requires') or []) if r in steps and r not in tsteps}
+    out = [p for p, v in PRESKILLS.items() if set(v[1]) & need and p not in READY_ONLY]
+    return out[:4]
 GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']
 GNAME = {'PK': 'PK4', 'K': 'Kindergarten', 'G1': 'Grade 1', 'G2': 'Grade 2', 'G3': 'Grade 3', 'G4': 'Grade 4', 'G5': 'Grade 5'}
 
@@ -247,9 +342,15 @@ def load_pathway():
     P = _j('lessons/intervention/pathways.json')
     s = next(x for x in P['strands'] if x['id'] == STRAND)
     steps, order = {}, []
+    X = _j('lessons/_kit/strands/cpv_preskills_links.json')
     for r in s['rungs']:
         for st in r['steps']:
             st = dict(st, grade=r['grade']); steps[st['step']] = st; order.append(st['step'])
+        if r['grade'] == 'G4':                      # decision 3: G4.NBT.5's critical-path steps (new data file)
+            for st in X['g4_nbt_5_steps']:
+                steps[st['step']] = dict(st, grade='G4', added=True); order.append(st['step'])
+    for k, req in X['pk_unit_links'].items():      # decision 2: prerequisite links between PK4 units (new data file)
+        steps[k] = dict(steps[k], requires=list(dict.fromkeys((steps[k].get('requires') or []) + req)), linked=req)
     return steps, order
 
 
@@ -282,13 +383,13 @@ def make_item(pid, k, n, strand_items, steps):
     title, psteps, _, _ = PRESKILLS[pid]
     base = dict(id=f'PS-CPV-{pid}-{n}', preskill=pid, preskill_title=title, review_lesson=REVIEW[pid]['slug'], section='preskills', n=n)
     if k in strand_items:
-        s = strand_items[k]
+        s = dict(strand_items[k], **NEW_NUMBERS.get(k, {}))
         it = dict(base, prompt=s['prompt'], form_prompt=s['gform']['prompt'], help=s['gform']['help'], read_aloud=s['read_aloud'],
                   kind=s['kind'], choices=s['choices'], answer=s['answer'], accept=s['accept'], ccss=s['ccss'], picture=s['picture'],
-                  render=RENDER_OVERRIDE.get(k, s['render']), def_module=s['def_module'],
+                  render=s['render'] if k in NEW_NUMBERS else RENDER_OVERRIDE.get(k, s['render']), def_module=s['def_module'],
                   source_lesson=dict(id=s['lesson_id'], title=s['source_title'], url='/lessons/' + s['source_lesson'] + '/', problem=s['source_problem']),
-                  how=f'reused: strand item {k} (the same question as the strand assessment, Form {k.split("-")[2][0]})', reuse_of=k,
-                  image=f'/lessons/tests/strand-{STRAND}/paper/{k}.png')
+                  how=(f'from strand item {k}: same type and picture helper, new numbers (decision 4)' if k in NEW_NUMBERS
+                       else f'reused: strand item {k}'), reuse_of=k, image=None)
     else:
         s = NEW[k]
         st = steps[psteps[0]]
@@ -317,8 +418,42 @@ CORE_RULE = dict(n=3, key_line='{right} of 3: may already know this unit; check 
                         '0': 'teach the unit; record as the starting point for growth.'},
                  note='Tim, 4 Dec: the pre-assessment is short (about 10 minutes): Preskills + 3 core unit questions, one per '
                       'key idea. The full assessment is the post-assessment only.')
-CORE_PICK = {'G4.NBT.1': ['G4_NBT_1-standard-pre-2', 'G4_NBT_1-standard-pre-3', 'G4_NBT_1-standard-pre-7'],   # by hand: 1,000 more (one idea), number line, round
-             'G2.NBT.1': ['G2_NBT_1-standard-pre-4', 'G2_NBT_1-standard-pre-6', 'G2_NBT_1-standard-pre-3']}   # by hand: read and write, compare, partition (the wide one last: fewer pages)
+# Decision 5 (Tim, 4 Dec): 3 unit questions per unit and rung, picked by hand: the main ideas, easy to hard, one idea each.
+# An entry is an item id (its number n), or (n, split) where split = the one-idea part of a 2-part question:
+# {prompt, answer, work: 'digits' | 'none'}.
+def _split(prompt, answer, work='digits'):
+    return dict(prompt=prompt, answer=answer, work=work)
+
+
+CORE_PICK = {
+    'PK.CC.1': [1, 3, 6], 'PK.CC.2': [1, 3, 4], 'PK.CC.3': [2, 4, 6], 'PK.CC.4': [2, 4, 5],
+    'PK.CC.5': [(2, _split('Build 7 on the ten frame.', '7 counters on the ten frame', 'none')), 4, 5],
+    'PK.CC.6': [2, 3, 5], 'PK.CC.7': [1, 3, 5], 'K.CC.1': [2, 4, 6], 'K.CC.2': [1, 6, 7], 'K.NBT.1': [2, 5, 6],
+    'K.NBT.2': [3, (4, _split('6 full ten frames. What number?', '60')), 5],
+    'G1.NBT.1': [1, 5, 7], 'G2.NBT.1': [4, 6, 3], 'G3.NBT.1': [1, 3, 6],
+    'G4.NBT.1': [(1, _split('Find 1,266 − 100.', '1166')), 3, 7], 'G5.NBT.1': [1, 4, 7],
+    'RUNG.counting-place-value.PK': [1, 5, 7], 'RUNG.counting-place-value.K': [1, 2, 6], 'RUNG.counting-place-value.G1': [2, 3, 5],
+    'RUNG.counting-place-value.G2': [2, 3, 4], 'RUNG.counting-place-value.G3': [2, 1, 5],
+    'RUNG.counting-place-value.G4': [(1, _split('Find 3,256 − 100.', '3156')), 3, 7], 'RUNG.counting-place-value.G5': [1, 4, 5],
+}
+
+# Decision 3: G4.NBT.5 has no unit assessment yet. Its short pre-assessment's unit questions and its full unit assessment
+# (the post-assessment) come straight from its 2 lessons' problems (the lesson's own picture and numbers; at merge,
+# render_unit_test.py gives the post new numbers like every unit). (lesson id, section, index, answer parts, key idea)
+NEG_U, NEG_C = 'G4_Understand_negative_numbers', 'G4_Compare_and_order_negative_numbers'
+G4NBT5_CORE = [(NEG_U, 'youdo', 0, ['−4'], 'Understand negative numbers'), (NEG_C, 'youdo', 0, ['<'], 'Compare negative numbers'),
+               (NEG_C, 'youdo', 3, ['−8', '−2', '1', '4'], 'Order negative numbers')]
+G4NBT5_POST = [(NEG_U, 'exit', 0, ['−5'], 'Understand negative numbers'), (NEG_U, 'youdo', 1, ['−3'], 'Understand negative numbers'),
+               (NEG_U, 'youdo', 2, ['−1', '−2'], 'Understand negative numbers'), (NEG_U, 'youdo', 5, ['−2'], 'Understand negative numbers'),
+               (NEG_U, 'youdo', 6, ['7'], 'Understand negative numbers'), (NEG_C, 'exit', 0, ['<'], 'Compare negative numbers'),
+               (NEG_C, 'youdo', 2, None, 'Compare negative numbers'), (NEG_C, 'exit', 1, ['−6', '−3', '0', '2'], 'Order negative numbers')]
+
+
+def lesson_q(entries, tag):
+    return [dict(id=f'G4_NBT_5-{tag}-{i + 1}', section='core', lesson=l, sec=sec, i=j, parts=parts, key_idea=k,
+                 answer='; '.join(parts) if parts else 'B: −2 °C', kind='number' if parts and len(parts) == 1 else 'text',
+                 prompt='', read_aloud='', source_lesson=dict(id=l, problem=f'{sec} {j + 1}'))
+            for i, (l, sec, j, parts, k) in enumerate(entries)]
 
 
 def us(x):
@@ -329,39 +464,34 @@ def us(x):
 
 
 def core_questions(t, kind, tsteps, steps, assess):
-    """3 core unit questions, one per key idea: the target's critical-path steps split into 3 parts in pathway order;
-    for each part the first existing pre-assessment item (standard pacing for a unit, the rung pre for a rung) whose
-    source lesson teaches a step in that part. Read-only: the items stay in their own items.json."""
+    """3 unit questions per unit or rung, picked by hand (decision 5), read-only from the current pre-assessment."""
+    if t == 'G4.NBT.5': return lesson_q(G4NBT5_CORE, 'pre'), 'chosen by hand from the 2 lessons (no unit assessment yet)'
     if not assess: return [], 'no pre-assessment yet'
     p = os.path.join(ROOT, assess, 'items.json')
-    if not os.path.isfile(p): return [], 'no items.json'
     d = json.load(open(p, encoding='utf-8'))
     v = d['versions'].get('standard') or d['versions'].get('rung') or next(iter(d['versions'].values()))
     items = v['forms']['pre']['items']
-    lesson_step = {l: s for s in steps for l in (steps[s].get('lessons') or [])}
-    parts = [tsteps[i * len(tsteps) // 3:(i + 1) * len(tsteps) // 3] for i in range(3)] if len(tsteps) >= 3 else [[x] for x in tsteps]
-    pick, used = [], set()
-    if t in CORE_PICK:
-        byid = {it['id']: it for it in items}
-        chosen = [byid[i] for i in CORE_PICK[t]]; how = 'chosen by hand'
-    else:
-        chosen = []
-        for part in parts:
-            it = next((x for x in items if x['id'] not in used and lesson_step.get(x['source_lesson']['id']) in part), None)
-            if it: chosen.append(it); used.add(it['id'])
-        for x in items:                     # fewer than 3 matched: fill from the rest, spread out
-            if len(chosen) >= 3: break
-            if x['id'] not in used: chosen.append(x); used.add(x['id'])
-        how = 'auto-picked (one per third of the critical path); check by eye'
-    for it in chosen[:3]:
+    byn = {it['n']: it for it in items}
+    lesson_step = {l: s_ for s_ in steps for l in (steps[s_].get('lessons') or [])}
+    pick = []
+    for e in CORE_PICK[t if kind == 'unit' else f'RUNG.{STRAND}.{t}']:
+        n, split = (e if isinstance(e, tuple) else (e, None))
+        it = byn[n]
         st = lesson_step.get(it['source_lesson']['id'])
-        pick.append(dict(id=it['id'], section='core', from_items=os.path.relpath(p, ROOT), prompt=it['prompt'], answer=it['answer'],
-                         accept=it.get('accept'), kind=it['kind'], read_aloud=it.get('read_aloud'), image=it.get('image'),
-                         key_idea=us(steps[st]['title'] if st else it['source_lesson'].get('title', '')),
-                         source_lesson=dict(it['source_lesson'], title=us(it['source_lesson'].get('title', '')))))
-    return pick, how
+        c = dict(id=it['id'], section='core', from_items=os.path.relpath(p, ROOT), prompt=it['prompt'], answer=it['answer'],
+                 accept=it.get('accept'), kind=it['kind'], read_aloud=it.get('read_aloud'), image=it.get('image'),
+                 key_idea=us(steps[st]['title'] if st else it['source_lesson'].get('title', '')),
+                 source_lesson=dict(it['source_lesson'], title=us(it['source_lesson'].get('title', ''))))
+        if split:
+            c.update(prompt=split['prompt'], answer=split['answer'], accept=[split['answer']], read_aloud=f'Say: "{split["prompt"]}"',
+                     split=split, kind='number' if split['work'] == 'digits' else 'text')
+        pick.append(c)
+    return pick, 'chosen by hand: the main ideas, easy to hard, one idea each (2-part questions split)'
 
 
+
+UNIT_LINE = ('Unit questions show what is still to learn. No action needed. 3 of 3 right: this student may already know the '
+             'unit; consider faster pacing or enrichment.')   # decision 7, word for word
 PS_RULE = ('2 right: ready, no review needed. 1 wrong: weak, best to do the review lesson (not required). 2 wrong: do the review '
            'lesson before the unit. Most of the class misses it: teach the review lesson to the whole class.')   # Tim, 4 Dec, word for word
 
@@ -402,6 +532,12 @@ def build():
     targets = []
     for t, kind, pids, flags in TARGETS:
         tsteps = target_steps(steps, order, t, kind)
+        how_picked = 'chosen by hand from the critical path'
+        if pids is AUTO:
+            pids = auto_pick(steps, tsteps, t, kind, None); how_picked = 'picked from the prerequisite links (requires)'
+            if t.startswith('PK.'):
+                flags = flags + ['PK4 has no earlier grade: these come from earlier PK4 units, through the new PK4 links (cpv_preskills_links.json).']
+        if READINESS in flags: how_picked = 'readiness checks (pre-math)'
         pids = sorted(pids, key=lambda p: L[p]['pathway_position'])
         rows = []
         for p in pids:
@@ -421,9 +557,11 @@ def build():
             name, grade = f'Counting and Place Value, {GNAME[t]} rung', t
             assess = f'lessons/tests/rung-{STRAND}-{t.lower()}/'
         core, how = core_questions(t, kind, tsteps, steps, assess)
-        targets.append(dict(target=t if kind == 'unit' else f'RUNG.{STRAND}.{t}', kind=kind, name=name, grade=grade,
+        post = lesson_q(G4NBT5_POST, 'post') if t == 'G4.NBT.5' else None
+        if t == 'G4.NBT.5': assess = 'lessons/tests/preskills-pilot/g4-nbt-5/'
+        targets.append(dict(label='RC' if READINESS in flags else 'PS', how_picked=how_picked, target=t if kind == 'unit' else f'RUNG.{STRAND}.{t}', kind=kind, name=name, grade=grade,
                             pre_assessment=assess, questions=2 * len(pids), preskills=rows, core=core, core_how=how,
-                            short_pre_questions=2 * len(pids) + len(core), flags=flags))
+                            short_pre_questions=2 * len(pids) + len(core), flags=flags, **({'post': post} if post else {})))
     rl = []
     for p in lib:
         r = dict(REVIEW[p['id']]); r['preskill'] = p['id']; r['preskill_title'] = p['title']
@@ -436,7 +574,7 @@ def build():
               'order (earliest needed first), each with the critical-path step(s) that need it; review_lessons = one '
               'short review lesson per preskill. New file only: no existing assessment is changed. Blank items and keys '
               'only: no student data.',
-        ps_rule=PS_RULE, teacher=TEACHER, strand=STRAND, miss_rule=MISS_RULE, miss_guidance=MISS_GUIDANCE, core_rule=CORE_RULE,
+        ps_rule=PS_RULE, unit_line=UNIT_LINE, teacher=TEACHER, strand=STRAND, miss_rule=MISS_RULE, miss_guidance=MISS_GUIDANCE, core_rule=CORE_RULE,
         key_line='Per preskill: 0 wrong: no review needed. 1 wrong: weak, best to do the review lesson "{title}". 2 wrong: do the review lesson "{title}" before the unit. Most of the class misses it: teach it to the whole class.',
         choice_rule='Critical path first (critical = power standard, or connection) in lessons/intervention/pathways.json; '
                     'earlier grades (PK4: earlier units); ordered earliest needed to latest.',
@@ -445,7 +583,7 @@ def build():
 
 BANNED = [(r'\btests?\b', 'say "assessment"'), (r'\bTA\b', 'say "instructional assistant"'), ('—', 'no em dashes'),
           (r'subitis|recognis|practis|colour|centre|behaviour|organis', 'US spelling')]
-VISIBLE = ('ps_rule', 'if_stuck', 'no_writing', 'launch', 'routine', 'access', 'recording', 'going_over', 'next', 'title', 'preskill_title', 'prompt', 'form_prompt', 'help', 'read_aloud', 'why', 'name', 'goal', 'words', 'objects',
+VISIBLE = ('ps_rule', 'unit_line', 'if_stuck', 'no_writing', 'launch', 'routine', 'access', 'recording', 'going_over', 'next', 'title', 'preskill_title', 'prompt', 'form_prompt', 'help', 'read_aloud', 'why', 'name', 'goal', 'words', 'objects',
            'picture_only', 'concrete', 'pictures', 'numbers', 'check', 'still_stuck', 'say', 'key_line', 'flags')
 
 
@@ -457,6 +595,7 @@ def check(d):
     L = {p['id']: p for p in d['preskills']}
     for p in d['preskills']:
         for s in p['steps']:
+            if p['id'] in READY_ONLY: continue
             if not (s['critical'] or s['connection']): bad.append(f'{p["id"]}: {s["step"]} is not on the critical path')
         if len(p['questions']) != 2: bad.append(f'{p["id"]}: {len(p["questions"])} questions, want 2')
         if p['review_lesson'] not in slugs: bad.append(f'{p["id"]}: review lesson {p["review_lesson"]} has no spec')
@@ -470,12 +609,17 @@ def check(d):
     if len(ids) != len(set(ids)): bad.append('duplicate item ids')
     for t in d['targets']:
         n = len(t['preskills'])
+        if t['label'] == 'PS' and not n and not t['flags']: bad.append(f'{t["target"]}: no preskills')
         if n and not 2 <= n <= 4: bad.append(f'{t["target"]}: {n} preskills')
         if not n and not t['flags']: bad.append(f'{t["target"]}: no preskills and no flag')
         posl = [L[x['preskill']]['pathway_position'] for x in t['preskills']]
         if posl != sorted(posl): bad.append(f'{t["target"]}: not in pathway order')
+        if len(t.get('core') or []) != 3: bad.append(f'{t["target"]}: {len(t.get("core") or [])} unit questions, want 3')
+        for c in t.get('core') or []:
+            if re.match(r'^\s*1\.', c['prompt']): bad.append(f'{t["target"]}: unit question {c["id"]} asks 2 things')
         for x in t['preskills']:
             p = L[x['preskill']]
+            if t['label'] == 'RC': continue           # readiness checks: pre-math, from the unit itself by design
             if t['kind'] == 'rung':
                 g = t['target'].split('.')[-1]
                 if GRADES.index(p['grade']) >= GRADES.index(g): bad.append(f'{t["target"]}: {p["id"]} is not from an earlier rung')

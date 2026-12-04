@@ -1,0 +1,33 @@
+{
+ "about": "Preskills pilot (Tim, 4 Dec, decisions 2 and 3): data the pathway did not have yet, kept in this NEW file so pathways.json and prereq.json stay untouched until merge. pk_unit_links: prerequisite links between PK4 units (step -> the earlier-unit critical steps it needs); read by lessons/_kit/preskills/build_preskills_cpv.py as extra 'requires'. g4_nbt_5_steps: the critical-path steps of G4.NBT.5 Negative Numbers (the unit had none on the Intervention pathway), appended to the Grade 4 rung. At merge, fold both into lessons/_kit/strands/prereq.json and rebuild pathways.json with lessons/intervention/build_pathways.py.",
+ "pk_unit_links": {
+  "pk-find-1-2-and-3": ["pk-match-objects", "pk-compare-amounts"],
+  "pk-find-4-and-5": ["pk-represent-1-2-and-3", "pk-1-more"],
+  "pk-introduce-zero": ["pk-1-less"],
+  "pk-find-0-to-5": ["pk-represent-4-and-5"],
+  "pk-find-6-7-and-8": ["pk-represent-4-and-5", "pk-1-more"],
+  "pk-find-9-and-10": ["pk-represent-6-7-and-8", "pk-1-more"],
+  "pk-compare-numbers-to-10": ["pk-compare-amounts"],
+  "pk-build-numbers-beyond-10-10-13": ["pk-represent-9-and-10", "pk-compare-numbers-to-10"],
+  "pk-continue-patterns-beyond-10-10-13": ["pk-1-more"]
+ },
+ "pk_unit_links_why": {
+  "pk-find-1-2-and-3": "Finding 1, 2 and 3 matches each object to one number, and says which group has more.",
+  "pk-find-4-and-5": "4 and 5 are built from 1, 2, 3 by adding 1 more.",
+  "pk-introduce-zero": "Zero is 1 less than 1: none left.",
+  "pk-find-0-to-5": "Finding 0 to 5 needs counting to 5.",
+  "pk-find-6-7-and-8": "6, 7 and 8 are 5 and some more: count to 5, then 1 more each time.",
+  "pk-find-9-and-10": "9 and 10 come after 8 by 1 more each time.",
+  "pk-compare-numbers-to-10": "Comparing numbers starts from comparing groups (more, fewer).",
+  "pk-build-numbers-beyond-10-10-13": "Numbers past 10 start from a full ten (count to 10) and knowing which is more.",
+  "pk-continue-patterns-beyond-10-10-13": "Each next number is 1 more."
+ },
+ "g4_nbt_5_steps": [
+  {"step": "g4-understand-negative-numbers", "kind": "core", "title": "Understand negative numbers", "critical": true, "ccss": "",
+   "unit": "G4.NBT.5", "unit_name": "Negative Numbers", "requires": ["k-count-backwards-within-10", "g2-number-line-to-1000"],
+   "lessons": ["G4_Understand_negative_numbers"]},
+  {"step": "g4-compare-and-order-negative-numbers", "kind": "core", "title": "Compare and order negative numbers", "critical": true, "ccss": "",
+   "unit": "G4.NBT.5", "unit_name": "Negative Numbers", "requires": ["g4-understand-negative-numbers", "g1-compare-numbers"],
+   "lessons": ["G4_Compare_and_order_negative_numbers"]}
+ ]
+}

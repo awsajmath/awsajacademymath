@@ -147,7 +147,7 @@ def picchoices_html(q, key):
     return f'<div class="pch">{o}</div>'
 
 
-INPLACE = re.compile(r'^Circle the (bigger|smaller|greater|row|set|number)\b')
+INPLACE = re.compile(r'^Circle the (bigger|smaller|greater|row|set|number|word)\b')
 
 
 def inplace_html(q, key):
