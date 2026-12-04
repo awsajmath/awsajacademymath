@@ -49,8 +49,8 @@ G3: 1=D1 Operations & Algebraic Thinking | 2=D2 Number & Operations: Fractions |
 G4: 1=D1 Number & Operations in Base Ten | 2=D2 Operations & Algebraic Thinking | 3=D3 Number & Operations: Fractions This week | 4=D4 Geometry | 5=D5 Measurement & Data | 6=D6 Operations and Algebra | E=E Enrichment lessons
   g4-block2-operations-algebraic-thinking.png
     W08 G4.OA.1 Multiples
-    W08 - Multi-step addition and subtraction problems
     W08 G4.OA.1 Factors
+    W08 - Multi-step addition and subtraction problems
     W08 - Compare and order numbers to 100,000
     W09 G4.OA.1 Prime numbers
     W09 G4.OA.1 Multiples of 10, 100 and 1,000
@@ -69,13 +69,13 @@ G4: 1=D1 Number & Operations in Base Ten | 2=D2 Operations & Algebraic Thinking 
 G5: 1=D1 Number & Operations in Base Ten | 2=D2 Operations & Algebraic Thinking | 3=D3 Number & Operations: Fractions This week | 4=D4 Measurement & Data | 5=D5 Geometry | 6=D6 Operations and Algebra | E=E Enrichment lessons
   g5-block2-operations-algebraic-thinking.png
     W09 G5.NBT.2 Factors
-    W09 G5.NBT.2 Reason from known facts
-    W10 G5.NBT.2 Solve problems with division
+    W09 - Reason from known facts
     W10 G5.NBT.2 Mental calculations and estimation
     W10 G5.NBT.2 Rules of divisibility
     W10 G5.NBT.2 Primes to 100
-    W11 - Numbers to 1,000,000
+    W10 - Solve problems with division
     W11 - The first quadrant
+    W11 - Numbers to 1,000,000
   g5-block6-operations-and-algebra.png
     W28 G5.OA.2 Solve multi-step problems
     W28 G5.OA.2 Order of operations
