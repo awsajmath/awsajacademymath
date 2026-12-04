@@ -1393,7 +1393,18 @@ def _line_answers(w, a):
             return r'\s*'.join(re.escape(c) + ('?' if c == ':' else '') for c in t.replace(' ', '')) if t else ''
         rx = r'\s*'.join(x for x in [lit(parts[0])] + [y for t in parts[1:] for y in (r'(\d[\d,]*(?:\.\d+)?)', lit(t))] if x)
         m = re.search(rx, at, re.I)
-        if not m: return []
+        if m and re.match(r'\s*r\s*\d', at[m.end():]): return []      # "5 r 2": a remainder, not one number
+        if not m:
+            # one box on this line: a calculation before it ("9,306 ÷ 3 = [ ]" -> 3,102, when the answer gives it), or
+            # the number the answer opens with for the first line ("0 (no 3s in 0 tens) ...")
+            if len(parts) != 2: return []
+            v = _eval_before_box(ln)
+            hit = [t for t in _an_tokens(a) if v is not None and _num(t) is not None and abs(_num(t) - v) < 1e-9]
+            if not hit and not ans:
+                o = re.match(r'\s*(\d[\d,]*(?:\.\d+)?)(?=\s*[(.:;,]|\s*$)', at)
+                hit = [o.group(1)] if o else []
+            if not hit: return []
+            ans.append(hit[0].rstrip(',')); continue
         ans += [g.rstrip(',') for g in m.groups()]
     return ans if len(ans) == len(re.findall(r'<span class="box( sm)?"></span>', w)) else []
 
@@ -1407,7 +1418,7 @@ def annotate_answers(p):
         if isinstance(p.get(key), str) and 'class="box' in p[key]:
             p[key] = re.sub(r'<span class="box( sm)?" style="[^"]*"></span>', lambda m: f'<span class="box{m.group(1) or ""}"></span>', p[key])
     a = str(p.get('a') or '')
-    if not a or '/' in a or re.search(r'\d\s*[a-z]\b(?!\w)', a) and not re.search(r'\d\s*(?:cm|mm|km|kg|g|m|ml|l)\b', a): return p
+    if not a or '/' in a or re.search(r'\d\s*[a-z]\b(?!\w)', a) and not re.search(r'\d\s*(?:cm|mm|km|kg|g|m|ml|l|h|r|s|a\.m|p\.m)\b', a): return p
     # an open answer ("Any number less than 48"): the number of digits is the student's choice, so no digit spaces
     # (the one exception to DESIGN_RULES 1: the box cannot know how many digits the answer has)
     if re.search(r'\bany (?:number|answer)\b|more than one answer', a + ' ' + str(p.get('prompt') or ''), re.I): return p

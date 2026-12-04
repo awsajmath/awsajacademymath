@@ -63,7 +63,7 @@ def wording(html):
     return re.sub(r'>([^<>]*)<', txt, html)
 
 
-def digits(html, grade=None):
+def digits(html, grade=None, key=False):
     """html with each single box holding a number answer (data-an) drawn as the joined digit box (a key's answer, in a
     span.kan inside the box, goes into the digit spaces in red), and the visible wording fixed."""
     import render_sheet2 as R2
@@ -73,12 +73,74 @@ def digits(html, grade=None):
     i = html.find('<body')
     head, body = html[:i], html[i:]
     def one(m):
-        an, kan = m.group(1), m.group(2)
+        an, kan = m.group(1) or m.group(2), m.group(3)
         if not R2.is_strip(an): return m.group(0)
-        return R2.digit_strip(an, grade, key=bool(kan))
-    body = re.sub(r'<span class="box(?! dstrip)[^"]*" data-an="([^"]*)"[^>]*>(?:<span class="kan">([^<]*)</span>)?</span>', one, body)
+        k = 1
+        # inside a sentence line ("It turns [ ]°."), the page was laid out for the old box: the digit boxes shrink only as
+        # much as needed (to 80% at most, DESIGN_RULES 1) to take no more room than the old box
+        old = re.search(r'width:max\(([0-9.]+)mm', m.group(0))
+        if old and re.search(r'<span class="u wd[^"]*">(?:(?!</span>\s*</span>\s*</p>).)*$', body[max(0, m.start() - 400):m.start()], re.S):
+            k = max(R2.DMIN, min(1, (float(old.group(1)) - R2.JOIN_MM) / (R2.an_mm(an, grade) - R2.JOIN_MM)))
+        return R2.digit_strip(an, grade, key=bool(kan) or key, k=k)
+    body = re.sub(r'<span (?:data-an="([^"]*)" )?class="box(?! dstrip)[^"]*"(?: data-an="([^"]*)")?[^>]*>(?:<span class="kan">([^<]*)</span>)?</span>',
+                  lambda m: one(m) if (m.group(1) or m.group(2)) else m.group(0), body)
     # a digit strip printed before keys had red digits: none here (render_test already fills span.kd)
     return wording(restyle(head + body))
+
+
+CELL_RE = re.compile(r'<div data-q="([^"]+)" class="cell[^"]*"')
+PLAIN_BOX = re.compile(r'<span class="box(?! dstrip)(?![^"]*\bwbx\b)[^"]*"(?![^>]*data-an)[^>]*>(?:<span class="kan">[^<]*</span>)?</span>')
+
+
+def _cells(body):
+    """[(q, start, end)] of the problem cells (each ends where the next starts, or at the page end)."""
+    ms = list(CELL_RE.finditer(body))
+    return [(m.group(1), m.start(), ms[k + 1].start() if k + 1 < len(ms) else len(body)) for k, m in enumerate(ms)]
+
+
+def key_answers(key_html):
+    """{data-q: [number for each plain box, in order]} for the plain boxes (no data-an) of a key's cells, read from the
+    cell's "Answer: ..." note with render_sheet2's answer reading (one box, or one number per box in each line)."""
+    import render_sheet2 as R2
+    body = key_html[key_html.find('<body'):].split(NOTES_AT)[0]
+    out = {}
+    for q, a, b in _cells(body):
+        c = body[a:b]
+        n = len(PLAIN_BOX.findall(c))
+        kn = re.search(r'<div class="knote">Answer:\s*(.*?)</div>', c, re.S)
+        if not n or not kn or q in out: continue
+        lines = re.findall(r'<p class="(?:ans|frame)[^"]*"[^>]*>(.*?)</p>', c, re.S)
+        lines = [l for l in lines if PLAIN_BOX.search(l)]
+        if sum(len(PLAIN_BOX.findall(l)) for l in lines) != n: continue
+        work = ''.join('<p class="frame">' + re.sub(r'</?span\b[^>]*>', '', PLAIN_BOX.sub('\x00', l)).replace('\x00', '<span class="box"></span>') + '</p>' for l in lines)
+        prompt = re.search(r'<span class="prompt">(.*?)</span>', c, re.S)
+        p = R2.annotate_answers({'work': work, 'a': R2._text(kn.group(1)).strip(), 'prompt': prompt.group(1) if prompt else ''})
+        ans = re.findall(r'<span class="box[^"]*"(?: data-an="([^"]*)")?', p['work'])
+        if not all(ans):
+            # line by line: a line with one box whose words after it name the answer's number ("Answer: [ ] tents" in
+            # "... Round up: 6 tents."); a box the answer does not give as one number stays plain ("")
+            at = R2._text(kn.group(1)).replace('&nbsp;', ' ')
+            ans = []
+            for l in re.findall(r'<p class="frame">(.*?)</p>', work):
+                k = l.count('<span class="box"></span>')
+                after = re.match(r'\s*([A-Za-z]{3,}(?:\s+[A-Za-z]{3,})?)', R2._text(l.split('<span class="box"></span>', 1)[-1])) if k == 1 else None
+                m = re.findall(r'(\d[\d,]*(?:\.\d+)?)\s+' + re.escape(after.group(1)) + r'\b', at) if after else []
+                ans += [m[0]] if len(set(m)) == 1 and not re.match(r'\s*r\s*\d', at[at.find(m[0]) + len(m[0]):]) else [''] * k
+        if len(ans) == n and any(ans): out[q] = ans
+    return out
+
+
+def fill_answers(html, ans):
+    """html with data-an set on each cell's plain boxes from ans ({data-q: [numbers]}); every page's copy of a cell."""
+    i = html.find('<body'); head, body = html[:i], html[i:]
+    out, pos = [], 0
+    for q, a, b in _cells(body):
+        if q not in ans or len(PLAIN_BOX.findall(body[a:b])) != len(ans[q]): continue
+        it = iter(ans[q])
+        out.append(body[pos:a]); pos = b
+        out.append(PLAIN_BOX.sub(lambda m: (lambda an: m.group(0).replace('<span class="box', '<span data-an="%s" class="box' % an, 1) if an else m.group(0))(next(it)), body[a:b]))
+    out.append(body[pos:])
+    return head + ''.join(out)
 
 
 NOTES_AT = '<style>@media screen { .knotes'                    # render_test.append_notes_to_html adds the notes here
@@ -127,7 +189,10 @@ if __name__ == '__main__':
     if sys.argv[1:2] == ['--digits']:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         for f in sys.argv[2:]:
-            h = open(f, encoding='utf-8', newline='').read(); h2 = digits(h)
+            h = open(f, encoding='utf-8', newline='').read()
+            kf = re.sub(r'(?<!-key)\.html$', '-key.html', f)          # the paper's key gives the answers its boxes lack
+            if os.path.exists(kf): h = fill_answers(h, key_answers(open(kf, encoding='utf-8').read()))
+            h2 = digits(h, key=f.endswith('-key.html'))
             if h2 != h: open(f, 'w', encoding='utf-8', newline='').write(h2); print(f)
     elif sys.argv[1:2] == ['--pdf']:
         from weasyprint.text.fonts import FontConfiguration
