@@ -116,22 +116,22 @@ NEW = {
                      prompt='Write the number the arrow points to.', kind='number', choices=[], answer='57',
                      accept=['57', 'fifty-seven', 'fifty seven'], read_aloud='The line goes from 50 to 60. Each mark is 1 more. Where is the arrow? Write the number.',
                      picture='A number line 50 to 60 with 10 marks; an arrow on 57',
-                     render=dict(svg="nl(50, 60, 10, arrows=[(57, '')], W=700, fs=24)")),
+                     render=dict(half=True, svg="nl(50, 60, 10, arrows=[(57, '')], W=420, fs=28)")),
     'nl-100-2': dict(def_module='g1_10s_and_1s_on_the_number_line_to_100', source_problem='You Do 1',
                      prompt='Write the number the arrow points to.', kind='number', choices=[], answer='70',
                      accept=['70', 'seventy'], read_aloud='The line goes from 0 to 100. Each mark is 10 more. Where is the arrow? Write the number.',
                      picture='A number line 0 to 100 with 10 marks; an arrow on 70',
-                     render=dict(svg="nl(0, 100, 10, arrows=[(70, '')], W=700, fs=22)")),
+                     render=dict(half=True, svg="nl(0, 100, 10, arrows=[(70, '')], W=420, fs=28)")),
     'nl-1000-1': dict(def_module='g2_number_line_to_1000', source_problem='Exit ticket 2',
                       prompt='Write the number the arrow points to.', kind='number', choices=[], answer='600',
                       accept=['600', 'six hundred'], read_aloud='The line goes from 0 to 1,000. Each mark is 100 more. Where is the arrow? Write the number.',
                       picture='A number line 0 to 1,000 with 10 marks; an arrow on 600',
-                      render=dict(svg="nl(0, 1000, 10, labels='ends', arrows=[(600, '')], W=640, fs=22)")),
+                      render=dict(half=True, svg="nl(0, 1000, 10, labels='ends', arrows=[(600, '')], W=420, fs=26)")),
     'nl-1000-2': dict(def_module='g2_number_line_to_1000', source_problem='Exit ticket 2',
                       prompt='Write the number the arrow points to.', kind='number', choices=[], answer='500',
                       accept=['500', 'five hundred'], read_aloud='The line goes from 400 to 600. The arrow is in the middle. Write the number.',
                       picture='A number line 400 to 600 with 2 parts; an arrow on the middle mark (500)',
-                      render=dict(svg="nl(400, 600, 2, labels='ends', arrows=[(500, '')], W=520, fs=24)")),
+                      render=dict(half=True, svg="nl(400, 600, 2, labels='ends', arrows=[(500, '')], W=420, fs=28)")),
     'value-1000000-1': dict(def_module='g4_numbers_to_1000000', source_problem='Exit ticket 1',
                             prompt='What is the value of the 7 in 372,519?', kind='number', choices=[], answer='70000',
                             accept=['70000', '70,000', '70 thousand', 'seventy thousand'],
@@ -315,7 +315,7 @@ CORE_RULE = dict(n=3, key_line='{right} of 3: may already know this unit; check 
                         '0': 'teach the unit; record as the starting point for growth.'},
                  note='Tim, 4 Dec: the pre-assessment is short (about 10 minutes): Preskills + 3 core unit questions, one per '
                       'key idea. The full assessment is the post-assessment only.')
-CORE_PICK = {'G2.NBT.1': ['G2_NBT_1-standard-pre-4', 'G2_NBT_1-standard-pre-3', 'G2_NBT_1-standard-pre-6']}   # by hand: hundreds, partition, compare
+CORE_PICK = {'G2.NBT.1': ['G2_NBT_1-standard-pre-4', 'G2_NBT_1-standard-pre-6', 'G2_NBT_1-standard-pre-3']}   # by hand: read and write, compare, partition (the wide one last: fewer pages)
 
 
 def us(x):

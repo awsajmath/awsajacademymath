@@ -27,7 +27,7 @@ CSS = """
 .bar.sec-pre { background: #0F7C7A; border-color: #0F7C7A; color: #fff; }
 .bar.sec-pre .hint { color: #e6f4f3; }
 .title small { display: block; }
-.decide { font: 10pt Andika, sans-serif; color: #c62828; border: 1.2px dashed #c62828; border-radius: 2mm; padding: 1mm 3mm; margin: 1mm 0 2mm; }
+.decide { font-size: 8.5pt !important; line-height: 1.3; color: #c62828; border: 1px dashed #c62828; border-radius: 2mm; padding: .6mm 2.5mm; margin: .6mm 0 1.2mm; }
 .dboxes { display: flex; flex-wrap: nowrap; justify-content: center; align-items: flex-end; gap: 1.2mm; margin: 2mm 0 1mm; white-space: nowrap; }
 .dboxes .db { display: inline-flex; align-items: center; justify-content: center; border: 1.4px solid #222; background: #fff;
   font: 700 calc(var(--bx) * .62) Andika, sans-serif; color: #c62828; width: var(--bx); height: var(--bx); box-sizing: border-box; }
@@ -43,6 +43,9 @@ CSS = """
 .pch .pbox { border: 1.6px solid #777; border-radius: 4mm; padding: 2mm 4mm; }
 .pch .pbox svg { display: block; max-height: 22mm; max-width: 100%; width: auto; }
 .dboxes .db { border-radius: 1.2mm; }
+.dboxes.in { display: inline-flex; margin: 0 1mm; vertical-align: middle; }
+.title small, .bar .hint, .bar, .decide, .knote, .kline { font-family: Lexend, Andika, sans-serif; }
+.bar .hint { font-size: 9pt; font-weight: 400; margin-left: 3mm; }
 .dboxes .pu { align-self: flex-end; }
 .core { position: relative; border: 1.2px solid #1f4e8c; padding: 0; margin: 0 0 2mm; break-inside: avoid; }
 .core img { display: block; width: 100%; }
@@ -52,6 +55,12 @@ CSS = """
 .bar.sec-core { background: #1f5fa8; border-color: #1f5fa8; color: #fff; }
 .psintro { font: 10.5pt Andika, sans-serif; color: #333; border: 1.2px solid #9aa3ad; border-radius: 2mm; padding: 1.2mm 3mm; }
 """
+
+
+# the sheet packer, but it tries the tighter minimum sizes whenever they save a page (not only above 4 pages):
+# no big empty gaps at the bottom of a page (Tim, 4 Dec)
+PAGINATE = R2.PAGINATE_JS.replace('if (bestN <= 4) break;', 'if (bestN <= 1) break;')
+assert PAGINATE != R2.PAGINATE_JS
 
 
 def slug_of(t):
@@ -66,15 +75,45 @@ def load():
 BOX_CM = {'PK': 2.0, 'K': 2.0, 'G1': 1.5, 'G2': 1.5, 'G3': 1.2, 'G4': 1.2, 'G5': 1.2}   # Tim, 4 Dec: one box per digit
 
 
-def digits_html(ans, grade, key):
-    """one box per digit (commas printed between), the grade's box size, shrunk only to stay on one line (half cell)."""
-    a = ans.replace(',', '')
+def digits_html(ans, grade, key, inline=False):
+    """one box per digit (commas printed between), the grade's box size, shrunk only to stay on one line (half cell).
+    A part that is not a number (a sign such as <) gets one box of the same size."""
+    a = ans.strip().replace(',', '')
     if a.isdigit() and len(a) > 3: a = f'{int(a):,}'
-    nd = sum(ch.isdigit() for ch in a)
-    bx = BOX_CM[grade]
-    bx = min(bx, 7.6 / max(1, nd + 0.35 * (len(a) - nd)))
-    out = ''.join(f'<span class="db">{ch if key else ""}</span>' if ch.isdigit() else f'<span class="pu">{ch}</span>' for ch in a)
-    return f'<div class="dboxes" style="--bx:{bx:.2f}cm">{out}</div>'
+    elif not a.isdigit(): a = ans.strip()
+    if a.replace(',', '').isdigit():
+        nd = sum(ch.isdigit() for ch in a)
+        out = ''.join(f'<span class="db">{ch if key else ""}</span>' if ch.isdigit() else f'<span class="pu">{ch}</span>' for ch in a)
+    else:
+        nd = 1; out = f'<span class="db">{H.escape(a) if key else ""}</span>'
+    bx = min(BOX_CM[grade], 7.6 / max(1, nd + 0.35 * (len(a) - nd)))
+    tag = 'span' if inline else 'div'
+    return f'<{tag} class="dboxes{" in" if inline else ""}" style="--bx:{bx:.2f}cm">{out}</{tag}>'
+
+
+BOX = re.compile(r'<span class="box[^"]*">\s*</span>')
+
+
+def boxes_in_work(work, parts, grade, key):
+    """every answer box in a frame becomes one box per digit for its answer part (in order)."""
+    it = iter(parts)
+    return BOX.sub(lambda m: digits_html(next(it, ''), grade, key, inline=True), work)
+
+
+def core_items(tid):
+    """the 3 unit questions drawn again from their lesson problems, exactly as render_unit_test / render_rung_test make
+    them (same ids, same numbers), so they get the paper rules (digit boxes, choices) instead of a cut-out picture."""
+    import render_unit_test as RU, render_rung_test as RR
+    if tid.startswith('RUNG.'):
+        g = tid.split('.')[-1]
+        P = RR.pathways(); s_ = next(x for x in P['strands'] if x['id'] == 'counting-place-value')
+        r = next(x for x in s_['rungs'] if x['grade'] == g)
+        rid, steps, ls, left = RR.rung_unit(s_, r); RU.SALT = f'rung|{rid}|'
+        forms, _ = RU.build_items(rid, 'rung', {'rung': ls}, {'rung': 99})
+        RU.SALT = ''
+        return {it['id']: it for it in forms['pre']}
+    plans, why = RU.plan_unit(tid)
+    return {it['id']: it for it in plans['standard']['forms']['pre']} if plans else {}
 
 
 def choices_html(q, key):
@@ -131,6 +170,12 @@ def build(t, L, d, key=False):
     sc = ''.join(f'<span class="sc"><b>P{i + 1}</b> <span class="sbox"></span>/ 2</span>' for i in range(len(t['preskills'])))
     if t.get('core'): sc += f'<span class="sc"><b>Unit</b> <span class="sbox"></span>/ {len(t["core"])}</span>'
     blk(f'<div class="scorestrip">{sc}<span class="ra">Read every question aloud. Point, say or write.</span></div>')
+    if key:
+        G = d['miss_guidance']
+        blk(f'<div class="decide"><b>Preskills: the teacher decides.</b> For each preskill: <b>2 right:</b> {G["0"]} <b>1 wrong:</b> {G["1"]} '
+            f'<b>2 wrong:</b> {G["2"]} {G["class"]}<br>' + ' '.join(
+                f'<b>P{i + 1}</b> ({H.escape(L[r["preskill"]]["review_lesson"])}) is needed for: {H.escape(", ".join(x["title"] for x in r["needed_by"]) or "chosen by hand")}.'
+                for i, r in enumerate(t['preskills'])) + '</div>')
     allits, n = [], 0
     for i, row in enumerate(t['preskills']):
         p = L[row['preskill']]
@@ -141,19 +186,17 @@ def build(t, L, d, key=False):
             w = work_for(q, g, key)
             if w is not None: ti['work'] = w; ti['_own'] = True
             if (q.get('render') or {}).get('picchoices'): ti['wide'] = True
+            if (q.get('render') or {}).get('half'): ti['wide'] = False; ti['svg'] = (ti.get('svg') or '').replace(' data-wide="1"', '')
             cells.append(RT.item_cell(ti, n + 1, n, key, ' · '.join(q['ccss']) if key else '')); allits.append(ti); n += 1
         rs = RT.rows_of(cells, G_)
         if key and not all(x.get('_own') for x in allits): rs = [RT.fill_block(x, allits) for x in rs]
-        hint = f'from {SCALE[p["grade"]]}' if key else '2 questions'
+        hint = f'from {SCALE[p["grade"]]} · review lesson: {H.escape(p["title"])}' if key else '2 questions'
         bar = f'<div class="bar sec-pre">Preskill {i + 1}: {H.escape(p["title"])}<span class="hint">{hint}</span></div>'
         dec = ''
         if key:
-            G = d['miss_guidance']
-            dec = (f'<div class="decide"><b>Review lesson: {H.escape(p["title"])}</b> ({p["review_lesson"]}). The teacher decides. '
-                   f'<b>2 right:</b> {G["0"]} <b>1 wrong:</b> {G["1"]} <b>2 wrong:</b> {G["2"]} {G["class"]}<br>'
-                   f'Needed for: {H.escape(", ".join(x["title"] for x in row["needed_by"]) or "(chosen by hand, see the report)")}.</div>')
-        blk(bar + dec + rs[0])            # no grow: no big empty gaps (Tim, 4 Dec)
-        for x in rs[1:]: blk(x)
+            dec = ''
+        blk(bar + dec + rs[0], grow=True)   # cards grow only into room left at the end of a page (work room), never past it
+        for x in rs[1:]: blk(x, grow=True)
     core = t.get('core') or []
     if core:
         bar = (f'<div class="bar sec-core">Part 2: {len(core)} unit questions<span class="hint">'
@@ -161,18 +204,32 @@ def build(t, L, d, key=False):
         dec = ''
         if key:
             L3 = d['core_rule']['lines']
-            dec = ('<div class="decide">Count the right answers in Part 2. ' + ' '.join(f'<b>{k} of 3:</b> {H.escape(v)}' for k, v in L3.items() if k != '0') +
-                   '</div>')
+            dec = ('<div class="decide">' + ' '.join(f'<b>{k} of 3:</b> {H.escape(v)}' for k, v in L3.items() if k in ('3', '2')) +
+                   ' <b>0 or 1 of 3:</b> teach the unit; record the starting point.</div>')
+        REG = core_items(t['target'])
+        cells = []
         for j, c in enumerate(core):
-            n += 1
-            kl = (f'<div class="kline">Answer: <b>{H.escape(c["answer"])}</b> · key idea: {H.escape(c["key_idea"])} · from {H.escape(c["id"])}</div>'
-                  if key else '')
-            cell = f'<div class="core"><img src="{c["image"]}" alt=""><span class="nb">{n}</span>{kl}</div>'
-            blk((bar + dec if j == 0 else '') + cell)
+            it = REG.get(c['id'])
+            if not it: continue
+            ti = dict(prompt=it['prompt'], svg=it.get('svg'), work=it.get('work') or '', wide=it.get('wide'), calc=it.get('calc'), h=it.get('h'))
+            parts = [x.strip() for x in str(c['answer']).split(';')]
+            w = ti['work']
+            if BOX.search(w):
+                ti['work'] = boxes_in_work(w, parts, g, key)
+            elif it.get('choices') and '<span class="ch' in w:
+                ti['work'] = choices_html(dict(choices=it['choices'], answer=it['answer']), key)
+            elif not w and c['kind'] == 'number' and not ('data-write' in (ti['svg'] or '')):
+                ti['work'] = digits_html(c['answer'], g, key)
+            if key:
+                ti['work'] += (f'<div class="knote">Answer: {H.escape(it.get("answer_full") or c["answer"])} · key idea: {H.escape(c["key_idea"])}</div>')
+            cells.append(RT.item_cell(ti, n + 1, n, False, ' · '.join(it.get('ccss') or []) if key else '')); n += 1
+        rs = RT.rows_of(cells, G_)
+        blk(bar + dec + rs[0])
+        for x in rs[1:]: blk(x)
     style = css + R2.LAYOUT_CSS + R2.GRADE_CSS + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + ST.CSS4 + CSS
     return (f'<!doctype html><html><head><meta charset="utf-8"><title>{title}</title><style>{style}</style></head>'
-            f'<body class="{R2.GRADE_SCALE[G_]}"><template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
-            f'<div id="pages"></div><div id="pool">{"".join(blocks)}</div><script>{R2.PAGINATE_JS}</script></body></html>')
+            f'<body class="fillg {R2.GRADE_SCALE[G_]}"><template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
+            f'<div id="pages"></div><div id="pool">{"".join(blocks)}</div><script>{PAGINATE}</script></body></html>')
 
 
 def main(argv):

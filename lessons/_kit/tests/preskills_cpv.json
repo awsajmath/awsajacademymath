@@ -1663,7 +1663,8 @@
      ],
      "picture": "A number line 50 to 60 with 10 marks; an arrow on 57",
      "render": {
-      "svg": "nl(50, 60, 10, arrows=[(57, '')], W=700, fs=24)"
+      "half": true,
+      "svg": "nl(50, 60, 10, arrows=[(57, '')], W=420, fs=28)"
      },
      "def_module": "g1_10s_and_1s_on_the_number_line_to_100",
      "source_lesson": {
@@ -1701,7 +1702,8 @@
      ],
      "picture": "A number line 0 to 100 with 10 marks; an arrow on 70",
      "render": {
-      "svg": "nl(0, 100, 10, arrows=[(70, '')], W=700, fs=22)"
+      "half": true,
+      "svg": "nl(0, 100, 10, arrows=[(70, '')], W=420, fs=28)"
      },
      "def_module": "g1_10s_and_1s_on_the_number_line_to_100",
      "source_lesson": {
@@ -1972,7 +1974,8 @@
      ],
      "picture": "A number line 0 to 1,000 with 10 marks; an arrow on 600",
      "render": {
-      "svg": "nl(0, 1000, 10, labels='ends', arrows=[(600, '')], W=640, fs=22)"
+      "half": true,
+      "svg": "nl(0, 1000, 10, labels='ends', arrows=[(600, '')], W=420, fs=26)"
      },
      "def_module": "g2_number_line_to_1000",
      "source_lesson": {
@@ -2010,7 +2013,8 @@
      ],
      "picture": "A number line 400 to 600 with 2 parts; an arrow on the middle mark (500)",
      "render": {
-      "svg": "nl(400, 600, 2, labels='ends', arrows=[(500, '')], W=520, fs=24)"
+      "half": true,
+      "svg": "nl(400, 600, 2, labels='ends', arrows=[(500, '')], W=420, fs=28)"
      },
      "def_module": "g2_number_line_to_1000",
      "source_lesson": {
@@ -3948,6 +3952,28 @@
      }
     },
     {
+     "id": "G2_NBT_1-standard-pre-6",
+     "section": "core",
+     "from_items": "lessons/tests/g2-place-value/items.json",
+     "prompt": "Write <, > or =.",
+     "answer": "285 < 672",
+     "accept": [
+      "285 < 672"
+     ],
+     "kind": "text",
+     "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+     "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-6.png",
+     "key_idea": "Compare numbers to 1,000",
+     "source_lesson": {
+      "id": "G2_Compare_numbers_to_1000",
+      "title": "Compare numbers to 1,000",
+      "url": "/lessons/g2-compare-numbers-to-1000/",
+      "week": "W03",
+      "problem": "You Do 1",
+      "helper": "pvt2"
+     }
+    },
+    {
      "id": "G2_NBT_1-standard-pre-3",
      "section": "core",
      "from_items": "lessons/tests/g2-place-value/items.json",
@@ -3968,28 +3994,6 @@
       "week": "W02",
       "problem": "Exit ticket 1",
       "helper": "base10_hto"
-     }
-    },
-    {
-     "id": "G2_NBT_1-standard-pre-6",
-     "section": "core",
-     "from_items": "lessons/tests/g2-place-value/items.json",
-     "prompt": "Write <, > or =.",
-     "answer": "285 < 672",
-     "accept": [
-      "285 < 672"
-     ],
-     "kind": "text",
-     "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
-     "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-6.png",
-     "key_idea": "Compare numbers to 1,000",
-     "source_lesson": {
-      "id": "G2_Compare_numbers_to_1000",
-      "title": "Compare numbers to 1,000",
-      "url": "/lessons/g2-compare-numbers-to-1000/",
-      "week": "W03",
-      "problem": "You Do 1",
-      "helper": "pvt2"
      }
     }
    ],
