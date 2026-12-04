@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "X is before C, so we subtract.",
+   "say": "Check if the smaller symbol is before or after the larger one.",
    "ask": "What are CCL and XC?",
    "look_for": {
     "right": "250; 90",
@@ -106,7 +106,7 @@
    "ask": "What is 456 in Roman numerals?",
    "look_for": {
     "right": "CD; L; VI; CDLVI",
-    "mistake": "Writes CCCC for 400."
+    "mistake": "Writes CCCC for 400: uses the same symbol 4 times."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Which sign goes between CCXL and CCLX?",
    "look_for": {
     "right": "< (240 < 260)",
-    "mistake": "Compares the letters, not the values."
+    "mistake": "Writes =: thinks CCXL and CCLX are equal because they use the same letters."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Why is 40 XL, not XXXX?",
    "look_for": {
     "right": "10; 40: we never write the same symbol 4 times.",
-    "mistake": "Says it is just shorter."
+    "mistake": "Says XXXX is also right: does not know we never write a symbol 4 times."
    }
   }
  ]
