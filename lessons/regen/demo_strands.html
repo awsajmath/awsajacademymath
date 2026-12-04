@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Regenerate demo: Addition and Subtraction, Multiplication and Division, Fractions</title>
+<style>
+@font-face{font-family:Andika;src:url(../player/fonts/andika-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Andika;src:url(../player/fonts/andika-700.woff) format('woff');font-weight:700}
+@font-face{font-family:Lexend;src:url(../player/fonts/lexend-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Lexend;src:url(../player/fonts/lexend-700.woff) format('woff');font-weight:700}
+:root{--navy:#1F4E8C;--purple:#6A3FA0;--orange:#C45500;--red:#C62828;--ink:#111;--line:#d6dce6}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:Andika,sans-serif;color:var(--ink);background:#eef1f5;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:10px;padding:8px 14px;background:#fff;border-bottom:1px solid var(--line);flex:none;flex-wrap:wrap}
+header h1{font-family:Lexend;font-size:17px;margin:0 8px 0 0;color:var(--navy)}
+header label{font-size:13px;color:#444;display:flex;align-items:center;gap:5px}
+select,input{font-family:Andika;font-size:15px;padding:4px 6px;border:1.5px solid #9aa7ba;border-radius:7px;background:#fff}
+input#code{width:64px;font-family:Lexend;font-weight:700;color:var(--navy);text-align:center}
+.btn{font-family:Lexend;font-size:13px;font-weight:700;border:1.6px solid var(--navy);color:var(--navy);background:#fff;border-radius:9px;padding:5px 11px;cursor:pointer}
+.btn.on{background:var(--navy);color:#fff}
+.btn.purple{border-color:var(--purple);color:var(--purple)}.btn.purple.on,.btn.purple.fill{background:var(--purple);color:#fff}
+.tabs{display:flex;gap:6px;margin-left:auto}
+main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
+.note{font-size:12px;color:#666}
+/* problem cards */
+.row4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;height:100%}
+.card{background:#fff;border:2px solid var(--navy);border-radius:10px;display:flex;flex-direction:column;min-height:0;position:relative;overflow:hidden}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;color:#fff;background:var(--navy);font-family:Lexend;font-weight:700;font-size:14px}
+.bar small{font-family:Andika;font-weight:400;font-size:12px;opacity:.9}
+.bar.orig{background:#455a75}.bar.easier{background:#2E7D32}.bar.harder{background:#B23B12}
+.code{background:#fff;color:var(--navy);border-radius:8px;padding:0 7px;font-size:12px}
+.body{flex:1;display:flex;flex-direction:column;padding:10px 12px;min-height:0}
+.story{font-size:17px;color:#333;margin-bottom:2px}
+.prompt{font-size:21px;line-height:1.25;font-weight:700}
+.tx{white-space:pre}.frame.words .tx{white-space:normal}
+.ans{flex-wrap:nowrap;row-gap:6px;padding-bottom:.5em}
+.frame .jb{margin-bottom:.35em}
+.frame{font-size:calc(26px * var(--fs, 1));text-align:center;margin:8px 0;white-space:nowrap;display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:nowrap}
+.frame.words{font-size:21px;white-space:normal;font-weight:700;color:#333}
+.flines{display:flex;flex-direction:column;margin:4px 0}
+.flines .fl{min-width:0}
+.flines .frame{margin:5px 0}
+.pic{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:6px 0}
+.pic svg{width:100%;height:100%}
+.ans{display:flex;justify-content:center;align-items:flex-end;gap:7px;flex-wrap:nowrap;margin-top:auto;padding-top:6px;font-size:24px;white-space:nowrap}
+.pic.focus{flex-direction:column;font-weight:700;flex:1 0 auto}
+.src{font-size:11.5px;color:#666;border-top:1px dashed #bbb;margin-top:8px;padding-top:4px;line-height:1.3}
+.src b{color:#333}
+.ans:has(.cm){padding-bottom:.95em}
+.frame:has(.cm){padding-bottom:.55em}
+.keynote{font-size:12px;color:var(--red);text-align:center;margin-top:3px}
+.keynote.keyans{font-size:14px;font-weight:700;margin-top:6px}
+/* joined digit box (DESIGN_RULES 1): thick outer border, dashed dividers */
+.jb{display:inline-flex;border:2.5px solid #222;border-radius:4px;background:#fff;flex:none}
+.jb .dc{position:relative;display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--red);font-family:Andika}
+.jb .dc+.dc{border-left:2px dashed #888}
+.jb .cm{position:absolute;left:-.17em;bottom:-.42em;font-size:1.7em;line-height:1;color:#111;font-weight:700}
+.jb .pc{position:absolute;left:-.22em;bottom:-.22em;width:.4em;height:.4em;border-radius:50%;border:1.6px solid #555;background:#fff}
+.jb .pc.on{background:var(--red);border-color:var(--red)}
+.jb.sym .dc{color:var(--red)}
+.plus{font-size:1em;align-self:center}
+/* example */
+.ex{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:14px;height:100%}
+.ex .card{border-color:var(--purple)}.ex .bar{background:var(--purple)}
+.steps{background:#faf8fd;border:2px solid var(--purple);border-radius:10px;padding:12px;display:flex;flex-direction:column;min-height:0}
+.steps h3{margin:0 0 8px;font-family:Lexend;font-size:16px;color:var(--purple);display:flex;justify-content:space-between}
+.steps h3 span{font-size:13px;background:#ece5f6;border-radius:9px;padding:2px 9px}
+.st{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:8px;align-items:center;border:1.6px dashed #cfc3e3;border-radius:9px;padding:7px 9px;margin-bottom:7px;min-height:44px;font-size:16px}
+.st .num{width:24px;height:24px;border-radius:50%;border:1.8px solid #b9a8d6;color:#9a87bd;font-family:Lexend;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.st .chg{border-left:2px solid #ddd;padding-left:8px;color:#555;font-size:14px;white-space:nowrap;max-width:190px;overflow:hidden;text-overflow:ellipsis}
+.st.done{border-style:solid;border-color:#ddd;color:#888}.st.done .num{background:#b9a8d6;color:#fff;border-color:#b9a8d6}
+.st.now{border:2px solid var(--orange);background:#fff4ec;color:var(--orange);font-weight:700}.st.now .num{background:var(--orange);border-color:var(--orange);color:#fff}
+.st.now .chg{color:#222;border-color:var(--orange)}
+.st.empty .txt,.st.empty .chg{visibility:hidden}
+.say{font-size:13.5px;color:#1F5FA8;background:#e7f0fb;border-radius:8px;padding:6px 9px;margin:4px 0 8px;min-height:44px}
+.say b{font-family:Lexend;font-size:11px;letter-spacing:.03em;color:#333;display:block}
+.sbtns{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:auto}
+.sbtns .btn{padding:8px}.sbtns .next{grid-column:1/3;background:var(--purple);color:#fff;border-color:var(--purple)}
+/* practice page (A4) */
+.pages{display:flex;gap:18px;justify-content:center;align-items:flex-start;height:100%}
+.pagewrap{width:calc(210mm * var(--s));height:calc(297mm * var(--s));flex:none;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.page{width:210mm;height:297mm;background:#fff;padding:10mm 11mm 12mm;position:relative;display:flex;flex-direction:column;transform:scale(var(--s));transform-origin:0 0}
+.page .top{display:flex;font-size:15px;align-items:flex-end}
+.page .top span.l{flex:1;border-bottom:1.5px solid #222;margin:0 6mm 0 2mm;height:16px}.page .top span.d{width:38mm;border-bottom:1.5px solid #222;margin-left:2mm;height:16px}
+.page h2{font-family:Lexend;font-size:21px;text-align:center;margin:4mm 0 1mm}
+.page .sub{text-align:center;font-size:12.5px;color:#555;margin-bottom:2mm}
+.page .lvl{position:absolute;right:11mm;top:22mm;font-family:Lexend;font-size:12px;border:1.5px solid var(--navy);color:var(--navy);border-radius:10px;padding:1px 9px}
+.page .keytag{position:absolute;left:11mm;top:22mm;font-family:Lexend;font-size:12px;background:var(--red);color:#fff;border-radius:10px;padding:1px 9px}
+.page .rule{border-top:2px solid #222;margin:0 0 3mm}
+.page .grid{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:3mm;min-height:0}
+.page .pc2{border:1.6px solid var(--navy);padding:2.5mm 3.5mm;position:relative;display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.page .n{display:inline-flex;width:7mm;height:7mm;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:14px;align-items:center;justify-content:center;flex:none;margin-bottom:1mm}
+.page .stars{position:absolute;right:3mm;top:2.5mm;color:#E0A100;font-size:14px;letter-spacing:1px}
+.page .prompt{font-size:17px}.page .story{font-size:14px}.page .frame{font-size:20px;margin:1mm 0}.page .frame.words{font-size:16px}
+.page .ans{font-size:19px}
+.page .keynote{font-size:10.5px;line-height:1.15;margin-top:1px}
+.page .pic{padding:2px 0}
+.page .secband{grid-column:1/3;font-family:Lexend;font-weight:700;font-size:13px;color:#333;border-bottom:1.5px solid #999;padding:1mm 0}
+.page .foot{position:absolute;left:11mm;right:11mm;bottom:4mm;font-size:10px;color:#888;display:flex;justify-content:space-between}
+.printbar{position:absolute;right:16px;bottom:14px;display:flex;gap:8px}
+@media print{
+  header,.printbar,.notprint{display:none!important} body{background:#fff} main{padding:0;overflow:visible}
+  .pages{display:block}.pagewrap{--s:1!important;box-shadow:none;page-break-after:always}
+  @page{size:A4;margin:0}
+}
+/* fraction answer (provisional; see handoff/regen-strands/STATUS.md): numerator and denominator joined boxes stacked with a bar */
+.fr{display:inline-flex;flex-direction:column;align-items:center;gap:.12em;vertical-align:middle}
+.fr .fnum{font-weight:400;line-height:1;padding:.05em 0}
+.fr .bar2{height:.14em;min-height:3px;background:#222;border-radius:2px;align-self:stretch}
+.mixed{display:inline-flex;align-items:center;gap:.25em}
+.frame .ftext{display:inline-flex;flex-direction:column;align-items:center;line-height:1;font-size:.8em;vertical-align:middle}
+.frame .fcm{display:inline-block;transform:translateY(.42em)}
+.frame .ftext i{font-style:normal;border-top:2.5px solid #222;padding-top:2px;align-self:stretch;text-align:center}
+.strand{font-size:12px;color:#fff;background:#6A3FA0;border-radius:8px;padding:1px 8px;margin-left:6px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Regenerate demo: strands</h1>
+  <label>Type <select id="type"></select></label>
+  <label>Option <select id="opt"></select></label>
+  <label>Version code <input id="code" value="v7" aria-label="Version code"></label>
+  <button class="btn" id="newcode" title="A new code makes new problems">New code</button>
+  <div class="tabs">
+    <button class="btn" data-view="types">Original, Same, Easier, Harder</button>
+    <button class="btn purple" data-view="example">Example</button>
+    <button class="btn" data-view="practice">Practice page + key</button>
+    <button class="btn" id="keybtn">Show key</button>
+  </div>
+</header>
+<main id="main"><p class="note">Loading ...</p></main>
+<script src="regen.js"></script>
+<script>
+'use strict';
+// Strand plug-ins live in lessons/regen/strands/<name>.js. A file that is not there yet is skipped.
+// Add ?strands=a,b to load other names. Every type they register shows in the Type menu.
+const STRAND_FILES = ['addsub', 'multdiv', 'fractions'];
+const CPV = new Set(Object.keys(Regen.TYPES));
+const owner = {};
+const LEVEL_NAME = { original: 'Original', same: 'Same', easier: 'Easier', harder: 'Harder' };
+const q = new URLSearchParams(location.search);
+const st = { type: q.get('type') || '', opt: +(q.get('opt') || 0), code: q.get('code') || 'v7', view: q.get('view') || 'types', key: q.get('key') === '1', step: +(q.get('step') || 1) };
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+function loadScript(src) {
+  return new Promise((res) => { const s = document.createElement('script'); s.src = src; s.onload = () => res(true); s.onerror = () => res(false); document.head.appendChild(s); });
+}
+
+// ---- joined digit boxes (one per number), sized for the grade, shrunk only to fit one line
+function boxHTML(b, fill, cm, key) {
+  if (b.symbol) return '<span class="jb sym" style="font-size:' + cm * 0.62 + 'cm"><span class="dc" style="width:' + cm + 'cm;height:' + cm * 1.15 + 'cm">' + (key ? esc(fill) : '') + '</span></span>';
+  let h = '<span class="jb" style="font-size:' + cm * 0.62 + 'cm">';
+  for (let i = 0; i < b.n; i++) {
+    let mark = '';
+    if (i > 0 && b.commas.indexOf(i - 1) >= 0) mark += '<span class="cm">,</span>';
+    if (i > 0 && b.point) mark += '<span class="pc' + (key && b.pointAt === i - 1 ? ' on' : '') + '"></span>';
+    h += '<span class="dc" style="width:' + cm + 'cm;height:' + cm * 1.15 + 'cm">' + mark + (key ? esc(fill[i]) : '') + '</span>';
+  }
+  return h + '</span>';
+}
+// answer format: meta.format 'fraction' = [numerator, denominator]; 'mixed' = [whole, numerator, denominator]
+function fmtOf(p) { return (p.meta && p.meta.format) || 'number'; }
+function slotsOf(p) { const f = fmtOf(p); return f === 'fraction' || f === 'mixed' || f === 'fractions' ? 1 : p.boxes.length; }
+function answerText(p) { return (p.meta && p.meta.answerText) || p.answer; }
+function fracHTML(p, i, cm, key) {
+  return '<span class="fr">' + boxHTML(p.boxes[i], p.answerParts[i], cm, key) + '<span class="bar2"></span>' + boxHTML(p.boxes[i + 1], p.answerParts[i + 1], cm, key) + '</span>';
+}
+function answerHTML(p, key, scale, avail) {
+  const f = fmtOf(p);
+  let cm = p.boxSize * (scale || 1);
+  if (f === 'fraction' || f === 'mixed') {
+    const wide = Math.max(p.boxes[p.boxes.length - 1].n, p.boxes[p.boxes.length - 2].n) + (f === 'mixed' ? p.boxes[0].n + 0.4 : 0);
+    if (avail) cm = Math.min(cm, avail / wide / 37.8);
+    return f === 'fraction' ? fracHTML(p, 0, cm, key) : '<span class="mixed">' + boxHTML(p.boxes[0], p.answerParts[0], cm, key) + fracHTML(p, 1, cm, key) + '</span>';
+  }
+  if (f === 'pairs') { // multdiv G5 factor pairs: one "[] × []" row per pair, top to bottom (2 columns past 3 rows); rows not needed stay blank
+    const rows = p.boxes.length / 2, cols = rows > 3 ? 2 : 1;
+    let h = '';
+    for (let i = 0; i < p.boxes.length; i += 2) h += '<span style="display:flex;align-items:center;gap:.25em">' + boxHTML(p.boxes[i], p.answerParts[i], cm, key) + '<span class="plus">×</span>' + boxHTML(p.boxes[i + 1], p.answerParts[i + 1], cm, key) + '</span>';
+    return '<span style="display:inline-grid;grid-auto-flow:column;grid-template-rows:repeat(' + Math.ceil(rows / cols) + ',auto);gap:.3em 1.2em">' + h + '</span>';
+  }
+  if (f === 'fractions') { // a list of fractions: meta.groups = [[numerator index, denominator index], ...]
+    const groups = p.meta.groups || p.boxes.map((b, i) => [2 * i, 2 * i + 1]).slice(0, p.boxes.length / 2);
+    return groups.map((g) => fracHTML(p, g[0], cm, key)).join('<span class="plus">,</span>');
+  }
+  const total = p.boxes.reduce((a, b) => a + b.n, 0) + (p.boxes.length - 1) * 0.8;
+  if (avail) cm = Math.min(cm, avail / total / 37.8);
+  const join = (p.meta && p.meta.join) || (p.answer.indexOf(' + ') >= 0 ? '+' : ',');
+  return p.boxes.map((b, i) => boxHTML(b, p.answerParts[i], cm, key)).join('<span class="plus">' + esc(join) + '</span>');
+}
+// a fraction written a/b in the frame text is drawn stacked
+// (a comma right after a stacked fraction sits low, by the denominator, so it does not read as an apostrophe)
+function textHTML(s) { return s ? '<span class="tx">' + esc(s).replace(/(\d+)\/(\d+)(,?)/g, (m, a, b, c) => '<span class="ftext"><span>' + a + '</span><i>' + b + '</i></span>' + (c ? '<span class="fcm">,</span>' : '')) + '</span>' : ''; }
+function frameHTML(p, key, cm, avail) {
+  if (!p.frame) return '';
+  // several lines (a fact family): each line is its own equation, one under the other; its [] take the next boxes in order
+  if (p.frame.indexOf('\n') >= 0) {
+    let k = 0;
+    return '<div class="flines">' + p.frame.split('\n').map((line) => {
+      const h = line.split('[]').length - 1;
+      const sub = Object.assign({}, p, { frame: line, boxes: p.boxes.slice(k, k + h), answerParts: p.answerParts.slice(k, k + h), answer: '', meta: Object.assign({}, p.meta, { format: 'number' }) });
+      k += h;
+      return '<div class="fl">' + frameHTML(sub, key, cm, avail) + '</div>';
+    }).join('') + '</div>';
+  }
+  const holes = p.frame.split('[]').length - 1;
+  // a box written as part of a fraction in the frame ("[]/6", "3/[]") is drawn stacked: box over the number, or number over the box
+  const stackHole = (bits, i, box) => {
+    const after = /^\/(\d+)/.exec(bits[i + 1]), before = /(\d+)\/$/.exec(bits[i]);
+    if (after) { bits[i + 1] = bits[i + 1].slice(after[0].length); return '<span class="fr">' + box + '<span class="bar2"></span><span class="fnum">' + after[1] + '</span></span>'; }
+    if (before) { bits[i] = bits[i].slice(0, -before[0].length); return '<span class="fr"><span class="fnum">' + before[1] + '</span><span class="bar2"></span>' + box + '</span>'; }
+    return box;
+  };
+  if (holes === 1) {
+    const bits = p.frame.split('[]');
+    const room = null; // fitLines() scales the whole line after drawing
+    const box = stackHole(bits, 0, answerHTML(p, key, cm, room));
+    return '<div class="frame">' + textHTML(bits[0]) + box + textHTML(bits[1]) + '</div>';
+  }
+  if (holes > 1 && holes === p.boxes.length) {
+    const bits = p.frame.split('[]'), room = null;
+    const boxes = bits.slice(0, holes).map((t, i) => stackHole(bits, i, answerHTML(Object.assign({}, p, { boxes: [p.boxes[i]], answerParts: [p.answerParts[i]], answer: '' }), key, cm, room)));
+    return '<div class="frame">' + bits.map((t, i) => i < holes ? '<span style="display:inline-flex;align-items:center;gap:8px;flex:none">' + textHTML(t) + boxes[i] + '</span>' : textHTML(t)).join('') /* the text before a box wraps with its box ("r [ ]" stays together) */ + '</div>';
+  }
+  return '<div class="frame' + (p.frame.length > 28 ? ' words' : '') + '">' + textHTML(p.frame) + '</div>';
+}
+function inFrame(p) { const h = p.frame ? p.frame.split('[]').length - 1 : 0; return h === 1 || (h > 1 && h === p.boxes.length); }
+function problemHTML(p, opts) {
+  opts = opts || {};
+  // the key draws meta.keyPicture (a finished picture, answer parts in red) when the type gives one
+  if (opts.key && p.meta && p.meta.keyPicture) p = Object.assign({}, p, { picture: p.meta.keyPicture });
+  const cm = opts.scale || 1, big = !p.picture;
+  const fr = frameHTML(p, opts.key, cm * (big ? 1.25 : 1), opts.avail);
+  return (p.story ? '<div class="story">' + esc(p.story) + '</div>' : '') +
+    '<div class="prompt">' + esc(p.prompt) + '</div>' + (big ? '' : fr) +
+    (p.picture ? '<div class="pic">' + p.picture + '</div>' : '<div class="pic focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="frame">' + textHTML(p.focus) + '</div>' : '') + '</div>') +
+    (inFrame(p) ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
+    (opts.key && opts.answerLine ? '<div class="keynote keyans">Answer: ' + esc(p.key.answer) + '</div>' : '') +
+    (opts.key && p.key.mistake ? '<div class="keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '');
+}
+// Options: def.demo = [{label, params, values, src}] (the lesson's own problems); else one option per grade.
+function optionsOf(type) {
+  const def = Regen.TYPES[type];
+  if (def.demo && def.demo.length) return def.demo;
+  return def.grades.map((g) => ({ label: g + ', ' + def.label, params: { grade: g }, values: null, src: 'no lesson problem given: a Same problem (code v1) stands in' }));
+}
+function current() { const o = optionsOf(st.type); return o[Math.min(st.opt, o.length - 1)]; }
+function original(o) { return o.values ? Regen.build(st.type, o.params, o.values) : Regen.generate(st.type, o.params, 'same', 'v1'); }
+
+function renderTypes() {
+  const o = current(), orig = original(o);
+  // avoid: a new version never repeats the lesson's own problem
+  const P = Object.assign({}, o.params, { avoid: [Regen.signature(orig)] });
+  const cards = [['original', orig]].concat(['same', 'easier', 'harder'].map((lv) => [lv, Regen.generate(st.type, P, lv, st.code)]));
+  $('#main').innerHTML = '<div class="row4">' + cards.map(([lv, p]) => {
+    return '<div class="card"><div class="bar ' + (lv === 'original' ? 'orig' : lv) + '"><span>' + LEVEL_NAME[lv] + ' <small>' + esc(p.gradeLabel) + '</small></span>' +
+      (lv === 'original' ? '<small>lesson problem</small>' : '<span class="code">' + esc(p.code) + '</span>') + '</div>' +
+      '<div class="body">' + problemHTML(p, { key: st.key, answerLine: true, scale: 0.85, avail: 290 }) +
+      '<div class="src">' + (lv === 'original' ? '<b>Source:</b> ' + esc(o.src || '') : '<b>Answer:</b> ' + esc(answerText(p)) + ' · <b>boxes:</b> ' + p.answerDigits.join(' + ') + ' · tier ' + p.tier) + '</div></div></div>';
+  }).join('') + '</div>';
+}
+function renderExample() {
+  const o = current(), p = Regen.example(st.type, o.params, st.code), n = p.steps.length, k = Math.max(1, Math.min(st.step, n));
+  const done = k === n;
+  const rows = p.steps.map((s, i) => '<div class="st ' + (i + 1 < k ? 'done' : i + 1 === k ? 'now' : 'empty') + '"><span class="num">' + (i + 1) + '</span><span class="txt">' + esc(s.text) + '</span><span class="chg">' + esc(s.change) + '</span></div>').join('');
+  $('#main').innerHTML = '<div class="ex"><div class="card"><div class="bar"><span>Example: watch first <small>' + esc(p.gradeLabel) + '</small></span><button class="btn" style="padding:2px 10px" onclick="st.view=\'types\';render()">Back to the problem</button></div>' +
+    '<div class="body">' + problemHTML(p, { key: done, scale: 1, avail: 520 }) + '</div></div>' +
+    '<div class="steps"><h3>Show steps <span>Step ' + k + ' of ' + n + '</span></h3>' + rows +
+    '<div class="say"><b>SAY</b>' + esc(p.steps[k - 1].say) + '</div>' +
+    '<div class="sbtns"><button class="btn next" id="nx">' + (done ? 'Done' : 'Next step →') + '</button><button class="btn purple" id="bk">← Back a step</button><button class="btn purple" id="so">Start over</button></div></div></div>';
+  $('#nx').onclick = () => { if (st.step < n) { st.step++; render(); } };
+  $('#bk').onclick = () => { if (st.step > 1) { st.step--; render(); } };
+  $('#so').onclick = () => { st.step = 1; render(); };
+}
+function pageHTML(pg, o, key) {
+  const title = Regen.TYPES[st.type].label, grade = Regen.GRADE_LABEL[o.params.grade];
+  return '<div class="pagewrap"><div class="page">' +
+    '<div class="top">Name:<span class="l"></span>Date:<span class="d"></span></div>' +
+    (key ? '<span class="keytag">Key</span>' : '') + '<span class="lvl">' + (pg.level === 'mixed' ? 'Mixed' : LEVEL_NAME[pg.level]) + '</span>' +
+    '<h2>Practice page</h2><div class="sub">' + esc(title) + ' · ' + esc(o.label.replace(/^(PK|K|G\d), /, '')) + ' · ' + pg.count + ' problems, easy to hard</div><div class="rule"></div>' +
+    '<div class="grid" style="grid-template-rows:repeat(' + Math.ceil(pg.count / 2) + ',minmax(0,1fr))">' +
+    pg.problems.map((p) => '<div class="pc2"><span class="n">' + p.number + '</span><span class="stars">' + '★'.repeat(p.stars) + '</span>' + problemHTML(p, { key: key, scale: 0.7, avail: 300 }) + '</div>').join('') +
+    '</div><div class="foot"><span>' + esc(grade) + ' · Practice page' + (key ? ' · Key' : '') + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
+}
+function renderPractice() {
+  const o = current(), pg = Regen.practicePage([{ type: st.type, params: o.params }], { count: 8, level: 'mixed' }, st.code);
+  const avail = $('#main').clientHeight - 6, s = Math.min(0.62, avail / 1123);
+  $('#main').innerHTML = '<div class="pages" style="--s:' + s.toFixed(3) + '">' + pageHTML(pg, o, false) + pageHTML(pg, o, true) + '</div>' +
+    '<div class="printbar notprint"><button class="btn" onclick="window.print()">Print PDF + key</button></div>';
+}
+function fitPictures() {
+  document.querySelectorAll('.pic svg').forEach((svg) => {
+    const w = +svg.getAttribute('width'), h = +svg.getAttribute('height');
+    svg.style.maxWidth = (w * 2.2) + 'px'; svg.style.maxHeight = (h * 2.2) + 'px';
+  });
+}
+function render() {
+  document.querySelectorAll('[data-view]').forEach((b) => b.classList.toggle('on', b.dataset.view === st.view));
+  $('#keybtn').classList.toggle('on', st.key); $('#keybtn').style.display = st.view === 'types' ? '' : 'none';
+  $('#code').value = st.code;
+  if (!st.type) { $('#main').innerHTML = '<p>No strand types are registered yet.</p>'; return; }
+  try {
+    if (st.view === 'example') renderExample(); else if (st.view === 'practice') renderPractice(); else renderTypes();
+  } catch (e) { $('#main').innerHTML = '<p>' + esc(e.message) + '</p>'; }
+  fitPictures();
+  fitLines();
+  fitCells();
+}
+// A practice-page cell is a fixed share of the A4 page: when its problem is too tall
+// (a list of stacked fractions, a wrapped answer row), shrink the answer row (boxes together, never one box alone) until it fits.
+// The key uses the same boxes as the student page (DESIGN_RULES 1), so problem n gets the same size on both pages.
+function fitCells() {
+  const pages = [...document.querySelectorAll('.page')].map((pg) => [...pg.querySelectorAll('.pc2')]);
+  const rowOf = (c) => c.querySelector('.ans') || (c.querySelector('.frame .jb') && c.querySelector('.frame .jb').closest('.frame'));
+  const fit = (c) => {
+    const a = rowOf(c); if (!a) return 1;
+    let z = +a.style.zoom || 1;
+    for (let i = 0; c.scrollHeight > c.clientHeight + 1 && i < 8; i++) { z *= 0.9; a.style.zoom = z.toFixed(3); }
+    return z;
+  };
+  (pages[0] || []).forEach((c, i) => {
+    const twins = pages.map((cells) => cells[i]).filter(Boolean), z = Math.min(...twins.map(fit));
+    twins.forEach((t) => { const a = rowOf(t); if (a) a.style.zoom = z.toFixed(3); });
+  });
+}
+// Every equation line and answer row stays on one line inside its card (DESIGN_RULES 1 and 3):
+// shrink the whole line (text and boxes together) until it fits; only below 70% may the
+// answer boxes wrap, and then only between boxes, never inside one.
+function fitLines() {
+  document.querySelectorAll(".frame:not(.words), .ans").forEach((el) => {
+    el.style.zoom = ''; el.style.flexWrap = 'nowrap';
+    const par = el.parentElement, cs = getComputedStyle(par);
+    const avail = par.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 2;
+    const kids = [...el.children];
+    if (!kids.length || avail <= 0) return;
+    const L = Math.min(...kids.map((k) => k.offsetLeft)), R = Math.max(...kids.map((k) => k.offsetLeft + k.offsetWidth));
+    const need = R - L;
+    if (need <= avail) return;
+    let z = avail / need;
+    // a row of answer boxes may wrap below 70%, an equation holding boxes only below 55% (it reads best on one line);
+    // they wrap between their parts, never inside a box
+    const minZ = el.classList.contains('ans') ? 0.7 : 0.55;
+    if (z < minZ && (el.classList.contains('ans') || el.querySelector('.jb'))) {
+      el.style.flexWrap = 'wrap'; el.style.rowGap = el.querySelector('.cm') ? '26px' : '10px'; // room for a comma under a box
+      z = Math.min(1, avail / Math.max(...kids.map((k) => k.offsetWidth)), Math.max(minZ, z));
+    }
+    el.style.zoom = z.toFixed(3);
+  });
+}
+function fillOpts() {
+  const o = optionsOf(st.type);
+  $('#opt').innerHTML = o.map((x, i) => '<option value="' + i + '">' + esc(x.label) + '</option>').join('');
+  $('#opt').value = Math.min(st.opt, o.length - 1);
+}
+(async function () {
+  const names = (q.get('strands') ? q.get('strands').split(',') : []).concat(STRAND_FILES);
+  for (const n of names.filter((x, i) => names.indexOf(x) === i)) {
+    const before = new Set(Object.keys(Regen.TYPES));
+    if (await loadScript('strands/' + n + '.js')) Object.keys(Regen.TYPES).forEach((t) => { if (!before.has(t)) owner[t] = n; });
+  }
+  const types = Object.keys(Regen.TYPES).filter((t) => !CPV.has(t));
+  if (!st.type || types.indexOf(st.type) < 0) st.type = types[0] || '';
+  $('#type').innerHTML = types.map((t) => '<option value="' + t + '">' + esc(owner[t] + ': ' + Regen.TYPES[t].label) + '</option>').join('');
+  $('#type').value = st.type;
+  if (st.type) fillOpts();
+  $('#type').onchange = (e) => { st.type = e.target.value; st.opt = 0; st.step = 1; fillOpts(); render(); };
+  $('#opt').onchange = (e) => { st.opt = +e.target.value; st.step = 1; render(); };
+  $('#code').onchange = (e) => { try { st.code = Regen.codeOf(e.target.value); st.step = 1; } catch (err) { alert(err.message); } render(); };
+  $('#newcode').onclick = () => { st.code = 'v' + (Regen.parseCode(st.code) + 1); st.step = 1; render(); };
+  $('#keybtn').onclick = () => { st.key = !st.key; render(); };
+  document.querySelectorAll('[data-view]').forEach((b) => { b.onclick = () => { st.view = b.dataset.view; st.step = 1; render(); }; });
+  window.addEventListener('resize', () => { if (st.view === 'practice') render(); });
+  render();
+  document.body.dataset.ready = '1';
+})();
+</script>
+</body>
+</html>

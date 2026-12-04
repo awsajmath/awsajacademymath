@@ -1093,7 +1093,9 @@
       boxSize: ['PK', 'K'].indexOf(P.grade) >= 0 ? 2.0 : ['G1', 'G2'].indexOf(P.grade) >= 0 ? 1.5 : 1.2,
       steps: core.steps, meta: core.meta, leak: core.leak || '', readAloud: [core.story, core.prompt, (core.frame || '').replace(/\[\]/g, 'blank')].filter(Boolean).join(' ')
     };
-    p.key = { answer: a.answer, parts: a.answerParts, mistake: core.mistake || '' };
+    // A teacher-readable answer (a mixed number reads "2 3/4", not the joined "2/3/4") wins when the type gives one.
+    if (core.meta && core.meta.answerText) p.answer = String(core.meta.answerText);
+    p.key = { answer: p.answer, parts: a.answerParts, mistake: core.mistake || '' };
     if (core.choices) choiceAnswer(p, core.choices);
     return p;
   }
@@ -1103,6 +1105,13 @@
   // style 'circle' (core.choices.style = 'circle', from params.form 'circle' on count, compare, digitvalue): the items
   // sit big, side by side on one line, no letters, and the student circles one; the answer is the item itself and
   // the key names the mistake behind each wrong item.
+  // canHarder(problem): false when the problem shown already sits on the hardest tier.
+  // canHarder(type, params): false when the lesson problem's own Same tier is the hardest one.
+  function canHarder(a, params) {
+    if (a && typeof a === 'object') return a.canHarder != null ? !!a.canHarder : true;
+    var lt = levelTier(a, norm(params), 'same');
+    return lt.same < lt.list.length - 1;
+  }
   var LETTERS = ['A', 'B', 'C', 'D'];
   function choiceAnswer(p, ch) {
     if (!ch.items || ch.items.length < 2 || ch.items.length > 4) throw new Error('choices need 2 to 4 items');
@@ -1140,7 +1149,7 @@
       var p = finish(type, P, level, lt.index, code, core);
       p.canEasier = lt.index > 0;
       if (P.avoid && P.avoid.indexOf(sig(p)) >= 0) continue;
-      if (!leaks(p)) { p.values = v; return p; }
+      if (!leaks(p)) { p.values = v; p.canEasier = lt.index > 0; p.canHarder = lt.index < lt.list.length - 1; return p; }
     }
     throw new Error('Could not make a safe ' + type + ' problem');
   }
@@ -1148,7 +1157,7 @@
   function build(type, params, values) {
     var P = norm(params); P.story = false;
     var core = T[type].build(values, P), p = finish(type, P, 'original', P.tier != null ? P.tier : null, 'original', core);
-    p.values = values; p.canEasier = canEasier(type, P);
+    p.values = values; p.canEasier = canEasier(type, P); p.canHarder = canHarder(type, P);
     return p;
   }
   function example(type, params, seed) {
@@ -1189,7 +1198,7 @@
     list: function () { return Object.keys(T).map(function (k) { return { type: k, label: T[k].label, grades: T[k].grades }; }); },
     tiers: function (type, params) { return tiersFor(type, norm(params)); },
     levelTier: function (type, params, level) { var lt = levelTier(type, norm(params), level); return { index: lt.index, same: lt.same }; },
-    generate: generate, build: build, example: example, practicePage: practicePage, canEasier: canEasier, tierFor: tierFor, sizeOf: sizeOf,
+    generate: generate, build: build, example: example, practicePage: practicePage, canEasier: canEasier, canHarder: canHarder, tierFor: tierFor, sizeOf: sizeOf,
     parseCode: parseCode, codeOf: codeOf, studentText: studentText, signature: sig,
     util: { fmt: fmt, words: words, roundTo: roundTo, mulberry: mulberry, fnv: fnv }
   };
