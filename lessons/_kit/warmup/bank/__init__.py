@@ -35,6 +35,11 @@ Print sizes (Tim, 4 Dec): every paper fits ONE page at the minimum sizes (answer
   big and swaps the lowest-priority card when a page would not fit. Clocks: ONLY lessons/_kit/clock.py clock_svg(h, m,
   key=...) (hour hand blue and short, minute hand red and long); key=True only on PK4 to G2 Support papers.
 
+PER-GRADE MODULES (4 Dec, so grades can be written in parallel): bank/<bank>_grade_<g>.py, g one of pk, k, g1 ... g5
+(e.g. fdp_grade_g4.py) owns ALL of that bank's lessons of that grade: skill_of, make and solve go to it for that grade,
+and it may define REVIEW/DOMAIN_NAME/review for content of its grade. It may import and reuse the base module
+(from . import fdp as base) for skills the base already makes. Items it makes are tagged item['gmod'] so solve finds it.
+
 A bank that has not been written yet falls back to the pilot's generic generators (items.other), marked
 item['fallback'] = True; verify.py counts these.
 """
@@ -46,12 +51,69 @@ from .. import items as I
 _CACHE = {}
 
 
+def _mod(modname):
+    try:
+        return importlib.import_module(f'{__name__}.{modname}')
+    except ModuleNotFoundError as e:
+        if e.name != f'{__name__}.{modname}': raise
+        return None
+
+
+class _Bank:
+    """A bank and its per-grade modules (Phase 2, written in parallel): bank/<name>_grade_<g>.py (g: pk, k, g1 ... g5)
+    owns the bank's lessons of that grade. It defines SKILLS, skill_of, make and solve, and may define REVIEW,
+    DOMAIN_NAME and review for content of its grade. Anything a grade module does not define falls to bank/<name>.py."""
+
+    def __init__(self, name, base):
+        self.name, self.base, self.grades = name, base, {}
+        for g in I.G_ORDER:
+            m = _mod(f'{name}_grade_{g.lower()}')
+            if m is not None: self.grades[g] = m
+        self.SKILLS = dict(getattr(base, 'SKILLS', {}) or {})
+        self.REVIEW = dict(getattr(base, 'REVIEW', {}) or {})
+        self.DOMAIN_NAME = dict(getattr(base, 'DOMAIN_NAME', {}) or {})
+        for g, m in self.grades.items():
+            self.SKILLS.update(getattr(m, 'SKILLS', {}) or {})
+            self.DOMAIN_NAME.update(getattr(m, 'DOMAIN_NAME', {}) or {})
+            for d, g0 in (getattr(m, 'REVIEW', {}) or {}).items():
+                if d not in self.REVIEW or I.G_ORDER.index(g0) < I.G_ORDER.index(self.REVIEW[d]): self.REVIEW[d] = g0
+
+    def __getattr__(self, a):
+        if self.base is None: raise AttributeError(a)
+        return getattr(self.base, a)
+
+    def _tag(self, it, m):
+        it['gmod'] = m.__name__.rsplit('.', 1)[-1]
+        return it
+
+    def skill_of(self, title, grade):
+        m = self.grades.get(grade)
+        if m is not None: return m.skill_of(title, grade)
+        if self.base is None: raise NotImplementedError(self.name)
+        return self.base.skill_of(title, grade)
+
+    def make(self, skill, grade, level, rng, title=''):
+        m = self.grades.get(grade)
+        if m is not None: return self._tag(m.make(skill, grade, level, rng, title), m)
+        if self.base is None: raise NotImplementedError(self.name)
+        return self.base.make(skill, grade, level, rng, title)
+
+    def review(self, domain, grade, level, rng):
+        m = self.grades.get(grade)
+        if m is not None and hasattr(m, 'review') and domain in (getattr(m, 'REVIEW', {}) or {}):
+            return self._tag(m.review(domain, grade, level, rng), m)
+        if self.base is None: raise NotImplementedError(self.name)
+        return self.base.review(domain, grade, level, rng)
+
+    def solve(self, item):
+        if item.get('gmod'): return _mod(item['gmod']).solve(item)
+        return self.base.solve(item)
+
+
 def get(name):
     if name not in _CACHE:
-        try:
-            _CACHE[name] = importlib.import_module(f'{__name__}.{name}')
-        except ModuleNotFoundError:
-            _CACHE[name] = None
+        base = _mod(name) if name else None
+        _CACHE[name] = _Bank(name, base) if name else None
     return _CACHE[name]
 
 

@@ -515,12 +515,20 @@ def _fact_item(n, f, slug, kind):
     elif form == 'count':
         prompt, display = 'How many?', 'picture'
     elif form == 'mental':
-        prompt, display = e.replace('□', '___'), 'sentence'
+        # a mental skill (MIXED_SKILLS.md). The blank at the end: one line like any fact ("553 + 10 ="). The blank
+        # anywhere else: "Fill in the box." over the sentence with the box in it, so the card does not print the
+        # sentence twice (the prompt and its answer line). No blank ("100 more than 971"): the box after it.
+        line = e.replace('□', '___').strip()
+        if line.endswith('= ___') and line.count('___') == 1: prompt, display = line[:-4].rstrip(), 'sign'
+        elif '___' in line: prompt, display = 'Fill in the box.', 'sentence'
+        else: prompt, display = line, 'sign'
     else:
         prompt, display = (e if form == 'seq' else f'{e} ='), 'sign'
+    line = e.replace('□', '___').strip() if form == 'mental' else prompt
+    said = line if display == 'sentence' else prompt
     it = {'id': f'{slug}-{kind}-f{n}', 'n': n, 'prompt': prompt, 'kind': 'number', 'boxes': ndig(f['answer']),
-          'display': display, 'read_aloud': f'Say: "{prompt.replace("=", "equals").replace("÷", "divided by").replace("×", "times")}"',
-          'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'}, 'answer_line': prompt if '___' in prompt else None,
+          'display': display, 'read_aloud': f'Say: "{said.replace("___", "blank").replace("=", "equals").replace("÷", "divided by").replace("×", "times")}"',
+          'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'}, 'answer_line': line if display == 'sentence' else None,
           'fluency': {'stage': f['stage'], 'name': f['stage_name'], 'source': f['src'], 'role': f['role']},
           'answer': f['answer'], 'paper_answer': f['answer']}
     st = f['steps'] if f.get('steps') else STEPS.steps_fact(f)

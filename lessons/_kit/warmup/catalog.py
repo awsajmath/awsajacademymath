@@ -69,6 +69,7 @@ def _infer_strand(title, ccss, grade):
 
 
 def _bank(strand, title, ccss):
+    if re.search(r'times-tables?\b', title, re.I): return 'muldiv'      # filed under Measurement in prereq.json
     if re.search(r'percent', title, re.I) and not re.search(r'pie', title, re.I): return 'fdp'
     if re.search(r'pie chart|line plot', title, re.I): return 'stats'
     if ALGEBRA.search(title) or re.search(r'\b\d\.(EE|RP)\.', ccss or ''):
