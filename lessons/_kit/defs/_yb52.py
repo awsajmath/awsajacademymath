@@ -83,6 +83,15 @@ def _sym(kind, cx, cy, s, col, part=1.0):
         body = f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{h * 0.9:.1f}" fill="{col}" {st}/>'
     if part >= 1:
         return body
+    # a half symbol drawn as its own shape (no clipPath): a clipPath id repeated on the slide, the answer slide and the
+    # sheet points at a hidden copy in the player, and the half then shows as a whole symbol with a line (picture audit G1)
+    if abs(part - 0.5) < 1e-9 and kind != "star":
+        if kind == "square":
+            return f'<rect x="{cx - h * 0.85:.1f}" y="{cy - h * 0.85:.1f}" width="{h * 0.85:.1f}" height="{s * 0.85:.1f}" fill="{col}" {st}/>'
+        if kind == "triangle":
+            return f'<polygon points="{cx:.1f},{cy - h * 0.9:.1f} {cx:.1f},{cy + h * 0.8:.1f} {cx - h * 0.95:.1f},{cy + h * 0.8:.1f}" fill="{col}" {st}/>'
+        r = h * 0.9
+        return f'<path d="M{cx:.1f} {cy - r:.1f} A{r:.1f} {r:.1f} 0 0 0 {cx:.1f} {cy + r:.1f} Z" fill="{col}" {st}/>'
     _CLIP[0] += 1
     cid = f"pc52_{_CLIP[0]}"
     return (f'<clipPath id="{cid}"><rect x="{cx - h - 2:.1f}" y="{cy - h - 2:.1f}" width="{s * part + 2:.1f}" height="{s + 4:.1f}"/></clipPath>'

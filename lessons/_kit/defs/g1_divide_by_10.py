@@ -5,7 +5,7 @@ number line in jumps of 10, plates for sharing, plain dirham coins (Qatari money
 Separate from G3_Divide_by_10 (a different lesson for Grade 3; slug g1-divide-by-10)."""
 import svg
 from lessons import BOX, SBOX, coins_svg, _gd
-from defs._yb02 import eq, eqs, calc, picks, W, guides, plates, array, DRAW, RED, GRN, YEL, BLUE
+from defs._yb02 import eq, eqs, calc, picks, W, guides, plates, share_start, array, DRAW, RED, GRN, YEL, BLUE
 from defs.g1_recognise_equal_groups import grp, rod_row, tens_rows, nline10, TF, EG
 
 _F = 'font-family="Andika, sans-serif"'
@@ -47,7 +47,7 @@ L = dict(
         dict(prompt="40 candies. 10 go in each jar. How many jars?", svg=tens_rows(4, r=10, gap=26),
              work=eq("{B} groups of 10") + eq("40 ÷ 10 = {B}"), a="4 groups of 10 · 40 ÷ 10 = 4 jars",
              notes="DO: Ring each row of 10: 'One jar, two, three, four.' SAY: '40 in groups of 10 makes 4 groups. 40 ÷ 10 = 4. ÷ means divide.'"),
-        dict(prompt="30 cookies. Share them between 10 plates.", svg=plates(10, 3, r=9, per_row=5),
+        dict(prompt="30 cookies. Share them between 10 plates.", svg=share_start(30, 10, r=9, per_row=5),
              work=eq("{B} on each plate") + eq("30 ÷ 10 = {B}"), a="3 on each plate · 30 ÷ 10 = 3",
              notes="THINK ALOUD: 'Give 1 to each plate: that is 10. Again: 20. Again: 30. Each plate has 3.' SAY: '30 shared between 10 is 3 each. 30 ÷ 10 = 3.'"),
     ],

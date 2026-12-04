@@ -62,7 +62,7 @@ L = dict(
         dict(stars=1, prompt="A pencil costs 25 dh. A ruler costs 13 dh. Add in columns. Find the total.", svg=col_sum(25, 13), a="38 dh"),
         dict(stars=2, prompt="Who has more money? How much more?", svg=named_rows([("Ali", NOTES(10, 5)), ("Lina", NOTES(5, 2, 2, 2, 2))]),
              work=frs("{B} has more.", "QR {B} − QR {B} = QR {B}"), a="Ali QR 15, Lina QR 13. Ali has QR 2 more."),
-        dict(stars=2, prompt="A book costs QR 6. A cap costs QR 3. Circle the total.", work=choices(["QR 3", "QR 9", "QR 63"]), a="QR 9"),
+        dict(stars=2, prompt="A book costs QR 6. A cap costs QR 3. Circle the total.", svg=shop([("book", "QR 6"), ("cap", "QR 3")]), work=choices(["QR 3", "QR 9", "QR 63"]), a="QR 9"),
         dict(stars=2, prompt="True or false? 25 dh + 25 dh = 50 dh", svg=COINS(25, 25), work=TF, a="True. 25 + 25 = 50."),
         dict(stars=3, prompt="Huda has 50 dh. A juice costs 20 dh. An apple costs 15 dh. She buys both. How much money is left?",
              work=frs("20 dh + 15 dh = {B} dh", "50 dh − {B} dh = {B} dh"),

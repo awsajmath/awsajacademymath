@@ -2,8 +2,9 @@
 Sources: WRM Y2 Summer Block 3 (Statistics) Step 4 teaching slides, worksheet, answers, true or false, TA pre-teach and
 its Guide D teaching guide (Curriculum Hub). A pictogram shows data with one symbol for each item and always has a key
 (1 symbol = 1). Draw from a table, a tally chart or a picture; same symbol, same size, in a line; a row with no symbols
-is 0. Test formats added: multiple choice, explain why, how many in all (1.MD.C.4). Pictures are our own: pictograms with
+is 0. Assessment formats added: multiple choice, explain why, how many in all (1.MD.C.4). Pictures are our own: pictograms with
 a key and empty rows to draw in. Year build yb52 (24 Nov)."""
+import svg
 from lessons import yes_no
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, vis, big, fr, wq, Wm, calc, choices, tally, dtable, mixed,
                         balance, pictogram, symrow, CT, GRID, CMP)
@@ -42,16 +43,16 @@ L = dict(
     intro=dict(
         vocab=[("pictogram", "a chart that uses symbols to show how many"), ("key", "tells what 1 symbol shows"),
                ("symbol", "the picture we draw again and again")],
-        svg=pictogram(["spotty", "stripy", "plain"], [5, 4, 6], key="1 sock", head=("Sock", "Number of socks")),
+        svg=pictogram(["spotted", "striped", "plain"], [5, 4, 6], key="1 sock", head=("Sock", "Number of socks")),
         rule="Read the key: 1 circle = 1. Draw 1 circle for each one. Same symbol, same size, in a line.",
         stem="The key shows 1 circle = 1 ___. ___ children chose ___, so I draw ___ circles.",
     ),
     ido=[
-        dict(prompt="Complete the pictogram. Use the numbers.", wide=True, svg=blank(["spotty", "stripy", "plain"], ("Sock", "Pictogram"), key="1 sock", given=[5, 4, 6]),
+        dict(prompt="Complete the pictogram. Use the numbers.", wide=True, svg=blank(["spotted", "striped", "plain"], ("Sock", "Pictogram"), key="1 sock", given=[5, 4, 6]),
              a="spotted 5, striped 4, plain 6 circles",
              notes="SAY: “The key shows 1 circle = 1 sock.” Spotted is 5: draw 5 circles in a line, same size. Then striped 4, plain 6."),
-        dict(prompt="Count the animals. Complete the pictogram.", wide=True, svg=mixed([("cat", 4), ("dog", 6), ("bird", 3)], per=13, s=44, seed=6),
-             work=vis(blank(["cat", "dog", "bird"], ("Animal", "Number of animals"), key="1 animal", slots=7)), a="cat 4, dog 6, bird 3 circles",
+        dict(prompt="Count the animals. Complete the pictogram.", wide=True, svg=svg.stack(mixed([("cat", 4), ("dog", 6), ("bird", 3)], per=13, s=44, seed=6), blank(["cat", "dog", "bird"], ("Animal", "Number of animals"), key="1 animal", slots=7), gap=24).replace('<svg ', '<svg data-write="1" ', 1),
+             work="", a="cat 4, dog 6, bird 3 circles",
              notes="Count ONE kind at a time; cross each one off. Then draw 1 circle for each animal."),
     ],
     wedo=[
@@ -67,8 +68,8 @@ L = dict(
         dict(stars=1, prompt="4 children chose red. Draw the circles.", svg=pictogram(["red"], [None], key="1 child", head=("Color", "Number of children"), slots=6),
              a="4 circles"),
         dict(stars=1, prompt="Complete the pictogram. Use the numbers.", wide=True, svg=blank(["cat", "dog"], ("Pet", "Pictogram"), key="1 child", given=[3, 5]), a="cat 3, dog 5 circles"),
-        dict(stars=1, prompt="Count the shapes. Complete the pictogram.", wide=True, svg=mixed([("square", 5), ("triangle", 3)], per=8, s=46, seed=2),
-             work=vis(blank(["square", "triangle"], ("Shape", "Number of shapes"), key="1 shape", slots=6)), a="square 5, triangle 3 circles"),
+        dict(stars=1, prompt="Count the shapes. Complete the pictogram.", wide=True, svg=svg.stack(mixed([("square", 5), ("triangle", 3)], per=8, s=46, seed=2), blank(["square", "triangle"], ("Shape", "Number of shapes"), key="1 shape", slots=6), gap=24).replace('<svg ', '<svg data-write="1" ', 1),
+             work="", a="square 5, triangle 3 circles"),
         dict(stars=2, prompt="Complete the pictogram. Use the tally chart.", wide=True,
              svg=blank(["pencil", "eraser", "ruler"], ("Item", "Pictogram"), key="1 item", given=[("t", 4), ("t", 7), ("t", 6)], ghead="Tally"),
              a="pencil 4, eraser 7, ruler 6 circles"),
@@ -222,7 +223,7 @@ def DRAWP(cats, vals, unit, icon="circle", src="number"):
 
 TOOLS = {
     "prereq": [[TL(["marks"], [9])], [{"k": "tenframe", "count": 3, "count2": 3}], [{"k": "objects", "kind": "apple", "n": 7, "color": "red"}]],
-    "ido": [[PG(["spotty", "stripy", "plain"], [5, 4, 6], "socks"), CT(6)], [TL(["cat", "dog", "bird"], [4, 6, 3]), PG(["cat", "dog", "bird"], [4, 6, 3], "animals")]],
+    "ido": [[PG(["spotted", "striped", "plain"], [5, 4, 6], "socks"), CT(6)], [TL(["cat", "dog", "bird"], [4, 6, 3]), PG(["cat", "dog", "bird"], [4, 6, 3], "animals")]],
     "wedo": [[TL(["apple", "banana", "pear"], [7, 3, 5]), PG(["apple", "banana", "pear"], [7, 3, 5])],
              [PG(["football", "tennis", "rugby"], [5, 0, 6], icon="square")],
              [PG(["blue", "yellow", "green"], [6, 7, 5], "votes"), CT(7)]],
@@ -240,7 +241,7 @@ SUP = {
         S(["Show 3 fingers on each hand.", "Count all: 6."], ["Draw 3 dots and 3 more dots.", "Count them all."], "“Double means the same again: 3 and 3.”", [{"k": "tenframe", "count": 3, "count2": 3}]),
         S(["Put 1 counter on each apple.", "Count the counters: 7."], ["Cross off each apple as you count."], "“Touch each one once.”", [{"k": "objects", "kind": "apple", "n": 7, "color": "red"}]),
     ],
-    "ido": [DRAWP(["spotty", "stripy", "plain"], [5, 4, 6], "socks"),
+    "ido": [DRAWP(["spotted", "striped", "plain"], [5, 4, 6], "socks"),
             S(["Put a counter on each animal picture, one kind at a time.", "Move the cat counters into a line: 4. Then dogs: 6. Then birds: 3."],
               ["Cross off each animal as you count.", "Draw 1 circle in the row for each one crossed off."], "“Count one kind at a time. 1 animal, 1 circle.”",
               [TL(["cat", "dog", "bird"], [4, 6, 3]), PG(["cat", "dog", "bird"], [4, 6, 3], "animals")])],
@@ -308,7 +309,7 @@ _sb(L, {
         [{"k": "pictogram", "cats": ["marks"], "vals": [9], "key": 1}, {"k": "objects", "kind": "apple", "n": 7, "color": "red"}, {"k": "counters", "n": 7, "rows": 5}],
     ],
     "ido": [
-        [{"k": "pictogram", "mode": "picture", "cats": ["spotty", "stripy", "plain"], "vals": [5, 4, 6], "key": 1, "unit": "socks", "icon": "circle"}, {"k": "tally", "cats": ["spotty", "stripy", "plain"], "counts": [5, 4, 6]}, {"k": "counters", "n": 6, "rows": 5}],
+        [{"k": "pictogram", "mode": "picture", "cats": ["spotted", "striped", "plain"], "vals": [5, 4, 6], "key": 1, "unit": "socks", "icon": "circle"}, {"k": "tally", "cats": ["spotted", "striped", "plain"], "counts": [5, 4, 6]}, {"k": "counters", "n": 6, "rows": 5}],
         [{"k": "pictogram", "mode": "picture", "cats": ["cat", "dog", "bird"], "vals": [4, 6, 3], "key": 1, "unit": "animals", "icon": "circle"}, {"k": "tally", "cats": ["cat", "dog", "bird"], "counts": [4, 6, 3]}, {"k": "barchart", "cats": ["cat", "dog", "bird"], "vals": [4, 6, 3], "step": 1}],
     ],
     "wedo": [
@@ -344,7 +345,7 @@ _sst(L, {
         ({"k": "counters", "n": 7, "rows": 5}, {"k": "objects", "kind": "apple", "n": 7, "color": "red"}),
     ],
     "ido": [
-        ({"k": "counters", "n": 6, "rows": 5}, {"k": "pictogram", "mode": "picture", "cats": ["spotty", "stripy", "plain"], "vals": [5, 4, 6], "key": 1, "unit": "socks", "icon": "circle"}),
+        ({"k": "counters", "n": 6, "rows": 5}, {"k": "pictogram", "mode": "picture", "cats": ["spotted", "striped", "plain"], "vals": [5, 4, 6], "key": 1, "unit": "socks", "icon": "circle"}),
         ({"k": "tally", "cats": ["cat", "dog", "bird"], "counts": [4, 6, 3]}, {"k": "pictogram", "mode": "picture", "cats": ["cat", "dog", "bird"], "vals": [4, 6, 3], "key": 1, "unit": "animals", "icon": "circle"}),
     ],
     "wedo": [
@@ -384,7 +385,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'pictogram', 'cats': ['marks'], 'vals': [9], 'key': 1}),
     ],
     "ido": [
-        dict(mode='build', prompt='Put picture cards in the rows to complete the pictogram.', correct_when='Builds it: spotted 5, striped 4, plain 6 circles', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['spotty', 'stripy', 'plain'], 'vals': [5, 4, 6], 'key': 1, 'unit': 'socks', 'icon': 'circle'}),
+        dict(mode='build', prompt='Put picture cards in the rows to complete the pictogram.', correct_when='Builds it: spotted 5, striped 4, plain 6 circles', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['spotted', 'striped', 'plain'], 'vals': [5, 4, 6], 'key': 1, 'unit': 'socks', 'icon': 'circle'}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'cat ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'dog ___.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': 'bird ___ circles.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says it (or points while the adult says it): cat 4, dog 6, bird 3 circles', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['cat', 'dog', 'bird'], 'vals': [4, 6, 3], 'key': 1, 'unit': 'animals', 'icon': 'circle'}),
     ],
     "wedo": [

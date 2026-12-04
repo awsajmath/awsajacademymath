@@ -52,7 +52,7 @@ L = dict(
              notes="DO: Point to each loop: “a group of 2.” Count: 2, 4, 6, 8, 10, 12. ASK: “Is 1 left over?” (No.) SAY: “12 is even because it makes groups of 2 with none left over.”"),
         dict(prompt="Make groups of 2. Is 13 odd or even?", svg=pairs(13), work=OE, a="odd",
              notes="DO: Count the pairs. Point to the red counter. SAY: “This counter has no partner. 1 left over. 13 is odd.”"),
-        dict(wide=True, prompt="The even numbers are shaded. Is 38 odd or even?", svg=hsq(30, shade=list(range(2, 31, 2)), cell=40), work=OE, a="even",
+        dict(wide=True, prompt="The even numbers are shaded. Is 38 odd or even?", svg=hsq(40, shade=list(range(2, 41, 2)), cell=40), work=OE, a="even",
              notes="ASK: “Look at the shaded numbers. What do their ones digits have?” (0, 2, 4, 6, 8.) SAY: “38 ends in 8. It is even. Only the ones digit tells us.”"),
     ],
     wedo=[

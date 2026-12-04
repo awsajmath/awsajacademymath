@@ -47,7 +47,7 @@ L = dict(
     ido=[
         dict(prompt="8 apples. 2 apples go in each bag. How many bags?", svg=uniq(ring_grid(8, 2, 2, s=48)),
              work=frs("There are {B} groups of 2.", "8 ÷ 2 = {B}"), a="4 groups of 2. 8 ÷ 2 = 4 bags."),
-        dict(prompt="6 children. They make 2 equal teams. How many in each team?", svg=uniq(plates(2, 3, r=16)),
+        dict(prompt="6 children. They make 2 equal teams. How many in each team?", svg=uniq(svg.stack(loose(6, per_row=6, s=44, write=False), empty_plates(2, r=80), gap=24)),
              work=frs("There are {B} in each team.", "6 ÷ 2 = {B}"), a="3 in each team. 6 ÷ 2 = 3."),
     ],
     wedo=[
@@ -59,7 +59,7 @@ L = dict(
              work=frs("2 × 5 = {B}", "10 ÷ 2 = {B}"), a="2 × 5 = 10. 10 ÷ 2 = 5."),
     ],
     youdo=[
-        dict(stars=1, wide=True, prompt="12 cherries. 2 in each group. How many groups?", svg=uniq(ring_grid(12, 2, 6, s=40, col=RED)),
+        dict(stars=1, wide=True, prompt="12 cherries. 2 in each group. How many groups?", svg=uniq(loose(12, per_row=6, s=40, col=RED)),
              work=frs("There are {B} groups.", "12 ÷ 2 = {B}"), a="6 groups. 12 ÷ 2 = 6."),
         dict(stars=1, wide=True, prompt="Share 10 counters onto 2 plates. Draw them.", svg=uniq(empty_plates(2, r=90)),
              work=fr("10 ÷ 2 = {B}"), a="5 on each plate. 10 ÷ 2 = 5."),
@@ -77,7 +77,7 @@ L = dict(
     ],
     exit=[
         dict(prompt="Find 16 ÷ 2. Show jumps of 2 or a 2 times fact.", work=fr("16 ÷ 2 = {B}"), a="8"),
-        dict(prompt="10 counters. 2 equal groups. How many in each group?", svg=uniq(plates(2, 5, r=12)),
+        dict(prompt="10 counters. 2 equal groups. How many in each group? Circle grouping or sharing.", svg=uniq(svg.stack(loose(10, per_row=10, s=34, write=False), empty_plates(2, r=80), gap=24)),
              work=fr("There are {B} in each group.") + fr(pick("grouping", "sharing")), a="5 in each group. Sharing."),
     ],
 )

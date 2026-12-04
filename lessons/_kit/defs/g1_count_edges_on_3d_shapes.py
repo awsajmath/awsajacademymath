@@ -103,7 +103,7 @@ L = dict(
         dict(wide=True, prompt="How many edges?", svg=mh(solid("prism", 160, "purple"), 32),
              work=edges("triangular prism"), a="A triangular prism has 9 edges."),
         dict(wide=True, prompt="True or false? All 3D shapes have an even number of edges.",
-             svg=solids(["cube", "prism"], 110, ["yellow", "green"], letters=False, label_text=["12 edges", "9 edges"]),
+             svg=solids(["cube", "prism"], 110, ["yellow", "green"], letters=False, label_text=["cube", "triangular prism"]),
              work=choices(["True", "False"]), a="False. A triangular prism has 9 edges. 9 is odd."),
     ],
 )

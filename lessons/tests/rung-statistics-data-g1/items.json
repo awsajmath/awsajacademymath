@@ -70,7 +70,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -98,9 +98,15 @@
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G1 Rung pre 8",
+      "where": "RUNG.statistics-data.G1 Rung pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G1 Rung pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -128,9 +134,15 @@
      },
      {
       "level": "WARN",
+      "where": "RUNG.statistics-data.G1 Rung post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "RUNG.statistics-data.G1 Rung post 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
      }
     ]
    },
@@ -148,6 +160,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Draw tally marks for 14.",
        "form_prompt": "Draw tally marks for 14. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -157,14 +171,16 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 groups of 5 and 4 marks",
-       "answer_full": "2 groups of 5 and 4 marks",
+       "paper_answer": "2 gates and 4 marks",
+       "answer_full": "2 gates and 4 marks",
        "points": 1,
        "help": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -182,6 +198,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the tally marks.",
        "form_prompt": "Count the tally marks.",
        "form": "as on paper",
@@ -197,8 +215,10 @@
        "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-2.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-2.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -216,14 +236,16 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Find how many more like yellow than red.",
        "form_prompt": "Find how many more like yellow than red. ___ more",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "11 − 5 = 6",
        "accept": [
-        "6"
+        "11 − 5 = 6"
        ],
        "paper_answer": "11 − 5 = 6 more",
        "answer_full": "11 − 5 = 6 more",
@@ -231,8 +253,10 @@
        "help": "Say: \"Find how many more like yellow than red.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how many more like yellow than red.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-3.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -250,6 +274,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Find how many children chose mint.",
        "form_prompt": "Find how many children chose mint.",
        "form": "as on paper",
@@ -265,8 +291,10 @@
        "help": "Say: \"Find how many children chose mint.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how many children chose mint.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-4.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -284,6 +312,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Complete the pictogram. Use the numbers.",
        "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -299,8 +329,10 @@
        "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-5.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-5.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -321,6 +353,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "8 children chose football. Sam drew this. Is Sam right? Explain why.",
        "form_prompt": "8 children chose football. Sam drew this. Is Sam right? Explain why. Yes No Sam needs ___ circles.",
        "form": "as on paper",
@@ -336,8 +370,10 @@
        "help": "Say: \"8 children chose football. Sam drew this. Is Sam right? Explain why.\" Point to the picture. Read the answer line: \"Yes No Sam needs blank circles.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"8 children chose football. Sam drew this. Is Sam right? Explain why.\" Point to the picture. Read the answer line: \"Yes No Sam needs blank circles.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No Sam needs ___ circles.",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-6.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-6.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -358,44 +394,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Tiny says: “6 more children chose yellow than green.” Is Tiny right? Explain why.",
-       "form_prompt": "Tiny says: “6 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 8 − 1 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "No",
-       "answer_full": "No. 8 − 1 = 7 more.",
-       "points": 1,
-       "help": "Say: \"Tiny says: “6 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 8 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “6 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 8 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-7.png",
-       "source_lesson": {
-        "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
-        "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
-        "problem": "You Do 6",
-        "helper": "Name"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "8",
-        "5": "7",
-        "4": "6"
-       }
-      },
-      {
-       "id": "RUNG_statistics-data_G1-rung-pre-8",
-       "n": 8,
-       "ccss": [
-        "1.MD.C.4"
-       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Which lunch did the most teachers have? Circle.",
        "form_prompt": "Which lunch did the most teachers have? Circle.",
        "form": "as on paper",
@@ -415,8 +415,10 @@
        "help": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"salad\", \"fish\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"salad\", \"fish\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "rice salad fish",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-pre-8.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-7.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -426,6 +428,44 @@
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_statistics-data_G1-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Find how many more teachers had rice than fish.",
+       "form_prompt": "Find how many more teachers had rice than fish. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 − 3 = 3",
+       "accept": [
+        "6 − 3 = 3"
+       ],
+       "paper_answer": "6 − 3 = 3 more",
+       "answer_full": "6 − 3 = 3 more",
+       "points": 1,
+       "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ]
@@ -443,6 +483,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the tally marks.",
        "form_prompt": "Count the tally marks.",
        "form": "as on paper",
@@ -458,8 +500,10 @@
        "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -477,6 +521,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Draw tally marks for 7.",
        "form_prompt": "Draw tally marks for 7. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -486,14 +532,16 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "1 group of 5 and 2 marks",
-       "answer_full": "1 group of 5 and 2 marks",
+       "paper_answer": "1 gate and 2 marks",
+       "answer_full": "1 gate and 2 marks",
        "points": 1,
        "help": "Say: \"Draw tally marks for 7.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw tally marks for 7.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-2.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-2.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -511,6 +559,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Find how many children chose a dog.",
        "form_prompt": "Find how many children chose a dog.",
        "form": "as on paper",
@@ -526,8 +576,10 @@
        "help": "Say: \"Find how many children chose a dog.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how many children chose a dog.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-3.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -545,6 +597,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Circle the least popular pet.",
        "form_prompt": "Circle the least popular pet.",
        "form": "as on paper",
@@ -565,8 +619,10 @@
        "help": "Say: \"Circle the least popular pet.\" Point to the picture. Read the choices: \"bird\", \"dog\", \"fish\", \"cat\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the least popular pet.\" Point to the picture. Read the choices: \"bird\", \"dog\", \"fish\", \"cat\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "bird dog fish cat",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-4.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -584,6 +640,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Complete the pictogram. Use the numbers.",
        "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -599,8 +657,10 @@
        "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-5.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-5.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -621,6 +681,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "9 children chose football. Sam drew this. Is Sam right? Explain why.",
        "form_prompt": "9 children chose football. Sam drew this. Is Sam right? Explain why. Yes No Sam needs ___ circles.",
        "form": "as on paper",
@@ -636,8 +698,10 @@
        "help": "Say: \"9 children chose football. Sam drew this. Is Sam right? Explain why.\" Point to the picture. Read the answer line: \"Yes No Sam needs blank circles.\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"9 children chose football. Sam drew this. Is Sam right? Explain why.\" Point to the picture. Read the answer line: \"Yes No Sam needs blank circles.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No Sam needs ___ circles.",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-6.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-6.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
@@ -658,37 +722,37 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Tiny says: “3 more children chose yellow than green.” Is Tiny right? Explain why.",
-       "form_prompt": "Tiny says: “3 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 5 − 1 = ___",
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Find how many children chose yellow.",
+       "form_prompt": "Find how many children chose yellow.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "6",
        "accept": [
-        "4"
+        "6"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 5 − 1 = 4 more.",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"Tiny says: “3 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 5 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “3 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 5 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many children chose yellow.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many children chose yellow.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-7.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-7.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W25",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": "Name"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "5",
-        "5": "4",
-        "4": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "RUNG_statistics-data_G1-rung-post-8",
@@ -696,32 +760,41 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Find how many more teachers had rice than fish.",
-       "form_prompt": "Find how many more teachers had rice than fish. ___ more",
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Which color is the least popular? Circle.",
+       "form_prompt": "Which color is the least popular? Circle.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
+       "kind": "choice",
+       "choices": [
+        "green",
+        "yellow",
+        "purple",
+        "blue"
        ],
-       "paper_answer": "6 − 3 = 3 more",
-       "answer_full": "6 − 3 = 3 more",
+       "answer": "green",
+       "accept": [
+        "green"
+       ],
+       "paper_answer": "green",
+       "answer_full": "green",
        "points": 1,
-       "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which color is the least popular? Circle.\" Point to the picture. Read the choices: \"green\", \"yellow\", \"purple\", \"blue\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which color is the least popular? Circle.\" Point to the picture. Read the choices: \"green\", \"yellow\", \"purple\", \"blue\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "green yellow purple blue",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g1/paper/RUNG_statistics-data_G1-rung-post-8.png",
+       "image": "/lessons/tests/rung-statistics-data-g1/img/RUNG_statistics-data_G1-rung-post-8.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W25",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": "Name"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       }
      ]
