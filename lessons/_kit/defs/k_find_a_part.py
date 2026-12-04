@@ -38,7 +38,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'2 and ___ make 4.<div class="vis">{grid_counters(2, 2)}</div><p class="big">{SBOX}</p>', a="2", slide="2 and ___ make 4."),
-        dict(q=f'Count them all.<div class="vis">{crow(5, 1, r=13, gap=30, split=True)}</div><p class="big">{SBOX}</p>', a="6", slide="5 red and 1 yellow. How many altogether?"),
+        dict(q=f'Count them all.<div class="vis">{crow(5, 1, r=13, gap=30, split=True)}</div><p class="big">{SBOX}</p>', a="6", slide="5 red and 1 yellow. How many in all?"),
         dict(q=f'Find the whole.<div class="vis">{svg.part_whole(None, [4, 4], r=24)}</div>', a="8", slide="The parts are 4 and 4. What is the whole?"),
     ],
     intro=dict(
@@ -142,8 +142,8 @@ for p, g in zip(L["prereq"], [
         watch="Writing 6 (adding 2 and 4). Say: “4 is the total. What goes with 2?”",
         stuck="Gate: if bonds are not fluent, rehearse bonds to 5, then to 10, with counters before the lesson."),
     _gd(intro="In this problem we count 5 red and 1 yellow: the whole.", steps=['Count the red: 5.', 'Count on the yellow: 6.', 'Write 6.'], tools=[{"k": "partwhole", "whole": "?", "parts": [5, 1], "answer": 6}, {"k": "counters", "n": 6}],
-        point="The whole is all of it: both parts together.", say="“How many red? How many yellow? How many altogether?”",
-        ell="Sweep both hands round both colors for “altogether”. Frame: “The whole is 6.”", tier2="Touch each counter once.",
+        point="The whole is all of it: both parts together.", say="“How many red? How many yellow? How many in all?”",
+        ell="Sweep both hands round both colors for “in all”. Frame: “The whole is 6.”", tier2="Touch each counter once.",
         watch="Writing 5 (one part). Say: “The whole is all of them. Count the yellow too.”"),
     _gd(intro="In this problem the parts are 4 and 4. We find the whole.", steps=['Point to the parts: 4 and 4.', 'Count on from 4: 5, 6, 7, 8.', 'Write 8.'], tools=[{"k": "partwhole", "whole": "?", "parts": [4, 4], "answer": 8}, {"k": "tenframe", "count": 8}],
         point="Find the whole: put the parts together.", say="“The parts are 4 and 4. What is the whole?”",

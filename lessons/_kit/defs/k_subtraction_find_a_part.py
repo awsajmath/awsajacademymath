@@ -185,7 +185,7 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find the tanks with no fish.", steps=["Count all the tanks: 5.", "Count the tanks with fish: 3.", "5 is 3 and 2.", f"Write 5 {M} 3 = 2."],
         tools=[PW(5, [3, 2]), {"k": "counters", "n": 5}],
-        point="The whole is all the tanks; the fish tanks are one part.", say="“How many tanks altogether? How many have fish?”",
+        point="The whole is all the tanks; the fish tanks are one part.", say="“How many tanks in all? How many have fish?”",
         student="“5 minus 3 is 2.”", ell="Pre-teach “tank” and “fish” with the picture.", tier2="Put a counter on each tank: red for fish, yellow for no fish.",
         watch="Writing 3 (copies the part with fish). Response: “3 have fish. How many do not?”"),
     _gd(intro="In this problem we check the order of a subtraction.", steps=["Find the whole: 5.", "The whole comes first.", f"Circle 5 {M} 2 = 3."],

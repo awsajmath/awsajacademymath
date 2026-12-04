@@ -36,20 +36,20 @@ L = dict(
              a="7", slide="Count the counters on the ten frame. Circle the number."),
     ],
     intro=dict(
-        vocab=[("nine", "9: one less than ten"), ("ten", "10: a full ten frame"), ("altogether", "all of them counted")],
+        vocab=[("nine", "9: one less than ten"), ("ten", "10: a full ten frame"), ("in all", "all of them counted")],
         svg=side(caption(tenframe(9, s=56), "9", fs=40), caption(tenframe(10, s=56), "10", fs=40), gap=50),
         rule="Touch and count. The last number we say is how many.",
-        stem="I counted ___. There are ___ altogether.",
+        stem="I counted ___. There are ___ in all.",
     ),
     ido=[
         dict(prompt="Count the counters.", svg=tenframe(9, s=86),
-             a="9. “There are 9 altogether.”",
-             notes="SAY: 'I touch each counter once.' Touch and count slowly: 1 to 9. 'The last number I say is 9. There are 9 altogether.' "
+             a="9. “There are 9 in all.”",
+             notes="SAY: 'I touch each counter once.' Touch and count slowly: 1 to 9. 'The last number I say is 9. There are 9 in all.' "
                    "Point to the empty box: 'One box is empty. 9 is one less than a full ten frame.'"),
         dict(prompt="Match the picture to 9 or 10.", svg=side(F(tenframe(10, s=62)), numcards([9, 10], w=90, h=110, fs=72, gap=40, write=False), gap=70),
              a="10: the ten frame is full",
              notes="SAY: 'Is it 9 or 10?' Touch and count together: 1 to 10. 'The frame is full. A full ten frame is 10.' "
-                   "Point to the card 10. All say: 'There are 10 altogether.'"),
+                   "Point to the card 10. All say: 'There are 10 in all.'"),
     ],
     wedo=[
         dict(prompt="Find the cards that show 9.",
@@ -65,7 +65,7 @@ L = dict(
         dict(prompt="Count all the ducks.", svg=scat("duck", 10, w=520, h=260, s=70, seed=5),
              a="10 ducks",
              notes="SAY: 'The ducks are all mixed up. How can we count them?' Model touching each duck and crossing it off (or putting a counter on it). "
-                   "Count together: 1 to 10. All say: 'There are 10 ducks altogether.'"),
+                   "Count together: 1 to 10. All say: 'There are 10 ducks in all.'"),
         dict(prompt="Count the beads on the left.", svg=beads(9, r=24),
              a="9 beads (5 red and 4 blue)",
              notes="Push beads across a real bead string one at a time while children count. Stop at 9. "
@@ -95,15 +95,15 @@ finish(L)
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 5 · Step 1 · Find 9 and 10"
 L["guide_url"] = "https://drive.google.com/file/d/1JsILgqFPERYRsX7ucU7iz4VsPgkFBmzv/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Children say “nine” and “ten”, touch and count groups of 9 and 10, and find 9 and 10 in pictures: “There are ___ altogether.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Children say “nine” and “ten”, touch and count groups of 9 and 10, and find 9 and 10 in pictures: “There are ___ in all.”</p>
 <div class="dnm"><b>Do not miss:</b> the last number we say is how many.</div>
 <h4>Key model</h4><p>A ten frame: 9 is one box empty, 10 is full. Ten fingers.</p>
 <h4>Avoid</h4><p>Making the groups (that is Represent 9 and 10). Numbers past 10.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Two picture boxes, easy then harder. Read each one aloud; children point, then circle. Rotate: day and night, height.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 8 stars.</li><li>Count 7 on a ten frame.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot say “nine” and “ten” after “eight”, chant 1 to 10 together on the fingers before the lesson.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>nine</b> = 9: one less than ten</li><li><b>ten</b> = 10: a full ten frame</li><li><b>altogether</b> = all of them counted</li></ul>
-<h4>Teacher words</h4><ul><li>“Where can you see 9? Where can you see 10?”</li><li>“How many are there altogether?”</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>nine</b> = 9: one less than ten</li><li><b>ten</b> = 10: a full ten frame</li><li><b>in all</b> = all of them counted</li></ul>
+<h4>Teacher words</h4><ul><li>“Where can you see 9? Where can you see 10?”</li><li>“How many are there in all?”</li></ul>
 <h4>Routine</h4><p>Touch each one once, say one number for each, the last number is how many.</p>
 <h4>Resources</h4><p>Ten frames and counters, a bead string, dominoes, picture cards of 9, 10 and not 9, two hoops, Ten Little Fingers and Ten Little Toes, a camera for the number hunt.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>9 on a ten frame: touch and count, one box empty.</li><li>A full ten frame: match it to 10.</li></ol>
@@ -112,7 +112,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Loses track in a mixed-up group:</b> “Put a counter on each one as you count.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Counters and ten frames on the tables. Check every child's first ★ problem within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (count, then circle the number). Leave the cookies, the ten frame that shows 9, sorting cards and coloring 9 (Extra Practice) until counting to 10 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Child counts 9 strawberries: “There are 9 altogether.”</li><li>Child points to the picture that shows 10 (the full ten frame).</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Child counts 9 strawberries: “There are 9 in all.”</li><li>Child points to the picture that shows 10 (the full ten frame).</li></ul>
 <h4>Show call</h4><p>Show 9 counters on a ten frame. “Is it 10? How do you know?” (One box is empty.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I counted ___.” “I see ___.” “There are 9 / 10 ___.”</p>
@@ -135,14 +135,14 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this lesson we will find 9 and 10.",
                        point="Touch each object once; the last number we say is how many.",
-                       ell="Pre-teach 3 words: nine (9 fingers), ten (10 fingers), altogether (arms around the whole group).",
-                       student="“There are ___ altogether.” Rehearse: choral, partner, on your own.",
+                       ell="Pre-teach 3 words: nine (9 fingers), ten (10 fingers), in all (arms around the whole group).",
+                       student="“There are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="A ten frame and counters; move each counter as you count.")
 for p, g in zip(L["ido"], [
     _gd(intro="How many counters are on the ten frame?",
-        steps=["Touch each counter once.", "Count: 1 to 9.", "Say: “There are 9 altogether.”", "Point to the empty box."],
+        steps=["Touch each counter once.", "Count: 1 to 9.", "Say: “There are 9 in all.”", "Point to the empty box."],
         tools=[TF(9)],
-        point="9 is one box empty on a ten frame: 1 less than full.", say="“The last number I say is how many. Is the frame full? So is it 10?”", student="“There are 9 altogether.”",
+        point="9 is one box empty on a ten frame: 1 less than full.", say="“The last number I say is how many. Is the frame full? So is it 10?”", student="“There are 9 in all.”",
         ell="Count together on fingers.", tier2="Real counters to move.", watch="Saying 10. Response: “Is the frame full? One box is empty, so it is 1 less than 10: 9.”"),
     _gd(intro="Is it 9 or 10?",
         steps=["Touch and count: 1 to 10.", "The frame is full.", "Point to 10."],
@@ -161,10 +161,10 @@ for p, g in zip(L["wedo"], [
         tools=[TF(10), CT(10)],
         point="10 can look different: fingers, a row, a domino. Each counts to 10.", say="“Is it 10? How do you know?”", student="“It is 10. I counted.”",
         ell="Frame: “It is 10.” / “It is not 10.”", tier2="Hold up 10 fingers to compare.", watch="Calling the 9 frame 10. Response: “Is the frame full? One empty box means 9.”"),
-    _gd(intro="The ducks are mixed up. How many altogether?",
+    _gd(intro="The ducks are mixed up. How many in all?",
         steps=["Put a counter on each duck.", "Count the counters: 1 to 10.", "Say: “There are 10 ducks.”"],
         tools=[CT(10), TF(10)],
-        point="In a mixed-up group, mark each one as you count, so none is counted twice or missed.", say="“How can we count them so we do not miss one? Why does that help?”", student="“There are 10 ducks altogether.”",
+        point="In a mixed-up group, mark each one as you count, so none is counted twice or missed.", say="“How can we count them so we do not miss one? Why does that help?”", student="“There are 10 ducks in all.”",
         ell="Frame: “There are ___ ducks.”", tier2="Cross off each duck as you count.", watch="Counting a duck twice. Response: “Put a counter on each one. Then you know which are counted.”"),
     _gd(intro="How many beads did I push across?",
         steps=["Count the red beads: 5.", "Count on the blue beads: 6, 7, 8, 9.", "Say: “9 beads.”", "One more makes 10."],
@@ -197,10 +197,10 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Count the strawberries, then find 10.",
-        steps=["Touch and count the strawberries: 9.", "Say: “There are 9 altogether.”", "Point to the picture that shows 10."],
+        steps=["Touch and count the strawberries: 9.", "Say: “There are 9 in all.”", "Point to the picture that shows 10."],
         tools=[TF(9), TF(10)],
         point="Count 9; tell 9 from 10 by the empty box.", reveals="Counts to 9 and says “nine”; finds the full ten frame. Note who counts on past the last object.",
-        ell="Frame: “There are ___ altogether.”", tier2="Allow counters on the strawberries.",
+        ell="Frame: “There are ___ in all.”", tier2="Allow counters on the strawberries.",
         watch="Saying 10 for 9 strawberries. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
 
@@ -334,7 +334,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that shows how many counters.', choices=[6, 7, 8], answer=7, correct_when='Points to or taps 7: 7', tool={'k': 'tenframe', 'count': 7}),
     ],
     "ido": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many counters on your fingers.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9. “There are 9 altogether.”', tool={'k': 'tenframe', 'count': 9}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many counters on your fingers.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9. “There are 9 in all.”', tool={'k': 'tenframe', 'count': 9}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to 10: the ten frame is full', tool={'k': 'tenframe', 'count': 10}),
     ],
     "wedo": [
@@ -372,11 +372,11 @@ _CC = lambda pic: stack(pic, numcards([8, 9, 10], w=64, h=72, fs=50, gap=26, wri
 _one = lambda sec, prob: finish({sec: [prob]})[sec][0]      # the lesson's own picture clean-up (finish) for a new problem
 # decision 7: a partly worked We Do 1 (the I Do 1 type, count the counters): the top row is counted 1 to 5, children count on 6 to 10 and circle 10
 add_problem(L, "wedo", _one("wedo", dict(prompt="Count the counters. Circle the number.", svg=_CC(_tf_counted(10, 5, s=86)),
-                                         a="10. “There are 10 altogether.”", notes="Partly worked: the top row is counted (1 to 5). Children count on: 6 to 10, and circle 10.")),
+                                         a="10. “There are 10 in all.”", notes="Partly worked: the top row is counted (1 to 5). Children count on: 6 to 10, and circle 10.")),
             dict(intro="In this problem we finish the last step.", point="The top row is counted: 1 to 5. Count on the bottom row: 6, 7, 8, 9, 10. The frame is full: 10.",
                  steps=["Read the numbers with me: 1 to 5.", "Touch the bottom row: 6, 7, 8, 9, 10.", "Children circle 10."],
-                 say="“The top row is counted: 5. Touch the next counter. What comes next? How many altogether?”", student="“There are 10 altogether.”",
-                 ell="Frame: “There are ___ altogether.”", tier2="Fill a real ten frame: 5 on top, then 5 below.",
+                 say="“The top row is counted: 5. Touch the next counter. What comes next? How many in all?”", student="“There are 10 in all.”",
+                 ell="Frame: “There are ___ in all.”", tier2="Fill a real ten frame: 5 on top, then 5 below.",
                  watch="Starting again at 1 on the bottom row. Response: “The top row is 5. Count on: 6, 7, 8, 9, 10.”",
                  stuck="Reteach the prerequisite: count on from 5. Show 5 fingers, then lift the other hand's fingers: 6, 7, 8, 9, 10.", tools=[TF(10)]),
             _S(["Fill a real ten frame with 10 counters.", "Count the top row with the class: 1 to 5.", "Children count on: 6 to 10. Find the card 10."],

@@ -156,7 +156,7 @@ attach(L,
     wedo=[
         _gd(intro="In this problem we put 3 cubes into the doubling pot.", steps=["3 goes in.", "Predict: 3 and 3.", "Count all: 6.", "Say: “Double 3 is 6.”"],
             tools=[{"k": "partwhole", "whole": 6, "parts": [3, 3]}],
-            point="Double 3 is 6: 3 on one hand and 3 on the other.", say="“Show me with your fingers. How many altogether? Why?”", student="“Double 3 is 6.”",
+            point="Double 3 is 6: 3 on one hand and 3 on the other.", say="“Show me with your fingers. How many in all? Why?”", student="“Double 3 is 6.”",
             ell="3 fingers on each hand.", tier2="Build 3 and 3 with real cubes.",
             watch="Counting only 3. Response: “3 is one hand. A double has the same again. Count all of them.”"),
         _gd(intro="In this problem we put 2 apples into the doubling pot.", steps=["2 goes in.", "Predict: 2 and 2.", "Count all: 4.", "Say: “Double 2 is 4.”"],

@@ -10,7 +10,7 @@ from defs._k_w09 import trk, hwin, tfn
 from defs._yb14_b import pairs, tf2s, nl2, vstack
 
 EVEN = tuple(range(2, 31, 2))
-STEM = "There are ___ equal groups of 2. There are ___ altogether."
+STEM = "There are ___ equal groups of 2. There are ___ in all."
 
 
 def T(vals, cell=64):
@@ -51,7 +51,7 @@ L = dict(
         dict(q=f'How many socks in 1 pair?{vis(pairs(1, "sock", s=56))}{big("{B}")}', a="2", slide="How many socks in 1 pair?"),
     ],
     intro=dict(
-        vocab=[("pair", "2 things that go together"), ("count in 2s", "add 2 each time"), ("altogether", "the whole amount")],
+        vocab=[("pair", "2 things that go together"), ("count in 2s", "add 2 each time"), ("in all", "the whole amount")],
         svg=pairs(5, "sock", s=52, nums=[2, 4, 6, 8, 10]),
         rule="Count in 2s: add 2 each time. 2, 4, 6, 8, 10.",
         stem=STEM,
@@ -61,12 +61,12 @@ L = dict(
              a="2, 4, 6, 8, 10",
              notes="DO: Put 2 counters in the frame at a time. SAY: “2. Add 2 more: 4. Add 2 more: 6.” Keep going to 10. ASK: “How much more each time?” (2)."),
         dict(wide=True, prompt="How many gloves?", svg=vstack(pairs(5, "glove", s=46), nl2(0, 10, 0, 5, unit=58, fs=26), gap=6, write=False),
-             work=fr("There are {B} gloves altogether."), a="10 gloves",
+             work=fr("There are {B} gloves in all."), a="10 gloves",
              notes="DO: Touch each pair and jump 2 on the line: 2, 4, 6, 8, 10. SAY: “Each jump is one pair, so it is 2 more. We land on 10.”"),
     ],
     wedo=[
         dict(prompt="How many socks?", svg=pairs(6, "sock", s=46, per=3, pgap=22),
-             work=fr("There are {B} socks altogether."), a="12 socks altogether (6 equal groups of 2)",
+             work=fr("There are {B} socks in all."), a="12 socks in all (6 equal groups of 2)",
              notes="Partners: A touches each pair, B counts in 2s: 2, 4, 6 ... 12. ASK: “Is it 6 or 12?” (6 pairs, 12 socks)."),
         dict(prompt="The 2s are colored. Color the next 3.", svg=hwin(1, rows=2, cols=10, shade=(2, 4, 6, 8, 10, 12, 14), cell=40, fs=19),
              a="16, 18, 20",
@@ -77,12 +77,12 @@ L = dict(
              notes="Count back together: 20, 18, 16, 14 ... ASK: “2 less than 14?” (12). SAY: “Tiny took 1 away, not 2.”"),
     ],
     youdo=[
-        dict(stars=1, prompt="How many eyes?", svg=pairs(4, "eyes", s=66, per=2), work=fr("There are {B} eyes altogether."), a="8 eyes"),
-        dict(stars=1, prompt="How many wheels?", svg=pairs(5, "bike", s=56, per=5, loops=False, pgap=14), work=fr("There are {B} wheels altogether."), a="10 wheels"),
+        dict(stars=1, prompt="How many eyes?", svg=pairs(4, "eyes", s=66, per=2), work=fr("There are {B} eyes in all."), a="8 eyes"),
+        dict(stars=1, prompt="How many wheels?", svg=pairs(5, "bike", s=56, per=5, loops=False, pgap=14), work=fr("There are {B} wheels in all."), a="10 wheels"),
         dict(stars=1, prompt="Count in 2s. Complete the track.", svg=T([2, 4, None, 8, None], cell=60), a="6, 10"),
         dict(stars=2, prompt="Complete the track.", svg=T([10, 12, None, 16, None], cell=54), a="14, 18"),
         dict(stars=2, prompt="How many shoes?", svg=pairs(8, "shoe", s=56, per=4, pgap=20),
-             work=fr("There are {B} shoes altogether."), a="16 shoes altogether (8 equal groups of 2)"),
+             work=fr("There are {B} shoes in all."), a="16 shoes in all (8 equal groups of 2)"),
         dict(stars=2, wide=True, prompt="Count in 2s. Write the missing numbers.", svg=nl2(0, 20, 0, 10, unit=40, fs=26, blanks=(8, 14), every=2), a="8, 14"),
         dict(stars=3, prompt="Count back in 2s. Complete the track.", svg=T([30, 28, None, None, 22], cell=60), a="26, 24"),
         dict(stars=3, wide=True, prompt="Huda colors the 2s. Circle Huda's mistake.", svg=hwin(11, rows=2, cols=10, shade=(12, 14, 15, 18, 20, 22, 24, 26, 28, 30), cell=46, fs=21),
@@ -98,14 +98,14 @@ L["student_intro"] = "In this lesson we will count in 2s: we add 2 each time."
 L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 1 · Step 1 · Count in 2s"
 L["guide_url"] = "https://drive.google.com/file/d/1sl2IZ08soJSB8sBAYcSZdZ-6j18dDUHV/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Counting in 2s means adding 2 each time (2, 4, 6, 8, 10): “There are ___ equal groups of 2. There are ___ altogether.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Counting in 2s means adding 2 each time (2, 4, 6, 8, 10): “There are ___ equal groups of 2. There are ___ in all.”</p>
 <div class="dnm"><b>Do not miss:</b> count the things, not the pairs: 7 pairs of socks is 14 socks. Each step forwards is 2 more; each step back is 2 less.</div>
 <h4>Key model</h4><p>Ten frames filled 2 at a time, then a 0 to 20 number line with jumps of 2.</p>
 <h4>Avoid</h4><p>The × sign, “times” or “multiply” (later). Counting the objects in 1s.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, compare, counting.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 1s from 10.</li><li>2 more than 6.</li><li>A pair is 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot say 2 more than a number, they cannot count in 2s. Stop and practice one jump of 2 on a 0 to 20 number line. Run the TA pre-teach: socks, gloves and cubes in pairs.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pair</b> = 2 things that go together</li><li><b>count in 2s</b> = add 2 each time</li><li><b>altogether</b> = the whole amount</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pair</b> = 2 things that go together</li><li><b>count in 2s</b> = add 2 each time</li><li><b>in all</b> = the whole amount</li></ul>
 <h4>Teacher words</h4><ul><li>“How many are in each pair?”</li><li>“Let’s count in 2s. Add 2 each time.”</li><li>“What is 2 more? What is 2 less?”</li><li>“What do you notice about these numbers?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Chant 2, 4, 6, 8, 10: choral, partner, alone.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Fill ten frames 2 at a time: 2, 4, 6, 8, 10.</li><li>Gloves in pairs with jumps of 2 on the number line: 10.</li></ol>
@@ -117,7 +117,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8, 10, 12, 14, 16, 18. Shows: counts on in 2s from a given number.</li><li>20, 18, 16, 14, 12. Shows: counts back in 2s.</li></ul>
 <h4>Show call</h4><p>“8 pairs of socks is 8 socks. True or false?” (False: 2, 4, 6 ... 16 socks.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“There are ___ equal groups of 2. There are ___ altogether.” “There are ___ in each pair.”</p><h4>Support</h4><p>Socks, gloves or cubes in pairs; ten frames; a 0 to 20 number line; a hundred square with the 2s colored.</p>""",
+<h4>Sentence stems</h4><p>“There are ___ equal groups of 2. There are ___ in all.” “There are ___ in each pair.”</p><h4>Support</h4><p>Socks, gloves or cubes in pairs; ten frames; a 0 to 20 number line; a hundred square with the 2s colored.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
@@ -134,10 +134,10 @@ for p, g in zip(L["prereq"], [
         point="A pair is 2.", say="“How many socks in a pair?”", ell="Teach “pair” with real socks.", tier2="Hold 2 real socks.",
         watch="Writing 1 (one pair). Response: “Count each sock.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: pair, count in 2s and altogether.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: pair, count in 2s and in all.",
                        point="Counting in 2s adds 2 each time. We count the things, 2 at a time.",
-                       ell="Pre-teach 3 words: pair, count in 2s, altogether. Hold up real pairs of socks.",
-                       student="“There are ___ equal groups of 2. There are ___ altogether.” Rehearse: choral, partner, on your own.",
+                       ell="Pre-teach 3 words: pair, count in 2s, in all. Hold up real pairs of socks.",
+                       student="“There are ___ equal groups of 2. There are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: put socks in pairs, touch each pair and say the 2s. Keep a number line with jumps of 2 on show.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we fill ten frames 2 at a time.", steps=["Put 2 counters in the frame: 2.", "Add 2 more: 4.", "Keep going: 6, 8, 10.", "Write each number in its box."],
@@ -146,13 +146,13 @@ for p, g in zip(L["ido"], [
         watch="Counting the counters in 1s. Response: “Touch the 2 in a row. Say one number.”"),
     _gd(intro="In this problem we count gloves in 2s.", steps=["Touch the first pair: 2.", "Jump 2 on the line for each pair.", "Say 2, 4, 6, 8, 10.", "Write 10."],
         tools=[NL(0, 10, 0, 10), {"k": "objects", "kind": "sock", "n": 10}], point="One pair is one jump of 2.", say="“Each jump is 2 more.”",
-        student="“There are 5 equal groups of 2. There are 10 altogether.”", ell="Point to each jump as you say the number.", tier2="Real gloves in pairs on the line.",
+        student="“There are 5 equal groups of 2. There are 10 in all.”", ell="Point to each jump as you say the number.", tier2="Real gloves in pairs on the line.",
         watch="Writing 6 (the pairs). Response: “Count every glove: 2, 4, 6 ...”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we count pairs of socks.", steps=["Count the pairs: 6.", "Count the socks in 2s: 2, 4 ... 12.", "Write 6 and 12."],
         tools=[{"k": "objects", "kind": "sock", "n": 12}, NL(0, 12)], point="Count the socks, not only the pairs.", say="“How many pairs? How many socks?”",
-        student="“There are 6 equal groups of 2. There are 12 socks altogether.”", ell="Partners say the stem together.", tier2="Put a counter on each pair; count the counters in 2s on the line.",
+        student="“There are 6 equal groups of 2. There are 12 socks in all.”", ell="Partners say the stem together.", tier2="Put a counter on each pair; count the counters in 2s on the line.",
         watch="Writing 6 for both. Response: “Count every sock.”"),
     _gd(intro="In this problem we color the 2s.", steps=["Read the colored numbers: 2, 4 ... 14.", "Skip 15.", "Color 16, 18 and 20."],
         tools=[HS(20)], point="The 2s are every 2nd number.", say="“What do you notice?”", student="“I skip a number each time.”",
@@ -390,7 +390,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many gloves with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10 gloves', tool={'k': 'equalgroups', 'groups': 5, 'each': 2, 'total': '?', 'answer': 10, 'item': 'gloves'}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='number', prompt='Hold up the number card for how many socks.', choices=[11, 12, 13], answer=12, correct_when='Shows the 12 card: 12 socks altogether (6 equal groups of 2)', tool={'k': 'equalgroups', 'groups': 6, 'each': 2, 'total': '?', 'answer': 12, 'item': 'socks'}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number card for how many socks.', choices=[11, 12, 13], answer=12, correct_when='Shows the 12 card: 12 socks in all (6 equal groups of 2)', tool={'k': 'equalgroups', 'groups': 6, 'each': 2, 'total': '?', 'answer': 12, 'item': 'socks'}),
         dict(mode='build', prompt='Use a counter on the hundred square to show the next 3.', correct_when='Builds it: 16, 18, 20', tool={'k': 'hundred', 'window': [1, 20], 'multiples': 2}),
         dict(mode='say', prompt='Say the answer.', frame='16, ___', correct_when='Says it (or points while the adult says it): 16, 12', tool={'k': 'numberline', 'from': 0, 'to': 20, 'jumps': [[20, 18, '−2'], [18, 16, '−2'], [16, 14, '−2'], [14, 12, '−2'], [12, 10, '−2']]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[11, 13, 15], answer=13, correct_when='Shows the 13 card: 13. It should be 12.', tool={'k': 'numberline', 'from': 0, 'to': 20, 'jumps': [[20, 18, '−2'], [18, 16, '−2'], [16, 14, '−2'], [14, 12, '−2']]}),
@@ -400,7 +400,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many wheels with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10 wheels', tool={'k': 'equalgroups', 'groups': 5, 'each': 2, 'total': '?', 'answer': 10, 'item': 'wheels'}),
         dict(mode='say', prompt='Say the answer.', frame='6, ___', correct_when='Says it (or points while the adult says it): 6, 10', tool={'k': 'numberline', 'from': 0, 'to': 10, 'jumps': [[2, 4, '+2'], [4, 6, '+2'], [6, 8, '+2'], [8, 10, '+2']]}),
         dict(mode='say', prompt='Say the answer.', frame='14, ___', correct_when='Says it (or points while the adult says it): 14, 18', tool={'k': 'numberline', 'from': 0, 'to': 20, 'jumps': [[10, 12, '+2'], [12, 14, '+2'], [14, 16, '+2'], [16, 18, '+2'], [18, 20, '+2']]}),
-        dict(mode='hold_up', card='number', prompt='Hold up the number card for how many shoes.', choices=[15, 16, 17], answer=16, correct_when='Shows the 16 card: 16 shoes altogether (8 equal groups of 2)', tool={'k': 'equalgroups', 'groups': 8, 'each': 2, 'total': '?', 'answer': 16, 'item': 'shoes'}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number card for how many shoes.', choices=[15, 16, 17], answer=16, correct_when='Shows the 16 card: 16 shoes in all (8 equal groups of 2)', tool={'k': 'equalgroups', 'groups': 8, 'each': 2, 'total': '?', 'answer': 16, 'item': 'shoes'}),
         dict(mode='say', prompt='Say the numbers.', frame='8, ___', correct_when='Says it (or points while the adult says it): 8, 14', tool={'k': 'numberline', 'from': 0, 'to': 20, 'jumps': [[0, 2, '+2'], [2, 4, '+2'], [4, 6, '+2'], [6, 8, '+2'], [8, 10, '+2'], [10, 12, '+2'], [12, 14, '+2'], [14, 16, '+2'], [16, 18, '+2'], [18, 20, '+2']]}),
         dict(mode='say', prompt='Say the answer.', frame='26, ___', correct_when='Says it (or points while the adult says it): 26, 24', tool={'k': 'numberline', 'from': 20, 'to': 30, 'jumps': [[30, 28, '−2'], [28, 26, '−2'], [26, 24, '−2'], [24, 22, '−2']]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[14, 15, 16], answer=15, correct_when='Shows the 15 card: 15. Huda should color 16.', tool={'k': 'hundred', 'window': [11, 30], 'multiples': 2}),

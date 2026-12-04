@@ -71,7 +71,7 @@ L = dict(
                    "The class checks: 'Is it 4? Show me on your fingers.' Use plates of 1 to 5 in new arrangements; repeat with 4 or 5 children."),
     ],
     youdo=[
-        dict(stars=1, wide=True, prompt="Color the plate with 4 dots.", svg=side(P("4diam", 120), P("5dice", 120), P("5line", 120), gap=50),
+        dict(stars=1, wide=True, prompt="Color the plate with 4 dots.", svg=_w(side(P("4diam", 150), P("5dice", 150), P("5line", 150), gap=50)),
              a="the first plate (4 dots)"),
         dict(stars=1, prompt="Match each plate to a hand.", svg=match([P("5cross", 160), P("3line", 160)], [hand(3, 140), hand(5, 140)], gap=40),
              a="the cross of 5 to 5 fingers, the line of 3 to 3 fingers"),

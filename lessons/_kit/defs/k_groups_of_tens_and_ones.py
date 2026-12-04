@@ -44,7 +44,7 @@ L = dict(
         dict(q=f'Count in 10s.{vis(rods(5, s=10, gap=5))}{big("{B}")}', a="50", slide="5 tens. Count in 10s."),
     ],
     intro=dict(
-        vocab=[("tens", "groups of 10"), ("ones", "single ones, not in a 10"), ("total", "how many altogether")],
+        vocab=[("tens", "groups of 10"), ("ones", "single ones, not in a 10"), ("total", "how many in all")],
         svg=tens_ones(3, 5, s=24),
         rule="Count the tens: 10, 20, 30. Then count on the ones.",
         stem="There are ___ tens and ___ ones. There are ___ in total.",
@@ -111,7 +111,7 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (last term), compare (last month), part-whole (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count 14 counters on 2 ten frames.</li><li>Count on past a ten: 37, 38, 39, 40.</li><li>Count in 10s: 5 tens is 50.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in 10s to 50 is not secure, practice it with rods first (instructional assistant pre-teach).</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tens</b> = groups of 10</li><li><b>ones</b> = single ones, not in a 10</li><li><b>total</b> = how many altogether</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tens</b> = groups of 10</li><li><b>ones</b> = single ones, not in a 10</li><li><b>total</b> = how many in all</li></ul>
 <h4>Teacher words</h4><ul><li>“How many tens? Count them in 10s.”</li><li>“How many ones? Count on.”</li><li>“How many in total?”</li></ul>
 <h4>Routine</h4><p>Count the tens, count on the ones, say the stem, write the number.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Show full ten frames: each is 1 ten.</li><li>Count the tens in 10s.</li><li>Count on the ones.</li><li>Say the stem and the total.</li><li>Same with packs of 10 and rods.</li></ol>

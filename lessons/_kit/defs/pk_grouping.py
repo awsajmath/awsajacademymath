@@ -102,7 +102,7 @@ L["guide"] = {
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 6 raisins.</li><li>Point to the equal groups.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot make groups of 2 (Step 3), stay there first: sheep into fields of 2.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>groups of</b> = the same number in each group</li><li><b>equal</b> = the same</li><li><b>left over</b> = not enough for a group</li></ul>
-<h4>Teacher words</h4><ul><li>“How many are there altogether?”</li><li>“Put ___ in each group. How many groups can you make?”</li><li>“Is there anything left over?”</li></ul>
+<h4>Teacher words</h4><ul><li>“How many are there in all?”</li><li>“Put ___ in each group. How many groups can you make?”</li><li>“Is there anything left over?”</li></ul>
 <h4>Routine</h4><p>Say the group size, fill one group, fill the next, count the groups, say the stem.</p>
 <h4>Resources</h4><p>Paper biscuits and raisins (or buttons), plant pots and seeds, multilink cubes, hoops, The Gingerbread Man book.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>6 raisins, 3 on each biscuit: 2 groups of 3.</li><li>9 raisins, 3 on each: 3 groups of 3.</li><li>Count the biscuits each time.</li></ol>
@@ -114,7 +114,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>9 raisins, 3 on each biscuit. The child puts them on and says: “There are 3 groups of 3.”</li><li>If time: 7 seeds, 3 in each pot: “2 pots, 1 left over.”</li></ul>
 <h4>Show call</h4><p>Show 12 cubes. “Make towers of 2. How many towers? Now towers of 3?” 6 towers, then 4 towers: same cubes, different groups.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“There are ___ altogether.” “There are ___ groups of ___.” “There is 1 left over.”</p>
+<h4>Sentence stems</h4><p>“There are ___ in all.” “There are ___ groups of ___.” “There is 1 left over.”</p>
 <h4>Resources</h4><p>WRM Reception Summer Block 4 Step 4 slides and adult-led ideas (biscuits and raisins, relay teams, seeds in pots, cube towers), redrawn.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",

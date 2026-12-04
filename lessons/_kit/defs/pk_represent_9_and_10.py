@@ -41,7 +41,7 @@ L = dict(
         vocab=[("show", "make the number with things"), ("ten frame", "10 boxes: 2 rows of 5"), ("full", "no gaps")],
         svg=side(caption(tenframe(9, s=52), "9", fs=40), caption(beads(10, r=18), "10", fs=40), gap=50),
         rule="Count to check. The last number we say is how many.",
-        stem="There are 9 altogether. There are 10 altogether.",
+        stem="There are 9 in all. There are 10 in all.",
     ),
     ido=[
         dict(prompt="Count the dots. Show the number on your fingers.",
@@ -66,7 +66,7 @@ L = dict(
         dict(prompt="Count the cubes. Find the number card.", svg=side(tens_of("cube", 9, s=60, gap=14), numcards([8, 9, 10], w=70, h=84, fs=56, gap=18, write=False), gap=50),
              a="9: 5 and 4. Find the card 9.",
              notes="Build 9 cubes in a row of 5 and a row of 4. ASK: 'How many? How do you know?' "
-                   "SAY: '5 on top, then 6, 7, 8, 9.' A child finds the card 9. All say: 'There are 9 cubes altogether.'"),
+                   "SAY: '5 on top, then 6, 7, 8, 9.' A child finds the card 9. All say: 'There are 9 cubes in all.'"),
         dict(prompt="Find the missing number card.", svg=side(*[NC(n, .55) for n in range(1, 9)], qbox(52), NC(10, .55), gap=8),
              a="9",
              notes="Children order cards 1 to 10 together. Hide one card. ASK: 'Which number is missing?' "
@@ -94,16 +94,16 @@ finish(L)
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 5 · Step 3 · Represent 9 and 10"
 L["guide_url"] = "https://drive.google.com/file/d/12qrECRagT0ATztXnDBciTybmR2c8bM4U/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Children make 9 and 10 on fingers, bead strings and ten frames, and count to check: “There are 9 altogether.” or “There are 10 altogether.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Children make 9 and 10 on fingers, bead strings and ten frames, and count to check: “There are 9 in all.” or “There are 10 in all.”</p>
 <div class="dnm"><b>Do not miss:</b> 10 is a full ten frame or all our fingers; 9 is one less.</div>
 <h4>Key model</h4><p>A ten frame and a bead string in fives (5 red, 5 blue).</p>
 <h4>Avoid</h4><p>Writing number sentences. Numbers past 10.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Two picture boxes, easy then harder. Read each one aloud; children point, then circle. Rotate: order and sequence, 1 more.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 10 stars.</li><li>Count 8 fingers: how many altogether?</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 10 stars.</li><li>Count 8 fingers: how many in all?</li></ul>
 <div class="dnm"><b>Gate:</b> if a child recounts from 1 when asked “how many?”, re-teach: the last number we say is how many.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>show</b> = make the number with things</li><li><b>ten frame</b> = 10 boxes: 2 rows of 5</li><li><b>full</b> = no gaps</li></ul>
 <h4>Teacher words</h4><ul><li>“How many are there? How many are there now?”</li><li>“How many different ways can you show 9? 10?”</li></ul>
-<h4>Routine</h4><p>Make the number, count to check, say “There are ___ altogether.”</p>
+<h4>Routine</h4><p>Make the number, count to check, say “There are ___ in all.”</p>
 <h4>Resources</h4><p>Ten frames, counters, bead strings (5 red, 5 blue), number cards 1 to 10, cubes, buttons, a drum for counting beats.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Dots 5 and 4: show 9 on fingers (one finger down).</li><li>Fill a ten frame: 10 is full.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts all the fingers each time:</b> “Show 5 at once. Then 4 more.”</li></ul>""",
@@ -114,7 +114,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Child fills a ten frame: “10. It is full.”</li><li>Child takes one off: “Now there are 9.”</li></ul>
 <h4>Show call</h4><p>Show 9 on fingers. “Is this 10? How do you know?” (one finger is down)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“There are 9 altogether.” “There are 10 altogether.” “There are ___.”</p>
+<h4>Sentence stems</h4><p>“There are 9 in all.” “There are 10 in all.” “There are ___.”</p>
 <h4>Resources</h4><p>WRM Reception Spring Block 5 Step 3 slides and adult-led ideas (fingers, bead strings, cards 1 to 10 with one missing, actions, a counting book), redrawn.</p>""",
 }
 L["warm_guide"] = _gd(intro="We look back at first and next, and at 1 more.", point="Warm-up is review, not new learning.",
@@ -125,28 +125,28 @@ for p, g in zip(L["prereq"], [
         tools=[CT(10), TF(10)],
         point="Touch each star once and say one number, so we count every star once.", say="“Touch and count these. How do you know you counted each one?”", ell="Frame: “There are 10 stars.”",
         tier2="Move a counter onto each star.", watch="Missing a star. Response: “Touch each star once.”"),
-    _gd(intro="How many fingers altogether?",
+    _gd(intro="How many fingers in all?",
         steps=["Count the fingers on the first hand: 5.", "Count on: 6, 7, 8.", "Circle 8."],
         tools=[TF(8)],
-        point="The last number we say is how many.", say="“So how many altogether?”", ell="Frame: “There are 8 fingers.”",
+        point="The last number we say is how many.", say="“So how many in all?”", ell="Frame: “There are 8 fingers.”",
         tier2="Show the same fingers on your own hands.", watch="Recounting from 1 when asked how many. Response: “What was the last number you said?”",
         stuck="Gate: if a child recounts, re-teach that the last number is how many before the lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this lesson we will show 9 and 10.",
                        point="We can show 9 and 10 in many ways; count to check.",
                        ell="Pre-teach 3 words: show (hold it up), ten frame (trace the 2 rows), full (no gaps: pat every box).",
-                       student="“There are ___ altogether.” Rehearse: choral, partner, on your own.",
+                       student="“There are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="Real ten frames, counters and bead strings for every child.")
 for p, g in zip(L["ido"], [
     _gd(intro="How many dots? Show it on your fingers.",
-        steps=["See 5 dots and 4 dots.", "Count all: 9.", "Show 5 fingers and 4 fingers.", "Say: “There are 9 altogether.”"],
+        steps=["See 5 dots and 4 dots.", "Count all: 9.", "Show 5 fingers and 4 fingers.", "Say: “There are 9 in all.”"],
         tools=[TF(9), RK(9)],
-        point="9 is 5 and 4. On 10 fingers, one is down: 1 less than 10.", say="“Do you need to count your fingers?”", student="“There are 9 altogether.”",
+        point="9 is 5 and 4. On 10 fingers, one is down: 1 less than 10.", say="“Do you need to count your fingers?”", student="“There are 9 in all.”",
         ell="Show and say: “5 ... and 4.”", tier2="Fingers touch the dots one by one.", watch="Showing 10 fingers. Response: “How many dots? Count again.”"),
     _gd(intro="Show 10 on the ten frame.",
-        steps=["Fill the top row: 5.", "Fill the bottom row: 6 to 10.", "The ten frame is full.", "Say: “There are 10 altogether.”"],
+        steps=["Fill the top row: 5.", "Fill the bottom row: 6 to 10.", "The ten frame is full.", "Say: “There are 10 in all.”"],
         tools=[TF(10)],
-        point="A ten frame has 10 boxes. Every box full means 10.", say="“Is it full? How do you know it is 10?”", student="“There are 10 altogether. It is full.”",
+        point="A ten frame has 10 boxes. Every box full means 10.", say="“Is it full? How do you know it is 10?”", student="“There are 10 in all. It is full.”",
         ell="Pat each box: “full”.", tier2="Put counters on a real frame.", watch="Leaving a gap. Response: “Is every box full?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -161,9 +161,9 @@ for p, g in zip(L["wedo"], [
         point="10 is 5 and 5. We see 5 red, so we count on the blue: 6, 7, 8, 9, 10.", say="“Do we need to count them all?”", student="“5 and 5 is 10.”",
         ell="Two hands of 5.", tier2="Push one color, then the other.", watch="Counting every bead from 1. Response: “5 red is 5. Count on the blue.”"),
     _gd(intro="In this problem we count 9 cubes and find the card.",
-        steps=["Look at the top row: 5.", "Count on: 6, 7, 8, 9.", "Find the card 9.", "Say: “There are 9 cubes altogether.”"],
+        steps=["Look at the top row: 5.", "Count on: 6, 7, 8, 9.", "Find the card 9.", "Say: “There are 9 cubes in all.”"],
         tools=[TF(9), CT(9)],
-        point="A row of 5 is 5, so we count on from 5. 5 and 4 is 9, the same as on our fingers.", say="“How many? How do you know?”", student="“There are 9 cubes altogether.”",
+        point="A row of 5 is 5, so we count on from 5. 5 and 4 is 9, the same as on our fingers.", say="“How many? How do you know?”", student="“There are 9 cubes in all.”",
         ell="Frame: “There are ___ cubes.”", tier2="Build it with real cubes and touch each one.", watch="Picking 10. Response: “Count on from 5 again: 6, 7, 8, 9.”"),
     _gd(intro="Which number card is missing?",
         steps=["Count along the cards: 1 to 8.", "Next comes the gap.", "Then 10.", "The missing number is 9."],
@@ -363,7 +363,7 @@ add_problem(L, "wedo", dict(prompt="Count the dots. Show the number on your fing
                             a="10: 5 and 5. Show all 10 fingers.",
                             notes="Partly worked: the first plate is counted (5) and 5 fingers are up. Children count on along the second plate: 6, 7, 8, 9, 10, and show 10 fingers."),
             dict(intro="In this problem we finish the last step.", point="The first plate is 5. Count on along the second plate: 6, 7, 8, 9, 10. All my fingers: 10.",
-                 steps=["Point to the first plate: “5.” Show 5 fingers.", "Touch each dot on the second plate: 6, 7, 8, 9, 10.", "Show 10 fingers. All say: “There are 10 altogether.”"],
+                 steps=["Point to the first plate: “5.” Show 5 fingers.", "Touch each dot on the second plate: 6, 7, 8, 9, 10.", "Show 10 fingers. All say: “There are 10 in all.”"],
                  say="“This plate is 5. Count on: 6 ...”", student="“There are 10. 5 and 5.”",
                  ell="Hold up one hand: “5.” Then the other: “10.”", tier2="Put a counter on each dot of the second plate as you count on.",
                  watch="Counting the first plate again from 1. Response: “This plate is 5. Start at 6.”",
