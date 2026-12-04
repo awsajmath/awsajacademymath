@@ -19,4 +19,10 @@ Tim (4 Dec): each lesson's "No writing access cards" file (`lessons/<slug>/cards
 ## Tests
 - cards_test: 27010 passed, 32 failed (the 32 known PK fails).
 - menus_test: 110 passed, 0 failed.
-- nopencil_test: its cards check is now stricter (the lesson's own cards.pdf must hold every card and must not mention the master set). Its board checks crash on some PK lessons on main as well (TypeError reading 'k'; pk-copy-and-continue-simple-patterns, after pk-deepen-understanding), and 2 board fails (pk-compare-amounts pre-1, pk-conceptual-subitising-to-10 youdo-3) are the same on main. Per-lesson cards results: see below.
+- nopencil_test: its cards check is now stricter (the lesson's own cards.pdf must hold every card and must not mention the master set). Its board checks crash on some PK lessons on main as well (TypeError reading 'k'; pk-copy-and-continue-simple-patterns, after pk-deepen-understanding), and 2 board fails (pk-compare-amounts pre-1, pk-conceptual-subitising-to-10 youdo-3) are the same on main. 
+- nopencil_test one lesson at a time: 40 PK lessons, 0 cards fails, 1 crash (pk-copy-and-continue-simple-patterns, same on main). It is slow (about 1 min a lesson), so the run stopped at the 30 min limit.
+- `cards_complete_check.py` (new, no browser): nopencil_test's card rule on all 506 lessons, the lesson's own cards.pdf alone. 3 lessons flag, none caused by this change:
+  - g1-shape-patterns-with-turns: the long turn cards wrap onto two lines, so the text match misses them (same on main; the cards are printed).
+  - g1-make-patterns-with-2d-and-3d-shapes: the def now says "rectangular prism" (US wording); the lesson page still says "cuboid" until the page is re-rendered. The cards follow the def.
+  - g2-reasoning-about-multiplication: a word card on the lesson page has an empty choice (`['', '5 + 4']`, "Show the card:  or 5 + 4?"). This is a content bug in that lesson.
+  On main the same check (lesson file plus master set) flags 26 lessons.
