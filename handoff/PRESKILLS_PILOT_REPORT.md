@@ -112,14 +112,16 @@ Unit questions: "3 of 3: may already know this unit; check with the post-assessm
 - `-slide11.png`: You Do, with numbers.
 - `-slide13.png`: Exit.
 - `review-tens-and-ones-group.png`: Group view.
+- `review-tens-and-ones-sheet.png`: the student sheet.
 
 **Review lesson: Count to 20.**
 - `review-count-to-20-slide1.png`: title.
 - `-slide7.png`: with objects.
 - `-slide9.png`: with pictures.
 - `-slide11.png`: with numbers.
+- `review-count-to-20-sheet.png`: the student sheet.
 
-**Walkthrough:** `walkthrough-1` to `walkthrough-5` `*.png`.
+**Walkthrough:** `walkthrough-1` to `walkthrough-5` `*.png`, including `walkthrough-3-teacher-wording.png` (the key's teacher wording page).
 
 ## Steps to merge Preskills into the unit and rung pre-assessments, keys and Forms (later)
 Do this after `audit-assessments` is merged: it owns `items.json` and the keys.
