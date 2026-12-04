@@ -1,3 +1,5 @@
+> **Latest (4 Dec): read `handoff/LATEST-4DEC.md` first.**
+
 # Handoff, 4 Dec 2026: Awsaj Math site
 
 > **GitHub only (Tim, 4 Dec).** This session works and pushes on GitHub only. **Do not deploy to Cloudflare.** Tim will have the other session update Cloudflare from GitHub later. Skip every deploy step below; finish each piece with tests and a push.

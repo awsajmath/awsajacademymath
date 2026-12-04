@@ -84,7 +84,7 @@ L = dict(
         dict(stars=1, prompt="Find the area of the shape.", svg=gmap(S_Y3, cell=46),
              work=fr("The area is {B} square units."), a="8 square units"),
         dict(stars=2, wide=True, prompt="Draw 2 different rectangles. Each has an area of 12 square units.", svg=blank(16, 4, 30), work="",
-             a="Two of: 2 rows of 6, 3 rows of 4, 1 row of 12 (or turned: 6 rows of 2, 4 rows of 3)."),
+             a="Two of: 2 rows of 6, 3 rows of 4, 4 rows of 3, 1 row of 12."),
         dict(stars=2, prompt="Shade more squares to make a square. Then find its area.", svg=W(gmap(S_Y5, cell=44)),
              work=frs("Shade {B} more squares.", "The area is {B} square units."), a="4 more squares. The 3 by 3 square has an area of 9 square units."),
         dict(stars=2, wide=True, prompt="Which shape does NOT have an area of 8 square units? Circle.",

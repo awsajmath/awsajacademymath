@@ -42,3 +42,102 @@ Students are SPED and ELL, and almost all of them are at the very **beginning** 
 ## Show steps for every problem (Tim, from item 14)
 - Where an answer is revealed ("Show answer", "Show solution", "Show steps"), the solution is **worked step by step**: each click shows the next step, cleanly animated, for **all** problems, on slides and in tools.
 - This joins the tool frame work, which already has Show steps (tools-frame branch), and should reuse the same step engine.
+
+## Warm-up, homework and quiz delivery (Tim, 4 Dec)
+- **Weekly quizzes: each pacing gets its own quiz.** Standard, Priority and Essential each get a quiz built from the lessons that pacing taught that week. The 2 or 3 spaced review questions can be shared across pacings. They appear in the assessment strip for each week of each pacing tab.
+- **Warm-up and homework go with each lesson:** every lesson gets a **Warm-up** button and a **Homework** button (lesson page and lesson row). It is the same paper whatever the pacing, because a slower pacing just reaches the lesson later.
+- **Two levels per paper:** **Support** (more pictures, smaller numbers, fewer words) and **Core**. The teacher chooses per student. Keys for both.
+- **Every homework page covers three parts** (Tim, 4 Dec):
+  1. **Fluency:** facts and quick skills from the fluency curriculum;
+  2. **Long-term recall from various domains:** earlier years and earlier units, across different domains;
+  3. **Shorter-term learning from this year:** the prerequisites for the current lessons, and the recent lessons themselves.
+- **Every daily warm-up starts with a fluency block** (Tim, 4 Dec):
+  - 4 to 10 quick problems;
+  - it follows a **fluency scope and sequence** per grade, moving a step each day;
+  - earlier facts keep coming back, so everything is hit and then reviewed again over the year.
+  - Base it on our fluency curriculum and the White Rose fluency materials.
+- **Warm-up layout** (Tim, 4 Dec):
+  - **top:** one row of **4 to 8 quick fluency problems**;
+  - **underneath:** **3 or 4 larger problems**, the review and prior-knowledge mix (earlier this year, earlier years, and the current lesson's prerequisites).
+- Content: a mix of recent learning, earlier this year, and the year or years before (see the warm-up audit, branch warmup-audit).
+
+## Teacher wording (Tim, 4 Dec)
+Every new warm-up, homework page, weekly quiz, preskills pre-assessment and review lesson has **teacher wording**, in the same format as the lessons' teacher guide:
+- launch lines;
+- the routine;
+- a prompt for each problem, plus "if stuck, say or show..." naming the prerequisite to reteach;
+- going over answers;
+- what to do next from the results.
+
+Homework also gets a short, picture-based note for families, with little English.
+
+**Also (Tim, 4 Dec): teacher wording for everything a teacher runs:**
+- Intervention rung lessons and review lessons;
+- every tool, in the collapsible teacher-wording bar the tool frame redesign plans: what to say while modeling with the tool, and "if stuck" prompts;
+- every support option: Additional supports, ELL access, Tier 2-3 access, Concrete/visual access, No-writing access.
+
+Check which of these already have wording, and fill the gaps in the same format.
+
+## The same options everywhere (Tim, 4 Dec)
+Every new piece has **the same options and the same teacher wording format as the lesson problems**:
+- warm-ups, homework, weekly quizzes, preskills pre-assessments and review lessons;
+- Intervention rung lessons and tools.
+
+The options are Additional supports, ELL access, Tier 2-3 access, Concrete/visual access, No-writing access, Show steps, Show answer and teacher wording. Reuse the lesson code for them; don't make new versions.
+
+## Warm-up, homework and fluency decisions (Tim, 4 Dec, after the warm-up audit)
+Report: `handoff/warmup-audit/REPORT.md` on branch `warmup-audit`.
+1. **Quick facts row:** 6 facts on Core (1.2 cm boxes), 4 on Support.
+2. **Fluency pace:** follows the school week (this week's step in the fluency sequence) plus spaced review, AND the teacher can set a lower fluency level for the class.
+3. **PK4, G4 and G5 fluency sequences:** the helper's drafts are approved as drafts. Tim: **most of our G4 and G5 students don't know any of the facts in the four operations**, so the G4 and G5 sequences must start from the beginning: addition and subtraction facts first, then multiplication and division, with no assumed facts. **G4 and G5 must meet division facts written three ways:** the division sign (12 ÷ 3), the fraction bar (12 over 3), and the long division bracket (3 with 12 inside). Mix all three in the Quick facts rows.
+4. **The lesson's Check merges into the warm-up**, as its "today's prerequisite" card; the decision point after it still names the reteach page.
+5. **Weekly quiz day:** the full warm-up stays (warm-up and quiz both).
+6. **Fluency Bee worksheet:** not used as it is. It's there for teachers to cut and use as they see fit. Our Quick facts row is the fluency practice.
+7. **Homework:** Core 8 Facts + 3 This year + 3 Before; Support 6 + 3 + 2. One page, answers printed upside down. No Arabic line.
+8. **Intervention rung papers:** no grade printed (the rung name only); the box size follows the rung's level.
+9. **White Rose Flashback 4:** we don't use it. Where its problem sequences and visuals are good, we may take or replicate them in our warm-ups and homework (the site is private).
+10. **"Which is longer?":** both layouts, depending on level and difficulty. Easier: lined up, starting at the same left line. Harder: objects not aligned (side by side or offset), so students must reason or measure.
+
+## One player for every paper (Tim, 4 Dec)
+Assessments, short pre-assessments, warm-ups, homework, weekly quizzes and review lesson sheets all open in **the same player as lessons**, one question per slide, with the same options as lesson problems. Student mode hides answers; key mode shows them step by step. It is built on branch `assessment-player`, and every paper builder outputs the shared item format in `handoff/assessment-player/PAPER_ITEM_FORMAT.md`.
+
+## The lesson as four parts in order (Tim, 4 Dec)
+Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticket, Homework.**
+- **On the lesson row** (grade pages, pathway pages) and in the player's top bar, each part has the same three choices: **PDF, Slides, Print.**
+- **In the player,** the teacher moves **up or down** between the parts in that order (for example, the end of the Warm-up leads into the Lesson, and the end of the Lesson into the Exit ticket), and can print the current part from anywhere.
+- All four parts open in the same player (see "One player for every paper").
+- The warm-up includes the old Check as its prerequisite card. The exit ticket keeps its own No-writing card and decision point.
+- **Lesson row layout: Option A, the part switch** (Tim, 4 Dec). The row keeps today's look. A 4-part switch (Warm-up | Lesson | Exit ticket | Homework, Lesson selected by default) replaces Sheet and Slides. Tapping a part pops up PDF, Slides and Print. Group stays. Mockup: `handoff/mockups/lesson-parts/lesson-row-options.png` (top row).
+- **PK and K homework:** Core has 6 facts + 3 This year + 3 Before; Support has 4 + 3 + 2. One page, with 2 cm boxes.
+- **Practice page output: one button makes the PDF and shows it on the board** (Tim, 4 Dec). In both Practice page dialogs (one problem and whole lesson), "Show on board" becomes "PDF + show on board": it makes the student page PDF and opens it on the board in the player. "Print PDF + key" stays. The key is never shown on the board. Matches `REGENERATE_SPEC.md` Output line. The mockups on `regenerate-mockups` still show the old label.
+- **Regenerate placement: A, the corner button** (Tim, 4 Dec). A small round button in the top-right corner of each problem opens the menu (Same, Easier, Harder, Example, Practice page, Back, Forward, Original). The same button sits on PDF problems in the viewer (hidden when printed) and on assessment questions. Mockups: `handoff/regenerate-mockups/placement-A-corner*.png` on branch `regenerate-mockups`. This unblocks the Regenerate pilot (job 5 in `handoff/ORCHESTRATOR_PROMPT.md`).
+- **Retake output matches the Practice page** (Tim, 4 Dec). The Retake panel's buttons are "PDF + show on board" and "Print retake + key". The key is never shown on the board.
+- **Quick facts review mix: half and half** (Tim, 4 Dec). With spaced review on, 3 of the 6 facts are from the class level and 3 from earlier steps, so the menu's "3 of the 6" text is true. The mockup row (only 1 Step 6 fact) must be fixed to 3 + 3. Pilot checker: count facts by step on every row it makes.
+- **Pilot check:** in `pdf-corner.png` the bottom bar says "Page 1 of 5" but the side bar says "p. 4/5". Check whether the real Sheet view has this mismatch and fix it if so.
+- **Opening a Practice page in the player** (Tim, 4 Dec). Pressing "PDF + show on board" does four things:
+  1. A temporary 5th part, **Practice**, appears in the part switch after Homework (Warm-up | Lesson | Exit ticket | Homework | Practice) and is selected. One problem per slide; the usual tools work. The teacher can switch back to the Lesson and return at any time. No tabs inside the player.
+  2. The student page **PDF also opens in a new browser tab** (from the same click, so browsers allow it), so the teacher can save or print it and keep it after leaving the player.
+  3. **Recent practice pages** are saved in that browser on that computer (last 10 per lesson), listed under the Practice part with date and version code. A new page is added to the list; it does not delete older ones.
+  4. The **version code** (e.g. v7) remakes the same page and key on any computer. The saved list does not follow the teacher to other computers (that would need teacher accounts).
+  **Mockup approved** (Tim, 4 Dec): `handoff/mockups/practice-part/` (green "5 Practice v7" after Homework; its menu has Open PDF, Print + key, Close Practice, Recent practice pages, Open by code). Build it in the Regenerate pilot.
+- **File limit (19,000 files on Cloudflare): build papers in the player, skip cut-outs in the deploy** (Tim, 4 Dec). Keep one small JSON per paper (awsaj-paper/1); the player builds the slides and the printable page (Print or Save as PDF) on demand, instead of committing every HTML and PDF. Google Form cut-out pictures stay on GitHub but are left out of the deploy. Do this before merging `warmup-audit` and `weekly-quiz-pilot`.
+- **Answer-choice fix answers** (Tim, 4 Dec, from `handoff/fix-answer-choices/STATUS.md`):
+  1. The helper's own mistake notes are accepted; list them all in the report.
+  2. G1 "Circle the odd one out" is split into two questions: circle the odd one out (choice), then "It is the only one with a ___" (choice of words).
+  3. G2 bowls and plates stays as 3 questions (30 ÷ 6, 30 ÷ 5, then bowl or plate).
+  4. Lettered-list choices and joined digit boxes go on every assessment in the same pass as "every number answer in a joined box", after Tim approves the pilot pages; Form pictures are re-cut once.
+- **Weekly quiz answers** (Tim, 4 Dec, from `handoff/WEEKLY_QUIZ_PILOT_REPORT.md`):
+  1. Rung pace: 2 lessons a week, core steps only.
+  2. The first week of a grade's strand reviews last year's same strand (2 or 3 questions).
+  3. Use the lessons' own problems now; swap them for Regenerate twins at the same level once the Regenerate pilot works.
+  4. One Google Form per quiz.
+- **Paper player answers** (Tim, 4 Dec, from `handoff/assessment-player/STATUS.md`):
+  1. Keep two pills: "Slides" (student view) and "Key slides".
+  2. **No read-aloud play button for now**, not even with a natural voice or a recording. Remove it from the player.
+  3. The four-part lesson mockups 1 to 3 (`handoff/assessment-player/mockup-parts-*.png`) are approved. Build after `warmup-audit` is merged. Practice joins as a 5th part when open.
+  4. The Exit ticket is its own short paper (half page, key, opens in the player, can feed a Form), built from the lesson's exit items.
+  5. Questions with no HTML twin: the renderers add the structured version for every question (fits the file-limit plan); cut-outs then only feed the Forms.
+- **Tool bar: Option 1** (Tim, 4 Dec), `handoff/mockups/toolbar/option-1-*.png`: a slim strip at the top right (3 best tools, All tools, Hide) and the teacher wording in a side panel with its own Hide. **Tool window placement is open:** Tim does not want a tool to cover the problem if at all possible. The `tools-frame` session makes 3 placement mockups (`handoff/tools-frame/tool-window-*.png`) for him to choose from.
+- **Measurement strand assessment wording** (Tim, 4 Dec): plain wording with the math word kept, and "Circle" to match the paper, e.g. "Circle the container that holds more (greater capacity)." Apply the same pattern to the other 29 Nov changes, then re-render (`render_strand_test.py measurement`) and re-cut (`paper_cutouts.py <port> strand-measurement`).
+- **Preskills pilot answers** (Tim, 4 Dec): the 9 PK4 links in `lessons/_kit/strands/cpv_preskills_links.json` are approved (they go into `prereq.json`); G4.NBT.5's 2 steps, their prerequisites and PS1 to PS3 are approved; for 3 of 3 unit questions keep both the page-1 box line and the key's faster-pacing note.
+- **CPV lesson-fix recipe approved for rollout** (Tim, 4 Dec), from `cpv-lesson-fixes` (G2 Compare numbers to 1,000): partly worked We Do 1, 3 ★ of one type in You Do, harder problems to Extra Practice, plain-English word problems. In the same pass fix: "&gt;"/"&lt;" shown as text in Let's learn; loose "A B" under I Do pictures (use choice boxes like the sheet); "is less than is greater than" run together on slides (two word boxes to circle); numbers with no gaps in "Which is the greatest?" lists. Send Tim 2 or 3 before/after pairs per grade.
