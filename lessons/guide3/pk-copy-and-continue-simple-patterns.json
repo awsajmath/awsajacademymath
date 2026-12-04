@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which set has more?", "look_for": {"right": "1: 2 · 2: the car · 3: the middle cup · 4: the 5 cookies", "mistake": "Circles the set with fewer cookies."}},
   {"n": 4, "say": "Show me what you know.", "ask": "Which one is the banana?", "look_for": {"right": "A: the banana · B: red, then blue", "mistake": "Colors both cubes the same color."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "What color comes after red?", "look_for": {"right": "A: the banana · B: red, then blue", "mistake": "Says red: repeats red, not red then blue."}},
-  {"n": 6, "say": "A pattern goes again and again.", "ask": "What comes next?", "look_for": {"right": "The part that repeats comes again.", "mistake": "Says any thing can come next."}},
+  {"n": 6, "say": "A pattern goes again and again.", "ask": "What comes next?", "look_for": {"right": "The apple comes next.", "mistake": "Says banana: repeats the last one."}},
   {"n": 7, "say": "Copy my pattern: clap, jump.", "ask": "What do we do after clap?", "look_for": {"right": "Clap, jump, clap, jump.", "mistake": "Claps 2 times before the jump."}},
   {"n": 8, "say": "Read the fruit to the end.", "ask": "What comes next?", "look_for": {"right": "The apple comes next.", "mistake": "Says banana, the last one again."}},
   {"n": 9, "say": "Read the dates and bananas with me.", "ask": "What comes next?", "look_for": {"right": "The date comes next.", "mistake": "Puts a banana after the banana."}},
