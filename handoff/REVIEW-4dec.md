@@ -6,13 +6,18 @@
 - The live home page and 2 sample files match GitHub exactly.
 - All 3,974 Form question picture links return 200.
 
-## IMPORTANT: the Measurement strand assessment pictures are still wrong
+## FIXED (4 Dec, first account): the Measurement strand assessment pictures
+Re-cut with paper_cutouts.py only, with no re-render and no wording change; checked Q16 (G4).
+
+### Previously: the Measurement pictures were wrong
 The handoff left the Measurement strand assessment out, because the old container had unapproved wording changes. So its Form pictures still have the numbering bug: the K, G4 and G5 cut-outs show PK items. To fix:
 1. Re-render it from the wording that is on main now: `python3 lessons/_kit/render_strand_test.py measurement`.
 2. Re-cut its pictures: `python3 lessons/_kit/paper_cutouts.py <port> strand-measurement`.
 3. Check 3 pictures. This must be fixed before the Forms are built.
 
-## Test suites missing from main
+## Test suites and kit files missing from main: FIXED (commit 'Restore 1,329 build-kit files')
+
+Previously:
 Main has only 5 of the 30 test files in `lessons/_kit/handoff/team/tests`: cards, lessonlist, menus, toolfb and tools_aplus. The rest are on the old release branch, which is on GitHub as the second parent of e9f5036b, under the same folder:
 - tools_w0 to tools_w4;
 - tools_planned_a/b/c and tools_planned1;
