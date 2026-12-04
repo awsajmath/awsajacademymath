@@ -1,0 +1,51 @@
+/* Shared look for the tool bar mockups: imitates the A+ player (lessons/player/aplus.css tokens). Mockup only. */
+@font-face{font-family:Andika;src:url(../../../lessons/player/fonts/andika-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Andika;src:url(../../../lessons/player/fonts/andika-700.woff) format('woff');font-weight:700}
+@font-face{font-family:Lexend;src:url(../../../lessons/player/fonts/lexend-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Lexend;src:url(../../../lessons/player/fonts/lexend-700.woff) format('woff');font-weight:700}
+:root{--hdr:64px;--bar:92px;--rail:84px;--c-bg:#F3F1EC;--c-stage:#E9E6DF;--c-panel:#fff;--c-panel2:#F7F5F1;--c-ink:#1C2733;--c-mute:#55606C;
+  --c-line:#DDD8CE;--c-acc:#1F4E8C;--c-acc-soft:#E6EEF8;--c-star:#7E5310;--c-star-soft:#FFF4DC;--c-star-line:#E8B83A;
+  --shadow:0 10px 30px rgba(20,30,45,.16),0 2px 6px rgba(20,30,45,.08);--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:var(--c-stage);font-family:Lexend,'Segoe UI',sans-serif;color:var(--c-ink)}
+button{font-family:inherit;color:inherit;cursor:pointer}
+.lu{width:22px;height:22px;flex:none}
+/* header (as A+) */
+#hdr{position:fixed;left:0;right:0;top:0;height:var(--hdr);background:var(--c-panel);border-bottom:1px solid var(--c-line);display:flex;align-items:center;gap:8px;padding:0 8px;z-index:20}
+#hdr .hb{height:52px;display:inline-flex;align-items:center;gap:8px;padding:0 14px;border:1.5px solid var(--c-line);border-radius:12px;background:var(--c-panel);font-weight:700;font-size:15px}
+#hdr .ttl{font-weight:700;font-size:19px;margin:0 auto 0 4px;white-space:nowrap}
+/* left rail: the problems on this slide (as A+) */
+#rail{position:fixed;left:0;top:var(--hdr);bottom:var(--bar);width:var(--rail);background:var(--c-panel2);border-right:1px solid var(--c-line);display:flex;flex-direction:column;align-items:center;padding-top:44px;gap:20px;z-index:5}
+#rail .rb{width:68px;height:60px;border-radius:12px;border:2px solid transparent;background:none;font-weight:700;font-size:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+#rail .rb small{font-size:11px}
+#rail .rb.on{border-color:var(--c-acc);background:var(--c-acc-soft)}
+/* bottom bar (as A+, without Best tools / All tools: those move to the top-right tool bar) */
+#bot{position:fixed;left:0;right:0;bottom:0;height:var(--bar);background:var(--c-panel);border-top:1px solid var(--c-line);display:flex;align-items:flex-end;gap:10px;padding:0 8px 6px;z-index:20}
+#bot .grp{position:relative;display:flex;align-items:center;gap:2px;background:var(--c-panel2);border-radius:14px;padding:4px 6px;height:76px}
+#bot .grp>i{position:absolute;top:-2px;left:12px;font:700 11px Lexend;color:var(--c-mute);font-style:normal;transform:translateY(-100%)}
+#bot .bb{width:66px;height:60px;border:2px solid transparent;border-radius:12px;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;font-weight:700}
+#bot .bb.on{border-color:var(--c-acc);background:var(--c-acc-soft)}
+#bot .where{width:150px;text-align:center;font-size:13px;font-weight:700}#bot .where small{display:block;font-weight:400;color:var(--c-mute)}
+#bot .sp{flex:1}
+/* the slide (a real slide image) */
+#slide{position:fixed;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.12);transition:all .22s var(--ease);z-index:2}
+#slide img{display:block;width:100%;height:100%}
+/* common bits */
+.ctl{min-width:52px;min-height:52px;border:2px solid var(--c-acc);background:var(--c-panel);color:var(--c-acc);border-radius:14px;display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:700;font-size:15px;padding:0 12px}
+.ctl:hover{background:var(--c-acc-soft)}
+.ctl.solid{background:var(--c-acc);color:#fff}
+.star{color:#B07A12}
+.kbd{font:700 11px Lexend;background:var(--c-star-line);color:#3a2600;border-radius:50%;width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center;position:absolute;top:3px;left:3px}
+/* teacher wording rows (Guide D colors) */
+.wr{border-radius:8px;padding:5px 9px;margin:0 0 6px;font:15px/1.35 Andika,sans-serif}
+.wr b.l{font:700 11px Lexend;letter-spacing:.05em;text-transform:uppercase;margin-right:6px}
+.wr.say{background:#e7f0fb;font:700 18px/1.3 Lexend;color:#0d3b78}.wr.say b.l{color:#1F5FA8}
+.wr.pt{background:#f3edfb}.wr.pt b.l{color:#6A3FA0}
+.wr.do{background:#ebf6ec}.wr.do b.l{color:#2E7D32}
+.wr.watch{background:#fdeceb}.wr.watch b.l{color:#c62828}
+.wr.acc{background:#fff1e1}.wr.acc b.l{color:#c45a00}
+.tag{display:inline-block;font:700 11px Lexend;letter-spacing:.06em;background:var(--c-acc);color:#fff;border-radius:6px;padding:3px 8px}
+.collapsed-hide{}
+/* mockup label (bottom-left corner of the stage, outside the slide) */
+#mlabel{position:fixed;left:calc(var(--rail) + 10px);bottom:calc(var(--bar) + 6px);font:700 11px Lexend;color:#8a8478;z-index:1}
