@@ -500,6 +500,7 @@ body.fill .fillcell > .fillarea{left:16px;right:16px;top:64px;bottom:16px}
 body.fill .fillcell .fillin .ctxt,body.fill .fillcell .fillin .ctxt.huge{margin:0;text-align:center}
 body.fill .fillcell .fillin .etxt{margin:0 0 12px}body.fill .fillcell .fillin .atxt{margin:0}
 body.fill .fillcell .fillin .wtxt{margin:0}
+body.fill .fillin > *{margin-left:0!important;margin-right:0!important}
 body.fill .egrid .ecell{height:640px}body.fill .egrid.fillone{grid-template-columns:1fr}
 body.fill .fillin > *{box-sizing:border-box}
 body.fill section.filllist .fillarea{justify-content:flex-start}

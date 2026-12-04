@@ -38,6 +38,11 @@ Students are SPED and ELL, and almost all of them are at the very **beginning** 
 - **Practice page** button: a full printable page of just that problem type. Alternatively, list every problem type in the lesson; the teacher prints them **in sections** or **mixed**.
 - **Start with problems that are easy to generate** (numbers, pictures, models). Do word problems and other complex types later, from a checked bank of 12 to 15 versions each (Tim, 29 Nov).
 - Pilot on Counting and Place Value first, the same strand as the other pilots.
+- Regenerate engine answers (Tim, 4 Dec; handoff/TIM_ANSWERS_REGEN_DRIVE.md):
+  - Hide the Easier button on a problem that is already the easiest kind (no gray-out, no same-level problem).
+  - Counting pictures use the lessons' own objects (pencils, fish, apples ...) from a checked picture set, not only counters, cubes, stars and balls.
+  - Trust the matching rules (lessons/regen/coverage.py) and turn the corner buttons on with no review pass first; run a report-first audit of the matches and fix the wrong ones from it.
+  - Not built yet: wiring the engine into the player (the corner button and the Practice part). Plan: handoff/regen-engine/REPORT.md, "Integration plan".
 
 ## Show steps for every problem (Tim, from item 14)
 - Where an answer is revealed ("Show answer", "Show solution", "Show steps"), the solution is **worked step by step**: each click shows the next step, cleanly animated, for **all** problems, on slides and in tools.
@@ -146,6 +151,12 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Drive layout (Tim, 4 Dec)
 - Fit the new resources into the existing White Rose Maths Primary folders: lessons in Lessons > Year > existing Block folder > NN Lesson; assessments in Training > Assessments 2026-27; new top-level folders Intervention pathway and Weekly quizzes. Upload when everything is finished.
+- Drive export answers (Tim, 4 Dec; handoff/TIM_ANSWERS_REGEN_DRIVE.md):
+  - Keep the existing Year folders (Reception, Year 1 to Year 6); add the US grade in brackets to folders we create, e.g. "Year 2 (Grade 1)". Existing folders cannot be renamed.
+  - Before uploading, read the real Block folder names in each Year folder on Drive (read only), fix lessons/_kit/drive_blocks.json, then re-run drive_export.py --check and the unit checks.
+  - Lessons with no White Rose footer (68) go in a new "90 Awsaj custom lessons" folder in each Year folder.
+  - Each Intervention pathway folder gets Drive shortcuts to its assessments and keys; the files stay in Training/Assessments 2026-27.
+- Rename "rung" (Tim, 4 Dec): everywhere teachers or students see it (site, pathway pages, assessments, keys, Drive folder names, reports), "rung" becomes "Grade N Intervention", and its assessment "Grade N Intervention assessment". Code and file names can follow later. One session does it, because other sessions own those files.
 
 ## Tool window placement (Tim, 4 Dec)
 - Mockup A by default (the slide shrinks left, the panel sits on the right), but the tool docks INTO the teacher wording panel as a tab: the panel gets tabs (Guide, then one per open tool) and only widens when the tool needs more room. The current problem is never covered. Mockup to confirm before converting the 79 tools.
@@ -196,8 +207,10 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - 3. Toolbar: 7 big labeled buttons (Back, Next, Pen, Eraser, Show answer, Tools, More). A teacher can pin any extra button from More onto the bar; remembered.
 - 4. Print: "Print today's pack" as one PDF; the parts in it are set once and can be changed right there. "Print this week's pack" uses the same setting.
 - 5. Assessments: a "This week" list by day (only the types the teacher included), plus a full-year assessment calendar page.
-- 6. Lesson part bar: the 5 parts (Warm-up, I Do, We Do, You Do, Exit) plus Homework, Practice and, when there is one, Assessment. Tim asked for 3 mockups of how it could look (pending).
+- 6. Lesson part bar: the 5 parts (Warm-up, I Do, We Do, You Do, Exit) plus Homework, Practice and, when there is one, Assessment. Tim chose option B (handoff/simplify/06-part-bar-B-chosen.png): a LESSON track with the 5 parts and a dot per slide ("slide 2 of 4" on the current part), plus separate pills for Homework, Practice and Assessment ("Today", with slide counts) that open their own decks. Slide stays full size.
 - 7. One problem per slide, large and centered, except fluency sets (quick facts) stay together on one slide, each big, in a grid.
 - 8. One look per manipulative everywhere (slides, sheets, assessments, tools): base-ten style A, counters, ten frames, place value counters, number lines, fraction bars. A shared style guide is made first.
 - 9. "I can" under the title and a "Say it" stem strip on every slide, same place and style in every grade; a teacher can hide it from More.
 - 10. Class setup (grade, pacing per pathway, assessments included) is saved on the device, with a "Copy my setup link" to restore it on another device. No logins, no student data.
+- Supports in the Guide (Tim, 4 Dec; handoff/simplify/supports/supports-ABC.png): option C, set by group. No support pills or "Additional supports" tab. The teacher's groups (ELL, Tier 2-3) are set once (in Class setup); under LOOK FOR the Guide shows one line per group by itself, with "Your groups: ... (change)". "No writing access" stays a one-tap switch (always on view for PK4 to Grade 2). The top (best) tool buttons go at the VERY TOP of the Guide panel, above SAY.
+- No writing access switch (Tim, 4 Dec): when a teacher turns it OFF, the switch disappears from the Guide into Settings, with a short note where it went ("No writing access is off. Turn it back on in Settings."). The choice is remembered for future lessons (saved on the device).

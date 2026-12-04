@@ -3,6 +3,9 @@
          multi (a checkbox question): every `accept` value is a choice, at least 2, no duplicate choices.
   paper  the item's card on the student paper prints the same choices (when the card prints choices).
   key    the key paper rings (class kc) exactly the right choices, and nothing else, on that card.
+A paper built in the player (the form's `paper` is an awsaj-paper/1 .json, e.g. weekly quizzes): the same checks on the
+JSON. paper = the item's choices there (its `work` choice spans, else `choices`); key = the choice(s) the player rings
+(lessons/paper/paper.js: the index in `answer`, else the choice whose words equal `answer`, or each of "A and B").
 Prints every failure and the counts; exit code 1 when anything fails.
 Usage: python3 lessons/_kit/tests/check_choice_agree.py [folder ...]"""
 import glob, html as H, json, os, re, sys
@@ -56,6 +59,21 @@ def cells(h):
     return out
 
 
+def json_pages(path):
+    """an awsaj-paper/1 file: item id -> (printed choices, the choices the key rings)."""
+    d = json.load(open(path, encoding='utf-8'))
+    out = {}
+    for it in [x for s in (d.get('sections') or [{'items': d.get('items') or []}]) for x in s.get('items') or []]:
+        w = str(it.get('work') or '')
+        ch = [x for _, x in spans(w, None)] if 'class="ch' in w else list(it.get('choices') or [])
+        a = it.get('answer')
+        both = [x.strip().lower() for x in re.split(r'\s+and\s+', str(a))] if 'class="ch' in w else []
+        ringed = [ch[a]] if isinstance(a, int) and 0 <= a < len(ch) else [c for c in ch if plain(c).lower() == str(a).lower()
+                                                                          or (len(both) > 1 and plain(c).lower() in both)]
+        out[it['id']] = ([norm(c) for c in ch], sorted({norm(c) for c in ringed}))
+    return out
+
+
 def main(only):
     n = single = multi = 0; fails = []
     for p in sorted(glob.glob(os.path.join(T, '*', 'items.json'))):
@@ -66,6 +84,9 @@ def main(only):
             for fk, f in v['forms'].items():
                 stem = os.path.join(os.path.dirname(p), f'{vk}-{fk}')
                 pages = {}
+                js = os.path.join(T, str(f.get('paper') or '')) if str(f.get('paper') or '').endswith('.json') else None
+                built = json_pages(js) if js and os.path.exists(js) else None
+                if js and built is None: fails.append(f'{fo} {vk}/{fk}: paper file {f["paper"]} not found')
                 for kind, suf in (('paper', '.html'), ('key', '-key.html')):
                     pages[kind] = cells(open(stem + suf, encoding='utf-8').read()) if os.path.exists(stem + suf) else None
                 for it in f['items']:
@@ -84,6 +105,13 @@ def main(only):
                         if len(right) != 1:
                             fails.append(f'{fo} {iid}: {len(right)} right options on the Form (choices {ch}, accept {acc})')
                     num = str(it.get('n'))
+                    if js:                                   # built in the player: check the JSON it builds from
+                        if built is None: continue
+                        if iid not in built: fails.append(f'{fo} {iid}: not in {f["paper"]}'); continue
+                        printed, ringed = built[iid]
+                        if printed and sorted(printed) != sorted(cn): fails.append(f'{fo} {iid}: the paper JSON has {printed}, items.json has {cn}')
+                        if printed and ringed != right: fails.append(f'{fo} {iid}: the key rings {ringed}, Form right option(s) {right}')
+                        continue
                     for kind in ('paper', 'key'):
                         cs = pages[kind]
                         if cs is None: fails.append(f'{fo} {iid}: no {kind} page {stem}'); continue
