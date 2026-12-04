@@ -1,0 +1,326 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "pre-assessment",
+  "title": "Place Value: short pre-assessment",
+  "grade": "G4",
+  "subtitle": "Preskills and unit questions",
+  "minutes": 10,
+  "html": "lessons/tests/preskills-pilot/g4-nbt-1/preskills.html",
+  "key_html": "lessons/tests/preskills-pilot/g4-nbt-1/preskills-key.html",
+  "for_the_teacher": {
+   "rule": "2 right: ready, no review needed. 1 wrong: weak, best to do the review lesson (not required). 2 wrong: do the review lesson before the unit. Most of the class misses it: teach the review lesson to the whole class.",
+   "unit_line": "Unit questions show what is still to learn. No action needed. 3 of 3 right: this student may already know the unit; consider faster pacing or enrichment.",
+   "review_lessons": {
+    "PS1": "Number line to 1,000",
+    "PS2": "Read 3-digit numbers",
+    "PS3": "Round to the nearest 100"
+   }
+  },
+  "teacher": {
+   "launch": [
+    "Say: \"This is a short check. It helps me plan. Try your best. It is OK not to know yet.\"",
+    "Say: \"I will read every question. You can point, say or write.\""
+   ],
+   "routine": [
+    "Part 1, Preskills: read each question aloud, point to the picture, wait. One question at a time.",
+    "Part 2, unit questions: read each one aloud. Stop a student who is upset; record what they did.",
+    "About 10 minutes. No timer. No teaching during the assessment."
+   ],
+   "access": "Point, say or write: every answer counts. The adult may write what the student says or shows. The No-writing way for each question is in the table.",
+   "going_over": "Do not go over the answers with the class before the unit. The review lessons and the unit teach them.",
+   "next": [
+    "For each preskill: 2 right: no review needed. 1 wrong: weak, best to do the review lesson. 2 wrong: do the review lesson before the unit. The teacher decides.",
+    "Most of the class misses a preskill: teach its review lesson to the whole class.",
+    "Unit questions: they show what is still to learn; no action needed. 3 of 3 right: this student may already know the unit; consider faster pacing or enrichment."
+   ]
+  }
+ },
+ "sections": [
+  {
+   "title": "PS1: Number line to 1,000",
+   "color": "#0F7C7A",
+   "review_lesson": "review-cpv-number-line-1000",
+   "items": [
+    {
+     "id": "PS-CPV-nl-1000-1",
+     "n": 1,
+     "prompt": "Write the number the arrow points to.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 146\" width=\"420\" height=\"146\"><line x1=\"32.56\" y1=\"88\" x2=\"387.44\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"48.6\" y1=\"75\" x2=\"48.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"80.8\" y1=\"75\" x2=\"80.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"113.1\" y1=\"75\" x2=\"113.1\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"145.4\" y1=\"75\" x2=\"145.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"177.7\" y1=\"75\" x2=\"177.7\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"210.0\" y1=\"75\" x2=\"210.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"242.3\" y1=\"75\" x2=\"242.3\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"274.6\" y1=\"75\" x2=\"274.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"306.9\" y1=\"75\" x2=\"306.9\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"339.2\" y1=\"75\" x2=\"339.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"371.4\" y1=\"75\" x2=\"371.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"48.6\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"371.4\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">1,000</text><line x1=\"242.3\" y1=\"12\" x2=\"242.3\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"234.3,66 250.3,66 242.3,80\" fill=\"#e07b00\"/></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"The line goes from 0 to 1,000. Each mark is 100 more. Where is the arrow? Write the number.\" Point to the picture.",
+     "ccss": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "source_lesson": {
+      "title": "Number line to 1,000",
+      "url": "/lessons/review-cpv-number-line-1000/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Number line to 1,000\" (review lesson review-cpv-number-line-1000)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "A number line 0 to 1,000 with 10 marks; an arrow on 600",
+     "answer": "600",
+     "accept": [
+      "600",
+      "six hundred"
+     ],
+     "boxes": 3
+    },
+    {
+     "id": "PS-CPV-nl-1000-2",
+     "n": 2,
+     "prompt": "Write the number the arrow points to.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 148\" width=\"420\" height=\"148\"><line x1=\"18.0\" y1=\"88\" x2=\"402.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"210.0\" y1=\"75\" x2=\"210.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"386.0\" y1=\"75\" x2=\"386.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"135\" font-family=\"Andika, sans-serif\" font-size=\"28\" fill=\"#222\" text-anchor=\"middle\">400</text><text x=\"386.0\" y=\"135\" font-family=\"Andika, sans-serif\" font-size=\"28\" fill=\"#222\" text-anchor=\"middle\">600</text><line x1=\"210.0\" y1=\"12\" x2=\"210.0\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"202.0,66 218.0,66 210.0,80\" fill=\"#e07b00\"/></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"The line goes from 400 to 600. The arrow is in the middle. Write the number.\" Point to the picture.",
+     "ccss": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "source_lesson": {
+      "title": "Number line to 1,000",
+      "url": "/lessons/review-cpv-number-line-1000/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Number line to 1,000\" (review lesson review-cpv-number-line-1000)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "A number line 400 to 600 with 2 parts; an arrow on the middle mark (500)",
+     "answer": "500",
+     "accept": [
+      "500",
+      "five hundred"
+     ],
+     "boxes": 3
+    }
+   ]
+  },
+  {
+   "title": "PS2: Read 3-digit numbers",
+   "color": "#0F7C7A",
+   "review_lesson": "review-cpv-read-3-digit",
+   "items": [
+    {
+     "id": "PS-CPV-read-1000-1",
+     "n": 3,
+     "prompt": "Write the number shown.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 304 134\" width=\"304\" height=\"134\"><circle cx=\"23\" cy=\"23\" r=\"19\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"23\" y=\"28.186999999999998\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"14.8\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"23\" cy=\"67\" r=\"19\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"23\" y=\"72.187\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"14.8\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"23\" cy=\"111\" r=\"19\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"23\" y=\"116.187\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"14.8\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"67\" cy=\"23\" r=\"19\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"67\" y=\"28.186999999999998\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"14.8\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"127\" cy=\"23\" r=\"19\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"127\" y=\"29.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">10</text><circle cx=\"187\" cy=\"23\" r=\"19\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"187\" y=\"29.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"187\" cy=\"67\" r=\"19\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"187\" y=\"73.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"187\" cy=\"111\" r=\"19\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"187\" y=\"117.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"231\" cy=\"23\" r=\"19\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"231\" y=\"29.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"231\" cy=\"67\" r=\"19\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"231\" y=\"73.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"231\" cy=\"111\" r=\"19\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"231\" y=\"117.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"275\" cy=\"23\" r=\"19\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"275\" y=\"29.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">1</text></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"Look at the counters. Write the number shown.\" Point to the picture.",
+     "ccss": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "source_lesson": {
+      "title": "Read 3-digit numbers",
+      "url": "/lessons/review-cpv-read-3-digit/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Read 3-digit numbers\" (review lesson review-cpv-read-3-digit)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "Place value counters: 4 hundreds, 1 ten, 7 ones",
+     "answer": "417",
+     "accept": [
+      "417",
+      "four hundred seventeen",
+      "four hundred and seventeen"
+     ],
+     "boxes": 3
+    },
+    {
+     "id": "PS-CPV-read-1000-2",
+     "n": 4,
+     "prompt": "Write the number shown.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 134\" width=\"260\" height=\"134\"><circle cx=\"23\" cy=\"23\" r=\"19\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"23\" y=\"28.186999999999998\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"14.8\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"23\" cy=\"67\" r=\"19\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"23\" y=\"72.187\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"14.8\" fill=\"white\" text-anchor=\"middle\">100</text><circle cx=\"83\" cy=\"23\" r=\"19\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"83\" y=\"29.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">10</text><circle cx=\"83\" cy=\"67\" r=\"19\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"83\" y=\"73.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">10</text><circle cx=\"83\" cy=\"111\" r=\"19\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"83\" y=\"117.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">10</text><circle cx=\"127\" cy=\"23\" r=\"19\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"127\" y=\"29.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">10</text><circle cx=\"127\" cy=\"67\" r=\"19\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"127\" y=\"73.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">10</text><circle cx=\"127\" cy=\"111\" r=\"19\" fill=\"#f2b705\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"127\" y=\"117.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">10</text><circle cx=\"187\" cy=\"23\" r=\"19\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"187\" y=\"29.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"187\" cy=\"67\" r=\"19\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"187\" y=\"73.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"187\" cy=\"111\" r=\"19\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"187\" y=\"117.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"231\" cy=\"23\" r=\"19\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"231\" y=\"29.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">1</text><circle cx=\"231\" cy=\"67\" r=\"19\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"231\" y=\"73.3175\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"18.1\" fill=\"white\" text-anchor=\"middle\">1</text></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"Look at the counters. Write the number shown.\" Point to the picture.",
+     "ccss": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "source_lesson": {
+      "title": "Read 3-digit numbers",
+      "url": "/lessons/review-cpv-read-3-digit/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Read 3-digit numbers\" (review lesson review-cpv-read-3-digit)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "Place value counters: 2 hundreds, 6 tens, 5 ones",
+     "answer": "265",
+     "accept": [
+      "265",
+      "two hundred sixty-five",
+      "two hundred sixty five",
+      "two hundred and sixty-five"
+     ],
+     "boxes": 3
+    }
+   ]
+  },
+  {
+   "title": "PS3: Round to the nearest 100",
+   "color": "#0F7C7A",
+   "review_lesson": "review-cpv-round-to-100",
+   "items": [
+    {
+     "id": "PS-CPV-round-100-1",
+     "n": 5,
+     "prompt": "Round 530 to the nearest 100.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 166\" width=\"440\" height=\"166\"><line x1=\"36\" y1=\"80\" x2=\"404\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"54.0\" y1=\"63\" x2=\"54.0\" y2=\"97\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"87.2\" y1=\"68\" x2=\"87.2\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"120.4\" y1=\"68\" x2=\"120.4\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"153.6\" y1=\"68\" x2=\"153.6\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"186.8\" y1=\"68\" x2=\"186.8\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"253.2\" y1=\"68\" x2=\"253.2\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"286.4\" y1=\"68\" x2=\"286.4\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"319.6\" y1=\"68\" x2=\"319.6\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"352.8\" y1=\"68\" x2=\"352.8\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"386.0\" y1=\"63\" x2=\"386.0\" y2=\"97\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"220.0\" y1=\"56\" x2=\"220.0\" y2=\"104\" stroke=\"#c0392b\" stroke-width=\"4\"/><text x=\"54.0\" y=\"128\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">500</text><text x=\"220.0\" y=\"128\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#c0392b\" text-anchor=\"middle\">550</text><text x=\"386.0\" y=\"128\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">600</text><text x=\"220.0\" y=\"156\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#c0392b\" text-anchor=\"middle\">halfway</text><rect x=\"107.6\" y=\"4\" width=\"92\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"153.6\" y=\"31\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\" text-anchor=\"middle\">530</text><line x1=\"153.6\" y1=\"44\" x2=\"153.6\" y2=\"68\" stroke=\"#e07b00\" stroke-width=\"3.4\"/><polygon points=\"145.6,60 161.6,60 153.6,74\" fill=\"#e07b00\"/></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"Round 530 to the nearest 100. Is it closer to 500 or 600?\" Point to the picture.",
+     "ccss": [
+      "3.NBT.A.1"
+     ],
+     "source_lesson": {
+      "title": "Round to the nearest 100",
+      "url": "/lessons/review-cpv-round-to-100/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Round to the nearest 100\" (review lesson review-cpv-round-to-100)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "A rounding number line 500 to 600 with 550 marked halfway",
+     "answer": "500",
+     "accept": [
+      "500",
+      "five hundred"
+     ],
+     "boxes": 3
+    },
+    {
+     "id": "PS-CPV-round-100-2",
+     "n": 6,
+     "prompt": "Round 860 to the nearest 100.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 166\" width=\"440\" height=\"166\"><line x1=\"36\" y1=\"80\" x2=\"404\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"54.0\" y1=\"63\" x2=\"54.0\" y2=\"97\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"87.2\" y1=\"68\" x2=\"87.2\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"120.4\" y1=\"68\" x2=\"120.4\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"153.6\" y1=\"68\" x2=\"153.6\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"186.8\" y1=\"68\" x2=\"186.8\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"253.2\" y1=\"68\" x2=\"253.2\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"286.4\" y1=\"68\" x2=\"286.4\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"319.6\" y1=\"68\" x2=\"319.6\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"352.8\" y1=\"68\" x2=\"352.8\" y2=\"92\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"386.0\" y1=\"63\" x2=\"386.0\" y2=\"97\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"220.0\" y1=\"56\" x2=\"220.0\" y2=\"104\" stroke=\"#c0392b\" stroke-width=\"4\"/><text x=\"54.0\" y=\"128\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">800</text><text x=\"220.0\" y=\"128\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#c0392b\" text-anchor=\"middle\">850</text><text x=\"386.0\" y=\"128\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#111\" text-anchor=\"middle\">900</text><text x=\"220.0\" y=\"156\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#c0392b\" text-anchor=\"middle\">halfway</text><rect x=\"207.2\" y=\"4\" width=\"92\" height=\"38\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"2\"/><text x=\"253.2\" y=\"31\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\" text-anchor=\"middle\">860</text><line x1=\"253.2\" y1=\"44\" x2=\"253.2\" y2=\"68\" stroke=\"#e07b00\" stroke-width=\"3.4\"/><polygon points=\"245.2,60 261.2,60 253.2,74\" fill=\"#e07b00\"/></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"Round 860 to the nearest 100. Is it closer to 800 or 900?\" Point to the picture.",
+     "ccss": [
+      "3.NBT.A.1"
+     ],
+     "source_lesson": {
+      "title": "Round to the nearest 100",
+      "url": "/lessons/review-cpv-round-to-100/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Round to the nearest 100\" (review lesson review-cpv-round-to-100)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "A rounding number line 800 to 900 with 850 marked halfway",
+     "answer": "900",
+     "accept": [
+      "900",
+      "nine hundred"
+     ],
+     "boxes": 3
+    }
+   ]
+  },
+  {
+   "title": "Unit questions",
+   "color": "#1f5fa8",
+   "items": [
+    {
+     "id": "G4_NBT_1-standard-pre-1",
+     "n": 7,
+     "prompt": "Find 1,266 − 100.",
+     "kind": "number",
+     "read_aloud": "Say: \"Find 1,266 − 100.\"",
+     "source_lesson": {
+      "id": "G4_Numbers_to_10000",
+      "title": "Numbers to 10,000",
+      "url": "/lessons/g4-numbers-to-10000/",
+      "week": "W01",
+      "problem": "Exit ticket 2",
+      "helper": ""
+     },
+     "key_idea": "Numbers to 10,000",
+     "answer": "1166",
+     "accept": [
+      "1166"
+     ],
+     "boxes": 4
+    },
+    {
+     "id": "G4_NBT_1-standard-pre-3",
+     "n": 8,
+     "prompt": "Write the number at the arrow.",
+     "kind": "number",
+     "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
+     "source_lesson": {
+      "id": "G4_Number_line_to_1000000",
+      "title": "Number line to 1,000,000",
+      "url": "/lessons/g4-number-line-to-1000000/",
+      "week": "W02",
+      "problem": "Exit ticket 2",
+      "helper": "nl"
+     },
+     "key_idea": "Number line to 1,000,000",
+     "answer": "52,000",
+     "accept": [
+      "52,000",
+      "52000"
+     ],
+     "boxes": 5
+    },
+    {
+     "id": "G4_NBT_1-standard-pre-7",
+     "n": 9,
+     "prompt": "Round 565,210 to the nearest 1,000.",
+     "kind": "number",
+     "read_aloud": "Say: \"Round 565,210 to the nearest 1,000.\" Read the answer line: \"565,210 rounds to blank .\". Do not read out numbers that are only in the picture.",
+     "source_lesson": {
+      "id": "G4_Round_within_1000000",
+      "title": "Round within 1,000,000",
+      "url": "/lessons/g4-round-within-1000000/",
+      "week": "W03",
+      "problem": "Exit ticket 2",
+      "helper": ""
+     },
+     "key_idea": "Round within 1,000,000",
+     "answer": "565,000",
+     "accept": [
+      "565,000",
+      "565000"
+     ],
+     "boxes": 6
+    }
+   ]
+  }
+ ]
+}

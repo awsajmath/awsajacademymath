@@ -312,6 +312,44 @@ def build(t, L, d, key=False):
             f'<div id="pages"></div><div id="pool">{"".join(blocks)}</div><script>{PAGINATE}</script></body></html>')
 
 
+def paper_json(t, L, d):
+    """the short pre-assessment in the paper player's generic shape (branch assessment-player,
+    handoff/assessment-player/PAPER_ITEM_FORMAT.md, "awsaj-paper/1"): one item per question; key-only fields
+    (answer, accept, mistakes, picture_alt) are marked by that spec, the player keeps them out of the student view."""
+    T_ = d['teacher']; lab = t['label']; n = 0; secs = []
+    nboxes = lambda a: sum(ch.isdigit() for ch in str(a)) + (1 if str(a)[:1] in '−-' else 0)
+    for i, row in enumerate(t['preskills']):
+        p = L[row['preskill']]; items = []
+        for q in p['questions']:
+            n += 1
+            it = dict(id=q['id'], n=n, prompt=q['prompt'], svg=ST.picture(dict(q, grade=p['grade'])) or None, kind=(
+                      'circle' if q['kind'] == 'choice' and INPLACE.match(q['prompt']) else q['kind']), choices=q['choices'],
+                      read_aloud=f'Say: "{q["read_aloud"]}" Point to the picture.', ccss=q['ccss'],
+                      source_lesson=dict(title=p['title'], url=f'/lessons/{p["review_lesson"]}/', problem='review lesson'),
+                      teacher=dict(if_stuck=q['if_stuck']), nowrite=dict(mode='point' if q['kind'] == 'choice' else 'say', prompt=q['no_writing']),
+                      picture_alt=q['picture'], answer=q['answer'], accept=q['accept'])
+            if q['kind'] == 'number': it['boxes'] = nboxes(q['answer'])
+            if q.get('mistakes'): it['mistakes'] = q['mistakes']
+            items.append(it)
+        secs.append(dict(title=f'{lab}{i + 1}: {p["title"]}', color=TEAL, review_lesson=p['review_lesson'], items=items))
+    core = []
+    for c in t.get('core') or []:
+        n += 1
+        core.append(dict(id=c['id'], n=n, prompt=c['prompt'], kind=c['kind'], read_aloud=c.get('read_aloud') or f'Say: "{c["prompt"]}"',
+                         source_lesson=c.get('source_lesson'), key_idea=c.get('key_idea'), answer=c['answer'], accept=c.get('accept') or [c['answer']],
+                         **({'boxes': nboxes(c['answer'])} if c['kind'] == 'number' else {})))
+    if core: secs.append(dict(title='Unit questions', color='#1f5fa8', items=core))
+    folder = f'lessons/tests/preskills-pilot/{slug_of(t["target"])}/'
+    return {'format': 'awsaj-paper/1',
+            'paper': dict(kind='pre-assessment', title=f'{t["name"]}: short pre-assessment', grade=t['grade'],
+                          subtitle=f'{"Readiness checks" if lab == "RC" else "Preskills"} and unit questions', minutes=10,
+                          html=folder + 'preskills.html', key_html=folder + 'preskills-key.html',
+                          for_the_teacher=dict(rule=d['ps_rule'], unit_line=d['unit_line'],
+                                               review_lessons={f'{lab}{i + 1}': L[r['preskill']]['title'] for i, r in enumerate(t['preskills'])}),
+                          teacher=dict(launch=T_['launch'], routine=T_['routine'], access=T_['access'], going_over=T_['going_over'], next=T_['next'])),
+            'sections': secs}
+
+
 def main(argv):
     with contextlib.redirect_stderr(io.StringIO()):
         import lessons  # noqa: F401  (loads every def module, so each picture helper can be called)
@@ -323,6 +361,8 @@ def main(argv):
             f = os.path.join(out, 'preskills-key.html' if key else 'preskills.html')
             open(f, 'w', encoding='utf-8').write(build(t, L, d, key))
             print('wrote', os.path.relpath(f, ROOT))
+            if not key:
+                json.dump(paper_json(t, L, d), open(os.path.join(out, 'paper.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
             if t.get('post'):                     # G4.NBT.5 (decision 3): its full unit assessment, the post-assessment
                 tp = dict(t, mode='post', preskills=[], core=t['post'])
                 f = os.path.join(out, 'post-key.html' if key else 'post.html')

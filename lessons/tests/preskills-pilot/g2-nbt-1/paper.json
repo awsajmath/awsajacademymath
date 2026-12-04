@@ -1,0 +1,325 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "pre-assessment",
+  "title": "Place Value: short pre-assessment",
+  "grade": "G2",
+  "subtitle": "Preskills and unit questions",
+  "minutes": 10,
+  "html": "lessons/tests/preskills-pilot/g2-nbt-1/preskills.html",
+  "key_html": "lessons/tests/preskills-pilot/g2-nbt-1/preskills-key.html",
+  "for_the_teacher": {
+   "rule": "2 right: ready, no review needed. 1 wrong: weak, best to do the review lesson (not required). 2 wrong: do the review lesson before the unit. Most of the class misses it: teach the review lesson to the whole class.",
+   "unit_line": "Unit questions show what is still to learn. No action needed. 3 of 3 right: this student may already know the unit; consider faster pacing or enrichment.",
+   "review_lessons": {
+    "PS1": "Tens and ones",
+    "PS2": "Split a number into tens and ones",
+    "PS3": "Number line to 100"
+   }
+  },
+  "teacher": {
+   "launch": [
+    "Say: \"This is a short check. It helps me plan. Try your best. It is OK not to know yet.\"",
+    "Say: \"I will read every question. You can point, say or write.\""
+   ],
+   "routine": [
+    "Part 1, Preskills: read each question aloud, point to the picture, wait. One question at a time.",
+    "Part 2, unit questions: read each one aloud. Stop a student who is upset; record what they did.",
+    "About 10 minutes. No timer. No teaching during the assessment."
+   ],
+   "access": "Point, say or write: every answer counts. The adult may write what the student says or shows. The No-writing way for each question is in the table.",
+   "going_over": "Do not go over the answers with the class before the unit. The review lessons and the unit teach them.",
+   "next": [
+    "For each preskill: 2 right: no review needed. 1 wrong: weak, best to do the review lesson. 2 wrong: do the review lesson before the unit. The teacher decides.",
+    "Most of the class misses a preskill: teach its review lesson to the whole class.",
+    "Unit questions: they show what is still to learn; no action needed. 3 of 3 right: this student may already know the unit; consider faster pacing or enrichment."
+   ]
+  }
+ },
+ "sections": [
+  {
+   "title": "PS1: Tens and ones",
+   "color": "#0F7C7A",
+   "review_lesson": "review-cpv-tens-and-ones",
+   "items": [
+    {
+     "id": "PS-CPV-tens-ones-1",
+     "n": 1,
+     "prompt": "Count the tens and ones. Write the number.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 124 178\" width=\"124\" height=\"178\"><rect x=\"4\" y=\"4\" width=\"17\" height=\"170\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"4\" y1=\"21\" x2=\"21\" y2=\"21\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"38\" x2=\"21\" y2=\"38\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"55\" x2=\"21\" y2=\"55\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"72\" x2=\"21\" y2=\"72\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"89\" x2=\"21\" y2=\"89\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"106\" x2=\"21\" y2=\"106\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"123\" x2=\"21\" y2=\"123\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"140\" x2=\"21\" y2=\"140\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"157\" x2=\"21\" y2=\"157\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"31\" y=\"4\" width=\"17\" height=\"170\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"31\" y1=\"21\" x2=\"48\" y2=\"21\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"38\" x2=\"48\" y2=\"38\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"55\" x2=\"48\" y2=\"55\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"72\" x2=\"48\" y2=\"72\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"89\" x2=\"48\" y2=\"89\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"106\" x2=\"48\" y2=\"106\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"123\" x2=\"48\" y2=\"123\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"140\" x2=\"48\" y2=\"140\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"157\" x2=\"48\" y2=\"157\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"58\" y=\"4\" width=\"17\" height=\"170\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"58\" y1=\"21\" x2=\"75\" y2=\"21\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"58\" y1=\"38\" x2=\"75\" y2=\"38\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"58\" y1=\"55\" x2=\"75\" y2=\"55\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"58\" y1=\"72\" x2=\"75\" y2=\"72\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"58\" y1=\"89\" x2=\"75\" y2=\"89\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"58\" y1=\"106\" x2=\"75\" y2=\"106\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"58\" y1=\"123\" x2=\"75\" y2=\"123\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"58\" y1=\"140\" x2=\"75\" y2=\"140\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"58\" y1=\"157\" x2=\"75\" y2=\"157\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"97\" y=\"157\" width=\"17\" height=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"97\" y=\"136\" width=\"17\" height=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"97\" y=\"115\" width=\"17\" height=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"97\" y=\"94\" width=\"17\" height=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"Count the tens: 10, 20, 30. Now count on the ones. What is the number? Write it.\" Point to the picture.",
+     "ccss": [
+      "K.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "source_lesson": {
+      "title": "Tens and ones",
+      "url": "/lessons/review-cpv-tens-and-ones/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Tens and ones\" (review lesson review-cpv-tens-and-ones)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "3 ten rods and 4 one cubes",
+     "answer": "34",
+     "accept": [
+      "34",
+      "thirty-four",
+      "thirty four"
+     ],
+     "boxes": 2
+    },
+    {
+     "id": "PS-CPV-tens-ones-2",
+     "n": 2,
+     "prompt": "Count the tens and ones. Write the number.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 178\" width=\"120\" height=\"178\"><rect x=\"4\" y=\"4\" width=\"17\" height=\"170\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"4\" y1=\"21\" x2=\"21\" y2=\"21\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"38\" x2=\"21\" y2=\"38\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"55\" x2=\"21\" y2=\"55\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"72\" x2=\"21\" y2=\"72\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"89\" x2=\"21\" y2=\"89\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"106\" x2=\"21\" y2=\"106\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"123\" x2=\"21\" y2=\"123\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"140\" x2=\"21\" y2=\"140\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"4\" y1=\"157\" x2=\"21\" y2=\"157\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"31\" y=\"4\" width=\"17\" height=\"170\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"31\" y1=\"21\" x2=\"48\" y2=\"21\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"38\" x2=\"48\" y2=\"38\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"55\" x2=\"48\" y2=\"55\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"72\" x2=\"48\" y2=\"72\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"89\" x2=\"48\" y2=\"89\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"106\" x2=\"48\" y2=\"106\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"123\" x2=\"48\" y2=\"123\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"140\" x2=\"48\" y2=\"140\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><line x1=\"31\" y1=\"157\" x2=\"48\" y2=\"157\" stroke=\"#8a6d00\" stroke-width=\"0.8\"/><rect x=\"70\" y=\"157\" width=\"17\" height=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"70\" y=\"136\" width=\"17\" height=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"70\" y=\"115\" width=\"17\" height=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"70\" y=\"94\" width=\"17\" height=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"70\" y=\"73\" width=\"17\" height=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/><rect x=\"93\" y=\"157\" width=\"17\" height=\"17\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"1.6\"/></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"Count the tens first. Then count on the ones. What is the number? Write it.\" Point to the picture.",
+     "ccss": [
+      "K.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "source_lesson": {
+      "title": "Tens and ones",
+      "url": "/lessons/review-cpv-tens-and-ones/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Tens and ones\" (review lesson review-cpv-tens-and-ones)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "2 ten rods and 6 one cubes",
+     "answer": "26",
+     "accept": [
+      "26",
+      "twenty-six",
+      "twenty six"
+     ],
+     "boxes": 2
+    }
+   ]
+  },
+  {
+   "title": "PS2: Split a number into tens and ones",
+   "color": "#0F7C7A",
+   "review_lesson": "review-cpv-split-tens-ones",
+   "items": [
+    {
+     "id": "PS-CPV-partition-100-1",
+     "n": 3,
+     "prompt": "Find the missing part.",
+     "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 242 238.0\" width=\"242\" height=\"238.0\"><line x1=\"121.0\" y1=\"54\" x2=\"54\" y2=\"184.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"121.0\" y1=\"54\" x2=\"188\" y2=\"184.0\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"54\" r=\"50\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"121.0\" y=\"61.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">47</text><circle cx=\"54\" cy=\"184.0\" r=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"191.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">40</text><circle cx=\"188\" cy=\"184.0\" r=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"47 is the whole. 40 is one part. What is the other part? Write it.\" Point to the picture.",
+     "ccss": [
+      "1.NBT.B.2",
+      "2.NBT.A.1"
+     ],
+     "source_lesson": {
+      "title": "Split a number into tens and ones",
+      "url": "/lessons/review-cpv-split-tens-ones/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Split a number into tens and ones\" (review lesson review-cpv-split-tens-ones)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "A part-whole model: whole 47, parts 40 and an empty circle",
+     "answer": "7",
+     "accept": [
+      "7",
+      "seven"
+     ],
+     "boxes": 1
+    },
+    {
+     "id": "PS-CPV-partition-100-2",
+     "n": 4,
+     "prompt": "Find the missing part.",
+     "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 242 238.0\" width=\"242\" height=\"238.0\"><line x1=\"121.0\" y1=\"54\" x2=\"54\" y2=\"184.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"121.0\" y1=\"54\" x2=\"188\" y2=\"184.0\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"121.0\" cy=\"54\" r=\"50\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"121.0\" y=\"61.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">65</text><circle cx=\"54\" cy=\"184.0\" r=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"54\" y=\"191.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">60</text><circle cx=\"188\" cy=\"184.0\" r=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"65 is the whole. 60 is one part. What is the other part? Write it.\" Point to the picture.",
+     "ccss": [
+      "1.NBT.B.2",
+      "2.NBT.A.1"
+     ],
+     "source_lesson": {
+      "title": "Split a number into tens and ones",
+      "url": "/lessons/review-cpv-split-tens-ones/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Split a number into tens and ones\" (review lesson review-cpv-split-tens-ones)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "A part-whole model: whole 65, parts 60 and an empty circle",
+     "answer": "5",
+     "accept": [
+      "5",
+      "five"
+     ],
+     "boxes": 1
+    }
+   ]
+  },
+  {
+   "title": "PS3: Number line to 100",
+   "color": "#0F7C7A",
+   "review_lesson": "review-cpv-number-line-100",
+   "items": [
+    {
+     "id": "PS-CPV-nl-100-1",
+     "n": 5,
+     "prompt": "Write the number the arrow points to.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 148\" width=\"420\" height=\"148\"><line x1=\"18.0\" y1=\"88\" x2=\"402.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"69.2\" y1=\"75\" x2=\"69.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"104.4\" y1=\"75\" x2=\"104.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"139.6\" y1=\"75\" x2=\"139.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"174.8\" y1=\"75\" x2=\"174.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"210.0\" y1=\"75\" x2=\"210.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"245.2\" y1=\"75\" x2=\"245.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"280.4\" y1=\"75\" x2=\"280.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"315.6\" y1=\"75\" x2=\"315.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"350.8\" y1=\"75\" x2=\"350.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"386.0\" y1=\"75\" x2=\"386.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"135\" font-family=\"Andika, sans-serif\" font-size=\"28\" fill=\"#222\" text-anchor=\"middle\">50</text><text x=\"386.0\" y=\"135\" font-family=\"Andika, sans-serif\" font-size=\"28\" fill=\"#222\" text-anchor=\"middle\">60</text><line x1=\"280.4\" y1=\"12\" x2=\"280.4\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"272.4,66 288.4,66 280.4,80\" fill=\"#e07b00\"/></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"The line goes from 50 to 60. Each mark is 1 more. Where is the arrow? Write the number.\" Point to the picture.",
+     "ccss": [
+      "1.NBT.A.1",
+      "2.MD.B.6"
+     ],
+     "source_lesson": {
+      "title": "Number line to 100",
+      "url": "/lessons/review-cpv-number-line-100/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Number line to 100\" (review lesson review-cpv-number-line-100)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "A number line 50 to 60 with 10 marks; an arrow on 57",
+     "answer": "57",
+     "accept": [
+      "57",
+      "fifty-seven",
+      "fifty seven"
+     ],
+     "boxes": 2
+    },
+    {
+     "id": "PS-CPV-nl-100-2",
+     "n": 6,
+     "prompt": "Write the number the arrow points to.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 148\" width=\"420\" height=\"148\"><line x1=\"18.0\" y1=\"88\" x2=\"402.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"69.2\" y1=\"75\" x2=\"69.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"104.4\" y1=\"75\" x2=\"104.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"139.6\" y1=\"75\" x2=\"139.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"174.8\" y1=\"75\" x2=\"174.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"210.0\" y1=\"75\" x2=\"210.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"245.2\" y1=\"75\" x2=\"245.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"280.4\" y1=\"75\" x2=\"280.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"315.6\" y1=\"75\" x2=\"315.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"350.8\" y1=\"75\" x2=\"350.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"386.0\" y1=\"75\" x2=\"386.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"135\" font-family=\"Andika, sans-serif\" font-size=\"28\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"386.0\" y=\"135\" font-family=\"Andika, sans-serif\" font-size=\"28\" fill=\"#222\" text-anchor=\"middle\">100</text><line x1=\"280.4\" y1=\"12\" x2=\"280.4\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"272.4,66 288.4,66 280.4,80\" fill=\"#e07b00\"/></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"The line goes from 0 to 100. Each mark is 10 more. Where is the arrow? Write the number.\" Point to the picture.",
+     "ccss": [
+      "1.NBT.A.1",
+      "2.MD.B.6"
+     ],
+     "source_lesson": {
+      "title": "Number line to 100",
+      "url": "/lessons/review-cpv-number-line-100/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Number line to 100\" (review lesson review-cpv-number-line-100)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "A number line 0 to 100 with 10 marks; an arrow on 70",
+     "answer": "70",
+     "accept": [
+      "70",
+      "seventy"
+     ],
+     "boxes": 2
+    }
+   ]
+  },
+  {
+   "title": "Unit questions",
+   "color": "#1f5fa8",
+   "items": [
+    {
+     "id": "G2_NBT_1-standard-pre-4",
+     "n": 7,
+     "prompt": "Write the numeral for 10 + 8 + 700.",
+     "kind": "number",
+     "read_aloud": "Say: \"Write the numeral for 10 + 8 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+     "source_lesson": {
+      "id": "G2_Read_write_numbers_to_1000",
+      "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+      "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+      "week": "W02",
+      "problem": "You Do 5",
+      "helper": ""
+     },
+     "key_idea": "Read and write numbers to 1,000 in words, numerals and expanded form",
+     "answer": "718",
+     "accept": [
+      "718"
+     ],
+     "boxes": 3
+    },
+    {
+     "id": "G2_NBT_1-standard-pre-6",
+     "n": 8,
+     "prompt": "Write <, > or =.",
+     "kind": "text",
+     "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+     "source_lesson": {
+      "id": "G2_Compare_numbers_to_1000",
+      "title": "Compare numbers to 1,000",
+      "url": "/lessons/g2-compare-numbers-to-1000/",
+      "week": "W03",
+      "problem": "You Do 1",
+      "helper": "pvt2"
+     },
+     "key_idea": "Compare numbers to 1,000",
+     "answer": "285 < 672",
+     "accept": [
+      "285 < 672"
+     ]
+    },
+    {
+     "id": "G2_NBT_1-standard-pre-3",
+     "n": 9,
+     "prompt": "Partition 518.",
+     "kind": "text",
+     "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+     "source_lesson": {
+      "id": "G2_Partition_numbers_to_1000",
+      "title": "Partition numbers to 1,000",
+      "url": "/lessons/g2-partition-numbers-to-1000/",
+      "week": "W02",
+      "problem": "Exit ticket 1",
+      "helper": "base10_hto"
+     },
+     "key_idea": "Partition numbers to 1,000",
+     "answer": "500; 10; 8",
+     "accept": [
+      "500; 10; 8",
+      "500, 10, 8"
+     ]
+    }
+   ]
+  }
+ ]
+}

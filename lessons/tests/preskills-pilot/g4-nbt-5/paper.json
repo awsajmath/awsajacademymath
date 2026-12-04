@@ -1,0 +1,318 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "pre-assessment",
+  "title": "Negative Numbers: short pre-assessment",
+  "grade": "G4",
+  "subtitle": "Preskills and unit questions",
+  "minutes": 10,
+  "html": "lessons/tests/preskills-pilot/g4-nbt-5/preskills.html",
+  "key_html": "lessons/tests/preskills-pilot/g4-nbt-5/preskills-key.html",
+  "for_the_teacher": {
+   "rule": "2 right: ready, no review needed. 1 wrong: weak, best to do the review lesson (not required). 2 wrong: do the review lesson before the unit. Most of the class misses it: teach the review lesson to the whole class.",
+   "unit_line": "Unit questions show what is still to learn. No action needed. 3 of 3 right: this student may already know the unit; consider faster pacing or enrichment.",
+   "review_lessons": {
+    "PS1": "1 less (to 10)",
+    "PS2": "Compare numbers to 100",
+    "PS3": "Number line to 1,000"
+   }
+  },
+  "teacher": {
+   "launch": [
+    "Say: \"This is a short check. It helps me plan. Try your best. It is OK not to know yet.\"",
+    "Say: \"I will read every question. You can point, say or write.\""
+   ],
+   "routine": [
+    "Part 1, Preskills: read each question aloud, point to the picture, wait. One question at a time.",
+    "Part 2, unit questions: read each one aloud. Stop a student who is upset; record what they did.",
+    "About 10 minutes. No timer. No teaching during the assessment."
+   ],
+   "access": "Point, say or write: every answer counts. The adult may write what the student says or shows. The No-writing way for each question is in the table.",
+   "going_over": "Do not go over the answers with the class before the unit. The review lessons and the unit teach them.",
+   "next": [
+    "For each preskill: 2 right: no review needed. 1 wrong: weak, best to do the review lesson. 2 wrong: do the review lesson before the unit. The teacher decides.",
+    "Most of the class misses a preskill: teach its review lesson to the whole class.",
+    "Unit questions: they show what is still to learn; no action needed. 3 of 3 right: this student may already know the unit; consider faster pacing or enrichment."
+   ]
+  }
+ },
+ "sections": [
+  {
+   "title": "PS1: 1 less (to 10)",
+   "color": "#0F7C7A",
+   "review_lesson": "review-cpv-1-less",
+   "items": [
+    {
+     "id": "PS-CPV-1-less-1",
+     "n": 1,
+     "prompt": "Find 1 less than 8 on the track.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 452 76\" width=\"452\" height=\"76\"><rect x=\"4\" y=\"4\" width=\"74\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"41.0\" y=\"50.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">5</text><rect x=\"78\" y=\"4\" width=\"74\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"115.0\" y=\"50.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">6</text><rect x=\"152\" y=\"4\" width=\"74\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"189.0\" y=\"50.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">7</text><rect x=\"226\" y=\"4\" width=\"74\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"263.0\" y=\"50.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">8</text><circle cx=\"263.0\" cy=\"38.0\" r=\"28.56\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><rect x=\"300\" y=\"4\" width=\"74\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"337.0\" y=\"50.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">9</text><rect x=\"374\" y=\"4\" width=\"74\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"411.0\" y=\"50.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">10</text></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"Look at the number track. Find 8. What number is 1 less than 8?\" Point to the picture.",
+     "ccss": [
+      "K.CC.B.4"
+     ],
+     "source_lesson": {
+      "title": "1 less (to 10)",
+      "url": "/lessons/review-cpv-1-less/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"1 less (to 10)\" (review lesson review-cpv-1-less)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "A number track 5 to 10 with 8 circled",
+     "answer": "7",
+     "accept": [
+      "7",
+      "seven"
+     ],
+     "boxes": 1
+    },
+    {
+     "id": "PS-CPV-1-less-2",
+     "n": 2,
+     "prompt": "Find 1 less than 4 on the track.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 452 76\" width=\"452\" height=\"76\"><rect x=\"4\" y=\"4\" width=\"74\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"41.0\" y=\"50.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">2</text><rect x=\"78\" y=\"4\" width=\"74\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"115.0\" y=\"50.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">3</text><rect x=\"152\" y=\"4\" width=\"74\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"189.0\" y=\"50.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">4</text><circle cx=\"189.0\" cy=\"38.0\" r=\"28.56\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><rect x=\"226\" y=\"4\" width=\"74\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"263.0\" y=\"50.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">5</text><rect x=\"300\" y=\"4\" width=\"74\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"337.0\" y=\"50.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">6</text><rect x=\"374\" y=\"4\" width=\"74\" height=\"68\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"411.0\" y=\"50.96\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">7</text></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"Look at the number track. Find 4. What number is 1 less than 4?\" Point to the picture.",
+     "ccss": [
+      "K.CC.B.4"
+     ],
+     "source_lesson": {
+      "title": "1 less (to 10)",
+      "url": "/lessons/review-cpv-1-less/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"1 less (to 10)\" (review lesson review-cpv-1-less)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "A number track 2 to 7 with 4 circled",
+     "answer": "3",
+     "accept": [
+      "3",
+      "three"
+     ],
+     "boxes": 1
+    }
+   ]
+  },
+  {
+   "title": "PS2: Compare numbers to 100",
+   "color": "#0F7C7A",
+   "review_lesson": "review-cpv-compare-to-100",
+   "items": [
+    {
+     "id": "PS-CPV-compare-100-1",
+     "n": 3,
+     "prompt": "Write <, > or = for 52 □ 25.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 342.0 136.0\" width=\"342.0\" height=\"136.0\"><svg x=\"0\" y=\"0\" width=\"136.0\" height=\"136.0\" viewBox=\"0 0 136.0 136.0\"><svg x=\"0\" y=\"0.0\" width=\"136.0\" height=\"136.0\" viewBox=\"0 0 136.0 136.0\"><svg x=\"0\" y=\"0\" width=\"136.0\" height=\"90.0\" viewBox=\"0 0 136.0 90.0\"><svg x=\"0.0\" y=\"0\" width=\"136.0\" height=\"90.0\" viewBox=\"0 0 136 90\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"32\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"36.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Tens</text><rect x=\"4\" y=\"36\" width=\"64\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"36.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">5</text><rect x=\"68\" y=\"4\" width=\"64\" height=\"32\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"100.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Ones</text><rect x=\"68\" y=\"36\" width=\"64\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"100.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">2</text></svg></svg><svg x=\"0\" y=\"98.0\" width=\"136.0\" height=\"38.0\" viewBox=\"0 0 136.0 38\"><text x=\"68.0\" y=\"30\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">52</text></svg></svg></svg><svg x=\"206.0\" y=\"0\" width=\"136.0\" height=\"136.0\" viewBox=\"0 0 136.0 136.0\"><svg x=\"0\" y=\"0.0\" width=\"136.0\" height=\"136.0\" viewBox=\"0 0 136.0 136.0\"><svg x=\"0\" y=\"0\" width=\"136.0\" height=\"90.0\" viewBox=\"0 0 136.0 90.0\"><svg x=\"0.0\" y=\"0\" width=\"136.0\" height=\"90.0\" viewBox=\"0 0 136 90\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"32\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"36.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Tens</text><rect x=\"4\" y=\"36\" width=\"64\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"36.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">2</text><rect x=\"68\" y=\"4\" width=\"64\" height=\"32\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"100.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Ones</text><rect x=\"68\" y=\"36\" width=\"64\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"100.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">5</text></svg></svg><svg x=\"0\" y=\"98.0\" width=\"136.0\" height=\"38.0\" viewBox=\"0 0 136.0 38\"><text x=\"68.0\" y=\"30\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">25</text></svg></svg></svg></svg>",
+     "kind": "choice",
+     "choices": [
+      "<",
+      ">",
+      "="
+     ],
+     "read_aloud": "Say: \"Is 52 less than, greater than, or equal to 25? Choose the sign.\" Point to the picture.",
+     "ccss": [
+      "1.NBT.B.3"
+     ],
+     "source_lesson": {
+      "title": "Compare numbers to 100",
+      "url": "/lessons/review-cpv-compare-to-100/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Compare numbers to 100\" (review lesson review-cpv-compare-to-100)."
+     },
+     "nowrite": {
+      "mode": "point",
+      "prompt": "Point to the answer (A, B or C) or say it."
+     },
+     "picture_alt": "Tens | Ones tables for 52 and 25",
+     "answer": ">",
+     "accept": [
+      ">",
+      "greater than",
+      "greater",
+      "more than",
+      "B"
+     ]
+    },
+    {
+     "id": "PS-CPV-compare-100-2",
+     "n": 4,
+     "prompt": "Write <, > or = for 38 □ 83.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 342.0 136.0\" width=\"342.0\" height=\"136.0\"><svg x=\"0\" y=\"0\" width=\"136.0\" height=\"136.0\" viewBox=\"0 0 136.0 136.0\"><svg x=\"0\" y=\"0.0\" width=\"136.0\" height=\"136.0\" viewBox=\"0 0 136.0 136.0\"><svg x=\"0\" y=\"0\" width=\"136.0\" height=\"90.0\" viewBox=\"0 0 136.0 90.0\"><svg x=\"0.0\" y=\"0\" width=\"136.0\" height=\"90.0\" viewBox=\"0 0 136 90\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"32\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"36.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Tens</text><rect x=\"4\" y=\"36\" width=\"64\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"36.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">3</text><rect x=\"68\" y=\"4\" width=\"64\" height=\"32\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"100.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Ones</text><rect x=\"68\" y=\"36\" width=\"64\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"100.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">8</text></svg></svg><svg x=\"0\" y=\"98.0\" width=\"136.0\" height=\"38.0\" viewBox=\"0 0 136.0 38\"><text x=\"68.0\" y=\"30\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">38</text></svg></svg></svg><svg x=\"206.0\" y=\"0\" width=\"136.0\" height=\"136.0\" viewBox=\"0 0 136.0 136.0\"><svg x=\"0\" y=\"0.0\" width=\"136.0\" height=\"136.0\" viewBox=\"0 0 136.0 136.0\"><svg x=\"0\" y=\"0\" width=\"136.0\" height=\"90.0\" viewBox=\"0 0 136.0 90.0\"><svg x=\"0.0\" y=\"0\" width=\"136.0\" height=\"90.0\" viewBox=\"0 0 136 90\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"32\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"36.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Tens</text><rect x=\"4\" y=\"36\" width=\"64\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"36.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">8</text><rect x=\"68\" y=\"4\" width=\"64\" height=\"32\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"100.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\">Ones</text><rect x=\"68\" y=\"36\" width=\"64\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"100.0\" y=\"73.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">3</text></svg></svg><svg x=\"0\" y=\"98.0\" width=\"136.0\" height=\"38.0\" viewBox=\"0 0 136.0 38\"><text x=\"68.0\" y=\"30\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\">83</text></svg></svg></svg></svg>",
+     "kind": "choice",
+     "choices": [
+      "<",
+      ">",
+      "="
+     ],
+     "read_aloud": "Say: \"Is 38 less than, greater than, or equal to 83? Choose the sign.\" Point to the picture.",
+     "ccss": [
+      "1.NBT.B.3"
+     ],
+     "source_lesson": {
+      "title": "Compare numbers to 100",
+      "url": "/lessons/review-cpv-compare-to-100/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Compare numbers to 100\" (review lesson review-cpv-compare-to-100)."
+     },
+     "nowrite": {
+      "mode": "point",
+      "prompt": "Point to the answer (A, B or C) or say it."
+     },
+     "picture_alt": "Tens | Ones tables for 38 and 83",
+     "answer": "<",
+     "accept": [
+      "<",
+      "less than",
+      "less",
+      "fewer than",
+      "A"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PS3: Number line to 1,000",
+   "color": "#0F7C7A",
+   "review_lesson": "review-cpv-number-line-1000",
+   "items": [
+    {
+     "id": "PS-CPV-nl-1000-1",
+     "n": 5,
+     "prompt": "Write the number the arrow points to.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 146\" width=\"420\" height=\"146\"><line x1=\"32.56\" y1=\"88\" x2=\"387.44\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"48.6\" y1=\"75\" x2=\"48.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"80.8\" y1=\"75\" x2=\"80.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"113.1\" y1=\"75\" x2=\"113.1\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"145.4\" y1=\"75\" x2=\"145.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"177.7\" y1=\"75\" x2=\"177.7\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"210.0\" y1=\"75\" x2=\"210.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"242.3\" y1=\"75\" x2=\"242.3\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"274.6\" y1=\"75\" x2=\"274.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"306.9\" y1=\"75\" x2=\"306.9\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"339.2\" y1=\"75\" x2=\"339.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"371.4\" y1=\"75\" x2=\"371.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"48.6\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"371.4\" y=\"133\" font-family=\"Andika, sans-serif\" font-size=\"26\" fill=\"#222\" text-anchor=\"middle\">1,000</text><line x1=\"242.3\" y1=\"12\" x2=\"242.3\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"234.3,66 250.3,66 242.3,80\" fill=\"#e07b00\"/></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"The line goes from 0 to 1,000. Each mark is 100 more. Where is the arrow? Write the number.\" Point to the picture.",
+     "ccss": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "source_lesson": {
+      "title": "Number line to 1,000",
+      "url": "/lessons/review-cpv-number-line-1000/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Number line to 1,000\" (review lesson review-cpv-number-line-1000)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "A number line 0 to 1,000 with 10 marks; an arrow on 600",
+     "answer": "600",
+     "accept": [
+      "600",
+      "six hundred"
+     ],
+     "boxes": 3
+    },
+    {
+     "id": "PS-CPV-nl-1000-2",
+     "n": 6,
+     "prompt": "Write the number the arrow points to.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 148\" width=\"420\" height=\"148\"><line x1=\"18.0\" y1=\"88\" x2=\"402.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"210.0\" y1=\"75\" x2=\"210.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><line x1=\"386.0\" y1=\"75\" x2=\"386.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"34.0\" y=\"135\" font-family=\"Andika, sans-serif\" font-size=\"28\" fill=\"#222\" text-anchor=\"middle\">400</text><text x=\"386.0\" y=\"135\" font-family=\"Andika, sans-serif\" font-size=\"28\" fill=\"#222\" text-anchor=\"middle\">600</text><line x1=\"210.0\" y1=\"12\" x2=\"210.0\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"/><polygon points=\"202.0,66 218.0,66 210.0,80\" fill=\"#e07b00\"/></svg>",
+     "kind": "number",
+     "choices": [],
+     "read_aloud": "Say: \"The line goes from 400 to 600. The arrow is in the middle. Write the number.\" Point to the picture.",
+     "ccss": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "source_lesson": {
+      "title": "Number line to 1,000",
+      "url": "/lessons/review-cpv-number-line-1000/",
+      "problem": "review lesson"
+     },
+     "teacher": {
+      "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Number line to 1,000\" (review lesson review-cpv-number-line-1000)."
+     },
+     "nowrite": {
+      "mode": "say",
+      "prompt": "Say the number, or show it with number cards or fingers; the adult writes it."
+     },
+     "picture_alt": "A number line 400 to 600 with 2 parts; an arrow on the middle mark (500)",
+     "answer": "500",
+     "accept": [
+      "500",
+      "five hundred"
+     ],
+     "boxes": 3
+    }
+   ]
+  },
+  {
+   "title": "Unit questions",
+   "color": "#1f5fa8",
+   "items": [
+    {
+     "id": "G4_NBT_5-pre-1",
+     "n": 7,
+     "prompt": "",
+     "kind": "number",
+     "read_aloud": "Say: \"\"",
+     "source_lesson": {
+      "id": "G4_Understand_negative_numbers",
+      "problem": "youdo 1"
+     },
+     "key_idea": "Understand negative numbers",
+     "answer": "−4",
+     "accept": [
+      "−4"
+     ],
+     "boxes": 2
+    },
+    {
+     "id": "G4_NBT_5-pre-2",
+     "n": 8,
+     "prompt": "",
+     "kind": "number",
+     "read_aloud": "Say: \"\"",
+     "source_lesson": {
+      "id": "G4_Compare_and_order_negative_numbers",
+      "problem": "youdo 1"
+     },
+     "key_idea": "Compare negative numbers",
+     "answer": "<",
+     "accept": [
+      "<"
+     ],
+     "boxes": 0
+    },
+    {
+     "id": "G4_NBT_5-pre-3",
+     "n": 9,
+     "prompt": "",
+     "kind": "text",
+     "read_aloud": "Say: \"\"",
+     "source_lesson": {
+      "id": "G4_Compare_and_order_negative_numbers",
+      "problem": "youdo 4"
+     },
+     "key_idea": "Order negative numbers",
+     "answer": "−8; −2; 1; 4",
+     "accept": [
+      "−8; −2; 1; 4"
+     ]
+    }
+   ]
+  }
+ ]
+}
