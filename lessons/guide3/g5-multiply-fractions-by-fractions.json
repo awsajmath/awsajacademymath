@@ -7,7 +7,7 @@
    "ask": "How do we multiply 2 fractions?",
    "look_for": {
     "right": "Multiply the numerators, then multiply the denominators.",
-    "mistake": "Adding the denominators."
+    "mistake": "Adds the denominators, as when adding fractions."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "6 and 12 can both be divided by 6.",
+   "say": "Check if 6/12 can be simplified.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "Yes. 6/12 = 1/2 (divide by 6).",
@@ -169,7 +169,7 @@
    "ask": "What area do the flowers cover?",
    "look_for": {
     "right": "3/4 × 1/2 = 3/8 m²; 2/3 × 3/8 = 6/24 = 1/4 m²",
-    "mistake": "Stopping at 3/8 m²."
+    "mistake": "Stops at 3/8 m²: finds the garden area but not the flowers' part."
    }
   }
  ]
