@@ -264,6 +264,7 @@
     winW: (ctx, AW) => Math.min(AW * 0.72, Math.max(760, geo(ctx.s).W * 0.62 + 80)),
     swatches: [['#f2d39b', 'Wood']].concat(TK.util.COLORS),
     init(cfg, ctx) { const s = setup(cfg, ctx.grade ? W2.gradeNum(ctx.grade) : 99); s.rev = {}; return s; },
+    onReset(ctx) { ctx.hl = null; },        // Start again: no digit's blocks stay lit (tool audit D16)
     fix(ctx) { const s = ctx.s; if (!Array.isArray(s.r)) s.r = [{}, {}]; s.log = s.log || []; s.carry = s.carry || {}; s.wk = s.wk || {}; },
     read(ctx) {
       const s = ctx.s;

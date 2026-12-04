@@ -316,7 +316,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many fields on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 groups of 4; 8 cows altogether', tool={'k': 'sharemat', 'n': 8, 'groups': 2, 'kind': 'cows', 'mode': 'groups', 'size': 4}),
-        dict(mode='point', prompt='Point to show your answer.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to 3 groups of 3, 1 chick left over (10 altogether)', tool={'k': 'sharemat', 'n': 10, 'groups': 2, 'kind': 'chicks', 'mode': 'groups', 'size': 3}),
+        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to 3 groups of 3, 1 chick left over (10 altogether)', tool={'k': 'sharemat', 'n': 10, 'groups': 2, 'kind': 'chicks', 'mode': 'groups', 'size': 3}),
         dict(mode='hold_up', card='fingers', prompt='Show how many plates on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 plates (2 groups of 3; 6 cakes altogether)', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'cakes', 'mode': 'groups', 'size': 3}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to groups of 2 make more groups (3 groups); groups of 3 make 2 groups', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'ball', 'mode': 'groups', 'size': 2}),
     ],
@@ -324,7 +324,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that shows how many groups.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'ducks', 'mode': 'groups', 'size': 2}),
         dict(mode='point', prompt='Point to each group of 2.', correct_when='Points to or traces 3 loops with 2 balls in each', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'balls', 'mode': 'groups', 'size': 2}),
         dict(mode='point', prompt='Point to the equal groups.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the top fields (2, 2, 2)', tool={'k': 'sorter', 'items': ['2, 2, 2', '3, 1, 2'], 'groups': ['equal', 'not equal'], 'answers': ['equal', 'not equal']}),
-        dict(mode='point', prompt='Point to the one left over.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to 2 groups of 3; 1 apple left over', tool={'k': 'sharemat', 'n': 7, 'groups': 2, 'kind': 'apples', 'mode': 'groups', 'size': 3}),
+        dict(mode='point', prompt='Point to the one left over.', correct_when='Points to 2 groups of 3; 1 apple left over', tool={'k': 'sharemat', 'n': 7, 'groups': 2, 'kind': 'apples', 'mode': 'groups', 'size': 3}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show how many fields on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 fields (3 groups of 2; 6 sheep altogether); then 7 pencils, 3 in ...', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'sheep', 'mode': 'groups', 'size': 2}),

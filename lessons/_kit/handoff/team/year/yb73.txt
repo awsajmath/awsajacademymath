@@ -1,0 +1,10 @@
+G2 | W05 | none | - | Add 1s across a 10 | wrm B2 S6 | ccss 2.NBT.B.5 | kind standard
+G2 | W05 | none | - | Subtract 1s across a 10 | wrm B2 S8 | ccss 2.NBT.B.5 | kind standard
+G3 | W05 | none | - | Find the rule in an input-output table | wrm None | ccss 3.OA.D.9 | kind ccss_build
+G3 | W05 | none | - | Patterns on the multiplication table | wrm None | ccss 3.OA.C.7,3.OA.D.9 | kind ccss_build
+G5 | W05 | none | - | Place value - integers and decimals | wrm B8 S2 | ccss 5.NBT.A.1,5.NBT.A.3 | kind standard
+G5 | W05 | none | - | Place value within 1 | wrm B8 S1 | ccss 5.NBT.A.1,5.NBT.A.3 | kind standard
+G5 | W05 | none | - | Reason from known facts | wrm B2 S17 | ccss 5.NBT.B.5,3.OA.B.5 | kind standard
+G5 | W05 | none | - | Solve problems with division | wrm B2 S13 | ccss 5.NBT.B.6,4.OA.A.3 | kind standard
+G1 | W04 | none | - | Add by making 10 | wrm B2 S6 | ccss  | kind support_block
+G1 | W04 | none | - | Count objects to 100 by making 10s | wrm B1 S2 | ccss 1.NBT.A.1,1.NBT.B.2 | kind standard

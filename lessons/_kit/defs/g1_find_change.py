@@ -266,7 +266,7 @@ set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 12 − 5 on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'tenframe', 'count': 10, 'count2': 2}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'clock', 'time': '4:30'}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}], correct_when='Says 60 and 70 (or holds up the cards): 60, 70', tool={'k': 'hundred', 'multiples': 10}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}], correct_when='Says 60 and 70 (or holds up the cards): 60, 70', tool={'k': 'hundred', 'multiples': 10}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'equalgroups', 'groups': 2, 'each': 7, 'total': 14}),
     ],
     "prereq": [
@@ -292,7 +292,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['35 dh', '36 dh', '37 dh'], answer='36 dh', correct_when='Points to or taps 36 dh: 36 dh'),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 9', 'QR 10', 'QR 11'], answer='QR 10', correct_when='Points to or taps QR 10: QR 10', tool={'k': 'coins', 'bills': [50], 'coins': [], 'price': 'QR 40'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 36 + 64 = 100, so the change is 64 dh.', tool={'k': 'numberline', 'from': 30, 'to': 100, 'step': 2, 'labels': 'all', 'jumps': [[36, 40, '+4'], [40, 100, '+60']]}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Total ___ dh.', 'choices': [53, 54, 55], 'answer': 54, 'card': 'number'}, {'prompt': 'Change ___ dh.', 'choices': [45, 46, 47], 'answer': 46, 'card': 'number'}], correct_when='Says it (or points while the adult says it): Total 54 dh. Change 46 dh.', tool={'k': 'coins', 'bills': [1], 'coins': [], 'price': '54 dh'}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Total ___ dh.', 'choices': [53, 54, 55], 'answer': 54, 'card': 'number'}, {'prompt': 'Change ___ dh.', 'choices': [45, 46, 47], 'answer': 46, 'card': 'number'}], correct_when='Says it (or points while the adult says it): Total 54 dh. Change 46 dh.', tool={'k': 'coins', 'bills': [1], 'coins': [], 'price': '54 dh'}),
     ],
     "exit": [
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['59 dh', '60 dh', '61 dh'], answer='60 dh', correct_when='Points to or taps 60 dh: 60 dh', tool={'k': 'coins', 'bills': [1], 'coins': [], 'price': '40 dh'}),

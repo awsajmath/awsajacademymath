@@ -1,0 +1,200 @@
+"""G1 · Count faces on 3D shapes.
+Sources: WRM Y2 Autumn Block 3 Step 8 teaching slides, worksheet, TA pre-teach and TA worksheet, answers, true or false,
+and its Guide D teaching guide (Curriculum Hub). Solids are drawn from real 3D points (cube, cuboid, square-based pyramid,
+triangular prism) with the visible faces shaded by the light and hidden edges dashed; cylinder, cone and sphere are drawn
+with a flat face and a curved surface; nets show every face flat and numbered."""
+import svg
+from lessons import BOX, SBOX, yes_no, choices, _gd
+from defs._g1_shapes import (pic, pics, solid, solids, net_cube, net_pyramid, frame, GAP, TRI, HEX, PENT)
+
+
+def mh(s, mm):
+    return s.replace('<svg ', f'<svg style="min-height:{mm}mm" ', 1)
+
+
+def faces(name):
+    return frame(f'A {name} has {BOX} faces.')
+
+
+def match_cards(labels, w=390):
+    """description cards, each with a box for a letter."""
+    from defs._g1_shapes import _F, INK
+    body = ""
+    for i, t in enumerate(labels):
+        y = 6 + i * 70
+        body += (f'<rect x="4" y="{y}" width="{w}" height="58" rx="8" fill="white" stroke="{INK}" stroke-width="2.4"/>'
+                 f'<text x="18" y="{y+37}" {_F} font-size="23">{t}</text>'
+                 f'<rect x="{w+22}" y="{y+2}" width="54" height="54" rx="6" fill="white" stroke="{INK}" stroke-width="2.6"/>')
+    return svg._svg(w + 82, 6 + 70 * len(labels), body)
+
+
+L = dict(
+    id="G1_Count_faces_on_3D_shapes", warm_h=30, check_h=46,
+    tools=["cube", "counters", "timer"],
+    grade="Grade 1",
+    title="Count faces on 3D shapes",
+    ican="I can count the faces on a 3D shape.",
+    ccss="1.G.A.1, 2.G.A.1",
+    wrm="WRM Year 2 · Autumn Block 3 · Step 8",
+    warm_domains=["Number", "Add", "Time", "Length"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">7 tens 4 ones = {SBOX}</p>', a="74", slide="7 tens 4 ones = ___"),
+             high=dict(q=f'Count in 5s.<p class="big">80, 85, 90, {SBOX}</p>', a="95", slide="Count in 5s: 80, 85, 90, ___")),
+        dict(low=dict(q=f'<p class="big">5 + 5 = {SBOX}</p>', a="10", slide="5 + 5 = ___"),
+             high=dict(q=f'<p class="big">48 + 21 = {SBOX}</p>', a="69", slide="48 + 21 = ___")),
+        dict(low=dict(q=f'What day comes before <b>Sunday</b>?{choices(["Saturday", "Monday"])}', a="Saturday", slide="What day comes before Sunday? Saturday or Monday?"),
+             high=dict(q=f'Play starts at 10 o’clock. It ends 2 hours later. When does it end?<p class="big">{SBOX} o’clock</p>', a="12 o’clock", slide="Play starts at 10 o’clock. It ends 2 hours later. When does it end? ___ o’clock")),
+        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
+             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(6)}</div> {SBOX} cubes', a="6 cubes", slide="How many cubes long is the pencil?")),
+    ],
+    prereq=[
+        dict(q=f'Which is a cube? <div class="vis">{solids(["cube", "cuboid"], 80, ["orange", "blue"])}</div>{choices(["A", "B"])}', a="A", slide="Which is a cube: A or B?"),
+        dict(q=f'Which is a hexagon? <div class="vis">{pics([(TRI, "yellow"), (HEX, "green")], 70, per=2)}</div>{choices(["A", "B"])}', a="B", slide="Which is a hexagon: A or B?"),
+        dict(q=f'How many sides? <div class="vis">{pic(PENT, 90, "purple", write=False)}</div> {SBOX}', a="5", slide="How many sides does a pentagon have?"),
+    ],
+    intro=dict(
+        vocab=[("face", "a flat surface on a 3D shape"), ("flat", "not curved"), ("curved surface", "a round surface, not a face")],
+        svg=svg.side_by_side(solid("cube", 120, "yellow", nums=True), net_cube(40, "yellow"), gap=40),
+        rule="Touch each flat face once. Mark it. Count. Do not forget the faces at the back.",
+        stem="A ___ has ___ faces.",
+    ),
+    ido=[
+        dict(prompt="Count the faces of a cuboid.", svg=mh(svg.side_by_side(solid("cuboid", 150, "orange"), net_cube(40, "orange", kind="cuboid"), gap=40), 30),
+             work=faces("cuboid"), a="A cuboid has 6 faces.",
+             notes="Hold a real cuboid (a box). SAY: 'A face is a flat surface.' Press each face and count: 1, 2, 3 at the front, then turn it: 4, 5, 6. Open a box out flat: the net shows all 6 faces. ASK: 'Which faces can we not see in the picture?' (The back, the bottom, the left side.)"),
+        dict(prompt="Count the faces of a pyramid.", svg=mh(svg.side_by_side(solid("pyramid", 150, "green"), net_pyramid(46, "green"), gap=40), 30),
+             work=faces("pyramid") + frame(f'{BOX} square and {BOX} triangles'), a="A square-based pyramid has 5 faces: 1 square and 4 triangles.",
+             notes="Hold a square-based pyramid. Touch the square face on the bottom: 1. Then each triangle: 2, 3, 4, 5. SAY: 'Do not forget the face on the bottom.' Show the net: 1 square and 4 triangles."),
+    ],
+    wedo=[
+        dict(prompt="Tiny says a cube has 3 faces. Agree?", svg=mh(solid("cube", 150, "blue", nums=True), 28),
+             work=yes_no() + faces("cube"), a="No. Tiny only counted the faces in the picture. A cube has 6 faces.",
+             notes="ASK: 'Do you agree with Tiny?' Hand out real cubes. Put a sticky dot on each face as you count: 6. SAY: 'A picture can not show the faces at the back. Count on a real cube.'"),
+        dict(prompt="Which 2D shapes are the faces?", svg=solid("prism", 160, "purple"),
+             work=frame(f'{BOX} triangles and {BOX} rectangles'), a="2 triangles and 3 rectangles: 5 faces in all.",
+             notes="Hold a triangular prism. ASK: 'What shape is this face?' (A triangle.) Turn it: 'And this one?' Print the faces in paint or press them in play dough. Count: 2 triangles and 3 rectangles."),
+        dict(prompt="Flat or curved? Count.", svg=mh(solid("cylinder", 150, "teal"), 28),
+             work=frame(f'{BOX} flat faces') + frame(f'{BOX} curved surface'), a="2 flat faces (circles) and 1 curved surface",
+             notes="Feel a tin or a cylinder. ASK: 'Is this flat or curved?' The top and bottom are flat circles: 2 faces. The side is curved: a curved surface, not a face. SAY: 'A face must be flat.'"),
+        dict(prompt="1 curved surface and 1 circle face. Which shape?", svg=mh(solids(["sphere", "cone", "cylinder"], 100, ["red", "green", "purple"]), 30),
+             work=choices(["A", "B", "C"]), a="B, the cone",
+             notes="ASK: 'How many flat faces on each shape?' Sphere: none. Cone: 1 circle. Cylinder: 2 circles. ASK: 'How did you work it out?'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="How many faces?", svg=mh(solid("cube", 140, "yellow"), 28), work=faces("cube"), a="A cube has 6 faces."),
+        dict(stars=1, prompt="How many faces?", svg=mh(solid("tall", 150, "blue"), 28), work=faces("cuboid"), a="A cuboid has 6 faces."),
+        dict(stars=1, prompt="How many faces?", svg=mh(solid("pyramid", 140, "orange"), 28), work=faces("pyramid"), a="A square-based pyramid has 5 faces."),
+        dict(stars=2, prompt="Tiny says a cube is the only shape with 6 faces. Agree?", svg=mh(solid("cuboid", 150, "green"), 30),
+             work=yes_no() + frame(f'A {GAP} has 6 faces too.'), a="No. A cuboid has 6 faces too."),
+        dict(stars=2, wide=True, prompt="How many faces? Write in the box.", svg=mh(solids(["cuboid", "pyramid", "cube", "prism"], 120, ["pink", "blue", "purple", "green"], box=True), 36),
+             a="A 6 · B 5 · C 6 · D 5"),
+        dict(stars=2, wide=True, prompt="Match. Write the letter.", svg=mh(svg.side_by_side(solids(["cylinder", "sphere", "cone"], 100, ["orange", "red", "purple"]),
+                                      match_cards(["1 circle face, 1 curved surface", "2 circle faces, 1 curved surface", "no faces, 1 curved surface"]), gap=50), 40).replace('<svg ', '<svg data-write="1" ', 1),
+             a="cone C · cylinder A · sphere B"),
+        dict(stars=3, prompt="5 of the same shape have 10 circle faces. Which shape?", svg=solids(["cylinder", "cone", "sphere"], 80, ["teal", "green", "red"]),
+             work=frame(f'Jo has 5 {GAP}'), a="5 cylinders (2 circle faces each: 2, 4, 6, 8, 10)"),
+        dict(stars=3, prompt="18 stickers: 1 on each face of some cubes. How many cubes?", svg=solid("cube", 110, "orange"),
+             work=frame(f'Dan can cover {BOX} cubes.'), a="3 cubes (6 + 6 + 6 = 18)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="How many faces on each?", svg=mh(solids(["cuboid", "cylinder"], 120, ["blue", "orange"], box=True, label_text=["cuboid", "cylinder"]), 34),
+             work=frame("A cuboid and a cylinder"), a="cuboid 6 faces · cylinder 2 faces (and 1 curved surface)"),
+        dict(wide=True, prompt="True or false? A square-based pyramid has 4 faces.", svg=solid("pyramid", 140, "green"),
+             work=choices(["True", "False"]), a="False. It has 5 faces: 1 square and 4 triangles."),
+    ],
+)
+
+# ---------- Guide D (Y2 Aut B3 Step 8), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 3 · Step 8 · Count faces on 3-D shapes"
+L["guide_url"] = "https://drive.google.com/file/d/1kB52LXv0nrCkVY2o-f3n-TJeqN3SICIL/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A face is a flat surface on a 3D shape. Count the faces by touching each one once: “A ___ has ___ faces. The 2D shapes that make the faces are ___.”</p>
+<div class="dnm"><b>Do not miss:</b> a face is flat; count each one once (touch, mark or turn the solid). A curved surface is not a face. A picture hides the faces at the back.</div>
+<h4>Key model</h4><p>Hold the real solid; touch and count each face; a net shows all the faces flat.</p>
+<h4>Avoid</h4><p>Counting hidden faces from a picture with no solid or net to check. Edges and vertices of 3D shapes come in later steps.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, length.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Name a 3D shape: cube.</li><li>Name a 2D shape: hexagon.</li><li>Count sides: a pentagon has 5.</li></ul>
+<div class="dnm"><b>Gate:</b> if naming 3D or 2D shapes is not secure, run the whole TA pre-teach first: “Hold up a cube. What 3D shape is this?” then name the 2D faces on each solid.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>face</b> = a flat surface on a 3D shape</li><li><b>flat</b> = not curved</li><li><b>curved surface</b> = a round surface, not a face</li></ul>
+<h4>Teacher words</h4><ul><li>“What is a face? Show me one.”</li><li>“Touch each face once. How many?”</li><li>“Which 2D shape makes this face?”</li><li>“Is that flat or curved? A face must be flat.”</li></ul>
+<h4>Routine</h4><p>Hold it, touch each face (mark or turn), count, say “___ faces”.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Define a face: a flat surface (not a vertex, not an edge).</li><li>Count the faces of a cube, touching each once.</li><li>Use a net to see all 6 faces of a cuboid.</li><li>Name the 2D shape of each face.</li><li>Contrast a curved surface: not a face.</li><li>Then reason about totals.</li></ol>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A touches each face, partner B counts aloud and says the stem; swap.</p>
+<h4>Watch for</h4><ul><li><b>Only the faces in the picture (Tiny: 3):</b> hand them a real cube, count all 6.</li><li><b>A curved surface counted as a face:</b> “Is it flat? A face must be flat.”</li><li><b>A 3D shape named by a face (“a square”):</b> “The face is a square; the whole shape is a cube.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Real solids on every table: cube, cuboid, pyramid, prism, cylinder, cone, sphere. Sticky dots to mark counted faces.</p>
+<h4>Skip if overloaded</h4><p>Protect: count the faces of a cube and a cuboid with a solid, and Tiny's “only shape with 6 faces”. Leave Jo's 10 circle faces and Dan's stickers until face counting is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Cuboid 6 faces, cylinder 2 faces and 1 curved surface. Shows: separates a face from a curved surface.</li><li>A square-based pyramid has 4 faces: false, 5. Shows: the base face is not forgotten.</li></ul>
+<h4>Show call</h4><p>Hold up a square-based pyramid: “How many faces? Prove it by touching each one.” (5: one square and four triangles.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“A ___ has ___ faces.” “The 2D shapes that make the faces of a ___ are ___.”</p><h4>Support</h4><p>Real solids, nets, sticky dots, paint or play dough to print faces.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Let students point before they write.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Name a cube: all its faces are squares.", say="“Which is a cube? How do you know?”", ell="Forced choice: point to A and B as you say “cube”.",
+        tier2="Hold a real cube and a real cuboid side by side.", watch="Choosing the cuboid. Response: “Are all the faces the same square?”",
+        stuck="Gate: if naming 3D shapes is not secure, run the TA pre-teach before the lesson."),
+    _gd(point="Name a 2D shape: hexagon.", say="“Which is a hexagon?”", ell="Word and picture card for hexagon.",
+        tier2="Count the sides: 6 means hexagon.", watch="Guessing. Response: “Count the sides first.”"),
+    _gd(point="Count reliably: a pentagon has 5 sides.", say="“Touch and count each side.”", ell="Count aloud together.",
+        tier2="Mark a start dot.", watch="Counting a side twice. Response: “Stop at your start dot.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="A face is a flat surface on a 3D shape. A curved surface is not a face.",
+                       ell="Pre-teach 3 words only: face, flat, curved surface. Press a face and chorus “flat = face”.",
+                       student="“A ___ has ___ faces.” Rehearse: choral, partner, on your own.",
+                       tier2="Every student holds a real solid. Put a sticky dot on each face as it is counted.")
+for p, g in zip(L["ido"], [
+    _gd(point="A cuboid has 6 faces; the net shows them all flat.", steps="1. Touch a face: 1. 2. Turn the solid. 3. Touch and count each new face. 4. Check with the net: 6.",
+        say="“Touch each face once. How many?”", student="“A cuboid has 6 faces.”",
+        ell="Point to each face on the net and count together.", tier2="Open a real cereal box flat and count the 6 faces.",
+        watch="Counting only the 3 faces in the picture. Response: “Turn it round. Where are the others?”"),
+    _gd(point="A square-based pyramid has 5 faces: 1 square and 4 triangles.", say="“Do not forget the face on the bottom.”", student="“The 2D shapes that make the faces are a square and triangles.”",
+        ell="Frame: “___ square and ___ triangles.”", tier2="Print each face in paint or play dough.",
+        watch="Saying 4 (missing the base). Response: “Turn it over. Is there a flat face underneath?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="A picture shows only 3 faces; a cube has 6.", say="“Do you agree with Tiny? Count on a real cube.”", student="“Tiny is wrong. A cube has 6 faces.”",
+        ell="Teach “hidden” = at the back, we can not see it.", tier2="Put a sticky dot on each face of a real cube.",
+        watch="Agreeing with Tiny. Response: hand them a cube and count all 6.", reveals="Whether students count hidden faces."),
+    _gd(point="Name the 2D shape of each face: 2 triangles and 3 rectangles.", say="“Which 2D shape makes this face?”", student="“The faces are triangles and rectangles.”",
+        ell="Word bank: triangle, rectangle, square, circle.", tier2="Press each face into play dough and look at the print.",
+        watch="Naming the solid “a triangle”. Response: “The face is a triangle; the whole shape is a prism.”"),
+    _gd(point="A cylinder has 2 flat faces and 1 curved surface.", say="“Is that flat or curved? A face must be flat.”", student="“The side is curved, so it is not a face.”",
+        ell="Gesture: flat hand for flat, round hand for curved.", tier2="Roll a real tin: the curved surface rolls, the flat faces do not.",
+        watch="Counting 3 faces. Response: “Feel the side. Is it flat?”"),
+    _gd(point="Match a description to a solid by counting flat faces.", say="“How many flat faces on each shape?”", student="“The cone has 1 circle face and 1 curved surface.”",
+        ell="Forced choice per shape: “flat face or no flat face?”", tier2="Hold the three real solids and feel each surface.",
+        watch="Choosing the cylinder. Response: “How many circle faces does a cylinder have?”"),
+]): p["guide"] = g
+_count = "1. Hold the real solid. 2. Touch a face, put a dot on it. 3. Turn it and keep counting. 4. Stop when every face has a dot. 5. Say “A ___ has ___ faces.”"
+for p, g in zip(L["youdo"], [
+    _gd(point="A cube has 6 faces.", steps=_count, tell="“The picture hides 3 faces. Count them too.”",
+        ell="Frame on the board: “A cube has ___ faces.”", tier2="Real cube and 6 sticky dots.",
+        watch="Writing 3. Response: “What about the back, the bottom and the side you can not see?”"),
+    _gd(point="An upright cuboid still has 6 faces.", steps=_count, tell="“Standing up or lying down, count every face.”",
+        ell="Students say the stem aloud before writing.", tier2="Use a real box.",
+        watch="Writing 4 (only the long faces). Response: “Count the top and the bottom too.”"),
+    _gd(point="A square-based pyramid has 5 faces.", steps=_count, tell="“Look out for the square face on the bottom.”",
+        ell="Word bank: square, triangle.", tier2="Real pyramid; turn it over to see the base.",
+        watch="Writing 4. Response: “Turn it over. Count the bottom.”"),
+    _gd(point="★★ A cuboid has 6 faces too, so Tiny is wrong.", steps="1. Count the faces of the cuboid. 2. Compare with a cube: 6. 3. Say who is right.", tell="“Count the faces of the shape in the picture.”",
+        ell="Frame: “A ___ has 6 faces too.”", tier2="Hold a cube and a box together.",
+        watch="Agreeing with Tiny. Response: “Count the box. How many faces?”"),
+    _gd(point="★★ Count the faces of four solids.", steps="1. Pick a solid. 2. Count its faces with a real one. 3. Write the number in its box. 4. Next solid.", tell="“Check the faces at the back of every shape.”",
+        ell="Students say each name and number: “cuboid, 6”.", tier2="Do one solid at a time with the real solid in hand.",
+        watch="Writing only the faces in view (3, 2, 3, 3). Response: “Turn the real one round.”"),
+    _gd(point="★★ Match descriptions: cone, cylinder, sphere.", steps="1. Count the circle faces on each solid. 2. Is there a curved surface? 3. Write the letter.", tell="“A face must be flat. The curved part is not a face.”",
+        ell="Read each label aloud together first.", tier2="Feel each real solid: flat or curved?",
+        watch="Calling the curved surface a face. Response: “Is it flat? Then it is not a face.”"),
+    _gd(point="★★★ 10 circle faces from 5 shapes: 2 each, so cylinders.", steps="1. Which shape has circle faces? 2. How many each? 3. Count in 2s five times: 10.", tell="“Each shape has the same number of circle faces.”",
+        ell="Frame: “A cylinder has 2 circle faces.”", tier2="Use 5 real cylinders or cubes for counting: 2, 4, 6, 8, 10.",
+        watch="Choosing cones (1 face each, only 5). Response: “Count in 1s for cones. Do you get 10?”", reveals="Skip if overloaded."),
+    _gd(point="★★★ 6 stickers per cube: 6, 12, 18, so 3 cubes.", steps="1. A cube has 6 faces. 2. Count on in 6s: 6, 12, 18. 3. Count how many 6s.", tell="“One cube uses 6 stickers.”",
+        ell="Frame: “1 cube needs ___ stickers.”", tier2="Use 18 counters; put them in groups of 6.",
+        watch="Answering 18 or 6. Response: “How many cubes? Count the groups.”", reveals="Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Count faces of key solids; a curved surface is not a face.", ell="Read the two labels aloud.", tier2="Allow real solids on the desk.",
+        watch="Writing 3 for the cylinder. Response tomorrow: feel the curved side, “not flat, not a face”.", reveals="Separates a face from a curved surface."),
+    _gd(point="A square-based pyramid has 5 faces, so false.", ell="Teach true and false: right and wrong.", tier2="Allow a real pyramid.",
+        watch="Choosing true (missing the base). Response: “Turn it over.”", reveals="Counts and justifies; the base face is not forgotten."),
+]): p["guide"] = g

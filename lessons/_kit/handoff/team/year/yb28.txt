@@ -1,0 +1,10 @@
+G3 | W09 | none | - | Subtract two 4-digit numbers - more than one exchange | wrm B2 S7 | ccss  | kind support_block
+G3 | W09 | none | - | Checking strategies | wrm B2 S10 | ccss  | kind support_block
+G4 | W09 | old | G4_Extend_growing_shape_patterns | Extend growing shape patterns | wrm None | ccss 4.OA.C.5 | kind ccss_build
+G4 | W09 | old | G4_Find_emergent_features | Find emergent features (e.g., units digit cycle) | wrm None | ccss 4.OA.C.5 | kind ccss_build
+G4 | W09 | old | G4_Follow_a_given_rule_to_extend_a_number_pattern | Follow a given rule to extend a number pattern | wrm None | ccss 4.OA.C.5 | kind ccss_build
+G4 | W09 | old | G4_Multiples_of_10_100_and_1000 | Multiples of 10, 100 and 1,000 | wrm B3 S10 | ccss 4.OA.B.4 | kind standard
+G5 | W09 | old | G5_Common_multiples | Common multiples | wrm B2 S3 | ccss 4.OA.B.4,6.NS.B.4 | kind priority
+G5 | W09 | old | G5_Mental_calculations_and_estimation | Mental calculations and estimation | wrm B2 S16 | ccss 5.OA.A.2,4.NBT.A.3 | kind priority
+G5 | W09 | old | G5_Common_factors | Common factors | wrm B2 S2 | ccss 4.OA.B.4,6.NS.B.4 | kind standard
+G5 | W09 | old | G5_Multiply_and_divide_decimals_in_context | Multiply and divide decimals in context | wrm B8 S9 | ccss 5.NBT.B.7 | kind standard

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Option 3: strip and wording drawer</title>
+<link rel="stylesheet" href="mock.css">
+<style>
+/* (3) a top-right tool strip (as option 1) and the teacher wording in a bottom drawer with a handle */
+#tb{position:fixed;right:12px;top:72px;height:64px;display:flex;align-items:center;gap:4px;padding:4px 6px;background:var(--c-panel);border:1.5px solid var(--c-line);border-radius:16px;box-shadow:var(--shadow);z-index:15}
+#tb .ti{position:relative;width:62px;height:54px;border:none;border-radius:12px;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:700 10.5px Lexend}
+#tb .ti:hover{background:var(--c-acc-soft)}
+#tb .ti.best{background:var(--c-star-soft)}
+#tb .ti .lu{width:24px;height:24px}
+#tb .sep{width:1px;height:40px;background:var(--c-line);margin:0 4px}
+#tb .lbl{font:700 11px Lexend;color:var(--c-star);writing-mode:vertical-rl;transform:rotate(180deg);margin-right:2px}
+#tbClosed{position:fixed;right:12px;top:72px;height:56px;z-index:15;box-shadow:var(--shadow)}
+body:not(.tools-closed) #tbClosed,body.tools-closed #tb{display:none}
+/* the drawer: it rises from the bottom bar; its handle is the one control (open: on the drawer's top edge; closed: in the bar) */
+#dr{position:fixed;left:var(--rail);right:0;bottom:var(--bar);height:156px;background:var(--c-panel);border-top:2px solid var(--c-acc);box-shadow:0 -8px 24px rgba(20,30,45,.14);z-index:14;padding:0 14px 10px;transition:transform .22s var(--ease)}
+#dr .dh{display:flex;align-items:center;gap:10px;height:50px;font:700 15px Lexend;color:var(--c-acc);white-space:nowrap}
+#dr .dh .sp{flex:1}
+#dr .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:0 12px}
+#dr .wr{font-size:14px;margin-bottom:5px}#dr .wr.say{font-size:17px}
+.handle{min-height:52px;min-width:240px;border:2px solid var(--c-acc);border-radius:16px;background:var(--c-panel);color:var(--c-acc);display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:700 14px Lexend;padding:4px 16px}
+.handle .grip{width:44px;height:5px;border-radius:3px;background:var(--c-acc);opacity:.55}
+.handle span.w{display:inline-flex;align-items:center;gap:6px}
+#hOpen{position:absolute;left:50%;top:-1px;transform:translate(-50%,0);border-top:none;border-radius:0 0 16px 16px}
+#hClosed{position:fixed;bottom:8px;height:72px;background:var(--c-acc-soft);z-index:21}
+body.words-closed #dr{display:none}
+body:not(.words-closed) #hClosed{display:none}
+</style></head>
+<body>
+<div id="tb" class="obst" role="toolbar" aria-label="Math tools"></div>
+<button id="tbClosed" class="ctl solid obst" data-toggle="tools" aria-expanded="false" title="Show the tool bar"></button>
+<section id="dr" class="obst" aria-label="Teacher wording">
+  <div class="dh"><span id="dIc"></span> Teacher wording <span class="tag">CHECK A</span><span class="sp"></span></div>
+  <button id="hOpen" class="handle" data-toggle="words" aria-expanded="true" title="Hide the teacher wording (drag down or tap)"></button>
+  <div class="cols"><div id="c1"></div><div id="c2"></div><div id="c3"></div></div>
+</section>
+<button id="hClosed" class="handle obst" data-toggle="words" aria-expanded="false" title="Show the teacher wording (drag up or tap)"></button>
+<div id="mlabel">Option 3 · top-right strip, teacher wording in a bottom drawer</div>
+
+<script src="../../../lessons/player/vendor/lucide.js"></script>
+<script src="mock.js"></script>
+<script>
+const I = M.I, $ = id => document.getElementById(id);
+$('tb').innerHTML = `<span class="lbl">&#9733; Best</span>` + M.tools.map((t, i) => `<button class="ti best" title="${t[1]}"><span class="kbd">${i + 1}</span>${I(t[0])}${t[2]}</button>`).join('') +
+  `<span class="sep"></span><button class="ti" title="All tools">${I('toolbox')}All tools</button><span class="sep"></span>
+   <button class="ctl" data-toggle="tools" aria-expanded="true" title="Hide the tool bar" style="height:52px">${I('chevron-up')} Hide</button>`;
+$('tbClosed').innerHTML = `${I('toolbox')} Tools ${I('chevron-down')}`;
+$('dIc').innerHTML = I('notebook-text');
+$('hOpen').innerHTML = `<span class="grip"></span><span class="w">Hide wording ${I('chevron-down')}</span>`;
+$('hClosed').innerHTML = `<span class="grip"></span><span class="w">${I('notebook-text')} Teacher wording ${I('chevron-up')}</span>`;
+$('c1').innerHTML = M.say + M.steps;
+$('c2').innerHTML = M.point + M.watch;
+$('c3').innerHTML = M.ell + M.tier;
+const tg = document.querySelectorAll('#bot .grp')[1].getBoundingClientRect(); $('hClosed').style.left = (tg.right + 24) + 'px';
+M.start();
+</script>
+</body></html>

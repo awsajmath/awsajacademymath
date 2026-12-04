@@ -1,0 +1,497 @@
+{
+ "about": "Strand Map: which units supply each grade's 3 strand-test questions (record template 'Strand Map' tab, 28 Nov).",
+ "cells": [
+  {
+   "strand": "Counting and Place Value",
+   "grade": "PK",
+   "units": [
+    "PK.CC.1",
+    "PK.CC.2",
+    "PK.CC.3",
+    "PK.CC.4",
+    "PK.CC.5",
+    "PK.CC.6",
+    "PK.CC.7"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Counting and Place Value",
+   "grade": "K",
+   "units": [
+    "K.CC.1",
+    "K.CC.2",
+    "K.NBT.1",
+    "K.NBT.2"
+   ],
+   "note": "",
+   "status": "Built (pilot)"
+  },
+  {
+   "strand": "Counting and Place Value",
+   "grade": "G1",
+   "units": [
+    "G1.NBT.1"
+   ],
+   "note": "",
+   "status": "Built (pilot)"
+  },
+  {
+   "strand": "Counting and Place Value",
+   "grade": "G2",
+   "units": [
+    "G2.NBT.1"
+   ],
+   "note": "",
+   "status": "Built (pilot)"
+  },
+  {
+   "strand": "Counting and Place Value",
+   "grade": "G3",
+   "units": [
+    "G3.NBT.1"
+   ],
+   "note": "",
+   "status": "Built (pilot)"
+  },
+  {
+   "strand": "Counting and Place Value",
+   "grade": "G4",
+   "units": [
+    "G4.NBT.1",
+    "G4.NBT.5"
+   ],
+   "note": "",
+   "status": "Built (pilot)"
+  },
+  {
+   "strand": "Counting and Place Value",
+   "grade": "G5",
+   "units": [
+    "G5.NBT.1"
+   ],
+   "note": "",
+   "status": "Built (pilot)"
+  },
+  {
+   "strand": "Addition and Subtraction",
+   "grade": "PK",
+   "units": [
+    "PK.OA.1"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Addition and Subtraction",
+   "grade": "K",
+   "units": [
+    "K.OA.1",
+    "K.OA.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Addition and Subtraction",
+   "grade": "G1",
+   "units": [
+    "G1.OA.1"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Addition and Subtraction",
+   "grade": "G2",
+   "units": [
+    "G2.NBT.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Addition and Subtraction",
+   "grade": "G3",
+   "units": [
+    "G3.NBT.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Addition and Subtraction",
+   "grade": "G4",
+   "units": [
+    "G4.NBT.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Addition and Subtraction",
+   "grade": "G5",
+   "units": [
+    "G5.NBT.2",
+    "G5.NBT.3"
+   ],
+   "note": "No own unit: questions from the add and subtract steps in Four Operations and Decimals",
+   "status": "To build"
+  },
+  {
+   "strand": "Multiplication, Division, Operations",
+   "grade": "PK",
+   "units": [
+    "PK.CC.8",
+    "PK.G.7"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Multiplication, Division, Operations",
+   "grade": "K",
+   "units": [
+    "K.OA.3"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Multiplication, Division, Operations",
+   "grade": "G1",
+   "units": [
+    "G1.OA.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Multiplication, Division, Operations",
+   "grade": "G2",
+   "units": [
+    "G2.OA.2",
+    "G2.OA.1"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Multiplication, Division, Operations",
+   "grade": "G3",
+   "units": [
+    "G3.OA.1",
+    "G3.OA.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Multiplication, Division, Operations",
+   "grade": "G4",
+   "units": [
+    "G4.NBT.3",
+    "G4.OA.1"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Multiplication, Division, Operations",
+   "grade": "G5",
+   "units": [
+    "G5.NBT.2",
+    "G5.OA.2",
+    "G5.OA.1",
+    "G5.OA.3"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Fractions, Decimals and Percentages",
+   "grade": "PK",
+   "units": [
+    "PK.CC.8"
+   ],
+   "note": "No own unit: questions on sharing fairly into equal parts",
+   "status": "To build"
+  },
+  {
+   "strand": "Fractions, Decimals and Percentages",
+   "grade": "K",
+   "units": [
+    "K.G.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Fractions, Decimals and Percentages",
+   "grade": "G1",
+   "units": [
+    "G1.G.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Fractions, Decimals and Percentages",
+   "grade": "G2",
+   "units": [
+    "G2.G.1",
+    "G2.NF.1"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Fractions, Decimals and Percentages",
+   "grade": "G3",
+   "units": [
+    "G3.NF.1"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Fractions, Decimals and Percentages",
+   "grade": "G4",
+   "units": [
+    "G4.NF.1",
+    "G4.NF.2",
+    "G4.NF.3"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Fractions, Decimals and Percentages",
+   "grade": "G5",
+   "units": [
+    "G5.NBT.3",
+    "G5.NF.1",
+    "G5.NF.2",
+    "G5.NF.3"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Measurement",
+   "grade": "PK",
+   "units": [
+    "PK.G.1",
+    "PK.MD.1",
+    "PK.MD.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Measurement",
+   "grade": "K",
+   "units": [
+    "K.MD.1",
+    "K.MD.2",
+    "K.MD.3",
+    "K.MD.4"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Measurement",
+   "grade": "G1",
+   "units": [
+    "G1.MD.2",
+    "G1.MD.3",
+    "G1.MD.4",
+    "G1.MD.1"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Measurement",
+   "grade": "G2",
+   "units": [
+    "G2.MD.1",
+    "G2.MD.2",
+    "G2.MD.3",
+    "G2.MD.4"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Measurement",
+   "grade": "G3",
+   "units": [
+    "G3.MD.1",
+    "G3.MD.2",
+    "G3.MD.3",
+    "G3.MD.4"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Measurement",
+   "grade": "G4",
+   "units": [
+    "G4.MD.1",
+    "G4.MD.3",
+    "G4.MD.4"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Measurement",
+   "grade": "G5",
+   "units": [
+    "G5.MD.1",
+    "G5.MD.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Geometry",
+   "grade": "PK",
+   "units": [
+    "PK.G.2",
+    "PK.G.3",
+    "PK.G.4",
+    "PK.G.5",
+    "PK.G.6"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Geometry",
+   "grade": "K",
+   "units": [
+    "K.G.3",
+    "K.G.1"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Geometry",
+   "grade": "G1",
+   "units": [
+    "G1.G.1",
+    "G1.G.3"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Geometry",
+   "grade": "G2",
+   "units": [
+    "G2.G.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Geometry",
+   "grade": "G3",
+   "units": [
+    "G3.G.1",
+    "G3.G.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Geometry",
+   "grade": "G4",
+   "units": [
+    "G4.G.1",
+    "G4.G.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Geometry",
+   "grade": "G5",
+   "units": [
+    "G5.G.1",
+    "G5.G.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Statistics and Data",
+   "grade": "PK",
+   "units": [
+    "PK.CC.1"
+   ],
+   "note": "No own unit: questions on sorting and matching",
+   "status": "To build"
+  },
+  {
+   "strand": "Statistics and Data",
+   "grade": "K",
+   "units": [
+    "K.CC.1"
+   ],
+   "note": "No own unit: sort, count and compare groups (CCSS K.MD.B.3)",
+   "status": "To build"
+  },
+  {
+   "strand": "Statistics and Data",
+   "grade": "G1",
+   "units": [
+    "G1.MD.5"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Statistics and Data",
+   "grade": "G2",
+   "units": [
+    "G2.MD.5"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Statistics and Data",
+   "grade": "G3",
+   "units": [
+    "G3.MD.5"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Statistics and Data",
+   "grade": "G4",
+   "units": [
+    "G4.MD.2"
+   ],
+   "note": "",
+   "status": "To build"
+  },
+  {
+   "strand": "Statistics and Data",
+   "grade": "G5",
+   "units": [
+    "G5.MD.3"
+   ],
+   "note": "",
+   "status": "To build"
+  }
+ ]
+}

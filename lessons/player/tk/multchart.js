@@ -91,7 +91,10 @@
     },
     summary: ctx => { const s = ctx.s; return { upTo: s.N, column: curCol(s), row: curRow(s), hit: s.hit, hidden: Object.keys(s.hid).length, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx, G = geo(s), z = G.z, fs = z > 55 ? 26 : 21, sel = ctx.sel, f = fact(s);
+      const { s, v } = ctx, G = geo(s), z = G.z, sel = ctx.sel, f = fact(s);
+      // the numbers fill more of each cell (half of it, 3 digits as wide as fits) and grow with A+: the chart always fits its
+      // room (no scroll at A+ x2, item 18), so the cells stay the same and the writing in them grows (tool audit, small text)
+      const fs = Math.round(Math.min(z * 0.56, z * 0.5 * Math.max(1, ctx.z || 1))), fs3 = Math.round(Math.min(fs, (z - 10) / 1.8));
       const lit = (r, c) => f ? ((c === f[1] && r <= f[0]) || (r === f[0] && c <= f[1])) : (s.hc && c === s.hc) || (s.hr && r === s.hr);
       let g = `<rect class="mc-x" data-r="0" data-c="0" x="0" y="0" width="${z}" height="${z}"/>` + `<text class="mc-t h" x="${z / 2}" y="${z / 2 + 1}" font-size="${fs + 4}" text-anchor="middle" dominant-baseline="central">×</text>`;
       for (let k = 1; k <= s.N; k++) {
@@ -105,7 +108,7 @@
         g += `<rect class="${cls}${hid ? ' qbox' : ''}" data-r="${r}" data-c="${c}" x="${x}" y="${y}" width="${z}" height="${z}"${col && !hid ? ` style="fill:${esc(col)}"` : ''}/>`;
         const tc = hid ? 'qtxt' : col ? 'mc-t ' + (dark(col) ? 'dk' : 'lt') : hit ? 'mc-t hit' : 'mc-t';
         const txt = hid || (hit && !ctx.shown('p')) ? '?' : String(r * c);
-        g += `<text class="${tc}" x="${x + z / 2}" y="${y + z / 2 + 1}" font-size="${String(r * c).length > 2 ? fs - 3 : fs}" font-weight="${hit ? 700 : 400}" text-anchor="middle" dominant-baseline="central">${txt}</text>`;
+        g += `<text class="${tc}" x="${x + z / 2}" y="${y + z / 2 + 1}" font-size="${String(r * c).length > 2 ? fs3 : fs}" font-weight="${hit ? 700 : 400}" text-anchor="middle" dominant-baseline="central">${txt}</text>`;
       }
       g += `<rect class="mc-edge" x="0" y="0" width="${G.H}" height="${G.H}"/><line class="mc-edge" x1="${z}" y1="0" x2="${z}" y2="${G.H}"/><line class="mc-edge" x1="0" y1="${z}" x2="${G.H}" y2="${z}"/>`;
       if (f) g += `<rect class="mc-ring" x="${G.X(f[1]) + 3}" y="${G.Y(f[0]) + 3}" width="${z - 6}" height="${z - 6}" rx="8"/>`;

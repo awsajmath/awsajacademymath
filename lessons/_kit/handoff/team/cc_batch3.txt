@@ -1,0 +1,8 @@
+G3 "Patterns on the multiplication table" (W05)
+G3 "Find the rule in an input-output table" (W05)
+G3 "Two-step word problems with the four operations" (W06)
+G3 "Solve addition and subtraction word problems within 1,000 using bar models" (W17)
+G3 "Area as multiplication" (W20)
+G3 "Distributive and additive area" (W20)
+G3 "Measure and estimate mass and liquid volume (g, kg, ml, l)" (W22)
+G3 "Measure to the half and quarter inch" (W27)

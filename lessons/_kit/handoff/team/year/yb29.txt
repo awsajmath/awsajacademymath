@@ -1,0 +1,10 @@
+K | W10 | old | K_Introduce_parts_and_wholes | Introduce parts and wholes | wrm B2 S1 | ccss K.OA.A.1 | kind standard
+K | W10 | none | - | Add or subtract 1 or 2 | wrm B2 S17 | ccss  | kind support_block
+K | W10 | none | - | Recognise a quarter of an object or a shape | wrm B10 S5 | ccss  | kind support_block
+G1 | W10 | old | G1_Add_and_subtract_10s | Add and subtract 10s | wrm B2 S14 | ccss 1.NBT.C.4,1.NBT.C.6 | kind standard
+G1 | W10 | old | G1_Subtract_1digit_from_2digit_across_10 | Subtract a 1-digit number from a 2-digit number (across a 10) | wrm B2 S12 | ccss 1.OA.C.6,2.NBT.B.5 | kind standard
+G1 | W10 | old | G1_Subtract_from_a_10 | Subtract from a 10 | wrm B2 S11 | ccss 1.OA.C.6,2.NBT.B.5 | kind standard
+G1 | W10 | none | - | Recognise equal groups | wrm B5 S1 | ccss  | kind support_block
+G1 | W10 | none | - | Add equal groups | wrm B5 S3 | ccss  | kind support_block
+G1 | W10 | none | - | Divide by 10 | wrm B5 S14 | ccss  | kind support_block
+G2 | W10 | old | G2_Multiples_of_2 | Multiples of 2 | wrm B3 S3 | ccss 2.OA.C.3,2.OA.C.4 | kind standard

@@ -1,0 +1,10 @@
+K | W08 | none | - | Recognise notes (US: dollars & cents) | wrm B13 S3 | ccss  | kind support_block
+K | W08 | none | - | Unitising | wrm B13 S1 | ccss  | kind support_block
+G1 | W08 | none | - | Bonds to 10 | wrm B2 S1 | ccss  | kind support_block
+G1 | W08 | none | - | Add three 1-digit numbers | wrm B2 S7 | ccss  | kind support_block
+G1 | W08 | old | G1_Order_objects_and_numbers | Order objects and numbers | wrm B1 S14 | ccss 1.NBT.B.3 | kind standard
+G1 | W08 | none | - | Non-unit fractions | wrm B8 S11 | ccss  | kind support_block
+G2 | W08 | old | G2_Complements_to_100 | Complements to 100 | wrm B2 S19 | ccss 2.NBT.B.5 | kind standard
+G2 | W08 | old | G2_Estimate_answers | Estimate answers | wrm B2 S20 | ccss 2.NBT.B.7,3.NBT.A.1 | kind standard
+G2 | W08 | old | G2_Inverse_operations | Inverse operations | wrm B2 S21 | ccss 2.NBT.B.7,3.NBT.A.2 | kind standard
+G2 | W08 | old | G2_Make_decisions | Make decisions | wrm B2 S22 | ccss 2.NBT.B.5,2.NBT.B.7 | kind standard

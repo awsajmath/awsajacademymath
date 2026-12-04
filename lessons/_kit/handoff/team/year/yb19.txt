@@ -1,0 +1,10 @@
+G1 | W07 | none | - | Calculate with money | wrm B4 S7 | ccss  | kind support_block
+G1 | W07 | none | - | The 10 times-table | wrm B5 S13 | ccss  | kind support_block
+G1 | W07 | none | - | Count in fractions up to a whole | wrm B8 S15 | ccss  | kind support_block
+G2 | W07 | none | - | Compare numbers to 1,000 | wrm B1 S12 | ccss  | kind support_block
+G2 | W07 | old | G2_Add_2digit_and_3digit_numbers | Add 2-digit and 3-digit numbers | wrm B2 S17 | ccss 2.NBT.B.7 | kind standard
+G2 | W07 | old | G2_Add_two_numbers_across_a_100 | Add two numbers (across a 100) | wrm B2 S14 | ccss 2.NBT.B.7 | kind standard
+G2 | W07 | old | G2_Subtract_two_numbers_across_a_100 | Subtract two numbers (across a 100) | wrm B2 S16 | ccss 2.NBT.B.7 | kind standard
+G2 | W07 | old | G2_Multiples_of_10 | Multiples of 10 | wrm B4 S1 | ccss  | kind support_block
+G2 | W07 | none | - | Add money (US: dollars & cents) | wrm B9 S3 | ccss  | kind support_block
+G2 | W07 | none | - | Find change (US: dollars & cents) | wrm B9 S5 | ccss  | kind support_block

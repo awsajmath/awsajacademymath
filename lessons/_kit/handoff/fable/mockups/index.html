@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Player Redesign Mockups</title>
+<style>
+@font-face{font-family:Andika;src:url(shared/fonts/andika-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Andika;src:url(shared/fonts/andika-700.woff) format('woff');font-weight:700}
+@font-face{font-family:Lexend;src:url(shared/fonts/lexend-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Lexend;src:url(shared/fonts/lexend-700.woff) format('woff');font-weight:700}
+:root{--bg:#F3F1EC;--panel:#fff;--ink:#1C2733;--mute:#5B6B7C;--line:#DDD8CE;--a:#1F4E8C;--a2:#B7791F;--b:#0F766E;--c:#6D4AFF;--ok:#1E7B34;--part:#B7791F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Lexend,'Segoe UI',sans-serif}
+.wrap{max-width:1500px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:30px;margin:0 0 4px}
+h2{font-size:22px;margin:36px 0 12px}
+.lead{color:var(--mute);max-width:980px;margin:0}
+.lead b{color:var(--ink)}
+/* switcher + live preview */
+.sw{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0 12px}
+.tab{min-height:56px;padding:0 20px;border-radius:16px;border:2px solid var(--line);background:var(--panel);font:700 18px Lexend;cursor:pointer;display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
+.tab i{font-style:normal;width:34px;height:34px;border-radius:10px;color:#fff;display:inline-flex;align-items:center;justify-content:center}
+.tab.on{border-color:var(--ink);box-shadow:0 2px 0 var(--ink)}
+.tab[data-o=a] i{background:var(--a)}.tab[data-o=a2] i{background:var(--a2);width:44px}
+.tab .rec{font-size:12px;font-weight:700;color:#7E5310;background:#FFF4DC;border-radius:8px;padding:2px 8px}.tab[data-o=b] i{background:var(--b)}.tab[data-o=c] i{background:var(--c)}
+.sw .sp{flex:1}
+.size{display:inline-flex;background:#E6E1D7;border-radius:14px;padding:4px}
+.size button{min-height:48px;padding:0 14px;border:0;border-radius:11px;background:transparent;font:700 15px Lexend;color:var(--mute);cursor:pointer}
+.size button.on{background:#fff;color:var(--ink)}
+.frame{position:relative;width:100%;border-radius:18px;overflow:hidden;background:#222;box-shadow:0 10px 30px rgba(20,30,45,.18)}
+.frame iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#fff}
+.hint{font-size:15px;color:var(--mute);margin:8px 2px 0}
+/* option cards */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card.a2{grid-column:1/-1;border-color:var(--a2);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:10px 24px;align-items:start}
+.card.a2>*{grid-column:2}.card.a2>img{grid-column:1;grid-row:1/span 9}
+.card.a2 h3 small{font-size:14px;color:#7E5310;background:#FFF4DC;border-radius:8px;padding:3px 10px;margin-left:8px;vertical-align:middle}
+.card{background:var(--panel);border-radius:18px;padding:18px;border-top:8px solid var(--a);display:flex;flex-direction:column;gap:10px}
+.card.b{border-color:var(--b)}.card.c{border-color:var(--c)}
+.card h3{margin:0;font-size:22px}
+.card .one{margin:0;color:var(--mute)}
+.card img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+.card ul{margin:0;padding-left:20px}
+.card h4{margin:6px 0 0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.card .pro li::marker{content:'+  ';color:var(--ok);font-weight:700}
+.card .con li::marker{content:'−  ';color:#B42318;font-weight:700}
+.card .try{background:#F7F5F0;border-radius:12px;padding:10px 12px;font-size:15px}
+.card .open{margin-top:auto}
+/* complaint matrix */
+table{width:100%;border-collapse:separate;border-spacing:0;background:var(--panel);border-radius:18px;overflow:hidden;font-size:15px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+th{background:#EDE9E1;font-size:14px}
+td.m{width:21%}
+td:first-child{width:25%;font-weight:700}
+.y{color:var(--ok);font-weight:700}.p{color:var(--part);font-weight:700}
+.same{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.same div{background:var(--panel);border-radius:14px;padding:12px 14px;font-size:15px}
+.same b{display:block;font-size:16px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.shots a{display:block;background:var(--panel);border-radius:12px;padding:6px;text-decoration:none;color:var(--mute);font-size:13px}
+.shots img{width:100%;border-radius:8px;display:block;margin-bottom:4px}
+.q{background:var(--panel);border-radius:18px;padding:6px 20px}
+.q li{margin:10px 0}
+@media (max-width:1100px){.cards{grid-template-columns:1fr}.card.a2{display:flex}}
+details.gal summary{cursor:pointer;font-weight:700;min-height:48px;display:flex;align-items:center}
+@media (max-width:700px){td.m{width:auto}table{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Lesson player redesign: mockups</h1>
+  <p class="lead">For Tim (ELL / SPED, PK–G5, Promethean board). Each mockup redesigns the <b>main container</b> (slides, student sheet, PDF page), the <b>menu and toolbar</b>, the <b>teacher guide</b> and the <b>tool windows</b>. Tim chose <b>A</b>; <b>A+</b> is A with his changes (tabs for the teacher wording and the tools, dark mode). All of them use the real <b>G2 Hundreds</b> lesson and one real <b>G4 tenths</b> problem (switch lessons from each menu). The tools inside are simple mock-ups; the way they open, fit, dock and remember is the thing to judge.</p>
+
+  <div class="sw" role="tablist">
+    <button class="tab on" data-o="a2"><i>A+</i>Calm stage with tabs <span class="rec">recommended</span></button>
+    <button class="tab" data-o="a"><i>A</i>Calm stage</button>
+    <button class="tab" data-o="b"><i>B</i>Split board</button>
+    <button class="tab" data-o="c"><i>C</i>Focus mode</button>
+    <span class="sp"></span>
+    <span class="size" aria-label="Screen size"><button class="on" data-s="1920x1080">Board 1920×1080</button><button data-s="1366x768">Laptop 1366×768</button></span>
+    <a class="tab" id="full" href="a2.html" target="_blank">Open full screen ↗</a>
+  </div>
+  <div class="frame" id="frame"><iframe id="ifr" title="Mockup preview" src="a2.html?embed=1#l=g4&p=0&v=slides"></iframe></div>
+  <p class="hint">Try in A+: 📘 / 🧩 / ☰ tabs → ★1 opens the decimal grid in a tab (tenths, from the problem) → ★2 opens the number line as a band under the problem → drag a tool's title bar to any edge or float it; its tab stays as a shadow: tap it to bring the tool in, tap again to send it back → ⇲ Tidy → ☾ dark mode. On the PDF: drag to move the page, tap a problem to focus it. In the others: tap ★1 (the decimal grid opens in tenths, read from the problem) → switch Slides / Sheet / PDF (the same problem stays in focus) → undock the tool and drag it (the problem moves out of its way) → pen, 🪄 magic colour, ✨ magic answer → next problem. Keys: ← → problems, 1 2 3 views, P pen, Esc pointer.</p>
+
+  <h2>The directions</h2>
+  <div class="cards">
+    <div class="card a2">
+      <img src="screens/a2-1920-light-guide.jpg" alt="Mockup A+ with the Guide tab open in the side deck" loading="lazy">
+      <h3>A+ · Calm stage with tabs <small>Tim's pick, recommended</small></h3>
+      <p class="one">A's calm stage and bottom bar, with ONE side deck on the right instead of A's guide strip and tool tray. Pinned tabs 📘 Guide (the Say line, steps, Watch for / ELL / Tier 2), 🧩 Support and ☰ Contents, then one tab per open tool (5 at most). One tab shows at a time (two, stacked, on a tall board).</p>
+      <div class="try">Each tool opens where it works best and keeps its tab: <b>in the tab</b> (decimal grid), a <b>band</b> under the problem (number line), a <b>split</b> beside it (base-ten mat), or <b>on the problem</b> (ruler). Drag a title bar to any edge to dock it there; drag the divider to resize. While a tool is out its tab is a shadow: tap = in, tap again = back out. ⇲ Tidy clears the board. ☾ dark mode (slides stay white).</div>
+      <h4>Good</h4><ul class="pro"><li>Teacher wording and several tools open at once, one tap apart, never covering the problem.</li><li>Big tools get a big place; small ones stay out of the way. Every place is remembered per tool and per lesson.</li><li>Focus on one problem on a slide, the sheet or the PDF; drag to let go and move the page freely.</li></ul>
+      <h4>Watch</h4><ul class="con"><li>On a laptop the deck plus a band leaves a smaller slide (the deck folds to a rail with ⟩).</li><li>More gestures to learn (tab tap in/out, edge docking); ⇲ Tidy and ✕ are always there.</li></ul>
+      <a class="tab open" href="a2.html" target="_blank"><i style="background:var(--a2);width:44px">A+</i>Open A+ ↗</a>
+    </div>
+    <div class="card a">
+      <h3>A · Calm stage</h3>
+      <p class="one">The problem sits centred on a calm stage. Tools dock in a fixed tray on the right that pushes nothing; the stage scales to the space left. The guide is one strip across the top. The bottom bar has 3 clusters: Navigate · Teach · ★ Best tools.</p>
+      <div class="try">Try: ★1 in the bar → tray slides in, stage re-fits. "More ▾" opens the guide strip (steps, Watch for / ELL / Tier 2, support card). ⇱ floats a tool.</div>
+      <h4>Good</h4><ul class="pro"><li>Closest to today's player: least to relearn.</li><li>Everything has one fixed home: tray right, guide top, tools bottom right.</li><li>Teach cluster keeps pen and magic ink one tap away, colours pop up above it.</li></ul>
+      <h4>Watch</h4><ul class="con"><li>On a laptop the tray takes about a third of the width, so the problem gets smaller.</li><li>Bottom bar is long; on 1366 the best tools show as icons only.</li></ul>
+      <a class="tab open" href="a.html" target="_blank"><i style="background:var(--a)">A</i>Open A ↗</a>
+    </div>
+    <div class="card b">
+      <h3>B · Split board</h3>
+      <p class="one">A rail on the left lists every part and problem. Tools snap into a dock under the problem; the problem re-fits above it. The guide is a column on the right with ★ best tools on top. The pen toolbar floats near your pen hand.</p>
+      <div class="try">Try: tap a problem in the rail. ★1 in the guide → the tool lands in the dock under the problem. ⇆ moves the pen toolbar to the other hand; drag it by • • •.</div>
+      <h4>Good</h4><ul class="pro"><li>You always see where you are in the lesson and can jump anywhere in one tap.</li><li>Guide and best tools are always open beside the problem: no hunting.</li><li>Pen tools stay at your writing hand on a big board.</li></ul>
+      <h4>Watch</h4><ul class="con"><li>Most "chrome" on screen: rail + guide + dock leave the smallest stage.</li><li>On a laptop the dock holds one tool at a time (pop a second one out).</li></ul>
+      <a class="tab open" href="b.html" target="_blank"><i style="background:var(--b)">B</i>Open B ↗</a>
+    </div>
+    <div class="card c">
+      <h3>C · Focus mode</h3>
+      <p class="one">One problem at a time, full screen, on a dark surround. Slide ↔ sheet ↔ PDF zooms on the same problem. Pens and tools come from a pie menu at your finger (long-press or ◎). Best tools are big buttons beside the problem; a tool opens beside or under the problem, whichever keeps the problem bigger.</p>
+      <div class="try">Try: long-press (or right-click) the problem → pie → 🧰 Tools shows the best tools as a ring. The bottom line is the guide: ▴ opens it. Swipe left/right for the next problem.</div>
+      <h4>Good</h4><ul class="pro"><li>Biggest, calmest problem: best for students at the back of the room.</li><li>Fewest buttons on screen; the pie opens where you stand.</li><li>Only the problem is lit: nothing else on the page distracts.</li></ul>
+      <h4>Watch</h4><ul class="con"><li>Long-press is a new habit; the ◎ button is there as a fallback.</li><li>Less overview of the lesson (the ☰ menu has the contents).</li></ul>
+      <a class="tab open" href="c.html" target="_blank"><i style="background:var(--c)">C</i>Open C ↗</a>
+    </div>
+  </div>
+
+  <h2>What each one fixes from Tim's notes</h2>
+  <table>
+    <tr><th>Tim's complaint</th><th>A · Calm stage</th><th>B · Split board</th><th>C · Focus mode</th></tr>
+    <tr><td>Decimal model: had to scroll down for 10ths ↔ 100ths</td><td class="m"><span class="y">Fixed.</span> Tenths | Hundredths toggle is at the top of the tool, and the tool fits its window: no scrolling.</td><td class="m"><span class="y">Fixed.</span> Same toggle; in the wide dock the controls sit in a side column.</td><td class="m"><span class="y">Fixed.</span> Same toggle; the tool gets the side that leaves it most room.</td></tr>
+    <tr><td>Didn't remember tenths / didn't read 10ths from the problem</td><td class="m" colspan="3"><span class="y">Fixed in all three.</span> It opens from the problem ("From the problem: 0.7 is in tenths"). If you change it on a problem, it is remembered for that problem; without a unit it opens on the last one used. Settings → "Forget tool settings" resets it.</td></tr>
+    <tr><td>Placing / spacing / docking glitchy</td><td class="m"><span class="y">Fixed.</span> One tray, fixed width; tools stack in it.</td><td class="m"><span class="y">Fixed.</span> One dock under the problem; tools sit side by side.</td><td class="m"><span class="y">Fixed.</span> One split, chosen by the problem's shape.</td></tr>
+    <tr><td>Close ✕ off screen when docked</td><td class="m" colspan="3"><span class="y">Fixed in all three.</span> ✕, dock and 💬 are in the title bar, and windows are kept inside the screen when moved, resized or when the screen changes.</td></tr>
+    <tr><td>Two guides at once</td><td class="m"><span class="y">Fixed.</span> One strip at the top.</td><td class="m"><span class="y">Fixed.</span> One column at the right.</td><td class="m"><span class="y">Fixed.</span> One line at the bottom that opens.</td></tr>
+    <tr><td>Dragging a tool resized it</td><td class="m" colspan="3"><span class="y">Fixed in all three.</span> Drag the title bar to move; only the ⇲ corner resizes. Drag a docked tool out to float it; drop it on the dock edge to dock it again.</td></tr>
+    <tr><td>Highlight frame covering problems</td><td class="m" colspan="3"><span class="y">Fixed in all three.</span> The frame is drawn outside the problem, and the rest of the page is dimmed (C hides it).</td></tr>
+    <tr><td>Opening a tool shrinks / clips the lesson</td><td class="m"><span class="y">Fixed.</span> Nothing is pushed: the stage re-fits smoothly to the space left.</td><td class="m"><span class="y">Fixed.</span> The problem re-fits above the dock.</td><td class="m"><span class="y">Fixed.</span> Beside or under, whichever keeps the problem bigger.</td></tr>
+    <tr><td>Number line window can't be widened</td><td class="m" colspan="3"><span class="y">Fixed in all three.</span> Every floating window resizes from its corner, and the number line redraws to its width (labels thin out so they never overlap).</td></tr>
+    <tr><td>Pen hard to use on the Promethean</td><td class="m"><span class="p">Better.</span> Big pen and colour buttons; "only the pen writes" setting.</td><td class="m"><span class="y">Best.</span> Toolbar at your writing hand; same setting.</td><td class="m"><span class="p">Better.</span> Pie at your finger; mode chip shows what the pen is doing.</td></tr>
+    <tr><td>Whole problem must always be visible</td><td class="m" colspan="3"><span class="y">In all three.</span> The camera fits the whole current problem into the free space (around docks, floating tools, the guide and the pen colours). Tested at 1920×1080 and 1366×768.</td></tr>
+    <tr><td>Menu and container "do not feel smooth"</td><td class="m" colspan="3">All moves are 150–250 ms eased transitions with no layout jumps: view switches morph the same problem from where it was to where it lands; tools slide in; the guide opens in place.</td></tr>
+  </table>
+
+  <h2>New features, placed</h2>
+  <div class="same">
+    <div><b>★ Best tools row</b>2–3 ranked tools per problem. A: bottom bar (+ 🧰 for the rest). B: top of the guide column. C: big buttons beside the problem, and as a ring in the pie. Planned tools show as dashed "coming soon".</div>
+    <div><b>Support card</b>Concrete + visual ideas from Guide D, each with its own tool button. A: in the guide strip (More ▾). B: guide column. C: guide sheet (or "🧩 support" under the best tools).</div>
+    <div><b>Magic colour 🪄 and magic answer ✨</b>Tap part of a picture to colour it; tap an answer box to show its answer. On slides and the student sheet; on the PDF the answer shows next to the problem.</div>
+    <div><b>Feedback 💬</b>On every tool's title bar and in the menu. It fills in what it is about (lesson, problem, view, tool) and has quick tags.</div>
+    <div><b>Print checklist</b>Warm-up, lesson sheet, Extra Practice, teacher wording; presets "Lesson only" and "Everything"; one combined document in a new tab.</div>
+    <div><b>Fit page / fit problem ⤢</b>On the sheet and the PDF: zoom to the problem (default) or show the whole page. Settings can turn the zoom off.</div>
+  </div>
+
+  <details class="gal"><summary>Screenshots of A+ (8)</summary>
+  <div class="shots" id="shots"></div></details>
+
+  <h2>Questions for Tim</h2>
+  <ol class="q">
+    <li>Which one would you teach with tomorrow? Is there a part of another you would take into it (for example A with B's rail, or A with C's pie menu)?</li>
+    <li>Where is your pen hand at the board, and do you stand left or right of the screen?</li>
+    <li>Do you want the guide open all lesson, or only when you look for something?</li>
+    <li>How often do you use two tools at once? Is one at a time fine on a laptop?</li>
+    <li>Is a long-press (C) natural on the Promethean, or does it fight the board's own right-click?</li>
+  </ol>
+</div>
+<script>
+(function () {
+  const ifr = document.getElementById('ifr'), frame = document.getElementById('frame'), full = document.getElementById('full');
+  let opt = 'a2', size = [1920, 1080];
+  function fit() {
+    const w = frame.clientWidth, k = w / size[0];
+    frame.style.height = Math.round(size[1] * k) + 'px';
+    ifr.style.width = size[0] + 'px'; ifr.style.height = size[1] + 'px'; ifr.style.transform = `scale(${k})`;
+  }
+  function load() {
+    let hash = '#l=g4&p=0&v=slides';
+    try { const h = ifr.contentWindow.location.hash; if (h) hash = h; } catch (e) { /* file:// */ }
+    ifr.src = `${opt}.html?embed=1${hash}`;
+    full.href = `${opt}.html${hash}`;
+    document.querySelectorAll('.tab[data-o]').forEach(t => t.classList.toggle('on', t.dataset.o === opt));
+    try { localStorage.setItem('mock:index', JSON.stringify({ opt, size })); } catch (e) { }
+  }
+  document.querySelectorAll('.tab[data-o]').forEach(t => t.onclick = () => { opt = t.dataset.o; load(); });
+  document.querySelectorAll('.size button').forEach(b => b.onclick = () => {
+    size = b.dataset.s.split('x').map(Number);
+    document.querySelectorAll('.size button').forEach(x => x.classList.toggle('on', x === b)); fit();
+  });
+  try { const s = JSON.parse(localStorage.getItem('mock:index') || 'null'); if (s) { opt = s.opt || 'a2'; size = s.size || size; document.querySelectorAll('.size button').forEach(x => x.classList.toggle('on', x.dataset.s === size.join('x'))); load(); } } catch (e) { }
+  addEventListener('resize', fit); fit();
+  const shots = ['1920-light-guide', '1920-dark-tools', '1920-band', '1920-split', '1920-shadow-tab', '1920-slide-focus', '1920-pdf-focus', '1366-dark-sheet'].map(x => 'a2-' + x);
+  document.getElementById('shots').innerHTML = shots.map(s => `<a href="screens/${s}.jpg" target="_blank"><img src="screens/${s}.jpg" alt="${s}" loading="lazy" onerror="this.parentNode.remove()">${s}</a>`).join('');
+})();
+</script>
+</body>
+</html>

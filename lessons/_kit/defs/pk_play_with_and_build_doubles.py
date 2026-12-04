@@ -350,7 +350,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many groups on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 groups of 2', tool={'k': 'equalgroups', 'groups': 3, 'each': 2, 'total': 6}),
     ],
     "prereq": [
-        dict(mode='point', prompt='Point to the 2 towers that are the same.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the first and the last towers (3 and 3)', tool={'k': 'cube', 'towers': [3, 2, 3]}),
+        dict(mode='point', prompt='Point to the 2 towers that are the same.', choices=['left', 'middle', 'right'], answer='left', answers=['left', 'right'], at=['left', 'right'], correct_when='Points to the first and the last towers (3 and 3)', tool={'k': 'cube', 'towers': [3, 2, 3]}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'counters', 'n': 4, 'color': 'red', 'rows': 2}),
     ],
     "ido": [

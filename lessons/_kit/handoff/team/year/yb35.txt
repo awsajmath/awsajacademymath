@@ -1,0 +1,10 @@
+G4 | W16 | none | - | Multiply a unit fraction by an integer | wrm B6 S1 | ccss 4.NF.B.4 | kind standard
+G5 | W16 | none | - | Multi-step problems | wrm B3 S9 | ccss 5.NF.A.2 | kind standard
+G5 | W16 | none | - | Multiply fractions by fractions | wrm B4 S2 | ccss 5.NF.B.4 | kind standard
+G5 | W16 | none | - | Multiply fractions by integers | wrm B4 S1 | ccss 5.NF.B.4 | kind standard
+K | W17 | none | - | Make doubles | wrm B9 S7 | ccss K.OA.A.1,1.OA.C.6 | kind standard
+K | W17 | none | - | Subtraction - finding the difference | wrm B5 S8 | ccss K.OA.A.1,1.OA.C.5 | kind standard
+K | W17 | none | - | Make equal groups - sharing | wrm B9 S9 | ccss  | kind support_block
+K | W17 | none | - | Find a half of a quantity | wrm B10 S4 | ccss  | kind support_block
+K | W17 | none | - | Recognise a half of a quantity | wrm B10 S3 | ccss  | kind support_block
+K | W17 | none | - | Recognise a quarter of a quantity | wrm B10 S7 | ccss  | kind support_block

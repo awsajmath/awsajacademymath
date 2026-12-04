@@ -22,7 +22,9 @@
 .wyt .eg-c { stroke: var(--grid-edge); stroke-width: 2; }
 .wyt .eg-shine { fill: #ffffff; fill-opacity: .45; pointer-events: none; }
 .wyt .eg-it.sel .eg-c { stroke: var(--accent); stroke-width: 5; }
-.wyt .eg-n { fill: var(--muted); font-weight: 700; pointer-events: none; }`;
+.wyt .eg-n { fill: var(--muted); font-weight: 700; pointer-events: none; }
+/* every label at least 16 px at normal size, growing with A+ (tool audit: small text) */
+.wyt[data-tool="equalgroups"] .wy-tb, html.aplus .wyt[data-tool="equalgroups"].narrow .wy-f, .wyt[data-tool="equalgroups"] .wy-f { font-size: calc(16px * var(--z, 1)); }`;
     document.head.appendChild(st);
   }
   const RED = '#e63946', W = 1200, PILE = { x: 30, y: 8, w: W - 60 }, IR = 15, ISP = 40, PER_ROW = 26;
@@ -33,8 +35,9 @@
   const counts = s => Array.from({ length: s.G }, (_, k) => inG(s, k).length);
   const eachOf = s => { const c = counts(s); return c.length && c.every(x => x === c[0]) ? c[0] : null; };
   const done = s => s.mode === 'group' ? pileOf(s).length < Math.max(1, s.E) : pileOf(s).length < Math.max(1, s.G);
+  let LBL = 22;               // the pile label's size (drawing units): it grows in a small room and with A+
   function lay(s) {
-    const np = pileOf(s).length, pr = Math.max(1, Math.ceil(np / PER_ROW)), pileH = np ? 64 + pr * ISP : 46;
+    const np = pileOf(s).length, pr = Math.max(1, Math.ceil(np / PER_ROW)), pileH = np ? 42 + LBL + pr * ISP : 24 + LBL;
     const per = s.G <= 6 ? Math.max(1, s.G) : Math.min(6, Math.ceil(s.G / Math.ceil(s.G / 6))), slot = W / Math.max(per, 3);
     const mx = Math.max(s.E, ...counts(s), 1), cols = Math.ceil(Math.sqrt(mx)), rows = Math.ceil(mx / cols);
     const isp = Math.min(ISP, (slot * 0.8) / (cols + 0.6)), R = clamp(Math.max(cols, rows) * isp * 0.62 + 26, 70, slot / 2 - 12);
@@ -44,7 +47,7 @@
   }
   function posOf(s, L) {      // every counter's place in drawing units
     const out = {}, p = pileOf(s);
-    p.forEach((it, i) => { out[it.id] = [PILE.x + 40 + (i % PER_ROW) * ISP + ISP / 2 - 4, PILE.y + 52 + Math.floor(i / PER_ROW) * ISP]; });
+    p.forEach((it, i) => { out[it.id] = [PILE.x + 40 + (i % PER_ROW) * ISP + ISP / 2 - 4, PILE.y + 30 + LBL + Math.floor(i / PER_ROW) * ISP]; });
     for (let k = 0; k < s.G; k++) {
       const a = inG(s, k), n = a.length, cols = Math.max(1, Math.ceil(Math.sqrt(n))), rows = Math.ceil(n / cols), [cx, cy] = L.plate(k);
       a.forEach((it, i) => { out[it.id] = [cx + ((i % cols) - (cols - 1) / 2) * L.isp, cy + (Math.floor(i / cols) - (rows - 1) / 2) * L.isp]; });
@@ -55,7 +58,7 @@
   function build(s, G, E, inGroups, pile) { s.items = []; s.nx = 0; s.G = G; s.E = E; for (let k = 0; k < G; k++) addItems(s, inGroups ? E : 0, k); addItems(s, pile, -1); }
 
   const def = {
-    key: 'equalgroups', title: 'Equal groups', icon: '🍽', place: 'band', kit: 'Counting', headH: 76, winId: 'p-equalgroups',
+    key: 'equalgroups', title: 'Equal groups', icon: '🍽', place: 'band', kit: 'Counting', headH: 76, winId: 'p-equalgroups', fluid: 'both',
     winW: (ctx, AW) => Math.min(1100, AW * 0.6),
     swatches: [[RED, 'Red (the counters)']].concat(TK.util.COLORS),
     init(cfg) {
@@ -129,11 +132,14 @@
       s.G--; delete s.col['g' + s.G];
     },
     draw(ctx) {
-      const { s, v } = ctx, L = lay(s), P = posOf(s, L), sel = ctx.sel || {}, np = pileOf(s).length;
+      const { s, v } = ctx, sel = ctx.sel || {}, np = pileOf(s).length;
+      // the labels are at least 17 px on screen (times A+) however small the room draws the picture (tool audit D15, small text)
+      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, want = 17 * (ctx.z || 1), k0 = rm.w > 0 ? rm.w / W : 0;
+      LBL = 22; const H0 = lay(s).H, kPx = k0 > 0 ? Math.min(k0, rm.h > 40 ? rm.h / H0 : k0) : 0;
+      LBL = kPx > 0 ? Math.round(clamp(want / kPx, 22, 48)) : 22;
+      const L = lay(s), P = posOf(s, L), nfs = kPx > 0 ? clamp(want / kPx, 20, 64) : 20;
       let g = `<rect class="eg-pile${sel.pile ? ' hi' : ''}" data-pile="1" x="${PILE.x}" y="${PILE.y}" width="${PILE.w}" height="${L.pileH}" rx="22"/>`;
-      const egRm = ctx.room ? ctx.room() : { w: 0 }, egS = egRm.w > 0 ? Math.max(1, Math.min(1.5, 16 / (20 * egRm.w / W))) : 1;   // labels grow in a small room (tool audit D15)
-      g += T(PILE.x + 24, PILE.y + 22, done(s) && s.mode !== 'show' || s.mode === 'show' ? (np ? `Left over: ${ctx.shown('r') || !s.hasR ? np : '?'}` : 'Left over: none') : `To share: ${np}`, Math.round(22 * egS), 't-muted', 'start', 700);
-      const rmE = ctx.room ? ctx.room() : { w: 0 }, nfs = rmE.w > 0 ? Math.max(20, Math.min(38, 16 / (rmE.w / W))) : 20;
+      g += T(PILE.x + 24, PILE.y + 6 + LBL * 0.55, done(s) && s.mode !== 'show' || s.mode === 'show' ? (np ? `Left over: ${ctx.shown('r') || !s.hasR ? np : '?'}` : 'Left over: none') : `To share: ${np}`, LBL, 't-muted', 'start', 700);
       for (let k = 0; k < s.G; k++) {
         const [cx, cy] = L.plate(k), c = s.col['g' + k];
         g += `<g data-g="${k}"><circle class="eg-plate${sel.g === k ? ' sel' : ''}" cx="${cx}" cy="${cy}" r="${L.R}"${c ? ` style="fill:${esc(c)};fill-opacity:.35"` : ''}/><circle class="eg-rim" cx="${cx}" cy="${cy}" r="${L.R - 14}"/></g>`;

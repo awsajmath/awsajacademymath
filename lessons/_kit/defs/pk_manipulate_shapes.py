@@ -379,7 +379,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Make the boat.', correct_when='Builds it: flip the shape over; then it fits the bottom of the boat', tool={'k': 'tangram'}),
     ],
     "wedo": [
-        dict(mode='point', prompt='Point to show your answer.', choices=['top', 'bottom'], answer='bottom', at='bottom', correct_when='Points to turn the triangle so its square corner is at the bottom right', tool={'k': 'tangram'}),
+        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to turn the triangle so its square corner is at the bottom right', tool={'k': 'tangram'}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to the triangle (turn it to fit)', tool={'k': 'tangram'}),
         dict(mode='point', prompt='Point to the slot.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the triangle slot (in the middle); turn the triangle so its point is up', tool={'k': 'patternblocks', 'pieces': ['triangle', 'square']}),
         dict(mode='say', prompt='Tell me how you moved each shape.', frame='I turned ___', correct_when='Says it (or points while the adult says it): any picture; the child says “I turned it”, “I slid it” or “I flipped it”', tool={'k': 'tangram'}),

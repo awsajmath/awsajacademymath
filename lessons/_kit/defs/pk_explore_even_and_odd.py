@@ -363,6 +363,6 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the odd card or the even card.', choices=['odd', 'even'], answer='odd', correct_when='Shows odd: 5 spots: 2 pairs and one left over, so 5 is odd', tool={'k': 'sharemat', 'n': 5, 'groups': 2, 'kind': 'cube', 'pairs': True}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to show your answer.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to 4 is even (everyone has a partner); 5 is odd (one left over)', tool={'k': 'sharemat', 'n': 4, 'groups': 2, 'kind': 'counter', 'pairs': True}),
+        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to 4 is even (everyone has a partner); 5 is odd (one left over)', tool={'k': 'sharemat', 'n': 4, 'groups': 2, 'kind': 'counter', 'pairs': True}),
     ],
 })

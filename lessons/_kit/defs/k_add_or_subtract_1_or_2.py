@@ -108,8 +108,8 @@ L = dict(
              notes="Circle 6. Jump back 1: 5. Jump back 1 more: 4. “Subtract means jump back.” 6 − 2 = 4."),
     ],
     wedo=[
-        dict(prompt="Ron has 7 sweets. Mo has 2 fewer than Ron. Find how many Mo has.",
-             svg=labels_only(who_has([("Ron", many("sweet", 7)), ("Mo", "?")], lw=80, per=4)), work=sub(7, 2), a=f"7 {M} 2 = 5. Mo has 5 sweets.",
+        dict(prompt="Ron has 7 candies. Mo has 2 fewer than Ron. Find how many Mo has.",
+             svg=labels_only(who_has([("Ron", many("sweet", 7)), ("Mo", "?")], lw=80, per=4)), work=sub(7, 2), a=f"7 {M} 2 = 5. Mo has 5 candies.",
              notes="ASK: “Fewer: does Mo have more or less? So add or subtract?” Partners jump back 2 from 7 on a number line: 5."),
         dict(prompt="Complete both. What do you notice?", svg=svg.stack(nlj(9, -1, rings=(9,), write=False), nlj(6, 2, rings=(6,), write=False), gap=14),
              work=sub(9, 1) + add(6, 2), a=f"9 {M} 1 = 8 and 6 + 2 = 8. Both land on 8.",
@@ -132,8 +132,8 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Write the answer.", work=add(2, 1) + sub(4, 2) + sub(3, 3) + add(3, 2),
              a=f"2 + 1 = 3 · 4 {M} 2 = 2 · 3 {M} 3 = 0 · 3 + 2 = 5"),
-        dict(wide=True, prompt="Jo has 9 sweets. Ben has 2 fewer than Jo. Find how many Ben has.", svg=nlj(rings=(9,)), work=sub(9, 2),
-             a=f"9 {M} 2 = 7. Ben has 7 sweets."),
+        dict(wide=True, prompt="Jo has 9 candies. Ben has 2 fewer than Jo. Find how many Ben has.", svg=nlj(rings=(9,)), work=sub(9, 2),
+             a=f"9 {M} 2 = 7. Ben has 7 candies."),
     ],
 )
 L["student_intro"] = "In this lesson we will add or subtract 1 or 2. We jump forward to add. We jump back to subtract."
@@ -203,10 +203,10 @@ for p, g in zip(L["ido"], [
         watch="Jumping forward to 8. Response: “Subtract: bigger or smaller? Go back.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem Mo has 2 fewer sweets than Ron.", tools=[NL(7, -2), CT(7)],
+    _gd(intro="In this problem Mo has 2 fewer candies than Ron.", tools=[NL(7, -2), CT(7)],
         steps=["Ron has 7.", "Fewer means subtract.", "Jump back 2: 5.", f"Write 7 {M} 2 = 5."],
         point="Fewer means subtract: Mo has 2 less than Ron, so the number goes down.", say="“More or fewer? So add or subtract?”",
-        ell="Frame: “Mo has ___ sweets.”", tier2="7 counters; take 2 away.", watch="Writing 9. Response: “Fewer: is it bigger or smaller?”"),
+        ell="Frame: “Mo has ___ candies.”", tier2="7 counters; take 2 away.", watch="Writing 9. Response: “Fewer: is it bigger or smaller?”"),
     _gd(intro="In this problem 2 different jumps land on the same number.", tools=[NL(9, -1), NL(6, 2)],
         steps=["9, jump back 1: 8.", "6, jump forward 2: 8.", "Both land on 8."],
         point="Different starts and jumps can land on the same number: 9 − 1 and 6 + 2 both make 8.", say="“Where does each one land?”",
@@ -252,7 +252,7 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write quick facts with no pictures.", tools=[{"k": "numberline", "from": 0, "to": 5, "step": 1, "labels": "all"}], steps=["Look at the sign.", "Jump forward for +, back for −.", "Write each answer."],
         point="Fluency within 5 (the test format).", reveals=f"3, 2, 0, 5. 3 {M} 3 = 0: take all away, none left.", ell="Read the facts aloud once.",
         tier2="Read aloud; no other help.", watch="Adding for − facts. Note it; do not correct during the exit ticket."),
-    _gd(intro="In this problem Ben has 2 fewer sweets than Jo.", tools=[NL(9, -2)], steps=["Fewer means subtract.", "Circle 9. Jump back 2.", "Write 7."],
+    _gd(intro="In this problem Ben has 2 fewer candies than Jo.", tools=[NL(9, -2)], steps=["Fewer means subtract.", "Circle 9. Jump back 2.", "Write 7."],
         point="Fewer means subtract.", reveals="7. Students who write 11 added for “fewer”.", ell="Read the task aloud once.",
         tier2="Read aloud; no other help.", watch="Writing 8 (counted the start). Note it for tomorrow."),
 ]): p["guide"] = g
@@ -438,7 +438,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 6 − 2 = 4', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [6], 'jumps': [[6, 5, ''], [5, 4, '']]}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 7 − 2 = 5. Mo has 5 sweets.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [7], 'jumps': [[7, 6, ''], [6, 5, '']]}),
+        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 7 − 2 = 5. Mo has 5 candies.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [7], 'jumps': [[7, 6, ''], [6, 5, '']]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 9 − 1 = 8 and 6 + 2 = 8. Both land on 8.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [9], 'jumps': [[9, 8, '']]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Kim right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 5 − 2 = 3. Kim counted the 5.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [5], 'jumps': [[5, 4, ''], [4, 3, '']]}),
     ],
@@ -454,6 +454,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='say', prompt='Say the answer.', frame='2 + 1 = 3 · 4 − 2 = 2 · 3 − 3 = 0 · 3 + 2 = ___', correct_when='Says it (or points while the adult says it): 2 + 1 = 3 · 4 − 2 = 2 · 3 − 3 = 0 · 3 + 2 = 5', tool={'k': 'numberline', 'from': 0, 'to': 5, 'step': 1, 'labels': 'all'}),
-        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 9 − 2 = 7. Ben has 7 sweets.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [9], 'jumps': [[9, 8, ''], [8, 7, '']]}),
+        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 9 − 2 = 7. Ben has 7 candies.', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [9], 'jumps': [[9, 8, ''], [8, 7, '']]}),
     ],
 })

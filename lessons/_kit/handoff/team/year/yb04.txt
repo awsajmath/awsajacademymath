@@ -1,0 +1,10 @@
+G3 | W11 | none | - | Multiply three numbers | wrm B4 S13 | ccss  | kind support_block
+G3 | W11 | old | G3_Number_line_to_1000 | Number line to 1,000 | wrm B1 S3 | ccss 2.MD.B.6,2.NBT.A.1 | kind priority
+G3 | W11 | old | G3_Partition_numbers_to_1000 | Partition numbers to 1,000 | wrm B1 S2 | ccss 2.NBT.A.1,2.NBT.A.3 | kind priority
+G3 | W11 | old | G3_Represent_numbers_to_1000 | Represent numbers to 1,000 | wrm B1 S1 | ccss 2.NBT.A.1,2.NBT.A.3 | kind standard
+G3 | W11 | old | G3_Subtract_from_mixed_numbers | Subtract from mixed numbers | wrm B7 S15 | ccss 3.NF.A.1,4.NF.B.3 | kind standard
+G3 | W11 | old | G3_Subtract_from_whole_amounts | Subtract from whole amounts | wrm B7 S14 | ccss 3.NF.A.1,4.NF.B.3 | kind standard
+G3 | W11 | none | - | Informal written methods for multiplication | wrm B5 S8 | ccss  | kind support_block
+G3 | W11 | none | - | Divide by 10 | wrm B5 S5 | ccss  | kind support_block
+G3 | W11 | none | - | Multiply a 3-digit number by a 1-digit number | wrm B5 S10 | ccss  | kind support_block
+G4 | W11 | none | - | Multi-step addition and subtraction problems | wrm B2 S6 | ccss  | kind support_block
