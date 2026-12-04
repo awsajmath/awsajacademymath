@@ -16,6 +16,6 @@
   {"n": 14, "say": "Show me what you learned today.", "ask": "True or false?", "look_for": {"right": "True · True · False", "mistake": "Circles True for 6 − 8 = 2."}},
   {"n": 15, "say": "Let's write an add fact.", "ask": "What are 2 facts?", "look_for": {"right": "8 + 10 = 18, 18 − 10 = 8", "mistake": "Writes 18 + 8."}},
   {"n": 16, "say": "Let's use 6 + 4 = 10 to find 10 − 4.", "ask": "What is 10 − 4?", "look_for": {"right": "6", "mistake": "Circles 14."}},
-  {"n": 17, "say": "Let's circle all the facts that match.", "ask": "Which is all that match?", "look_for": {"right": "10 + 7 = 17, 17 − 7 = 10, 7 + 10 = 17", "mistake": "Circles 7 − 17 = 10."}},
+  {"n": 17, "say": "Let's circle all the facts that match.", "ask": "Which ones match?", "look_for": {"right": "10 + 7 = 17, 17 − 7 = 10, 7 + 10 = 17", "mistake": "Circles 7 − 17 = 10."}},
   {"n": 18, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "No. The whole comes first: 13 − 4 = 9.", "mistake": "Circles Yes."}}
  ]}

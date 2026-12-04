@@ -20,7 +20,7 @@
   {"n": 18, "say": "Let's complete a bar model.", "ask": "What goes in the box?", "look_for": {"right": "10", "mistake": "Writes 20."}},
   {"n": 19, "say": "The first part is missing.", "ask": "What goes in the box?", "look_for": {"right": "16", "mistake": "Writes 6."}},
   {"n": 20, "say": "Let's choose the bond to 20.", "ask": "Which makes 20?", "look_for": {"right": "b) 11 + 9", "mistake": "Circles c (21)."}},
-  {"n": 21, "say": "Let's circle all the bonds to 20.", "ask": "Which is all that make 20?", "look_for": {"right": "10 + 10, 18 + 2, 15 + 5", "mistake": "Circles 13 + 6."}},
+  {"n": 21, "say": "Let's circle all the bonds to 20.", "ask": "Which ones make 20?", "look_for": {"right": "10 + 10, 18 + 2, 15 + 5", "mistake": "Circles 13 + 6."}},
   {"n": 22, "say": "The = is first.", "ask": "What goes in the boxes?", "look_for": {"right": "1. 17.", "mistake": "Writes 39."}},
   {"n": 23, "say": "Let's complete a bar model.", "ask": "What goes in the box?", "look_for": {"right": "12", "mistake": "Writes 20 as the part."}}
  ]}

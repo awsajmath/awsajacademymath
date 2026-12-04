@@ -18,7 +18,7 @@
   {"n": 16, "say": "Let's add 5 groups of 2.", "ask": "What is 2 + 2 + 2 + 2 + 2?", "look_for": {"right": "10", "mistake": "Writes 8 (misses a plate)."}},
   {"n": 17, "say": "Let's name the groups.", "ask": "What numbers do you say?", "look_for": {"right": "3 groups of 3", "mistake": "Writes 9."}},
   {"n": 18, "say": "Let's write the number sentence.", "ask": "What is the number sentence?", "look_for": {"right": "5 + 5 + 5 = 15", "mistake": "Writes 3 + 5."}},
-  {"n": 19, "say": "Let's find all the equal groups.", "ask": "Which is all the pictures with equal groups?", "look_for": {"right": "A and C", "mistake": "Circles only A."}},
+  {"n": 19, "say": "Let's find all the equal groups.", "ask": "Which pictures have equal groups?", "look_for": {"right": "A and C", "mistake": "Circles only A."}},
   {"n": 20, "say": "Let's compare 2 number sentences.", "ask": "Is Tiny right?", "look_for": {"right": "True. Both make 20.", "mistake": "Circles False (more groups)."}},
   {"n": 21, "say": "There is no picture.", "ask": "How many altogether?", "look_for": {"right": "35", "mistake": "Stops at 30."}},
   {"n": 22, "say": "Let's add 4 groups of 5.", "ask": "How many fingers altogether?", "look_for": {"right": "20", "mistake": "Writes 4 or 9."}},

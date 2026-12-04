@@ -18,7 +18,7 @@
   {"n": 16, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. 12 months.", "mistake": "Thinks A year has 10 months."}},
   {"n": 17, "say": "Let's find the month before.", "ask": "Which one is the month before October?", "look_for": {"right": "September", "mistake": "Circles November."}},
   {"n": 18, "say": "Let's find the days in a month.", "ask": "How many days in April?", "look_for": {"right": "30", "mistake": "Writes 31 or 5 (rows)."}},
-  {"n": 19, "say": "Let's circle all the months between.", "ask": "Which is the months between April and August?", "look_for": {"right": "May, June, July", "mistake": "Circles September."}},
+  {"n": 19, "say": "Let's circle all the months between.", "ask": "Which months are between April and August?", "look_for": {"right": "May, June, July", "mistake": "Circles September."}},
   {"n": 20, "say": "Let's read a calendar.", "ask": "Which one is the day?", "look_for": {"right": "Tuesday", "mistake": "Circles Monday."}},
   {"n": 21, "say": "Let's find a missing month.", "ask": "Which one is the missing month?", "look_for": {"right": "November", "mistake": "Circles September."}}
  ]}

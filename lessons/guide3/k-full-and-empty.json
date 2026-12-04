@@ -21,7 +21,7 @@
   {"n": 19, "say": "Let's find nearly empty.", "ask": "Which glass is nearly empty?", "look_for": {"right": "B", "mistake": "Circles A."}},
   {"n": 20, "say": "Tiny thinks the bigger jug has more water.", "ask": "Is Tiny right?", "look_for": {"right": "False. The jug is empty. The glass has more water.", "mistake": "Thinks the jug is bigger, so it has more water."}},
   {"n": 21, "say": "Let's draw nearly empty.", "ask": "Can you draw the water?", "look_for": {"right": "a little water at the bottom", "mistake": "Draws no water."}},
-  {"n": 22, "say": "Let's find all the full glasses.", "ask": "Which is all the full glasses?", "look_for": {"right": "A and C", "mistake": "Circles only A."}},
+  {"n": 22, "say": "Let's find all the full glasses.", "ask": "Which are all the full glasses?", "look_for": {"right": "A and C", "mistake": "Circles only A."}},
   {"n": 23, "say": "Let's find nearly full.", "ask": "Which glass is nearly full?", "look_for": {"right": "B", "mistake": "Circles A (full)."}},
   {"n": 24, "say": "Let's draw nearly full.", "ask": "Can you draw the water?", "look_for": {"right": "water close to the top, not to the top", "mistake": "Draws to the top."}}
  ]}

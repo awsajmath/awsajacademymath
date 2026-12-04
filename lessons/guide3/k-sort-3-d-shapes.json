@@ -18,7 +18,7 @@
   {"n": 16, "say": "Let's find what rolls.", "ask": "Which objects roll?", "look_for": {"right": "A and C", "mistake": "Circles only the ball."}},
   {"n": 17, "say": "Let's find the shape in the wrong group.", "ask": "Which is the shape in the wrong group?", "look_for": {"right": "the cube in the spheres hoop", "mistake": "Circles a red sphere (same color)."}},
   {"n": 18, "say": "Let's match an object to a shape.", "ask": "Which object is a cone?", "look_for": {"right": "B (the party hat)", "mistake": "Circles A, the tent (a pyramid)."}},
-  {"n": 19, "say": "Let's sort flat and solid shapes.", "ask": "Which one is flat shapes blue?", "look_for": {"right": "Blue: A, C, E (flat). Red: B, D, F (solid).", "mistake": "Colors the circle red."}},
+  {"n": 19, "say": "Let's sort flat and solid shapes.", "ask": "Which ones are the solid shapes?", "look_for": {"right": "Blue: A, C, E (flat). Red: B, D, F (solid).", "mistake": "Colors the circle red."}},
   {"n": 20, "say": "Let's guess the rule.", "ask": "What is the rule?", "look_for": {"right": "b) flat faces or curved surface", "mistake": "Chooses by color."}},
   {"n": 21, "say": "Let's find all the spheres.", "ask": "Which shapes are spheres?", "look_for": {"right": "A and C (the balls)", "mistake": "Rings the can."}},
   {"n": 22, "say": "Let's find what rolls.", "ask": "Which objects roll?", "look_for": {"right": "A and C", "mistake": "Circles the dice."}},

@@ -19,6 +19,6 @@
   {"n": 17, "say": "5 counters are circled.", "ask": "Is half of the counters circled?", "look_for": {"right": "Yes. 5 and 5.", "mistake": "Circles No."}},
   {"n": 18, "say": "4 counters are circled.", "ask": "Is half of the counters circled?", "look_for": {"right": "No. 4 and 2 are not equal.", "mistake": "Circles Yes."}},
   {"n": 19, "say": "Tiny says each plate is half.", "ask": "Is Tiny right?", "look_for": {"right": "No. 3 and 4 are not equal.", "mistake": "Circles Yes."}},
-  {"n": 20, "say": "Let's circle half of 10.", "ask": "Which is half of the counters?", "look_for": {"right": "Circle 5. Each group is half of 10.", "mistake": "Circles 4 or 6."}},
+  {"n": 20, "say": "Let's circle half of 10.", "ask": "Can you circle half of the counters?", "look_for": {"right": "Circle 5. Each group is half of 10.", "mistake": "Circles 4 or 6."}},
   {"n": 21, "say": "Groups of 5 and 2.", "ask": "Are they halves?", "look_for": {"right": "No. The groups are not equal.", "mistake": "Circles Yes (2 groups)."}}
  ]}

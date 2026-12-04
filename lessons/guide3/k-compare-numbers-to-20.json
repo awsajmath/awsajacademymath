@@ -7,7 +7,7 @@
   {"n": 5, "say": "Let's check our answers.", "ask": "Which is bigger: 6 or 9?", "look_for": {"right": "A: 16 · B: the 2nd tower (8 cubes) · C: 9", "mistake": "Circles 6."}},
   {"n": 6, "say": "Let's learn 3 words: greater than, less than, equal to.", "ask": "What does “greater than” mean?", "look_for": {"right": "Greater than means more than.", "mistake": "Mixes up < and >."}},
   {"n": 7, "say": "Omar and Hamad make numbers on ten frames.", "ask": "Who made the greater number?", "look_for": {"right": "Omar 17, Hamad 13. 17 is greater than 13. Omar.", "mistake": "Says 13 because the frames look the same."}},
-  {"n": 8, "say": "Let's find 13 and 19 on the number line.", "ask": "Which is 13 and 19 on the line?", "look_for": {"right": "13 < 19. 13 is less than 19.", "mistake": "Circles the wrong numbers."}},
+  {"n": 8, "say": "Let's find 13 and 19 on the number line.", "ask": "Which sign: <, > or =?", "look_for": {"right": "13 < 19. 13 is less than 19.", "mistake": "Circles the wrong numbers."}},
   {"n": 9, "say": "Circle the name.", "ask": "Who made the greater number?", "look_for": {"right": "Aisha 15, Khalid 20. Khalid made the greater number.", "mistake": "Circles Aisha (5 ones looks like more)."}},
   {"n": 10, "say": "Let's compare 18 and 10.", "ask": "Which one is the words that fit?", "look_for": {"right": "18 is greater than 10.", "mistake": "Circles less than."}},
   {"n": 11, "say": "Let's compare a word and a number.", "ask": "Which one is the words that fit?", "look_for": {"right": "Twenty is equal to 20.", "mistake": "Circles greater than because it is a long word."}},

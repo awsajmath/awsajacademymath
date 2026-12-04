@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's fill ten frames 2 at a time.", "ask": "What numbers do you say?", "look_for": {"right": "2, 4, 6, 8, 10", "mistake": "Counts the counters in 1s."}},
   {"n": 8, "say": "Let's count gloves in 2s.", "ask": "How many gloves altogether are there?", "look_for": {"right": "10 gloves", "mistake": "Writes 6 (the pairs)."}},
   {"n": 9, "say": "Let's count pairs of socks.", "ask": "How many socks altogether are there?", "look_for": {"right": "12 socks altogether (6 equal groups of 2)", "mistake": "Writes 6 for both."}},
-  {"n": 10, "say": "Let's color the 2s.", "ask": "Which one is next 3?", "look_for": {"right": "16, 18, 20", "mistake": "Colors 15."}},
+  {"n": 10, "say": "Let's color the 2s.", "ask": "Can you color the next 3?", "look_for": {"right": "16, 18, 20", "mistake": "Colors 15."}},
   {"n": 11, "say": "Let's count back in 2s.", "ask": "What numbers do you say?", "look_for": {"right": "16, 12", "mistake": "Writes 17 (1 less)."}},
   {"n": 12, "say": "Let's find Tiny's mistake.", "ask": "Which is Tiny's mistake?", "look_for": {"right": "13. It should be 12.", "mistake": "Agrees with Tiny."}},
   {"n": 13, "say": "Turn to your page and start at 1 star.", "ask": "How many eyes altogether are there?", "look_for": {"right": "1: 8 eyes · 2: 10 wheels · 3: 14, 18", "mistake": "Writes 4 (the faces)."}},

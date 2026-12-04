@@ -20,7 +20,7 @@
   {"n": 18, "say": "Let's find the greatest.", "ask": "Which one is the greatest number?", "look_for": {"right": "8", "mistake": "Circles 3."}},
   {"n": 19, "say": "Let's order numbers.", "ask": "What goes in the boxes?", "look_for": {"right": "1, 4, 9", "mistake": "Copies 1, 9, 4."}},
   {"n": 20, "say": "Let's order greatest first.", "ask": "What goes in the boxes?", "look_for": {"right": "6, 5, 0", "mistake": "Writes 0, 5, 6."}},
-  {"n": 21, "say": "Let's find numbers between.", "ask": "Which is all the numbers that fit?", "look_for": {"right": "5 and 7", "mistake": "Circles 9."}},
+  {"n": 21, "say": "Let's find numbers between.", "ask": "Which are all the numbers that fit?", "look_for": {"right": "5 and 7", "mistake": "Circles 9."}},
   {"n": 22, "say": "Let's draw a cube train.", "ask": "How many cubes does My train have?", "look_for": {"right": "4 or 5 cubes", "mistake": "Draws 7."}},
   {"n": 23, "say": "Let's find the smallest.", "ask": "Which one is the smallest number?", "look_for": {"right": "4", "mistake": "Circles 9."}},
   {"n": 24, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False.", "mistake": "Thinks 9, 4, 1 goes from smallest to greatest."}},

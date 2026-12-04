@@ -9,7 +9,7 @@
   {"n": 7, "say": "Let's check if the orange is cut in half.", "ask": "Is the orange cut in half?", "look_for": {"right": "Yes. The whole is split into 2 equal parts.", "mistake": "Says 1 half in the whole."}},
   {"n": 8, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "No. The parts are not equal.", "mistake": "Says yes because there are 2 parts."}},
   {"n": 9, "say": "Let's find the orange that is cut in half.", "ask": "Which orange is cut in half?", "look_for": {"right": "B", "mistake": "Circles A."}},
-  {"n": 10, "say": "Let's check Kim and Max.", "ask": "Which is who is right?", "look_for": {"right": "both", "mistake": "Says only Kim."}},
+  {"n": 10, "say": "Let's check Kim and Max.", "ask": "Who is right?", "look_for": {"right": "both", "mistake": "Says only Kim."}},
   {"n": 11, "say": "Let's find the shapes that show a half.", "ask": "Which shapes show a half?", "look_for": {"right": "A and C", "mistake": "Circles B."}},
   {"n": 12, "say": "Let's check if half of the square is shaded.", "ask": "Is half of the square shaded?", "look_for": {"right": "No", "mistake": "Circles yes because a part is shaded."}},
   {"n": 13, "say": "Turn to your page and start at 1 star.", "ask": "Which cake is cut in half?", "look_for": {"right": "1: A · 2: B and C", "mistake": "Circles B."}},

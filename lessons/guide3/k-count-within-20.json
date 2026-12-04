@@ -18,7 +18,7 @@
   {"n": 16, "say": "Let's find the number after 15.", "ask": "Which one is the number after 15?", "look_for": {"right": "16. 19.", "mistake": "Circles 51 or 21."}},
   {"n": 17, "say": "Let's count 15 counters.", "ask": "What is the number?", "look_for": {"right": "15", "mistake": "Writes 51."}},
   {"n": 18, "say": "Let's find the missing number.", "ask": "What number is missing?", "look_for": {"right": "17", "mistake": "Circles 20."}},
-  {"n": 19, "say": "Let's circle all the numbers Noor says.", "ask": "Which is all the numbers Noor says?", "look_for": {"right": "15, 13 and 12", "mistake": "Circles 17 or 19."}},
+  {"n": 19, "say": "Let's circle all the numbers Noor says.", "ask": "Which are all the numbers Noor says?", "look_for": {"right": "15, 13 and 12", "mistake": "Circles 17 or 19."}},
   {"n": 20, "say": "Let's count on from 10 and back from 20.", "ask": "What numbers do you say?", "look_for": {"right": "13, 14. 18, 17, 16.", "mistake": "Writes 21 on the back track."}},
   {"n": 21, "say": "Let's count 18 counters.", "ask": "How many counters are there?", "look_for": {"right": "18 (not 81)", "mistake": "Writes 81."}}
  ]}

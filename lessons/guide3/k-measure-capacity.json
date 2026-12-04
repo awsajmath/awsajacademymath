@@ -19,7 +19,7 @@
   {"n": 17, "say": "7 cups fill the bucket.", "ask": "How many full cups are there?", "look_for": {"right": "7", "mistake": "Writes 5."}},
   {"n": 18, "say": "Let's fill 2 bottles.", "ask": "How many cups fill 2 bottles?", "look_for": {"right": "6", "mistake": "Writes 3."}},
   {"n": 19, "say": "Let's compare capacity.", "ask": "Which has the greater capacity?", "look_for": {"right": "A (9 cups)", "mistake": "Circles B."}},
-  {"n": 20, "say": "Let's find full cups.", "ask": "Which is all the rows of full cups?", "look_for": {"right": "A and C", "mistake": "Circles B."}},
+  {"n": 20, "say": "Let's find full cups.", "ask": "Which are all the rows of full cups?", "look_for": {"right": "A and C", "mistake": "Circles B."}},
   {"n": 21, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "No. Each cup must be full.", "mistake": "Thinks the capacity of the bucket is 4 cups."}},
   {"n": 22, "say": "Let's compare capacity.", "ask": "Which has the greater capacity?", "look_for": {"right": "A (4 cups is more than 2 cups)", "mistake": "Circles B."}},
   {"n": 23, "say": "Let's fill 2 jugs.", "ask": "How many cups fill 2 jugs?", "look_for": {"right": "8 (4 and 4 more)", "mistake": "Says 4."}},

@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's say it both ways.", "ask": "Is it longer or shorter?", "look_for": {"right": "A is longer than B. (B is shorter than A.)", "mistake": "Circles longer twice."}},
   {"n": 13, "say": "Turn to your page and start at 1 star.", "ask": "Which one is the taller flower?", "look_for": {"right": "1: B · 2: B · 3: heavy, large, long", "mistake": "Circles A."}},
   {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: B · 2: B · 3: heavy, large, long", "mistake": "Circles A."}},
-  {"n": 15, "say": "Show me what you learned today.", "ask": "Which is all the words for the butterfly?", "look_for": {"right": "light, small, short", "mistake": "Circles one word only. Note who needs more “circle all” practice."}},
+  {"n": 15, "say": "Show me what you learned today.", "ask": "Which are all the words for the butterfly?", "look_for": {"right": "light, small, short", "mistake": "Circles one word only. Note who needs more “circle all” practice."}},
   {"n": 16, "say": "The ribbons are not lined up.", "ask": "Is Tiny correct?", "look_for": {"right": "No.", "mistake": "Thinks A is longer."}},
   {"n": 17, "say": "Let's say it both ways.", "ask": "Is it longer or shorter?", "look_for": {"right": "A is longer than B. (B is shorter than A.)", "mistake": "Circles longer twice."}},
   {"n": 18, "say": "Let's find the longer ribbon.", "ask": "Which one is the longer ribbon?", "look_for": {"right": "B", "mistake": "Circles A."}},

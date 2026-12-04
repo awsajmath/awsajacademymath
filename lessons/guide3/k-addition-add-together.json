@@ -19,6 +19,6 @@
   {"n": 17, "say": "Let's draw counters.", "ask": "Can you draw counters?", "look_for": {"right": "10 pieces of fruit. 3 + 7 = 10", "mistake": "Draws 7 apples."}},
   {"n": 18, "say": "Let's find how many pets.", "ask": "How many pets?", "look_for": {"right": "5 pets. 1 + 4 = 5", "mistake": "Writes 4 or 1 in the whole."}},
   {"n": 19, "say": "Let's check.", "ask": "Is Tiny right?", "look_for": {"right": "No. 2 + 7 = 9", "mistake": "Agrees with Tiny without counting."}},
-  {"n": 20, "say": "Let's make our own 2 parts.", "ask": "Which ones are 2 parts?", "look_for": {"right": "Any 2 parts, e.g", "mistake": "Colors 6 in one color and 6 in the other (12)."}},
+  {"n": 20, "say": "Let's make our own 2 parts.", "ask": "Can you color 2 parts?", "look_for": {"right": "Any 2 parts, e.g", "mistake": "Colors 6 in one color and 6 in the other (12)."}},
   {"n": 21, "say": "Let's find the whole.", "ask": "What is 2 + 3?", "look_for": {"right": "5", "mistake": "Adds 2 + 3 + 5 = 10."}}
  ]}

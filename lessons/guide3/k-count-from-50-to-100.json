@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's count forwards from 94 to 100.", "ask": "What numbers are missing?", "look_for": {"right": "96, 97, 98, 99, 100. The number after 99 is 100.", "mistake": "Writes 910 or 200 after 99."}},
   {"n": 9, "say": "Let's know 70 and 71.", "ask": "What numbers are missing?", "look_for": {"right": "68, 69, 70, 71, 72, 73, 74", "mistake": "Writes 60 or 71."}},
   {"n": 10, "say": "Complete the number track.", "ask": "What numbers are missing?", "look_for": {"right": "62, 63, 64. The number after 59 is 60.", "mistake": "Writes 72 or 70 (thinks the tens change again)."}},
-  {"n": 11, "say": "Let's find the number after 69.", "ask": "Which is what Tiny should say?", "look_for": {"right": "70, seventy", "mistake": "Chooses 17."}},
+  {"n": 11, "say": "Let's find the number after 69.", "ask": "What Tiny should say?", "look_for": {"right": "70, seventy", "mistake": "Chooses 17."}},
   {"n": 12, "say": "Let's count forwards from 71.", "ask": "Which one is the numbers Aisha says?", "look_for": {"right": "99, 80, 85, 76", "mistake": "Circles 70 or 64."}},
   {"n": 13, "say": "Let's find the number Tiny missed.", "ask": "What number is missing?", "look_for": {"right": "90", "mistake": "Says 91."}},
   {"n": 14, "say": "Let's count backwards from 75.", "ask": "What numbers do you say?", "look_for": {"right": "72, 71, 70", "mistake": "Writes 76, 77."}},

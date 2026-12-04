@@ -24,5 +24,5 @@
   {"n": 22, "say": "Let's find how much heavier the book is.", "ask": "How much heavier is the book?", "look_for": {"right": "4", "mistake": "Writes 12."}},
   {"n": 23, "say": "Let's draw cubes for the ball.", "ask": "Can you draw cubes for the ball?", "look_for": {"right": "5 or more cubes (more than 4)", "mistake": "Draws 4 or fewer."}},
   {"n": 24, "say": "Let's order 3 objects.", "ask": "What is the letters?", "look_for": {"right": "C, A, B", "mistake": "Starts with the heaviest."}},
-  {"n": 25, "say": "Let's describe a crayon.", "ask": "Which is all the words for the crayon?", "look_for": {"right": "light, small", "mistake": "Circles one word only."}}
+  {"n": 25, "say": "Let's describe a crayon.", "ask": "Which are all the words for the crayon?", "look_for": {"right": "light, small", "mistake": "Circles one word only."}}
  ]}
