@@ -16,7 +16,7 @@
    "ask": "What is 48 ÷ 6?",
    "look_for": {
     "right": "1: 8 · 2: 24 · 3: 48 · 4: 6,175",
-    "mistake": "Writing 7 or 9."
+    "mistake": "Writes 7 for 1: stops one step short in the 6 times table (6 × 7 = 42)."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is each line worth 1?",
    "look_for": {
     "right": "False. The labeled lines go up in 200s; the light lines are worth 100.",
-    "mistake": "Saying true."
+    "mistake": "Says true: reads the lines without checking the numbers on the scale."
    }
   },
   {

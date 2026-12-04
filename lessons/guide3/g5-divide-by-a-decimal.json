@@ -43,7 +43,7 @@
    "ask": "What is 0.6 × 10?",
    "look_for": {
     "right": "A: 5 · B: 6 · C: 24",
-    "mistake": "Writing 0.60."
+    "mistake": "Writes 0.60 for B: adds a 0 at the end instead of moving the digit."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How many 0.2s are in 1?",
    "look_for": {
     "right": "5. 1 ÷ 0.2 = 5.",
-    "mistake": "Writing 0.2 or 0.5."
+    "mistake": "Writes 0.2: gives the size of one group, not the number of groups."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 1.2 ÷ 0.3?",
    "look_for": {
     "right": "4. 1.2 ÷ 0.3 = 4.",
-    "mistake": "Writing 0.4."
+    "mistake": "Writes 0.4: finds 12 ÷ 3 = 4 but keeps it as tenths."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 36 ÷ 4?",
    "look_for": {
     "right": "9",
-    "mistake": "Writing 0.9."
+    "mistake": "Writes 0.9: multiplies only 0.4 by 10, so works 3.6 ÷ 4."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How many groups of 0.12 are in 0.48?",
    "look_for": {
     "right": "4",
-    "mistake": "Writing 0.4."
+    "mistake": "Writes 0.04: finds 48 ÷ 12 = 4 but keeps it as hundredths."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 48 ÷ 6?",
    "look_for": {
     "right": "48 ÷ 6 = 8",
-    "mistake": "Writing 0.8."
+    "mistake": "Writes 0.8: multiplies only 0.6 by 10, so works 4.8 ÷ 6."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How many 0.5s are in 1?",
    "look_for": {
     "right": "1: 2 · 2: 4 · 3: 27 ÷ 9 = 3 · 4: No. There are 2 halves in each whole, so 6 halves in 3. 3 ÷ 0.5 = 6.",
-    "mistake": "Writing 0.5."
+    "mistake": "Writes 0.5 for 1: gives the size of one group, not the number of groups."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 24 ÷ 3?",
    "look_for": {
     "right": "1: 24 ÷ 3 = 8 · 2: 3 (6 tenths ÷ 2 tenths = 3)",
-    "mistake": "Writing 0.8."
+    "mistake": "Writes 0.8 for 1: multiplies only 0.3 by 10, so works 2.4 ÷ 3."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 0.36 ÷ 0.12?",
    "look_for": {
     "right": "3",
-    "mistake": "Writing 0.3."
+    "mistake": "Writes 36: counts the small squares, not the color groups."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is 60 ÷ 2?",
    "look_for": {
     "right": "b) 30 (60 ÷ 2)",
-    "mistake": "Choosing 3 or 12."
+    "mistake": "Circles a) 3: does 6 ÷ 2 and forgets to multiply 6 by 10 too."
    }
   },
   {

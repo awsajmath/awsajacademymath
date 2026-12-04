@@ -43,7 +43,7 @@
    "ask": "What is 4/10 in its simplest form?",
    "look_for": {
     "right": "A: 6 · B: 3/9 · C: 2/5",
-    "mistake": "Writing 2/10."
+    "mistake": "Writes 2/10 for C: divides the top by 2 but not the bottom."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What are the two names?",
    "look_for": {
     "right": "1/3 = 3/9",
-    "mistake": "Writing 1/9."
+    "mistake": "Writes 1/9 for line B: changes the denominator to 9 but not the numerator."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What are the two names?",
    "look_for": {
     "right": "3/4 = 6/8",
-    "mistake": "Writing 3/8."
+    "mistake": "Writes 3/8 for line B: changes the denominator to 8 but not the numerator."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What are the two names?",
    "look_for": {
     "right": "2/5 = 4/10",
-    "mistake": "Writing 2/10."
+    "mistake": "Writes 2/10 for line B: changes the denominator to 10 but not the numerator."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 6/10 in its simplest form?",
    "look_for": {
     "right": "1: 4/6 = 2/3 · 2: 3/5 (÷ 2)",
-    "mistake": "Writing 3/10."
+    "mistake": "Writes 3/10 for 2: divides the top by 2 but not the bottom."
    }
   },
   {

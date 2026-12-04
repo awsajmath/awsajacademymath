@@ -43,7 +43,7 @@
    "ask": "What is 840 ÷ 4?",
    "look_for": {
     "right": "A: 15, 10, 6 · B: 39 (390 ÷ 10) · C: 210",
-    "mistake": "Writing 420."
+    "mistake": "Writes 420 for C: divides by 2 once, not twice."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 390 ÷ 30?",
    "look_for": {
     "right": "39, then 13. 390 ÷ 30 = 13",
-    "mistake": "Writing 39 and stopping."
+    "mistake": "Writes 39: divides by 10 and forgets to divide by 3."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 260 ÷ 20?",
    "look_for": {
     "right": "26, 13. 260 ÷ 20 = 13",
-    "mistake": "Writing 26 and stopping."
+    "mistake": "Writes 26: divides by 10 and forgets to divide by 2."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 360 ÷ 40?",
    "look_for": {
     "right": "9 (360 ÷ 10 = 36, 36 ÷ 4 = 9)",
-    "mistake": "Writing 36 and stopping."
+    "mistake": "Writes 36: divides by 10 and forgets to divide by 4."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 480 ÷ 24?",
    "look_for": {
     "right": "120, 20. 480 ÷ 24 = 20",
-    "mistake": "Writing 120 and stopping."
+    "mistake": "Writes 120: divides by 4 and forgets to divide by 6."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 240 ÷ 60?",
    "look_for": {
     "right": "24, 4. 240 ÷ 60 = 4",
-    "mistake": "Writing 24 and stopping."
+    "mistake": "Writes 24: divides by 10 and forgets to divide by 6."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which ways work?",
    "look_for": {
     "right": "3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4 (6 × 6 = 36, 9 × 4 = 36). Answer 84.",
-    "mistake": "Circling 30 and 6."
+    "mistake": "Circles 3,024 ÷ 30 ÷ 6: thinks 30 + 6 = 36 works, but 30 × 6 = 180."
    }
   },
   {
