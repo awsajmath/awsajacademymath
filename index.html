@@ -110,6 +110,7 @@ li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
 .ll-lb{display:flex;gap:8px;flex-wrap:nowrap}
 .ll-b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 16px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font-size:17px;font-weight:600;text-decoration:none;white-space:nowrap;line-height:1.15}
 .ll-b.pri{background:var(--ink);color:#FBF7EF;border-color:var(--ink)}
+.ll-b.ll-off{color:var(--ink-2);border-style:dashed;cursor:default}
 .ll-b:hover{filter:brightness(.96)}
 .ll-none{font-size:14px;color:var(--ink-2)}
 @media (max-width:760px){
@@ -137,7 +138,7 @@ li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
   .ll-ub h2{font-size:26px}
   .ll-ub .as-strip{grid-template-columns:1fr}
   .ll-ue .as-btns{margin-left:0}
-  .ll-lb{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:100%}
+  .ll-lb{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;width:100%}
   .ll-lb .ll-b{flex-direction:column;gap:2px;min-height:54px;padding:4px 2px;font-size:13.5px}
 }
 </style>
@@ -1040,6 +1041,24 @@ function maCkBtn(key, items) {
 }
 const maStep = (num, kind, when, what, html) => '<div class="as-step as-' + kind + '"><div class="as-when"><span class="as-num">' + num + "</span>" + maEsc(when) + "</div>" +
   (what ? '<div class="as-what">' + maEsc(what) + "</div>" : "") + '<div class="as-btns">' + (html || '<span class="as-none">coming</span>') + "</div></div>";
+// a lesson row's buttons, in order (Tim, 4 Dec: Sheet, Slides, Print, Group as before, and HW; the warm-up stays inside
+// the lesson: Slides opens on it and Print includes it). [key, label, icon, href(lesson), title, primary]
+const MA_ROW_BTNS = [
+  ["sheet", "Sheet", "sheet", cl => cl.path + "#sheet", "The student sheet, in the lesson (Sheet view)"],
+  ["open", "Slides", "play", cl => cl.path + "#slides", "The lesson slides, with pens, tools and teacher notes", true],
+  ["print", "Print", "print", cl => cl.path + "#print", "Print: tick the parts you want, then print or save as PDF"],
+  ["group", "Group", "group", cl => cl.path + "group.html", "Group view: one page for the adult leading one group"],
+  ["hw", "HW", "sheet", null, "Homework: this lesson's homework paper, in the player"]];
+// HW: the lesson's homework paper (home/hw_index.json, built from lessons/papers/*/parts.json), in the paper player;
+// "coming" for a lesson without one
+let MA_HW = null;
+function maHw() { if (!MA_HW) MA_HW = fetch("home/hw_index.json").then(r => (r.ok ? r.json() : {})).then(d => d.hw || {}).catch(() => ({})); return MA_HW; }
+function MaHwBtn({ path }) {
+  const [src, setSrc] = React.useState(undefined);
+  React.useEffect(() => { let on = true; maHw().then(hw => { if (on) setSrc(hw[String(path).replace(/\/$/, "").split("/").pop()] || ""); }); return () => { on = false; }; }, [path]);
+  if (!src) return React.createElement("span", { className: "ll-b ll-off", "data-hw-lesson": path, "aria-disabled": "true", title: src === undefined ? "Checking for homework" : "Homework: coming" }, React.createElement(MaIc, { n: "sheet", s: 18 }), src === undefined ? "HW" : "HW · coming");
+  return React.createElement("a", { className: "ll-b", href: "lessons/paper/?src=" + encodeURIComponent(src), target: "_blank", rel: "noreferrer", "data-hw-lesson": path, title: "Homework: this lesson's homework paper, in the player" }, React.createElement(MaIc, { n: "sheet", s: 18 }), "HW");
+}
 function MaGradeLessons({ grade }) {
   const h = React.createElement, pg = PAC.grades[grade.id];
   const units = pg ? maBlocks(pg) : [];
@@ -1052,6 +1071,8 @@ function MaGradeLessons({ grade }) {
   const asA = maUseAssess();
   if (!pg || !units.length) return h("p", { style: { padding: "28px 40px", fontSize: 16 } }, "No units planned for this grade yet.");
   const choose = b => { setSel(b); maSet("awsaj_unit_" + grade.id, b); };
+  // the pacing tabs (Tim, 4 Dec: the old look); a class set up in My class keeps the same pacing
+  const setP = v => { setPace(v); maSet("awsajAssess:pace", v); const H = window.AwsajHome, c = H && H.load(); if (c && c.pace !== v) { c.pace = v; H.save(c); } };
   const trk = pace.toLowerCase(), A = window.AwsajAssess, T = asA ? asA.T || {} : {}, IU = asA ? asA.IU || {} : {};
   const LU = ((IU.lesson_unit) || {})[grade.id] || {}, UN = IU.units || {};
   const plan = maGradePlan(pg, trk, LU, UN), UCOL = maUnitColors(pg, LU, UN), uc = id => (id in UCOL ? " ll-c" + UCOL[id] : "");
@@ -1089,10 +1110,10 @@ function MaGradeLessons({ grade }) {
         "data-week": r.wk, "data-src": st.wk + ":" + st.si, "data-moved": r.moved ? st.wk : undefined },
       h("div", { className: "t" }, h("b", null, st.n), h("small", null, ...meta)),
       cl ? h("div", { className: "ll-lb" },
-        // Teach and Parts (Tim, 4 Dec; home/home.js), in place of Sheet, Slides and Print; Group stays
-        window.AwsajHome ? h(AwsajHome.TeachParts, { L: { path: cl.path, sheet: cl.sheet, extra: cl.extra, title: st.n, wk: r.wk, grade: grade.id, kind: "grade" } })
-          : h("a", { className: "ll-b pri", href: cl.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": cl.path }, h(MaIc, { n: "play", s: 18 }), "Slides"),
-        h("a", { className: "ll-b", href: cl.path + "group.html", target: "_blank", rel: "noreferrer", "data-group-view": cl.path, title: "Group view: one page for the adult leading one group" }, h(MaIc, { n: "group", s: 18 }), "Group"))
+        // the row buttons (Tim, 4 Dec: the old look, plus HW): one list, so a button is one line here (MA_ROW_BTNS)
+        ...MA_ROW_BTNS.map(([k, label, icon, href, title, pri]) => (k === "sheet" && !cl.sheet) ? null : k === "hw"
+          ? h(MaHwBtn, { key: k, path: cl.path })
+          : h("a", { key: k, className: "ll-b" + (pri ? " pri" : ""), href: href(cl), target: "_blank", rel: "noreferrer", ["data-" + (k === "group" ? "group-view" : k + "-lesson")]: cl.path, title }, h(MaIc, { n: icon, s: 18 }), label)))
         : h("span", { className: "ll-none" }, "Not built yet")); };
   // ---- a unit's start (or "continues") card, its STOP card, and the note when it goes on in a later domain
   const unitRows = id => rows.filter(r => !r.other && r.id === id);
@@ -1171,7 +1192,9 @@ function MaGradeLessons({ grade }) {
         h("span", { className: "s", "data-block-summary": b }, wkRange(rows) + (hasUnits ? " · " + plural(B.main.length, "unit") : "") + " · " + plural(N, "lesson")),
         strands.length && hasUnits ? h("span", { className: "ll-strands" }, strands.map(sl => h("span", { key: sl, className: "ll-strandchip", "data-strand-chip": sl }, strandLabel(sl)))) : null),
       enrich ? null : h("div", null,
-        window.AwsajHome ? h(AwsajHome.PaceChip, { pace, count: N }) : null),
+        h("div", { className: "ll-pace", role: "tablist", "aria-label": "Pacing", "data-pace": pace }, ["Standard", "Priority", "Essential"].map(v => h("button", { key: v, type: "button", role: "tab", "data-pace-btn": v, "aria-selected": pace === v, onClick: () => setP(v) },
+          v, h("i", null, " pacing"), " ", h("span", { "data-pace-count": v }, "· " + plural(maGradePlan(pg, v.toLowerCase(), LU, UN).blocks[b].rows.length, "lesson"))))),
+        h("p", { className: "ll-help" }, "Pacing: pick the path for this class or group. Standard has every lesson; Priority and Essential are shorter paths for students who need more time. All three finish the domain together.")),
       !asA ? h("p", { className: "ll-help" }, "Loading the lessons…") : N ? h(React.Fragment, null, glance(), timeline) : h("p", { className: "ll-help" }, "No lessons in this domain on this pacing."),
       !enrich && asA && u.part === 2 ? h("p", { className: "ll-help", "data-block-note": b }, "This block finishes " + ((DOMAINS[u.dom] || {}).name || "the domain") + ". Its CCSS assessment comes at the end of " + (part1 ? maBlockName(part1) : "the domain") + "; the unit post-assessment checks these lessons.") :
       !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b, dangerouslySetInnerHTML: { __html: "■ STOP: " + (nextB ? "before " + maBlockName(nextB) + ", give" : "at the end of this domain, give") + " the CCSS assessment for this domain." +
