@@ -1,7 +1,8 @@
 // Before/after screenshots for ops-algebra-strand, served from disk through Playwright routing (no local server needed).
 //   node handoff/ops-algebra-strand/shots.js OUTDIR
 // Writes, at 1366 px: lesson list of the Operations & Algebraic Thinking block and of the last block before Enrichment,
-// Standard pacing, for Grades 2 to 5; the Intervention pathway page (all strands). Also prints each block's lesson list.
+// Standard pacing, for Grades 2 to 5; the Intervention pathway page (all strands) and, when it exists, the Operations and
+// Algebra strand page. Also prints each block's lesson list.
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -47,6 +48,10 @@ async function page(b) {
   const q = await page(b);
   await q.goto('http://site.local/lessons/intervention/'); await q.waitForTimeout(2500);
   await q.screenshot({ path: path.join(OUT, 'intervention-strands.png'), fullPage: true });
+  if (fs.existsSync(path.join(ROOT, 'lessons/intervention/operations-algebra/index.html'))) {
+    await q.goto('http://site.local/lessons/intervention/operations-algebra/'); await q.waitForTimeout(2500);
+    await q.screenshot({ path: path.join(OUT, 'strand-operations-algebra.png'), fullPage: true });
+  }
   fs.writeFileSync(path.join(OUT, 'lesson-lists.txt'), log.join('\n') + '\n');
   console.log(log.join('\n').slice(0, 4000));
   await b.close();

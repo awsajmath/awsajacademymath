@@ -145,10 +145,12 @@ def patch_grade(g, G, log):
         span = list(range(Z - s, Z + 1))
         per = -(-len(keys) // len(span))         # the week comes from the lesson's place in MOVE, so it is the same
         out_rec = []                             # on every pacing (a lesson missing from a pacing leaves a gap)
+        # right after the last domain assessment (before any review lessons that followed it in that week)
+        at = max((j for j, (wk, x) in enumerate(new) if is_exam(x, last['dom'])), default=len(new) - 1) + 1
         for n0, st in moved:
             i = keys.index(norm(st['n']))
             wk = span[min(i // per, len(span) - 1)]
-            new.append((wk, st)); out_rec.append({'n': st['n'], 'from': W(n0), 'to': W(wk)})
+            new.insert(at, (wk, st)); at += 1; out_rec.append({'n': st['n'], 'from': W(n0), 'to': W(wk)})
         # rebuild weeks A..Z: core items in teaching order, then the week's own fixed items (MAP, Enrichment lessons)
         fixed = {n: [st for st in (T(weeks[n], tr) or {}).get('st', []) if not core(st)] for n in range(A, Z + 1)}
         pills = {n: list((T(weeks[n], tr) or {}).get('pl') or []) for n in range(A, Z + 1)}

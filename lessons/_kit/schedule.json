@@ -3857,17 +3857,17 @@
 ],
 [
 29,
-"Multiples of 5 and 10",
+"Solve one-step word problems using bar models",
 [
-"2.NBT.A.2",
-"2.OA.C.4"
+"2.OA.A.1"
 ]
 ],
 [
 29,
-"Solve one-step word problems using bar models",
+"Multiples of 5 and 10",
 [
-"2.OA.A.1"
+"2.NBT.A.2",
+"2.OA.C.4"
 ]
 ],
 [
@@ -5029,13 +5029,6 @@
 ],
 [
 29,
-"What is area?",
-[
-"3.MD.C.5"
-]
-],
-[
-29,
 "Patterns on the multiplication table",
 [
 "3.OA.C.7",
@@ -5047,6 +5040,13 @@
 "Find the rule in an input-output table",
 [
 "3.OA.D.9"
+]
+],
+[
+29,
+"What is area?",
+[
+"3.MD.C.5"
 ]
 ],
 [
@@ -6276,20 +6276,6 @@
 ],
 [
 31,
-"Find fractions equivalent to a non-unit fraction",
-[
-"4.NF.A.1"
-]
-],
-[
-31,
-"Understand and use degrees",
-[
-"4.MD.C.6"
-]
-],
-[
-31,
 "Extend growing shape patterns",
 [
 "4.OA.C.5"
@@ -6300,6 +6286,20 @@
 "Find emergent features (e.g., units digit cycle)",
 [
 "4.OA.C.5"
+]
+],
+[
+31,
+"Find fractions equivalent to a non-unit fraction",
+[
+"4.NF.A.1"
+]
+],
+[
+31,
+"Understand and use degrees",
+[
+"4.MD.C.6"
 ]
 ],
 [
