@@ -344,7 +344,7 @@
       for (var D = k + 1; D <= 7; D++) {
         var lo = Math.pow(10, D - 1), hi = Math.pow(10, D) - 1;
         if (dir === 'less' && D === k + 1) lo = Math.max(lo, 2 * Math.pow(10, k));
-        if (D === 1) { list.push({ D: 1, lo: dir === 'less' ? 2 : 1, hi: 5, cross: false, simple: 1 }); list.push({ D: 1, lo: dir === 'less' ? 6 : 5, hi: dir === 'less' ? 9 : 8, cross: false, simple: 1 }); }
+        if (D === 1) { list.push({ D: 1, lo: dir === 'less' ? 2 : 1, hi: 4, cross: false, simple: 1 }); list.push({ D: 1, lo: dir === 'less' ? 6 : 5, hi: dir === 'less' ? 9 : 8, cross: false, simple: 1 }); }
         else if (D === k + 1) { list.push({ D: D, lo: lo, hi: Math.floor((lo + hi) / 2), cross: false, simple: 1 }); list.push({ D: D, lo: Math.floor((lo + hi) / 2) + 1, hi: hi, cross: false, simple: 1 }); }
         else list.push({ D: D, lo: lo, hi: hi, cross: false, simple: 1 });
         if (dir === 'more' || D >= k + 2) list.push({ D: D, lo: lo, hi: hi, cross: true });
@@ -400,9 +400,9 @@
   // ---- 3. tens and ones (represent: write the number shown)
   T.tensones = {
     label: 'Tens and ones: write the number shown', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
-    defaults: { K: 1, G1: 3, G2: { D: 3, zero: false }, G3: { D: 3, zero: true }, G4: { D: 5, zero: false }, G5: { D: 6, zero: false } },
+    defaults: { K: 1, G1: 2, G2: { D: 3, zero: false }, G3: { D: 3, zero: true }, G4: { D: 5, zero: false }, G5: { D: 6, zero: false } },
     tiers: function () {
-      var list = [{ D: 2, lo: 11, hi: 15, zero: false, simple: 1 }, { D: 2, lo: 16, hi: 19, zero: false, simple: 1 }, { D: 2, lo: 10, hi: 90, zero: true, tensOnly: true }];
+      var list = [{ D: 2, lo: 11, hi: 15, zero: false, simple: 1 }, { D: 2, lo: 16, hi: 19, zero: false, simple: 1 }];
       list.push({ D: 2, lo: 21, hi: 99, zero: false, simple: 1 });
       for (var D = 3; D <= 7; D++) { list.push({ D: D, zero: false, simple: 1 }); list.push({ D: D, zero: true }); }
       return list;
@@ -410,10 +410,8 @@
     pick: function (r, t) {
       for (var tries = 0; tries < 400; tries++) {
         var n = t.lo ? ri(r, t.lo, t.hi) : randD(r, t.D);
-        if (t.tensOnly) n = ri(r, 2, 9) * 10;
         var s = String(n), z = s.slice(1).indexOf('0') >= 0;
-        if (!t.tensOnly && z !== t.zero) continue;
-        if (t.lo && !t.tensOnly && (n % 10 === 0)) continue;
+        if (z !== t.zero) continue;
         return { n: n };
       }
       throw new Error('tensones');
@@ -547,15 +545,15 @@
   // ---- 6. order numbers
   T.order = {
     label: 'Order numbers', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
-    defaults: { K: { lo: 11 }, G1: { D: 2, kind: 'lead', n: 3 }, G2: { D: 3, kind: 'lead', n: 3 }, G3: { D: 3, kind: 'lead', n: 4 }, G4: { D: 5, kind: 'lead', n: 3 }, G5: { D: 6, kind: 'lead', n: 4 } },
+    defaults: { K: { kind: 'teens' }, G1: { D: 2, kind: 'lead', n: 3 }, G2: { D: 3, kind: 'lead', n: 3 }, G3: { D: 3, kind: 'lead', n: 4 }, G4: { D: 5, kind: 'lead', n: 3 }, G5: { D: 6, kind: 'lead', n: 4 } },
     tiers: function () {
-      var list = [{ D: 1, n: 3, kind: 'far', simple: 1 }, { D: 2, n: 3, kind: 'far', lo: 11, hi: 20, simple: 1 }];
-      for (var D = 2; D <= 7; D++) { list.push({ D: D, n: 3, kind: 'far', simple: 1 }); list.push({ D: D, n: 3, kind: 'lead' }); list.push({ D: D, n: 4, kind: 'lead' }); }
+      var list = [{ D: 1, n: 3, kind: 'far', simple: 1 }, { D: 2, n: 3, kind: 'teens', lo: 11, hi: 19, simple: 1 }, { D: 2, n: 3, kind: 'lead' }, { D: 2, n: 4, kind: 'lead' }];
+      for (var D = 3; D <= 7; D++) { list.push({ D: D, n: 3, kind: 'far', simple: 1 }); list.push({ D: D, n: 3, kind: 'lead' }); list.push({ D: D, n: 4, kind: 'lead' }); }
       return list;
     },
     pick: function (r, t, P) {
       for (var tries = 0; tries < 400; tries++) {
-        var nums = [], lead = randD(r, 1);
+        var nums = [], lead = ri(r, t.D === 2 ? 2 : 1, 9);
         for (var i = 0; i < t.n; i++) {
           var x = t.lo ? ri(r, t.lo, t.hi) : randD(r, t.D);
           if (t.kind === 'lead' && t.D > 1) x = Number(String(lead) + String(x).slice(1));
@@ -564,7 +562,7 @@
         var u = nums.filter(function (x, i) { return nums.indexOf(x) === i; });
         if (u.length !== t.n) continue;
         var s = u.slice().sort(function (a, b) { return a - b; });
-        if (t.kind === 'far') { var ok = true; for (i = 1; i < s.length; i++) if (s[i] - s[i - 1] < (t.lo ? 2 : Math.pow(10, t.D - 1))) ok = false; if (!ok) continue; }
+        if (t.kind === 'far' || t.kind === 'teens') { var ok = true; for (i = 1; i < s.length; i++) if (s[i] - s[i - 1] < (t.lo || t.D === 1 ? 2 : Math.pow(10, t.D - 1))) ok = false; if (!ok) continue; }
         var dir = P.dir || 'up', sorted = dir === 'up' ? s : s.slice().reverse();
         var shown = shuffle(r, u);
         if (shown.join() === sorted.join() || shown.join() === sorted.slice().reverse().join()) continue;
@@ -592,27 +590,27 @@
   // ---- 7. number line position
   T.numberline = {
     label: 'Number line: the number at the arrow', grades: ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'],
-    defaults: { PK: 1, K: 2, G1: 4, G2: 7, G3: 8, G4: 12, G5: 15 },
+    defaults: { PK: { id: 'n10' }, K: { id: 'n20' }, G1: { id: 'n100' }, G2: { id: 'n1000' }, G3: { id: 'h10' }, G4: { id: 'n100k' }, G5: { id: 'n10M' } },
     tiers: function () {
       return [
-        { a: 0, step: 1, count: 10, labels: 'evens', simple: 1 },
-        { a: 0, step: 1, count: 10, labels: 'mid', simple: 1 },
-        { a: 0, step: 1, count: 20, labels: 'tens', simple: 1 },
-        { a: 0, step: 10, count: 10, labels: 'mid', simple: 1 },
-        { a: 0, step: 10, count: 10, labels: 'ends' },
-        { a: 'tens', step: 1, count: 10, labels: 'ends' },
-        { a: 0, step: 100, count: 10, labels: 'mid', simple: 1 },
-        { a: 0, step: 100, count: 10, labels: 'ends' },
-        { a: 'hundreds', step: 10, count: 10, labels: 'ends' },
-        { a: 0, step: 250, count: 4, labels: 'ends' },
-        { a: 0, step: 1000, count: 10, labels: 'ends', simple: 1 },
-        { a: 0, step: 10000, count: 10, labels: 'mid', simple: 1 },
-        { a: 0, step: 10000, count: 10, labels: 'ends' },
-        { a: 'tenthousands', step: 1000, count: 10, labels: 'ends' },
-        { a: 0, step: 100000, count: 10, labels: 'ends', simple: 1 },
-        { a: 0, step: 1000000, count: 10, labels: 'ends' },
-        { a: 'millions', step: 100000, count: 10, labels: 'ends' },
-        { a: 0, step: 2500000, count: 4, labels: 'ends' }];
+        { id: 'n10e', a: 0, step: 1, count: 10, labels: 'evens', simple: 1 },
+        { id: 'n10', a: 0, step: 1, count: 10, labels: 'mid', simple: 1 },
+        { id: 'n20', a: 0, step: 1, count: 20, labels: 'tens', simple: 1 },
+        { id: 't1', a: 'tens', step: 1, count: 10, labels: 'ends' },
+        { id: 'n100m', a: 0, step: 10, count: 10, labels: 'mid', simple: 1 },
+        { id: 'n100', a: 0, step: 10, count: 10, labels: 'ends' },
+        { id: 'h10', a: 'hundreds', step: 10, count: 10, labels: 'ends' },
+        { id: 'n1000m', a: 0, step: 100, count: 10, labels: 'mid', simple: 1 },
+        { id: 'n1000', a: 0, step: 100, count: 10, labels: 'ends' },
+        { id: 'q1000', a: 0, step: 250, count: 4, labels: 'ends' },
+        { id: 'n10k', a: 0, step: 1000, count: 10, labels: 'ends', simple: 1 },
+        { id: 'tt1000', a: 'tenthousands', step: 1000, count: 10, labels: 'ends' },
+        { id: 'n100km', a: 0, step: 10000, count: 10, labels: 'mid', simple: 1 },
+        { id: 'n100k', a: 0, step: 10000, count: 10, labels: 'ends' },
+        { id: 'n1M', a: 0, step: 100000, count: 10, labels: 'ends', simple: 1 },
+        { id: 'm100k', a: 'millions', step: 100000, count: 10, labels: 'ends' },
+        { id: 'n10M', a: 0, step: 1000000, count: 10, labels: 'ends' },
+        { id: 'q10M', a: 0, step: 2500000, count: 4, labels: 'ends' }];
     },
     pick: function (r, t) {
       var a = t.a;
@@ -807,7 +805,7 @@
     label: 'Numerals from words', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: { K: 0, G1: 1, G2: 3, G3: 3, G4: 7, G5: 9 },
     tiers: function () {
-      var list = [{ D: 2, lo: 11, hi: 20, simple: 1 }, { D: 2, lo: 21, hi: 99, simple: 1 }];
+      var list = [{ D: 2, lo: 11, hi: 19, simple: 1 }, { D: 2, lo: 21, hi: 99, simple: 1 }];
       for (var D = 3; D <= 7; D++) { list.push({ D: D, zero: false, simple: 1 }); list.push({ D: D, zero: true }); }
       return list;
     },
