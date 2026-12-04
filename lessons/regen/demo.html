@@ -190,11 +190,14 @@ function answerHTML(p, key, scale, avail) {
   const total = p.boxes.reduce((a, b) => a + b.n, 0) + (p.boxes.length - 1) * 0.8;
   let cm = p.boxSize * (scale || 1);
   if (avail) cm = Math.min(cm, avail / total / 37.8);
-  const join = p.type === 'partition' ? '+' : ',';
+  const join = kindOf(p) === 'partition' ? '+' : ',';
   return p.boxes.map((b, i) => boxHTML(b, p.answerParts[i], cm, key)).join('<span class="plus">' + join + '</span>');
 }
+// a story type draws like its base type (story_compare is a compare)
+function kindOf(p) { return (Regen.TYPES[p.type] && Regen.TYPES[p.type].base) || p.type; }
 function frameHTML(p, key, cm, avail) {
   if (!p.frame) return '';
+  p = Object.assign({}, p, { type: kindOf(p) });
   if (p.type === 'numwords') return '<div class="frame words">' + esc(p.frame) + '</div>';
   if (p.type === 'partition' || p.type === 'compare' || p.type === 'times10') {
     // the answer boxes sit inside the frame line
@@ -209,7 +212,7 @@ function frameHTML(p, key, cm, avail) {
   if (p.leak === 'joined') return '<div class="frame" style="gap:.5em 1.1em;flex-wrap:wrap;white-space:normal;font-size:calc(' + (p.frame.length > 40 ? 18 : 24) + 'px * var(--fs, 1))">' + p.frame.split(/\s{2,}/).map((x) => '<span>' + esc(x) + '</span>').join('') + '</div>';
   return '<div class="frame">' + esc(p.frame) + '</div>';
 }
-function inFrame(p) { return ['partition', 'compare', 'times10'].indexOf(p.type) >= 0; }
+function inFrame(p) { return ['partition', 'compare', 'times10'].indexOf(kindOf(p)) >= 0; }
 function problemHTML(p, opts) {
   opts = opts || {};
   const cm = opts.scale || 1;

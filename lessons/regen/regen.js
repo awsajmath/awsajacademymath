@@ -265,6 +265,45 @@
     }
     return svgWrap(W, 128, body, 'number line');
   }
+  // Rounding number line, drawn like the rounding lessons (lessons/_kit/defs/_g3_rounding.py rline):
+  // the multiple before to the next multiple in 10 equal jumps, halfway as a tall red mark with its
+  // number and the word "halfway", the number to round in a box with an orange arrow and a dot on the line.
+  // The two end labels are the two candidates (the answer is one of them, as in the lessons), so they
+  // carry data-cand="1": leaks() takes them out of the leak check for this picture only (leak: 'ends').
+  var ROUND_ORANGE = '#e07b00', ROUND_RED = '#c0392b';
+  function textW(s, fs) { var w = 0; for (var i = 0; i < s.length; i++) w += s[i] === ',' ? 0.3 : 0.58; return w * fs; }
+  function roundLine(lo, hi, n) {
+    // narrow and tall enough to show big in a card; the labels shrink only when long numbers would touch
+    var W = 400, y = 120, FS = 32, BFS = 30, half = (lo + hi) / 2, F = ' font-family="Andika,sans-serif"', m, L, R;
+    for (; FS > 18; FS--) {
+      var we = Math.max(textW(fmt(lo), FS), textW(fmt(hi), FS));
+      m = Math.max(44, we / 2 + 8); L = m; R = W - m;
+      if ((R - L) / 2 >= (we + textW(fmt(half), FS)) / 2 + 10) break;
+    }
+    var X = function (v) { return +(L + (v - lo) / (hi - lo) * (R - L)).toFixed(2); };
+    var body = '<line x1="' + (L - 16) + '" y1="' + y + '" x2="' + (R + 16) + '" y2="' + y + '" stroke="#222" stroke-width="3"/>';
+    for (var i = 0; i <= 10; i++) {
+      if (i === 5) continue;
+      var x = X(lo + i * (hi - lo) / 10), big = i === 0 || i === 10, hh = big ? 18 : 11;
+      body += '<line x1="' + x + '" y1="' + (y - hh) + '" x2="' + x + '" y2="' + (y + hh) + '" stroke="#222" stroke-width="' + (big ? 3 : 2.2) + '"/>';
+    }
+    var hx = X(half);
+    body += '<line x1="' + hx + '" y1="' + (y - 26) + '" x2="' + hx + '" y2="' + (y + 26) + '" stroke="' + ROUND_RED + '" stroke-width="4" data-half="1"/>';
+    [lo, hi].forEach(function (v) {
+      body += '<text x="' + X(v) + '" y="' + (y + 56) + '" text-anchor="middle" font-size="' + FS + '" font-weight="700" fill="#111"' + F + ' data-cand="1">' + fmt(v) + '</text>';
+    });
+    body += '<text x="' + hx + '" y="' + (y + 56) + '" text-anchor="middle" font-size="' + FS + '" font-weight="700" fill="' + ROUND_RED + '"' + F + ' data-half="1">' + fmt(half) + '</text>';
+    body += '<text x="' + hx + '" y="' + (y + 90) + '" text-anchor="middle" font-size="24" font-weight="700" fill="' + ROUND_RED + '"' + F + '>halfway</text>';
+    // the number: a box above the line, an arrow down to it and a dot on the line
+    var ax = X(n), bw = Math.ceil(textW(fmt(n), BFS) + 28), bx = +Math.min(Math.max(ax, bw / 2 + 2), W - bw / 2 - 2).toFixed(2);
+    body += '<rect x="' + +(bx - bw / 2).toFixed(2) + '" y="4" width="' + bw + '" height="44" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>' +
+      '<text x="' + bx + '" y="37" text-anchor="middle" font-size="' + BFS + '" font-weight="700" fill="#111"' + F + ' data-n="1">' + fmt(n) + '</text>';
+    // the shaft ends exactly where the arrowhead's base starts; the tip stops just above the tallest mark
+    body += '<line x1="' + ax + '" y1="48" x2="' + ax + '" y2="' + (y - 44) + '" stroke="' + ROUND_ORANGE + '" stroke-width="3.6" data-arrow="1"/>' +
+      '<polygon points="' + +(ax - 9).toFixed(2) + ',' + (y - 44) + ' ' + +(ax + 9).toFixed(2) + ',' + (y - 44) + ' ' + ax + ',' + (y - 30) + '" fill="' + ROUND_ORANGE + '"/>' +
+      '<circle cx="' + ax + '" cy="' + y + '" r="7" fill="' + ROUND_ORANGE + '" stroke="#fff" stroke-width="1.5"/>';
+    return svgWrap(W, y + 100, body, 'rounding number line');
+  }
   // Place value chart with hops (variant 1b): the leading digit hops p places.
   function hopsChart(numStr, p, dir, cols) {
     // cols: array of place indexes, high to low; place -1 = tenths, -2 = hundredths, -3 = thousandths
@@ -707,12 +746,14 @@
     build: function (v, P) {
       var p = P.place || 10, k = Math.round(Math.log10(p)), lo = Math.floor(v.n / p) * p, hi = lo + p, half = lo + p / 2, dd = digitAt(v.n, k - 1);
       var steps = [
-        { text: 'Find the two multiples of ' + fmt(p) + '.', change: fmt(v.n) + ' is between ' + fmt(lo) + ' and ' + fmt(hi), say: 'Which ' + fmt(p) + 's is it between?' },
-        { text: 'Find the halfway number.', change: 'halfway is ' + fmt(half), say: 'Halfway between ' + fmt(lo) + ' and ' + fmt(hi) + ' is ' + fmt(half) + '.' },
-        { text: 'Look at the ' + PLACE[k - 1] + ' digit.', change: dd + (dd >= 5 ? ' : 5 or more, round up' : ' : less than 5, round down'), say: dd === 5 ? 'Halfway or more: we round up.' : 'Is it 5 or more?' },
+        { text: 'Find the two multiples of ' + fmt(p) + ' at the ends.', change: fmt(v.n) + ' is between ' + fmt(lo) + ' and ' + fmt(hi), say: 'Which ' + fmt(p) + 's is it between? Look at the two ends of the line.' },
+        { text: 'Find halfway: the red mark.', change: 'halfway is ' + fmt(half), say: 'Halfway between ' + fmt(lo) + ' and ' + fmt(hi) + ' is ' + fmt(half) + '.' },
+        { text: 'Is the arrow before or after halfway?', change: v.n < half ? 'before halfway: round down' : v.n === half ? 'at halfway: round up' : 'after halfway: round up',
+          say: v.n === half ? 'It is on halfway. Halfway or more: we round up.' : 'Which end is the arrow closer to?' },
+        { text: 'Check: look at the ' + PLACE[k - 1] + ' digit.', change: dd + (dd >= 5 ? ' : 5 or more, round up' : ' : less than 5, round down'), say: dd === 5 ? 'Halfway or more: we round up.' : 'Is it 5 or more?' },
         { text: 'Write the rounded number.', change: fmt(v.ans), say: fmt(v.n) + ' rounded to the nearest ' + fmt(p) + ' is ' + fmt(v.ans) + '.' }];
       return {
-        prompt: 'Round ' + fmt(v.n) + ' to the nearest ' + fmt(p) + '.', picture: '', ans: [fmt(v.ans)], focus: fmt(v.n), steps: steps,
+        prompt: 'Round ' + fmt(v.n) + ' to the nearest ' + fmt(p) + '.', picture: roundLine(lo, hi, v.n), ans: [fmt(v.ans)], leak: 'ends', steps: steps,
         mistake: fmt(v.ans === lo ? hi : lo) + ' = rounded the wrong way.', meta: { n: v.n, ans: v.ans, max: v.n }
       };
     }
@@ -967,6 +1008,16 @@
     var text = studentText(p), tk = tokens(text);
     if (p.choices) return false; // the choices are on the page by design; the checker proves exactly one is right
     if (p.boxes.some(function (b) { return b.symbol; })) return (p.frame || '').indexOf(p.answer) >= 0;
+    // round: the picture's two end labels are the two candidates (data-cand), as on the lessons' number lines.
+    // Exactly two may be shown and the answer must be one of them; everything else on the page is checked as usual.
+    if (p.leak === 'ends') {
+      var cand = (p.picture.match(/<text[^>]*data-cand="1"[^>]*>[^<]*<\/text>/g) || []);
+      if (cand.length !== 2) return true;
+      var vals = cand.map(function (c) { return />([^<]*)</.exec(c)[1]; });
+      if (vals.indexOf(p.answer) < 0 || vals[0] === vals[1]) return true;
+      var rest = Object.assign({}, p, { picture: p.picture.replace(/<text[^>]*data-cand="1"[^>]*>[^<]*<\/text>/g, ''), leak: '' });
+      return leaks(rest);
+    }
     if (p.leak === 'joined') return text.replace(/\s+/g, ' ').indexOf(p.answer) >= 0 || text.replace(/\s+/g, ' ').indexOf(p.answer.replace(/, /g, ' ')) >= 0;
     return p.answerParts.some(function (part, i) {
       var b = p.boxes[i], v = b.point ? part.slice(0, b.pointAt + 1) + '.' + part.slice(b.pointAt + 1) : part;
