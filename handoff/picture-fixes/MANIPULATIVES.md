@@ -6,19 +6,22 @@ lines, fraction bars) follows after the wrong/misleading pass, matched to the to
 drawing code changes. The clock is done first (priority request).
 
 ## Analog clock (done: one module)
-- **Python:** `lessons/_kit/clock.py`, `clock_svg(h, m, size="3.5cm", hands=True, hour_hand=True, minute_hand=True,
-  numbers=True, hour_col, min_col, face, label)` returns an `<svg>` string.
+- **Python:** `lessons/_kit/clock.py`, `clock_svg(h, m, size="4.5cm", hands=True, hour_hand=True, minute_hand=True,
+  numbers=True, hour_col, min_col, face, label, key=False)` returns an `<svg>` string.
 - **JS:** `lessons/_kit/clock.js`, `AwsajClock.clockSVG(h, m, {size, hands, hourHand, minuteHand, numbers, hourCol, minCol,
-  face, label})` (browser global, or `require()` in Node). Same geometry: the Python and JS output are byte-identical.
-- **Picture:** `clock-sheet.png` (8:00, 12:30, 3:15, 9:45, 6:30, 11:55). Make it again with `python3 lessons/_kit/clock.py > clocks.html`.
+  face, label, key})` (browser global, or `require()` in Node). Same geometry: the Python and JS output are byte-identical.
+- **Picture:** `clock-sheet.png`, real paper size (4.5 cm), in color and grayscale: 8:00, 12:30, 3:15, 9:45, 6:30, 11:55.
+  Make it again with `python3 lessons/_kit/clock.py > clocks.html`.
 
-Rules (Tim, 4 Dec):
-- At least **3.5 cm across on paper** (the default size). On slides, at least **60% of its space**.
+Rules (Tim, 4 Dec, updated):
+- At least **4.5 cm across on paper** (the default size). On slides, at least **70% of its area**.
+- **Hour hand RED** (#D32F2F), short (40 of 100) and thick (11). **Minute hand BLUE** (#1565C0), long (62) and thinner (5.5).
+  In grayscale print they still differ by length and thickness.
+- **Key:** `key=True` adds a tiny key under the face ("hour" in red, "minute" in blue). Use it **only** on PK4 to G2 Support
+  papers and on lesson slides that teach time.
 - **Numbers 1 to 12 large** (24 of 200 units, bold) and **never hidden**: they are drawn last with a white halo, so a hand passes
   under a number with a clear gap.
-- **Hour hand thick and clearly shorter:** 11 wide and 40 long, against 5.5 wide and 62 long for the minute hand. It moves with
-  the minutes, so 3:30 points half way between 3 and 4.
-- Hour hand **blue**, minute hand **red** (the same colors the clock tool uses when the hands are colored).
+- The hour hand moves with the minutes, so 3:30 points half way between 3 and 4.
 - **60 minute ticks**, with the 5-minute ticks longer and thicker.
 - `hands=False` gives a blank face for "Draw the hands".
 
