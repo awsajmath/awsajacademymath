@@ -1,0 +1,20 @@
+{"slug": "pk-patterns-in-the-environment",
+ "slides": [
+  {"n": 1, "say": "Today we find patterns around us.", "ask": "Where can you see a pattern?", "look_for": {"right": "On a scarf, on the floor tiles, on a plate.", "mistake": "Calls anything busy a pattern, with no repeat."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which shape rolls?", "look_for": {"right": "1: 7 · 2: the sphere · 3: the cat (its side is up) · 4: the ladybug with 3 and 3", "mistake": "Circles the cube for the shape that rolls."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which ladybug shows a double?", "look_for": {"right": "1: 7 · 2: the sphere · 3: the cat (its side is up) · 4: the ladybug with 3 and 3", "mistake": "Circles the ladybug with different spots on each wing."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "What comes after red?", "look_for": {"right": "A: the blue circle (on the left) · B: yellow, green, green, yellow, green, green", "mistake": "Circles red again."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which bead is first?", "look_for": {"right": "A: the blue circle (on the left) · B: yellow, green, green, yellow, green, green", "mistake": "Colors green, yellow: starts with the wrong bead."}},
+  {"n": 6, "say": "A pattern has a part that repeats.", "ask": "What comes next?", "look_for": {"right": "The part that repeats comes again.", "mistake": "Says any color can come next."}},
+  {"n": 7, "say": "I look at the stripes on the scarf.", "ask": "What comes next?", "look_for": {"right": "This is a red, white pattern. Red comes next.", "mistake": "Says only red, not every stripe."}},
+  {"n": 8, "say": "I look for a part that repeats.", "ask": "Which one is a pattern?", "look_for": {"right": "The hearts and stars (top) repeat: it is a pattern.", "mistake": "Says the dots are a pattern, but nothing repeats."}},
+  {"n": 9, "say": "Look at the floor tiles at school.", "ask": "What comes next?", "look_for": {"right": "Blue, then yellow.", "mistake": "Skips a tile."}},
+  {"n": 10, "say": "Look at the woven band.", "ask": "What part repeats?", "look_for": {"right": "Red, black, white, then it repeats.", "mistake": "Loops only red and black."}},
+  {"n": 11, "say": "Let's keep the pattern going around the plate.", "ask": "What comes after red?", "look_for": {"right": "Red, yellow, red, yellow.", "mistake": "Puts 2 reds side by side."}},
+  {"n": 12, "say": "Let's make wrapping paper with a pattern.", "ask": "What comes next?", "look_for": {"right": "Star, heart, star, heart.", "mistake": "Changes the order."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "Which strip is a pattern?", "look_for": {"right": "1: the top strip (circle, triangle, circle, triangle) · 2: green, red, green", "mistake": "Circles the busy strip with no repeat."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "What color came before the gap?", "look_for": {"right": "1: the top strip (circle, triangle, circle, triangle) · 2: green, red, green", "mistake": "Starts again with red after the gap."}},
+  {"n": 15, "say": "Circle the pattern and say it.", "ask": "Which one is a pattern?", "look_for": {"right": "The star, moon fabric: this is a star, moon pattern.", "mistake": "Circles the spots."}},
+  {"n": 16, "say": "Say the scarf colors with me.", "ask": "What comes next?", "look_for": {"right": "The yellow stripe (on the left).", "mistake": "Circles blue again."}},
+  {"n": 17, "say": "Keep the pattern going around the plate.", "ask": "How many blues before yellow?", "look_for": {"right": "Blue, blue, yellow.", "mistake": "Colors blue, yellow, blue: one blue only."}}
+ ]}

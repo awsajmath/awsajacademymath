@@ -1,0 +1,158 @@
+{
+ "slug": "g2-estimate-answers",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we estimate an answer, then check the exact answer.",
+   "ask": "What is 119 close to?",
+   "look_for": {
+    "right": "100",
+    "mistake": "Using only the first digit to round."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 100 − ___ = 64?",
+   "look_for": {
+    "right": "1: 15 · 2: 36 · 3: 235, 325, 352 · 4: 50",
+    "mistake": "Writing 46 for 100 − ___ = 64."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is the smallest number: 325, 352 or 235?",
+   "look_for": {
+    "right": "1: 15 · 2: 36 · 3: 235, 325, 352 · 4: 50",
+    "mistake": "Ordering by the last digit."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "Is 599 closer to 500 or 600?",
+   "look_for": {
+    "right": "A: 800 · B: 600 · C: 500",
+    "mistake": "Choosing 500 because the first digit is 5."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 700 − 200?",
+   "look_for": {
+    "right": "A: 800 · B: 600 · C: 500",
+    "mistake": "Writing 900: adding."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Change each number to a close, easy number, then work it out.",
+   "ask": "What is 486 close to?",
+   "look_for": {
+    "right": "500",
+    "mistake": "Using only the first digit: 400."
+   }
+  },
+  {
+   "n": 7,
+   "say": "119 is close to 100 and 486 is close to 500.",
+   "ask": "What is the estimate for 119 + 486?",
+   "look_for": {
+    "right": "119 is close to 100, 486 is close to 500 · 100 + 500 = 600 ·",
+    "mistake": "Estimating 400 + 100 = 500 from the first digits."
+   }
+  },
+  {
+   "n": 8,
+   "say": "547 is close to 550 and 22 is close to 20.",
+   "ask": "Is 327 a sensible answer?",
+   "look_for": {
+    "right": "Exact: 525",
+    "mistake": "Saying 327 is fine."
+   }
+  },
+  {
+   "n": 9,
+   "say": "604 is close to 600 and 38 is close to 40.",
+   "ask": "What is the estimate for 604 + 38?",
+   "look_for": {
+    "right": "600 + 40 = 640 (exact 642)",
+    "mistake": "Rounding 38 to 0."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Estimate first, then check the exact answer is close.",
+   "ask": "What is the exact answer to 296 + 48?",
+   "look_for": {
+    "right": "300 + 50 = 350 · Exact: 344 · close to 350, so sensible",
+    "mistake": "Writing 334: forgetting an exchange."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The estimate is too close to tell, so we work it out.",
+   "ask": "Can both classes go on the bus?",
+   "look_for": {
+    "right": "30 + 30 = 60, too close to tell · Exact: 63 · No, 63 is more than 60",
+    "mistake": "Saying yes from the estimate."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is the estimate for 195 + 308?",
+   "look_for": {
+    "right": "1: 200 + 300 = 500 · 2: 500 · 200 · 700 · 3: 700 − 200 = 500 · Exact: 511 · 4: 800 − 500 = 300: too close to tell · Exact: 318 ml · Yes, 318 is more than 300",
+    "mistake": "Rounding 195 to 100."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Let's check your You Do answers.",
+   "ask": "Is there enough juice to fill the cup?",
+   "look_for": {
+    "right": "1: 200 + 300 = 500 · 2: 500 · 200 · 700 · 3: 700 − 200 = 500 · Exact: 511 · 4: 800 − 500 = 300: too close to tell · Exact: 318 ml · Yes, 318 is more than 300",
+    "mistake": "Answering from the estimate only."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is the estimate for 806 − 291?",
+   "look_for": {
+    "right": "800 − 300 = 500",
+    "mistake": "Rounding 291 to 200."
+   }
+  },
+  {
+   "n": 15,
+   "say": "The estimate is too close to tell, so we work it out.",
+   "ask": "Can both classes go on the bus?",
+   "look_for": {
+    "right": "30 + 30 = 60, too close to tell · Exact: 63 · No, 63 is more than 60",
+    "mistake": "Saying yes from the estimate."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Estimate the toy and the book, then check exactly.",
+   "ask": "Does Sara have enough for both?",
+   "look_for": {
+    "right": "140 + 80 = 220 · Exact: 213 dirhams · No, 213 is more than 200",
+    "mistake": "Using 100 + 100 = 200 and saying yes."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Estimate first, then work it out exactly.",
+   "ask": "What is the exact answer to 492 + 39?",
+   "look_for": {
+    "right": "500 + 40 = 540 (490 + 40 = 530 is also fine) · Exact: 531, close to the estimate",
+    "mistake": "Rounding 39 to 0."
+   }
+  }
+ ]
+}

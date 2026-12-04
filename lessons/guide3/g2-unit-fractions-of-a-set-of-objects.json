@@ -1,0 +1,203 @@
+{
+ "slug": "g2-unit-fractions-of-a-set-of-objects",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find a unit fraction of a set by dividing.",
+   "ask": "What do we divide by to find 1 third?",
+   "look_for": {
+    "right": "We divide by 3.",
+    "mistake": "Gives the whole set as the answer."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 15 ÷ 5?",
+   "look_for": {
+    "right": "1: 3 · 2: 1 third · 3: 12 · 4: 75",
+    "mistake": "Writes 10 for 15 ÷ 5: takes away."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What fraction is shaded in box 2?",
+   "look_for": {
+    "right": "1: 3 · 2: 1 third · 3: 12 · 4: 75",
+    "mistake": "Writes 48 for 45 + 30: adds 3 ones."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 12 ÷ 4?",
+   "look_for": {
+    "right": "A: 3 · B: 4 on each plate · C: 4",
+    "mistake": "Writes 8 for 12 ÷ 4: takes away."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many equal parts is 1 quarter?",
+   "look_for": {
+    "right": "A: 3 · B: 4 on each plate · C: 4",
+    "mistake": "Writes 1 for C: reads the top number."
+   }
+  },
+  {
+   "n": 6,
+   "say": "The bottom number tells how many equal parts, so divide by it.",
+   "ask": "What is 1 quarter of 12?",
+   "look_for": {
+    "right": "3, because 12 ÷ 4 = 3.",
+    "mistake": "Gives the whole: says 12."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Share 12 cars into 4 equal groups.",
+   "ask": "What is 1 quarter of 12?",
+   "look_for": {
+    "right": "12 ÷ 4 = 3, so 1 quarter of 12 is 3.",
+    "mistake": "Writes 12 or 4, not one part."
+   }
+  },
+  {
+   "n": 8,
+   "say": "1 third means 3 equal groups.",
+   "ask": "What is 1 third of 12?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writes 3: divides by 4."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Halve the tens, then halve the ones.",
+   "ask": "What is 1 half of 84?",
+   "look_for": {
+    "right": "42",
+    "mistake": "Writes 44: halves only the tens."
+   }
+  },
+  {
+   "n": 10,
+   "say": "1 fifth means 5 equal groups.",
+   "ask": "What is 1 fifth of 15?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Writes 5: gives the number of groups."
+   }
+  },
+  {
+   "n": 11,
+   "say": "1 quarter means 4 equal parts.",
+   "ask": "What do we divide by to find 1 quarter of 8?",
+   "look_for": {
+    "right": "1 quarter of 8: divide by 4, answer 2",
+    "mistake": "Writes 2 in \"divide by\"."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Half means 2 equal parts.",
+   "ask": "Do you agree with Dexter?",
+   "look_for": {
+    "right": "Yes. Half means 2 equal parts, so divide by 2.",
+    "mistake": "Circles No: thinks half means take away 2."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find each fraction first, then compare.",
+   "ask": "Which is greater?",
+   "look_for": {
+    "right": "1 third of 15 (5 is more than 3)",
+    "mistake": "Circles 1 fifth: thinks 5 is bigger, so it is more."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 1 third of 9?",
+   "look_for": {
+    "right": "1: 3 · 2: 6 · 3: 1 third of 24 = 8. 1 quarter of 24 = 6.",
+    "mistake": "Writes 25 for problem 2: subtracts 5."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which is greater: 1 third of 24 or 1 quarter of 24?",
+   "look_for": {
+    "right": "1: 3 · 2: 6 · 3: 1 third of 24 = 8. 1 quarter of 24 = 6.",
+    "mistake": "Picks 1 quarter: thinks 4 is bigger, so it is more."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 1 fifth of 20?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writes 15: takes away 5."
+   }
+  },
+  {
+   "n": 17,
+   "say": "1 half means 2 equal parts.",
+   "ask": "What is 1 half of 16?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Writes 16: gives the whole."
+   }
+  },
+  {
+   "n": 18,
+   "say": "1 quarter means 4 equal parts.",
+   "ask": "What is 1 quarter of 20?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Writes 10: finds 1 half."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Share the tens, then share the ones.",
+   "ask": "What is 1 third of 36?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Writes 3: shares only the tens."
+   }
+  },
+  {
+   "n": 20,
+   "say": "30 is one half, so find the whole.",
+   "ask": "1 half of what number is 30?",
+   "look_for": {
+    "right": "60",
+    "mistake": "Writes 15: halves 30."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find each child's counters, then add.",
+   "ask": "How many counters do they have in total?",
+   "look_for": {
+    "right": "8 + 6 = 14 counters.",
+    "mistake": "Stops after one child: says 8."
+   }
+  },
+  {
+   "n": 22,
+   "say": "6 is one third, so 3 groups of 6 make the whole.",
+   "ask": "1 third of what number is 6?",
+   "look_for": {
+    "right": "18",
+    "mistake": "Writes 2: divides 6 by 3."
+   }
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "slug": "g5-2-step-function-machines",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use a machine with 2 steps and work backwards to find the input.",
+   "ask": "What do we do first in a 2-step machine?",
+   "look_for": {
+    "right": "Do the first box, then put that number into the next box.",
+    "mistake": "Doing the second box first."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 4 + 3 × 5?",
+   "look_for": {
+    "right": "1: 56 · 2: 19 · 3: 4,944 · 4: 3.5",
+    "mistake": "4 + 3 × 5 = 35 by adding first."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "Why is 4 + 3 × 5 equal to 19?",
+   "look_for": {
+    "right": "1: 56 · 2: 19 · 3: 4,944 · 4: 3.5",
+    "mistake": "Working left to right: 7 × 5 = 35."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What undoes × 5?",
+   "look_for": {
+    "right": "A: 15 · B: ÷ 5 · C: 10 (2 + 8)",
+    "mistake": "Choosing × 5 again."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Why is the input 10 when − 8 gives 2?",
+   "look_for": {
+    "right": "A: 15 · B: ÷ 5 · C: 10 (2 + 8)",
+    "mistake": "Doing 2 − 8 or writing 6."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Do the first box, then carry the number into the next box.",
+   "ask": "What is 4 × 3 − 2?",
+   "look_for": {
+    "right": "4 × 3 = 12, then 12 − 2 = 10.",
+    "mistake": "Doing 3 − 2 first and getting 4."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Do × 2 first, then + 1.",
+   "ask": "What is the output for 3?",
+   "look_for": {
+    "right": "6, then 7",
+    "mistake": "Adding first: 3 + 1 = 4, then 8."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Start at the output and undo the last box first.",
+   "ask": "What undoes + 1?",
+   "look_for": {
+    "right": "10, then 5. The input is 5.",
+    "mistake": "Undoing × 2 first: 11 ÷ 2 = 5.5."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The two machines have the same steps in a different order.",
+   "ask": "Are the outputs the same?",
+   "look_for": {
+    "right": "Top: 2, then 3. Bottom: 2, then 4. No, the order changes the output.",
+    "mistake": "Thinking the order does not matter."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Put each input through × 5, then + 2.",
+   "ask": "What is the output for 10?",
+   "look_for": {
+    "right": "7, 12, 17, 52",
+    "mistake": "Doing + 2 first: 12 × 5 = 60."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The output is 8; undo − 3 first, then + 10.",
+   "ask": "What is 8 + 3?",
+   "look_for": {
+    "right": "11, then 1. The input is 1.",
+    "mistake": "Undoing in the wrong order or using the same steps."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Both machines only multiply.",
+   "ask": "Are both outputs 48?",
+   "look_for": {
+    "right": "Top: 8, then 48. Bottom: 4, then 48. Yes. One step: × 24.",
+    "mistake": "Adding the steps: × 10 or × 14."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 2 × 5 + 2?",
+   "look_for": {
+    "right": "1: 10, then 12 · 2: 19 − 4 = 15, 15 ÷ 3 = 5. The input is 5. · 3: × 10 · + 10 · × 4",
+    "mistake": "Doing + 2 first."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How do you undo × 3 and + 4?",
+   "look_for": {
+    "right": "1: 10, then 12 · 2: 19 − 4 = 15, 15 ÷ 3 = 5. The input is 5. · 3: × 10 · + 10 · × 4",
+    "mistake": "Undoing ÷ 3 before − 4."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 3 × 5 + 4?",
+   "look_for": {
+    "right": "15, then 19",
+    "mistake": "Doing 5 + 4 first and getting 27."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do − 3 first, then ÷ 2.",
+   "ask": "What is 13 − 3?",
+   "look_for": {
+    "right": "10, then 5",
+    "mistake": "Dividing first: 13 ÷ 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use × 5, then + 4, for each input.",
+   "ask": "What input gives 39?",
+   "look_for": {
+    "right": "9, 29, 44, 7",
+    "mistake": "For 39, doing 39 ÷ 5 before taking away 4."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Undo × 4 first, then undo − 3.",
+   "ask": "What is 40 ÷ 4?",
+   "look_for": {
+    "right": "40 ÷ 4 = 10, 10 + 3 = 13. The input is 13.",
+    "mistake": "Doing 40 + 3 first."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Teddy thinks the order does not matter.",
+   "ask": "What are the two outputs?",
+   "look_for": {
+    "right": "No. 7 and 15 are different.",
+    "mistake": "Saying yes because the steps are the same."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Each ticket is QR 3 and delivery is QR 2.",
+   "ask": "How much does Ali pay for 4 tickets?",
+   "look_for": {
+    "right": "4 × 3 = 12, 12 + 2 = 14. Ali pays QR 14.",
+    "mistake": "Adding delivery to each ticket: 4 × 5 = 20."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Undo − 4 first, then undo × 5.",
+   "ask": "What is 51 + 4?",
+   "look_for": {
+    "right": "51 + 4 = 55, 55 ÷ 5 = 11. The input is 11.",
+    "mistake": "Doing 51 ÷ 5 first."
+   }
+  }
+ ]
+}

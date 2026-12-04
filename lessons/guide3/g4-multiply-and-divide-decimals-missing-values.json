@@ -1,0 +1,140 @@
+{
+ "slug": "g4-multiply-and-divide-decimals-missing-values",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find a missing number or operation when I multiply or divide by 10, 100 or 1,000.",
+    "mistake": "Uses the same operation to undo a step: multiplies again to go back."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 4.3 × 10?",
+   "look_for": {
+    "right": "1: 54 · 2: 43 · 3: 831 · 4: acute",
+    "mistake": "Writes 4.30: adds a 0 instead of moving the digits."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 4.3 × 10?",
+   "look_for": {
+    "right": "1: 54 · 2: 43 · 3: 831 · 4: acute",
+    "mistake": "Writes 4.30: adds a 0 instead of moving the digits."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What undoes × 100?",
+   "look_for": {
+    "right": "A: 2 · B: right · C: ÷ 100",
+    "mistake": "Picks ÷ 10: undoes with the wrong number."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What undoes × 100?",
+   "look_for": {
+    "right": "A: 2 · B: right · C: ÷ 100",
+    "mistake": "Picks ÷ 10: undoes with the wrong number."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find a missing start number?",
+   "look_for": {
+    "right": "Use the inverse: ÷ undoes ×, and × undoes ÷.",
+    "mistake": "Uses the same operation again."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The digits moved 2 places to the left.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "100",
+    "mistake": "Writes 10: counts only 1 place."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Ron divided, so to go back we multiply.",
+   "ask": "What was Ron's start number?",
+   "look_for": {
+    "right": "43.2 (4.32 × 10)",
+    "mistake": "Writes 0.432: divides again."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The digits moved to the right, so it is divide.",
+   "ask": "Which way did the digits move, and how far?",
+   "look_for": {
+    "right": "divided. 1 place to the right.",
+    "mistake": "Says multiplied: mixes up left and right."
+   }
+  },
+  {
+   "n": 10,
+   "say": "4 ones to 4 thousands is 3 places.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "1,000. 100.",
+    "mistake": "Writes 100 for the first: counts only 2 places."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The inverse of ÷ 100 is × 100.",
+   "ask": "What is the start number?",
+   "look_for": {
+    "right": "59.4 (0.594 × 100)",
+    "mistake": "Writes 0.00594: divides again."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 1 place to the left, × 10 · 2: 100 · 3: 10 · 4: b) 3.8 · 5: 0.65 and 24 · 6: True, False, True",
+    "mistake": "Moves the digits the wrong number of places."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 1 place to the left, × 10 · 2: 100 · 3: 10 · 4: b) 3.8 · 5: 0.65 and 24 · 6: True, False, True",
+    "mistake": "Moves the digits the wrong number of places."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the missing number in 7.7 × ___ = 770?",
+   "look_for": {
+    "right": "1: 100 · 2: 9.5 (check: 9.5 ÷ 10 = 0.95)",
+    "mistake": "Writes 10: counts only 1 place."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Undo the last step first.",
+   "ask": "What is my number?",
+   "look_for": {
+    "right": "3.72 (37.2 × 100 = 3,720; 3,720 ÷ 1,000 = 3.72)",
+    "mistake": "Undoes the steps in the wrong order."
+   }
+  }
+ ]
+}

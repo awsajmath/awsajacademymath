@@ -1,0 +1,23 @@
+{"slug": "g3-partition-a-mixed-number",
+ "slides": [
+  {"n": 1, "say": "Today we split a mixed number into a whole number and a fraction.", "ask": "What are the parts of 2 3/4?", "look_for": {"right": "2 wholes and 3/4: 2 3/4 = 2 + 3/4.", "mistake": "Writes 2 and 3: drops the fraction part."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 8?", "look_for": {"right": "1: 48 · 2: QR 1 and 85 dh · 3: 694 · 4: 7:45", "mistake": "Writes 684 for 456 + 238: forgets the new ten."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How much is 50 dh, 25 dh and 10 dh?", "look_for": {"right": "1: 48 · 2: QR 1 and 85 dh · 3: 694 · 4: 7:45", "mistake": "Writes 8:45 for the clock: the hour hand is not yet at 8."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What goes with 50 to make 52?", "look_for": {"right": "A: 2 · B: 1 1/3 · C: 3/5", "mistake": "Writes 3/3 after 1: does not count on past the whole."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What comes after 1 in thirds?", "look_for": {"right": "A: 2 · B: 1 1/3 · C: 3/5", "mistake": "Writes 2/5 for the shaded part: counts the white parts."}},
+  {"n": 6, "say": "A mixed number is wholes and a fraction, and we can split the wholes too.", "ask": "What goes with 1 to make 2 3/4?", "look_for": {"right": "1 3/4", "mistake": "Writes 3/4: forgets the whole that is left."}},
+  {"n": 7, "say": "I count the full bars, then the fifths.", "ask": "How many full bars?", "look_for": {"right": "2 3/5", "mistake": "Writes 3/5: forgets the full bars."}},
+  {"n": 8, "say": "I split 3 1/4 into the wholes and the fraction.", "ask": "What is the fraction part?", "look_for": {"right": "3 and 1/4: 3 1/4 = 3 + 1/4", "mistake": "Writes 3 and 1: drops the quarter."}},
+  {"n": 9, "say": "I can take 3 of the 4 wholes and keep 1 2/5.", "ask": "What goes with 3 to make 4 2/5?", "look_for": {"right": "4 + 2/5 and 3 + 1 2/5", "mistake": "Writes 3 + 2/5: forgets the 1 whole left."}},
+  {"n": 10, "say": "Let's count the full bars, then the sixths.", "ask": "Is there a full bar?", "look_for": {"right": "1 5/6", "mistake": "Writes 5/6: misses the full bar."}},
+  {"n": 11, "say": "Let's split the mixed number into wholes and a fraction.", "ask": "What is the fraction part?", "look_for": {"right": "5 and 6/7", "mistake": "Writes 56 and 7: reads the digits as one number."}},
+  {"n": 12, "say": "Let's find the part that is missing.", "ask": "Which part is already there?", "look_for": {"right": "5/8 and 1/3", "mistake": "Writes 6 5/8 in the box: the 6 is already there."}},
+  {"n": 13, "say": "Let's find the wholes left and keep the fraction.", "ask": "How many wholes are left?", "look_for": {"right": "2 2/5", "mistake": "Writes 2/5 or 2: drops one part."}},
+  {"n": 14, "say": "Now do the problems on page 4.", "ask": "How many full bars?", "look_for": {"right": "1: 3 1/6 · 2: 1/2 and 1 · 3: 7 and 2/9 · 4: 2 7/9 · 5: Both, 2 + 4 4/7 = 6 4/7 too", "mistake": "Picks only Jack: does not add Sam's parts back together."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "Why are Jack and Sam both right?", "look_for": {"right": "1: 3 1/6 · 2: 1/2 and 1 · 3: 7 and 2/9 · 4: 2 7/9 · 5: Both, 2 + 4 4/7 = 6 4/7 too", "mistake": "Writes 1/6 for problem 1: forgets the full bars."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is the fraction part of 4 2/3?", "look_for": {"right": "4 and 2/3", "mistake": "Writes 4 and 2: drops the denominator."}},
+  {"n": 17, "say": "Find the missing part in each model.", "ask": "Where is the 3/4?", "look_for": {"right": "1 3/4 and 3 1/3", "mistake": "Writes 1: forgets the fraction part."}},
+  {"n": 18, "say": "Add the parts of each one to check.", "ask": "What is 1 + 3 5/8?", "look_for": {"right": "3 + 5/8, 2 + 1 5/8 and 3 1/8 + 4/8", "mistake": "Circles 1 + 3 5/8: that makes 4 5/8."}},
+  {"n": 19, "say": "Split 2 5/8 in three ways.", "ask": "Do your parts add to 2 5/8?", "look_for": {"right": "2 + 5/8, 1 + 1 5/8, 2 1/8 + 4/8", "mistake": "Writes parts that do not add back to 2 5/8."}},
+  {"n": 20, "say": "Find the wholes left and keep the fraction.", "ask": "How many wholes are left?", "look_for": {"right": "1 4/5", "mistake": "Writes 4/5 or 1: drops one part."}}
+ ]}
