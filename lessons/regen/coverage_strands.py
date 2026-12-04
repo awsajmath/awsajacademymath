@@ -1,7 +1,7 @@
 """Coverage of the strand plug-ins (Addition and Subtraction, Multiplication and
 Division, Fractions) on their lesson problems.
 
-Same method as coverage.py (it reuses coverage.py's lesson reader): every lesson
+Same method as coverage.py (its lesson reader, copied with a guard for non-text fields): every lesson
 problem (Check, I Do, We Do, You Do, Exit ticket; not the warm-up review) of the
 strand's lessons (lessons/intervention/pathways.json, lessons/_kit/defs) is sorted
 into one of the strand's generator types, or "not yet".
@@ -10,11 +10,11 @@ The rules come from each strand's own rules file, lessons/regen/strands/<name>_r
     {"strand": "<pathways strand id>",
      "not_yet": "<regex: problems never matched (word problems, reasoning ...)>",
      "rules": [{"type": "<registered type>", "pattern": "<regex>", "grades": "K G1 G2"}, ...]}
-The first rule that matches wins. Patterns are case-insensitive.
+The first rule that matches (pattern and grade) wins. Patterns are case-insensitive.
 
     python3 lessons/regen/coverage_strands.py [--json handoff/regen-strands/coverage.json] [--samples N]
 """
-import argparse, json, re, sys
+import argparse, contextlib, html, importlib, io, json, re, sys
 from pathlib import Path
 from collections import Counter, defaultdict
 
@@ -22,7 +22,7 @@ sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
-import coverage as cpv  # noqa: E402  (read only: its lesson reader)
+import coverage as cpv  # noqa: E402  (read only: KIT path; its reader is copied below)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -33,9 +33,44 @@ def strand_lessons(strand_id):
     return [(r["grade"], L) for r in s["rungs"] for st in r["steps"] for L in st["lessons"]]
 
 
+def _text(v):
+    if isinstance(v, str):
+        return v
+    if isinstance(v, (list, tuple)):
+        return " ".join(_text(x) for x in v)
+    return ""
+
+
 def strand_rows(strand_id):
-    cpv.cpv_lessons = lambda: strand_lessons(strand_id)  # point the reader at this strand
-    return cpv.rows()
+    """Same reader as coverage.rows() (copied, so that a non-text prompt field is skipped instead of failing)."""
+    sys.path.insert(0, str(cpv.KIT))
+    defs = {}
+    for f in sorted((cpv.KIT / "defs").glob("*.py")):
+        for m in re.finditer(r'id="([A-Za-z0-9_]+)"', f.read_text()):
+            defs.setdefault(m.group(1), f.stem)
+    out, skipped = [], []
+    for grade, lid in strand_lessons(strand_id):
+        try:
+            with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                importlib.import_module("defs")
+                try:
+                    L = importlib.import_module("defs." + defs[lid]).L
+                except AttributeError:  # circular import: load every lesson through lessons.py, then read it
+                    sys.modules.pop("defs." + defs[lid], None)
+                    importlib.import_module("lessons")
+                    L = sys.modules["defs." + defs[lid]].L
+        except Exception as e:  # a lesson file that does not import on its own
+            skipped.append((lid, type(e).__name__))
+            continue
+        for part in ["prereq", "ido", "wedo", "youdo", "exit"]:
+            for k, p in enumerate(L.get(part) or []):
+                if not isinstance(p, dict):
+                    continue
+                t = _text(p.get("prompt")) + " | " + _text(p.get("work") or p.get("q"))
+                t = re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)
+                t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
+                out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t))
+    return out, skipped
 
 
 def load_rules(f):
@@ -49,8 +84,8 @@ def classify(text, grade, nyet, rules):
     if nyet and nyet.search(text):
         return None
     for t, rx, grades in rules:
-        if rx.search(text):
-            return t if grade in grades else None
+        if rx.search(text) and grade in grades:
+            return t
     return None
 
 

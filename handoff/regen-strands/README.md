@@ -106,6 +106,6 @@ the practice pages (count, no duplicates, key matches, same code same page); spe
   "not_yet": "regex for problems that never match (word problems, reasoning, drawing ...)",
   "rules": [ { "type": "addsub_example", "pattern": "regex on the problem text", "grades": "K G1" } ] }
 ```
-`strand` is the strand id in `lessons/intervention/pathways.json`. First matching rule wins; case-insensitive; a match outside
-`grades` counts as "not yet". The problem text is the prompt and the work text, with SVG replaced by `[PIC]` (same as `coverage.py`).
+`strand` is the strand id in `lessons/intervention/pathways.json`. The first rule whose pattern matches AND whose `grades`
+include the problem's grade wins (a rule for other grades is skipped); case-insensitive; no rule = "not yet". The problem text is the prompt and the work text, with SVG replaced by `[PIC]` (same as `coverage.py`).
 Run `python3 lessons/regen/coverage_strands.py --samples 40` to see unmatched problems.

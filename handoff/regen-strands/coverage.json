@@ -1,0 +1,144 @@
+{
+ "addition-subtraction": {
+  "strand": "addition-subtraction",
+  "rules_file": "lessons/regen/strands/addsub_rules.json",
+  "problems": 1493,
+  "covered": 522,
+  "percent": 35,
+  "lessons": 81,
+  "skipped_lessons": [],
+  "by_type": {
+   "not yet": 971,
+   "addsub_tens": 147,
+   "addsub_column": 141,
+   "addsub_bond": 87,
+   "addsub_objects": 47,
+   "addsub_numberline": 35,
+   "addsub_missing": 35,
+   "addsub_three": 15,
+   "addsub_compare": 15
+  },
+  "lessons_by_type": {
+   "addsub_objects": 24,
+   "addsub_bond": 23,
+   "addsub_numberline": 10,
+   "addsub_tens": 30,
+   "addsub_missing": 20,
+   "addsub_three": 2,
+   "addsub_compare": 2,
+   "addsub_column": 23
+  },
+  "share_by_grade": {
+   "PK": "4 of 52",
+   "K": "101 of 409",
+   "G1": "133 of 339",
+   "G2": "197 of 433",
+   "G3": "40 of 100",
+   "G4": "47 of 160"
+  },
+  "by_grade": {
+   "PK": {
+    "not yet": 48,
+    "addsub_objects": 4
+   },
+   "K": {
+    "not yet": 308,
+    "addsub_bond": 42,
+    "addsub_objects": 32,
+    "addsub_numberline": 27
+   },
+   "G1": {
+    "not yet": 206,
+    "addsub_bond": 27,
+    "addsub_tens": 63,
+    "addsub_objects": 11,
+    "addsub_missing": 17,
+    "addsub_three": 7,
+    "addsub_compare": 8
+   },
+   "G2": {
+    "addsub_tens": 84,
+    "not yet": 236,
+    "addsub_column": 67,
+    "addsub_missing": 12,
+    "addsub_numberline": 8,
+    "addsub_bond": 18,
+    "addsub_three": 8
+   },
+   "G3": {
+    "not yet": 60,
+    "addsub_column": 40
+   },
+   "G4": {
+    "not yet": 113,
+    "addsub_column": 34,
+    "addsub_missing": 6,
+    "addsub_compare": 7
+   }
+  },
+  "total_by_grade": {
+   "PK": 52,
+   "K": 409,
+   "G1": 339,
+   "G2": 433,
+   "G3": 100,
+   "G4": 160
+  },
+  "samples": {
+   "not yet": [
+    "PK PK_Add_more prereq 1: | Count the counters. Circle how many. [PIC][PIC][PIC][PIC]",
+    "PK PK_Add_more prereq 2: | 4 counters and 1 more. Circle how many now. [PIC][PIC][PIC][PIC]",
+    "PK PK_Add_more ido 1: Show 5 fingers. Show 2 more. How many now? |",
+    "PK PK_Add_more ido 2: First there were 6 counters. Then 3 more. How many now? |"
+   ],
+   "addsub_objects": [
+    "PK PK_Add_more youdo 3: 7 balls. Then 2 more. Circle how many now. |",
+    "PK PK_How_many_did_I_add prereq 1: | First 6. Then 3 more. Circle how many now. [PIC][PIC][PIC][PIC]",
+    "PK PK_Take_away wedo 3: First 9 counters. Take away 4. Find how many are left. |",
+    "PK PK_How_many_did_I_take_away prereq 1: | First 7. Take away 3. Circle how many are left. [PIC][PIC][PIC][PIC]"
+   ],
+   "addsub_bond": [
+    "K K_Part_whole_model exit 2: The whole is 6. 2 is a part. Find the other part. | The other part is .",
+    "K K_Write_number_sentences prereq 1: | Find the other part. [PIC]",
+    "K K_Number_bonds_within_10 wedo 2: Find the bond to 9. Write the sentence. | + =",
+    "K K_Number_bonds_within_10 youdo 2: Find the bond. Write the sentence. | + ="
+   ],
+   "addsub_numberline": [
+    "K K_Subtraction_on_a_number_line ido 1: Use the number line. Complete the subtraction. | 7 \u2212 3 = I land on .",
+    "K K_Subtraction_on_a_number_line ido 2: Use the number line. Complete the subtraction. | 8 \u2212 5 = I land on .",
+    "K K_Subtraction_on_a_number_line ido 3: Circle 6. Draw 2 jumps back. | 6 \u2212 2 =",
+    "K K_Subtraction_on_a_number_line wedo 1: Use the number line. Complete the subtraction. | 5 \u2212 4 ="
+   ],
+   "addsub_tens": [
+    "G1 G1_Bonds_to_10 wedo 1: Complete the number bonds. | 8 + = 10 + 9 = 10 10 = 5 +",
+    "G1 G1_Fact_families_addition_and_subtraction_bonds_within_20 prereq 3: | Take away. 10 \u2212 7 =",
+    "G1 G1_Fact_families_addition_and_subtraction_bonds_within_20 wedo 1: Complete the facts. | 13 + 7 = 20 \u2212 7 =",
+    "G1 G1_Fact_families_addition_and_subtraction_bonds_within_20 youdo 1: Complete the facts. | 16 + 4 = 4 + 16 ="
+   ],
+   "addsub_missing": [
+    "G1 G1_Fact_families_addition_and_subtraction_bonds_within_20 exit 2: Find the missing numbers. | 13 + = 15 15 \u2212 = 13",
+    "G1 G1_Related_facts wedo 2: Find the missing numbers. | 1 + 8 = + 10 = 90",
+    "G1 G1_Add_by_making_10 ido 1: Find 8 + 5. Fill the ten frame first. | 8 + = 10 10 + =",
+    "G1 G1_Add_by_making_10 wedo 1: Find 7 + 6. Fill the ten frame first. | 7 + = 10 10 + ="
+   ],
+   "addsub_three": [
+    "G1 G1_Add_three_1digit_numbers ido 2: Same numbers, different order. Find each total. | 5 + 9 + 1 = 15 1 + 5 + 9 = 9 + 1 + 5 =",
+    "G1 G1_Add_three_1digit_numbers wedo 1: Make 10 first. | 7 + 6 + 3 =",
+    "G1 G1_Add_three_1digit_numbers youdo 1: Find the total. | 2 + 5 + 8 =",
+    "G1 G1_Add_three_1digit_numbers youdo 2: | 9 + 2 + 1 ="
+   ],
+   "addsub_compare": [
+    "G1 G1_Compare_number_sentences ido 2: Compare. Do not work it out. | 14 + 7 14 + 9",
+    "G1 G1_Compare_number_sentences wedo 2: 1. Cross out 3 on the top row. 2. Cross out 4 on the bottom row. 3. Compare. | 9 \u2212 3 9 \u2212 4",
+    "G1 G1_Compare_number_sentences youdo 2: Write <, > or =. | 7 + 22 4 + 22",
+    "G1 G1_Compare_number_sentences youdo 3: Write <, > or =. | 30 + 4 29 + 5"
+   ],
+   "addsub_column": [
+    "G2 G2_Add_and_subtract_1s wedo 3: Add. Use the column method. |",
+    "G2 G2_Add_and_subtract_1s youdo 3: Subtract. Use the column method. |",
+    "G2 G2_Spot_the_pattern wedo 4: Subtract. Use the column method. |",
+    "G2 G2_Spot_the_pattern youdo 3: Add. Use the column method. |"
+   ]
+  }
+ }
+}
