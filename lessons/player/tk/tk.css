@@ -435,9 +435,9 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 .wy-bar.wy-short .wy-bl .wy-b .ws, .wy-bar.wy-short .wy-bl .wy-eye .ws { display: inline; }
 .wy-bar.wy-short .wy-bl .wy-b:not(:has(.ws)) .wl { display: inline; }
 .wy-bar.wy-short .wy-b { padding: 0 12px; }
-.wy-bar.wy-short2 .wy-b .ic { display: none; }
-.wy-bar.wy-short2 .wy-b.wy-gearb .ic, .wy-bar.wy-short2 > .wyfb .ic { display: block; }
-.wy-bar.wy-short2 .wy-gearb .wl, .wy-bar.wy-short2 > .wyfb .wyfbw { display: none; }
+.wy-bar.wy-short2 .wy-bl .wy-b .ic, .wy-bar.wy-short2 .wy-bl .wy-eye svg { display: none; }
+.wy-bar.wy-short2 .wy-gearb .wl { display: none; }
+.wy-bar.wy-short3 > .wyfb .wyfbw { display: none; }
 /* a narrow bar keeps one row: hidden Answer / Steps give their room back (they hold their place only where there is room) */
 @container wybar (max-width: 560px) { .wy-b.wy-steps[hidden], .wy-bar .wy-eye[hidden] { display: none; } .wy-bl { flex-wrap: nowrap; } .wy-b .ic { display: none; } .wy-b.wy-gearb .ic, .wy-bar > .wyfb .ic { display: block; } .wy-gearb .wl, .wy-bar > .wyfb .wyfbw { display: none; } }
 

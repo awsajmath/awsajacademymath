@@ -466,14 +466,15 @@
     if (ctx.gearOn) paintGear(ctx);
     barRow(ctx);
   }
-  // the bar keeps to one row: long words, else short words, else short words without icons (Feedback and the gear stay)
+  // the bar keeps to one row: long words, else short words, else no icons on the left, else Feedback as its icon only
   function barRow(ctx) {
     const bar = ctx.v.bar; if (!bar.isConnected || !bar.clientWidth) return;
     const one = () => { const bs = [...bar.querySelectorAll('.wy-b, .wy-eye')].filter(b => b.offsetParent); if (!bs.length) return true;
       const t = Math.min(...bs.map(b => b.offsetTop)); return bs.every(b => b.offsetTop - t < 8); };
-    bar.classList.remove('wy-short', 'wy-short2'); if (one()) return;
+    bar.classList.remove('wy-short', 'wy-short2', 'wy-short3'); if (one()) return;
     bar.classList.add('wy-short'); if (one()) return;
-    bar.classList.add('wy-short2');
+    bar.classList.add('wy-short2'); if (one()) return;
+    bar.classList.add('wy-short3');
   }
   const BB = (t, ic, w, o = {}) => `<button type="button" class="wy-b${o.cls ? ' ' + o.cls : ''}" data-t="${t}" title="${esc(o.title || w)}" aria-label="${esc(o.title || w)}"` +
     `${o.dis ? ' disabled' : ''}${o.adis ? ' aria-disabled="true"' : ''}${o.hid ? ' hidden' : ''}${o.pr != null ? ` aria-pressed="${o.pr}"` : ''}>${icon(ic)}<span class="wl">${w}</span>${o.ws ? `<span class="ws">${o.ws}</span>` : ''}</button>`;

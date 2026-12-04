@@ -9,14 +9,15 @@
                 Decimals with 3 places, or whole: "cube" with decimals ({ a: "2.381", whole: "cube" }), use the thousands cube as
                 1 whole (a flat is a tenth, a rod a hundredth, a small cube a thousandth). Decimals with no `whole` pick flat = 1
                 (cube = 1 for 3 places). whole: "flat" with whole numbers below Grade 4 keeps whole-number blocks (a note says so).
-     answer     the answer (else worked out); steps (accepted: the steps are always there, ▶ Next step); column (false: no
+     answer     the answer (else worked out); steps (accepted: the steps are always there, Show steps); column (false: no
                 written method); start ("empty": students build); words (true: the number in words); label.
    Picture: a mat with a column per place (ones on the right), the top row = a, the row below = b, a digit box under each
    column (? until tapped), and the written column method beside it that fills in as the blocks move (each exchange writes
-   its small 1). Gestures: tap a block -> bubble (break it into 10, make 1 bigger, colour, take away); tap a column -> bubble
-   (add 1, take 1 away, exchange 10); ring 10 blocks -> they make 1 of the next place; drag a block to the next place up ->
-   exchange, down -> "break it?" (asks first), onto the other row -> put together (+) or take away (-), off the mat -> take it
-   away; ▶ Next step at the top writes one step at a time; 👁 plays every step (Hide goes back). */
+   its small 1). On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a block or a column to pick that column;
+   ring 10 blocks -> they make 1 of the next place; drag a block to the next place up -> exchange, down -> break it into 10,
+   onto the other row -> put together (+) or take away (-), off the mat -> take it away. Under the picture, for the picked
+   column: its blocks − / +, Exchange 10 for 1, Break 1 into 10, Put together / Take away (the bottom row); behind the gear:
+   Say the number in words, Clear the mat. Show steps writes one step at a time (ones first); Show answer plays them all. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, P1 = window.AwsajP1; if (!TK || !W1 || !W2 || !P1) return;
@@ -275,27 +276,35 @@
       return [{ k: 'a', label: 'First number', val: fmtU(s, s.aU) }, { k: 'b', label: s.op === '+' ? 'Add' : 'Take away', val: fmtU(s, s.bU) },
         { k: 'ans', label: 'Answer', val: s.ans != null ? String(s.ans).replace('-', '−') : fmtU(s, an), big: true }];
     },
-    edit: {
-      n: ctx => def.numEd(ctx, 'n', 'Build which number?'), a: ctx => def.numEd(ctx, 'a', 'Which top number?'), b: ctx => def.numEd(ctx, 'b', 'Which bottom number?'),
+    // what the model shows (tools_touch_test): each row's number (its blocks), and the readings on show
+    shows(ctx) { const s = ctx.s, out = [fmtU(s, rowU(s, 0))]; if (two(s)) out.push(fmtU(s, rowU(s, 1))); def.read(ctx).forEach(it => { if (ctx.shown(it.k)) out.push(it.val); }); return out; },
+    // the picked column (a tap on a block or a column): else the ones (the lowest place) of the top row
+    pick(ctx) { const s = ctx.s, c = ctx.sel && ctx.sel.cell; return c && exps(s).includes(c.e) && (c.r === 0 || two(s)) ? c : { r: 0, e: exps(s).includes(0) ? 0 : s.lo }; },
+    controls(ctx) {
+      const s = ctx.s, { r, e } = this.pick(ctx), n = N(s, r, e), row = two(s) ? (r ? ' (bottom)' : ' (top)') : '', keep = () => { ctx.sel = { cell: { r, e }, e }; };
+      return [
+        { t: 'step', k: 'cnt', label: PL[e][0] + row, val: n, min: 0, max: LIM, inc: () => { keep(); return addB(s, r, e); }, dec: () => { keep(); return takeB(s, r, e); } },
+        e < 3 - s.off ? { t: 'btn', k: 'make', label: `Exchange 10 for 1 ${PL[e + 1][1]}`, ic: 'make', pri: n >= 10, dis: !!why.make(s, r, e), why: why.make(s, r, e), run: () => { keep(); make(s, r, e); ctx.toast(`10 ${PL[e][2]} make 1 ${PL[e + 1][1]}`); } } : null,
+        e > s.lo ? { t: 'btn', k: 'brk', label: `Break 1 into 10 ${PL[e - 1][2]}`, ic: 'brk', dis: !!why.brk(s, r, e), why: why.brk(s, r, e), run: () => { keep(); brk(s, r, e); } } : null,
+        r === 1 && N(s, 1, e) && s.op !== 'show' ? { t: 'btn', k: 'join', label: s.op === '+' ? 'Put them together' : 'Take them away', ic: 'join', run: () => { keep(); return this.join(ctx, e); } } : null,
+        { t: 'btn', k: 'words', label: s.words ? 'Hide the number in words' : 'Say the number in words', ic: 'mark', opt: true, on: !!s.words, dis: s.lo < 0 || two(s), why: 'Words are for one whole number', run: () => { s.words = !s.words; s.rev.n = true; } },
+        { t: 'btn', k: 'empty', label: 'Clear the mat', ic: 'trash', opt: true, run: () => { s.r = [{}, {}]; s.log = []; s.carry = {}; s.wk = {}; s.col = {}; } },
+      ];
     },
-    numEd(ctx, k, title) {
-      const s = ctx.s, cur = k === 'b' ? (s.op === 'show' ? rowU(s, 1) : s.bU) : (k === 'n' || s.op === 'show' ? rowU(s, 0) : s.aU);
-      return { title: `${title} (up to ${fmtU(s, Math.pow(10, 4 - s.off - s.lo) - 1)})`, value: fmtU(s, cur).replace(/,/g, ''), dot: s.lo < 0, bad: 'That number does not fit on this mat', ok: v => {
-        const D = digitsOf(v); if (!D || D.dp > -s.lo || D.hi > 3 - s.off || v < 0) return false;
-        const u = unitsOf(s, D), a = k === 'b' ? (s.op === 'show' ? rowU(s, 0) : s.aU) : u, b = k === 'b' ? u : (s.op === 'show' ? rowU(s, 1) : s.bU);
-        if (s.op === '-' && b > a) return false;
-        if (s.op !== 'show') { s.aU = a; s.bU = b; s.ans = null; }
-        s.hi = clamp(Math.max(0, s.hi, D.hi, s.op === '+' ? String(Math.round(a + (b || 0))).length - 1 + s.lo : 0), s.lo, 3 - s.off);
-        const toD = u2 => digitsOf(fmtU(s, u2).replace(/,/g, ''));
-        s.empty = false; build(s, toD(a), b == null ? null : toD(b)); s.col = {};
-      } };
+    // Show steps: the written steps, ones first (+ put together, exchange; − take away, break when there are not enough);
+    // showing one number: each column's blocks
+    steps(ctx) {
+      const s = ctx.s, S = JSON.parse(JSON.stringify(s)), out = [];
+      if (s.op === 'show') {
+        if (two(s)) return [];
+        return exps(s).filter(e => N(s, 0, e)).map(e => ({ say: `${plural(s, e, N(s, 0, e))} = ${fmtU(s, N(s, 0, e) * Math.pow(10, e - s.lo))}`, run: X => { X.rev['d0_' + e] = true; } }));
+      }
+      for (let i = 0; i < 40; i++) {
+        const st = nextStep(S); if (!st || st.stuck) break; st.run(); S.log.push(st.txt);
+        out.push({ say: st.txt, run: X => { const t = nextStep(X); if (t && !t.stuck) { t.run(); X.log.push(t.txt); } } });
+      }
+      return out;
     },
-    extras(ctx) {
-      const s = ctx.s; if (s.op === 'show') return '';
-      const st = nextStep(s), d = !st || st.stuck;
-      return `<button type="button" class="wy-tb b10-next" data-next="1" title="Next step: ones first" aria-label="Next step"${d ? ' aria-disabled="true"' : ''}>${icon('next')}<span>Next step</span></button>`;
-    },
-    headClick(ctx, b) { if (b.dataset.next) ctx.act(() => step(ctx)); },
     note(ctx) {
       const s = ctx.s;
       let h = s.note ? `<span class="warn">${esc(s.note)}</span> ` : '';
@@ -307,7 +316,7 @@
       if (s.words && ctx.shown('n') && !s.lo) h += `<b>${esc(P1.words(rowU(s, 0)))}</b>`;
       if (s.op !== 'show') {
         const L = s.log.length;
-        h += L ? `<span class="b10-log">Step ${L}: <b>${esc(s.log[L - 1])}</b></span>` : `<span class="b10-log">Tap <b>Next step</b> (ones first), or move the blocks yourself.</span>`;
+        h += L ? `<span class="b10-log">Step ${L}: <b>${esc(s.log[L - 1])}</b></span>` : `<span class="b10-log">Tap <b>Show steps</b> (ones first), or move the blocks yourself.</span>`;
       }
       return h;
     },
@@ -332,26 +341,6 @@
     part(ctx, el) { const p = el.closest && el.closest('.wyt [data-p]'); return p ? 'b' + p.dataset.p : null; },
     getCol: (ctx, id) => ctx.s.col[+id.slice(1)] || null,
     setCol(ctx, id, c) { const i = +id.slice(1); if (!where(ctx.s, i)) return; if (c) ctx.s.col[i] = c; else delete ctx.s.col[i]; },
-    blockActs(ctx, ref) {
-      const s = ctx.s, w = where(s, ref.id); if (!w) return null;
-      const { r, e } = w, n = N(s, r, e); ctx.sel = { ids: [ref.id], e };
-      const acts = [];
-      if (e > s.lo) acts.push({ id: 'brk', ic: 'brk', label: `Break it into 10 ${PL[e - 1][2]}`, hint: `1 ${PL[e][1]} is 10 ${PL[e - 1][2]}: the total stays the same`, pri: true, dis: !!why.brk(s, r, e), why: why.brk(s, r, e), close: true, run: () => brk(s, r, e, ref.id) });
-      if (e < 3 - s.off) acts.push({ id: 'make', ic: 'make', label: `Make 1 ${PL[e + 1][1]} (10 ${PL[e][2]})`, hint: 'Or draw a ring around 10 of them', pri: e <= s.lo, dis: !!why.make(s, r, e), why: why.make(s, r, e), close: true, run: () => make(s, r, e) });
-      acts.push(W2.colAct(() => s.col[ref.id] || null, x => this.setCol(ctx, 'b' + ref.id, x), 'Pick any color for this block'));
-      acts.push({ id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it off the mat', close: true, run: () => takeB(s, r, e, ref.id) });
-      return { title: `1 ${PL[e][1]} · ${plural(s, e, n)} in the ${r ? 'bottom' : 'top'} row`, acts: acts.slice(0, 4) };
-    },
-    cellActs(ctx, ref) {
-      const s = ctx.s, { r, e } = ref, n = N(s, r, e); ctx.sel = { cell: ref, e };
-      const acts = [{ id: 'add', ic: 'plus', label: `Add 1 ${PL[e][1]}`, hint: `A ${blockName(s, e, 1)} is 1 ${PL[e][1]}`, pri: n < 10, dis: !!why.add(s, r, e), why: why.add(s, r, e), run: () => addB(s, r, e) },
-        { id: 'take', ic: 'minus', label: `Take away 1 ${PL[e][1]}`, hint: 'Or drag a block off the mat', dis: !n, why: why.take(s, r, e), run: () => takeB(s, r, e) }];
-      if (e < 3 - s.off) acts.push({ id: 'make', ic: 'make', label: `Exchange 10 ${PL[e][2]} for 1 ${PL[e + 1][1]}`, hint: '10 or more in a column: exchange', pri: n >= 10, dis: !!why.make(s, r, e), why: why.make(s, r, e), run: () => make(s, r, e) });
-      if (r === 1 && N(s, 1, e) && s.op !== 'show') acts.push({ id: 'join', ic: 'join', label: s.op === '+' ? 'Put them together' : 'Take them away', hint: s.op === '+' ? 'Moves them up into the top row' : 'Takes them from the top row', close: true,
-        run: () => this.join(ctx, e) });
-      else if (e > s.lo) acts.push({ id: 'brk', ic: 'brk', label: `Break 1 ${PL[e][1]} into 10 ${PL[e - 1][2]}`, hint: 'Or tap a block', dis: !!why.brk(s, r, e), why: why.brk(s, r, e), run: () => brk(s, r, e) });
-      return { title: `${PL[e][0]}: ${fmt(n)} in the ${two(s) ? (r ? 'bottom' : 'top') + ' row' : 'mat'}`, acts: acts.slice(0, 4) };
-    },
     join(ctx, e) {                       // the bottom row's blocks of a column go up (+) or are taken from the top row (−)
       const s = ctx.s, a = N(s, 0, e), b = N(s, 1, e); if (!b) return false;
       if (s.op === '+') { s.r[0][e] = cell(s, 0, e).concat(cell(s, 1, e)); s.r[1][e] = []; s.log.push(`${plural(s, e, a)} + ${plural(s, e, b)} = ${plural(s, e, a + b)}`); return; }
@@ -359,32 +348,18 @@
       cell(s, 0, e).slice(a - b).forEach(i => delete s.col[i]); cell(s, 1, e).forEach(i => delete s.col[i]);
       s.r[0][e] = cell(s, 0, e).slice(0, a - b); s.r[1][e] = []; s.log.push(`${plural(s, e, a)} − ${plural(s, e, b)} = ${plural(s, e, a - b)}`);
     },
-    groupActs(ctx, ref) {
-      const s = ctx.s; ref.ids = ref.ids.filter(i => where(s, i)); if (!ref.ids.length || ref.gone) return null;
-      ctx.sel = { ids: ref.ids }; const w = where(s, ref.ids[0]);
-      return { title: `${W2.plural(ref.ids.length, 'block')} circled`, acts: [
-        { id: 'make', ic: 'make', label: w.e < 3 - s.off ? `Make 1 ${PL[w.e + 1][1]}` : 'Make 1 more place', hint: 'Ring 10 blocks of one column', dis: true, why: `Ring 10 ${PL[w.e][2]} in one column to make 1 ${w.e < 3 - s.off ? PL[w.e + 1][1] : 'more'}`, run: () => false },
-        W2.colAct(() => s.col[ref.ids[0]] || null, x => ref.ids.forEach(i => this.setCol(ctx, 'b' + i, x)), 'Show these blocks in one color', 'Color them'),
-        { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled blocks', close: true, run: () => { ref.ids.forEach(i => { const q = where(s, i); if (q) takeB(s, q.r, q.e, i); }); ref.gone = true; } }] };
-    },
-    matActs(ctx) {
-      const s = ctx.s; ctx.sel = { mat: true };
-      const st = nextStep(s);
-      return { title: s.op === 'show' ? 'The mat' : 'The sum', acts: [
-        { id: 'next', ic: 'next', label: 'Next step', hint: 'Ones first; each step is written beside the mat', pri: true, dis: !st || !!st.stuck, why: st ? st.txt : s.op === 'show' ? 'Move the blocks yourself: tap a block to break or exchange it' : 'Every step is done', run: () => step(ctx) },
-        { id: 'words', ic: 'mark', label: s.words ? 'Hide the number in words' : 'Say the number in words', hint: 'Under the header, when the number is shown', dis: s.lo < 0 || two(s), why: 'Words are for one whole number', run: () => { s.words = !s.words; s.rev.n = true; } },
-        { id: 'empty', ic: 'trash', label: 'Clear the mat', hint: 'Students build the number; Start again brings it back', run: () => { s.r = [{}, {}]; s.log = []; s.carry = {}; s.wk = {}; s.col = {}; } }] };
-    },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up): a "?" shows (or hides), a digit lights its blocks, Exchange ▸ exchanges, a block or a
+    // column picks that column (its buttons under the picture)
+    tap(ctx, el) {
       TK.closePops(); const s = ctx.s;
-      const q = el.closest && el.closest('[data-q]'); if (q) { const k = q.dataset.q; s.rev[k] = !ctx.shown(k); if (s.all && !s.rev[k]) s.all = false; ctx.draw(); return; }
+      const q = el.closest && el.closest('[data-q]'); if (q) { const k = q.dataset.q; return ctx.act(() => { s.rev[k] = !ctx.shown(k); if (s.all && !s.rev[k]) s.all = false; }); }
       const d = el.closest && el.closest('[data-dig]'); if (d) { const e = +d.dataset.dig; ctx.hl = ctx.hl === e ? null : e; ctx.draw(); return; }
       const x = el.closest && el.closest('[data-xch]'); if (x) { const [r, e] = x.dataset.xch.split(':').map(Number); const w = why.make(s, r, e); if (w) return ctx.toast(w); ctx.act(() => make(s, r, e)); return ctx.toast(`10 ${PL[e][2]} make 1 ${PL[e + 1][1]}`); }
-      const p = el.closest && el.closest('[data-p]');
-      if (p) { const ref = { id: +p.dataset.p }; ctx.sel = { ids: [ref.id] }; ctx.draw(); return ctx.bubble(at, () => this.blockActs(ctx, ref)); }
+      const p = el.closest && el.closest('[data-p]'), w = p ? where(s, +p.dataset.p) : null;
+      if (w) { ctx.sel = { cell: w, e: w.e, ids: [+p.dataset.p] }; return ctx.draw(); }
       const c = el.closest && el.closest('[data-cell]');
-      if (c) { const [r, e] = c.dataset.cell.split(':').map(Number), ref = { r, e }; ctx.sel = { cell: ref, e }; ctx.draw(); return ctx.bubble(at, () => this.cellActs(ctx, ref)); }
-      if (el.closest && el.closest('svg')) { ctx.hl = null; ctx.sel = { mat: true }; ctx.draw(); return ctx.bubble(at, () => this.matActs(ctx)); }
+      if (c) { const [r, e] = c.dataset.cell.split(':').map(Number); ctx.sel = { cell: { r, e }, e }; return ctx.draw(); }
+      if (el.closest && el.closest('svg')) { ctx.hl = null; ctx.sel = null; ctx.draw(); }
     },
     // a drop: where it lands decides the move
     over(ctx, ref, p) {
@@ -405,12 +380,9 @@
       if (o.kind === 'make') { ctx.act(() => make(s, w.r, w.e, [ref.id])); return ctx.toast(`10 ${PL[w.e][2]} make 1 ${PL[w.e + 1][1]}`); }
       if (o.kind === 'move') return ctx.act(() => { s.r[w.r][w.e] = cell(s, w.r, w.e).filter(i => i !== ref.id); (s.r[o.t.r][w.e] = s.r[o.t.r][w.e] || []).push(ref.id); });
       if (o.kind === 'cancel') return ctx.act(() => { takeB(s, 1, w.e, ref.id); takeB(s, 0, w.e); });
-      if (o.kind === 'brk') {        // asks first (TOOL_SPECS 3.1: a rod dropped in the ones column does not drop silently)
-        ctx.draw(); const r2 = { id: ref.id };
-        return ctx.bubble(pt(e), () => { const q = where(s, r2.id); if (!q || r2.gone) return null; ctx.sel = { ids: [r2.id] };
-          return { title: `Break this ${PL[q.e][1]} into ones?`.replace('ones', PL[q.e - 1][2]), acts: [
-            { id: 'brk', ic: 'brk', label: `Yes: break it into 10 ${PL[q.e - 1][2]}`, hint: 'The total stays the same', pri: true, dis: !!why.brk(s, q.r, q.e), why: why.brk(s, q.r, q.e), close: true, run: () => { brk(s, q.r, q.e, r2.id); r2.gone = true; } },
-            { id: 'keep', ic: 'back', label: 'No: keep it', hint: `It stays 1 ${PL[q.e][1]}`, close: true, run: () => false }] }; });
+      if (o.kind === 'brk') {        // breaks it (no pop-up; Undo brings it back), and says so
+        const m = why.brk(s, w.r, w.e); if (m) { ctx.toast(m); return ctx.draw(); }
+        ctx.act(() => brk(s, w.r, w.e, ref.id)); return ctx.toast(`1 ${PL[w.e][1]} is 10 ${PL[w.e - 1][2]}`);
       }
       ctx.toast(o.text); ctx.draw();
     },
@@ -425,7 +397,7 @@
           const s = ctx.s, by = {}; ids.forEach(i => { const w = where(s, i); if (w) (by[w.r + ':' + w.e] = by[w.r + ':' + w.e] || []).push(i); });
           const k = Object.keys(by).find(c => by[c].length >= 10);
           if (k) { const [r2, e2] = k.split(':').map(Number), m = why.make(s, r2, e2); if (!m) { ctx.act(() => make(s, r2, e2, by[k])); return ctx.toast(`10 ${PL[e2][2]} make 1 ${PL[e2 + 1][1]}`); } ctx.toast(m); }
-          const ref = { ids }; ctx.sel = { ids }; ctx.draw(); ctx.bubble(pt(e), () => this.groupActs(ctx, ref));
+          ctx.sel = { ids }; ctx.draw(); void e;
         },
         inside: rr => { const s = ctx.s, G = geo(s), ids = [];
           for (let r = 0; r < G.R; r++) G.E.forEach(e => cell(s, r, e).forEach((id, i) => { const b = blockAt(si(s, e), i, G.x[e] + 4, G.ry[r] + 4), inn = W1.inRect(rr, b[0] + b[2] / 2, b[1] + b[3] / 2);
@@ -440,18 +412,18 @@
     cellC(ctx, r, e) { const s = ctx.s, G = geo(s); return G.x[e] == null ? null : P2S(ctx, G.x[e] + G.cw[e] / 2, G.ry[r] + G.rh[r] - DIG - 20); },
     lowE: ctx => ctx.s.lo, topE: ctx => { const s = ctx.s; return exps(s).find(e => e > s.lo && N(s, 0, e)) != null ? exps(s).find(e => e > s.lo && N(s, 0, e)) : Math.min(s.hi, s.lo + 1); },
     help: [
-      { demo: 'tap', say: 'Tap a ten (a rod) to break it into 10 ones. Hundreds and thousands break the same way.', show: ctx => ({ tap: true, pts: [def.blockC(ctx, 0, def.topE(ctx), 0) || def.cellC(ctx, 0, def.topE(ctx))] }) },
+      { demo: 'tap', say: 'Tap a ten (a rod), then Break 1 into 10 under the mat. Hundreds and thousands break the same way.', show: ctx => ({ tap: true, pts: [def.blockC(ctx, 0, def.topE(ctx), 0) || def.cellC(ctx, 0, def.topE(ctx))] }) },
       { demo: 'circle', say: 'Draw a ring around 10 ones to make 1 ten (10 tens make 1 hundred).', show: ctx => { const s = ctx.s, G = geo(s), e = s.lo; return { pts: ellipse(ctx, G.x[e] + G.cw[e] / 2, G.ry[0] + 60, G.cw[e] / 2, 60) }; } },
       { demo: 'drag', say: 'Drag a block to the next column up to exchange, or onto the other row to put them together. Drag it off the mat to take it away.', show: ctx => { const s = ctx.s, e = s.lo; return { pts: [def.blockC(ctx, 0, e, 0) || def.cellC(ctx, 0, e), def.cellC(ctx, 0, Math.min(s.hi, e + 1))] }; } },
-      { demo: 'step', say: 'Tap Next step at the top: ones first. Each step is written beside the mat.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-right [data-next]') || def.cellC(ctx, 0, ctx.s.lo)] }) },
-      { demo: 'field', say: 'Tap a ? to show a digit or the answer. Tap a number at the top to change it.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button') || def.cellC(ctx, 0, ctx.s.lo)] }) },
+      { demo: 'step', say: 'Tap Show steps: ones first. Each step is written beside the mat.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="steps"]') || def.cellC(ctx, 0, ctx.s.lo)] }) },
+      { demo: 'field', say: 'Tap a ? to show a digit or the answer. Use − and + to change a column.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button') || def.cellC(ctx, 0, ctx.s.lo)] }) },
     ],
     tips: ['Build the number first: "How many tens? How many ones?" Tap each column\'s ? to check.',
       '"Can we have 13 in the ones?" Exchange: 10 ones make 1 ten. Point at the small 1 in the written column: "Where is this ten on the mat?"',
-      'Subtraction: "Can I take 7 ones from 3 ones? No: break a ten." Tap a rod and watch it become 10 ones.',
+      'Subtraction: "Can I take 7 ones from 3 ones? No: break a ten." Tap the tens, then Break 1 into 10.',
       'Cover the written column with Hide (👁 off) and ask a student to write the next step from the blocks.'],
     coach: [
-      { at: ctx => { const p = def.cellC(ctx, 0, ctx.s.lo); return p ? { left: p[0] - 60, top: p[1] - 60, right: p[0] + 60, bottom: p[1] + 60, width: 120, height: 120 } : null; }, say: 'Tap a column or a block to see what you can do.', side: 'right' },
+      { at: ctx => { const p = def.cellC(ctx, 0, ctx.s.lo); return p ? { left: p[0] - 60, top: p[1] - 60, right: p[0] + 60, bottom: p[1] + 60, width: 120, height: 120 } : null; }, say: 'Tap a column or a block, then use the buttons under the mat.', side: 'right' },
       { at: ctx => { const s = ctx.s, G = geo(s), e = s.lo; return R2S(ctx, G.x[e], G.ry[0], G.cw[e], 120); }, say: 'Fast way: ring 10 ones to make a ten.', side: 'below' },
       HELPBTN],
     geo, N, exps, rowU, fmtU, nextStep, digitsOf,
