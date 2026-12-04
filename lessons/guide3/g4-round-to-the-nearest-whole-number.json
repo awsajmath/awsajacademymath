@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "5.2 is between 5 and 6.",
+   "say": "Think about what rounding down means for 5.2.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 5.2 rounds to 5.",
