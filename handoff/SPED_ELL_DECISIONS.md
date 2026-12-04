@@ -272,3 +272,11 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Every lesson on the pacing guides (Weekly Pacing, lesson lists) keeps its paperclip: the hover panel with the original White Rose papers and the other resources (Twinkl, IXL, MW4K, prerequisites). New pages (Today, This week, Parts) must not replace it.
 - Any change that moves lessons (the Operations and Algebra move, review lessons going last in the week) must keep each lesson's own paperclip: it follows the lesson, not the slot.
 - Checked on main 4 Dec: G3 Weekly Pacing shows the clips. Each branch that touches the pacing guides adds a test: every lesson row on Weekly Pacing has its clip, and a moved lesson's clip still opens its own files.
+
+## Small grids, graphs and charts on cards (Tim, 4 Dec)
+- Picked **C with the question on the left** (mockup: `handoff/mockups/coord-grid/C-question-left.png`).
+- The question sits in a left column with the answer boxes under it; the grid takes the full card height on the right.
+- The grid is big: labels at least as big as the answer-box digits, a big point, thick axes.
+- The **x axis is blue, the y axis red** (as in the Grid map tool), and the answer boxes match: blue box for x, red box for y, with "x across" and "y up" under them.
+- Applies to every coordinate grid, graph and chart on warm-ups, homework, slides and papers: no small picture in a big card.
+- **Picked (Tim, 4 Dec): B2**, the one plain line plus 6 small day dots (today ringed, the assessment day red). Mockup: branch simplify-home, `handoff/simplify-home/intervention-tracker/simple/B2-line-and-dots.png`. Build it, with the paperclip on Today's lesson.
