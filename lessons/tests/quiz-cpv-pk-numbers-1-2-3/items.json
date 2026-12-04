@@ -38,15 +38,11 @@
       {
        "id": "PK_Find_1_2_and_3",
        "title": "Find 1, 2 and 3"
-      },
-      {
-       "id": "PK_Subitise_1_2_and_3",
-       "title": "Subitise 1, 2 and 3"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -68,9 +64,21 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-1-2-3 standard W04 3",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-cpv-pk-numbers-1-2-3 standard W04 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-1-2-3 standard W04 4",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -125,11 +133,11 @@
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -164,7 +172,7 @@
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -177,36 +185,37 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Look at the dots. Circle the number.",
-       "form_prompt": "Look at the dots. Circle the number.",
-       "form": "as on paper",
+       "prompt": "Circle the cards that show 3.",
+       "form_prompt": "Circle the cards that show 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "the 3 apples and the 3 ducks",
+       "answer_full": "the 3 apples and the 3 ducks",
        "points": 1,
-       "help": "Say: \"Look at the dots. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Look at the dots. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "source_lesson": {
-        "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitise 1, 2 and 3",
-        "url": "/lessons/pk-subitise-1-2-and-3/",
-        "problem": "You Do 2",
-        "helper": "stack"
+        "id": "PK_Find_1_2_and_3",
+        "title": "Find 1, 2 and 3",
+        "url": "/lessons/pk-find-1-2-and-3/",
+        "problem": "You Do 4",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "reused: the same question as an existing assessment",
        "numbers_changed": {}
       },
       {
@@ -215,36 +224,37 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Circle the plates with 3 dots.",
-       "form_prompt": "Circle the plates with 3 dots. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the cards that show 2.",
+       "form_prompt": "Circle the cards that show 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
-       "paper_answer": "the first and third plates",
-       "answer_full": "the first and third plates (3 dots)",
+       "paper_answer": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
+       "answer_full": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
        "points": 1,
-       "help": "Say: \"Circle the plates with 3 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the plates with 3 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "source_lesson": {
-        "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitise 1, 2 and 3",
-        "url": "/lessons/pk-subitise-1-2-and-3/",
-        "problem": "You Do 3",
+        "id": "PK_Find_1_2_and_3",
+        "title": "Find 1, 2 and 3",
+        "url": "/lessons/pk-find-1-2-and-3/",
+        "problem": "Exit ticket 1",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "reused: the same question as an existing assessment",
        "numbers_changed": {}
       },
       {
@@ -313,8 +323,8 @@
        "paper_answer": "cars and not cars",
        "answer_full": "cars and not cars (or any one clear rule)",
        "points": 1,
-       "help": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -406,6 +416,45 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "prompt": "Put 3 counters on the five frame.",
+       "form_prompt": "Put 3 counters on the five frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 counters; touch-counts: “There are 3 in all.”",
+       "answer_full": "3 counters; touch-counts: “There are 3 in all.”",
+       "points": 1,
+       "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_1_2_and_3",
+        "title": "Represent 1, 2 and 3",
+        "url": "/lessons/pk-represent-1-2-and-3/",
+        "problem": "Exit ticket 1",
+        "helper": "ff"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-1-2-3-standard-w05-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
        "prompt": "Draw 1 candle on the cake.",
        "form_prompt": "Draw 1 candle on the cake. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -429,47 +478,8 @@
         "id": "PK_Represent_1_2_and_3",
         "title": "Represent 1, 2 and 3",
         "url": "/lessons/pk-represent-1-2-and-3/",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-pk-numbers-1-2-3-standard-w05-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
-       ],
-       "prompt": "Color 3 cups.",
-       "form_prompt": "Color 3 cups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "any 3 cups colored",
-       "answer_full": "any 3 cups colored",
-       "points": 1,
-       "help": "Say: \"Color 3 cups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color 3 cups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "PK_Represent_1_2_and_3",
-        "title": "Represent 1, 2 and 3",
-        "url": "/lessons/pk-represent-1-2-and-3/",
-        "problem": "You Do 3",
-        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
@@ -506,7 +516,7 @@
         "id": "PK_1_more",
         "title": "1 more",
         "url": "/lessons/pk-1-more/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -521,20 +531,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Count the cars that stay. Color that number.",
-       "form_prompt": "Count the cars that stay. Color that number.",
+       "prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form_prompt": "1 car drives away. How many cars now? Circle the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3 colored on the track",
+       "answer": "3",
        "accept": [
-        "3 colored on the track"
+        "3"
        ],
-       "paper_answer": "3 colored on the track",
-       "answer_full": "3 colored on the track",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -564,20 +574,20 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Count the fingers. Circle the number.",
-       "form_prompt": "Count the fingers. Circle the number.",
+       "prompt": "Count the fish. Circle the number.",
+       "form_prompt": "Count the fish. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "3",
        "accept": [
-        "2"
+        "3"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Count the fingers. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the fingers. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the fish. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the fish. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -587,11 +597,11 @@
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
-        "problem": "You Do 3",
-        "helper": "side"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -737,11 +747,11 @@
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",
         "url": "/lessons/pk-composition-of-1-2-and-3/",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -775,7 +785,7 @@
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",
         "url": "/lessons/pk-composition-of-1-2-and-3/",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "row"
        },
        "how": "as in the lesson, no number to change",
@@ -813,7 +823,7 @@
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",
         "url": "/lessons/pk-composition-of-1-2-and-3/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "fields"
        },
        "how": "as in the lesson, no number to change",
@@ -870,20 +880,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Here are 3 ducks. Circle the group with 1 more.",
-       "form_prompt": "Here are 3 ducks. Circle the group with 1 more.",
+       "prompt": "2 balls. 1 more. How many now? Circle the number.",
+       "form_prompt": "2 balls. 1 more. How many now? Circle the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "the group of 4 ducks",
+       "answer": "3",
        "accept": [
-        "the group of 4 ducks"
+        "3"
        ],
-       "paper_answer": "the group of 4 ducks",
-       "answer_full": "the group of 4 ducks (on the left)",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Here are 3 ducks. Circle the group with 1 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Here are 3 ducks. Circle the group with 1 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -893,11 +903,11 @@
         "id": "PK_1_more",
         "title": "1 more",
         "url": "/lessons/pk-1-more/",
-        "problem": "You Do 3",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -913,20 +923,20 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Count the fish. Circle the number.",
-       "form_prompt": "Count the fish. Circle the number.",
+       "prompt": "Count the fingers. Circle the number.",
+       "form_prompt": "Count the fingers. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "2",
        "accept": [
-        "3"
+        "2"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Say: \"Count the fish. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the fish. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the fingers. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the fingers. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -936,8 +946,8 @@
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
-        "problem": "You Do 2",
-        "helper": "stack"
+        "problem": "You Do 5",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
@@ -962,15 +972,11 @@
       {
        "id": "PK_Find_1_2_and_3",
        "title": "Find 1, 2 and 3"
-      },
-      {
-       "id": "PK_Subitise_1_2_and_3",
-       "title": "Subitise 1, 2 and 3"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -992,9 +998,21 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-1-2-3 priority W04 3",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-cpv-pk-numbers-1-2-3 priority W04 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-1-2-3 priority W04 4",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1049,11 +1067,11 @@
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -1088,7 +1106,7 @@
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -1101,36 +1119,37 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Look at the dots. Circle the number.",
-       "form_prompt": "Look at the dots. Circle the number.",
-       "form": "as on paper",
+       "prompt": "Circle the cards that show 3.",
+       "form_prompt": "Circle the cards that show 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "the 3 apples and the 3 ducks",
+       "answer_full": "the 3 apples and the 3 ducks",
        "points": 1,
-       "help": "Say: \"Look at the dots. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Look at the dots. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "source_lesson": {
-        "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitise 1, 2 and 3",
-        "url": "/lessons/pk-subitise-1-2-and-3/",
-        "problem": "You Do 2",
-        "helper": "stack"
+        "id": "PK_Find_1_2_and_3",
+        "title": "Find 1, 2 and 3",
+        "url": "/lessons/pk-find-1-2-and-3/",
+        "problem": "You Do 4",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "reused: the same question as an existing assessment",
        "numbers_changed": {}
       },
       {
@@ -1139,36 +1158,37 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Circle the plates with 3 dots.",
-       "form_prompt": "Circle the plates with 3 dots. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the cards that show 2.",
+       "form_prompt": "Circle the cards that show 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
-       "paper_answer": "the first and third plates",
-       "answer_full": "the first and third plates (3 dots)",
+       "paper_answer": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
+       "answer_full": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
        "points": 1,
-       "help": "Say: \"Circle the plates with 3 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the plates with 3 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "source_lesson": {
-        "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitise 1, 2 and 3",
-        "url": "/lessons/pk-subitise-1-2-and-3/",
-        "problem": "You Do 3",
+        "id": "PK_Find_1_2_and_3",
+        "title": "Find 1, 2 and 3",
+        "url": "/lessons/pk-find-1-2-and-3/",
+        "problem": "Exit ticket 1",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "reused: the same question as an existing assessment",
        "numbers_changed": {}
       },
       {
@@ -1237,8 +1257,8 @@
        "paper_answer": "cars and not cars",
        "answer_full": "cars and not cars (or any one clear rule)",
        "points": 1,
-       "help": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1326,6 +1346,45 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "prompt": "Put 3 counters on the five frame.",
+       "form_prompt": "Put 3 counters on the five frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 counters; touch-counts: “There are 3 in all.”",
+       "answer_full": "3 counters; touch-counts: “There are 3 in all.”",
+       "points": 1,
+       "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_1_2_and_3",
+        "title": "Represent 1, 2 and 3",
+        "url": "/lessons/pk-represent-1-2-and-3/",
+        "problem": "Exit ticket 1",
+        "helper": "ff"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-1-2-3-priority-w05-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
        "prompt": "Draw 1 candle on the cake.",
        "form_prompt": "Draw 1 candle on the cake. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1349,47 +1408,8 @@
         "id": "PK_Represent_1_2_and_3",
         "title": "Represent 1, 2 and 3",
         "url": "/lessons/pk-represent-1-2-and-3/",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-pk-numbers-1-2-3-priority-w05-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
-       ],
-       "prompt": "Color 3 cups.",
-       "form_prompt": "Color 3 cups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "any 3 cups colored",
-       "answer_full": "any 3 cups colored",
-       "points": 1,
-       "help": "Say: \"Color 3 cups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color 3 cups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "PK_Represent_1_2_and_3",
-        "title": "Represent 1, 2 and 3",
-        "url": "/lessons/pk-represent-1-2-and-3/",
-        "problem": "You Do 3",
-        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
@@ -1426,7 +1446,7 @@
         "id": "PK_1_more",
         "title": "1 more",
         "url": "/lessons/pk-1-more/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1441,20 +1461,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Here are 3 ducks. Circle the group with 1 more.",
-       "form_prompt": "Here are 3 ducks. Circle the group with 1 more.",
+       "prompt": "2 balls. 1 more. How many now? Circle the number.",
+       "form_prompt": "2 balls. 1 more. How many now? Circle the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "the group of 4 ducks",
+       "answer": "3",
        "accept": [
-        "the group of 4 ducks"
+        "3"
        ],
-       "paper_answer": "the group of 4 ducks",
-       "answer_full": "the group of 4 ducks (on the left)",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Here are 3 ducks. Circle the group with 1 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Here are 3 ducks. Circle the group with 1 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1464,11 +1484,11 @@
         "id": "PK_1_more",
         "title": "1 more",
         "url": "/lessons/pk-1-more/",
-        "problem": "You Do 3",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -1484,20 +1504,20 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Count the fingers. Circle the number.",
-       "form_prompt": "Count the fingers. Circle the number.",
+       "prompt": "Count the fish. Circle the number.",
+       "form_prompt": "Count the fish. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "3",
        "accept": [
-        "2"
+        "3"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Count the fingers. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the fingers. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the fish. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the fish. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1507,11 +1527,11 @@
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
-        "problem": "You Do 3",
-        "helper": "side"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -1626,20 +1646,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Count the cars that stay. Color that number.",
-       "form_prompt": "Count the cars that stay. Color that number.",
+       "prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form_prompt": "1 car drives away. How many cars now? Circle the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3 colored on the track",
+       "answer": "3",
        "accept": [
-        "3 colored on the track"
+        "3"
        ],
-       "paper_answer": "3 colored on the track",
-       "answer_full": "3 colored on the track",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1687,7 +1707,7 @@
         "id": "PK_1_less",
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -1725,11 +1745,11 @@
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",
         "url": "/lessons/pk-composition-of-1-2-and-3/",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -1763,7 +1783,7 @@
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",
         "url": "/lessons/pk-composition-of-1-2-and-3/",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "row"
        },
        "how": "as in the lesson, no number to change",
@@ -1782,20 +1802,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Draw 1 more date on the dish.",
-       "form_prompt": "Draw 1 more date on the dish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Here are 3 ducks. Circle the group with 1 more.",
+       "form_prompt": "Here are 3 ducks. Circle the group with 1 more.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the group of 4 ducks",
        "accept": [
-        "1"
+        "the group of 4 ducks"
        ],
-       "paper_answer": "1 date drawn; now there are 4 dates",
-       "answer_full": "1 date drawn; now there are 4 dates",
+       "paper_answer": "the group of 4 ducks",
+       "answer_full": "the group of 4 ducks (on the left)",
        "points": 1,
-       "help": "Say: \"Draw 1 more date on the dish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 1 more date on the dish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Here are 3 ducks. Circle the group with 1 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Here are 3 ducks. Circle the group with 1 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1805,7 +1825,7 @@
         "id": "PK_1_more",
         "title": "1 more",
         "url": "/lessons/pk-1-more/",
-        "problem": "You Do 1",
+        "problem": "You Do 5",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1825,20 +1845,20 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Count the fish. Circle the number.",
-       "form_prompt": "Count the fish. Circle the number.",
+       "prompt": "Count the fingers. Circle the number.",
+       "form_prompt": "Count the fingers. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "2",
        "accept": [
-        "3"
+        "2"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Say: \"Count the fish. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the fish. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the fingers. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the fingers. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1848,8 +1868,8 @@
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
-        "problem": "You Do 2",
-        "helper": "stack"
+        "problem": "You Do 5",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
@@ -1874,15 +1894,11 @@
       {
        "id": "PK_Find_1_2_and_3",
        "title": "Find 1, 2 and 3"
-      },
-      {
-       "id": "PK_Subitise_1_2_and_3",
-       "title": "Subitise 1, 2 and 3"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -1904,9 +1920,21 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-1-2-3 essential W04 3",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-cpv-pk-numbers-1-2-3 essential W04 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-1-2-3 essential W04 4",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1961,11 +1989,11 @@
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -2000,7 +2028,7 @@
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
@@ -2013,36 +2041,37 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Look at the dots. Circle the number.",
-       "form_prompt": "Look at the dots. Circle the number.",
-       "form": "as on paper",
+       "prompt": "Circle the cards that show 3.",
+       "form_prompt": "Circle the cards that show 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "the 3 apples and the 3 ducks",
+       "answer_full": "the 3 apples and the 3 ducks",
        "points": 1,
-       "help": "Say: \"Look at the dots. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Look at the dots. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cards that show 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "source_lesson": {
-        "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitise 1, 2 and 3",
-        "url": "/lessons/pk-subitise-1-2-and-3/",
-        "problem": "You Do 2",
-        "helper": "stack"
+        "id": "PK_Find_1_2_and_3",
+        "title": "Find 1, 2 and 3",
+        "url": "/lessons/pk-find-1-2-and-3/",
+        "problem": "You Do 4",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "reused: the same question as an existing assessment",
        "numbers_changed": {}
       },
       {
@@ -2051,36 +2080,37 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Circle the plates with 3 dots.",
-       "form_prompt": "Circle the plates with 3 dots. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the cards that show 2.",
+       "form_prompt": "Circle the cards that show 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
-       "paper_answer": "the first and third plates",
-       "answer_full": "the first and third plates (3 dots)",
+       "paper_answer": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
+       "answer_full": "the 2 stars and the hand with 2 fingers. “There are 2 stars.”",
        "points": 1,
-       "help": "Say: \"Circle the plates with 3 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the plates with 3 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cards that show 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "source_lesson": {
-        "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitise 1, 2 and 3",
-        "url": "/lessons/pk-subitise-1-2-and-3/",
-        "problem": "You Do 3",
+        "id": "PK_Find_1_2_and_3",
+        "title": "Find 1, 2 and 3",
+        "url": "/lessons/pk-find-1-2-and-3/",
+        "problem": "Exit ticket 1",
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "reused: the same question as an existing assessment",
        "numbers_changed": {}
       },
       {
@@ -2150,8 +2180,8 @@
        "paper_answer": "the pencil",
        "answer_full": "the pencil (middle). “The pencil matches the pencil.”",
        "points": 1,
-       "help": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2239,6 +2269,45 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
+       "prompt": "Put 3 counters on the five frame.",
+       "form_prompt": "Put 3 counters on the five frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 counters; touch-counts: “There are 3 in all.”",
+       "answer_full": "3 counters; touch-counts: “There are 3 in all.”",
+       "points": 1,
+       "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_1_2_and_3",
+        "title": "Represent 1, 2 and 3",
+        "url": "/lessons/pk-represent-1-2-and-3/",
+        "problem": "Exit ticket 1",
+        "helper": "ff"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-1-2-3-essential-w05-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
        "prompt": "Draw 1 candle on the cake.",
        "form_prompt": "Draw 1 candle on the cake. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2262,47 +2331,8 @@
         "id": "PK_Represent_1_2_and_3",
         "title": "Represent 1, 2 and 3",
         "url": "/lessons/pk-represent-1-2-and-3/",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-pk-numbers-1-2-3-essential-w05-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
-       ],
-       "prompt": "Color 3 cups.",
-       "form_prompt": "Color 3 cups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "any 3 cups colored",
-       "answer_full": "any 3 cups colored",
-       "points": 1,
-       "help": "Say: \"Color 3 cups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color 3 cups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "PK_Represent_1_2_and_3",
-        "title": "Represent 1, 2 and 3",
-        "url": "/lessons/pk-represent-1-2-and-3/",
-        "problem": "You Do 3",
-        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
@@ -2339,7 +2369,7 @@
         "id": "PK_1_more",
         "title": "1 more",
         "url": "/lessons/pk-1-more/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -2354,20 +2384,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Here are 3 ducks. Circle the group with 1 more.",
-       "form_prompt": "Here are 3 ducks. Circle the group with 1 more.",
+       "prompt": "2 balls. 1 more. How many now? Circle the number.",
+       "form_prompt": "2 balls. 1 more. How many now? Circle the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "the group of 4 ducks",
+       "answer": "3",
        "accept": [
-        "the group of 4 ducks"
+        "3"
        ],
-       "paper_answer": "the group of 4 ducks",
-       "answer_full": "the group of 4 ducks (on the left)",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Here are 3 ducks. Circle the group with 1 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Here are 3 ducks. Circle the group with 1 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 balls. 1 more. How many now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2377,11 +2407,11 @@
         "id": "PK_1_more",
         "title": "1 more",
         "url": "/lessons/pk-1-more/",
-        "problem": "You Do 3",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -2397,20 +2427,20 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Count the fingers. Circle the number.",
-       "form_prompt": "Count the fingers. Circle the number.",
+       "prompt": "Count the fish. Circle the number.",
+       "form_prompt": "Count the fish. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "3",
        "accept": [
-        "2"
+        "3"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Count the fingers. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the fingers. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the fish. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the fish. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2420,11 +2450,11 @@
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
-        "problem": "You Do 3",
-        "helper": "side"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -2539,20 +2569,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Count the cars that stay. Color that number.",
-       "form_prompt": "Count the cars that stay. Color that number.",
+       "prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form_prompt": "1 car drives away. How many cars now? Circle the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3 colored on the track",
+       "answer": "3",
        "accept": [
-        "3 colored on the track"
+        "3"
        ],
-       "paper_answer": "3 colored on the track",
-       "answer_full": "3 colored on the track",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cars that stay. Color that number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2600,7 +2630,7 @@
         "id": "PK_1_less",
         "title": "1 less",
         "url": "/lessons/pk-1-less/",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -2638,11 +2668,11 @@
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",
         "url": "/lessons/pk-composition-of-1-2-and-3/",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -2676,7 +2706,7 @@
         "id": "PK_Composition_of_1_2_and_3",
         "title": "Composition of 1, 2 and 3",
         "url": "/lessons/pk-composition-of-1-2-and-3/",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "row"
        },
        "how": "as in the lesson, no number to change",
@@ -2695,20 +2725,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Draw 1 more date on the dish.",
-       "form_prompt": "Draw 1 more date on the dish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Here are 3 ducks. Circle the group with 1 more.",
+       "form_prompt": "Here are 3 ducks. Circle the group with 1 more.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the group of 4 ducks",
        "accept": [
-        "1"
+        "the group of 4 ducks"
        ],
-       "paper_answer": "1 date drawn; now there are 4 dates",
-       "answer_full": "1 date drawn; now there are 4 dates",
+       "paper_answer": "the group of 4 ducks",
+       "answer_full": "the group of 4 ducks (on the left)",
        "points": 1,
-       "help": "Say: \"Draw 1 more date on the dish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 1 more date on the dish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Here are 3 ducks. Circle the group with 1 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Here are 3 ducks. Circle the group with 1 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2718,7 +2748,7 @@
         "id": "PK_1_more",
         "title": "1 more",
         "url": "/lessons/pk-1-more/",
-        "problem": "You Do 1",
+        "problem": "You Do 5",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -2738,20 +2768,20 @@
         "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Count the fish. Circle the number.",
-       "form_prompt": "Count the fish. Circle the number.",
+       "prompt": "Count the fingers. Circle the number.",
+       "form_prompt": "Count the fingers. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "2",
        "accept": [
-        "3"
+        "2"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Say: \"Count the fish. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the fish. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the fingers. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the fingers. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2761,8 +2791,8 @@
         "id": "PK_Find_1_2_and_3",
         "title": "Find 1, 2 and 3",
         "url": "/lessons/pk-find-1-2-and-3/",
-        "problem": "You Do 2",
-        "helper": "stack"
+        "problem": "You Do 5",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",

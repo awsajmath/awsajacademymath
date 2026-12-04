@@ -351,7 +351,35 @@ def build_quiz(S, tr, wk):
     f = f'w{wk:02d}'
     for n, it in enumerate(its, 1):
         it['n'] = n; it['id'] = f'{RU.slug(S["qid"])}-{tr}-{f}-{n}'
+        it['read_aloud'] = nice_read(it)
     return its
+
+
+def nice_read(it):
+    """the read-aloud line, as a teacher says it: the question; the child's sentence frame on its own ("Then the child
+    says: ..."), never a second "Say:" inside the first; each answer line in order with a pause (…) for each box."""
+    ra = str(it.get('read_aloud') or '')
+    pr = RU.plain(it.get('prompt'))
+    frame = None
+    m = re.search(r'\s*Say:\s*[“"](.+?)[”"]\s*$', pr)
+    if m: frame, pr = m.group(1), pr[:m.start()].strip()
+    rest = re.sub(r'^Say:\s*".*?"(?=\s+[A-Z]|$)', '', ra.strip(), flags=re.S)
+    rest = re.sub(r'\s*Read the answer line:\s*".*?"\.?', '', rest, flags=re.S).strip()
+    lines = []
+    for ln in re.findall(r'<p\b[^>]*class="(?:frame|big)"[^>]*>.*?</p>', str(it.get('work') or ''), flags=re.S):
+        if 'class="box' not in ln: continue
+        t = RU.plain(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ___ ', ln))
+        t = re.sub(r'\s*_{3}\s*', ' … ', t).strip()
+        t = re.sub(r'\s+([.,])', r'\1', t).replace('….', '…').strip()
+        lines.append(t if re.search(r'[.?!…]$', t) else t + '.')
+    pause = lambda x: re.sub(r'\s+([.,])', r'\1', re.sub(r'\s*_{2,}\s*', ' … ', x)).replace('….', '…').strip()
+    out = f'Say: "{pr}"'
+    if frame: out += f' Then the child says: "{pause(frame)}"'
+    if lines:
+        pt = 'Point to the picture.'
+        if rest.startswith(pt): out += ' ' + pt; rest = rest[len(pt):].strip()
+        out += ' Point to each box as you read: "' + ' '.join(lines) + '"'
+    return (out + (' ' + rest if rest else '')).strip()
 
 
 # ------------------------------------------------------------------ gate

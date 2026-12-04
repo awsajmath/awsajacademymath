@@ -130,8 +130,8 @@
        "paper_answer": "the pencil",
        "answer_full": "the pencil (middle). “The pencil matches the pencil.”",
        "points": 1,
-       "help": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -180,7 +180,7 @@
         "id": "PK_Match_objects",
         "title": "Match objects",
         "url": "/lessons/pk-match-objects/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "find_row"
        },
        "how": "as in the lesson, no number to change",
@@ -219,7 +219,7 @@
         "id": "PK_Match_pictures_and_objects",
         "title": "Match pictures and objects",
         "url": "/lessons/pk-match-pictures-and-objects/",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -258,7 +258,7 @@
         "id": "PK_Match_pictures_and_objects",
         "title": "Match pictures and objects",
         "url": "/lessons/pk-match-pictures-and-objects/",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -297,7 +297,7 @@
         "id": "PK_Identify_a_set",
         "title": "Identify a set",
         "url": "/lessons/pk-identify-a-set/",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -445,8 +445,8 @@
        "paper_answer": "cars and not cars",
        "answer_full": "cars and not cars (or any one clear rule)",
        "points": 1,
-       "help": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -532,7 +532,7 @@
         "id": "PK_Create_sorting_rules",
         "title": "Create sorting rules",
         "url": "/lessons/pk-create-sorting-rules/",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -613,7 +613,7 @@
         "id": "PK_Match_objects",
         "title": "Match objects",
         "url": "/lessons/pk-match-objects/",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -656,7 +656,7 @@
         "id": "PK_Match_pictures_and_objects",
         "title": "Match pictures and objects",
         "url": "/lessons/pk-match-pictures-and-objects/",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -774,8 +774,8 @@
        "paper_answer": "the pencil",
        "answer_full": "the pencil (middle). “The pencil matches the pencil.”",
        "points": 1,
-       "help": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -824,7 +824,7 @@
         "id": "PK_Match_objects",
         "title": "Match objects",
         "url": "/lessons/pk-match-objects/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "find_row"
        },
        "how": "as in the lesson, no number to change",
@@ -863,7 +863,7 @@
         "id": "PK_Match_pictures_and_objects",
         "title": "Match pictures and objects",
         "url": "/lessons/pk-match-pictures-and-objects/",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -902,7 +902,7 @@
         "id": "PK_Match_pictures_and_objects",
         "title": "Match pictures and objects",
         "url": "/lessons/pk-match-pictures-and-objects/",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -941,7 +941,7 @@
         "id": "PK_Identify_a_set",
         "title": "Identify a set",
         "url": "/lessons/pk-identify-a-set/",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1089,8 +1089,8 @@
        "paper_answer": "cars and not cars",
        "answer_full": "cars and not cars (or any one clear rule)",
        "points": 1,
-       "help": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1176,7 +1176,7 @@
         "id": "PK_Create_sorting_rules",
         "title": "Create sorting rules",
         "url": "/lessons/pk-create-sorting-rules/",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1257,7 +1257,7 @@
         "id": "PK_Match_objects",
         "title": "Match objects",
         "url": "/lessons/pk-match-objects/",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -1300,7 +1300,7 @@
         "id": "PK_Match_pictures_and_objects",
         "title": "Match pictures and objects",
         "url": "/lessons/pk-match-pictures-and-objects/",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -1438,8 +1438,8 @@
        "paper_answer": "the pencil",
        "answer_full": "the pencil (middle). “The pencil matches the pencil.”",
        "points": 1,
-       "help": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the match. Say: “The ___ matches the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the match.\" Then the child says: \"The … matches the …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1488,7 +1488,7 @@
         "id": "PK_Match_objects",
         "title": "Match objects",
         "url": "/lessons/pk-match-objects/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "find_row"
        },
        "how": "as in the lesson, no number to change",
@@ -1527,7 +1527,7 @@
         "id": "PK_Match_objects",
         "title": "Match objects",
         "url": "/lessons/pk-match-objects/",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -1554,8 +1554,8 @@
        "paper_answer": "cars and not cars",
        "answer_full": "cars and not cars (or any one clear rule)",
        "points": 1,
-       "help": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Sort. Say: “These are ___. These are not ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Sort.\" Then the child says: \"These are … These are not …\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1604,7 +1604,7 @@
         "title": "Sort objects to a type",
         "url": "/lessons/pk-sort-objects-to-a-type/",
         "problem": "You Do 1",
-        "helper": "_w"
+        "helper": "mixed"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "reused: the same question as an existing assessment",
@@ -1642,7 +1642,7 @@
         "title": "Sort objects to a type",
         "url": "/lessons/pk-sort-objects-to-a-type/",
         "problem": "You Do 2",
-        "helper": "_w"
+        "helper": "mixed"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "reused: the same question as an existing assessment",
@@ -1837,7 +1837,7 @@
         "id": "PK_Compare_amounts",
         "title": "Compare amounts",
         "url": "/lessons/pk-compare-amounts/",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1875,7 +1875,7 @@
         "id": "PK_Compare_amounts",
         "title": "Compare amounts",
         "url": "/lessons/pk-compare-amounts/",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1917,7 +1917,7 @@
         "id": "PK_Sort_objects_to_a_type",
         "title": "Sort objects to a type",
         "url": "/lessons/pk-sort-objects-to-a-type/",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1960,7 +1960,7 @@
         "id": "PK_Match_objects",
         "title": "Match objects",
         "url": "/lessons/pk-match-objects/",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": "find_row"
        },
        "how": "as in the lesson, no number to change",

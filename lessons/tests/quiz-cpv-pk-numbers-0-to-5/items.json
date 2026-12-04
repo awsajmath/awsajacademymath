@@ -158,7 +158,7 @@
         "id": "PK_Introduce_zero",
         "title": "Introduce zero",
         "url": "/lessons/pk-introduce-zero/",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "numcards"
        },
        "how": "as in the lesson, no number to change",
@@ -197,7 +197,7 @@
         "id": "PK_Find_0_to_5",
         "title": "Find 0 to 5",
         "url": "/lessons/pk-find-0-to-5/",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -236,7 +236,7 @@
         "id": "PK_Find_0_to_5",
         "title": "Find 0 to 5",
         "url": "/lessons/pk-find-0-to-5/",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -318,7 +318,7 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Subitise_4_and_5",
-        "title": "Subitise 4 and 5",
+        "title": "Subitize 4 and 5",
         "url": "/lessons/pk-subitise-4-and-5/",
         "problem": "Exit ticket 1",
         "helper": "side"
@@ -339,7 +339,7 @@
      "lessons": [
       {
        "id": "PK_Subitise_0_to_5",
-       "title": "Subitise 0 to 5"
+       "title": "Subitize 0 to 5"
       },
       {
        "id": "PK_Represent_0_to_5",
@@ -418,7 +418,7 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Subitise_0_to_5",
-        "title": "Subitise 0 to 5",
+        "title": "Subitize 0 to 5",
         "url": "/lessons/pk-subitise-0-to-5/",
         "problem": "Exit ticket 1",
         "helper": "side"
@@ -456,7 +456,7 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Subitise_0_to_5",
-        "title": "Subitise 0 to 5",
+        "title": "Subitize 0 to 5",
         "url": "/lessons/pk-subitise-0-to-5/",
         "problem": "You Do 1",
         "helper": "stack"
@@ -497,7 +497,7 @@
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
         "url": "/lessons/pk-represent-0-to-5/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "fiveframe"
        },
        "how": "as in the lesson, no number to change",
@@ -536,7 +536,7 @@
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
         "url": "/lessons/pk-represent-0-to-5/",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": "opts"
        },
        "how": "as in the lesson, no number to change",
@@ -621,7 +621,7 @@
         "id": "PK_Composition_of_1_5",
         "title": "Composition of 1 - 5",
         "url": "/lessons/pk-composition-of-1-5/",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "train"
        },
        "how": "as in the lesson, no number to change",
@@ -644,7 +644,7 @@
       },
       {
        "id": "PK_Conceptual_subitising_to_5",
-       "title": "Conceptual subitising to 5"
+       "title": "Conceptual subitizing to 5"
       }
      ],
      "gate": {
@@ -775,20 +775,20 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "Circle how many altogether.",
-       "form_prompt": "Circle how many altogether. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "prompt": "Show what you see.",
+       "form_prompt": "Show what you see. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (2 red and 2 yellow)",
+       "paper_answer": "“I see 1 and 4",
+       "answer_full": "“I see 1 and 4. There are 5 in all.” Moved: still 5.",
        "points": 1,
-       "help": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -796,13 +796,13 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
-        "problem": "You Do 2",
-        "helper": "stack"
+        "problem": "Exit ticket 1",
+        "helper": "dplate"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -814,20 +814,20 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "Color 1 red. Color 3 blue.",
-       "form_prompt": "Color 1 red. Color 3 blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Circle how many in all.",
+       "form_prompt": "Circle how many in all. How many do you circle? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "1 red and 3 blue; 4 altogether",
-       "answer_full": "1 red and 3 blue; 4 altogether",
+       "paper_answer": "3",
+       "answer_full": "3 (2 red and 1 yellow)",
        "points": 1,
-       "help": "Say: \"Color 1 red. Color 3 blue.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color 1 red. Color 3 blue.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -835,13 +835,13 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
-        "problem": "You Do 3",
-        "helper": "_w"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -880,7 +880,7 @@
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
         "url": "/lessons/pk-represent-0-to-5/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "fiveframe"
        },
        "how": "as in the lesson, no number to change",
@@ -1069,7 +1069,7 @@
         "id": "PK_Introduce_zero",
         "title": "Introduce zero",
         "url": "/lessons/pk-introduce-zero/",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "numcards"
        },
        "how": "as in the lesson, no number to change",
@@ -1108,7 +1108,7 @@
         "id": "PK_Find_0_to_5",
         "title": "Find 0 to 5",
         "url": "/lessons/pk-find-0-to-5/",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -1147,7 +1147,7 @@
         "id": "PK_Find_0_to_5",
         "title": "Find 0 to 5",
         "url": "/lessons/pk-find-0-to-5/",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -1229,7 +1229,7 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Subitise_4_and_5",
-        "title": "Subitise 4 and 5",
+        "title": "Subitize 4 and 5",
         "url": "/lessons/pk-subitise-4-and-5/",
         "problem": "Exit ticket 1",
         "helper": "side"
@@ -1250,7 +1250,7 @@
      "lessons": [
       {
        "id": "PK_Subitise_0_to_5",
-       "title": "Subitise 0 to 5"
+       "title": "Subitize 0 to 5"
       },
       {
        "id": "PK_Represent_0_to_5",
@@ -1329,7 +1329,7 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Subitise_0_to_5",
-        "title": "Subitise 0 to 5",
+        "title": "Subitize 0 to 5",
         "url": "/lessons/pk-subitise-0-to-5/",
         "problem": "Exit ticket 1",
         "helper": "side"
@@ -1367,7 +1367,7 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Subitise_0_to_5",
-        "title": "Subitise 0 to 5",
+        "title": "Subitize 0 to 5",
         "url": "/lessons/pk-subitise-0-to-5/",
         "problem": "You Do 1",
         "helper": "stack"
@@ -1408,7 +1408,7 @@
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
         "url": "/lessons/pk-represent-0-to-5/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "fiveframe"
        },
        "how": "as in the lesson, no number to change",
@@ -1447,7 +1447,7 @@
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
         "url": "/lessons/pk-represent-0-to-5/",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": "opts"
        },
        "how": "as in the lesson, no number to change",
@@ -1532,7 +1532,7 @@
         "id": "PK_Composition_of_1_5",
         "title": "Composition of 1 - 5",
         "url": "/lessons/pk-composition-of-1-5/",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "train"
        },
        "how": "as in the lesson, no number to change",
@@ -1555,7 +1555,7 @@
       },
       {
        "id": "PK_Conceptual_subitising_to_5",
-       "title": "Conceptual subitising to 5"
+       "title": "Conceptual subitizing to 5"
       }
      ],
      "gate": {
@@ -1686,20 +1686,20 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "Circle how many altogether.",
-       "form_prompt": "Circle how many altogether. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "prompt": "Show what you see.",
+       "form_prompt": "Show what you see. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (2 red and 2 yellow)",
+       "paper_answer": "“I see 1 and 4",
+       "answer_full": "“I see 1 and 4. There are 5 in all.” Moved: still 5.",
        "points": 1,
-       "help": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1707,13 +1707,13 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
-        "problem": "You Do 2",
-        "helper": "stack"
+        "problem": "Exit ticket 1",
+        "helper": "dplate"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -1725,20 +1725,20 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "Color 1 red. Color 3 blue.",
-       "form_prompt": "Color 1 red. Color 3 blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Circle how many in all.",
+       "form_prompt": "Circle how many in all. How many do you circle? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "1 red and 3 blue; 4 altogether",
-       "answer_full": "1 red and 3 blue; 4 altogether",
+       "paper_answer": "3",
+       "answer_full": "3 (2 red and 1 yellow)",
        "points": 1,
-       "help": "Say: \"Color 1 red. Color 3 blue.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color 1 red. Color 3 blue.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1746,13 +1746,13 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
-        "problem": "You Do 3",
-        "helper": "_w"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -1791,7 +1791,7 @@
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
         "url": "/lessons/pk-represent-0-to-5/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "fiveframe"
        },
        "how": "as in the lesson, no number to change",
@@ -1980,7 +1980,7 @@
         "id": "PK_Introduce_zero",
         "title": "Introduce zero",
         "url": "/lessons/pk-introduce-zero/",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "numcards"
        },
        "how": "as in the lesson, no number to change",
@@ -2019,7 +2019,7 @@
         "id": "PK_Find_0_to_5",
         "title": "Find 0 to 5",
         "url": "/lessons/pk-find-0-to-5/",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -2058,7 +2058,7 @@
         "id": "PK_Find_0_to_5",
         "title": "Find 0 to 5",
         "url": "/lessons/pk-find-0-to-5/",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "match"
        },
        "how": "as in the lesson, no number to change",
@@ -2143,7 +2143,7 @@
         "id": "PK_Represent_4_and_5",
         "title": "Represent 4 and 5",
         "url": "/lessons/pk-represent-4-and-5/",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -2162,7 +2162,7 @@
      "lessons": [
       {
        "id": "PK_Subitise_0_to_5",
-       "title": "Subitise 0 to 5"
+       "title": "Subitize 0 to 5"
       },
       {
        "id": "PK_Represent_0_to_5",
@@ -2241,7 +2241,7 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Subitise_0_to_5",
-        "title": "Subitise 0 to 5",
+        "title": "Subitize 0 to 5",
         "url": "/lessons/pk-subitise-0-to-5/",
         "problem": "Exit ticket 1",
         "helper": "side"
@@ -2279,7 +2279,7 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Subitise_0_to_5",
-        "title": "Subitise 0 to 5",
+        "title": "Subitize 0 to 5",
         "url": "/lessons/pk-subitise-0-to-5/",
         "problem": "You Do 1",
         "helper": "stack"
@@ -2320,7 +2320,7 @@
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
         "url": "/lessons/pk-represent-0-to-5/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "fiveframe"
        },
        "how": "as in the lesson, no number to change",
@@ -2359,7 +2359,7 @@
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
         "url": "/lessons/pk-represent-0-to-5/",
-        "problem": "You Do 3",
+        "problem": "You Do 6",
         "helper": "opts"
        },
        "how": "as in the lesson, no number to change",
@@ -2444,7 +2444,7 @@
         "id": "PK_Composition_of_1_5",
         "title": "Composition of 1 - 5",
         "url": "/lessons/pk-composition-of-1-5/",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "train"
        },
        "how": "as in the lesson, no number to change",
@@ -2467,7 +2467,7 @@
       },
       {
        "id": "PK_Conceptual_subitising_to_5",
-       "title": "Conceptual subitising to 5"
+       "title": "Conceptual subitizing to 5"
       }
      ],
      "gate": {
@@ -2598,20 +2598,20 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "Circle how many altogether.",
-       "form_prompt": "Circle how many altogether. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "prompt": "Show what you see.",
+       "form_prompt": "Show what you see. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (2 red and 2 yellow)",
+       "paper_answer": "“I see 1 and 4",
+       "answer_full": "“I see 1 and 4. There are 5 in all.” Moved: still 5.",
        "points": 1,
-       "help": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show what you see.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2619,13 +2619,13 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
-        "problem": "You Do 2",
-        "helper": "stack"
+        "problem": "Exit ticket 1",
+        "helper": "dplate"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -2637,20 +2637,20 @@
         "K.CC.B.5",
         "K.OA.A.3"
        ],
-       "prompt": "Color 1 red. Color 3 blue.",
-       "form_prompt": "Color 1 red. Color 3 blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Circle how many in all.",
+       "form_prompt": "Circle how many in all. How many do you circle? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "1 red and 3 blue; 4 altogether",
-       "answer_full": "1 red and 3 blue; 4 altogether",
+       "paper_answer": "3",
+       "answer_full": "3 (2 red and 1 yellow)",
        "points": 1,
-       "help": "Say: \"Color 1 red. Color 3 blue.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color 1 red. Color 3 blue.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2658,13 +2658,13 @@
        "image": null,
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
-        "problem": "You Do 3",
-        "helper": "_w"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
        "numbers_changed": {}
       },
       {
@@ -2703,7 +2703,7 @@
         "id": "PK_Represent_0_to_5",
         "title": "Represent 0 to 5",
         "url": "/lessons/pk-represent-0-to-5/",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "fiveframe"
        },
        "how": "as in the lesson, no number to change",

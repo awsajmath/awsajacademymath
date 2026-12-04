@@ -357,7 +357,7 @@
     const P = f => esc(PLAYER + f);
     return '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
       `<title>${esc(L.title)}</title>` + ['player.css', 'tools.css', 'tools3d.css', 'toolscol.css', 'nav.css'].map(f => `<link rel="stylesheet" href="${P(f)}">`).join('') +
-      `<link rel="stylesheet" href="${esc(DIR + 'paper.css')}"></head><body class="paperplayer ${isKey ? 'pp-keyview' : 'pp-studentview'}">` +
+      `<link rel="stylesheet" href="${esc(DIR + 'paper.css')}"></head><body class="paperplayer nofill ${isKey ? 'pp-keyview' : 'pp-studentview'}">` +
       `<div id="wrap"><div id="stage">${stage.join('')}<div id="paper"></div><div id="manip"></div><canvas id="ink" width="1600" height="900"></canvas></div></div>` +
       `<script>window.LESSON = ${JSON.stringify(L).replace(/</g, '\\u003c')};<\/script>` +
       ['vendor/pdf.min.js', 'tools.js', 'tools3d.js', 'toolscol.js', 'player.js', 'nav.js'].map(f => `<script src="${P(f)}"><\/script>`).join('') +

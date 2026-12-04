@@ -4,11 +4,11 @@
  "counts": {
   "quizzes": 228,
   "questions": 1512,
-  "week": 989,
-  "review": 523,
-  "reused": 296,
-  "new": 1216,
-  "as_is": 1218
+  "week": 991,
+  "review": 521,
+  "reused": 326,
+  "new": 1186,
+  "as_is": 1221
  },
  "quizzes": [
   {
@@ -164,7 +164,7 @@
    "path": "versions.standard.forms.w11.items",
    "questions": 6,
    "lessons": [
-    "Subitise 0 to 5",
+    "Subitize 0 to 5",
     "Represent 0 to 5"
    ]
   },
@@ -184,7 +184,7 @@
    "questions": 6,
    "lessons": [
     "Composition",
-    "Conceptual subitising to 5"
+    "Conceptual subitizing to 5"
    ]
   },
   {
@@ -221,7 +221,7 @@
    "path": "versions.priority.forms.w11.items",
    "questions": 6,
    "lessons": [
-    "Subitise 0 to 5",
+    "Subitize 0 to 5",
     "Represent 0 to 5"
    ]
   },
@@ -241,7 +241,7 @@
    "questions": 6,
    "lessons": [
     "Composition",
-    "Conceptual subitising to 5"
+    "Conceptual subitizing to 5"
    ]
   },
   {
@@ -278,7 +278,7 @@
    "path": "versions.essential.forms.w11.items",
    "questions": 6,
    "lessons": [
-    "Subitise 0 to 5",
+    "Subitize 0 to 5",
     "Represent 0 to 5"
    ]
   },
@@ -298,7 +298,7 @@
    "questions": 6,
    "lessons": [
     "Composition",
-    "Conceptual subitising to 5"
+    "Conceptual subitizing to 5"
    ]
   },
   {
@@ -316,8 +316,7 @@
    "path": "versions.standard.forms.w04.items",
    "questions": 6,
    "lessons": [
-    "Find 1, 2 and 3",
-    "Subitise 1, 2 and 3"
+    "Find 1, 2 and 3"
    ]
   },
   {
@@ -373,8 +372,7 @@
    "path": "versions.priority.forms.w04.items",
    "questions": 6,
    "lessons": [
-    "Find 1, 2 and 3",
-    "Subitise 1, 2 and 3"
+    "Find 1, 2 and 3"
    ]
   },
   {
@@ -430,8 +428,7 @@
    "path": "versions.essential.forms.w04.items",
    "questions": 6,
    "lessons": [
-    "Find 1, 2 and 3",
-    "Subitise 1, 2 and 3"
+    "Find 1, 2 and 3"
    ]
   },
   {
@@ -505,7 +502,7 @@
    "path": "versions.standard.forms.w08.items",
    "questions": 6,
    "lessons": [
-    "Subitise 4 and 5",
+    "Subitize 4 and 5",
     "Represent 4 and 5"
    ]
   },
@@ -561,7 +558,7 @@
    "path": "versions.priority.forms.w08.items",
    "questions": 6,
    "lessons": [
-    "Subitise 4 and 5",
+    "Subitize 4 and 5",
     "Represent 4 and 5"
    ]
   },
@@ -600,7 +597,7 @@
    "questions": 6,
    "lessons": [
     "Find 4 and 5",
-    "Subitise 4 and 5"
+    "Subitize 4 and 5"
    ]
   },
   {
@@ -713,7 +710,7 @@
    "questions": 6,
    "lessons": [
     "Combine 2 groups",
-    "Conceptual subitising"
+    "Conceptual subitizing"
    ]
   },
   {
@@ -789,7 +786,7 @@
    "questions": 6,
    "lessons": [
     "Combine 2 groups",
-    "Conceptual subitising"
+    "Conceptual subitizing"
    ]
   },
   {
@@ -884,7 +881,7 @@
     "Find 9 and 10",
     "Compare numbers to 10",
     "Represent 9 and 10",
-    "Conceptual subitising to 10"
+    "Conceptual subitizing to 10"
    ]
   },
   {
@@ -980,7 +977,7 @@
    "path": "versions.priority.forms.w21.items",
    "questions": 6,
    "lessons": [
-    "Conceptual subitising to 10"
+    "Conceptual subitizing to 10"
    ]
   },
   {
@@ -1076,7 +1073,7 @@
    "questions": 6,
    "lessons": [
     "Represent 9 and 10",
-    "Conceptual subitising to 10"
+    "Conceptual subitizing to 10"
    ]
   },
   {
@@ -1271,6 +1268,7 @@
    "path": "versions.standard.forms.w02.items",
    "questions": 7,
    "lessons": [
+    "Recognize numbers as words",
     "Count on from any number",
     "1 more"
    ]
@@ -1369,6 +1367,7 @@
    "path": "versions.priority.forms.w02.items",
    "questions": 7,
    "lessons": [
+    "Recognize numbers as words",
     "Count on from any number",
     "1 more"
    ]
@@ -2053,6 +2052,7 @@
    "path": "versions.standard.forms.w05.items",
    "questions": 7,
    "lessons": [
+    "Recognize tens and ones",
     "Use a place value chart",
     "Partition numbers to 100"
    ]
@@ -2153,7 +2153,8 @@
    "questions": 7,
    "lessons": [
     "Numbers to 20",
-    "Count objects to 100 by making 10s"
+    "Count objects to 100 by making 10s",
+    "Recognize tens and ones"
    ]
   },
   {
@@ -2306,6 +2307,7 @@
    "path": "versions.essential.forms.w05.items",
    "questions": 7,
    "lessons": [
+    "Recognize tens and ones",
     "Use a place value chart"
    ]
   },
@@ -3325,7 +3327,7 @@
    "path": "versions.rung.forms.w03.items",
    "questions": 6,
    "lessons": [
-    "Subitise 1, 2 and 3",
+    "Subitize 1, 2 and 3",
     "Represent 1, 2 and 3"
    ]
   },
@@ -3382,7 +3384,7 @@
    "path": "versions.rung.forms.w06.items",
    "questions": 6,
    "lessons": [
-    "Subitise 4 and 5",
+    "Subitize 4 and 5",
     "Represent 4 and 5"
    ]
   },
@@ -3439,7 +3441,7 @@
    "path": "versions.rung.forms.w09.items",
    "questions": 6,
    "lessons": [
-    "Subitise 0 to 5",
+    "Subitize 0 to 5",
     "Represent 0 to 5"
    ]
   },
@@ -3459,7 +3461,7 @@
    "questions": 6,
    "lessons": [
     "Composition",
-    "Conceptual subitising to 5"
+    "Conceptual subitizing to 5"
    ]
   },
   {
@@ -3554,7 +3556,7 @@
    "questions": 6,
    "lessons": [
     "Represent 9 and 10",
-    "Conceptual subitising to 10"
+    "Conceptual subitizing to 10"
    ]
   },
   {
