@@ -97,7 +97,7 @@ You are taking over work on the **Awsaj Academy K to 5 math site** for Tim, the 
 - `lesson-colors`: a color per unit;
 - `handoff/DESIGN.md`.
 
-**Unfinished branches.** Agents were restarted on the first three just before the move. Their WIP commits are unreviewed, so review and test them before merging.
+**Unfinished branches.** **All work on the old account is STOPPED** (agents and the 7 picture audit sessions, 4 Dec). Nothing else is writing to these branches; you own them now. Their last commits are unreviewed WIP, so review and test them before merging. Re-register them under your account in `WHO_IS_DOING_WHAT.md`.
 
 | Branch | Goal | Next |
 |---|---|---|
