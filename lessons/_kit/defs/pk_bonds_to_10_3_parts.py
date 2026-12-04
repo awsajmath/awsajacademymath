@@ -32,32 +32,32 @@ L = dict(
         dict(q=f'Count all the ducks.{V(rows_of([5, 5], "duck", s=56, gap=12))}', a="10", slide="Count all the ducks."),
     ],
     intro=dict(
-        vocab=[("part", "some of them"), ("altogether", "all of them"), ("none", "not any: 0")],
+        vocab=[("part", "some of them"), ("in all", "all of them"), ("none", "not any: 0")],
         svg=scene(4, 5, 1, W=560, H=236, s=38),
         rule="10 can be made of 3 parts.",
-        stem="There are ___ here, ___ there and ___ there. There are ___ altogether.",
+        stem="There are ___ here, ___ there and ___ there. There are ___ in all.",
     ),
     ido=[
         dict(prompt="Count the ducks. Explain what you see.", svg=scene(4, 5, 1),
-             a="“There are 4 here, 5 there and 1 there. There are 10 altogether.”",
-             notes="SAY: 'What do you see?' Point to the log: count 4. The pond: 5. The grass: 1. Sweep all 3 places: 'altogether 10.' "
+             a="“There are 4 here, 5 there and 1 there. There are 10 in all.”",
+             notes="SAY: 'What do you see?' Point to the log: count 4. The pond: 5. The grass: 1. Sweep all 3 places: '10 in all.' "
                    "All say the stem. SAY: '3 parts, still 10.'"),
         dict(prompt="Count the ducks again. Explain what you see.", svg=scene(2, 5, 3),
-             a="“There are 2 here, 5 there and 3 there. There are 10 altogether.”",
+             a="“There are 2 here, 5 there and 3 there. There are 10 in all.”",
              notes="SAY: 'The ducks moved.' Count each place: 2 on the log, 5 in the pond, 3 on the grass. Count all from 1: 10. "
-                   "SAY: 'A different way. Still 10 altogether.'"),
+                   "SAY: 'A different way. Still 10 in all.'"),
     ],
     wedo=[
         dict(prompt="Count each part. Find 3 parts.", svg=scene(3, 3, 4),
-             a="“There are 3 here, 3 there and 4 there. There are 10 altogether.”",
+             a="“There are 3 here, 3 there and 4 there. There are 10 in all.”",
              notes="A child points and counts the log: 3. Another counts the pond: 3. Another the grass: 4. "
-                   "ASK: 'How many altogether?' Count all together: 10. All say the stem."),
+                   "ASK: 'How many in all?' Count all together: 10. All say the stem."),
         dict(prompt="Count the ducks. Explain: is it still 10?", svg=scene(0, 8, 2),
-             a="“There are 0 here, 8 there and 2 there. There are 10 altogether.”",
+             a="“There are 0 here, 8 there and 2 there. There are 10 in all.”",
              notes="ASK: 'How many on the log?' (none, 0) 'In the pond?' 8. 'On the grass?' 2. "
-                   "SAY: 'None on the log. That part is 0. Still 10 altogether.'"),
-        dict(prompt="Count red and yellow. Find how many blue make 10.", svg=tenframe(8, s=72, cols=RYB(5, 3, 0)),
-             a="2 blue. “5 red, 3 yellow and 2 blue. 10 altogether.”",
+                   "SAY: 'None on the log. That part is 0. Still 10 in all.'"),
+        dict(prompt="Count red and yellow. How many blue make 10?", svg=tenframe(8, s=72, cols=RYB(5, 3, 0)),
+             a="2 blue. “5 red, 3 yellow and 2 blue. 10 in all.”",
              notes="Children shake 10 beans or counters in 3 colors and drop them. On the class ten frame: 5 red, 3 yellow. "
                    "ASK: 'How many gaps?' (2) A child fills them with blue. Count all: 10."),
         dict(prompt="Find the dots for the last carriage. Make 10.", svg=train([4, 3, None], s=110),
@@ -66,11 +66,11 @@ L = dict(
                    "ASK: 'How many dots on the last carriage?' (3) Children build it with counters, then check: 10 dots."),
     ],
     youdo=[
-        dict(stars=1, prompt="Count the ducks in each place. Circle how many altogether.",
+        dict(stars=1, prompt="Count the ducks in each place. Circle how many in all.",
              svg=stack(scene(2, 3, 5, W=400, H=260, s=28), numcards([3, 5, 10], w=60, h=72, fs=46), gap=16),
              a="10"),
         dict(stars=1, prompt="Color 6 red, 2 yellow, 2 blue.", svg=tenframe(10, "ring", s=40),
-             a="6 red, 2 yellow and 2 blue: 10 altogether"),
+             a="6 red, 2 yellow and 2 blue: 10 in all"),
         dict(stars=2, prompt="Count the red and the yellow. Draw blue counters to make 10.",
              svg=stack(side(pombox(["R"], s=40, kind="counter"), pombox(["YYY", "YY"], s=40, kind="counter"), gap=16), pombox(["   ", "   "], s=40, kind="counter"), gap=16),
              a="4 blue counters drawn"),
@@ -78,9 +78,9 @@ L = dict(
              a="any 3 parts that make 10, for example 3, 5 and 2"),
     ],
     exit=[
-        dict(wide=True, prompt="Explain: “___ here, ___ there and ___ there. ___ altogether.”",
+        dict(wide=True, prompt="Explain: “___ here, ___ there and ___ there. ___ in all.”",
              svg=side(pombox(["RRR", "RRR"], s=56, kind="counter"), pombox(["YYY"], s=56, kind="counter"), pombox(["B"], s=56, kind="counter"), gap=40), work="",
-             a="“6 here, 3 there and 1 there. 10 altogether.”"),
+             a="“6 here, 3 there and 1 there. 10 in all.”"),
     ],
 )
 L["warm4"] = [
@@ -96,14 +96,14 @@ L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 5 · Step 10 · Bonds to 10 (3 parts)"
 L["guide_url"] = "https://drive.google.com/file/d/15qGSIrdpcaNYe89EBjMC2IUe8z4H-ui8/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>10 can be made of 3 parts. Children say: “There are ___ here, ___ there and ___ there. There are ___ altogether.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>10 can be made of 3 parts. Children say: “There are ___ here, ___ there and ___ there. There are ___ in all.”</p>
 <div class="dnm"><b>Do not miss:</b> count all 3 parts; a part can be 0.</div>
 <h4>Key model</h4><p>A small-world scene in 3 places (log, pond, grass) with 10 ducks; a ten frame or egg box in 3 colors.</p>
 <h4>Avoid</h4><p>The + and = signs. Only ever using 2 parts.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (under the table), box 2 is harder (5 and 5 altogether). Read each one aloud; children point first, then circle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>6 and how many make 10 (ten frame).</li><li>Touch and count 10 ducks.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot say “6 and 4 make 10” on a ten frame, go back to bonds to 10 in 2 parts before 3 parts.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of them (point to one place)</li><li><b>altogether</b> = all of them (sweep all 3 places)</li><li><b>none</b> = not any: 0</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of them (point to one place)</li><li><b>in all</b> = all of them (sweep all 3 places)</li><li><b>none</b> = not any: 0</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“How many here? How many there? And there?”</li><li>“Is it still 10? How do you know?”</li></ul>
 <h4>Resources</h4><p>10 toy ducks and a small-world pond with a log and grass, beans or counters in 3 colors, ten frames or egg boxes, dice-pattern stickers on toy train carriages.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Recap: 6 and 4 make 10.</li><li>Ducks 4, 5 and 1: say the stem.</li><li>Move the ducks: 2, 5 and 3, still 10.</li></ol>
@@ -111,11 +111,11 @@ L["guide"] = {
     "We Do": """<h4>Whole-class activities</h4><p>Ducks 3, 3 and 4; ducks 0, 8 and 2 (a part of 0); beans in 3 colors on a ten frame; the dice-sticker train.</p>
 <h4>Watch for</h4><ul><li><b>Will not accept a part of 0:</b> “None on the log. That part is 0. Still 10.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Red, yellow and blue crayons and counters on the tables. Check every child's first ★ within 2 minutes.</p>
-<h4>Skip if overloaded</h4><p>Protect: count 3 parts, say altogether 10. Start with 2 parts filled and ask how many more make 10. Leave the ★★★ drawing until 3 parts are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, objects or point and say)</h4><ul><li>3 groups: 6, 3 and 1. “6 here, 3 there and 1 there. 10 altogether.”</li><li>If time: empty one group and move them: “Still 10? A part can be 0.”</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: count 3 parts, say 10 in all. Start with 2 parts filled and ask how many more make 10. Leave the ★★★ drawing until 3 parts are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes, objects or point and say)</h4><ul><li>3 groups: 6, 3 and 1. “6 here, 3 there and 1 there. 10 in all.”</li><li>If time: empty one group and move them: “Still 10? A part can be 0.”</li></ul>
 <h4>Show call</h4><p>Show 10 in 3 parts (3, 3 and 4), then move some to a new split. “Is it still 10? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“There are ___ here, ___ there and ___ there.” “There are ___ altogether.” “10 is made of ___, ___ and ___.”</p>
+<h4>Sentence stems</h4><p>“There are ___ here, ___ there and ___ there.” “There are ___ in all.” “10 is made of ___, ___ and ___.”</p>
 <h4>Resources</h4><p>WRM Reception Spring Block 5 Step 10 slides and adult-led ideas (duck pond, beans in 3 colors, a 10-piece number shape, a dice-sticker train), redrawn. Materials: toy ducks, counters in 3 colors, ten frames, crayons.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 2 skills from before.", point="Warm-up is review, not new learning: position (last term) and 5 and 5 make 10 (last week).",
@@ -135,23 +135,23 @@ for p, g in zip(L["prereq"], [
         tier2="Put a counter on each duck as you count.",
         watch="Stopping at the end of the first row: 5. Response: “That is one row. The whole is all the ducks. Keep going.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: part, altogether, none.", point="10 can be made of 3 parts.",
-                       ell="Pre-teach 3 words: part (point to one place), altogether (sweep all 3), none (show an empty hand: 0).",
-                       student="“There are ___ here, ___ there and ___ there. There are ___ altogether.” Rehearse: choral, partner, on your own.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: part, in all, none.", point="10 can be made of 3 parts.",
+                       ell="Pre-teach 3 words: part (point to one place), in all (sweep all 3), none (show an empty hand: 0).",
+                       student="“There are ___ here, ___ there and ___ there. There are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="Put 10 real ducks or counters in 3 hoops before showing the picture.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we count the ducks in 3 places.",
-        steps=["Count the log: 4.", "Count the pond: 5.", "Count the grass: 1.", "Sweep all 3 and count: 10 altogether."],
+        steps=["Count the log: 4.", "Count the pond: 5.", "Count the grass: 1.", "Sweep all 3 and count: 10 in all."],
         tools=[{"k": "partwhole", "whole": 10, "parts": [4, 5, 1]}, {"k": "tenframe", "count": 10}],
         point="3 parts can make a whole. 4, 5 and 1 make 10 because together they are all the ducks.", say="“What do you see? How do you see it?”",
-        student="“There are 4 here, 5 there and 1 there. There are 10 altogether.”",
-        ell="Point for “here” and “there”; sweep all 3 for “altogether”.", tier2="Move real ducks into 3 hoops: 4, 5, 1.",
+        student="“There are 4 here, 5 there and 1 there. There are 10 in all.”",
+        ell="Point for “here” and “there”; sweep all 3 for “in all”.", tier2="Move real ducks into 3 hoops: 4, 5, 1.",
         watch="Missing the 1 duck on the grass. Response: “And there? Every part counts. Count all 3 parts.”"),
     _gd(intro="In this problem we see the ducks move to new places.",
         steps=["Count the log: 2.", "Count the pond: 5.", "Count the grass: 3.", "Count all: still 10."],
         tools=[{"k": "partwhole", "whole": 10, "parts": [2, 5, 3]}, {"k": "tenframe", "count": 10}],
         point="The ducks moved into new parts. It is still 10, because no duck came or went.", say="“The ducks moved. Is it still 10? How do you know?”",
-        student="“There are 2 here, 5 there and 3 there. There are 10 altogether.”",
+        student="“There are 2 here, 5 there and 3 there. There are 10 in all.”",
         ell="Forced choice first: “Still 10: yes or no?”", tier2="Move the real ducks yourself while children watch, then count.",
         watch="Thinking a new split is a new total. Response: “I only moved them. Did any go away? Count again: still 10.”"),
 ]): p["guide"] = g
@@ -159,22 +159,22 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we count 3 parts: log, pond, grass.",
         steps=["Count the log: 3.", "Count the pond: 3.", "Count the grass: 4.", "Count all: 10."],
         tools=[{"k": "partwhole", "whole": 10, "parts": [3, 3, 4]}, {"k": "tenframe", "count": 10}],
-        point="3, 3 and 4 make 10. Count each part, then count all: the parts make the whole.", say="“How many here? How many there? And there? How many altogether?”",
-        student="“There are 3 here, 3 there and 4 there. There are 10 altogether.”",
-        ell="Frame: “There are ___ here.” Sweep all 3 parts for “altogether”.", tier2="Count one place, hold the number on fingers, then the next.",
+        point="3, 3 and 4 make 10. Count each part, then count all: the parts make the whole.", say="“How many here? How many there? And there? How many in all?”",
+        student="“There are 3 here, 3 there and 4 there. There are 10 in all.”",
+        ell="Frame: “There are ___ here.” Sweep all 3 parts for “in all”.", tier2="Count one place, hold the number on fingers, then the next.",
         watch="Losing count across 3 places. Response: “Count one place. Hold it on your fingers. Then count on.”"),
     _gd(intro="In this problem we see a place with no ducks.",
         steps=["Count the log: 0, none.", "Count the pond: 8.", "Count the grass: 2.", "Say: “0, 8 and 2 make 10.”"],
         tools=[{"k": "partwhole", "whole": 10, "parts": [0, 8, 2]}, {"k": "tenframe", "count": 10}],
         point="A part can be 0. The log has no ducks, but it is still a part. 0, 8 and 2 make 10.", say="“None on the log. Is it still 10? How do you know?”",
-        student="“There are 0 here, 8 there and 2 there. There are 10 altogether.”",
+        student="“There are 0 here, 8 there and 2 there. There are 10 in all.”",
         ell="Show an empty hand: “none, 0”.", tier2="Use 3 hoops; leave one hoop empty.",
         watch="Saying there are only 2 parts. Response: “The log is a part too. It has 0 ducks.”"),
     _gd(intro="In this problem we find how many blue make 10.",
         steps=["Count the red: 5.", "Count the yellow: 3.", "Count the empty boxes: 2.", "Fill them with blue: 10."],
         tools=[{"k": "tenframe", "count": 8}, {"k": "partwhole", "whole": 10, "parts": [5, 3, "?"], "answer": 2}],
         point="The empty boxes show the third part. 5 red and 3 yellow fill 8 boxes, so 2 boxes are left for blue.", say="“How many gaps? So how many blue do we need? Why?”",
-        student="“5 red, 3 yellow and 2 blue. 10 altogether.”",
+        student="“5 red, 3 yellow and 2 blue. 10 in all.”",
         ell="Name the colors: red, yellow, blue.", tier2="Fill the gaps with real blue counters.",
         watch="Counting all the boxes again (10). Response: “10 is the whole. The blue part is only the empty boxes.”"),
     _gd(intro="In this problem we find the dots for the last carriage.",
@@ -189,9 +189,9 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we count the ducks in 3 places.",
         steps=["Count the log: 2.", "Count the pond: 3.", "Count the grass: 5.", "Count all and circle 10."],
         tools=[{"k": "partwhole", "whole": 10, "parts": [2, 3, 5]}, {"k": "tenframe", "count": 10}],
-        point="2, 3 and 5 make 10 altogether. Altogether means all the parts.", ell="Frame: “There are 10 altogether.”", tier2="Put a counter on each duck as you count.",
+        point="2, 3 and 5 make 10 in all. In all means all the parts.", ell="Frame: “There are 10 in all.”", tier2="Put a counter on each duck as you count.",
         tell="“Count all 3 places.”",
-        watch="Circling 3 or 5 (one part). Response: “That is one part. Altogether means all the ducks. Count them all.”"),
+        watch="Circling 3 or 5 (one part). Response: “That is one part. In all means all the ducks. Count them all.”"),
     _gd(intro="In this problem we color 3 parts.",
         steps=["Color 6 red.", "Color 2 yellow.", "Color 2 blue.", "Count all: 10."],
         tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [6, 2, 2]}],
@@ -213,12 +213,12 @@ for p, g in zip(L["youdo"], [
         watch="Drawing more than 10. Response: “Count them all. The whole is 10. Cross out the extra.”", reveals="Can make and describe a 3-part bond to 10. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we say 3 parts and altogether.",
-        steps=["Count the red: 6.", "Count the yellow: 3.", "Count the blue: 1.", "Say: “6 here, 3 there and 1 there. 10 altogether.”"],
+    _gd(intro="In this problem we say 3 parts and how many in all.",
+        steps=["Count the red: 6.", "Count the yellow: 3.", "Count the blue: 1.", "Say: “6 here, 3 there and 1 there. 10 in all.”"],
         tools=[{"k": "partwhole", "whole": 10, "parts": [6, 3, 1]}, {"k": "tenframe", "count": 10}],
         point="Read 3 parts and the whole; the parts together make the whole.",
-        reveals="Says all 3 parts and 10 altogether. Note who counts only 2 parts or loses count.",
-        ell="Frame: “___ here, ___ there and ___ there. ___ altogether.”", tier2="Allow the child to touch and move real counters.",
+        reveals="Says all 3 parts and 10 in all. Note who counts only 2 parts or loses count.",
+        ell="Frame: “___ here, ___ there and ___ there. ___ in all.”", tier2="Allow the child to touch and move real counters.",
         watch="Missing the part of 1. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
 
@@ -258,7 +258,7 @@ NT = lambda m, **k: {"k": "numbertrack", "from": 1, "to": 10, "marker": m, **k}
 
 def _three(a, b, c):
     return _S([f"Put 3 hoops or plates on the table: log, pond, grass.", f"Put {a}, {b} and {c} counters in them.", "Push them all together. Count: 10."],
-              [f"Fill a ten frame: {a} red, {b} yellow, {c} blue.", "It is full: 10."], f"“{a} here, {b} there and {c} there. 10 altogether.”",
+              [f"Fill a ten frame: {a} red, {b} yellow, {c} blue.", "It is full: 10."], f"“{a} here, {b} there and {c} there. 10 in all.”",
               [PW3(a, b, c), TF(10)])
 
 
@@ -387,22 +387,92 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many ducks on your fingers.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'counters', 'n': 10, 'rows': 5, 'color': 'yellow'}),
     ],
     "ido": [
-        dict(mode='say', prompt='Tell me what you see.', frame='There are 4 here, 5 there and 1 there. There are ___ altogether.', correct_when='Says it (or points while the adult says it): “There are 4 here, 5 there and 1 there. There are 10 altogether.”', tool={'k': 'partmat', 'whole': 10, 'parts': [4, 5, 1], 'start': 'whole', 'kind': 'duck'}),
-        dict(mode='say', prompt='Tell me what you see.', frame='There are 2 here, 5 there and 3 there. There are ___ altogether.', correct_when='Says it (or points while the adult says it): “There are 2 here, 5 there and 3 there. There are 10 altogether.”', tool={'k': 'partmat', 'whole': 10, 'parts': [2, 5, 3], 'start': 'whole', 'kind': 'duck'}),
+        dict(mode='say', prompt='Tell me what you see.', frame='There are 4 here, 5 there and 1 there. There are ___ in all.', correct_when='Says it (or points while the adult says it): “There are 4 here, 5 there and 1 there. There are 10 in all.”', tool={'k': 'partmat', 'whole': 10, 'parts': [4, 5, 1], 'start': 'whole', 'kind': 'duck'}),
+        dict(mode='say', prompt='Tell me what you see.', frame='There are 2 here, 5 there and 3 there. There are ___ in all.', correct_when='Says it (or points while the adult says it): “There are 2 here, 5 there and 3 there. There are 10 in all.”', tool={'k': 'partmat', 'whole': 10, 'parts': [2, 5, 3], 'start': 'whole', 'kind': 'duck'}),
     ],
     "wedo": [
-        dict(mode='say', prompt='Find 3 parts.', frame='There are 3 here, 3 there and 4 there. There are ___ altogether.', correct_when='Points to it and says it (or points while the adult says it): “There are 3 here, 3 there and 4 there. There are 10 altogether.”', tool={'k': 'partmat', 'whole': 10, 'parts': [3, 3, 4], 'start': 'whole', 'kind': 'duck'}),
-        dict(mode='say', prompt='Tell me: is it still 10?', frame='There are 0 here, 8 there and 2 there. There are ___ altogether.', correct_when='Says it (or points while the adult says it): “There are 0 here, 8 there and 2 there. There are 10 altogether.”', tool={'k': 'partmat', 'whole': 10, 'parts': [0, 8, 2], 'start': 'whole', 'kind': 'duck'}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 blue. “5 red, 3 yellow and 2 blue. 10 altogether.”', tool={'k': 'tenframe', 'count': 5, 'count2': 3}),
+        dict(mode='say', prompt='Find 3 parts.', frame='There are 3 here, 3 there and 4 there. There are ___ in all.', correct_when='Points to it and says it (or points while the adult says it): “There are 3 here, 3 there and 4 there. There are 10 in all.”', tool={'k': 'partmat', 'whole': 10, 'parts': [3, 3, 4], 'start': 'whole', 'kind': 'duck'}),
+        dict(mode='say', prompt='Tell me: is it still 10?', frame='There are 0 here, 8 there and 2 there. There are ___ in all.', correct_when='Says it (or points while the adult says it): “There are 0 here, 8 there and 2 there. There are 10 in all.”', tool={'k': 'partmat', 'whole': 10, 'parts': [0, 8, 2], 'start': 'whole', 'kind': 'duck'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 blue. “5 red, 3 yellow and 2 blue. 10 in all.”', tool={'k': 'tenframe', 'count': 5, 'count2': 3}),
         dict(mode='build', prompt='Make 10.', correct_when='Builds it: 3 dots. “4, 3 and 3 make 10.”', tool={'k': 'partwhole', 'whole': 10, 'parts': [4, 3, '?'], 'answer': 3}),
     ],
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[9, 10, 11], answer=10, correct_when='Points to or taps 10: 10', tool={'k': 'partwhole', 'whole': 10, 'parts': [2, 3, 5]}),
-        dict(mode='build', prompt='Put a counter on 6 red, 2 yellow, 2 blue.', correct_when='Builds it: 6 red, 2 yellow and 2 blue: 10 altogether', tool={'k': 'tenframe', 'count': 10}),
+        dict(mode='build', prompt='Put a counter on 6 red, 2 yellow, 2 blue.', correct_when='Builds it: 6 red, 2 yellow and 2 blue: 10 in all', tool={'k': 'tenframe', 'count': 10}),
         dict(mode='build', prompt='Put blue counters to make 10.', correct_when='Builds it: 4 blue counters drawn', tool={'k': 'tenframe', 'count': 1, 'count2': 5}),
         dict(mode='build', prompt='Put 10 counters.', correct_when='Builds it: any 3 parts that make 10, for example 3, 5 and 2', tool={'k': 'partmat', 'whole': 10, 'parts': [3, 5, 2], 'start': 'parts', 'kind': 'duck'}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ here.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '___ there and ... there.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '3 there and ___ there.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '___ altogether.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}], correct_when='Says it (or points while the adult says it): “6 here, 3 there and 1 there. 10 altogether.”', tool={'k': 'partwhole', 'whole': 10, 'parts': [6, 3, 1]}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ here.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '___ there and ... there.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '3 there and ___ there.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '___ in all.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}], correct_when='Says it (or points while the adult says it): “6 here, 3 there and 1 there. 10 in all.”', tool={'k': 'partwhole', 'whole': 10, 'parts': [6, 3, 1]}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+import svg  # noqa: E402
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+from defs._w07_k import _place, _size  # noqa: E402
+_BLUE = "#2f6fd1"
+
+
+def _counted(pic, xs, labels, fs=30):
+    """the picture with numbers under it (x centers xs); a None label is a dashed ? box: the step children do."""
+    w, h = _size(pic)
+    body = _place(pic, 0, 0)
+    for x, t in zip(xs, labels):
+        if t is None:
+            body += (f'<rect x="{x-22}" y="{h+6}" width="44" height="44" rx="8" fill="white" stroke="{_BLUE}" stroke-width="3" stroke-dasharray="7 5"/>'
+                     f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{_BLUE}" text-anchor="middle">?</text>')
+        else:
+            body += f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{_BLUE}" text-anchor="middle">{t}</text>'
+    return svg._svg(w, h + 56, body)
+
+
+# decision 7: a partly worked We Do 1 (the I Do type): the log (4) and the pond (3) are counted; children count the grass and say the sentence
+add_problem(L, "wedo", dict(prompt="Count the ducks. 4 here, 3 there and ___ there.", svg=_counted(scene(4, 3, 3), [640 * 0.18, 640 * 0.52, 640 * 0.85], ["4", "3", None]),
+                            a="3. “There are 4 here, 3 there and 3 there. There are 10 in all.”",
+                            notes="Partly worked: the log (4) and the pond (3) are counted. Children count the ducks on the grass, then say the whole sentence. "
+                                  "SAY: '4 on the log. 3 in the pond. How many on the grass?' (3) All say: 'There are 4 here, 3 there and 3 there. There are 10 in all.'"),
+            dict(intro="In this problem we finish the last step.", point="2 parts are counted: 4 and 3. Count the last part: 3. 4, 3 and 3 make 10.",
+                 steps=["Read the counted parts: 4 on the log, 3 in the pond.", "Children count the grass: 3.", "Sweep all 3 places: 10 in all."],
+                 say="“4 here. 3 there. How many there? How many in all?”", student="“There are 4 here, 3 there and 3 there. There are 10 in all.”",
+                 ell="Frame: “There are ___ there.” Point for “here” and “there”.", tier2="Put 10 counters in 3 hoops: 4, 3 and 3. Count each hoop.",
+                 watch="Saying 7 for the grass (counts the log and pond again). Response: “Only the grass. Touch each duck on the grass.”",
+                 stuck="Reteach the prerequisite: count a small group: touch each duck once and say one number for each. The last number is how many.",
+                 tools=[PW3(4, 3, 3), TF(10)]),
+            _three(4, 3, 3),
+            best=[_M3(4, 3, 3), _P3(4, 3, 3), _TF(4, 6)], tools=(_M3(4, 3, 3, kind="counter"), _TF(4, 6)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many on the grass on your fingers.', choices=[2, 3, 4], answer=3,
+                          correct_when='Shows 3 (fingers or the 3 card): “There are 4 here, 3 there and 3 there. There are 10 in all.”',
+                          tool={'k': 'partmat', 'whole': 10, 'parts': [4, 3, 3], 'start': 'parts', 'kind': 'duck'}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row: count the ducks in each place, circle how many in all (2, 3, 5; then 1, 6, 3 and 3, 4, 3)
+def _ducks(a, c, d, cards, at):
+    prob = dict(stars=1, prompt="Count the ducks in each place. Circle how many in all.",
+                svg=stack(scene(a, c, d, W=400, H=260, s=28), numcards(cards, w=60, h=72, fs=46), gap=16), a="10")
+    note = dict(intro=f"In this problem we count the ducks in 3 places: {a}, {c} and {d}.", point=f"★ {a}, {c} and {d} make 10 in all. Count every duck.",
+                steps=[f"Count the log: {a}.", f"Count the pond: {c}.", f"Count the grass: {d}.", "Count all: 10. Circle 10."],
+                tell="“Count every duck.”", ell="Frame: “There are 10 in all.”", tier2="Put a counter on each duck as you count.",
+                watch=f"Circling {max(a, c, d)} (one part). Response: “That is one place. In all means every duck.”",
+                stuck="Reteach the prerequisite: count to 10: touch each duck once and say one number for each. The last number is how many.",
+                tools=[PW3(a, c, d), TF(10)])
+    add_problem(L, "youdo", prob, note, _three(a, c, d), best=[_P3(a, c, d), _M3(a, c, d), _TF(a, 10 - a)], tools=(_M3(a, c, d, kind="counter"), _TF(a, 10 - a)),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=sorted(cards), answer=10,
+                              correct_when='Points to or taps 10: 10', tool={'k': 'partwhole', 'whole': 10, 'parts': [a, c, d]}),
+                at=at)
+
+
+_ducks(1, 6, 3, [3, 6, 10], 1)
+_ducks(3, 4, 3, [4, 10, 3], 2)
+# PK4 sheet page 2 holds 2 You Do problems beside the exit ticket: the first 2 ★ are on the sheet, the third ★ starts Extra Practice
+_C = "Reteach the prerequisite: count to 10: touch each duck once and say one number for each. The last number is how many."
+_G = "Reteach the prerequisite: how many more make 10: put counters on a ten frame and count the empty boxes."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, _C)],
+    "ido": [(None, _C), (None, _C)],
+    "wedo": [(None, None), (None, _C), (None, "Reteach the prerequisite: zero: an empty plate has 0. Show an empty hand: none."), (None, _G), (None, _G)],
+    "youdo": [(None, _C), (None, None), (None, None), (None, "Reteach the prerequisite: color by number: color 2 boxes red, then count the rest."), (None, _G), (None, _C)],
+    "exit": [("“Tell me: how many here, how many there and there? How many in all?”", _C)],
+})
+for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "Circle how many in all" (all that fit beside the exit ticket)

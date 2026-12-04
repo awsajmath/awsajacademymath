@@ -425,7 +425,7 @@ _KIND = {"ball": ("ball", "balls"), "car": ("car", "cars"), "apple": ("apple", "
 def _story(name, he, kind, n, stars=None, done=False):
     """the I Do 1 type: a 1 more story with objects in fives (the new one in a yellow ring). done: the first step is written."""
     one, many = _KIND[kind]
-    work = (fr(f"{n} {many} and 1 more.") if done else "") + fr(f"1 more than {n} is {{B}}.")
+    work = fr((f"{n} and 1 more. " if done else "") + f"1 more than {n} is {{B}}.")   # one line, so the slide does not clip
     p = dict(prompt=f"{name} has {n} {many}. {he} gets 1 more {one}. How many {many} now?", svg=objs(kind, n, add=1), work=work, a=f"1 more than {n} is {n + 1}.")
     if stars: p["stars"] = stars
     best = [{"k": "tenframe", "count": n, "frames": 2}, {"k": "numbertrack", "from": n - 3, "to": min(20, n + 4), "hide": [n + 1], "marker": n},
@@ -439,12 +439,12 @@ def _story(name, he, kind, n, stars=None, done=False):
 _ON = "Reteach the prerequisite: 1 more within 10. Put 6 counters on a ten frame, add 1, count on: 6, 7."
 _BK = "Reteach the prerequisite: 1 less within 10. Put 8 counters on a ten frame, take 1, count back: 8, 7."
 _F5 = "Reteach the prerequisite: count in fives. Touch each row of 5: 5, 10, 15."
-# decision 7: a partly worked We Do 1 (the I Do 1 type): Aisha's 16 balls; the first line is written, students write 17
+# decision 7: a partly worked We Do 1 (the I Do 1 type): Aisha's 16 balls; the first step is written, students write 17
 p, sup, best, tools, np = _story("Aisha", "She", "ball", 16, done=True)
-p["notes"] = "Partly worked: the first line (16 balls and 1 more) is written. Students count on and write 17."
+p["notes"] = "Partly worked: the first step (16 and 1 more) is written. Students count on and write 17."
 add_problem(L, "wedo", p,
             dict(intro="In this problem we finish the last step.", point="16 balls and 1 more is the next number: 17.",
-                 steps=["Read the first line together: 16 balls and 1 more.", "Count in fives: 5, 10, 15, 16. Touch the new ball: 17.", "Students write 17 in the box."],
+                 steps=["Read the first step together: 16 and 1 more.", "Count in fives: 5, 10, 15, 16. Touch the new ball: 17.", "Students write 17 in the box."],
                  say="“Aisha has 16 balls. She gets 1 more. 16 ... ?”", student="“1 more than 16 is 17.”",
                  ell="Point to the yellow ring: “new, 1 more.” Frame: “1 more than 16 is ___.”", tier2="Take 16 cubes and add 1 cube.",
                  watch="Writing 16 (not adding). Response: “Aisha gets 1 more. Count the new ball too.”", stuck=_F5, tools=[{"k": "tenframe", "count": 16, "frames": 2}, NT(13, 20, marker=16)]),

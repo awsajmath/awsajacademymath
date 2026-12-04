@@ -358,3 +358,71 @@ set_nopencil(L, {
         dict(mode='build', prompt='Show the set with more, then show the set with fewer.', correct_when='Builds it: the 5 yellow ducks: more; the 2 blue ducks: fewer. “This set has more.”', tool={'k': 'matchline', 'a': 5, 'b': 2, 'kind_a': 'duck', 'kind_b': 'duck'}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+import svg  # noqa: E402
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _lined_matched(a, b, s=72, gap=24):
+    """two sets lined up one under the other, with the matching already done: a dashed line joins each pair."""
+    pic = lined(a, b, s=s, gap=gap)
+    k = min(a[1], b[1])
+    lines = "".join(f'<line x1="{4+s/2+i*(s+gap)}" y1="{4+s}" x2="{4+s/2+i*(s+gap)}" y2="{4+s+30}" stroke="{BLU}" stroke-width="4" stroke-dasharray="6 4"/>'
+                    for i in range(k))
+    return pic.replace("</svg>", lines + "</svg>")
+
+
+# decision 7: a partly worked We Do 1 (the I Do 2 type): the cars and teddies are lined up and matched; children say which set has more
+add_problem(L, "wedo", dict(prompt="Line them up. Which set has more?", svg=_lined_matched(("car", 3), ("teddy", 5)),
+                            a="more teddies; fewer cars",
+                            notes="Partly worked: the sets are lined up and each car is matched to a teddy. Children look at the 2 teddies with no car and say which set has more. "
+                                  "ASK: 'Does every teddy have a car?' (no) All say: 'There are more teddies. There are fewer cars.'"),
+            dict(intro="In this problem we finish the last step.", point="Each car is matched to a teddy. 2 teddies have no car, so there are more teddies.",
+                 steps=["The sets are lined up, one under one.", "Each car has a line to a teddy.", "Children point to the teddies with no car and say: more teddies."],
+                 say="“Does every teddy have a car? Which set has some left over?”", student="“There are more teddies. There are fewer cars.”",
+                 ell="Frame: “There are more ___.” Hands wide for “more”.", tier2="Line up 3 toy cars and 5 teddies (or cubes), one under one.",
+                 watch="Choosing the cars (they look bigger). Response: “Look for the ones with no partner. Which set has some left over?”",
+                 stuck="Reteach the prerequisite: match one to one: give each child a cup. “Does every child have a cup? Who has none?”",
+                 tools=[CMP(3, 5), OB(("car", 3, None), ("teddy", 5, None))]),
+            _S(["Put 3 toy cars in a line.", "Put 5 teddies (or cubes) under them, one under one.", "2 teddies have no car."], ["Draw 3 dots, then 5 dots under them.", "Join them. Ring the 2 with no partner."],
+               "“The teddies have some left over, so there are more teddies.”", [OB(("car", 3, None), ("teddy", 5, None)), CMP(3, 5)]),
+            best=[b.ML(3, 5, "car", "teddy"), b.OBI(("car", 3), ("teddy", 5)), b.CMP(3, 5)], tools=(b.OBI(("car", 3), ("teddy", 5)), b.ML(3, 5, "dot", "dot")),
+            nopencil=dict(mode='point', prompt='Point to the set that has more.', choices=['top', 'bottom'], answer='bottom', at='bottom',
+                          correct_when='Points to the teddies (bottom): more teddies; fewer cars', tool={'k': 'matchline', 'a': 3, 'b': 5, 'kind_a': 'car', 'kind_b': 'teddy'}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row: circle the set with more (apples 3 and 6, then balls 5 and 2, cars 2 and 4 new)
+def _more(kind, plural, top, bot, col, at):
+    big, where = (top, "top") if top > bot else (bot, "bottom")
+    small = min(top, bot)
+    prob = dict(stars=1, prompt="Circle the set with more.", svg=_w(rows2((kind, top, col), (kind, bot, col))), a=f"the set of {big} {plural} ({where})")
+    note = dict(intro=f"In this problem we compare {top} {plural} and {bot} {plural}.", point=f"★ {big} {plural} is more than {small}. Line them up: the set with some left over has more.",
+                steps=["Look at the 2 sets.", "Match each one on top to one below.", "Some have no partner: that set has more.", f"Circle the {where} set."],
+                tell="“Which set has some left over?”", ell=f"Frame: “This set has more {plural}.”", tier2=f"Build the 2 sets with counters: {top} and {bot}. Line them up.",
+                watch="Circling the set with fewer. Response: “More means a lot. Match them. Which set has some left over?”",
+                stuck="Reteach the prerequisite: match one to one: give each child a cup. “Does every child have a cup? Who has none?”",
+                tools=[CMP(top, bot), OB((kind, top, None), (kind, bot, None))])
+    sup = _S([f"Build the 2 sets with counters: {top} and {bot}.", "Line them up, one under one.", f"{big - small} counters have no partner."],
+             [f"Join each {kind} on top to a {kind} below.", "Ring the set with some left over."], f"“{big} {plural} have some left over: more.”", [OB((kind, top, None), (kind, bot, None)), CMP(top, bot)])
+    add_problem(L, "youdo", prob, note, sup, best=[b.ML(top, bot, kind, kind), b.CT(top, bot), b.OBI((kind, top), (kind, bot))],
+                tools=(b.ML(top, bot, "counter", "counter"), b.ML(top, bot, kind, kind)),
+                nopencil=dict(mode='point', prompt='Point to the set with more.', choices=['top', 'bottom'], answer=where, at=where,
+                              correct_when=f'Points to the set of {big} {plural} ({where})', tool={'k': 'matchline', 'a': top, 'b': bot, 'kind_a': kind, 'kind_b': kind}),
+                at=at)
+
+
+_more("ball", "balls", 5, 2, BLU, 1)
+_more("car", "cars", 2, 4, None, 2)
+# PK4 sheet page 2 holds 2 You Do problems beside the exit ticket: the first 2 ★ are on the sheet, the third ★ starts Extra Practice
+_M1 = "Reteach the prerequisite: match one to one: give each child a cup. “Does every child have a cup? Who has none?”"
+_L1 = "Reteach the prerequisite: lots and not many: show a big pile and 2 cubes. Hands wide for “lots”, close for “not many”."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: the same: hold up a red sock. Find another red sock. “The same color.”")],
+    "ido": [(None, _L1), (None, _M1)],
+    "wedo": [(None, None), (None, _M1), (None, _M1), (None, _M1), (None, _M1)],
+    "youdo": [(None, _M1), (None, None), (None, None), (None, _M1), (None, _M1), (None, _M1)],
+    "exit": [("“Show me the set with more. Now show me the set with fewer.”", _L1)],
+})
+for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "Circle the set with more." (all that fit beside the exit ticket)
