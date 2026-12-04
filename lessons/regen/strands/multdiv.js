@@ -5,22 +5,23 @@
  * and uses the helpers in Regen.kit. In node: require('./strands/multdiv.js') after
  * require('./regen.js'); in the browser: <script src="strands/multdiv.js"> after regen.js.
  *
+ * Type names are prefixed multdiv_ (handoff/regen-strands/README.md). Short names below.
  * Types (all number, picture or model problems; word problems come later from checked banks):
- *   mdgroups    equal groups: how many in all?                       G1 to G3
- *   mdarray     arrays: write the multiplication for the rows          G2 to G3
- *   mdshare     share into equal groups / put into groups of           G1 to G3
- *   mddouble    double and halve                                       K to G2
- *   mdfact      times-table facts, × and ÷ (tables 2 to 12)            G2 to G4
- *   mdmissing   missing number in a × or ÷ fact                        G2 to G4
- *   mdcompare   <, > or = with × and ÷ (reasoning about multiplication) G2 to G3
- *   mdtens      × and ÷ with multiples of 10, 100, 1,000 (2 steps)     G3 to G5
- *   mdcolumn    column multiplication (up to 4-digit × 2-digit)        G3 to G5
- *   mdarea      area model multiplication                              G3 to G4
- *   mddivide    short division, then long division (no remainder)      G3 to G5
- *   mdremainder division with a remainder                              G3 to G5
- *   mdfactors   find all the factors                                   G3 to G5
- *   mdorderops  order of operations, with brackets                     G5
- *   mdmachine   function machines (1 and 2 steps, forward and back)    G4 to G5
+ *   multdiv_groups    equal groups: how many in all?                       G1 to G3
+ *   multdiv_array     arrays: write the multiplication for the rows          G2 to G3
+ *   multdiv_share     share into equal groups / put into groups of           G1 to G3
+ *   multdiv_double    double and halve                                       K to G2
+ *   multdiv_fact      times-table facts, × and ÷ (tables 2 to 12)            G2 to G4
+ *   multdiv_missing   missing number in a × or ÷ fact                        G2 to G4
+ *   multdiv_compare   <, > or = with × and ÷ (reasoning about multiplication) G2 to G3
+ *   multdiv_tens      × and ÷ with multiples of 10, 100, 1,000 (2 steps)     G3 to G5
+ *   multdiv_column    column multiplication (up to 4-digit × 2-digit)        G3 to G5
+ *   multdiv_area      area model multiplication                              G3 to G4
+ *   multdiv_divide    short division, then long division (no remainder)      G3 to G5
+ *   multdiv_remainder division with a remainder                              G3 to G5
+ *   multdiv_factors   find all the factors                                   G3 to G5
+ *   multdiv_orderops  order of operations, with brackets                     G5
+ *   multdiv_machine   function machines (1 and 2 steps, forward and back)    G4 to G5
  * × and ÷ by 10, 100, 1,000 use the CPV type times10 (hops); counting in steps uses sequence.
  *
  * Pictures follow the lessons' own models (lessons/_kit/defs/_g2_mult.py groups and plates,
@@ -188,7 +189,7 @@
 
   // ---- 1. equal groups: how many in all?
   // tiers: the total grows (2 to 10 groups of 2 to 10)
-  D.mdgroups = {
+  D.multdiv_groups = {
     label: 'Equal groups: how many in all?', grades: ['G1', 'G2', 'G3'],
     defaults: { G1: 1, G2: 2, G3: 3 },
     tiers: function () {
@@ -201,7 +202,7 @@
         if (tot < t.lo || tot > t.hi || n === k) continue;
         return { n: n, k: k, ctx: Math.floor(r() * 1e9) };
       }
-      throw new Error('mdgroups');
+      throw new Error('multdiv_groups');
     },
     build: function (v, P) {
       var tot = v.n * v.k, r = mulberry(v.ctx || 1), box = v.k > 6;
@@ -220,7 +221,7 @@
   };
 
   // ---- 2. arrays: write the multiplication for the rows
-  D.mdarray = {
+  D.multdiv_array = {
     label: 'Arrays: write the multiplication', grades: ['G2', 'G3'],
     defaults: { G2: 1, G3: 2 },
     tiers: function () {
@@ -232,7 +233,7 @@
         if (tot < t.lo || tot > t.hi || rows === cols || rows > 10) continue;
         return { rows: rows, cols: cols };
       }
-      throw new Error('mdarray');
+      throw new Error('multdiv_array');
     },
     build: function (v) {
       var tot = v.rows * v.cols;
@@ -249,7 +250,7 @@
   };
 
   // ---- 3. share into equal groups (kind share) or put into groups of k (kind group)
-  D.mdshare = {
+  D.multdiv_share = {
     label: 'Share or group equally', grades: ['G1', 'G2', 'G3'],
     defaults: { G1: 1, G2: 2, G3: 3 },
     tiers: function () {
@@ -262,7 +263,7 @@
         if (tot < t.lo || tot > t.hi || n === k) continue;
         return { n: n, k: k, kind: kind, ctx: Math.floor(r() * 1e9) };
       }
-      throw new Error('mdshare');
+      throw new Error('multdiv_share');
     },
     build: function (v, P) {
       var tot = v.n * v.k, r = mulberry(v.ctx || 1), steps;
@@ -293,7 +294,7 @@
 
   // ---- 4. double and halve (params.op 'double' | 'half')
   function dclass(n) { return n <= 5 ? 0 : n <= 10 ? 1 : n <= 19 ? 2 : n % 10 === 0 ? 3 : 4; }
-  D.mddouble = {
+  D.multdiv_double = {
     label: 'Double and halve', grades: ['K', 'G1', 'G2'],
     defaults: { K: 1, G1: 2, G2: 3 },
     tiers: function () {
@@ -334,7 +335,7 @@
 
   // ---- 5. times-table facts (params.table 2..12, params.op '×' | '÷')
   function aClass(a) { return a <= 5 ? 0 : a <= 10 ? 1 : 2; }
-  D.mdfact = {
+  D.multdiv_fact = {
     label: 'Times-table facts', grades: ['G2', 'G3', 'G4'],
     defaults: { G2: 1, G3: 2, G4: 2 },
     tiers: function () {
@@ -369,7 +370,7 @@
   };
 
   // ---- 6. missing number in a fact (params.table)
-  D.mdmissing = {
+  D.multdiv_missing = {
     label: 'Missing number in a × or ÷ fact', grades: ['G2', 'G3', 'G4'],
     defaults: { G2: 1, G3: 2, G4: 3 },
     tiers: function () {
@@ -407,7 +408,7 @@
   };
 
   // ---- 7. <, > or = with × and ÷
-  D.mdcompare = {
+  D.multdiv_compare = {
     label: 'Compare × and ÷ with <, > or =', grades: ['G2', 'G3'],
     defaults: { G2: 1, G3: 2 },
     tiers: function () { return [{ kind: 'swap', simple: 1 }, { kind: 'shared', simple: 1 }, { kind: 'whole' }, { kind: 'calc' }]; },
@@ -431,7 +432,7 @@
         }
         return { L: L, R: R };
       }
-      throw new Error('mdcompare');
+      throw new Error('multdiv_compare');
     },
     build: function (v) {
       var lv = val(v.L), rv = val(v.R), sym = lv > rv ? '>' : lv < rv ? '<' : '=';
@@ -457,7 +458,7 @@
   function val(e) { return e[1] === '×' ? e[0] * e[2] : e[0] / e[2]; }
 
   // ---- 8. × and ÷ with multiples of 10, 100, 1,000, in 2 steps (params.op)
-  D.mdtens = {
+  D.multdiv_tens = {
     label: '× and ÷ with multiples of 10, 100, 1,000', grades: ['G3', 'G4', 'G5'],
     defaults: { G3: 1, G4: 2, G5: 3 },
     defaultTier: function (P) { return { G3: 1, G4: 2, G5: 3 }[P.grade]; },
@@ -470,7 +471,7 @@
         if (a % 10 === 0 || a === b) continue;
         return { a: a, b: b, z: t.z, op: P.op || '×' };
       }
-      throw new Error('mdtens');
+      throw new Error('multdiv_tens');
     },
     build: function (v) {
       var f = Math.pow(10, v.z), B = v.b * f, prod = v.a * B, hop = v.z + (v.z > 1 ? ' places' : ' place');
@@ -499,7 +500,7 @@
   function carries(a, m) { // does a × m (1 digit) regroup?
     var s = String(a); for (var i = 0; i < s.length; i++) if (Number(s[i]) * m >= 10) return true; return false;
   }
-  D.mdcolumn = {
+  D.multdiv_column = {
     label: 'Column multiplication', grades: ['G3', 'G4', 'G5'],
     defaults: { G3: 1, G4: 3, G5: 5 },
     tiers: function () {
@@ -514,7 +515,7 @@
         if (t.B === 2 && b % 10 === 0) continue;
         return { a: a, b: b };
       }
-      throw new Error('mdcolumn');
+      throw new Error('multdiv_column');
     },
     build: function (v) {
       var p = v.a * v.b, width = nd(p), steps = [];
@@ -547,7 +548,7 @@
   function noCarry(a, b) { var s = String(a), out = ''; for (var i = 0; i < s.length; i++) out += String((Number(s[i]) * b) % 10); return Number(out); }
 
   // ---- 10. area model
-  D.mdarea = {
+  D.multdiv_area = {
     label: 'Area model multiplication', grades: ['G3', 'G4'],
     defaults: { G3: 1, G4: 2 },
     tiers: function () {
@@ -563,7 +564,7 @@
         }
         return { a: a, b: b };
       }
-      throw new Error('mdarea');
+      throw new Error('multdiv_area');
     },
     build: function (v) {
       var ta = v.a - v.a % 10, oa = v.a % 10, cols = [ta, oa], rows = v.b >= 10 ? [v.b - v.b % 10, v.b % 10] : [v.b];
@@ -589,7 +590,7 @@
     for (var i = 0; i < s.length; i++) { var x = rem * 10 + Number(s[i]); rem = x % d; if (rem && i < s.length - 1) any = true; if (i === 0 && x < d) any = true; }
     return any;
   }
-  D.mddivide = {
+  D.multdiv_divide = {
     label: 'Short and long division', grades: ['G3', 'G4', 'G5'],
     defaults: { G3: 1, G4: 3, G5: 5 },
     tiers: function () {
@@ -605,7 +606,7 @@
         if (t.B === 2 && d % 10 === 0) continue;
         return { n: n, d: d };
       }
-      throw new Error('mddivide');
+      throw new Error('multdiv_divide');
     },
     build: function (v) {
       var q = v.n / v.d, s = String(v.n), steps = [], rem = 0, started = false;
@@ -631,7 +632,7 @@
   };
 
   // ---- 12. division with a remainder
-  D.mdremainder = {
+  D.multdiv_remainder = {
     label: 'Division with remainders', grades: ['G3', 'G4', 'G5'],
     defaults: { G3: 1, G4: 3, G5: 4 },
     tiers: function () {
@@ -646,7 +647,7 @@
         if (t.A === 2 && !t.pic && q > 12) continue;
         return { n: n, d: d, pic: !!t.pic };
       }
-      throw new Error('mdremainder');
+      throw new Error('multdiv_remainder');
     },
     build: function (v) {
       var q = Math.floor(v.n / v.d), rm = v.n % v.d, steps;
@@ -668,7 +669,7 @@
   };
 
   // ---- 13. all the factors of a number
-  D.mdfactors = {
+  D.multdiv_factors = {
     label: 'Find all the factors', grades: ['G3', 'G4', 'G5'],
     defaults: { G3: 1, G4: 1, G5: 2 },
     tiers: function () { return [{ lo: 6, hi: 20, simple: 1 }, { lo: 21, hi: 50, simple: 1 }, { lo: 51, hi: 100, simple: 1 }]; },
@@ -692,7 +693,7 @@
   };
 
   // ---- 14. order of operations (G5)
-  D.mdorderops = {
+  D.multdiv_orderops = {
     label: 'Order of operations', grades: ['G5'],
     defaults: { G5: 1 },
     tiers: function () { return [{ kind: 'mix2', simple: 1 }, { kind: 'mix3', simple: 1 }, { kind: 'br2', simple: 1 }, { kind: 'br3', simple: 1 }]; },
@@ -716,7 +717,7 @@
         if (ans <= 0 || ans > 400) continue;
         return { e: e, s: s, kind: t.kind };
       }
-      throw new Error('mdorderops');
+      throw new Error('multdiv_orderops');
     },
     build: function (v) {
       var first = /\(/.test(v.e) ? 'Brackets first, from the inside out.' : '× and ÷ first, from left to right.';
@@ -742,7 +743,7 @@
   }
 
   // ---- 15. function machines (G4, G5)
-  D.mdmachine = {
+  D.multdiv_machine = {
     label: 'Function machines', grades: ['G4', 'G5'],
     defaults: { G4: 1, G5: 1 },
     tiers: function () { return [{ steps: 1, back: false, simple: 1 }, { steps: 2, back: false, simple: 1 }, { steps: 1, back: true, simple: 1 }, { steps: 2, back: true, simple: 1 }]; },
@@ -761,7 +762,7 @@
         if (rules.some(function (rl) { return rl[1] === (t.back ? input : x); })) continue;
         return { input: input, rules: rules, output: x, back: t.back };
       }
-      throw new Error('mdmachine');
+      throw new Error('multdiv_machine');
     },
     build: function (v) {
       var steps = [], chain = [v.input];
@@ -789,8 +790,32 @@
     }
   };
 
+  // ------------------------------------------------------------ the lessons' own problems (Original, for the demo)
+  function demo(type, label, grade, tier, values, src, extra) {
+    (D[type].demo = D[type].demo || []).push({ label: label, params: Object.assign({ grade: grade, tier: tier }, extra || {}), values: values, src: src });
+  }
+  demo('multdiv_groups', 'G2, 3 groups of 5', 'G2', 1, { n: 3, k: 5 }, 'Grade 2 · Multiplication: equal groups · I Do 1');
+  demo('multdiv_array', 'G2, 4 rows of 6', 'G2', 1, { rows: 4, cols: 6 }, 'Grade 2 · Use arrays · You Do 1');
+  demo('multdiv_share', 'G3, share 24 into 6', 'G3', 2, { n: 6, k: 4, kind: 'share' }, 'Grade 3 · Multiply and divide by 6 · We Do 1', { kind: 'share' });
+  demo('multdiv_share', 'G2, groups of 3', 'G2', 1, { n: 4, k: 3, kind: 'group' }, 'Grade 2 · The 3 times-table · You Do 1 (groups of 3)', { kind: 'group' });
+  demo('multdiv_double', 'G2, double 6', 'G2', 1, { n: 6, op: 'double' }, 'Grade 2 · Doubling and halving · We Do 1', { op: 'double' });
+  demo('multdiv_double', 'G2, half of 10', 'G2', 1, { n: 5, op: 'half' }, 'Grade 2 · Doubling and halving · Exit ticket 2', { op: 'half' });
+  demo('multdiv_fact', 'G3, 7 × 6', 'G3', 2, { a: 7, t: 6, op: '×', pic: false }, 'Grade 3 · Multiply and divide by 6 · You Do 3', { table: 6, op: '×' });
+  demo('multdiv_fact', 'G3, 90 ÷ 9', 'G3', 2, { a: 10, t: 9, op: '÷', pic: false }, 'Grade 3 · Multiply and divide by 9 · You Do 3', { table: 9, op: '÷' });
+  demo('multdiv_missing', 'G2, [] × 4 = 28', 'G2', 2, { a: 7, t: 4, form: 'mul' }, 'Grade 2 · The 4 times-table · You Do 6', { table: 4 });
+  demo('multdiv_compare', 'G2, 5 × 6 and 4 × 6', 'G2', 1, { L: [5, '×', 6], R: [4, '×', 6] }, 'Grade 2 · Reasoning about multiplication · We Do 2');
+  demo('multdiv_tens', 'G4, 12 × 20', 'G4', 3, { a: 12, b: 2, z: 1, op: '×' }, 'Grade 4 · Multiples of 10, 100 and 1,000 · We Do 1', { op: '×' });
+  demo('multdiv_tens', 'G4, 6,400 ÷ 200', 'G4', 4, { a: 32, b: 2, z: 2, op: '÷' }, 'Grade 4 · Multiples of 10, 100 and 1,000 · We Do 3', { op: '÷' });
+  demo('multdiv_column', 'G4, 4,132 × 6', 'G4', 3, { a: 4132, b: 6 }, 'Grade 4 · Multiply up to a 4-digit number by a 1-digit number · You Do 5');
+  demo('multdiv_area', 'G4, 42 × 32', 'G4', 2, { a: 42, b: 32 }, 'Grade 4 · Multiply 2-digit by 2-digit (area model) · We Do 1');
+  demo('multdiv_divide', 'G4, 756 ÷ 6', 'G4', 2, { n: 756, d: 6 }, 'Grade 4 · Short division · We Do 2');
+  demo('multdiv_remainder', 'G4, 27 ÷ 4', 'G4', 0, { n: 27, d: 4, pic: true }, 'Grade 4 · Divide with remainders · You Do 1');
+  demo('multdiv_factors', 'G4, factors of 45', 'G4', 1, { n: 45 }, 'Grade 4 · Factors · We Do 3');
+  demo('multdiv_orderops', 'G5, 4 + 3 × 5', 'G5', 0, { e: '4 + 3 × 5', s: [['3 × 5', 15], ['4 + 15', 19]], kind: 'mix2' }, 'Grade 5 · Order of operations · You Do 1');
+  demo('multdiv_machine', 'G5, input 3, × 5, + 4', 'G5', 1, { input: 3, rules: [['×', 5], ['+', 4]], output: 19, back: false }, 'Grade 5 · 2-step function machines · Exit ticket 1');
+
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
-  var api = { strand: 'multiplication-division-operations', types: Object.keys(D), defs: D };
+  var api = { strand: 'multdiv', strandId: 'multiplication-division-operations', types: Object.keys(D), defs: D };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   if (root) { root.RegenStrands = root.RegenStrands || {}; root.RegenStrands.multdiv = api; }
 })(typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : this));
