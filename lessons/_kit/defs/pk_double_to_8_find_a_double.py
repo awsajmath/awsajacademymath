@@ -5,6 +5,9 @@ hands of 2: double, "Double 2 is 4"; 1 carrot and 3 carrots: not double; a dice 
 know?), the step page and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_a import side, stack, numcards, numcard, hand, grid_of, line_of, pot, one
+from defs._hands import ahand as _ahand  # the approved hand set (picture fixes, 4 Dec)
+from defs._img import as_image
+ahand = lambda n, s=150, tone=None, side="R": as_image(_ahand(n, s=s, tone=tone, side=side))
 from defs._w07_k import _w
 from defs._pk_b4 import V, W, F, die, attach, domino, thumbs, arrow, tenframe, jug, shape
 
@@ -43,7 +46,7 @@ L = dict(
         stem="Double ___ is ___.",
     ),
     ido=[
-        dict(prompt="Double or not double?", svg=_dbl(hand(2, s=130), side(hand(2, s=130), hand(2, s=130), gap=10)),
+        dict(prompt="Double or not double?", svg=_dbl(ahand(2, s=150, tone="light"), side(ahand(2, s=150, tone="brown", side="L"), ahand(2, s=150, tone="brown"), gap=10)),
              a="double: 2 and 2 are the same. “Double 2 is 4.”",
              notes="Hold up 2 fingers. Then 2 on each hand. ASK: 'Is it the same and the same again?' (Yes: thumbs up.) "
                    "Count all: 4. All say: 'Double 2 is 4.'"),
@@ -77,7 +80,7 @@ L = dict(
     ],
 )
 L["warm4"] = [
-    W("How many fingers?", hand(3, s=140), "3", "How many fingers?", "Number", "fluency"),
+    W("How many fingers?", ahand(3, s=150, tone="dark"), "3", "How many fingers?", "Number", "fluency"),
     W("7 counters. 1 more. Circle how many.", stack(tenframe(7, s=40), one("counter", 40, "#3f9b3a"), numcards([6, 7, 8], w=50, h=58, fs=40, gap=14, write=False), gap=10),
       "8", "7 counters. 1 more. Circle how many.", "Number", "last week"),
     W("Circle the <b>full</b> jug.", side(F(jug(water=1, w=110, h=140)), F(jug(water=0.4, w=110, h=140)), gap=24), "the jug on the left", "Circle the full jug.", "Capacity", "last month"),
