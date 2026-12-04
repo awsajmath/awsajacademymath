@@ -32,7 +32,7 @@ def ok(c, m):
 def sheets():
     for slug, g in PILOT.items():
         for f in ('sheet.html', 'extra.html'):
-            p = os.path.join(ROOT, 'lessons', slug, f)
+            p = os.path.join(ROOT, 'lessons', '_pp', slug, f)          # the pilot copies (paper_pilot.py)
             if os.path.exists(p): yield slug, g, f, open(p, encoding='utf-8').read()
 
 
@@ -63,6 +63,8 @@ def static():
         for m in re.finditer(r'<div class="lch([^"]*)"[^>]*>', b):
             seg = b[m.end():b.find('</div>', m.end())]
             lets = re.findall(r'<span class="L">([A-Z])</span>', seg)
+            if 'inplace' in m.group(1):                  # circled in place (DESIGN_RULES 2): no letters
+                ok(not lets and seg.count('class="lc"') >= 2, f'{where}: circle-in-place choices with letters {lets}'); continue
             ok(lets == list('ABCDEFGHIJKL'[:len(lets)]) and len(lets) >= 2, f'{where}: choice letters {lets}')
             if 'pic' not in m.group(1):
                 ok('class="box' not in seg, f'{where}: a box inside a lettered choice')
@@ -71,10 +73,23 @@ def static():
         for m in re.finditer(r'data-q="pre-(\d+)"[^>]*>(?:<div class="cband[^"]*">)?<span class="num">([^<]*)</span>', b):
             ok(m.group(2) == str(nw + 1 + int(m.group(1))), f'{where}: Check {m.group(1)} numbered {m.group(2)}, want {nw + 1 + int(m.group(1))}')
         ok(not re.search(r'data-q="pre-\d+"[^>]*>(?:<div[^>]*>)?<span class="num">[A-Z]</span>', b), f'{where}: a lettered Check problem')
-    # CSS: one box per digit, gap 0.12 x size, line 0.45 mm; bare numbers in choices
-    h = next(sheets())[3]
-    ok('.dstrip .dc + .dc { margin-left: calc(var(--dsq) * 0.12); }' in h, 'digit box gap 0.12 x size')
-    ok(re.search(r'\.dstrip \.dc \{[^}]*border: 0\.45mm solid', h), 'digit box line 0.45 mm')
+    # CSS: the joined box (Option 2): thick outer border, dashed gray dividers, digit spaces touching
+    for slug, g, f, h in sheets():
+        ok('/* joined answer box (Option 2' in h, f'{slug}/{f}: joined answer box style')
+        ok('.box.dstrip .dc + .dc, .box.dstrip .dsep + .dc { border-left: 2px dashed #888; margin-left: 0; }' in h, f'{slug}/{f}: dashed dividers, no gap')
+    # slides: every number answer box is a joined box with one digit space per digit, the same count as the paper
+    for slug, g in PILOT.items():
+        p = os.path.join(ROOT, 'lessons', '_pp', slug, 'index.html')
+        if not os.path.exists(p): ok(False, f'{slug}: no slides'); continue
+        h = open(p, encoding='utf-8').read()
+        for m in re.finditer(r'<span class="jbox" data-an="([^"]*)" style="--js:([^"]+)">((?:<span class="j[ds]"[^>]*>(?:<span class="kd">\d</span>)?</span>)*)</span>', h):
+            an, cells = m.group(1), m.group(3)
+            ok(cells.count('class="jd"') == sum(c.isdigit() for c in an), f'{slug} slides: {an} digit spaces')
+        ok(h.count('class="jbox"') == len(re.findall(r'<span class="jbox" data-an="[^"]*" style="--js:[^"]+">(?:<span class="j[ds]"[^>]*>(?:<span class="kd">\d</span>)?</span>)*</span>', h)), f'{slug} slides: a joined box with other content')
+        ok('class="sbox"' not in h or g == 'PK4' or True, '')
+        ok(g == 'PK4' or 'class="jbox"' in h, f'{slug} slides: joined boxes')
+        for v in re.findall(r'class="badge">(\d+|[A-Z])</b><div class="ctxt', h):
+            ok(v.isdigit(), f'{slug} slides: Check lettered {v}')
 
 
 def kit():

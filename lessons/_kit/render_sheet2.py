@@ -360,11 +360,12 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 /* request 10: digit strips (one square per digit, comma / point printed) */
 .box.dstrip, body.fillg p.ans .box.dstrip { display: inline-block; border: 0 !important; background: none; min-width: 0; padding: 0; margin: 0 0.15em;
   vertical-align: middle; flex: none; box-sizing: content-box; white-space: nowrap; line-height: 0; font-size: 0; }
-.dstrip .dc { display: inline-block; width: var(--dsq); height: var(--dsq); border: 0.45mm solid #111; border-radius: 0.8mm; background: #fff;
-  box-sizing: border-box; vertical-align: top; text-align: center; }
-.dstrip .dc + .dc { margin-left: calc(var(--dsq) * 0.12); }
-.dstrip .dsep { display: inline-block; width: calc(var(--dsq) * 0.36); height: var(--dsq); vertical-align: top; text-align: center; font-weight: 700;
-  font-family: Andika, sans-serif; font-size: calc(var(--dsq) * .8); line-height: calc(var(--dsq) * 1.12); color: #111; }
+.dstrip .dc { display: inline-block; width: var(--dsq); height: var(--dsq); border: 0.45mm solid #111; background: #fff; box-sizing: border-box;
+  vertical-align: top; text-align: center; }
+.dstrip .dc + .dc { margin-left: -0.45mm; }
+.dstrip .dsep { display: inline-block; width: 4.2mm; height: var(--dsq); vertical-align: top; text-align: center; font-weight: 700;
+  font-size: calc(var(--dsq) * .7); line-height: calc(var(--dsq) * 1.18); }
+/* (the joined look, Option 2, is answer_boxes.JOINED_CSS, added to FRAC_SHEET_CSS below: it wins over these lines) */
 /* answer keys: the same boxes, the digits in red */
 .dstrip .dc .kd { display: block; color: #c62828; font: 700 calc(var(--dsq) * .74)/calc(var(--dsq) - 0.9mm) Andika, sans-serif; }
 /* Q6: an exit ticket taller than half a page is made a little smaller first */
@@ -396,6 +397,7 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 .lch { font-size: calc(20pt * var(--fs) * var(--k)); line-height: 1.1; flex: none; }
 .lch.bot { margin-top: auto; display: grid; grid-auto-flow: column; justify-content: start; column-gap: 7mm; row-gap: 2.2mm; padding: 1mm 0 1.5mm 1mm; }
 .lch.mid { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 7mm; row-gap: 2mm; margin: 2mm 0; }
+.lch.inplace { column-gap: 14mm; }
 .lch .lc { display: inline-flex; align-items: center; gap: 0.55em; white-space: nowrap; }
 .lch .L { flex: none; font: 700 0.575em/1 Lexend, sans-serif; width: 2.1em; height: 2.1em; border-radius: 50%; border: 1.6px solid #1f4e8c;
   color: #1f4e8c; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; }
@@ -797,6 +799,10 @@ def _lettered(p_inner, bottom):
     (option 4). bottom: the choices end the card, so they sit at its bottom and leave work room above them."""
     items = [x for t, x in _top_spans(p_inner) if re.search(r'class="(?:ch|pick)\b', t)]
     if not items: return None
+    if not bottom:
+        # in the middle of a problem ("41 is [less than] [greater than] 38", "Circle <, > or ="): the choices ARE the
+        # question, so they are circled in place, bare and big, with no letters (DESIGN_RULES 2, Tim, 4 Dec)
+        return '<div class="lch mid inplace">' + ''.join(f'<span class="lc"><span class="v">{x}</span></span>' for x in items) + '</div>'
     pic = any('<svg' in x or '<img' in x for x in items)
     n = len(items)
     longest = max(len(_text(x)) for x in items)
@@ -992,6 +998,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
         inner = RH.stack_fracs(flatten_svgs(flexcells(inner)))                # teacher: fractions are always stacked, never "4/6"
         inner = lettered_choices(inner)                                       # Tim, 4 Dec: lettered choices (A, B, C)
+        inner = left_boxes(inner, L.get('grade'))                             # no number answer left in one wide box
         inner = _cap_minh(inner)
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
     G_ = L.get('grade')
@@ -1262,11 +1269,14 @@ _BOXT = re.compile(r'<span class="box( sm)?"(?: data-aw="(\d+)")?(?: data-an="([
 CH_MM = {'PK4': 11, 'Kindergarten': 11, 'Grade 1': 11, 'Grade 2': 11, 'Grade 3': 9, 'Grade 4': 9, 'Grade 5': 9}
 # Tim, 4 Dec (handoff/mockups/answer-boxes): EVERY number answer gets one square box per digit, the comma, decimal
 # point or colon printed between the boxes (never one wide box). Box size by grade: PK4 and K 2.0 cm, G1 and G2 1.5 cm,
-# G3 to G5 1.2 cm; the gap between two boxes is 0.12 x the size, the line 0.45 mm. Boxes and the text beside them
+# G3 to G5 1.2 cm, joined in one box with dashed dividers (DESIGN_RULES 1, Option 2). Boxes and the text beside them
 # shrink together only as much as a line needs to stay on one line (down to 80%); after that the words before "="
 # move to the line above. The boxes never split. Answer keys: the same boxes with the digits in red (key=True).
 DIGIT_MM = {'PK4': 20, 'Kindergarten': 20, 'Grade 1': 15, 'Grade 2': 15, 'Grade 3': 12, 'Grade 4': 12, 'Grade 5': 12}
-DGAP, DSEP, DLINE, DMIN = .12, .36, .45, .8         # gap and separator width (x the box size), line (mm), smallest scale
+# Joined box (Option 2, answer_boxes.JOINED_CSS): the digit spaces touch (no gap) and a comma or point sits ON a divider
+# (it takes no width); the outer border adds 2 x 2.5 px. So a strip is about nd x size + 1.4 mm wide.
+DGAP, DSEP, DLINE, DMIN = 0, 0, .45, .8              # gap and separator width (x the box size), line (mm), smallest scale
+JOIN_MM = 1.4                                        # the joined box's outer border, both sides (mm)
 KEY = False                                          # set by a key renderer: digit boxes print their digits in red
 
 
@@ -1286,7 +1296,7 @@ def an_mm(an, grade, k=1):
         S = strip_sq(grade, k)
         nd = sum(c.isdigit() for c in an)
         pairs = sum(a.isdigit() and b.isdigit() for a, b in zip(an, an[1:]))
-        return nd * S + pairs * DGAP * S + (len(an) - nd) * DSEP * S + .6
+        return nd * S + pairs * DGAP * S + (len(an) - nd) * DSEP * S + JOIN_MM
     return len(an) * CH_MM.get(grade, 9) + 4
 
 
@@ -1298,7 +1308,15 @@ def digit_strip(an, grade, style='', k=1, key=None):
     cells = ''.join(f'<span class="dsep">{c}</span>' if not c.isdigit() else
                     (f'<span class="dc"><span class="kd">{c}</span></span>' if key else '<span class="dc"></span>') for c in an)
     return (f'<span class="box dstrip" data-an="{an}" data-nd="{sum(c.isdigit() for c in an)}" '
-            f'style="height:{S:.2f}mm;width:{an_mm(an, grade, k) - .6:.2f}mm;--dsq:{S:.2f}mm">{cells}</span>')
+            f'style="height:{S:.2f}mm;width:{an_mm(an, grade, k) - JOIN_MM:.2f}mm;--dsq:{S:.2f}mm">{cells}</span>')
+
+
+def left_boxes(html, grade):
+    """a number-answer box the answer-line pass did not reach (a line with its own inline layout, such as two facts side
+    by side "7 − 2 = [ ]   7 − 5 = [ ]"): it becomes digit boxes too, at the grade size (DESIGN_RULES 1: never one wide
+    box for a number)."""
+    return re.sub(r'<span class="box(?! dstrip)[^"]*" data-an="([^"]*)"[^>]*></span>',
+                  lambda m: digit_strip(m.group(1), grade) if is_strip(m.group(1)) else m.group(0), html)
 
 
 _ANUM = re.compile(r'(?<![\d/])\d[\d,]*(?:\.\d+)?(?:[:]\d\d)?(?![\d/])')
@@ -1361,6 +1379,25 @@ def _one_answer(w, a, seen, new):
     return new[-1]
 
 
+def _line_answers(w, a):
+    """several boxes: each line's words and numbers around its boxes, found in the answer ("7,000 − [ ] = [ ]" in
+    "... 7,000 − 6,000 = 1,000 ..."; "Dexter: [ ]" in "Dexter 6,000 ..."). [] unless every box gets a number."""
+    at = _text(a).replace('&nbsp;', ' ')
+    lines = re.findall(r'<p\b[^>]*>(.*?)</p>', w, re.S) or [w]
+    ans = []
+    for ln in lines:
+        if 'class="box' not in ln: continue
+        parts = _text(re.sub(r'<span class="box( sm)?"></span>', '\x00', ln)).replace('&nbsp;', ' ').split('\x00')
+        def lit(t):
+            t = re.sub(r'\s+', ' ', t).strip()
+            return r'\s*'.join(re.escape(c) + ('?' if c == ':' else '') for c in t.replace(' ', '')) if t else ''
+        rx = r'\s*'.join(x for x in [lit(parts[0])] + [y for t in parts[1:] for y in (r'(\d[\d,]*(?:\.\d+)?)', lit(t))] if x)
+        m = re.search(rx, at, re.I)
+        if not m: return []
+        ans += [g.rstrip(',') for g in m.groups()]
+    return ans if len(ans) == len(re.findall(r'<span class="box( sm)?"></span>', w)) else []
+
+
 def annotate_answers(p):
     """Mark each answer box in p['work'] / p['q'] with its answer (data-an), read from p['a'] (numbers only; fractions,
     words and expressions are left as they are). One box: the real answer (_one_answer). Several boxes: only when the
@@ -1371,12 +1408,18 @@ def annotate_answers(p):
             p[key] = re.sub(r'<span class="box( sm)?" style="[^"]*"></span>', lambda m: f'<span class="box{m.group(1) or ""}"></span>', p[key])
     a = str(p.get('a') or '')
     if not a or '/' in a or re.search(r'\d\s*[a-z]\b(?!\w)', a) and not re.search(r'\d\s*(?:cm|mm|km|kg|g|m|ml|l)\b', a): return p
+    # an open answer ("Any number less than 48"): the number of digits is the student's choice, so no digit spaces
+    # (the one exception to DESIGN_RULES 1: the box cannot know how many digits the answer has)
+    if re.search(r'\bany (?:number|answer)\b|more than one answer', a + ' ' + str(p.get('prompt') or ''), re.I): return p
     out = dict(p)
     for key in ('work', 'q'):
         w = p.get(key)
         if not isinstance(w, str) or 'class="box' not in w: continue
         boxes = re.findall(r'<span class="box( sm)?"></span>', w)
         if not boxes or len(boxes) != len(BOXRE_ALL.findall(w)): continue
+        # a box between two numbers ("47 [ ] 91", "81 [ ] 18") is for <, > or =, never a number: leave the line alone
+        flat = _text(re.sub(r'<svg\b.*?</svg>', ' ', re.sub(r'<span class="box( sm)?"></span>', '\x00', w), flags=re.S)).replace('&nbsp;', ' ')
+        if re.search(r'\d\s*\x00\s*\d', flat): continue
         if 'class="sfrac' in w or 'frac' in w and 'fbox' in w: continue
         seen = _an_tokens(' '.join(str(p.get(k) or '') for k in ('prompt', 'q', 'work')))
         toks = _an_tokens(a)
@@ -1385,7 +1428,8 @@ def annotate_answers(p):
             if s_ in new and len(new) > len(boxes): new.remove(s_)
         if len(boxes) == 1: ans = [_one_answer(w, a, seen, new)] if new else []
         elif len(new) == len(boxes): ans = new
-        else: continue
+        else: ans = _line_answers(w, a)           # "7,000 − [ ] = [ ]": the answer's own "7,000 − 6,000 = 1,000"
+        if not ans: continue
         if not ans: continue
         it = iter(ans)
         out[key] = re.sub(r'<span class="box( sm)?"></span>', lambda m: f'<span class="box{m.group(1) or ""}" data-an="{next(it)}"></span>', w)

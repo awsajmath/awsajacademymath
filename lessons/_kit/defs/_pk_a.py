@@ -723,21 +723,12 @@ PLATES = {"4sq": [(-0.6, -0.6), (0.6, -0.6), (-0.6, 0.6), (0.6, 0.6)], "4line": 
           "3line": [(-0.8, 0), (0, 0), (0.8, 0)], "3tri": [(0, -0.6), (-0.6, 0.5), (0.6, 0.5)]}
 
 
-def hand(n, s=150, col="#f2c9a0"):
-    """an open hand with n fingers up (thumb counts as one when n is 5)."""
-    W, H = s * 0.8, s
-    body = f'<rect x="{W*0.12}" y="{H*0.45}" width="{W*0.66}" height="{H*0.5}" rx="{W*0.2}" fill="{col}" {K}/>'
-    fx = [W * 0.17, W * 0.33, W * 0.49, W * 0.65]
-    up = min(n, 4) if n < 5 else 4
-    for i, x in enumerate(fx):
-        hh = H * (0.42 if i in (1, 2) else 0.36) if i < up else H * 0.1
-        body += f'<rect x="{x}" y="{H*0.5-hh}" width="{W*0.13}" height="{hh+H*0.1}" rx="{W*0.065}" fill="{col}" {K}/>'
-    body += f'<rect x="{W*0.12}" y="{H*0.48}" width="{W*0.66}" height="{H*0.3}" fill="{col}"/>'
-    if n >= 5:
-        body += f'<rect x="{W*0.72}" y="{H*0.42}" width="{W*0.13}" height="{H*0.34}" rx="{W*0.065}" fill="{col}" {K} transform="rotate(35 {W*0.78} {H*0.7})"/>'
-    else:
-        body += f'<ellipse cx="{W*0.74}" cy="{H*0.66}" rx="{W*0.09}" ry="{H*0.08}" fill="{col}" {K}/>'
-    return svg._svg(W + 8, H + 4, body)
+def hand(n, s=150, col=None, tone=None, side="R"):
+    """a hand with n fingers up (0 = fist), s px tall: the APPROVED hand set (Tim, 4 Dec), from the shared module
+    lessons/_kit/hands.py. Tones light, brown and dark take turns, so a page shows mixed hands (DESIGN_RULES 4).
+    (col is ignored: the old flat hand's color.)"""
+    import hands
+    return hands.hand_svg(n, tone=tone, side=side, h=s)
 
 
 def fiveframe(n, kind="counter", s=70, col=None, ghost=0, write=False):

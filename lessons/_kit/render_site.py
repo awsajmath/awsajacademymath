@@ -60,7 +60,8 @@ def render(L):
     # per-slide "this problem" Guide D notes, in the same order render_html.build makes the slides
     def joined(items, label):
         return ''.join(f'<div class="gq"><div class="gqh">{label(i, p)}</div>{p["guide"]}</div>' for i, p in enumerate(items) if p.get('guide'))
-    pre = joined(L['prereq'], lambda i, p: 'Check ' + chr(65 + i))
+    NW = len(R.warm4(L))                                # Check problems are numbered on from the warm-up (Tim, 4 Dec)
+    pre = joined(L['prereq'], lambda i, p: f'Check {NW + 1 + i}')
     yd = joined([L['youdo'][i] for i in yk], lambda i, p: f'{i + 1} · ' + '★' * p.get('stars', 1))
     ex = joined([L['exit'][i] for i in ek], lambda i, p: f'Exit {i + 1}')
     # warm-up: each of the 4 boxes has its own teacher wording and tools (L['warm4_guides'] = 4 _gd(...), or a box's own
@@ -147,7 +148,7 @@ def render(L):
                             ('youdo', 'You Do', L['youdo']), ('exit', 'Exit', L['exit'])):
         for i, p in enumerate(items):
             num = yk.index(i) + 1 if key == 'youdo' and i in yk else ek.index(i) + 1 if key == 'exit' and i in ek else i + 1
-            lab = 'Check ' + chr(65 + i) if key == 'pre' else f'{sec} {num}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
+            lab = f'Check {NW + 1 + i}' if key == 'pre' else f'{sec} {num}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
             if (key, i) in xk: lab = f'Extra Practice {xk.index((key, i)) + 1}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
             gp[f'{key}-{i}'] = {'label': lab, 'sec': sec, 'html': p.get('guide', ''), 'intro': R.student_line(p)}
     for v in gp.values():                                  # stacked fractions in the teacher wording too

@@ -82,7 +82,8 @@ def same(target, kinds, when="last month"):
 def more(kind, a, b, word="more", when="last month"):
     big = "left" if (a > b) == (word == "more") else "right"
     return _box(f'Circle the set with <b>{word}</b>.',
-                lettered(F(grid_of(kind, a, per=3, s=56, gap=12)), F(grid_of(kind, b, per=3, s=56, gap=12)), gap=30),
+                # a compare question: the two sets ARE the choices, so they are circled in place, no letters (DESIGN_RULES 2)
+                side(F(grid_of(kind, a, per=3, s=56, gap=12)), F(grid_of(kind, b, per=3, s=56, gap=12)), gap=30),
                 f"the set on the {big} ({max(a, b) if word == 'more' else min(a, b)} {_pl(kind)})", f"Circle the set with {word}.",
                 "Compare amounts", when, "compare amounts", "line the two sets up one to one: the set with some left over has more")
 
