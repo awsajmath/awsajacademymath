@@ -1,0 +1,185 @@
+{
+ "slug": "g4-thousandths-on-a-place-value-chart",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we show and read numbers with thousandths on a place value chart.",
+   "ask": "Where is the thousandths column?",
+   "look_for": {
+    "right": "To the right of the hundredths, the third place after the point.",
+    "mistake": "Mixes up thousandths and thousands."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 400 − 136?",
+   "look_for": {
+    "right": "1: 56 · 2: 0.03 · 3: 6 · 4: 264",
+    "mistake": "Writes 54 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 400 − 136?",
+   "look_for": {
+    "right": "1: 56 · 2: 0.03 · 3: 6 · 4: 264",
+    "mistake": "Writes 54 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What number is on the chart?",
+   "look_for": {
+    "right": "A: 0.42 · B: 10 · C: 0.07",
+    "mistake": "Writes 42 in box A: leaves out the 0 ones and the point."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What number is on the chart?",
+   "look_for": {
+    "right": "A: 0.42 · B: 10 · C: 0.07",
+    "mistake": "Writes 42 in box A: leaves out the 0 ones and the point."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do 10 thousandths make?",
+   "look_for": {
+    "right": "1 hundredth; an empty column gets a 0.",
+    "mistake": "Mixes up thousandths and thousands."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the counters in each column.",
+   "ask": "What number is on the chart?",
+   "look_for": {
+    "right": "1.246",
+    "mistake": "Writes 1246: leaves out the point."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The hundredths column is empty, so write 0.",
+   "ask": "What number is on the chart?",
+   "look_for": {
+    "right": "3.102",
+    "mistake": "Writes 3.12: leaves out the 0."
+   }
+  },
+  {
+   "n": 9,
+   "say": "10 thousandths exchange for 1 hundredth.",
+   "ask": "How many hundredths, and what is the number?",
+   "look_for": {
+    "right": "1; 0.01",
+    "mistake": "Writes 0.10: moves 2 columns."
+   }
+  },
+  {
+   "n": 10,
+   "say": "6 thousandths is 0.006.",
+   "ask": "What is the missing part?",
+   "look_for": {
+    "right": "0.006; 16 thousandths",
+    "mistake": "Writes 0.6: puts the 6 in the tenths."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Check which place the 5 is in.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 0.045",
+    "mistake": "Agrees with Tiny: puts the 5 in the fourth place."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Look at which column each digit is in.",
+   "ask": "How many counters go in each column?",
+   "look_for": {
+    "right": "5 counters of 0.1, 0 counters of 0.01, 8 counters of 0.001",
+    "mistake": "Draws 8 hundredths, not 8 thousandths."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What number is on the chart in problem 1?",
+   "look_for": {
+    "right": "1: 0.253 · 2: 0.507 · 3: 0.005. 0.02. · 4: 7.420. 0.247.",
+    "mistake": "Writes 253: leaves out the 0 ones and the point."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What number is on the chart in problem 1?",
+   "look_for": {
+    "right": "1: 0.253 · 2: 0.507 · 3: 0.005. 0.02. · 4: 7.420. 0.247.",
+    "mistake": "Writes 253: leaves out the 0 ones and the point."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 6 tenths and 3 thousandths?",
+   "look_for": {
+    "right": "1: 0.603 · 2: 0.04 + 0.008; 0.018",
+    "mistake": "Writes 0.63: leaves out the 0 hundredths."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Look at which column each digit is in.",
+   "ask": "How many counters go in each column?",
+   "look_for": {
+    "right": "5 counters of 0.1, 0 counters of 0.01, 8 counters of 0.001",
+    "mistake": "Draws 8 hundredths, not 8 thousandths."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Put one digit in each column, even a 0.",
+   "ask": "What digit goes in each column?",
+   "look_for": {
+    "right": "Ones 1, tenths 0, hundredths 5, thousandths 7",
+    "mistake": "Leaves the tenths column empty."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find the column of each 4.",
+   "ask": "Which numbers have 4 thousandths?",
+   "look_for": {
+    "right": "0.004, 1.024 and 3.104",
+    "mistake": "Circles 0.040: that 4 is in the hundredths."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find the column, then say what the 6 is worth.",
+   "ask": "What is the 6 worth in each number?",
+   "look_for": {
+    "right": "0.006, 0.06, 6",
+    "mistake": "Writes 6 every time."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Look at which column the 4 is in.",
+   "ask": "Which sentence is true?",
+   "look_for": {
+    "right": "True. False: 0.004 is only 4 thousandths.",
+    "mistake": "Says 0.4 = 0.004."
+   }
+  }
+ ]
+}
