@@ -1,8 +1,9 @@
 # Paper item format (paper player)
 
-One format for every paper a teacher goes over on the board: unit, rung and strand assessments, short pre-assessments (Preskills), weekly quizzes, warm-ups, homework and review lesson sheets. The paper player (`lessons/paper/`) turns it into the lesson player's format: **one question per slide**, with the same options as lesson problems (A+ layout, pens, tools, teacher wording, No writing access, Concrete/visual access, read-aloud only with a quality voice). Builders write this format; nothing else in the player changes.
+One format for every paper a teacher goes over on the board: unit, rung and strand assessments, short pre-assessments (Preskills), weekly quizzes, warm-ups, homework and review lesson sheets. The paper player (`lessons/paper/`) turns it into the lesson player's format: **one question per slide**, with the same options as lesson problems (A+ layout, pens, tools, teacher wording, No writing access, Concrete/visual access; no read-aloud play button, Tim, 4 Dec). Builders write this format; nothing else in the player changes.
 
 - Open a paper: `lessons/paper/?pdf=<site path of the paper or key PDF>` (the player finds `items.json` in the same folder), or `lessons/paper/?src=<site path of a .json file>&form=<form id>`.
+- **Print on demand** (Tim, 4 Dec, "File limit"): add `&print=sheet.html` (and `&view=key` for the key). The player builds the printable paper or key from the same file: 210 x 279 mm pages (fit A4 and Letter), one page where the drawings still fit, else two; joined digit boxes at the grade size; choices and words circled in place; the key's answers in red, with an "Answer:" note per question. A paper with no PDF uses this page as its Sheet view and Print, so **no PDF or HTML needs to be committed**.
 - **Student view** (default): answers are **never** in the page. The player does not copy any key-only field (marked **KEY** below) into the page or into `window.LESSON`.
 - **Key view**: `&view=key`, or a `?pdf=` that names the key PDF. Beside the question, **Show steps** (DESIGN_RULES 4b): one fixed, numbered column whose room is kept from the start; **Next step** shows one step and acts on the picture in that step's color, **Back a step**, **Start over**, "Step 2 of 4"; earlier steps are dimmed, the current one is marked; the Guide's Say line follows the step; the answer fills the joined box only on the last step. **Show answer** (the player's Answer button) is separate and shows only the final answer.
 - **Layout**: when the paper has its HTML twin (`standard-pre.html`, `A.html`, `rung-pre.html`), each question is rebuilt from it for the slide: the words big at the top, the paper's own drawing as big as the room allows, then its answer line with the joined digit box, or its choices to circle. Without a twin, the cut-out picture is shown. The paper's `data-an` answers only give the number of digit spaces in the student view.
@@ -51,9 +52,9 @@ The existing `items.json` files (unit, rung and strand assessments, weekly quizz
 | `kind` | all | `number`, `text`, `choice`, `fraction`, `time`, `measure`, `money`, `circle` (the choices are the things to compare: shown big, side by side, to circle, no letters). |
 | `choices` | all | Choice items: the choices in paper order (words, or an inline `<svg>` drawing). The player letters them A, B, C as a list at the bottom (Option 5); with `kind: "circle"` they are shown big, side by side, to circle. |
 | `boxes` | all | Number items with no `image`: how many digit spaces the joined answer box has (the same count as the paper). |
+| `work` | all | Optional: the answer area as the paper prints it (HTML): answer lines `<p class="frame">` or `<p class="big">` with boxes `<span class="box" data-n="2"></span>` (`data-n` = digit spaces; 0 = a box for a word or sign), words to circle in place `<span class="pick">`, choices to circle `<p class="choices"><span class="ch">`, write lines `<div class="wline">`, drawings `<div class="vis"><svg>`. No answer in it. With `work`, the slide and the print show the focus drawing (`svg`) then `work`, in order; with `work` empty, the answer is written in the drawing. Weekly quizzes write it. |
 | `answer_line` | all | The answer line on the paper, with `___` for the blank (for example `There are ___ cubes.`). It is also the No writing "say" frame. |
 | `read_aloud` | all | The read-aloud line, as the teacher says it (`Say: "..." Point to the picture.`). Shown as teacher wording. |
-| `audio` | all | Optional: a recorded, high-quality reading of the question (mp3 or m4a). Only then does a play button appear. With no `audio`, there is a play button only when the browser has a natural (neural) voice; otherwise **no speaker icon**. |
 | `ccss` | all | Standards, for the teacher wording. |
 | `source_lesson` | all | `{title, url, problem}`: the lesson the question comes from. It is the reteach ("If stuck"). |
 | `teacher` | all | Optional per-question wording: `{introduce, say, ell, tier2, if_stuck}`. Missing parts get the paper kind's default wording. |
@@ -66,6 +67,8 @@ The existing `items.json` files (unit, rung and strand assessments, weekly quizz
 | `steps` | **KEY** | Optional: the worked steps, in order. Each is a short string, or `{"do": "10 more: add 1 ten", "change": "5 tens → 6 tens", "say": "Say: \"Add 1 ten.\"", "light": [".t"], "color": "#C0392B"}`: `do` says what we do and why in a few words, `change` is the number change shown beside it, `say` is the Guide's Say line for that step, `light` are CSS selectors of the parts of the drawing (`svg`) that light up in the step's color. One idea per step; the last step gives the answer. Without `steps`, the parts of `answer_full` are used (no working is made up). |
 | `svg` parts | **KEY** | In a drawing, an element with class `pp-add` (for example the ten that is added) is shown only when a step lights it, and is left out of the student view. |
 | `mistakes` | **KEY** | Optional: for choice items, `{choice: "the mistake it shows"}` (for example `{"37": "tens and ones swapped"}`), or one string. Shown on the key as a step. |
+| `box_answers` | **KEY** | With `work`: the answer in each box, in order (red in the key; empty when not known: the key's note gives the answer). |
+| `pick_answers` | **KEY** | With `work`: the indexes (0 = first) of the right `.pick` words. |
 | `accept` | **KEY** | Other answers to accept (Forms marking). Never shown. |
 
 Rules the builder keeps (`handoff/DESIGN_RULES.md`): one question per item; every item has a `read_aloud`; choices are common mistakes and the key names them; the cut-out or drawing helps solve the problem; "assessment", never "test", in any shown text; US spelling; no em dashes.
@@ -74,10 +77,11 @@ Rules the builder keeps (`handoff/DESIGN_RULES.md`): one question per item; ever
 
 | Source | Where the items are | Form id (`&form=`) |
 |---|---|---|
-| Unit assessments (`render_unit_test.py`), weekly quizzes (`render_weekly_quiz.py`) | `versions.<version>.forms.<pre|post>.items` | `standard/pre`, `essential/post`, ... |
+| Unit assessments (`render_unit_test.py`) | `versions.<version>.forms.<pre|post>.items` | `standard/pre`, `essential/post`, ... |
 | Rung assessments (`render_rung_test.py`) | `versions.rung.forms.<pre|post>.items` | `rung/pre`, `rung/post` |
 | Strand assessments (`render_strand_test.py`) | `forms.<A|B>.sections[].items`, PDFs in `paper.<A|B>` | `A`, `B` |
 | Preskills (`preskills_cpv.json`, preskills-pilot) | `preskills[].questions` and `targets[].core`: write the generic shape from the renderer | |
+| Weekly quizzes (`render_weekly_quiz.py`) | one generic file per quiz, `lessons/tests/quiz-cpv-*/<pacing>-wNN.json` (`items.json` stays for the Forms) | (none) |
 | Anything new | the generic shape above | (none) |
 
 From these sources, `help` and `read_aloud` become the teacher wording, `picture` (when it is a description) becomes `picture_alt` (key only), and the form `name` "Pre-test" / "Post-test" is shown as "Pre-assessment" / "Post-assessment".

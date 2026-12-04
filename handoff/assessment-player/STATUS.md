@@ -1,8 +1,31 @@
-# Paper player: status (4 Dec, handoff)
+# Paper player: status (4 Dec, papers-in-player job)
 
-Branch `assessment-player` (from main 16bb839ad). Merges cleanly with main 0b2a45317. Not deployed. Nothing merged to main.
+Branch `assessment-player`, merged with origin/main (b76b0cf04) and origin/weekly-quiz-pilot. Not deployed. Nothing merged to main.
 
-## What is built
+## Papers built in the player (brief `handoff/subsessions/papers-in-player.md`): done
+1. **Tim's paper player answers:** the read-aloud play button is gone (code and CSS). Cut-outs load from `RAW_BASE` (`https://raw.githubusercontent.com/timjmills/awsajacademymath/main/`, as in publish.py), with the site's own copy as a fallback while a cut-out is not on main yet. The two pills "Slides" and "Key slides" stay.
+2. **Print on demand:** `lessons/paper/?src=<file.json>[&view=key]&print=sheet.html` builds the printable paper or key from the JSON: 210 x 279 mm pages (fit A4 and Letter, `@page` margin 0), joined digit boxes at the grade size (DESIGN_RULES 1), choices and words circled in place, key answers in red plus an "Answer:" note per question. A paper with no PDF uses it as its Sheet view and Print (player and Print menu), so nothing is committed.
+3. **Weekly quizzes, JSON only:** `render_weekly_quiz.py` writes one `awsaj-paper/1` file per quiz (`lessons/tests/quiz-cpv-*/<pacing>-wNN.json`, 228 files) plus `items.json` for the Google Forms (one Form per quiz; `paper` now names the JSON, `player` the player link, `image` is empty). All 23 quiz folders re-rendered: 228 quizzes, 1,512 questions, 0 FAIL. 2,424 old HTML, PDF and PNG files deleted. The quiz list (`lessons/tests/quiz-cpv-list/`) opens each quiz in the paper player: Slides, Key slides, Print, Print key.
+   - The JSON keeps the paper's own answer area (`work`: answer lines, boxes by digit count, words to circle, write lines) and the key-only `box_answers` / `pick_answers`. Show steps goes one box at a time (235 questions); others use the answer's parts. 31 questions have a box whose answer could not be read safely: their key boxes stay blank and the "Answer:" note gives the answer.
+   - **Weekly quiz answers applied:** rung pace 2 lessons a week, core steps only (as built); the first week of a grade's strand now reviews last year's same strand (2 or 3 questions from the end of the grade below, same pacing; PK4 has no grade below); the lessons' own problems; one Form per quiz.
+4. **Size** (`python3 lessons/_kit/publish.py --check`, passes): before 9,400 files, 963.5 MB (0.964 GB). After, with all 228 quizzes: 9,653 files, 973.3 MB (0.973 GB). The quizzes as HTML, PDF and PNG would have added about 148 MB (over 1 GB). No change to publish.py was needed.
+5. **Screenshots** (G2 Place Value, Standard W01): `quiz-slides.png` (Slides, 1366 x 768), `quiz-key-slides-steps.png` (Key slides, Show steps at step 2 of 4), `quiz-print-paper.png` and `quiz-print-key.png` (print preview, 2 pages each).
+
+## Tests (port 8993)
+- `paper_player_test.js`: **107 passed, 0 failed** (new: no play button, cut-outs from RAW_BASE, quiz folders hold no HTML/PDF/PNG, 228 awsaj-paper/1 files, the list opens the player, quiz slides and key slides, last step fills the boxes, print paper and key: page size, nothing cut off, red answers only on the key).
+- `menus_test.js`: **110 passed, 0 failed**.
+
+## Needs the coordinator
+- `forms-manifest.json` and the Forms builder: the quiz Forms now have no cut-out pictures (`image` is empty). Suggestion: cut each question's picture from the print view (`&print=sheet.html`, one `.pp-card[data-q]` per question) when the Forms are built, and keep them out of the deploy as now.
+- `assess.js` / `index.html` / `pathway.js` "Weekly quiz" step (weekly-quiz-pilot's left item 1): link it to `lessons/paper/?src=<quiz json>` (Slides) and `&view=key` (Key slides).
+
+## Questions for Tim
+1. **One page or two?** 7 questions with their pictures do not fit one page at a readable size (pictures under about 2 cm). Built: one page when the pictures still fit, else two (the old quiz PDFs were 2 pages too). Recommend keeping this rule.
+2. **Show steps:** the boxes fill in red only on the last step. Recommend filling each box on its own step (tens 3, then ones 7). Small change, if you agree.
+
+## Earlier (handoff before this job)
+
+### What is built
 1. **Paper player** (`lessons/paper/`: `index.html`, `paper.js`, `paper.css`). Any paper opens in the lesson player (A+ by default), one question per slide:
    `lessons/paper/?pdf=lessons/tests/<folder>/<paper>.pdf` (student view) or the key PDF (key view), or `?src=<file.json>&form=<id>[&view=key]`.
    - It is an adapter only. It reads `items.json` (unit, rung and strand assessments, weekly quizzes) or the generic format, writes a lesson page (slides plus `window.LESSON`) and loads the unchanged `player.js` / `nav.js`. It writes the page with `document.open/write` because `tools.js` loads its own scripts with `document.write`.
@@ -11,7 +34,7 @@ Branch `assessment-player` (from main 16bb839ad). Merges cleanly with main 0b2a4
    - **Key view** (DESIGN_RULES 4b): **Show steps** beside the question, in one fixed numbered column whose room is kept from the start. Next step / Back a step / Start over, "Step k of n". The current step is marked and earlier steps are dimmed. The picture lights up in the step's color (`step.light` selectors; `pp-add` parts appear). The Guide's Say line follows the step. The answer fills the joined box on the last step. **Show answer** (the player's Answer button) is separate and shows only the final answer.
    - **Teacher wording** per question in the Guide: Introduce, Teacher words, ELL access, Tier 2-3 access, If stuck (the source lesson), and in the key view "The picture" and "Going over it". The title slide has the launch, the routine and the access line (defaults per paper kind; `paper.teacher` overrides them).
    - **Supports**: a Concrete/visual access card (with tools when the item has `supports.tools`) and a No writing access strip (point or say).
-   - **Read-aloud**: a play button only with a recorded `audio` file or a natural/neural browser voice. Otherwise there is no speaker icon.
+   - **Read-aloud**: removed (Tim, 4 Dec): no play button.
    - **Sheet view**: the paper PDF (student view) or the key PDF (key view).
 2. **Item format**: `handoff/assessment-player/PAPER_ITEM_FORMAT.md`. The warm-up builder on `warmup-audit` already writes it (`awsaj-paper/1`), and its files open in the player (`<span>` and `<svg>` choices, index answers).
 3. **Assessment strip**: `lessons/tests/assess.js` / `assess.css` add **Slides** after every paper pill and **Key slides** after every key pill. This happens only where `index.json` lists an `items.json`, so it skips the first pilot's `pre.pdf` / `post.pdf`. The change covers the home page, grade pages and Intervention strand pages.
@@ -51,7 +74,7 @@ Branch `assessment-player` (from main 16bb839ad). Merges cleanly with main 0b2a4
 ## Overlap with tools-frame
 `tools-frame` changes only `lessons/player/tk/tk.js`. This branch does not touch it, so there is **no overlap**.
 
-## Questions for Tim
+## Earlier questions (answered by Tim, 4 Dec: see SPED_ELL_DECISIONS.md "Paper player answers")
 1. Do the paper Slides open in the student view by default, with "Key slides" as a separate pill (as built)? Or should there be one Slides pill with a Student / Key switch in the player?
 2. Read-aloud: is a natural (neural) browser voice good enough to show the play button, or only recorded audio?
 3. The four parts: approve mockups 1 to 3. Is the Exit ticket its own paper (suggested), or the lesson's Exit slides?
