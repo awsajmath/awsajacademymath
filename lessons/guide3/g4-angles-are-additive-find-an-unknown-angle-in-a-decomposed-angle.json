@@ -111,8 +111,8 @@
   },
   {
    "n": 13,
-   "say": "A part cannot be bigger than the whole angle.",
-   "ask": "What is the missing angle?",
+   "say": "Check Tiny's answer: subtract the part from the whole.",
+   "ask": "Is Tiny right that the missing angle is 125°?",
    "look_for": {
     "right": "No. 90° − 35° = 55°.",
     "mistake": "Agrees with Tiny: adds 90 + 35."
