@@ -60,7 +60,13 @@
   // n equal groups of k counters: plates (k up to 6) or boxes with 2 rows of 5 places (k 7 to 10)
   function groupsPic(n, k) {
     var r = 10, gap = 16, body = '', W, H, perRow;
-    if (k <= 6) { W = H = 5 * r + 16; perRow = 5; } else { W = 5 * 2.3 * r + 16; H = 2 * 2.3 * r + 16; perRow = 4; }
+    // plates grow for 5 and 6 so the counters do not touch; groups per row: the layout closest to a card's shape
+    if (k <= 6) { W = H = k >= 5 ? 92 : 5 * r + 16; } else { W = 5 * 2.3 * r + 16; H = 2 * 2.3 * r + 16; }
+    perRow = 1;
+    for (var q = 1, best = 1e9; q <= Math.min(n, 5); q++) {
+      var rr = Math.ceil(n / q), cost = Math.abs(Math.log((q * W + (q - 1) * gap) / (rr * H + (rr - 1) * gap) / 0.9));
+      if (cost < best - 1e-9) { best = cost; perRow = q; }
+    }
     for (var g = 0; g < n; g++) {
       var x0 = 4 + (g % perRow) * (W + gap), y0 = 4 + Math.floor(g / perRow) * (H + gap);
       if (k <= 6) {
@@ -106,7 +112,8 @@
     return svgWrap(a.w, a.h + b.h + 30, a.body + '<line x1="4" y1="' + (a.h + 13) + '" x2="' + (a.w - 4) + '" y2="' + (a.h + 13) + '" stroke="#bbb" stroke-width="2" stroke-dasharray="5 5"/>' + b.body, 'double');
   }
   // area model grid: columns = parts of a, rows = parts of b; product cells left empty
-  function areaPic(colsParts, rowsParts) {
+  // key: each product cell filled in red (#d62828)
+  function areaPic(colsParts, rowsParts, key) {
     var cw = 130, rh = 76, hw = 96, fs = 32, body = '', x0 = 4, y0 = 4;
     body += '<rect x="' + x0 + '" y="' + y0 + '" width="' + hw + '" height="' + rh + '" fill="' + C.corner + '" stroke="#555" stroke-width="2.4"/>' + T(x0 + hw / 2, y0 + rh / 2 + fs * .36, '×', fs);
     colsParts.forEach(function (v, i) {
@@ -118,6 +125,7 @@
       body += '<rect x="' + x0 + '" y="' + y + '" width="' + hw + '" height="' + rh + '" fill="' + (u >= 10 ? C.tens : C.ones) + '" stroke="#555" stroke-width="2.4"/>' + T(x0 + hw / 2, y + rh / 2 + fs * .36, fmt(u), fs, 'data-h="r"');
       colsParts.forEach(function (v, i) {
         body += '<rect x="' + (x0 + hw + i * cw) + '" y="' + y + '" width="' + cw + '" height="' + rh + '" fill="#fff" stroke="#555" stroke-width="2.4"/>';
+        if (key) body += T(x0 + hw + i * cw + cw / 2, y + rh / 2 + fs * .36, fmt(u * v), fs, 'fill="#d62828" data-cell="' + j + '-' + i + '"');
       });
     });
     return svgWrap(8 + hw + colsParts.length * cw, 8 + (rowsParts.length + 1) * rh, body, 'area model');
@@ -155,7 +163,8 @@
     return svgWrap(xr + 6, yb + 6, body, 'column multiplication');
   }
   // short division (bus stop): divisor, bracket, dividend digits; empty cells for the answer above
-  function busPic(dividend, divisor) {
+  // key: the answer digits in red in the top row, over their places (no leading zeros)
+  function busPic(dividend, divisor, key) {
     var d = String(dividend), s = String(divisor), cell = 52, fs = 32, n = d.length, dw = s.length * 26 + 30;
     var ox = 4 + dw, oy = 30, body = '';
     for (var i = 0; i < n; i++) {
@@ -166,10 +175,12 @@
     }
     body += '<path d="M ' + ox + ' ' + (oy + 2 * cell - 4) + ' L ' + ox + ' ' + (oy + cell) + ' L ' + (ox + n * cell) + ' ' + (oy + cell) + '" fill="none" stroke="#222" stroke-width="3.5"/>';
     body += T(4 + dw / 2 - 4, oy + cell * 1.5 + fs * .36, s, fs, 'data-dvs="1"');
+    if (key) { var qs = String(dividend / divisor); for (i = 0; i < qs.length; i++) body += T(ox + (n - qs.length + i) * cell + cell / 2, oy + cell / 2 + fs * .36, qs[i], fs, 'fill="#d62828" data-q="1"'); }
     return svgWrap(ox + n * cell + 6, oy + 2 * cell + 6, body, 'short division');
   }
   // function machine: input → rule boxes → output; '?' marks the unknown end
   function machinePic(input, rules, output) {
+    if (rules.length > 1) return machinePicTall(input, rules, output);
     var bw = 96, rw = 104, h = 62, ag = 46, fs = 28, x = 4, y = 6, body = '';
     function box(w, s, fill, tag, dashed) {
       var out = '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="10" fill="' + fill + '" stroke="#222" stroke-width="2.5"' + (dashed ? ' stroke-dasharray="7 5"' : '') + '/>' +
@@ -186,6 +197,25 @@
     rules.forEach(function (rl) { body += arrow() + box(rw, rl[0] + ' ' + fmt(rl[1]), C.rule, 'rule'); });
     body += arrow() + box(bw, output == null ? '?' : fmt(output), C.io, 'out', output == null);
     return svgWrap(x + 4, h + 12, body, 'function machine');
+  }
+  // 2 or more steps: top to bottom, so the machine fills a tall card (side by side it drew too small)
+  function machinePicTall(input, rules, output) {
+    var w = 150, h = 62, ag = 44, fs = 30, x = 6, y = 4, body = '', cx = x + w / 2;
+    function box(s, fill, tag, dashed) {
+      var out = '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="10" fill="' + fill + '" stroke="#222" stroke-width="2.5"' + (dashed ? ' stroke-dasharray="7 5"' : '') + '/>' +
+        T(cx, y + h / 2 + fs * .36, s, fs, 'data-m="' + tag + '"' + (s === '?' ? ' fill="#1F4E8C"' : ''));
+      y += h; return out;
+    }
+    function arrow() { // a down arrow; the line ends where its head starts
+      var y1 = y + 6, y2 = y + ag - 6;
+      y += ag;
+      return '<line x1="' + cx + '" y1="' + y1 + '" x2="' + cx + '" y2="' + (y2 - 10) + '" stroke="#555" stroke-width="3" data-down="1"/>' +
+        '<polygon points="' + (cx - 7) + ',' + (y2 - 10) + ' ' + cx + ',' + y2 + ' ' + (cx + 7) + ',' + (y2 - 10) + '" fill="#555"/>';
+    }
+    body += box(input == null ? '?' : fmt(input), C.io, 'in', input == null);
+    rules.forEach(function (rl) { body += arrow() + box(rl[0] + ' ' + fmt(rl[1]), C.rule, 'rule'); });
+    body += arrow() + box(output == null ? '?' : fmt(output), C.io, 'out', output == null);
+    return svgWrap(w + 12, y + 4, body, 'function machine');
   }
 
   // ------------------------------------------------------------ small helpers
@@ -329,7 +359,7 @@
         steps.push({ text: 'Each half is the same.', change: 'half of ' + m + ' = ' + n, say: 'Half of ' + m + ' is ' + n + '.' });
         return {
           prompt: 'Find half of ' + m + '.', frame: 'Half of ' + m + ' = []', picture: pic ? loosePic(m) : '', ans: [String(n)],
-          story: storyOn(P, r, '{name} shares ' + m + ' counters with a friend.'), steps: steps,
+          story: !pic ? '' : storyOn(P, r, '{name} shares ' + m + ' counters with a friend.'), steps: steps,
           mistake: (m - 2) + ' = took away 2, not half.', meta: { n: n, op: 'half', pic: pic }
         };
       }
@@ -339,7 +369,7 @@
       steps.push({ text: 'Write the double.', change: 'double ' + n + ' = ' + m, say: 'Double ' + n + ' is ' + m + '.' });
       return {
         prompt: 'Double ' + n + '.', frame: 'Double ' + n + ' = []', picture: pic ? doublePic(n) : '', ans: [String(m)],
-        story: storyOn(P, r, '{name} has ' + n + ' red counters and ' + n + ' yellow counters.'), steps: steps,
+        story: !pic ? '' : storyOn(P, r, '{name} has ' + n + ' red counters and ' + n + ' yellow counters.'), steps: steps,
         mistake: (n + 2) + ' = added 2, not ' + n + '.', meta: { n: n, op: 'double', pic: pic }
       };
     }
@@ -552,7 +582,7 @@
       steps.push({ text: 'Read the answer.', change: fmt(v.a) + ' × ' + v.b + ' = ' + fmt(p), say: fmt(v.a) + ' times ' + v.b + ' is ' + fmt(p) + '.' });
       return {
         prompt: 'Find ' + fmt(v.a) + ' × ' + v.b + '.', frame: fmt(v.a) + ' × ' + v.b + ' = []', picture: columnPic(v.a, v.b, width), ans: [fmt(p)], steps: steps,
-        mistake: v.b < 10 ? fmt(noCarry(v.a, v.b)) + ' = forgot to add the carried digits.' : fmt(v.a * (v.b % 10) + v.a * Math.floor(v.b / 10)) + ' = forgot the 0 in the tens row.',
+        mistake: v.b < 10 ? (carries(v.a, v.b) ? fmt(noCarry(v.a, v.b)) + ' = forgot to add the carried digits.' : fmt(v.a + v.b) + ' = added, not multiplied.') : fmt(v.a * (v.b % 10) + v.a * Math.floor(v.b / 10)) + ' = forgot the 0 in the tens row.',
         meta: { a: v.a, b: v.b, keyPicture: columnPic(v.a, v.b, width, true) }
       };
     }
@@ -591,7 +621,7 @@
       steps.push({ text: 'Add all the parts.', change: parts.map(fmt).join(' + ') + ' = ' + fmt(v.a * v.b), say: 'Add the boxes to find the total.' });
       return {
         prompt: 'Find ' + v.a + ' × ' + v.b + '. Use the area model.', frame: v.a + ' × ' + v.b + ' = []', picture: areaPic(cols, rows), ans: [fmt(v.a * v.b)], steps: steps,
-        mistake: rows.length === 1 ? fmt(ta * v.b) + ' = forgot the ones part.' : fmt(ta * rows[0] + oa * rows[1]) + ' = multiplied only tens by tens and ones by ones.', meta: { a: v.a, b: v.b }
+        mistake: rows.length === 1 ? fmt(ta * v.b) + ' = forgot the ones part.' : fmt(ta * rows[0] + oa * rows[1]) + ' = multiplied only tens by tens and ones by ones.', meta: { a: v.a, b: v.b, keyPicture: areaPic(cols, rows, true) }
       };
     }
   };
@@ -638,7 +668,7 @@
       steps.push({ text: 'Read the answer.', change: fmt(v.n) + ' ÷ ' + v.d + ' = ' + fmt(q), say: fmt(v.n) + ' divided by ' + v.d + ' is ' + fmt(q) + '.' });
       return {
         prompt: 'Find ' + fmt(v.n) + ' ÷ ' + v.d + '.', frame: fmt(v.n) + ' ÷ ' + v.d + ' = []', picture: busPic(v.n, v.d), ans: [fmt(q)], steps: steps,
-        mistake: 'Forgetting a 0 in the answer, or the exchanged ones.', meta: { n: v.n, d: v.d }
+        mistake: 'Forgetting a 0 in the answer, or the exchanged ones.', meta: { n: v.n, d: v.d, keyPicture: busPic(v.n, v.d, true) }
       };
     }
   };
@@ -786,7 +816,7 @@
       var naive = leftToRight(v.e);
       return {
         prompt: 'Find the value.', frame: v.e + ' = []', picture: '', ans: [fmt(ans)], steps: steps,
-        mistake: (naive !== ans && naive > 0 ? fmt(naive) + ' = worked from left to right only.' : 'Working from left to right only.'), meta: { e: v.e, kind: v.kind }
+        mistake: (naive !== ans && naive > 0 && Number.isInteger(naive) ? fmt(naive) + ' = worked from left to right only.' : 'Working from left to right only.'), meta: { e: v.e, kind: v.kind }
       };
     }
   };
@@ -927,7 +957,7 @@
       return {
         prompt: 'Write ' + v.n + ' as a product of prime numbers. Smallest first.', frame: v.n + ' = ' + p.map(function () { return '[]'; }).join(' × '),
         picture: '', ans: p.map(String), join: ', ', leak: 'joined', steps: steps,
-        mistake: p.length > 2 ? v.n + ' = ' + a + ' × ' + b + ' = stopped before every number is prime.' : '1 × ' + v.n + ' = 1 is not a prime number.', meta: { n: v.n, join: '×', answerText: p.join(' × ') }
+        mistake: p.length > 2 ? v.n + ' = ' + a + ' × ' + b + ' = stopped before every number is prime.' : 'Writing 1 × ' + v.n + ': 1 is not a prime number.', meta: { n: v.n, join: '×', answerText: p.join(' × ') }
       };
     }
   };

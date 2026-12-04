@@ -198,7 +198,7 @@ function frameHTML(p, key, cm, avail) {
   }
   if (holes > 1 && holes === p.boxes.length) {
     const bits = p.frame.split('[]'), room = null;
-    return '<div class="frame">' + bits.map((t, i) => textHTML(t) + (i < holes ? answerHTML(Object.assign({}, p, { boxes: [p.boxes[i]], answerParts: [p.answerParts[i]], answer: '' }), key, cm, room) : '')).join('') + '</div>';
+    return '<div class="frame">' + bits.map((t, i) => i < holes ? '<span style="display:inline-flex;align-items:center;gap:8px;flex:none">' + textHTML(t) + answerHTML(Object.assign({}, p, { boxes: [p.boxes[i]], answerParts: [p.answerParts[i]], answer: '' }), key, cm, room) + '</span>' : textHTML(t)).join('') /* the text before a box wraps with its box ("r [ ]" stays together) */ + '</div>';
   }
   return '<div class="frame' + (p.frame.length > 28 ? ' words' : '') + '">' + textHTML(p.frame) + '</div>';
 }

@@ -161,6 +161,13 @@ const raw = {
     check(cs.reduce((x, y) => x + y, 0) === a && rs.reduce((x, y) => x + y, 0) === b, 'multdiv_area: the grid splits the two numbers');
     check(cs.length === 2 && cs[0] % 10 === 0 && cs[1] < 10 && cs[1] > 0, 'multdiv_area: the columns are tens and ones');
     let total = 0; rs.forEach((u) => cs.forEach((c) => { total += u * c; }));
+    // the key picture fills every cell with row × column, in red
+    const kp = p.meta && p.meta.keyPicture;
+    if (kp) rs.forEach((u, j) => cs.forEach((c, i) => {
+      const m2 = new RegExp('<text[^>]*fill="#d62828" data-cell="' + j + '-' + i + '"[^>]*>([^<]*)</text>').exec(kp);
+      check(!!m2 && num(m2[1]) === u * c, 'multdiv_area: the key cell is the row times the column, in red');
+    }));
+    check(!!kp, 'multdiv_area: the key has a picture');
     const cls = rs.length === 1 ? (a >= 20 ? 1 : 0) : (a % 10 <= 3 && b % 10 <= 3 ? 0 : 1);
     return { answer: [fmt(total)], score: [rs.length, cls] };
   },
@@ -168,6 +175,14 @@ const raw = {
     const m = /^Find ([\d,]+) ÷ (\d+)\.$/.exec(p.prompt), n = num(m[1]), d = +m[2];
     check(texts(p.picture, 'data-dvd').join('') === String(n) && texts(p.picture, 'data-dvs').join('') === String(d), 'multdiv_divide: the bus stop shows the numbers');
     check(n % d === 0, 'multdiv_divide: no remainder');
+    // the key picture: the answer digits in red over the last digits of the dividend
+    const kp = p.meta && p.meta.keyPicture, xs = (re) => [...String(kp).matchAll(re)].map((m) => [+m[1], m[2]]);
+    check(!!kp, 'multdiv_divide: the key has a picture');
+    if (kp) {
+      const q = xs(/<text x="([\d.]+)"[^>]*fill="#d62828" data-q="1"[^>]*>([^<]*)<\/text>/g), dv = xs(/<text x="([\d.]+)"[^>]*data-dvd="1"[^>]*>([^<]*)<\/text>/g);
+      const tail = dv.slice(dv.length - q.length);
+      check(Number(q.map((c) => c[1]).join('')) === n / d && q.every((c, i) => Math.abs(c[0] - tail[i][0]) < 0.01), 'multdiv_divide: the key answer digits sit over their places, in red');
+    }
     return { answer: [fmt(n / d)], score: [digits(d), digits(n), d < 10 && shortDivExchanges(n, d) ? 1 : 0] };
   },
   multdiv_remainder(p) {
@@ -304,6 +319,9 @@ function checkProblem(p, what) {
     const xs = [...p.picture.matchAll(/c?x="([\d.-]+)"/g)].map((m) => +m[1]), ys = [...p.picture.matchAll(/c?y="([\d.-]+)"/g)].map((m) => +m[1]);
     ok(xs.every((x) => x >= 0 && x <= w) && ys.every((y) => y >= 0 && y <= h), what + ': picture fits its frame');
     for (const m of p.picture.matchAll(/<line x1="[\d.]+" y1="([\d.]+)" x2="([\d.]+)" y2="[\d.]+" stroke="#555" stroke-width="3"\/><polygon points="([\d.]+),/g)) ok(Math.abs(+m[2] - +m[3]) < 0.01, what + ': arrow end meets its head');
+    for (const m of p.picture.matchAll(/<line x1="([\d.]+)" y1="[\d.]+" x2="([\d.]+)" y2="([\d.]+)" stroke="#555" stroke-width="3" data-down="1"\/><polygon points="([\d.]+),([\d.]+) ([\d.]+),([\d.]+) /g)) {
+      ok(+m[1] === +m[2] && Math.abs(+m[3] - +m[5]) < 0.01 && Math.abs(+m[6] - +m[2]) < 0.01 && +m[7] > +m[3], what + ': down arrow end meets its head');
+    }
   }
   return s;
 }
