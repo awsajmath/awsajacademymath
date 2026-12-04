@@ -7,6 +7,12 @@ and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_a import side, stack, frame, choose, line_of
 from defs._pk_b6 import alien, vframe, pairs, hands, numcards, rows_of
+from defs._pk_b9a import eo_card
+
+
+def _eo():
+    """the even / odd word cards, small, side by side: one choice to circle for each group."""
+    return side(eo_card("even", w=120, h=90, fs=32), eo_card("odd", w=120, h=90, fs=32), gap=24)
 
 V = lambda s: f'<div class="vis">{s}</div>'
 F = lambda s: frame(s, pad=12)
@@ -77,8 +83,8 @@ L = dict(
              a="5 spots: 2 pairs and one left over, so 5 is odd"),
     ],
     exit=[
-        dict(wide=True, prompt="Show the counters in pairs. Explain: odd or even.",
-             svg=side(F(line_of("counter", 4, s=58, gap=16)), F(line_of("counter", 5, s=58, gap=16, col="#2f8fd8")), gap=50), work="",
+        dict(wide=True, prompt="Pair each group. Circle odd or even for each group.",
+             svg=side(stack(F(line_of("counter", 4, s=50, gap=14)), _eo(), gap=18), stack(F(line_of("counter", 5, s=50, gap=14, col="#2f8fd8")), _eo(), gap=18), gap=50), work="",
              a="4 is even (everyone has a partner); 5 is odd (one left over)"),
     ],
 )
@@ -363,7 +369,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the odd card or the even card.', choices=['odd', 'even'], answer='odd', correct_when='Shows odd: 5 spots: 2 pairs and one left over, so 5 is odd', tool={'k': 'sharemat', 'n': 5, 'groups': 2, 'kind': 'cube', 'pairs': True}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to 4 is even (everyone has a partner); 5 is odd (one left over)', tool={'k': 'sharemat', 'n': 4, 'groups': 2, 'kind': 'counter', 'pairs': True}),
+        dict(mode='hold_up', card='word', prompt='Show odd or even for each group.', steps=[dict(prompt='The red group: odd or even?', choices=['odd', 'even'], answer='even', card='word'), dict(prompt='The blue group: odd or even?', choices=['odd', 'even'], answer='odd', card='word')], correct_when='Shows even for the red group (4: everyone has a partner) and odd for the blue group (5: one left over)', tool={'k': 'sharemat', 'n': 5, 'groups': 2, 'kind': 'counter', 'pairs': True}),
     ],
 })
 
