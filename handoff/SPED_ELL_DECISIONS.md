@@ -120,3 +120,9 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
   3. **Recent practice pages** are saved in that browser on that computer (last 10 per lesson), listed under the Practice part with date and version code. A new page is added to the list; it does not delete older ones.
   4. The **version code** (e.g. v7) remakes the same page and key on any computer. The saved list does not follow the teacher to other computers (that would need teacher accounts).
   **Mockup approved** (Tim, 4 Dec): `handoff/mockups/practice-part/` (green "5 Practice v7" after Homework; its menu has Open PDF, Print + key, Close Practice, Recent practice pages, Open by code). Build it in the Regenerate pilot.
+- **File limit (19,000 files on Cloudflare): build papers in the player, skip cut-outs in the deploy** (Tim, 4 Dec). Keep one small JSON per paper (awsaj-paper/1); the player builds the slides and the printable page (Print or Save as PDF) on demand, instead of committing every HTML and PDF. Google Form cut-out pictures stay on GitHub but are left out of the deploy. Do this before merging `warmup-audit` and `weekly-quiz-pilot`.
+- **Answer-choice fix answers** (Tim, 4 Dec, from `handoff/fix-answer-choices/STATUS.md`):
+  1. The helper's own mistake notes are accepted; list them all in the report.
+  2. G1 "Circle the odd one out" is split into two questions: circle the odd one out (choice), then "It is the only one with a ___" (choice of words).
+  3. G2 bowls and plates stays as 3 questions (30 ÷ 6, 30 ÷ 5, then bowl or plate).
+  4. Lettered-list choices and joined digit boxes go on every assessment in the same pass as "every number answer in a joined box", after Tim approves the pilot pages; Form pictures are re-cut once.
