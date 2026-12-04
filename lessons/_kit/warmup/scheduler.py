@@ -142,7 +142,7 @@ def warmup(slug, level, week=None, day=None, fluency_level=None):
         rv = [i for i, c in enumerate(W['cards']) if c['part'] in ('before', 'earlier') and c['source_step'] is None]
         if not rv: break
         i = max(rv, key=lambda i: FIT.card_need(W['cards'][i], 88, g))
-        alt = _swap_review(W['cards'][i], g, level, rng('fit'), {c.get('domain') for c in W['cards']}, 88, FIT.card_need(W['cards'][i], 88, g) - .1)
+        alt = _swap_review(W['cards'][i], g, level, rng('fit'), {c.get('domain') for c in W['cards']}, 88, FIT.card_need(W['cards'][i], 88, g) - .1, False)
         if not alt: break
         alt['part'] = W['cards'][i]['part']; W['cards'][i] = alt
     avail, need = FIT.warm_rows(W)
@@ -179,7 +179,7 @@ def homework(slug, level, week=None):
     return fit_home(H, rng("fit"))
 
 
-def _swap_review(it, g, level, rng, avoid, card_mm, need_below):
+def _swap_review(it, g, level, rng, avoid, card_mm, need_below, home=True):
     """Another review card (another domain, or the same domain drawn again) that needs less than need_below mm."""
     gg = it.get('source_grade') or g
     best = None
@@ -187,7 +187,7 @@ def _swap_review(it, g, level, rng, avoid, card_mm, need_below):
         if d in avoid: continue
         for k in range(3):
             c = B.review_item(b, d, gg, level, random.Random(f'{rng.random()}|{b}|{d}|{k}'))
-            n = FIT.card_need(c, card_mm, g)
+            n = FIT.card_need(c, card_mm, g, home)
             if n < need_below and (not best or n < best[0]):
                 name = B.domain_name(b, d)
                 best = (n, _tag(c, 'before', None, f'{name} ({gg})', gg, f'{gg} {name.lower()} lessons'))
@@ -200,23 +200,54 @@ def fit_home(H, rng):
     card, then the recent-lesson card for another earlier lesson. H['over_mm'] records what is still over (0 = fits)."""
     g, level = H['grade'], H['level']
     bf_w = 58 if len(H['before']) == 3 else 88
-    for _ in range(8):
+    for _ in range(14):
         avail, need = FIT.home_rows(H)
         if FIT.fits(avail, need): break
         over = sum(need) - avail
-        cands = sorted(range(len(H['before'])), key=lambda i: -FIT.card_need(H['before'][i], bf_w, g))
+        cands = sorted(range(len(H['before'])), key=lambda i: -FIT.card_need(H['before'][i], bf_w, g, True))
         done = False
         for i in cands[:1]:
-            cur = FIT.card_need(H['before'][i], bf_w, g)
-            alt = _swap_review(H['before'][i], g, level, rng, {c.get('domain') for c in H['before']}, bf_w, cur - min(over, cur - 1) + .1)
+            cur = FIT.card_need(H['before'][i], bf_w, g, True)
+            alt = _swap_review(H['before'][i], g, level, rng, {c.get('domain') for c in H['before']}, bf_w, cur - .5)
             if alt: H['before'][i] = alt; done = True
         if done: continue
         rec = [i for i, c in enumerate(H['this_year']) if c['part'] in ('recent', 'earlier')]
         if rec:
-            i = rec[0]; cur = FIT.card_need(H['this_year'][i], 58, g)
+            i = rec[0]; cur = FIT.card_need(H['this_year'][i], 58, g, True)
             for s_ in C.before(H['slug'])[:12]:
                 c = step_item(s_, level, random.Random(f'{H["slug"]}|fit|{s_}'), H['this_year'][i]['part'])
-                if c and FIT.card_need(c, 58, g) < cur - .1: H['this_year'][i] = c; done = True; break
+                if c and FIT.card_need(c, 58, g, True) < cur - .1: H['this_year'][i] = c; done = True; break
+        if not done:                                            # today's question drawn again (another variant)
+            for i, c0 in enumerate(H['this_year']):
+                if c0['part'] != 'today': continue
+                cur = FIT.card_need(c0, 58, g, True)
+                best = min((step_item(H['slug'], level, random.Random(f'{H["slug"]}|today|{level}|{k}'), 'today') for k in range(12)),
+                           key=lambda c: FIT.card_need(c, 58, g, True))
+                if FIT.card_need(best, 58, g, True) < cur - .5: H['this_year'][i] = best; done = True
+        if not done:                                            # the lesson's other Check questions
+            pc = [i for i, c in enumerate(H['this_year']) if c['part'] == 'prereq']
+            for i in pc:
+                cur = FIT.card_need(H['this_year'][i], 58, g, True)
+                for j in range(3):
+                    c = check_card(H['slug'], level, j, rng)
+                    if c and c['prompt'] != H['this_year'][i]['prompt'] and FIT.card_need(c, 58, g, True) < cur - .5 and \
+                            all(c['prompt'] != x['prompt'] for x in H['this_year']):
+                        H['this_year'][i] = c; done = True; break
+        if not done:                                            # a shorter variant of the tallest mental fact
+            from . import mental as M
+            sup = level == 'Support'; cols = FIT.home_cols(g, len(H['facts'])); cm = (188 - (cols - 1) * 2.5) / cols
+            fn = lambda f: FIT.fact_need(f, cm, g, sup, FIT.home_box(g))
+            ms = sorted([i for i, f in enumerate(H['facts']) if f.get('form') == 'mental'], key=lambda i: -fn(H['facts'][i]))
+            for i in ms[:1]:
+                f0 = H['facts'][i]
+                alts = [M.make(f0['skill'], g, random.Random(f'{H["slug"]}|short|{k}'), sup) for k in range(20)]
+                alts = [a_ for a_ in alts if a_['expr'] not in [x['expr'] for x in H['facts']]]
+                if alts:
+                    b_ = min(alts, key=fn)
+                    if fn(b_) < fn(f0) - .5:
+                        if not sup: b_['pic'] = None
+                        for k_ in ('stage', 'stage_name', 'src', 'strand', 'role'): b_[k_] = f0[k_]
+                        b_['key'] = ('m', b_['expr']); H['facts'][i] = b_; done = True
         if not done: break
     avail, need = FIT.home_rows(H)
     H['over_mm'] = round(max(0, sum(need) - avail), 1)

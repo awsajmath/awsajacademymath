@@ -56,6 +56,7 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .n{position:absolute;left:2mm;top:2mm;display:inline-flex;width:7mm;height:7mm;border-radius:50%;background:BLUE;color:#fff;font-weight:700;font-size:13.5px;align-items:center;justify-content:center}
 .row .n{width:5.6mm;height:5.6mm;font-size:11.5px;left:1.3mm;top:1.3mm}
 .q{font-size:21px;line-height:1.25;min-height:7mm}
+.hw .q{font-size:19px}
 .fact{margin:0 0 1.5mm;text-align:center;line-height:1.2;overflow-wrap:normal}
 .mbox{display:inline-block;width:.9em;height:.9em;border:2px solid #222;border-radius:2px;vertical-align:-.1em}
 .vis{display:flex;justify-content:center;align-items:center;margin:2mm 0;flex:1}
@@ -401,7 +402,7 @@ def warm_page(W, key):
 
 
 def home_page(H, key):
-    g = H['grade']; size = BOXMM[g]
+    g = H['grade']; size = FIT.home_box(g)
     nf = len(H['facts'])
     hp = 78 if g in ('PK', 'K') else (80 if H['level'] == 'Support' else 80)
     if any(f.get('form') in ('div-bar', 'div-bracket') for f in H['facts']): hp -= 14   # taller fact cards: smaller pictures below
@@ -418,7 +419,7 @@ def home_page(H, key):
     answers = [f['answer'] for f in H['facts']] + [ans_text(c) for c in ty + bf]
     fold = '  '.join(f'{i + 1}: {a}' for i, a in enumerate(answers))
     body += (f'<div class="fam">{FAMILY}<span class="fold">{esc(fold)}</span></div>')
-    return page('Homework', H['title'], H['level'], body, key, None)
+    return page('Homework', H['title'], H['level'], f'<div class="hw" style="display:contents">{body}</div>', key, None)
 
 
 def ans_text(c):

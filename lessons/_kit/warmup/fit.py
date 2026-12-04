@@ -29,10 +29,10 @@ def lines(text, card_mm, px=21):
     return n
 
 
-def card_need(it, card_mm, grade):
+def card_need(it, card_mm, grade, home=False):
     """The height (mm) a card needs: number and padding, prompt lines, its picture at min_h_mm, its answer."""
     a = it['answer']; t = a['type']
-    need = 6.5 + lines(it.get('prompt', ''), card_mm) * 7.2
+    need = 6.5 + lines(it.get('prompt', ''), card_mm, 19 if home else 21) * (6.5 if home else 7.2)
     pic = it.get('min_h_mm') or (DEFAULT_PIC if it.get('picture') else 0)
     if t == 'circle' and any(str(o).lstrip().startswith('<svg') for o in a['options']):
         pic = max(pic, it.get('min_h_mm') or 24)
@@ -41,7 +41,7 @@ def card_need(it, card_mm, grade):
         pic = max(pic, 22 if '<svg' in w else 0)
         need += 4 + 12 * len(re.findall(r'<p\b', w)) + (9 if 'class="ch"' in w else 0)
     elif t in ('digits', 'sign'):
-        need += min(BOXMM[grade], 15) + 3
+        need += (home_box(grade) if home else min(BOXMM[grade], 15)) + 3
     elif t == 'fraction':
         need += 2 * 11 + 6
     elif t == 'choice':
@@ -79,7 +79,7 @@ def home_rows(H):
     fh = facts_height(H['facts'], g, sup, home_cols(g, len(H['facts'])), home_box(g))
     avail = PAGE - HEAD - 3 * SEC - FAM - fh
     ty_w = 58; bf_w = 58 if len(H['before']) == 3 else 88
-    need = [max(card_need(c, ty_w, g) for c in H['this_year']), max(card_need(c, bf_w, g) for c in H['before'])]
+    need = [max(card_need(c, ty_w, g, True) for c in H['this_year']), max(card_need(c, bf_w, g, True) for c in H['before'])]
     return avail, need
 
 
@@ -100,4 +100,4 @@ def share(avail, need):
 
 
 def fits(avail, need):
-    return sum(need) <= avail + .5
+    return sum(need) <= avail + 1
