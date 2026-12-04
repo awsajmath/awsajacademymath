@@ -4,6 +4,13 @@
 
 Updated 4 Dec by the first account. Edit this file when you take or finish something.
 
+## Third account (from 4 Dec, owns every branch below; the first and second accounts are stopped)
+Session: claude/quirky-ptolemy-moam2v. Took over all unfinished branches from both accounts:
+tools-frame, paper-pilot, audit-assessments, picture-audit-pk4/k/g1 to g5, warmup-audit, preskills-pilot,
+regenerate-mockups, answer-boxes-joined, audit-reports-4dec, assessment-player, weekly-quiz-pilot,
+cpv-lesson-fixes, fix-answer-choices. Tables above are history; this section is current.
+- In progress: Practice page mockup (5th part in the part switch, Recent practice pages).
+
 ## First account (helpers, GitHub branches only, no Cloudflare)
 | Work | Branch | Notes |
 |---|---|---|
