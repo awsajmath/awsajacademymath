@@ -167,7 +167,7 @@ def key_number(t, text, answer):
         return n[0] if n else None
     for r in FAMILY_BY_TYPE.get(t, []):
         if r.get("number") and r["match_rx"].search(text):
-            m = re.search(r["number"], text, re.I)
+            m = re.search(r["number"], text + " | " + (answer or ""), re.I)  # the text first, then the lesson's answer
             if m:
                 return int(m.group(1).replace(",", ""))
     if t == "moreless":
