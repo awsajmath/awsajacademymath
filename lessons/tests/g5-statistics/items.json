@@ -161,6 +161,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.B.3",
        "prompt": "How many children had school lunch on Thursday?",
        "form_prompt": "How many children had school lunch on Thursday? ___ children",
        "form": "as on paper",
@@ -197,6 +199,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.B.3",
        "prompt": "Find the difference between adults and children in April.",
        "form_prompt": "Find the difference between adults and children in April. ___ visitors",
        "form": "as on paper",
@@ -233,6 +237,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "The mean of 2 numbers is 21. What is their total?",
        "form_prompt": "The mean of 2 numbers is 21. What is their total? Total = ___",
        "form": "as on paper",
@@ -273,6 +279,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "Find the mean of 6, 2 and 4.",
        "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
        "form": "as on paper",
@@ -309,6 +317,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
        "prompt": "Find how far the bike has gone after 5 hours.",
        "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
        "form": "as on paper",
@@ -345,6 +355,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
        "prompt": "Find how much colder London is than Doha in March.",
        "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -391,6 +403,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.B.3",
        "prompt": "How many Grade 4 students chose football?",
        "form_prompt": "How many Grade 4 students chose football? ___ students",
        "form": "as on paper",
@@ -427,6 +441,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.B.3",
        "prompt": "How many Grade 5 students chose basketball?",
        "form_prompt": "How many Grade 5 students chose basketball? ___ students",
        "form": "as on paper",
@@ -463,6 +479,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "The mean of 2 numbers is 31. What is their total?",
        "form_prompt": "The mean of 2 numbers is 31. What is their total? Total = ___",
        "form": "as on paper",
@@ -503,6 +521,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
        "form_prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
        "form": "as on paper",
@@ -545,6 +565,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
        "prompt": "Find how far the bike has gone after 1 hour.",
        "form_prompt": "Find how far the bike has gone after 1 hour. ___ km",
        "form": "as on paper",
@@ -581,6 +603,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
        "prompt": "Find the height of the plant after 5 weeks.",
        "form_prompt": "Find the height of the plant after 5 weeks. ___ cm",
        "form": "as on paper",
@@ -695,6 +719,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "The mean of 2 numbers is 21. What is their total?",
        "form_prompt": "The mean of 2 numbers is 21. What is their total? Total = ___",
        "form": "as on paper",
@@ -735,6 +761,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "Find the mean of 6, 2 and 4.",
        "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
        "form": "as on paper",
@@ -771,6 +799,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
        "prompt": "Find how far the bike has gone after 5 hours.",
        "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
        "form": "as on paper",
@@ -807,6 +837,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
        "prompt": "Find how much colder London is than Doha in March.",
        "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -853,6 +885,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "The mean of 2 numbers is 31. What is their total?",
        "form_prompt": "The mean of 2 numbers is 31. What is their total? Total = ___",
        "form": "as on paper",
@@ -893,6 +927,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
        "form_prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
        "form": "as on paper",
@@ -935,6 +971,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
        "prompt": "Find how far the bike has gone after 1 hour.",
        "form_prompt": "Find how far the bike has gone after 1 hour. ___ km",
        "form": "as on paper",
@@ -971,6 +1009,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
        "prompt": "Find the height of the plant after 5 weeks.",
        "form_prompt": "Find the height of the plant after 5 weeks. ___ cm",
        "form": "as on paper",
@@ -1085,6 +1125,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "The mean of 2 numbers is 21. What is their total?",
        "form_prompt": "The mean of 2 numbers is 21. What is their total? Total = ___",
        "form": "as on paper",
@@ -1125,6 +1167,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "Find the mean of 6, 2 and 4.",
        "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
        "form": "as on paper",
@@ -1161,6 +1205,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
        "prompt": "Find how far the bike has gone after 5 hours.",
        "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
        "form": "as on paper",
@@ -1197,6 +1243,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
        "prompt": "Find how much colder London is than Doha in March.",
        "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1243,6 +1291,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "The mean of 2 numbers is 31. What is their total?",
        "form_prompt": "The mean of 2 numbers is 31. What is their total? Total = ___",
        "form": "as on paper",
@@ -1283,6 +1333,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
        "form_prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
        "form": "as on paper",
@@ -1325,6 +1377,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
        "prompt": "Find how far the bike has gone after 1 hour.",
        "form_prompt": "Find how far the bike has gone after 1 hour. ___ km",
        "form": "as on paper",
@@ -1361,6 +1415,8 @@
        "ccss": [
         "5.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "5.G.A.2",
        "prompt": "Find the height of the plant after 5 weeks.",
        "form_prompt": "Find the height of the plant after 5 weeks. ___ cm",
        "form": "as on paper",
