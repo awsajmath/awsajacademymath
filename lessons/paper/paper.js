@@ -435,8 +435,8 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-choices li{display:flex;align-items:center;gap:3mm;margin:.8mm 0}
 .pp-choices b{flex:none;width:7mm;height:7mm;border-radius:50%;border:0.5mm solid #1F4E8C;color:#1F4E8C;font:700 10pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
 .pp-circle{display:flex;align-items:center;justify-content:space-evenly;font:400 calc(var(--lf) * 1.6) Andika,sans-serif}
-.pp-circle span{padding:0 4mm}
-.pp-chsvg{display:inline-flex}.pp-chsvg svg{width:30mm;height:auto;max-height:30mm}
+.pp-circle{flex-wrap:wrap;gap:2mm 0;min-width:0}.pp-circle span{padding:0 4mm;min-width:0;max-width:100%}
+.pp-chsvg{display:inline-flex;max-width:100%}.pp-chsvg svg{width:30mm;max-width:100%;height:auto;max-height:30mm}
 .pp-pick{display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 .8mm;line-height:1.5;font-weight:700}
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
@@ -482,7 +482,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
   let printOrig = null;
   function fitPrint() {
     const PX = 96 / 25.4, pagesEl = document.getElementById('pages'); if (!pagesEl) return;
-    if (printOrig == null) printOrig = pagesEl.innerHTML; else pagesEl.innerHTML = printOrig;     // start again from one page
+    if (printOrig != null) pagesEl.innerHTML = printOrig;     // start again from one page (with the card classes below)
     const first = pagesEl.querySelector('.page'), cards = [...first.querySelectorAll('.pp-card')];
     // a wide drawing, a long answer line or a long choice list takes the full width
     cards.forEach(c => { const f = c.querySelector('.pp-fig svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
@@ -492,10 +492,11 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     first.querySelectorAll('.pbody > .grid').forEach(g => { const cs = [...g.children];
       const quick = cs.length >= 3 && cs.every(c => !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline') && +c.dataset.line <= 18);
       g.classList.toggle('g3', quick); if (quick) cs.forEach(c => c.classList.remove('full')); });
+    if (printOrig == null) printOrig = pagesEl.innerHTML;
     const want = c => [...c.querySelectorAll('.pp-fig svg, .pp-pic img')].reduce((h, f) => {
       const ar = f.tagName === 'IMG' ? (f.naturalWidth / (f.naturalHeight || 1)) || 0.8 : (+f.getAttribute('width')) / (+f.getAttribute('height') || 1);
       return h + Math.min((c.clientWidth - 8 * PX) / (ar || 1), 75 * PX); }, 0);
-    const fill = pg => {
+    const fill = (pg, minMM = 15) => {
       const pb = pg.querySelector('.pbody'), cs = [...pg.querySelectorAll('.pp-card')];
       cs.forEach(c => c.style.setProperty('--fh', '0px'));
       // a half-width card left alone on its row takes the full width (no empty half row)
@@ -508,7 +509,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       const k = tot ? Math.min(1, Math.max(0, pb.clientHeight - used) / tot) : 1;
       cs.forEach(c => { const n = c.querySelectorAll('.pp-fig, .pp-pic').length || 1; c.style.setProperty('--fh', (want(c) * k / n) + 'px'); });
       const over = pb.scrollHeight > pb.clientHeight + 2;
-      return over ? 2 : cs.some(c => want(c) > 0 && want(c) * k < 15 * PX) ? 1 : 0;   // 2: cut off, 1: drawings too small
+      return over ? 2 : cs.some(c => want(c) > 0 && want(c) * k < Math.min(minMM * PX, want(c))) ? 1 : 0;   // 2: cut off, 1: a drawing under minMM (or its own size)
     };
     // too little room: the questions go onto 2 pages, then 3 (in order; each later page has the title line and the
     // footer; a section that goes on repeats its bar)
@@ -524,13 +525,14 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
           const bar = g.previousElementSibling && g.previousElementSibling.matches('.sbar') ? g.previousElementSibling : null;
           const move = [...g.children].filter(c => { const i = cs.indexOf(c); return i >= k * per && i < (k + 1) * per; }); if (!move.length) return;
           if (bar) pb.appendChild(move.length === g.children.length ? bar : bar.cloneNode(true));
-          const g2 = document.createElement('div'); g2.className = 'grid'; move.forEach(c => g2.appendChild(c)); pb.appendChild(g2);
+          const g2 = document.createElement('div'); g2.className = g.className; move.forEach(c => g2.appendChild(c)); pb.appendChild(g2);
           if (!g.children.length) g.remove();
         });
         made.push(pg);
       }
       made.forEach(pg => pagesEl.appendChild(pg));
-      if (Math.max(...[pg1, ...made].map(fill)) < 2) break;     // nothing cut off (small drawings only move a paper onto 2 pages)
+      // one page -> two: drawings under 15 mm; more than two: only when something is cut off or a drawing would all but vanish (8 mm)
+      if (Math.max(...[pg1, ...made].map(pg => fill(pg, 8))) < 1) break;
     }
     const all = pagesEl.querySelectorAll('.page');
     all.forEach((pg, i) => { const pn = pg.querySelector('.pn'); if (pn) pn.textContent = `Page ${i + 1} of ${all.length}`; });
