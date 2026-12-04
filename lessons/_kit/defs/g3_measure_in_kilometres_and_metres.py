@@ -83,7 +83,7 @@ L["guide"] = guide(
     avoid="Comparing only the meters (50 m &lt; 750 m); 1 km = 100 m; perimeter (later steps); customary units.",
     strands=["multiply (fluency)", "divide by 10 (last week)", "shape (last month)", "add 3-digit numbers (last term)"],
     checks=["1 m = 100 cm.", "1,000 − 300 = 700.", "A pencil is measured in cm."],
-    gate="if 1 m = 100 cm is not secure, measure with a meter stick first (TA pre-teach).",
+    gate="if 1 m = 100 cm is not secure, measure with a meter stick first (instructional assistant pre-teach).",
     vocab=[("kilometer (km)", "1 km = 1,000 m"), ("meter (m)", "1 m = 100 cm"), ("distance", "how far it is")],
     words=["“1 kilometer is 1,000 meters.”", "“How many whole km? How many m more?”", "“Compare the km first.”"],
     routine="Say the fact, split the km and the m, convert, compare km first, check it makes sense.",

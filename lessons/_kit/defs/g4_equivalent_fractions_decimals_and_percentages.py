@@ -126,7 +126,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Drilling “half = 50%” with no model. Reading 1/5 as 0.15 or 15%. Comparing a fraction with a percentage without changing one first.</p>""",
     "Warm-up": "",
     "Check": """<h4>Prerequisite check</h4><ul><li>30% = 0.3.</li><li>1/5 = 20/100.</li><li>30 of 100 squares shaded = 30%.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot make a fraction into hundredths, stay here: tenths on a 0 to 1 line, then 1/10 = 10/100 = 0.1 on a hundred square (TA pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot make a fraction into hundredths, stay here: tenths on a 0 to 1 line, then 1/10 = 10/100 = 0.1 on a hundred square (instructional assistant pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = equal in value: the same amount</li><li><b>percentage</b> = out of 100, written with %</li><li><b>hundredth</b> = 1 of 100 equal parts</li></ul>
 <h4>Teacher words</h4><ul><li>“Equivalent means equal in value: the same amount, a different name.”</li><li>“How can we write this fraction out of 100?”</li><li>“The denominator is × 20, so the numerator is × 20 too.”</li></ul>
 <h4>Routine</h4><p>Read it → shade it → make it out of 100 → write the decimal → write the percentage → say all 3.</p>""",
@@ -161,7 +161,7 @@ for p, g in zip(L["prereq"], [
         watch="Writing 5/100 or 15/100. Response: “Multiply the top and bottom by the same number.”", tools=[FB(5, 1)]),
     _gd(intro="In this problem we read a hundred square as a percentage.", point="30 of 100 squares = 30%.",
         say="“How many squares in all? How many shaded?”", ell="Frame: “30 out of 100 is 30%.”", tier2="Count the shaded columns in 10s.",
-        watch="Writing 3%. Response: “Each column is 10 squares.”", stuck="Gate: if out of 100 is not secure, run the TA pre-teach first.", tools=[DG(30)]),
+        watch="Writing 3%. Response: “Each column is 10 squares.”", stuck="Gate: if out of 100 is not secure, run the instructional assistant pre-teach first.", tools=[DG(30)]),
 ]): p["guide"] = g
 
 for p, g in zip(L["ido"], [

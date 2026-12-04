@@ -136,7 +136,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“Dividing always makes it smaller.” Swapping a ÷ b to b ÷ a.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: add and subtract (fluency), fractions (last week), time (last month), money (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Multiply by 1: 8 × 1.</li><li>Division as grouping: 6 in groups of 2.</li><li>× and ÷ are inverses: 3 × 4 = 12, so 12 ÷ 4.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot show a division as sharing and as grouping, run the TA pre-teach first (a tower of 6 cubes, 6 ÷ 1).</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot show a division as sharing and as grouping, run the instructional assistant pre-teach first (a tower of 6 cubes, 6 ÷ 1).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divide</b> = share into equal groups</li><li><b>equal groups</b> = the same number in each group</li><li><b>fact family</b> = × and ÷ facts made from the same 3 numbers</li></ul>
 <h4>Teacher words</h4><ul><li>“Show me 6 ÷ 1 by sharing, then by grouping.”</li><li>“When you divide by 1, what happens to the number?”</li><li>“How many groups of 4 are in 4? So 4 ÷ 4 = ?”</li><li>“Is 1 ÷ 3 the same as 3 ÷ 1? Prove it with counters.”</li></ul>
 <h4>Routine</h4><p>Build it with counters, say the stem, write the division, check with the fact family.</p>""",
@@ -180,7 +180,7 @@ NOTES = {
              steps=["Find 12 and 4 in 3 × 4 = 12.", "The other number is 3.", "12 ÷ 4 = 3."],
              ell="Frame: “3 × 4 = 12, so 12 ÷ 4 = ___.”", tier2="A 3 by 4 array: 12 counters in rows of 4.",
              watch="Writing 48 or 16. Response: “Find 12 in the fact. Which numbers are with it?”", tools=[AR(3, 4)],
-             stuck="Gate: run the TA pre-teach (tower of 6 cubes) if this is not secure."),
+             stuck="Gate: run the instructional assistant pre-teach (tower of 6 cubes) if this is not secure."),
     ],
     "ido": [
         dict(intro="In this problem we show 6 ÷ 1 two ways.",

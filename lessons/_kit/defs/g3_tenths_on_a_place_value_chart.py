@@ -174,7 +174,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Ones | Tenths chart with red “1” counters and blue “0.1” counters.</p>
 <h4>Avoid</h4><p>Reading 2.6 as “two point sixty”. Hundredths or a second decimal place (not in this step).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>7 tenths = 0.7.</li><li>10 ones make 1 ten.</li><li>In 42 the 4 is worth 40.</li></ul>
-<div class="dnm"><b>Gate:</b> if exchange is shaky, do the TA pre-teach first: make 14 and 24 with counters, exchange 1 ten for 10 ones and back.</div>""",
+<div class="dnm"><b>Gate:</b> if exchange is shaky, do the instructional assistant pre-teach first: make 14 and 24 with counters, exchange 1 ten for 10 ones and back.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 1 of 10 equal parts of 1 whole: 0.1</li><li><b>decimal point</b> = it separates the ones from the tenths</li><li><b>exchange</b> = swap for the same value: 10 tenths = 1 one</li></ul>
 <h4>Routine</h4><p>See it (counters) → touch it (point to each column) → say it (the stem) → write it (ones, decimal point, tenths).</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Same counters on a Tens | Ones chart and an Ones | Tenths chart: 42 and 4.2.</li><li>Read counters: 2 ones and 6 tenths = 2.6.</li><li>Digits in the chart: 3 ones and 4 tenths is 3.4.</li></ol>
@@ -202,7 +202,7 @@ G = [
     _gd(point="10 ones make 1 ten: the exchange idea we use for 10 tenths today.", say="“Count 10 ones. What can we swap them for?”",
         ell="Gesture: 10 fingers, then 1 finger for 1 ten.", tier2="Swap 10 ones cubes for a ten rod.",
         watch="Circling tenth. Response: “10 ones are more than 1. They make 1 ten.”",
-        stuck="Gate: if exchange is not secure, run the TA pre-teach (14 and 24 with counters) first."),
+        stuck="Gate: if exchange is not secure, run the instructional assistant pre-teach (14 and 24 with counters) first."),
     _gd(point="The place gives the value: the 4 in the tens place is worth 40.", say="“Which column is the 4 in? Tens. So it is worth?”",
         ell="Frame: “The 4 is in the tens. It is worth 40.”", tier2="Show 42 with 4 tens counters and 2 ones counters.",
         watch="Circling 4. Response: “4 tens. Count them in tens: 10, 20, 30, 40.”"),

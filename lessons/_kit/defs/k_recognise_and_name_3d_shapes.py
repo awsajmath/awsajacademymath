@@ -99,7 +99,7 @@ L["guide"] = guide(
     avoid="Counting faces, edges or vertices (later steps); naming from pictures only; 2D names for solids (“circle” for a sphere).",
     strands=["add within 5 (fluency)", "position (last week)", "capacity (last month)", "subtract within 5 (last term)"],
     checks=["Names a circle.", "Knows a solid can be held; a flat shape cannot.", "A sphere rolls."],
-    gate="if children cannot tell a solid they can hold from a flat shape, stay on the TA pre-teach: a box and a paper square side by side.",
+    gate="if children cannot tell a solid they can hold from a flat shape, stay on the instructional assistant pre-teach: a box and a paper square side by side.",
     vocab=[("3D shape", "a solid shape you can hold"), ("flat face", "a flat side; it does not roll"), ("curved surface", "a round side; it can roll")],
     words=["“What shape is this? How do you know?”", "“Show me a flat face. Show me a curved surface.”", "“Which object is like this shape?”",
            "“Cube or cuboid? Are all the faces squares?”"],

@@ -97,7 +97,7 @@ L["guide"] = guide(
     avoid="Meters and decimals (7.2 cm). A written × or ÷ method.",
     strands=["multiply by 10", "meters and cm", "subtraction", "count in 10s"],
     checks=["1 cm = 10 mm.", "60 ÷ 10 = 6.", "Partition 52 = 50 + 2."],
-    gate="if 1 cm = 10 mm is not automatic, stay here: count the 10 small marks between 0 and 1 cm on a ruler (TA pre-teach).",
+    gate="if 1 cm = 10 mm is not automatic, stay here: count the 10 small marks between 0 and 1 cm on a ruler (instructional assistant pre-teach).",
     vocab=[("millimeter", "a very small unit: 10 mm = 1 cm"), ("centimeter", "a small unit (cm)"), ("equivalent", "the same length, another way")],
     words=["“How many mm in 1 cm?”", "“The line is 8 cm. It is also ___ mm.”", "“How many tens of mm?”", "“50 mm is 5 cm.”"],
     routine="Say 1 cm = 10 mm, show the ruler or the line, count in 10s, say the stem, write it. Choral, partner, alone.",

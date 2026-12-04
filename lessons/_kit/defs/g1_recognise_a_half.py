@@ -130,7 +130,7 @@ attach(L, {
         N("In this problem we share 10 cubes onto 2 plates.", "Sharing equally: 1 for this plate, 1 for that plate. Each gets 5.",
           ["Draw 1 cube on each plate.", "Keep going to 10.", "Count 1 plate: 5."], "Frame: “Each plate has 5.”", "Real cubes and 2 plates.",
           "Unequal plates. Response: “Do both plates have the same?”", tools=[{"k": "counters", "n": 10, "rows": 5}],
-          stuck="Gate: if equal parts is shaky, run the TA pre-teach (share 10 cubes onto 2 plates) first."),
+          stuck="Gate: if equal parts is shaky, run the instructional assistant pre-teach (share 10 cubes onto 2 plates) first."),
     ],
     "ido": [
         N("In this problem we check if one half is shaded.", "2 equal parts and 1 shaded: one half.", ["Count the parts: 2.", "Are they equal? Yes.", "1 shaded: circle Yes."],
@@ -164,7 +164,7 @@ attach(L, {
         N("In this problem we write the fraction.", "2 equal parts, 1 shaded: 1 over 2.", ["1. Count the equal parts: 2 at the bottom.", "2. Count the shaded: 1 on top."],
           "Frame: “1 over 2.”", "Point to each part as you count.", "Writing 2 over 1. Response: “The bottom is the equal parts.”", tell="“Bottom: equal parts. Top: shaded.”",
           tools=[FB]),
-        N("In this problem we circle how much is shaded.", "★★ 2 equal parts, 1 shaded: one half. This is the test format with words.",
+        N("In this problem we circle how much is shaded.", "★★ 2 equal parts, 1 shaded: one half. This is the assessment format with words.",
           ["1. Count the equal parts: 2.", "2. Count the shaded: 1.", "3. Circle one half."], "Read each choice aloud and point.", "Forced choice: “one half or one whole?”",
           "Circling one whole. Response: “Is all of it shaded?”", tell="“Read every choice.”", tools=[SHP("circle"), FB]),
         N("In this problem we check 3 parts.", "★★ 3 parts is not halves: a half is 1 of 2 equal parts.", ["1. Count the parts: 3.", "2. Halves need 2.", "3. Circle No."],
@@ -187,7 +187,7 @@ attach(L, {
           "Read it aloud.", "Read aloud; allow a paper square.", "2 over 1 or unequal parts. Note it for tomorrow.", tools=[SHP("square"), FB], reveals="Makes and writes a half."),
         N("In this problem we check and explain.", "The parts are not equal, so it is not a half.", ["Look at the parts.", "Not equal: circle No.", "Write: not equal."],
           "Read it aloud. Frame: “The parts are ___.”", "Read aloud.", "Circling Yes. Note it for tomorrow.", tools=[SHP("rectangle")],
-          reveals="Judges by equal parts and explains (test format: explain)."),
+          reveals="Judges by equal parts and explains (assessment format: explain)."),
     ],
 })
 

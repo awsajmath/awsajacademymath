@@ -152,7 +152,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Letting students say y first; skipping the across-then-up trace. No negative coordinates or other quadrants this step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: rules of divisibility (last week), multiply 4 digits by 1 digit (last month), place value of decimals (last term), times facts (fluency).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count across from 0 on a number line (4).</li><li>Name the axis that goes up (y-axis).</li><li>Order of a pair: in (5, 7) the first number is 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot say which axis comes first, stay here. Run the TA pre-teach: label the axes (“x is a cross, so it goes across”), then plot (5, 1) and (1, 5) so they see the order matters.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot say which axis comes first, stay here. Run the instructional assistant pre-teach: label the axes (“x is a cross, so it goes across”), then plot (5, 1) and (1, 5) so they see the order matters.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>axis</b> = a number line: x across, y up</li><li><b>coordinates</b> = a pair (x, y)</li><li><b>origin</b> = (0, 0), where the axes meet</li></ul>
 <h4>Teacher words</h4><ul><li>“Start at the origin. Which way is x? Which way is y?”</li><li>“Across first, then up.”</li><li>“How far across? How far up? Say the pair.”</li><li>“This point is on the y-axis. What is its x-coordinate?”</li></ul>
 <h4>Routine</h4><p>Start at 0, across (x), up (y), say (x, y), then write or plot. Rehearse: choral, partner, on your own.</p>""",
@@ -182,7 +182,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the first number in a pair.",
         point="An ordered pair has a first number and a second number.", say="“Which number comes first in (5, 7)?”", ell="Point to each number and say “first, second”. Students echo.",
         tier2="Cover the 7 with a finger: “What do you see first?”", watch="Circling 7 (the greater number). Response: “First is the one on the left, after the bracket.”",
-        stuck="Gate: if the order of the pair is not secure, run the TA pre-teach: plot (5, 1) and (1, 5) and compare."),
+        stuck="Gate: if the order of the pair is not secure, run the instructional assistant pre-teach: plot (5, 1) and (1, 5) and compare."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: axis, coordinates and origin.",
                        point="A point is named (x, y): across first, then up, always from the origin. The order matters because (2, 4) and (4, 2) are different places.",
@@ -285,7 +285,7 @@ L["youdo"].insert(3, dict(stars=2, prompt="Label the x-axis, the y-axis and the 
                                     steps=["Write x at the end of the across axis, y at the top.", "Write 0 at the origin.", "Number each line 1 to 10.", "Plot A: across 8, up 9.", "Plot E: across 0, up 5."],
                                     tell="“Number the lines, not the squares. Start at 0.”", ell="Point to each axis and say “x across”, “y up”, “origin”. Frame: “The origin is (0, 0).”",
                                     tier2="Give number cards 0 to 10 to place along each axis first.", watch="Numbering the squares (1 in the first square). Response: “Numbers go on the lines. Start at 0.”",
-                                    reveals="Can set up a grid (test question).")))
+                                    reveals="Can set up a grid (assessment question).")))
 
 # ---------- 26 Nov: Visual / concrete support card on every problem + warm-up guides (QA qw6 part 4)
 def _S(c, v, s, t, i=None):

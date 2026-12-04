@@ -318,7 +318,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The fraction symbol ½, quarters, and “the bigger half” (halves are always equal).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, counting, shape, count in 10s.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count 2 parts.</li><li>Same size or not the same size.</li><li>The whole and a part.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot judge if 2 pieces are the same size, stay here. Run the TA pre-teach: cut an apple into 2 equal parts and a doughnut into 2 parts that are not equal. “Are both parts the same size?”</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot judge if 2 pieces are the same size, stay here. Run the instructional assistant pre-teach: cut an apple into 2 equal parts and a doughnut into 2 parts that are not equal. “Are both parts the same size?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>equal parts</b> = parts that are the same size</li><li><b>half</b> = 1 of 2 equal parts</li></ul>
 <h4>Teacher words</h4><ul><li>“How many parts?”</li><li>“Are the 2 parts equal: the same size?”</li><li>“Is this a half? How do you know?”</li><li>“Fold it. Do the parts match?”</li></ul>
 <h4>Routine</h4><p>Fold it, check the parts match, say “a half”, then circle. Choral, partner, on your own.</p>""",
@@ -346,7 +346,7 @@ for p, g in zip(L["prereq"], [
         steps=["Look at the 2 parts.", "Is one part bigger?", "Circle yes or no."], tools=[tool("square")],
         point="Same size or not the same size.", say="“Are the 2 parts the same size?”", ell="Show “same size” with 2 equal hands, “not the same” with hands apart.",
         tier2="Cut 2 paper pieces and lay one on top of the other.", watch="Saying yes because there are 2 parts. Response: “Is one part bigger?”",
-        stuck="Gate: if same size is shaky, run the TA pre-teach (apple and doughnut) first."),
+        stuck="Gate: if same size is shaky, run the instructional assistant pre-teach (apple and doughnut) first."),
     _gd(intro="In this problem we find the whole cookie.",
         steps=["Look at both cookies.", "Which one is all of it?", "Circle the whole cookie."], tools=[tool("circle"), {"k": "fractionbar", "den": 2, "shaded": 2}],
         point="The whole is all of it. A part is only some of it.", say="“Show me the whole. Show me a part.”", ell="Gesture: arms in a big circle for “whole”.",

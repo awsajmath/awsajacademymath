@@ -159,7 +159,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The part-whole model diagram (Step 2) and any + or = sentence (Step 3).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (earlier grade), compare (last week), count back (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a group to 10 reliably.</li><li>Count one color in a group.</li><li>Composition: 5 is made of 2 and 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting a small set is not reliable, stay here. Run the TA pre-teach first: 7 sheep into 2 fields, say the stem.</div>""",
+<div class="dnm"><b>Gate:</b> if counting a small set is not reliable, stay here. Run the instructional assistant pre-teach first: 7 sheep into 2 fields, say the stem.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>altogether</b> = all of them together</li></ul>
 <h4>Teacher words</h4><ul><li>“Where is the whole? Where are the parts?”</li><li>“How many in this part? How many altogether?”</li><li>“If I swap the parts, is the whole the same?”</li><li>“Can zero be a part? Show me.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -187,7 +187,7 @@ for p, g in zip(L["prereq"], [
         tier2="Cover the yellow counters with a card.", watch="Saying 6 (counting all). Response: “Only the red ones. Touch the red.”"),
     _gd(point="A number is made of 2 smaller numbers.", say="“5 is made of 2 and what?”", ell="Gesture: two hands apart for the 2 groups. Frame: “5 is made of 2 and ___.”",
         tier2="Break a tower of 5 cubes into 2 and 3, then join it back.", watch="Writing 5 or 7. Response: “2 are here. How many are in the other group?”",
-        stuck="Gate: if counting a small set is not reliable, run the TA pre-teach (7 sheep into 2 fields) before the main lesson."),
+        stuck="Gate: if counting a small set is not reliable, run the instructional assistant pre-teach (7 sheep into 2 fields) before the main lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: whole, part, altogether.", point="The whole is all of it. A part is some of it. The parts join to make the whole.",
                        ell="Pre-teach 3 words only: whole, part, altogether. Gesture: one big circle with your arms for “whole”, one hand for “part”.",

@@ -100,7 +100,7 @@ L["guide"] = guide(
     avoid="The formula length × width × height (next steps). Counting only the cubes you can see.",
     strands=["multiply (fluency)", "area (last week)", "add (last term)", "fractions (last month)"],
     checks=["Count 4 cubes in a row.", "3 × 4 = 12.", "Area by counting squares: 6 cm²."],
-    gate="if counting a set of cubes is not secure, build every shape with real cubes. Run the TA pre-teach: build towers and count the cubes.",
+    gate="if counting a set of cubes is not secure, build every shape with real cubes. Run the instructional assistant pre-teach: build towers and count the cubes.",
     vocab=[("volume", "the space a 3D shape takes up"), ("cube", "a 3D shape with 6 square faces"),
            ("cubic centimeter (cm³)", "a cube 1 cm long, 1 cm wide and 1 cm tall")],
     words=["“How many cubes make the shape?”", "“Are there any hidden cubes?”", "“Is the volume the same or different? How do you know?”",
@@ -188,7 +188,7 @@ attach(L, {
         N("In this problem we find the volume.", "10 cm³.", ["Count layer by layer."], "Read the question aloud.", "Read aloud.",
           "Writing cm² or 9. Note it; reteach hidden cubes.", reveals="Counts cubes and uses cm³.", tools=[V(4, 1, 2, "cm³"), V(2, 1, 1, "cm³")]),
         N("In this problem we draw a solid of 11 cubes.", "Any solid of 11 cubes.", ["Build it.", "Draw it."], "Read the question aloud.", "Read aloud.",
-          "Drawing 11 faces. Note it for tomorrow.", reveals="Draws a solid with a given volume (CCSS test format).", tools=[{"k": "dots"}, V(4, 2, 1)]),
+          "Drawing 11 faces. Note it for tomorrow.", reveals="Draws a solid with a given volume (CCSS assessment format).", tools=[{"k": "dots"}, V(4, 2, 1)]),
     ],
 })
 from lessons import _gd

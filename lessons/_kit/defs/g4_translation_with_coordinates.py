@@ -92,7 +92,7 @@ L["guide"] = guide(
     avoid="Reflection and symmetry (next steps). Turning or flipping the shape. The add / subtract rule before grid counting is secure.",
     strands=["multiply (fluency)", "length (last week)", "angles (last month)", "multiply (last term)"],
     checks=["Reads (4, 3) on a grid.", "A translation is a slide.", "Counts 4 squares from A to B."],
-    gate="if students cannot plot (x, y) across first and then up, practise plotting before translating.",
+    gate="if students cannot plot (x, y) across first and then up, practice plotting before translating.",
     vocab=[("translate", "slide a shape: no turn, no flip"), ("x-coordinate", "the first number: how far across"), ("y-coordinate", "the second number: how far up")],
     words=["“Did it move left or right? Then x changes.”", "“Did it move up or down? Then y changes.”", "“Right and up: add. Left and down: subtract.”",
            "“Move 1 vertex. Do the others move the same way?”"],

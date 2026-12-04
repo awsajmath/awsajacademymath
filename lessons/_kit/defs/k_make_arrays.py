@@ -51,7 +51,7 @@ L = dict(
              notes="SAY: 'Each tree is a row. Draw 2 birds in each row.' Draw 5 rows of 2 dots. Count in 2s: 2, 4, 6, 8, 10."),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle each row of sweets.", svg=objarr(3, 4, "sweet", s=44, gap=10), work=fr("{B} rows"), a="3 rows (of 4)"),
+        dict(stars=1, prompt="Circle each row of candies.", svg=objarr(3, 4, "sweet", s=44, gap=10), work=fr("{B} rows"), a="3 rows (of 4)"),
         dict(stars=1, prompt="How many counters?", svg=arr(2, 5, r=14, gap=38), work=fr("{B} rows of {B}") + fr("{B} altogether"), a="2 rows of 5. 10 altogether."),
         dict(stars=2, prompt="Circle the array.", svg=svg.side_by_side(uarr(3, 3, r=12, gap=32, color=BLUE, counts=[3, 2, 3]), arr(3, 3, r=12, gap=32, color=BLUE), gap=40),
              work=choices(["left", "right"]), a="right (3 equal rows of 3)"),
@@ -74,7 +74,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Counters in rows and columns. Loop each row (or column) with a finger, then count.</p>
 <h4>Avoid</h4><p>The × sign (later). Long counting in 1s when 2s, 5s or 10s work.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 2s: 2, 4, 6, 8.</li><li>Count in 5s: 5, 10, 15, 20.</li><li>Count a small set: 6.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting in 2s or 5s is shaky, run the TA pre-teach: make 2 rows of 5 counters and count them in 5s.</div>""",
+<div class="dnm"><b>Gate:</b> if counting in 2s or 5s is shaky, run the instructional assistant pre-teach: make 2 rows of 5 counters and count them in 5s.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>row</b> = goes across ↔ (sweep a hand across)</li><li><b>column</b> = goes down ↕ (sweep a hand down)</li><li><b>array</b> = equal rows and equal columns</li></ul>
 <h4>Teacher words</h4><ul><li>“Which counters are easier to count?”</li><li>“How many rows? How many in each row?”</li><li>“Are all the rows the same?”</li></ul>
 <h4>Routine</h4><p>See it, loop it, count it, say it.</p>""",
@@ -93,7 +93,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count in 2s.", steps=["Say 2, 4, 6.", "Count on 2 more: 7, 8.", "Circle 8."], tools=[{"k": "numbertrack", "from": 1, "to": 10, "hide": [8]}],
         point="Count in 2s: each step is 2 more.", say="“2, 4, 6, what comes next?”", ell="Whisper the odd numbers, say the even ones loud.",
         tier2="Pairs of socks or cubes: count each pair.", watch="Circling 7. Response: “2 more than 6.”",
-        stuck="Gate: if counting in 2s or 5s is shaky, run the TA pre-teach first."),
+        stuck="Gate: if counting in 2s or 5s is shaky, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we count in 5s.", steps=["Say 5, 10, 15.", "5 more: 20.", "Circle 20."], tools=[{"k": "hundred", "end": 100, "multiples": 5}],
         point="Count in 5s: each step is 5 more.", say="“5, 10, 15, what comes next?”", ell="Show a hand of 5 for each step.", tier2="Count hands: 1 hand is 5.",
         watch="Circling 16. Response: “5 more, not 1 more.”"),
@@ -128,7 +128,7 @@ for p, g in zip(L["wedo"], [
         tier2="Give 10 counters to place first, then draw.", watch="Drawing 2 rows of 2. Response: “How many trees?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="In this problem we loop each row of sweets.", steps=["Loop a row: across.", "Count the rows: 3."], tools=[A(3, 4)],
+    _gd(intro="In this problem we loop each row of candies.", steps=["Loop a row: across.", "Count the rows: 3."], tools=[A(3, 4)],
         point="★ Rows go across.", ell="Frame: “There are ___ rows.”", tier2="Lay a straw across each row.",
         tell="“Rows go across, like a line of children.”", watch="Writing 4 (the columns). Response: “Across, not down.”"),
     _gd(intro="In this problem we count the rows and the counters.", steps=["Count the rows: 2.", "Count 1 row: 5.", "Count in 5s: 5, 10."], tools=[A(2, 5)],
@@ -204,7 +204,7 @@ pick = _S(["Build both: rows of 3, 2, 3 and rows of 3, 3, 3.", "Count each row. 
 draw6 = _S(["Put 6 counters on the table in 3 rows of 2.", "Check: every row has 2.", "Count in 2s: 2, 4, 6."], ["Draw 3 rows of 2 dots, lined up under each other."],
            "“3 rows of 2 is 6. Lining them up makes the rows easy to count.”", [A(3, 2), CT(6, 2)])
 y4 = ar(4, 10, "rows", "cubes (4 ten rods)"); y4["tools"] = [A(4, 10), {"k": "bundles", "tens": 4, "ones": 0}]
-for p, s in zip(L["youdo"], [ar(3, 4, "rows", "sweets or counters"), ar(2, 5), pick, y4, ar(2, 6, "cols", "cakes or counters"), draw6]):
+for p, s in zip(L["youdo"], [ar(3, 4, "rows", "candies or counters"), ar(2, 5), pick, y4, ar(2, 6, "cols", "cakes or counters"), draw6]):
     p["guide"] += _gd(support=s)
 for p, s in zip(L["exit"], [ar(2, 4)]): p["guide"] += _gd(support=s)
 

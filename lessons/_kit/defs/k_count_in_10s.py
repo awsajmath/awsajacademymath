@@ -90,7 +90,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The × sign (later). Counting the objects in 1s.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: 1 more and 1 less, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A full ten frame is 10.</li><li>“ty” and “teen”: fifty is 50.</li><li>Say 10, 20, 30, 40.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot say 10, 20, 30, 40, 50 unaided, stop. Run the TA pre-teach: fill 5 ten frames from bags of 10 counters.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot say 10, 20, 30, 40, 50 unaided, stop. Run the instructional assistant pre-teach: fill 5 ten frames from bags of 10 counters.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ten frame</b> = holds 10</li><li><b>groups of 10</b> = 10 in each group</li><li><b>altogether</b> = the whole amount</li></ul>
 <h4>Teacher words</h4><ul><li>“How many groups of 10 are there? What number is this?”</li><li>“When you count in 10s, what comes after ___? Before ___?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Chant 10 to 50 and back: choral, partner, alone.</p>""",
@@ -112,7 +112,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="“ty” is not “teen”: fifty is 50.", say="“Fif-TEEN. Fif-TY. Which is 50?”", ell="Say both, stretching the ending; students echo.",
         tier2="Show 5 full ten frames for 50, and 1 full frame and 5 more for 15.", watch="Circling 15. Response: “Fifty ends in TY: 5 tens.”"),
     _gd(point="Count in 10s to 50.", say="“10, 20, 30, what comes next?”", ell="Stretch the ending: “for-TY.”", tier2="Put a full ten frame on each box as you count.",
-        watch="Saying 31 (counting on 1). Response: “1 more ten: 40.”", stuck="Gate: if 10 to 50 is not fluent, run the TA pre-teach first."),
+        watch="Saying 31 (counting on 1). Response: “1 more ten: 40.”", stuck="Gate: if 10 to 50 is not fluent, run the instructional assistant pre-teach first."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Each full frame or group is 10; count the groups in 10s.", ell="Pre-teach 3 words: ten frame, groups of 10, altogether. Sweep both hands round all the frames for “altogether”.",
                        student="“There are ___ groups of 10. There are ___ altogether.” Rehearse: choral, partner, on your own.",

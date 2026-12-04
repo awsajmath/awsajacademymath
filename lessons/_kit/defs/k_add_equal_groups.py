@@ -49,7 +49,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Count the groups. Add the groups.", svg=P([2, 2, 2]), work=frs("{B} groups of {B}", "2 + 2 + 2 = {B}"),
-             a="3 groups of 2; 6", notes="3 plates, 2 sweets on each: 3 groups of 2. Count in 2s: 2, 4, 6. 2 + 2 + 2 = 6."),
+             a="3 groups of 2; 6", notes="3 plates, 2 candies on each: 3 groups of 2. Count in 2s: 2, 4, 6. 2 + 2 + 2 = 6."),
         dict(prompt="Add the groups. Count in 5s.", svg=P([5, 5, 5, 5], kind="apple", s=30), work=fr("5 + 5 + 5 + 5 = {B}"), a="20",
              notes="4 groups of 5. One 5 for each plate. Count in 5s: 5, 10, 15, 20."),
     ],

@@ -53,9 +53,9 @@ L = dict(
              notes="Count each box: 5 and 8. 8 is more. Spread out is not the same as more: count."),
         dict(prompt="Noor has 3 stars. Rami has 3 stars. Circle the word.", svg=kcompare([("Noor", 3), ("Rami", 3)], kind="star", s=50), work=FMS, a="same",
              notes="Match: every star has a partner. Same."),
-        dict(prompt="Yousef has 6 sweets. Draw 6 counters.", svg=tf_blank(0, cell=60), a="6 counters in the ten frame",
+        dict(prompt="Yousef has 6 candies. Draw 6 counters.", svg=tf_blank(0, cell=60), a="6 counters in the ten frame",
              notes="Fill the top row with 5, then 1 more. Count: 6."),
-        dict(prompt="Who has fewer sweets? Circle the name.", svg=kcompare([("Khalid", 9), ("Yousef", 6)], kind="sweet", s=44), work=choices(["Khalid", "Yousef"]), a="Yousef",
+        dict(prompt="Who has fewer candies? Circle the name.", svg=kcompare([("Khalid", 9), ("Yousef", 6)], kind="sweet", s=44), work=choices(["Khalid", "Yousef"]), a="Yousef",
              notes="Match them. Khalid has 3 with no partner: Khalid has more. Yousef has fewer."),
     ],
     youdo=[

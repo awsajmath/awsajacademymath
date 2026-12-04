@@ -96,7 +96,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting in ones as the first move. + and = signs.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), doubles (last week), 1 less (last month), shapes (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>See 5 on a dice without counting.</li><li>Combine 2 and 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot subitise up to 5 at a glance, they cannot yet see the parts of 6 to 8. Practice 2, 3, 4, 5 on dice first.</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot subitize up to 5 at a glance, they cannot yet see the parts of 6 to 8. Practice 2, 3, 4, 5 on dice first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = a small group you can see</li><li><b>whole</b> = all the dots</li><li><b>how many</b> = count them: the last number we say</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“Can you see it in a different way?”</li></ul>
 <h4>Routine</h4><p>Flash, see the parts, say the parts, say the whole, show again to check.</p>
@@ -129,7 +129,7 @@ attach(L,
             point="We know the dice 5 without counting: 4 corners and 1 in the middle.", say="“How many? Do not count. How did you know?”", ell="Frame: “I see 5.”",
             tier2="Flash real dice for 2 to 5.",
             watch="Counting each dot. Response: “It is a dice pattern: 4 corners and 1 in the middle. You know it.”",
-            stuck="Gate: if subitising to 5 is not instant, practice dice and finger patterns before the lesson."),
+            stuck="Gate: if subitizing to 5 is not instant, practice dice and finger patterns before the lesson."),
         _gd(intro="In this problem we put 2 groups together.", steps=["See 2.", "See 3.", "Say: “5 in all.”"],
             tools=[{"k": "partwhole", "whole": 5, "parts": [2, 3]}],
             point="2 and 3 make 5. “In all” means both groups.", say="“How many in all? How do you know?”", ell="Frame: “There are 2 here and 3 here.”",

@@ -92,7 +92,7 @@ L["guide"] = guide(
     avoid="Millimeters (next lesson). A “move the decimal point” trick. Decimals (1.5 m).",
     strands=["subtract facts", "length facts", "add 10s", "count in 100s"],
     checks=["1 m = 100 cm.", "Partition into 100 and the rest: 145 = 100 + 45.", "4 × 100 = 400."],
-    gate="if 1 m = 100 cm is not automatic, stay here: lay a meter stick beside 100 cm on a tape. Count in 100s first (TA pre-teach).",
+    gate="if 1 m = 100 cm is not automatic, stay here: lay a meter stick beside 100 cm on a tape. Count in 100s first (instructional assistant pre-teach).",
     vocab=[("equivalent", "the same length, written another way"), ("meter", "a long unit: 1 m = 100 cm"), ("centimeter", "a small unit (cm)")],
     words=["“How many cm in 1 m?”", "“Equivalent means equal.”", "“Split off the hundreds. How many meters is that?”", "“Half of 100 cm?”"],
     routine="Say 1 m = 100 cm, show the bars or the line, count in 100s, say the stem, write it. Choral, partner, alone.",

@@ -112,7 +112,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: ones, tens and count
 attach(L, {
     "prereq": [
         N("In this problem we read base 10.", "3 tens is 30, 4 ones is 4: 34.", ["Count the rods in 10s.", "Count on the ones."], "Frame: “3 tens and 4 ones is 34.”",
-          "Real base 10.", "Writing 7. Response: “A rod is 10.”", stuck="Gate: if tens and ones are not secure, run the TA pre-teach first.", tools=[B10_T(34)]),
+          "Real base 10.", "Writing 7. Response: “A rod is 10.”", stuck="Gate: if tens and ones are not secure, run the instructional assistant pre-teach first.", tools=[B10_T(34)]),
         N("In this problem we find 1 more.", "The next number after 25 is 26.", ["Find 25.", "Step on 1."], "Frame: “1 more than 25 is 26.”",
           "Add 1 ones cube to 25.", "Writing 35. Response: “1 more, not 10 more.”", tools=[NT_T(20, 30)]),
         N("In this problem we find 1 less.", "The number before 38 is 37.", ["Find 38.", "Step back 1."], "Frame: “1 less than 38 is 37.”",

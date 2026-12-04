@@ -51,8 +51,8 @@ L = dict(
     prereq=[
         dict(q="Count in 5s." + fr("0, 5, 10, 15, {B}, {B}"), a="20, 25", slide="Count in 5s: 0, 5, 10, 15, ___, ___"),
         dict(q=f'Plot the point (3, 4).{vis(G(qgrid(0, 6, 0, 6, cell=34), 6))}', a="3 across, 4 up.", slide="Plot (3, 4): 3 across, 4 up."),
-        dict(q=f'Find the biscuits at 10 am.{vis(P(htable([("Time", BT[:4]), ("Biscuits", BIS[:4])], fs=24, rh=46)))}{big("{B}")}', a="51",
-             slide="How many biscuits at 10 am?"),
+        dict(q=f'Find the cookies at 10 am.{vis(P(htable([("Time", BT[:4]), ("Biscuits", BIS[:4])], fs=24, rh=46)))}{big("{B}")}', a="51",
+             slide="How many cookies at 10 am?"),
     ],
     intro=dict(
         vocab=[("axis", "the number line across or up the side of a graph"), ("scale", "the jump between the numbers on an axis"),
@@ -126,7 +126,7 @@ L["guide"] = guide(
     avoid="Answering questions about the graph (next step). Unequal jumps on a scale. Joining points freehand.",
     strands=["add (fluency)", "measure (last week)", "angles (last month)", "rounding (last term)"],
     checks=["Count in 5s.", "Plot a point: across, then up.", "Read a value from a table."],
-    gate="if plotting (across, then up) is not secure, plot single points on a grid first (the TA pre-teach).",
+    gate="if plotting (across, then up) is not secure, plot single points on a grid first (the instructional assistant pre-teach).",
     vocab=[("axis", "the number line across or up the side of a graph"), ("scale", "the jump between the numbers on an axis"),
            ("line graph", "points joined by lines to show how something changes")],
     words=["“What goes across? What goes up?”", "“What is the biggest value? What scale fits?”", "“Go across to the time, then up to the amount.”",
@@ -151,7 +151,7 @@ finish_warm(L, WARM4, "A number line for boxes 1 and 3; a km ruler picture for b
 L["learn_guide"] = gd(intro="In this part we learn 3 words: axis, scale and line graph.",
                       point="Each point on a line graph is one pair from the table: a time and an amount. Joining the points shows how the amount changes.",
                       ell="Trace across with a finger: “horizontal axis.” Trace up: “vertical axis.” Count the jumps: “scale.” Students copy and echo.",
-                      student="“The horizontal axis shows time. The vertical axis shows biscuits. The scale goes up in 10s.” Choral, partner, alone.",
+                      student="“The horizontal axis shows time. The vertical axis shows cookies. The scale goes up in 10s.” Choral, partner, alone.",
                       tier2="Use the table: cover all but 1 column. Find that time across, go up to the amount, put a counter on it.",
                       watch="Mixing up the axes. Response: “Time goes across. The amount goes up.”")
 
@@ -163,7 +163,7 @@ attach(L, {
           "Frame: “3 across, 4 up.”", "Use a finger on the grid.", "Going up first. Response: “Across first, then up.”",
           tools=[{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[3, 4, "A"]], "plot": True}]),
         N("In this problem we read a table.", "Find 10 am in the top row, then read down: 51.", ["Find 10 am.", "Read the number under it."],
-          "Frame: “At 10 am there are 51 biscuits.”", "Point and slide down.", "Reading 57. Response: “Slide down from 10 am.”", tools=[{"k": "datatable", "cols": BT[:4], "rows": ["Biscuits"], "data": [BIS[:4]], "highlight": [[0, 1]]}],
+          "Frame: “At 10 am there are 51 cookies.”", "Point and slide down.", "Reading 57. Response: “Slide down from 10 am.”", tools=[{"k": "datatable", "cols": BT[:4], "rows": ["Biscuits"], "data": [BIS[:4]], "highlight": [[0, 1]]}],
           stuck="Gate: if plotting a point is not secure, plot single points first."),
     ],
     "ido": [
@@ -186,7 +186,7 @@ attach(L, {
         N("In this problem we check Tiny's point.", "Each line is worth 10, so 51 is just above the 50 line, not on it.", ["Find the 50 line.", "51 is 1 more.", "Tiny is not right."],
           "Frame: “Tiny is not right because ___.”", "Point to 50 and 60.", "Agreeing with Tiny. Response: “Is 51 the same as 50?”", tools=[NL(50, 60, 1)]),
         N("In this problem we check 3 sentences.", "Time goes across; scales can go up in 2s, 5s, 10s; we join with a ruler.", ["Read 1 sentence.", "Look at a graph.", "Circle True or False."],
-          "Teach True = right, False = not right.", "Point to a graph for each.", "Calling sentence 2 true. Response: “Look at the biscuits graph: 10s.”", tools=[NL(0, 60, 10), RU]),
+          "Teach True = right, False = not right.", "Point to a graph for each.", "Calling sentence 2 true. Response: “Look at the cookies graph: 10s.”", tools=[NL(0, 60, 10), RU]),
     ],
     "youdo": [
         N("In this problem we plot a table.", "★ Week across, height up. The scale goes up in 2s, so 7 is halfway between 6 and 8.", ["Read 1 column.", "Across, then up. Mark it.", "Join with a ruler."],
@@ -244,7 +244,7 @@ SUP = {
             [{"k": "coordgrid", "xmax": 5, "ymax": 10, "points": [[1, 8, ""], [2, 6, ""], [3, 7, ""], [4, 9, ""], [5, 5, ""]], "plot": True}]),
         sup(["Counting stick: count in 10s to 80."], ["Number line 0 to 80 in 10s; mark 15, 35, 50, 75."], "“10s fit all the data.”", [NL(0, 80, 10)]),
         sup(["Ruler as the axis: find the 50 and 60 marks; where is 51?"], ["Number line 50 to 60 in 1s: 51 is next to 50."], "“51 is just above 50.”", [NL(50, 60, 1)]),
-        sup(["Hold up the biscuits graph: trace across (time), trace up (amount)."], ["Point to each part of a graph as you read each sentence."], "“Check each sentence on a real graph.”", [NL(0, 60, 10)]),
+        sup(["Hold up the cookies graph: trace across (time), trace up (amount)."], ["Point to each part of a graph as you read each sentence."], "“Check each sentence on a real graph.”", [NL(0, 60, 10)]),
     ],
     "youdo": [
         sup([PLOT, "Week across, height up; the scale is 2s, so 7 is between 6 and 8."], ["Plot each column; join with a ruler."], "“Each line is worth 2.”",

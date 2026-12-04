@@ -289,7 +289,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Do not ask for simplest form. This step is recognize, not simplify.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, measure, shapes, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find an equivalent fraction by ×: 1/2 = 3/6.</li><li>Common factors of 20 and 24: 1, 2, 4.</li><li>Read bars or a fraction wall: 1/2 and 2/4 are the same size.</li></ul>
-<div class="dnm"><b>Gate:</b> if common factors are shaky, students cannot recognize equivalence by dividing. Recap first: factors of 12, common factors of 20 and 24. If 1/2 = ?/6 fails, run the TA pre-teach: draw 1/3 and 2/6 bars of the same length.</div>""",
+<div class="dnm"><b>Gate:</b> if common factors are shaky, students cannot recognize equivalence by dividing. Recap first: factors of 12, common factors of 20 and 24. If 1/2 = ?/6 fails, run the instructional assistant pre-teach: draw 1/3 and 2/6 bars of the same length.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same value, different numbers</li><li><b>numerator / denominator</b> = top / bottom number</li><li><b>common factor</b> = a number that divides both</li></ul>
 <h4>Teacher words</h4><ul><li>“Line up the rows. Do they take up the same amount?”</li><li>“What is the numerator × by? Is the denominator × by the same?”</li><li>“Are they equivalent? How do you know?”</li><li>“What common factor can you divide both by?”</li></ul>
 <h4>Routine</h4><p>Read it, line up the wall, say the structure (“both × 4”), decide yes or no, justify. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -312,7 +312,7 @@ for p, g in zip(L["prereq"], [
         ell="Point up for numerator, down for denominator. Frame: “1/2 is equivalent to 3/6.”",
         tier2="Draw a bar in halves and a bar in sixths of the same length.",
         watch="Writing 5 (adding 4, like 2 + 4 = 6). “What did we times 2 by?”",
-        stuck="Gate: if this fails, run the TA pre-teach (1/3 and 2/6 bars) before the main lesson."),
+        stuck="Gate: if this fails, run the instructional assistant pre-teach (1/3 and 2/6 bars) before the main lesson."),
     _gd(point="A common factor divides both numbers.", say="“Factors of 20? Factors of 24? Which are in both lists?”",
         ell="Ring the shared factors in both lists; say “common means in both”. Frame: “The common factors are 1, 2 and 4.”",
         tier2="Give the two factor lists written out; students only ring the numbers in both.",

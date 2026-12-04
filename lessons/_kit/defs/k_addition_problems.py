@@ -78,10 +78,10 @@ L = dict(
              work=st("cats"), a="3 + 2 = 5. 5 cats in total",
              notes="Partners: A puts red counters for Ann's cats, B puts yellow counters for Ben's cats on a ten frame. "
                    "ASK: 'How many in total?' Students count the frame, then say '3 plus 2 is equal to 5.'"),
-        dict(wide=True, prompt="Mo has 2 red and 3 yellow sweets. Ron has 4 blue. How many in total?",
+        dict(wide=True, prompt="Mo has 2 red and 3 yellow candies. Ron has 4 blue. How many in total?",
              svg=labels_only(tf3(2, 3, 4, cell=40)),
-             work=f'<p class="frame">2 + 3 = {SBOX}</p><p class="frame">{SBOX} + 4 = {SBOX}</p>', a="2 + 3 = 5. Then 5 + 4 = 9. 9 sweets",
-             notes="2 STEPS. ASK: 'How many does Mo have?' 2 + 3 = 5. 'Now add Ron's sweets.' 5 + 4 = 9. "
+             work=f'<p class="frame">2 + 3 = {SBOX}</p><p class="frame">{SBOX} + 4 = {SBOX}</p>', a="2 + 3 = 5. Then 5 + 4 = 9. 9 candies",
+             notes="2 STEPS. ASK: 'How many does Mo have?' 2 + 3 = 5. 'Now add Ron's candies.' 5 + 4 = 9. "
                    "Point to the red, yellow and blue counters. If a student stops at 5: 'That was one part. Now add the next part.'"),
         dict(wide=True, prompt="Dan has 7 pens. Kay has 3 pens. How many pens altogether?",
              svg=story(("Dan", many("pen", 7)), ("Kay", many("pen", 3, GRN)), s=40, per=7),
@@ -95,9 +95,9 @@ L = dict(
                    "Students draw the jumps: 8, 9. 2 more. Write 7 + 2 = 9."),
     ],
     youdo=[
-        dict(stars=1, prompt="How many sweets in total?",
+        dict(stars=1, prompt="How many candies in total?",
              svg=story(("Max", many("sweet", 6, BLU)), ("Jo", many("sweet", 4, PNK)), s=40, per=6),
-             work=st("sweets"), a="6 + 4 = 10. 10 sweets"),
+             work=st("sweets"), a="6 + 4 = 10. 10 candies"),
         dict(stars=1, prompt="Ron has 6 marbles in one hand and 1 in the other. How many in total?",
              svg=story(("Hand", many("marble", 6)), ("Hand", many("marble", 1, GRN)), per=6),
              work=st("marbles"), a="6 + 1 = 7. 7 marbles"),
@@ -116,7 +116,7 @@ L = dict(
         dict(stars=3, prompt="Kim needs 10 points. Kim has 6, then gets 3. How many more?",
              svg=labels_only(tf3(6, 3)),
              work=f'<p class="frame">6 + 3 = {SBOX}</p><p class="frame">9 + {SBOX} = 10</p>', a="6 + 3 = 9. 9 + 1 = 10. 1 more point"),
-        dict(stars=3, prompt="Alex and Mo both have 8 sweets. True or false?",
+        dict(stars=3, prompt="Alex and Mo both have 8 candies. True or false?",
              svg=story(("Alex", many("sweet", 2, PNK) + many("sweet", 6, BLU)), ("Mo", many("sweet", 7, PNK) + many("sweet", 1, BLU)), s=36, per=8),
              work=TF, a="True. 2 + 6 = 8 and 7 + 1 = 8"),
     ],
@@ -140,7 +140,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Only reading the numbers and grabbing them. Skipping “What is the addition sentence?” Keep all sums within 10.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count (fluency), shape (last term), number line to 100 (last week), 1 less (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number bonds within 10: 3 + ___ = 5.</li><li>Add two parts: 4 and 3 more is 7.</li><li>Add on a number line: 7 + 2 = 9.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds within 10 are shaky, run the TA pre-teach first (make the bond inside 3 + ___ = 5), so students add by using bonds, not only counting.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds within 10 are shaky, run the instructional assistant pre-teach first (make the bond inside 3 + ___ = 5), so students add by using bonds, not only counting.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>altogether</b> = all of them put together</li><li><b>in total</b> = altogether</li><li><b>now</b> = after more come</li></ul>
 <h4>Teacher words</h4><ul><li>“What is happening in the story? Tell me in your words.”</li><li>“How many are there? How many more are added?”</li><li>“How many in total? What is the addition sentence?”</li><li>“How can you use a number bond to help you?”</li></ul>
 <h4>Routine</h4><p>Read it, model it, say the sentence, write it. Rehearse: choral, partner, on your own.</p>""",
@@ -164,7 +164,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Find the bond inside a number sentence: 3 and 2 make 5.", say="“3 plus what is equal to 5?”",
         ell="Point to the box: “This is the part we need.” Students say “3 and 2 make 5.”", tier2="Give 5 counters: 3 red, then find how many more make 5.",
         watch="Writing 8 (adding 3 and 5). Say: “5 is the total. What goes with 3 to make 5?”",
-        stuck="Gate: if bonds within 10 are shaky, run the TA pre-teach (bonds inside 3 + ___ = 5) before the story problems."),
+        stuck="Gate: if bonds within 10 are shaky, run the instructional assistant pre-teach (bonds inside 3 + ___ = 5) before the story problems."),
     _gd(point="Altogether: count both colors.", say="“How many red? How many yellow? How many altogether?”",
         ell="Gesture “altogether”: sweep both hands round both colors.", tier2="Touch each counter once. Start from 4 and count on: 5, 6, 7.",
         watch="Counting only one color (4). Say: “Altogether means red and yellow.”"),
@@ -195,8 +195,8 @@ for p, g in zip(L["wedo"], [
         student="“3 plus 2 is equal to 5. There are 5 cats in total.”",
         ell="Partners say the stem together, then one alone.", tier2="Give a ten frame and two-color counters: red for Ann, yellow for Ben.",
         watch="Coloring 3 and 2 in the same color, then losing the parts. Say: “One color for each child.”"),
-    _gd(point="Two steps: add 2 parts, then add the next part.", steps="1. Mo's sweets: 2 + 3 = 5. 2. Add Ron's: 5 + 4 = 9.",
-        say="“How many does Mo have? Now add Ron's sweets.”", student="“Mo has 5. 5 plus 4 is equal to 9.”",
+    _gd(point="Two steps: add 2 parts, then add the next part.", steps="1. Mo's candies: 2 + 3 = 5. 2. Add Ron's: 5 + 4 = 9.",
+        say="“How many does Mo have? Now add Ron's candies.”", student="“Mo has 5. 5 plus 4 is equal to 9.”",
         ell="Point and name each color: red, yellow, blue. Students repeat.", tier2="Cover Ron's row with a card for step 1, then uncover it.",
         watch="Stops at the first sum (5). Say: “That was one part. Now add the next part.”", stuck="Do the first step on its own first, then come back."),
     _gd(point="Use a number bond, do not count from 1.", say="“How can you use a number bond to help you?”",
@@ -209,7 +209,7 @@ for p, g in zip(L["wedo"], [
         watch="Answering 9 (the target) or 7 (what Kim has). Say: “How many jumps from 7 to 9?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Two children: add the 2 parts.", steps="1. Count Max's sweets. 2. Count Jo's sweets. 3. Write ___ + ___ = ___.",
+    _gd(point="Two children: add the 2 parts.", steps="1. Count Max's candies. 2. Count Jo's candies. 3. Write ___ + ___ = ___.",
         tell="“Count each child's row. Then put them together.”", ell="Read the story aloud. Students point to Max, then Jo.",
         tier2="Put a counter on each sweet, then move them onto a ten frame. Use a bond: 6 and 4 make 10.",
         watch="Writing 6 + 4 = 64 or only 10. Say: “Show me the sentence: part plus part equals total.”"),
@@ -234,8 +234,8 @@ for p, g in zip(L["youdo"], [
         tier2="Count the empty squares in the ten frame.", watch="Writing 9 (the total so far). Say: “Kim needs 10. How many more?”",
         reveals="Can find how many more. Skip if overloaded."),
     _gd(point="★★★ Different parts can make the same whole.", steps="1. Alex: 2 + 6. 2. Mo: 7 + 1. 3. Are both 8?",
-        tell="“Count each child's sweets. Then check: are they the same?”", ell="Forced choice: “True or false?” then “because 2 + 6 = 8 and 7 + 1 = 8”.",
-        tier2="Put each child's sweets on a ten frame.", watch="Saying false because the colors are different. Say: “Count them all. Both are 8.”",
+        tell="“Count each child's candies. Then check: are they the same?”", ell="Forced choice: “True or false?” then “because 2 + 6 = 8 and 7 + 1 = 8”.",
+        tier2="Put each child's candies on a ten frame.", watch="Saying false because the colors are different. Say: “Count them all. Both are 8.”",
         reveals="Checks both totals. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -255,7 +255,7 @@ add_intros(L,
     ido=["In this problem Kim and Ron have stickers. We add.", "In this problem Mo gets more cookies. We add on a number line."],
     wedo=["In this problem Ann and Ben have cats. We add.", "In this problem we add in 2 steps.",
           "In this problem we use a bond to 10.", "In this problem we find how many more Kim needs."],
-    youdo=["In this problem Max and Jo have sweets. We add.", "In this problem we add the marbles in 2 hands.",
+    youdo=["In this problem Max and Jo have candies. We add.", "In this problem we add the marbles in 2 hands.",
            "In this problem Sam gets more stickers. We add.", "In this problem we add all the pets.",
            "In this problem Kay has 3 more than Dan.", "In this problem Jo scores points. We add on a number line.",
            "In this problem we find how many more Kim needs.", "In this problem we check if Alex and Mo have the same."],
@@ -328,7 +328,7 @@ add_support(L, {
     "wedo": [
         ST(3, 2, "cats", ("Ann", "Ben")),
         S(["Put 2 red and 3 yellow counters for Mo: 5.", "Add 4 blue counters for Ron.", "Count on from 5: 6, 7, 8, 9."], ["Draw 2, 3 and 4 dots in 3 colors.", "Ring Mo's 5 first. Count on Ron's 4: 9."],
-          "“First find Mo's sweets: 5. Then add Ron's: 9.”", [{"k": "tenframe", "count": 9}, BAR(5, 4, "sweets")]),
+          "“First find Mo's candies: 5. Then add Ron's: 9.”", [{"k": "tenframe", "count": 9}, BAR(5, 4, "sweets")]),
         S(["Put 7 red and 3 yellow counters on a ten frame.", "The frame is full: 10."], ["Draw 7 dots and 3 dots on a ten frame.", "No box is empty: 10."],
           "“7 and 3 is a bond to 10. A full frame is 10, so we do not count from 1.”", [TFA(7, 3), {"k": "partwhole", "whole": 10, "parts": [7, 3]}]),
         S(["Put 5 cubes, then 2 more: 7.", "Add cubes until there are 9: 8, 9.", "Count the new cubes: 2."], ["Draw a line. Ring 5 and 9.", "Jump 2 to 7. Then jump to 9: 2 more jumps."],
@@ -484,12 +484,12 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many cats with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 3 + 2 = 5. 5 cats in total', tool={'k': 'tenframe', 'count': 3, 'count2': 2}),
-        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 2 + 3 = 5. Then 5 + 4 = 9. 9 sweets', tool={'k': 'tenframe', 'count': 9}),
+        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 2 + 3 = 5. Then 5 + 4 = 9. 9 candies', tool={'k': 'tenframe', 'count': 9}),
         dict(mode='hold_up', card='fingers', prompt='Show how many pens with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 7 + 3 = 10. 10 pens. 7 and 3 is a bond to 10', tool={'k': 'tenframe', 'count': 7, 'count2': 3}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 5 + 2 = 7. 7 + 2 = 9. Kim needs 2 more stickers', tool={'k': 'numberline', 'from': 0, 'to': 10, 'jumps': [[5, 7, '+ 2'], [7, 9, '?']]}),
     ],
     "youdo": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many sweets with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 6 + 4 = 10. 10 sweets', tool={'k': 'tenframe', 'count': 6, 'count2': 4}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many candies with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 6 + 4 = 10. 10 candies', tool={'k': 'tenframe', 'count': 6, 'count2': 4}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 6 + 1 = 7. 7 marbles', tool={'k': 'tenframe', 'count': 6, 'count2': 1}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 3 + 4 = 7. 7 stickers now', tool={'k': 'tenframe', 'count': 3, 'count2': 4}),
         dict(mode='hold_up', card='fingers', prompt='Show how many pets with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): Ann 4, Ben 4. 4 + 4 = 8 pets', tool={'k': 'barmodel', 'mode': 'partwhole', 'parts': [4, 4], 'whole': '?', 'answer': 8, 'unit': 'pets'}),

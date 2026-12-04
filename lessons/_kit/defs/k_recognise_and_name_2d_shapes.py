@@ -139,7 +139,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Showing shapes only “the right way up”. Naming by color or size. A full properties lesson (that is the next step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, number, compare, count in 10s.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Flat or solid: the square is flat.</li><li>Count the sides of a triangle: 3.</li><li>Count the sides of a square: 4.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot point to a face of a 3D shape, run the TA pre-teach first: find flat faces on a can and a box.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot point to a face of a 3D shape, run the instructional assistant pre-teach first: find flat faces on a can and a box.</div>""",
     "Learn": """<h4>Teach 3 words, show 4 names</h4><ul><li><b>2D shape</b> = a flat shape</li><li><b>side</b> = a straight edge of a shape</li><li><b>corner</b> = where 2 sides meet</li></ul><p>Hold up a real card for each name: circle, triangle, square, rectangle.</p>
 <h4>Teacher words</h4><ul><li>“How do you know it is a ___? Count the sides.”</li><li>“It is turned. Is it still a ___?”</li></ul>
 <h4>Routine</h4><p>See it, trace the sides, say it, circle it. Choral, partner, alone.</p>""",
@@ -163,7 +163,7 @@ for p, g in zip(L["prereq"], [
         tools=[{"k": "shapes3d", "shapes": ["cube"]}, sh("square")],
         point="A 2D shape is flat: we can only draw it.", say="“Can you hold it, or only draw it?”", ell="Gesture: flat hand for “flat”, a fist for “solid”.",
         tier2="Hold a real cube and a paper square side by side.", watch="Circling the cube. Response: “The cube is solid. Its face is a flat square.”",
-        stuck="Gate: if students cannot point to a face of a 3D shape, run the TA pre-teach first."),
+        stuck="Gate: if students cannot point to a face of a 3D shape, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we count the sides of a triangle.", steps=["Trace each side with a finger.", "Count: 1, 2, 3.", "Write 3."], tools=[sh("triangle")],
         point="Count straight sides.", say="“Trace and count.”", ell="Gesture: slide a finger along a side for “side”.", tier2="Lay 3 sticks on the triangle.",
         watch="Counting a side twice. Response: “Start at the top. Go around once.”"),
@@ -254,7 +254,7 @@ _p = dict(stars=2, prompt="Color the shapes. Use the key.",
           work=fr("Triangles red. Squares blue. Rectangles green. Circles yellow."),
           a="Red: 3 triangles. Blue: 3 squares (1 turned). Green: 2 rectangles (1 standing up). Yellow: 2 circles.",
           guide=_gd(intro="In this problem we color 10 shapes by a key. Some shapes are turned. Some are big and some are small.",
-              point="★★ This is the test format: 4 kinds of shape, one color each. A shape keeps its name when it turns or changes size: "
+              point="★★ This is the assessment format: 4 kinds of shape, one color each. A shape keeps its name when it turns or changes size: "
                     "a turned square still has 4 equal sides; a rectangle standing up still has 2 long and 2 short sides.",
               steps=["Read the key: triangles red, squares blue, rectangles green, circles yellow.",
                      "Color all the triangles red: count 3 sides first.", "Color all the squares blue: 4 equal sides.",

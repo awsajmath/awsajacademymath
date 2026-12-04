@@ -111,7 +111,7 @@ L["guide"] = guide(
     avoid="“Bigger denominator, bigger fraction.” Always reaching for a common denominator when a common numerator or 1/2 is quicker.",
     strands=["divide facts", "function machines", "sequences", "decimals"],
     checks=["Same denominator: 3/7 < 5/7.", "Equivalent fractions: 3/7 = 6/14.", "Compare with 1/2: 7/12 > 1/2."],
-    gate="if students cannot make an equivalent fraction (× top and bottom), neither method works: re-teach with the TA pre-teach first.",
+    gate="if students cannot make an equivalent fraction (× top and bottom), neither method works: re-teach with the instructional assistant pre-teach first.",
     vocab=[("numerator", "the top number: how many parts"), ("denominator", "the bottom number: the equal parts in 1 whole"), ("compare", "find which is greater or less")],
     words=["“What is the same and what is different about these bars?”", "“Which parts are smaller?”",
            "“Do you need to change one or both numerators?”", "“Is it greater or less than 1/2?”"],

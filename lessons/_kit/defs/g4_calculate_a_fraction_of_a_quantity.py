@@ -78,7 +78,7 @@ L["guide"] = guide(
     model="A bar for the whole split into equal parts and filled with counters; place value counters for big numbers.",
     avoid="Jumping to the written method before the bar and counters are secure. Dividing by the numerator.",
     strands=[], checks=["20 into 5 groups: 4 each.", "In 3/5 the denominator is 5.", "6 × 4 = 24."],
-    gate="if sharing into equal groups is not secure, run the TA pre-teach: 28 counters into 2, then 4 equal groups.",
+    gate="if sharing into equal groups is not secure, run the instructional assistant pre-teach: 28 counters into 2, then 4 equal groups.",
     vocab=[("numerator", "the parts we take"), ("denominator", "how many equal parts"), ("unit fraction", "one equal part")],
     words=["“Cut the bar into ___ equal parts.”", "“One part is ___.”", "“I know 1 fifth, so 2 fifths is 2 groups.”"],
     routine="Read the fraction → cut the bar into denominator parts → share the amount → one part → × numerator → say the stem.",
@@ -113,7 +113,7 @@ attach(L, {
         N("In this problem we find the denominator.", "The denominator tells how many equal parts the whole is cut into: 5.", "Point to the 5 under the line: “denominator”.",
           "Fraction strip in fifths.", "Circling 3. Response: “Numerator or denominator?”", tools=[FBAR(5, 3)]),
         N("In this problem we multiply.", "6 × 4 is 6 groups of 4: 24. Multiplying finds several equal parts at once.", "Frame: “6 times 4 is 24.”", "Times table chart.",
-          "Writing 10 (added). Response: “The sign is times.”", stuck="Gate: if equal sharing is not secure, run the TA pre-teach with counters.", tools=[{"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [6, 4]}]),
+          "Writing 10 (added). Response: “The sign is times.”", stuck="Gate: if equal sharing is not secure, run the instructional assistant pre-teach with counters.", tools=[{"k": "array", "rows": 6, "cols": 4, "showTotal": True}, {"k": "multchart", "col": 4, "hit": [6, 4]}]),
     ],
     "ido": [
         N("In this problem we find a unit fraction of 15.", "Cut the bar into 3 equal parts; share 15: 5 in each part.", "Frame: “15 shared into 3 is 5.”",

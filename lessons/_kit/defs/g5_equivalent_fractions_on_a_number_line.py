@@ -80,7 +80,7 @@ L["guide"] = guide(
     avoid="Teaching × and ÷ as a rule before the lines show why the value does not change. Counting the marks.",
     strands=["divide facts", "converting units", "sequences", "decimals"],
     checks=["Count the intervals from 0 to 1.", "Equivalent fractions: 1/3 = 3/9.", "Simplify: 4/10 = 2/5."],
-    gate="if students cannot say what one interval is worth, stop: count the gaps (not the marks) on a halves line, then sixths (TA pre-teach).",
+    gate="if students cannot say what one interval is worth, stop: count the gaps (not the marks) on a halves line, then sixths (instructional assistant pre-teach).",
     vocab=[("equivalent fractions", "same value: 2 sixths = 1 third"), ("interval", "one equal gap between two marks"),
            ("simplify", "divide the numerator and the denominator by the same number")],
     words=["“How many equal parts? What is one part worth?”", "“Split the same line into more parts. Is it the same point?”",

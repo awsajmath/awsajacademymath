@@ -75,7 +75,7 @@ L["guide"] = guide(
     model="Bars of equal parts with each lot in its own color; a fraction number line with equal jumps.",
     avoid="Multiplying the denominator too. Thinking the answer must be bigger than both numbers.",
     strands=[], checks=["1/5 × 3 = 3/5.", "2 + 2 + 2 is 3 lots of 2.", "8/7 = 1 1/7."],
-    gate="if converting improper fractions to mixed numbers is not secure, keep answers at 1 or less first (as the TA pre-teach does).",
+    gate="if converting improper fractions to mixed numbers is not secure, keep answers at 1 or less first (as the instructional assistant pre-teach does).",
     vocab=[("numerator", "the top number"), ("denominator", "the bottom number"), ("integer", "a whole number")],
     words=["“3 lots of 2 ninths.”", "“Only the top changes. The parts stay ninths.”", "“How many wholes? How many parts left?”"],
     routine="Write the repeated addition → write it as × → shade the lots → multiply the numerator → convert to a mixed number if needed.",
@@ -86,7 +86,7 @@ L["guide"] = guide(
     stuck="Shade the lots on fraction strips, one color per lot, and count the parts.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips on every table. Grid areas: write each step.",
     skip="Protect: multiply the numerator, keep the denominator, convert. Leave ★★★ 8 (missing numbers) for fast finishers.",
-    exits=["2/9 × 4 = 8/9: multiplies the numerator, keeps the denominator.", "4/5 × 3 = 12/5 = 2 2/5: multiplies, then converts (CCSS test format)."],
+    exits=["2/9 × 4 = 8/9: multiplies the numerator, keeps the denominator.", "4/5 × 3 = 12/5 = 2 2/5: multiplies, then converts (CCSS assessment format)."],
     show="Show Tiny's 3/7 × 3 = 9/21. “Shade it. Are the parts twenty-firsts?”",
     stems="“___ lots of ___ is ___.” “The denominator stays the same.” “___ is ___ wholes and ___ left.”",
     support="Fraction strips, a fraction number line, the mixed numbers tool.")
@@ -166,7 +166,7 @@ NOTES = {
         N("In this problem we multiply a fraction.", "2 × 4 = 8 ninths.", "Read it aloud.", "Allow fraction strips.",
           "Writing 8/36. Note it; reteach keeping the denominator.", tools=[FBAR(9, 8, 1)], reveals="Multiplies the numerator, keeps the denominator."),
         N("In this problem we multiply and convert.", "4 × 3 = 12 fifths. 12/5 = 2 2/5.", "Read it aloud.", "Allow the mixed numbers tool.",
-          "Leaving 12/5 or writing 2 12/5. Note it; reteach converting.", tools=[MIX(12, 5)], reveals="Multiplies, then converts (the CCSS test format)."),
+          "Leaving 12/5 or writing 2 12/5. Note it; reteach converting.", tools=[MIX(12, 5)], reveals="Multiplies, then converts (the CCSS assessment format)."),
     ],
 }
 

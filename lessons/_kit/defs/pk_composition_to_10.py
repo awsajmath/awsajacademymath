@@ -122,7 +122,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show 5 and 2 for a whole of 8. “Is that right? How do you know?” Count all: 7.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“The whole is ___.” “___ and ___ make ___.” “If ___ is a part, then the other part must be ___.”</p>
-<h4>Resources</h4><p>WRM Reception Spring Block 5 Step 7 slides and adult-led ideas (dot plates and a spinner, domino biscuits, magic number game, magic dice), redrawn.</p>""",
+<h4>Resources</h4><p>WRM Reception Spring Block 5 Step 7 slides and adult-led ideas (dot plates and a spinner, domino cookies, magic number game, magic dice), redrawn.</p>""",
 }
 L["warm_guide"] = _gd(intro="We look back at timers, and at which group has more.", point="Warm-up is review, not new learning.",
                       tier2="Read each box aloud. Turn a real sand timer. Count both ten frames.")

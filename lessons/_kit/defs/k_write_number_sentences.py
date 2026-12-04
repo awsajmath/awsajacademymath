@@ -98,7 +98,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The − symbol and “take away” (not this step). Treating = as “the answer comes next”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (last term), count in 10s (last month), tens (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Part-whole: the whole is 5, one part is 2, the other part is 3.</li><li>Count 2 groups altogether: 3 and 2 is 5.</li><li>4 counters is equal to 4: = means the same as.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot name the whole and the 2 parts, stay there. Run the TA pre-teach “first, then, now” animal story before any symbols.</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot name the whole and the 2 parts, stay there. Run the instructional assistant pre-teach “first, then, now” animal story before any symbols.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>plus (+)</b> = put the parts together</li><li><b>is equal to (=)</b> = the same as</li><li><b>whole</b> = all of it</li></ul>
 <h4>Teacher words</h4><ul><li>“What is one part? What is the other part? What is the whole?”</li><li>“Plus means we put the parts together.”</li><li>“= means is equal to: the same as.”</li><li>“Say it first, then write it.”</li></ul>
 <h4>Routine</h4><p>Build it, say the stem, write it, read it back. Rehearse: choral, partner, on your own.</p>""",
@@ -125,7 +125,7 @@ for p, g in zip(L["prereq"], [
         tools=[{"k": "partwhole", "whole": 5, "parts": [2, "?"], "answer": 3}, {"k": "counters", "n": 5}],
         point="Name the parts and the whole. The parts fit together to make the whole.", say="“Which is the whole? Which are the parts?”", tier2="Build 5 with counters, cover 2.",
         ell="Big circle gesture for “whole”, cupped hand for “part”. Frame: “The other part is ___.”", watch="Writing 7 (adding 5 and 2). Response: “5 is all of it. 2 is one part. What is left?”",
-        stuck="Gate: if the parts and the whole are not secure, run the TA pre-teach before any symbols."),
+        stuck="Gate: if the parts and the whole are not secure, run the instructional assistant pre-teach before any symbols."),
     _gd(intro="In this problem we count 2 groups. We find how many altogether.",
         steps=["Count the red: 3.", "Keep counting the yellow: 4, 5.", "Write 5."],
         tools=[{"k": "counters", "n": 5}, {"k": "tenframe", "count": 5}],

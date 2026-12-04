@@ -102,7 +102,7 @@ L["guide"] = guide(
     avoid="Subtracting times in columns like ordinary numbers. The 24-hour clock. Saying a month is always 4 weeks.",
     strands=["multiplication (fluency)", "time (last week)", "subtraction (last month)", "fractions (last term)"],
     checks=["1 hour = 60 minutes.", "The clock shows 10:20.", "1 minute = 60 seconds."],
-    gate="if 60 minutes in an hour and 60 seconds in a minute are not automatic, run the TA pre-teach (units of time) first: every problem uses them.",
+    gate="if 60 minutes in an hour and 60 seconds in a minute are not automatic, run the instructional assistant pre-teach (units of time) first: every problem uses them.",
     vocab=[("duration", "how long something lasts"), ("start time", "when it begins"), ("end time", "when it finishes")],
     words=["“What is the start time? The end time? What do we find?”", "“Jump to the next o'clock first. Then how much more?”",
            "“How many minutes in 1 hour? So 70 minutes is 1 hour and ___ minutes.”", "“Show the start, the duration and the end on the bar.”"],
@@ -140,7 +140,7 @@ attach(L, {
           "Point to each hand. Count the 5s.", "Writing 4:10 (hands swapped). Response: “The short hand shows the hour.”", tools=[tool(10, 20)]),
         N("In this problem we remember the seconds in a minute.", "A minute has 60 seconds, like an hour has 60 minutes.",
           ["Watch the second hand go round.", "60 seconds.", "Write 60."], "Frame: “1 minute = 60 seconds.”",
-          "Use the timer for 1 minute.", "Writing 100. Response: “Watch the timer: 60.”", stuck="Gate: if this is not secure, run the TA pre-teach first.",
+          "Use the timer for 1 minute.", "Writing 100. Response: “Watch the timer: 60.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach first.",
           tools=[{"k": "convert", "pair": "min-s", "rows": [1, 2, 3]}]),
     ],
     "ido": [
