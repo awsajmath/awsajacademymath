@@ -948,6 +948,10 @@ FRAC_SHEET_CSS = (".sfrac.fbox > .fn .box, .sfrac.fbox > .fd .box { margin: 0.4m
                   # the denominator's glyph box (Andika's tall ascent + descent) hangs about 0.28em below its 1.05 line:
                   # pad it so the fraction's own box holds it and it never crosses the bottom edge of its cell
                   " .cell:not(.calcA) .sfrac > .fd { padding-bottom: 0.2em; }")
+# Tim, 4 Dec: digit strips print as ONE joined box with dashed dividers (answer_boxes.py). Every renderer puts
+# FRAC_SHEET_CSS in its page style, so the joined-box style rides along here.
+import answer_boxes as _AB
+FRAC_SHEET_CSS += _AB.JOINED_CSS
 FULL = re.compile(r'<div (?:data-q="[^"]*" )?class="(?:hasgrid )?cell[^"]*\bfull\b')
 
 
