@@ -69,7 +69,11 @@ All of this is pushed to `regen-strands`, with origin/main merged in. Nothing is
    - "Find 10 less and 10 more than 32" (5 G1 lesson problems) now matches this type.
    - Screenshots: `addsub-lessmore.png` (key) and `addsub-lessmore-practice.png` (practice page and key).
    - The same idea for other two-part problems is not built yet. The next one would be the sequence "Find the rule. Find the next term." in `fractions_dec_sequence`: a box on the hop for the rule and a box where it lands for the next term.
-4. **Long lines wrap** between boxes, never inside a number. The demo already does this.
+4. **Long lines (answer updated by Tim):**
+   - An addition or subtraction with big numbers (4,527 + 1,386) is written as a column problem in grades that have the column method. Other long lines wrap between boxes.
+   - Checked: no strand type writes such a sum as one line. `addsub_column` (G2 to G4) already uses the column look. Decimal sums are short (9.94 + 6.49). The big-number lines in compare, fact family, estimate and balance problems are reasoning, not a sum to work out.
+   - Adding ones, tens or hundreds to a big number (2,999 + 5, 8,639 + 700) is mental math and stays on one line.
+   - New runner check, G2 and up: a frame `a ± b = []` where one number is 1,000 or more and the other is a "real" number (100 or more, with more than one non-zero digit) fails. It passes with 0 failed.
 5. **Coordinate grids** (big grid, blue x axis, red y axis, matching boxes): none of the three strands draws a coordinate grid. The rule belongs to whoever owns geometry and position, and to the lesson generators.
 - **Tests:**
   - `strands_test.js 60`: 65,895 problems, 1,152,684 checks, 0 failed.
