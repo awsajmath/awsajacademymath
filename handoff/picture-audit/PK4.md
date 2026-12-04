@@ -9,6 +9,8 @@ Report only, 4 Dec 2026. Nothing in the site was changed. Branch `picture-audit-
 
 **Severity:** wrong = the count or answer is wrong; misleading = a child or teacher would be confused; cosmetic = looks off but does not change the answer.
 
+**Second pass (4 Dec, the 37 lessons from pk-find-a-balance on):** every slide (all answers revealed), sheet, Extra Practice and cards page was screenshotted and checked by eye on contact sheets; "Images viewed" for these lessons counts single screenshots (slides after the title, plus printed pages). No-writing pop-ups were not opened in this pass, so "np slide" faults come only from the first pass. Faults that repeat in every lesson (the Exit ticket answer box over the tick line) are logged once as a global row.
+
 **Limits:** No-writing pop-ups with several tabs (1, 2, 3, 4) were captured on the first tab only. Slides were captured in their final reveal state.
 
 ## Totals
@@ -16,9 +18,25 @@ Report only, 4 Dec 2026. Nothing in the site was changed. Branch `picture-audit-
 | Severity | Count |
 |---|---|
 | wrong | 14 |
-| misleading | 159 |
-| cosmetic | 173 |
-| all | 346 |
+| misleading | 174 |
+| cosmetic | 210 |
+| all | 398 |
+
+## Counts by fault type
+
+Whole grade (assessments and lessons). Fault types as in the plan; rows that the first pass typed only by a short word are grouped under the closest type.
+
+| Fault type | wrong | misleading | cosmetic | all |
+|---|---|---|---|---|
+| 1 wrong or unclear count | 13 | 17 | 2 | 32 |
+| 2 picture looks unfinished | 0 | 6 | 39 | 45 |
+| 3 details don't match | 1 | 31 | 34 | 66 |
+| 4 cut off or overlapping | 0 | 17 | 93 | 110 |
+| 5 answer box missing or wrong | 0 | 7 | 6 | 13 |
+| 6 picture not matching words | 0 | 80 | 17 | 97 |
+| too small | 0 | 4 | 9 | 13 |
+| unclear picture | 0 | 6 | 4 | 10 |
+| words (wording, inner numbering) | 0 | 6 | 6 | 12 |
 
 ## Counts per assessment unit
 
@@ -125,12 +143,30 @@ Lessons with no row here were checked and had no faults (see the "checked" list 
 | pk-find-4-and-5 | 0 | 1 | 1 |
 | pk-find-6-7-and-8 | 0 | 2 | 0 |
 | pk-find-9-and-10 | 0 | 1 | 2 |
+| pk-find-a-balance | 0 | 1 | 3 |
 | pk-give-instructions-to-build | 0 | 3 | 3 |
 | pk-grouping | 0 | 1 | 1 |
 | pk-how-many-did-i-add | 1 | 1 | 3 |
+| pk-how-many-did-i-take-away | 0 | 1 | 3 |
 | pk-identify-a-set | 0 | 0 | 3 |
+| pk-identify-and-name-circles-and-triangles | 0 | 0 | 3 |
 | pk-identify-and-name-shapes-with-4-sides | 0 | 3 | 2 |
+| pk-identify-more-complex-patterns | 0 | 2 | 1 |
 | pk-identify-units-of-repeating-patterns | 0 | 1 | 0 |
+| pk-introduce-zero | 0 | 1 | 2 |
+| pk-make-arrangements-of-10 | 0 | 0 | 3 |
+| pk-make-pairs-odd-and-even | 0 | 1 | 2 |
+| pk-manipulate-shapes | 0 | 1 | 1 |
+| pk-match-objects | 0 | 1 | 0 |
+| pk-match-pictures-and-objects | 0 | 1 | 1 |
+| pk-my-day-and-night | 0 | 2 | 1 |
+| pk-order-and-sequence-time | 0 | 1 | 2 |
+| pk-patterns-and-relationships | 0 | 0 | 2 |
+| pk-patterns-in-the-environment | 0 | 0 | 3 |
+| pk-play-with-and-build-doubles | 0 | 1 | 2 |
+| pk-recognise-and-name-3-d-shapes | 0 | 1 | 2 |
+| pk-replicate-and-build-scenes-and-constructions | 0 | 1 | 2 |
+| pk-represent-0-to-5 | 0 | 0 | 3 |
 
 ## Faults: Assessments and keys (lessons/tests)
 
@@ -209,7 +245,7 @@ Lessons with no row here were checked and had no faults (see the "checked" list 
 ## Faults: Lessons: sheets, Extra Practice, slides, No-writing cards
 
 | File | Problem / slide / page | Fault type | What is wrong | Suggested fix | Severity |
-|---|---|---|---|---|---|
+| lessons/pk-* (second pass: the 37 lessons from pk-find-a-balance on) | Exit ticket slide in every lesson | 4 cut off or overlapping | The green answer box sits on top of the "Then tick: I can do this / I need more practice" line and often the bottom of the Exit card (global, logged once, not per lesson) | Give the answer its own row below the tick line | cosmetic |
 | lessons/pk-1-less/cards.html | cards 1-4 | 1 wrong/unclear count | Each card shows ONE frog but is labeled '5 frogs', '4 frogs', '3 frogs', '2 frogs' | Draw the matching number of frogs on each card (or drop the frog picture) | misleading |
 | lessons/pk-1-less/extra.html | extra 1; slide 16; np slide 16 | 1 wrong/unclear count | 'Count the cars that stay': 3 red cars then gray '=' bars and a blue car; the bars read as an equals sign, so it is unclear the blue car is leaving (could count 4) | Draw clear motion lines behind the blue car or an arrow driving off the edge, or fade it | misleading |
 | lessons/pk-1-less/index.html | np slide 15 (Exit 1) | 1 wrong/unclear count | Pop-up asks 'Point to the number that comes before 3' but choices are 3, 4, 5; the right answer 2 is not offered | Offer 1, 2, 3 (or split into a 'how many fingers' pop-up with 3/4/5 and a 'before 3' pop-up with 1/2/3) | wrong |
@@ -259,14 +295,14 @@ Lessons with no row here were checked and had no faults (see the "checked" list 
 | lessons/pk-compare-amounts/index.html | slide 10 (We Do 2); np slide 10 | 1 | "Which set has more?" but 4 acorns and 4 leaves are equal; the planned answer is "the same", which the question does not offer | Ask "Which set has more, or are they the same?" | misleading |
 | lessons/pk-compare-amounts/index.html | slides 13-17 (You Do to Extra 2) | 4 | Matching tool from slide 12 ("Make the sets the same", mugs and spoons) stays open over later slides; on slides 16-17 a "Show the set with more" tool with 5 vs 2 dots covers Extra 1 (1 fish vs 4 fish, asks fewer) and Extra 2 (draw the same) (may be a capture artifact) | Close tool panels on slide change; set Extra tool data to match each problem | misleading |
 | lessons/pk-compare-amounts/sheet.html | sheet Check B; slide 4 | 6 | "Show me: put these into 2 groups" is a hands-on sort printed on paper (socks cannot be moved) | Make it "Circle the red socks" on paper, or mark as a hands-on task with real socks | misleading |
-| lessons/pk-compare-capacity-spring/cards.html | card 2 (wide) | 3 details don't match | 'tall' card has a picture (tall bar) but 'wide' card is text only | Add a matching wide-container picture to the wide card | cosmetic |
-| lessons/pk-compare-capacity-spring/index.html | slides 8 (I Do 2), 9 (We Do 1), 10 (We Do 2); np slides 8, 9 | 1 wrong/unclear count | Each slide shows a row of 4 cups next to the glass, but the answers are 2, 2 and 3 (slide 11 shows glass=2, tall=2, big=3). A child counting the drawn cups says 4, which is not even offered in the np choices on slides 8 and 9 (1, 2, 3) | Draw only the number of cups that fill each glass (2, 2, 3), or show them stacked under the glass as on slide 11 | misleading |
-| lessons/pk-compare-capacity-spring/index.html | slide 15 (Exit 1), slides 16, 17 (Extra); np slides 15, 16 | 2 unfinished look | Glass, bottle, bowl and tall glass sit on light-blue rectangular boxes on the slides (not on the sheet), looking like stray fills | Remove the background rectangle fill behind the containers | cosmetic |
 | lessons/pk-compare-capacity/cards.html | card big box / small box; card big teddy | 3 details don't match | "big box" and "small box" cards use the same-size box drawing; "big teddy" is not drawn big. | Draw the big box clearly larger than the small box; size the teddy to match its label. | misleading |
 | lessons/pk-compare-capacity/index.html | slide 11 (We Do 3); np slide 11 | 6 picture vs words | "Full or empty?" shows 3 bottles: full, half full and empty; the half bottle is neither and the pop-up has only full/empty cards. | Show only a full and an empty bottle, or add a "half full" option. | misleading |
 | lessons/pk-compare-capacity/index.html | slide 3 (Warm-up answers 4) | 4 overlap | Answer text "= the set on the left (4 apples)" is drawn on top of the apple sets. | Place answer text below the picture. | cosmetic |
 | lessons/pk-compare-capacity/sheet.html | sheet Check A; slides 4-5 | 6 picture vs words | "Is it full or empty?" asks about one thing but two mugs are drawn (one full, one empty). | Ask "Which cup is full? Which is empty?" or show one mug. | misleading |
 | lessons/pk-compare-capacity/sheet.html | sheet You Do 3; slide 14 answer | 6 picture vs words | Answer says "big teddy to the big box", but the sheet teddy is drawn small (about the same size as the ball card) and is not called big; a small box next to it invites teddy to small box. | Draw the teddy larger than the small box or say "big teddy" in the prompt. | misleading |
+| lessons/pk-compare-capacity-spring/cards.html | card 2 (wide) | 3 details don't match | 'tall' card has a picture (tall bar) but 'wide' card is text only | Add a matching wide-container picture to the wide card | cosmetic |
+| lessons/pk-compare-capacity-spring/index.html | slides 8 (I Do 2), 9 (We Do 1), 10 (We Do 2); np slides 8, 9 | 1 wrong/unclear count | Each slide shows a row of 4 cups next to the glass, but the answers are 2, 2 and 3 (slide 11 shows glass=2, tall=2, big=3). A child counting the drawn cups says 4, which is not even offered in the np choices on slides 8 and 9 (1, 2, 3) | Draw only the number of cups that fill each glass (2, 2, 3), or show them stacked under the glass as on slide 11 | misleading |
+| lessons/pk-compare-capacity-spring/index.html | slide 15 (Exit 1), slides 16, 17 (Extra); np slides 15, 16 | 2 unfinished look | Glass, bottle, bowl and tall glass sit on light-blue rectangular boxes on the slides (not on the sheet), looking like stray fills | Remove the background rectangle fill behind the containers | cosmetic |
 | lessons/pk-compare-circles-and-triangles/cards.html | card big circle / small circle / big triangle / small triangle; np slide 12 (We Do 4) | 1 wrong or unclear count | "big" and "small" cards draw the circle and triangle at exactly the same size, so the big/small sort cannot be done from the cards. | Draw big shapes clearly larger than small ones. | wrong |
 | lessons/pk-compare-circles-and-triangles/index.html | slide 2 (Warm-up 3 and 4) | 4 cut off or overlapping | Strand tags "Numbers to 3" and "Number" run into the prompt text ("Circle the"). | Give the tag its own line or wrap prompt earlier. | cosmetic |
 | lessons/pk-compare-circles-and-triangles/sheet.html | sheet Warm-up 2; slide 2; slide 3 | 1 wrong or unclear count | Pattern cat, dog, cat, dog, dog, cat: positions 5 and 6 are both out of pattern (a swap). Key says only "the 5th picture", but fixing that leaves cat, cat at the end. | Change the row so only one item breaks the pattern, e.g. cat, dog, cat, dog, cat, cat (key: 6th picture). | wrong |
@@ -277,14 +313,14 @@ Lessons with no row here were checked and had no faults (see the "checked" list 
 | lessons/pk-compare-length/index.html | np slide 8 (I Do 2) | 3 details don't match | Pointing zones do not match the pencils: one dashed zone is only a thin strip at the left of the blue pencil, the other covers the right part of both pencils. | Make one tap zone around each whole pencil. | misleading |
 | lessons/pk-compare-length/index.html | slide 2 (Warm-up 3); slide 3 (Warm-up answers 4) | 4 overlap | Topic label "Numbers to 8" overlaps "Circle the"; on slide 3 answer text "= the second picture (the cat is in the box)" is printed over the pictures. | Keep topic tag clear of the prompt; put answer text below the picture. | cosmetic |
 | lessons/pk-compare-length/sheet.html | sheet Warm-up 4; slides 2-3 | 6 picture vs words | "Circle the cat in the box": in the first picture the cat face is drawn on top of the box front, so it also looks like it is in the box; key is the second picture. | Draw the first cat clearly beside or in front of the box (whole body, not overlapping the box). | misleading |
-| lessons/pk-compare-mass-spring/index.html | slide 3 (Warm-up answers 2 and 3) | 4 cut off or overlapping | Green answers "= the empty plate (on the right)" and "= the bed at night (on the right)" are printed over the pictures. | Put answer text below the pictures. | cosmetic |
-| lessons/pk-compare-mass-spring/index.html | slide 12 (We Do 4); np slide 12 | 4 cut off or overlapping | The second of the 2 apples overlaps the pivot post and beam. | Shrink apples or widen the left pan so both fit in it. | cosmetic |
-| lessons/pk-compare-mass-spring/sheet.html | sheet You Do 1, You Do 2, Exit; extra 1; slides 8, 12, 15, 16; np slides 8, 12, 15, 16 | 2 picture looks unfinished | Balance scale: object on the raised side (feather) and on several lowered sides (brick, 2 apples) sits on the beam end, floating above its pan with a gap. | Draw each object resting in its pan. | cosmetic |
 | lessons/pk-compare-mass/index.html | slides 7 (I Do 1), 9 (We Do 1), 15 (Exit); np slides 9, 15; sheet Exit 1 | 6 picture not matching words | 'Which is heavier/lighter?' shows 3 pictures in a row with a person in the middle (bucket, person, cushion; hat, person, envelope); the person reads as a third choice | Drop the person or show the person holding the two objects, one in each hand | misleading |
 | lessons/pk-compare-mass/index.html | slides 7, 8 (I Do 1, 2); np slide 8 | 3 details don't match | Blue rounded square with dashed inner line is not a recognizable object (cushion? sponge?) | Use a clearly drawn pillow or sponge, and name it | cosmetic |
 | lessons/pk-compare-mass/sheet.html | sheet Exit 1; slide 15 | 6 picture not matching words | Exit ticket is a hands-on task on paper: 'Hold a book and a pencil. Say...' with nothing to mark | Make it 'Circle the heavier one' with a book and a pencil on a balance, or move it to an adult-observed oral check | misleading |
 | lessons/pk-compare-mass/sheet.html | sheet Check B; slides 4, 5 | 6 picture not matching words | 'Is it heavy or light?' asks about one thing ('it') but shows two (suitcase and feather) | Reword to 'Which is heavy? Which is light?' | misleading |
 | lessons/pk-compare-mass/sheet.html | sheet You Do 1, You Do 2; extra 1, 2; slides 6, 8, 10, 11, 16, 17 | 2 unfinished look | Balance pictures: objects do not sit in the pans (key and feather rest on the beam end above an empty pan, balloon string ties to the beam, cushion on slide 8 floats); beam ends do not meet the pan hangers | Put each object inside its pan and join the beam ends to the pan hangers | cosmetic |
+| lessons/pk-compare-mass-spring/index.html | slide 3 (Warm-up answers 2 and 3) | 4 cut off or overlapping | Green answers "= the empty plate (on the right)" and "= the bed at night (on the right)" are printed over the pictures. | Put answer text below the pictures. | cosmetic |
+| lessons/pk-compare-mass-spring/index.html | slide 12 (We Do 4); np slide 12 | 4 cut off or overlapping | The second of the 2 apples overlaps the pivot post and beam. | Shrink apples or widen the left pan so both fit in it. | cosmetic |
+| lessons/pk-compare-mass-spring/sheet.html | sheet You Do 1, You Do 2, Exit; extra 1; slides 8, 12, 15, 16; np slides 8, 12, 15, 16 | 2 picture looks unfinished | Balance scale: object on the raised side (feather) and on several lowered sides (brick, 2 apples) sits on the beam end, floating above its pan with a gap. | Draw each object resting in its pan. | cosmetic |
 | lessons/pk-compare-numbers-to-10/index.html | slide 12 (We Do 4); np slide 12 | 1 | "Find who has more buttons" / "Point to who has more buttons" but Sara and Ali both have 7; the planned answer is "the same", so pointing to either child is wrong | Ask "Who has more, or is it the same?" and add a "the same" choice in the pop-up | wrong |
 | lessons/pk-compare-numbers-to-10/index.html | slides 10-17 (We Do 2 to Extra 2) | 4 | Number track tool from We Do 1 ("Order the dominoes...") stays open over all later slides, hiding the ten frames, votes, buttons, You Do, Exit and Extra content (may be a capture artifact) | Close tool panels on slide change | misleading |
 | lessons/pk-compare-numbers-to-10/index.html | slide 9 (We Do 1); np slide 9 | 6 | Four dominoes (4/5, 5/5, 3/3, 5/4) but three single-domino boxes; two dominoes have 9 spots and need the one "9 spots" box; the np pop-up shows a number track instead of the dominoes | Use 3 dominoes (one per box) or widen the "9 spots" box for two; use a domino pop-up | misleading |
@@ -293,6 +329,10 @@ Lessons with no row here were checked and had no faults (see the "checked" list 
 | lessons/pk-compose-shapes/index.html | slide 3 (Warm-up answers 3, 4) | 4 cut off/overlapping | Green answer text ('= the set on the right (9 buttons)', '= the second picture...') is drawn over the button sets and the table pictures | Place answers below the pictures or shrink pictures | cosmetic |
 | lessons/pk-compose-shapes/index.html | np slide 16 (Extra 1) | 3 details don't match | Pop-up choices are 5, 6, 7 while the page shows 4, 5, 6 | Use the page's choices 4, 5, 6 | cosmetic |
 | lessons/pk-compose-shapes/sheet.html | sheet Exit 1; slide 15; np slide 15 | 6 picture not matching words | 'Show the triangle with shapes. Count the pieces.' is a hands-on build on paper; 4 loose shapes are shown but there is no place to show the build or write/circle the count, and the pop-up only asks to point to shapes | Make it 'Circle the 2 shapes that make the triangle' plus number choices 2/3/4, or move the build to an observed task | misleading |
+| lessons/pk-composition/index.html | np slide 9 (We Do 1) | 1 wrong or unclear count | "Count the bean bags in and out" has two answers (3 in, 2 out) and a whole of 5, but the pop-up gives one finger choice from 2/3/4 (5 not offered). | Ask one thing ("How many in the bucket?") or offer 5 for the whole. | misleading |
+| lessons/pk-composition/index.html | np slide 12 (We Do 4) | 6 picture not matching words | Slide asks "Is 0 a part?" (yes/no) but the pop-up asks "Show how many on your fingers" 3/4/5. | Give yes/no cards, or reword to match. | misleading |
+| lessons/pk-composition/index.html | slide 3 (Warm-up answers 3) | 4 cut off or overlapping | Green "= the rectangle (in the middle)" overprints the three shape cards. | Move answer text below the shapes. | cosmetic |
+| lessons/pk-composition/sheet.html | sheet Exit 1; slide 15 | 6 picture not matching words | "Show the parts of 5." with 5 identical red dots and no loops or colors: a hands-on task with no clear paper action. | Say "Draw a loop round each part" or "Color some red, some yellow". | misleading |
 | lessons/pk-composition-of-1-2-and-3/index.html | slide 12 (We Do 4) | 6 | "3 children. Give 1 apple to each child." but no children are drawn, only 3 apples | Draw 3 children (or 3 plates labeled with names) beside the apples | misleading |
 | lessons/pk-composition-of-1-2-and-3/index.html | np slide 16 (Extra 1) | 3 | Pop-up shows the sheet's 1, 2, 3 cards and then a second set of choices 2, 3, 4 underneath; two different number rows for one answer (3) | Show only one row of choice cards | misleading |
 | lessons/pk-composition-of-1-2-and-3/index.html | slides 13-17 (You Do to Extra 2) | 4 | Dealing tool and part-whole tool panels from We Do stay open and stack over the later slides; prompts ("Put 3 counters in the 2 fields", "Put 3 cubes in the 2 hoops") do not match the slide shown (may be a capture artifact) | Close tool panels on slide change | misleading |
@@ -310,10 +350,8 @@ Lessons with no row here were checked and had no faults (see the "checked" list 
 | lessons/pk-composition-to-10/index.html | slide 17 (Extra 2) | 3 | Part-whole tool from Extra 1 stays open with whole 6 and prompt "Use counters on the mat to show the other part" while Extra 2 asks to show 8 (may be a capture artifact) | Close tool on slide change or give Extra 2 its own tool with whole 8 | misleading |
 | lessons/pk-composition-to-10/index.html | slide 3 (Warm-up answers 3); slide 2 (Warm-up 4) | 4 | Answer "= the second picture (the ball is under the table)" is written over the two table pictures; tag "Compare numbers" overlaps "with" in Warm-up 4 | Put answer below the pictures; pad question text from the tag | cosmetic |
 | lessons/pk-composition-to-10/sheet.html | sheet You Do 2 (first plate) | 2 | The 7-dot plate packs the dots into the top-left in a lopsided 3-2-2 shape that is hard to subitize and touches | Use a clear 7 pattern (e.g. 4 and 3, or dice 6 plus 1) centered on the plate | cosmetic |
-| lessons/pk-composition/index.html | np slide 9 (We Do 1) | 1 wrong or unclear count | "Count the bean bags in and out" has two answers (3 in, 2 out) and a whole of 5, but the pop-up gives one finger choice from 2/3/4 (5 not offered). | Ask one thing ("How many in the bucket?") or offer 5 for the whole. | misleading |
-| lessons/pk-composition/index.html | np slide 12 (We Do 4) | 6 picture not matching words | Slide asks "Is 0 a part?" (yes/no) but the pop-up asks "Show how many on your fingers" 3/4/5. | Give yes/no cards, or reword to match. | misleading |
-| lessons/pk-composition/index.html | slide 3 (Warm-up answers 3) | 4 cut off or overlapping | Green "= the rectangle (in the middle)" overprints the three shape cards. | Move answer text below the shapes. | cosmetic |
-| lessons/pk-composition/sheet.html | sheet Exit 1; slide 15 | 6 picture not matching words | "Show the parts of 5." with 5 identical red dots and no loops or colors: a hands-on task with no clear paper action. | Say "Draw a loop round each part" or "Color some red, some yellow". | misleading |
+| lessons/pk-conceptual-subitising/index.html | slides 7, 8, 12 (I Do 1-2, We Do 4); np slides 8, 12 | 4 overlap | Big dots spill over the green frame borders (dots cut by or sitting on the frame line). | Shrink the dots or enlarge the frames so each dot sits fully inside. | cosmetic |
+| lessons/pk-conceptual-subitising/index.html | slide 2 (Warm-up 3); slide 3 (Warm-up answers 4) | 4 overlap | Topic label "Number" overlaps "Circle how"; answer text "= the rectangle (in the middle)" is printed over the shapes. | Keep topic tag clear of prompt; put answer below the picture. | cosmetic |
 | lessons/pk-conceptual-subitising-to-10/index.html | slide 3 (Warm-up answers 3) | 4 cut off/overlapping | Green answer '= the picture on the right (the moon)' overlaps the day/night pictures | Move answer below pictures | cosmetic |
 | lessons/pk-conceptual-subitising-to-10/index.html | np slide 2 (Warm-up 1) | 2 unfinished look | Choice card 11 has no dot frame under it while 9 and 10 do | Add a dot frame (two ten frames) to 11 or drop dot frames for all | cosmetic |
 | lessons/pk-conceptual-subitising-to-10/index.html | np slide 17 (Extra 2) | 6 picture not matching words | 'Tell me your 2 parts.' but the frame is 'It is ___.' with one blank | Frame: '___ and ___ make 10.' | cosmetic |
@@ -322,8 +360,6 @@ Lessons with no row here were checked and had no faults (see the "checked" list 
 | lessons/pk-conceptual-subitising-to-5/index.html | np slide 14 (Exit 1) | 3 details that don't match | Dot tool shows 1 red + 4 blue, sheet/slide show 1 red + 4 yellow. | Use yellow in the tool or match colors on the sheet. | cosmetic |
 | lessons/pk-conceptual-subitising-to-5/sheet.html | sheet Exit 1; slide 14 | 6 picture not matching words | "Show what you see." with a plate of 4 yellow + 1 red dots, but no number cards, boxes or sentence to answer on paper. | Add number choices (3/4/5) or "I see __ and __" boxes. | misleading |
 | lessons/pk-conceptual-subitising-to-5/sheet.html | sheet Warm-up 4; slide 2; slide 3 | 2 picture looks unfinished | Balance: brick floats above the lowered right pan (sits on beam end). | Rest the brick in the pan. | cosmetic |
-| lessons/pk-conceptual-subitising/index.html | slides 7, 8, 12 (I Do 1-2, We Do 4); np slides 8, 12 | 4 overlap | Big dots spill over the green frame borders (dots cut by or sitting on the frame line). | Shrink the dots or enlarge the frames so each dot sits fully inside. | cosmetic |
-| lessons/pk-conceptual-subitising/index.html | slide 2 (Warm-up 3); slide 3 (Warm-up answers 4) | 4 overlap | Topic label "Number" overlaps "Circle how"; answer text "= the rectangle (in the middle)" is printed over the shapes. | Keep topic tag clear of prompt; put answer below the picture. | cosmetic |
 | lessons/pk-continue-patterns-beyond-10-10-13/index.html | np slide 12 (We Do 4) | 5 | Pop-up "Point to show your answer" shows only the track 9, 10, 11, ?, 13 with no answer cards, so a non-writing child has nothing to point to | Add choice cards 11, 12, 14 | misleading |
 | lessons/pk-continue-patterns-beyond-10-10-13/index.html | np slide 16 (Extra 1) | 3 | Pop-up shows the sheet's 13 and 10 cards and a second row of choices 12, 13, 14; two answer rows for one question | Show one row of choices | misleading |
 | lessons/pk-continue-patterns-beyond-10-10-13/index.html | slide 11 (We Do 3) | 6 | "Roll the dice. Count on to 13." but no dice is shown, only a 1 to 13 track with 10 circled | Add a dice picture (or reword to "Start at 10. Count on to 13.") | cosmetic |
@@ -451,13 +487,13 @@ Lessons with no row here were checked and had no faults (see the "checked" list 
 | lessons/pk-find-1-2-and-3/cards.html | cards page 2 | 2 picture looks unfinished | Second printed card page is blank except a cut line and footer. | Drop the empty page (fit footer on page 1). | cosmetic |
 | lessons/pk-find-1-2-and-3/index.html | slide 3 (Warm-up answers 3) | 4 cut off or overlapping | Green "= the set on the left (3 strawberries)" overprints the strawberry sets. | Move answer text below the pictures. | cosmetic |
 | lessons/pk-find-1-2-and-3/sheet.html | sheet Check B; slide 4 | 6 picture not matching words | "Count the cars. Show me on your fingers." printed on the paper check: a hands-on task with nothing to mark. | Add number cards 1/2/3 to circle, or say "Circle the number". | cosmetic |
-| lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/extra.html | extra 2; slide 17 | 6 picture vs words | "Draw the shape the box prints": the cuboid has rectangle faces and smaller near-square end faces, so the print depends on which face is pressed; on paper it is a hands-on printing task. | Say "Draw the shape the big side of the box prints" or show the face to print shaded. | cosmetic |
-| lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/index.html | np slides 7, 8 (I Do 1, 2) | 3 details don't match | Pop-up asks "What is it?" but shows the answer shape (cube, cuboid) and the frame already says "I know it is a cube / cuboid because...". | Hide the answer shape and use "It is a ___ because it has ___ faces." | cosmetic |
-| lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/index.html | slide 3 (Warm-up answers 4); slide 2 (Warm-up 2) | 4 overlap | Answer "= the purple ribbon (at the bottom)" is printed over the purple ribbon; topic label "Subtraction" overlaps "Count the". | Put answer below the picture; keep topic tag clear. | cosmetic |
 | lessons/pk-find-2-d-shapes-within-3-d-shapes/cards.html | card 1 (cube) | 3 | Card labeled "cube" shows a flat red square, not a cube | Draw a 3-D cube, or relabel the card "square" | misleading |
 | lessons/pk-find-2-d-shapes-within-3-d-shapes/index.html | slide 11 (We Do 3); np slide 11 | 1 | "Find the shape that made this print" (square): the cuboid is drawn with a nearly square end face, so it could also make a square print | Draw the cuboid longer with a clearly rectangular end, or accept both | cosmetic |
 | lessons/pk-find-2-d-shapes-within-3-d-shapes/index.html | np slide 17 (Extra 2) | 4 | 3-D shape tool opens over the slide with the cone print already shown ("Faces: 1 circle") and covers the drawing box, giving away the answer | Hide the face answer until revealed; keep the draw box visible | cosmetic |
 | lessons/pk-find-2-d-shapes-within-3-d-shapes/sheet.html | sheet Exit ticket; slide 15; np slide 15 | 4 | The circle print sits in the same row as the cube, cuboid and cone, so it looks like one of the choices to circle | Put the print above the row of 3-D shapes, as in You Do 1 | misleading |
+| lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/extra.html | extra 2; slide 17 | 6 picture vs words | "Draw the shape the box prints": the cuboid has rectangle faces and smaller near-square end faces, so the print depends on which face is pressed; on paper it is a hands-on printing task. | Say "Draw the shape the big side of the box prints" or show the face to print shaded. | cosmetic |
+| lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/index.html | np slides 7, 8 (I Do 1, 2) | 3 details don't match | Pop-up asks "What is it?" but shows the answer shape (cube, cuboid) and the frame already says "I know it is a cube / cuboid because...". | Hide the answer shape and use "It is a ___ because it has ___ faces." | cosmetic |
+| lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/index.html | slide 3 (Warm-up answers 4); slide 2 (Warm-up 2) | 4 overlap | Answer "= the purple ribbon (at the bottom)" is printed over the purple ribbon; topic label "Subtraction" overlaps "Count the". | Put answer below the picture; keep topic tag clear. | cosmetic |
 | lessons/pk-find-4-and-5/index.html | np slide 9 (We Do 1) | 3 details don't match | Pop-up drag cards are text only ('pencil pot', 'dice') while the slide shows pictures; prereaders cannot tell them apart | Show the dice and pencil-pot pictures on the drag cards | misleading |
 | lessons/pk-find-4-and-5/sheet.html | sheet Exit 1; slide 15 | 5 answer box | 'How many?' has no number choices or box; only the pop-up offers 4/5/6 | Add 4/5/6 number cards to circle, as in You Do 1 | cosmetic |
 | lessons/pk-find-6-7-and-8/index.html | np slide 17 (Extra 2); cards "fish" | 3 details that don't match | Match pop-up: "fish" card shows ONE fish (sheet card has 8 fish), while "fingers" and "dice" cards are text only with no picture. Child cannot count to match 8/7/6. | Show the same pictures as the sheet (8 fish, 5+2 fingers, 6-dot dice). | misleading |
@@ -465,6 +501,10 @@ Lessons with no row here were checked and had no faults (see the "checked" list 
 | lessons/pk-find-9-and-10/index.html | np slides 4, 16 (Check A, Extra 1) | 3 | Pop-ups show the sheet's number cards (6, 7, 8 / 8, 9, 10) and then a second row with different numbers (7, 8, 9 / 9, 10, 11) | Show one row matching the sheet | misleading |
 | lessons/pk-find-9-and-10/index.html | np slide 17 (Extra 2) | 4 | "Color 9 circles" opens a counter tool that already shows 9 red counters, covering the circles and giving the answer | Start the tool empty or hide it until reveal | cosmetic |
 | lessons/pk-find-9-and-10/index.html | slide 3 (Warm-up answers 2 and 3) | 4 | Green answers are written over the day/night pictures and the bottles | Put answers below the pictures | cosmetic |
+| lessons/pk-find-a-balance/index.html | slide 2 (Warm-up 4); slide 3 (Warm-up answers 2, 4) | 4 | Topic tag "Patterns" overlaps "banana,"; green answers "= the empty plate (on the left)" and "= the apple (in the middle)" are printed over the plates and the fruit choices | Pad the question from the tag; put answers below the pictures | cosmetic |
+| lessons/pk-find-a-balance/index.html | slide 11 (We Do 3) | 6 picture not matching words | "Which needs more cubes?" shows a big leaf and a small shell with no scale and no cubes, so nothing in the picture gives the answer (key: the small shell) | Show each object on a scale with its cubes (leaf 1, shell 3), or mark it as a hands-on test with real objects | misleading |
+| lessons/pk-find-a-balance/sheet.html | sheet Check A; slides 4, 5 | 2 picture looks unfinished | Balance: teddy sits on the low beam end above its pan and the feather floats above the raised pan (same balance drawing as other lessons) | Rest each object in its pan | cosmetic |
+| lessons/pk-find-a-balance/sheet.html | sheet You Do 2, You Do 4 | too small | The 2 scales in each item are drawn about 2.5 cm wide; the single cube and the 3-cube and 5-cube towers are a few mm, hard for a 4 year old to count or compare | Draw each scale at the You Do 1 size, one per row | cosmetic |
 | lessons/pk-give-instructions-to-build/extra.html | extra 2; slides 9, 10; np slides 9, 10 | 2 unfinished look | A dark half-hidden shape sits behind the fence (in both farms), reads as a stray blob | Remove it or draw a clear sheep inside the fence | cosmetic |
 | lessons/pk-give-instructions-to-build/index.html | slides 7-12, 15-17 (on-board position tool); np slides 7-10, 15, 16 | 6 picture not matching words | On-board tool shows a teddy (or car) and a table while the task is farm positions (hay next to fence, cow under tree, sheep in fence, hen on hay); tool panels also stack on top of each other on slides 13-17 | Load farm pictures (tree, hay, fence, cow, hen) in the tool, or remove it from these slides | misleading |
 | lessons/pk-give-instructions-to-build/index.html | np slide 17 (Extra 2) | 6 picture not matching words | 'Point to what is different' but the tap zones are the two whole farms, so the child cannot point to the hen that moved | Make tap zones the hen/hay in each farm, or ask 'Where is the hen? On or in front of the hay?' | misleading |
@@ -478,15 +518,63 @@ Lessons with no row here were checked and had no faults (see the "checked" list 
 | lessons/pk-how-many-did-i-add/index.html | slide 12 (We Do 4); np slide 12 | 6 | "Mr Gumpy's boat" but no boat is drawn, only people in two boxes labeled First and Now | Draw the people in a boat (first 3, now 5) | cosmetic |
 | lessons/pk-how-many-did-i-add/index.html | slide 11 (We Do 3) | 6 | "Hidden cubes: first 5. Now 8." but no cubes are hidden; both groups are fully shown | Show the 5 under a cup or cloth, or drop "Hidden" | cosmetic |
 | lessons/pk-how-many-did-i-add/index.html | slide 3 (Warm-up answers 3); slide 2 (Warm-up 3) | 4 | Answer "= 16 (10 and 6)" runs into the 10 card; tag "Numbers to 20" overlaps "the" | Space answer below cards; pad question text | cosmetic |
+| lessons/pk-how-many-did-i-take-away/sheet.html | sheet You Do 2; slides 13, 14 | 6 picture not matching words | "Now there are 6. Draw an X on the ones taken away." sits over a frame of 8 counters with a "6 now" card; the first amount (8) is never said, so the "6 now" card reads as a label for the 8 counters | Say "First 8. Now there are 6." and label the frame "first" | misleading |
+| lessons/pk-how-many-did-i-take-away/index.html | slide 15 (Exit ticket) | 3 details don't match | The answer adds "Then: first 8, now 6: 2 were taken away", a second task that is not on the Exit ticket | Answer only the Exit item ("3 were taken away") | cosmetic |
+| lessons/pk-how-many-did-i-take-away/index.html | slide 3 (Warm-up answers 2); slides 16, 17 (Extra answers) | 4 cut off or overlapping | "= the red ribbon (at the bottom)" is printed over the red ribbon; the Extra answer pills sit on top of the "5" and "10" cards | Put answers below the pictures and cards | cosmetic |
+| lessons/pk-how-many-did-i-take-away/index.html | slide 11 (We Do 3) | 6 picture not matching words | "The train: ... How many got on?" but no train is drawn, only children in two boxes labeled First and Now | Draw the 3 children getting on a train, or say "How many left the station?" | cosmetic |
 | lessons/pk-identify-a-set/index.html | slide 3 (Warm-up answers 1); slide 5 (Check answers A) | 4 cut off/overlapping | Green answer text is printed over the balloon cards (slide 3) and over the bottom of the sandwich (slide 5) | Move answers below the pictures | cosmetic |
 | lessons/pk-identify-a-set/index.html | np slide 17 (Extra 2) | 4 cut off/overlapping | Pop-up tap zones are two tall columns that split the 'mine' model card down the middle | Keep the model card outside the tap zones | cosmetic |
 | lessons/pk-identify-a-set/sheet.html | sheet You Do 1, Exit 1; slides 7-10, 15, 16 | 2 unfinished look | Lunch box items (sandwich, car, apple, drink, pencil) sit on the top rim of the box instead of inside it | Draw the items partly inside the box (front wall overlapping them) | cosmetic |
+| lessons/pk-identify-and-name-circles-and-triangles/index.html | slide 8 (I Do 2) | 4 cut off or overlapping | The answer box covers the base of the triangle and its 2 red corner dots, so the "3 corners" the answer names are hidden | Shrink the triangle or put the answer below it | cosmetic |
+| lessons/pk-identify-and-name-circles-and-triangles/index.html | slide 2 (Warm-up 3) | 4 cut off or overlapping | Topic tag "Numbers to 3" overlaps "Circle the" | Pad the question text from the tag | cosmetic |
+| lessons/pk-identify-and-name-circles-and-triangles/sheet.html | sheet Warm-up 4; slides 2, 3 | 2 picture looks unfinished | Balance: the dog head sits on the low beam end and the leaf floats above the raised pan (dog is a head only) | Rest each object in its pan; draw a whole dog or a clear object | cosmetic |
 | lessons/pk-identify-and-name-shapes-with-4-sides/index.html | slide 12 (We Do 4); np slide 12 | 6 | "Count the sticks. Make a square." shows one solid brown square frame with no separate sticks to count | Draw 4 separate sticks (with small gaps at the corners) | misleading |
 | lessons/pk-identify-and-name-shapes-with-4-sides/index.html | np slide 10 (We Do 2) | 3 | Sort pop-up shows "rectangle" and "turned square" as word-only cards while circle and triangle have pictures; pre-K children cannot read the words | Add the rectangle and turned-square pictures to the cards | misleading |
 | lessons/pk-identify-and-name-shapes-with-4-sides/index.html | slides 13-17; np slide 17 | 4 | Geoboard "Make a square." and shape tool stay open over You Do, Exit and Extra; on Extra 2 the geoboard already shows two drawn rectangles (may be a capture artifact) | Close tools on slide change; start the geoboard empty | cosmetic |
 | lessons/pk-identify-and-name-shapes-with-4-sides/index.html | slide 3 (Warm-up answers 4) | 4 | Answer "= the second picture (the ball is under the table)" is written over the table pictures | Put answer below the pictures | cosmetic |
 | lessons/pk-identify-and-name-shapes-with-4-sides/sheet.html | sheet Check A; slides 4, 5 | 6 | "Count the cubes" but the cubes are drawn as flat red squares, in a lesson about squares | Draw 3-D cubes, or say "Count the squares" | misleading |
+| lessons/pk-identify-more-complex-patterns/index.html | slide 11 (We Do 3) | 6 picture not matching words | "Find the sound pattern: stomp, dinosaur, dinosaur, stomp" but the cards show stamp, clap, clap, stamp (no dinosaur); the answer also says clap | Say "stamp, clap, clap, stamp", or draw a dinosaur card | misleading |
+| lessons/pk-identify-more-complex-patterns/sheet.html | sheet Exit 1; slide 15 | 6 picture not matching words | "1. Show the same pattern. 2. Show the part that repeats." with inner numbers after the item badge; the row ends in 3 "?" boxes, which reads as "what comes next" (same item as the PK_G_4 assessment fault) | One task: "Draw what comes next" for the ? boxes, or drop the ? boxes and say "Circle the part that repeats" | misleading |
+| lessons/pk-identify-more-complex-patterns/index.html | slide 2 (Warm-up 1, 3); slide 3 (Warm-up answers 4) | 4 cut off or overlapping | Topic tag "Number" overlaps "Circle the"; "= the second picture (the ball is under the table)" is printed over the table pictures | Pad the question from the tag; put the answer below the pictures | cosmetic |
 | lessons/pk-identify-units-of-repeating-patterns/index.html | slides 9, 11, 12 (We Do 1, 3, 4); np slides 9, 11 | 3 details don't match | On-board pattern maker shows apple, ball, star (slide 9, pattern is apple, banana, pear) and red, blue, blue cubes (slides 11-17, while its own banner says 'red, yellow, yellow' and the slide shows red, yellow, yellow) | Preset the tool to the slide's pattern: apple, banana, pear; red, yellow, yellow | misleading |
+| lessons/pk-introduce-zero/cards.html | cards "3 dots", "2 fish" | 1 wrong or unclear count | The "3 dots" card shows ONE dot and the "2 fish" card shows ONE fish, so the picture count does not match the label (these cards stand for the dice and the fish bowl in We Do 3) | Draw 3 dots and 2 fish on the cards | misleading |
+| lessons/pk-introduce-zero/index.html | slide 9 (We Do 1) | 6 picture not matching words | Answer says "0 monkeys left. There are zero monkeys." but the slide shows only five frames emptying (3, 2, 1, 0) and no monkeys | Say "0 counters left", or draw the monkeys | cosmetic |
+| lessons/pk-introduce-zero/index.html | slide 3 (Warm-up answers 2, 4); slide 11 (We Do 3) | 4 cut off or overlapping | "= the rectangle (in the middle)" and "= the star (in the middle)" are printed over the shape choices; on We Do 3 the answer box covers the bottom of both red sort loops | Put answers below the pictures | cosmetic |
+| lessons/pk-make-arrangements-of-10/index.html | slide 12 (We Do 4) | 4 cut off or overlapping | The answer box covers the bottom dot of the triangle arrangement and the bottom of its card, so the triangle shows 9 dots | Move the answer below the pictures or shrink the cards | cosmetic |
+| lessons/pk-make-arrangements-of-10/sheet.html | sheet Exit 1; slide 15 | words | "1. Explain ... 2. Count again." inner step numbers sit right after the item badge 1 | Drop the inner numbers or put each step on its own line | cosmetic |
+| lessons/pk-make-arrangements-of-10/index.html | slide 2 (Warm-up 4) | 4 cut off or overlapping | Topic tag "Number: 1 more" overlaps "more." | Pad the question text from the tag | cosmetic |
+| lessons/pk-make-pairs-odd-and-even/sheet.html | sheet Exit 1; slide 14 | 6 picture not matching words | "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even." Two tasks with different answers (6 even, then 7 odd) share one even/odd pair; "Add 1 more" cannot be done on the printed frame (same item as the PK_CC_5 assessment fault) | Keep part 1 on paper; move part 2 to the teacher note | misleading |
+| lessons/pk-make-pairs-odd-and-even/sheet.html | sheet Check A; slides 4, 5 | 5 answer box | "Count the children. How many?" has no number cards or answer box to circle or write in | Add number cards 5, 6, 7 to circle | cosmetic |
+| lessons/pk-make-pairs-odd-and-even/index.html | slide 2 (Warm-up 2) | 4 cut off or overlapping | Topic tag "Number" overlaps "Circle the" | Pad the question text from the tag | cosmetic |
+| lessons/pk-manipulate-shapes/sheet.html | sheet Exit 1; slide 15; slide 10 (We Do 2) | 6 picture not matching words | "Circle the shape that fits the space": the triangle choice is drawn about two thirds the size of the triangle gap (Exit gap about 4.5 cm wide, choice about 3 cm), so no choice fits the space as drawn | Draw the triangle choice at the gap's size | misleading |
+| lessons/pk-manipulate-shapes/index.html | slide 5 (Check answers B); slide 2 (Warm-up 2, 4) | 4 cut off or overlapping | "= the 2 triangles (one points down, one points up)" is printed over the circle and triangle cards; topic tags "Subtraction" and "Patterns" overlap "Count" and "What" | Put the answer below the cards; pad the questions from the tags | cosmetic |
+| lessons/pk-match-objects/sheet.html | sheet Check A, Check B; slides 4, 5 | 6 picture not matching words | Both Check items are oral tasks printed on paper: "What is this? Say: I can see a ___" and "Show me: the same or different?" with 2 buttons; there is nothing to circle and no same/different cards on the paper | Add "same" and "different" cards to circle in Check B; mark Check A as an oral check in the teacher note | misleading |
+| lessons/pk-match-pictures-and-objects/sheet.html | sheet Check B; slides 4, 5 | 6 picture not matching words | "What is this? Say: I can see a ___." is an oral task printed on paper; one pear with nothing to circle or write | Mark it as an oral check in the teacher note, or give 3 picture word cards to circle | misleading |
+| lessons/pk-match-pictures-and-objects/index.html | slide 3 (Warm-up answers 3) | 4 cut off or overlapping | "= the small ball (on the right)" is printed over the big ball | Put the answer below the pictures | cosmetic |
+| lessons/pk-my-day-and-night/sheet.html | sheet Warm-up 3; slides 2, 3 | 6 picture not matching words | "Circle the cat in the box": in the first picture the cat face is drawn on the front of the box, so it also looks in the box; the key is the second picture (same drawing as pk-compare-length) | Draw the first cat whole, clearly beside the box | misleading |
+| lessons/pk-my-day-and-night/index.html | slide 9 (We Do 1) | 6 picture not matching words | Sort day or night: the toothbrush card is keyed as night only ("brushing teeth"), but children brush their teeth in the morning too, so day is also right | Swap the toothbrush for a night-only card (moon story book or night light) | misleading |
+| lessons/pk-my-day-and-night/index.html | slide 14 (Exit ticket); slide 3 (Warm-up answers 3) | 3 details don't match | Exit answer adds "then: First I wake up, then I go to school", a task not on the Exit ticket, and the answer box covers the bottom of the Exit card; on slide 3 "= the second picture (the cat is in the box)" is printed over the box pictures | Answer only the Exit item; put answers below the pictures | cosmetic |
+| lessons/pk-order-and-sequence-time/extra.html | extra 1; slide 16 | 6 picture not matching words | "Circle what happens next": 4 same-style cards in a 2 by 2 grid (seed, sprout, seed, flower); nothing marks which cards show what already happened and which are the choices (same layout fault as the PK_MD_2 assessment item) | Show the seed and sprout in a row with an arrow, then a separate row of lettered choices (seed, flower) | misleading |
+| lessons/pk-order-and-sequence-time/sheet.html | sheet You Do 2; slides 13, 14 | too small | The 3 towers (5, 1 and 3 cubes) are drawn about 1 to 2 cm tall inside large cards; the 1-cube tower is a small red square easy to miss | Draw the towers about 3 times larger on a common baseline | cosmetic |
+| lessons/pk-order-and-sequence-time/index.html | slide 15 (Exit ticket) | 3 details don't match | The answer adds "Then: Which day comes after Tuesday? (Wednesday)", a question not on the Exit ticket | Answer only the Exit item | cosmetic |
+| lessons/pk-patterns-and-relationships/sheet.html | sheet Warm-up 2; slides 2, 3 | 2 picture looks unfinished | Balance: the bricks sit on the low beam end above the pan and the feather floats above the raised pan | Rest each object in its pan | cosmetic |
+| lessons/pk-patterns-and-relationships/index.html | slide 3 (Warm-up answers 3); slide 5 (Check answers B); slide 16 (Extra 1) | 4 cut off or overlapping | Green answers are printed over the map picture and over the purple rod; on Extra 1 the answer box covers the bottom of the red rod and the dashed rods to draw | Put the answers below the pictures | cosmetic |
+| lessons/pk-patterns-in-the-environment/index.html | slide 8 (I Do 2) | 4 cut off or overlapping | The answer box covers the lower half of the second (not a pattern) strip, hiding its last shapes | Put the answer below the strips | cosmetic |
+| lessons/pk-patterns-in-the-environment/index.html | slide 3 (Warm-up answers 2, 4); slide 5 (Check answers B) | 4 cut off or overlapping | Green answers are printed over the cube and ball, over both ladybugs and over the empty beads to color | Put the answers below the pictures | cosmetic |
+| lessons/pk-patterns-in-the-environment/sheet.html | sheet Warm-up 3; slides 2, 3 | 2 picture looks unfinished | Balance: the dog head and the cat head float on the beam ends above the pans (heads only, no bodies) | Rest whole animals (or clear objects) in the pans | cosmetic |
+| lessons/pk-play-with-and-build-doubles/sheet.html | sheet Exit 1; slide 14 | 6 picture not matching words | "Show double 4. Count it." gives no paper action: the frame already shows 4, there is no "draw 4 more" and nothing to circle for the count (same as the PK_CC_8-standard-pre-6 assessment item); the answer also adds an "If time" question not on the paper | "Draw 4 more counters. Circle how many." with number cards 6, 8, 10 | misleading |
+| lessons/pk-play-with-and-build-doubles/index.html | slide 11 (We Do 3) | words | "1. Find double 1. 2. Find it on the caterpillar." inner step numbers sit right after the item badge 3 | Drop the inner numbers | cosmetic |
+| lessons/pk-play-with-and-build-doubles/index.html | slide 5 (Check answers A) | 4 cut off or overlapping | "the first and the last towers (3 and 3)" is printed over the bottom of the towers | Put the answer below the towers | cosmetic |
+| lessons/pk-recognise-and-name-3-d-shapes/sheet.html | sheet Check A; extra 1; slides 4, 5, 16 | unclear picture | The ball is a flat circle split into 4 colored quarters with no shading, so it reads as a 2-D circle or pie; Check B right beside it is "Circle the circle", and Extra 1 asks to match it to the shaded sphere (same drawing as the PK_G_4 assessment fault) | Add the highlight and curved seams so the ball looks round (as the red sphere does) | misleading |
+| lessons/pk-recognise-and-name-3-d-shapes/sheet.html | sheet Exit 1; slide 15 | words | "1. Find the sphere. 2. Explain: roll or stack?" inner step numbers sit right after the item badge 1 | "Find the sphere. Does it roll or stack?" with no inner numbers | cosmetic |
+| lessons/pk-recognise-and-name-3-d-shapes/index.html | slide 3 (Warm-up answers 2); slide 2 (Warm-up 3, 4) | 4 cut off or overlapping | "= the empty cup (on the right)" is printed over the cups; topic tags "Pattern" and "Number: doubles" overlap "banana" and "is a" | Put the answer below the cups; pad the questions from the tags | cosmetic |
+| lessons/pk-replicate-and-build-scenes-and-constructions/sheet.html | sheet Exit 1; slide 15 | 6 picture not matching words | "1. Show the same scene with toys. 2. Explain where the cat is." is a hands-on and oral task printed on paper, with inner step numbers; there is nothing to mark on the paper | Make the paper task "Circle the cat behind the tree" (2 pictures), and keep the toy build in the teacher note | misleading |
+| lessons/pk-replicate-and-build-scenes-and-constructions/sheet.html | sheet Check A; extra 2; slides 4, 5, 17 | 2 picture looks unfinished | The cats are heads only: the "on the bench" cat head floats above the seat and the "under" cat head hangs below it (same floating-head style as the PK_G_2 and PK_G_6 assessment items) | Draw a whole cat sitting on the bench and lying under it | cosmetic |
+| lessons/pk-replicate-and-build-scenes-and-constructions/index.html | slide 3 (Warm-up answers 2, 3) | 4 cut off or overlapping | "= the tower of 5 (on the right)" and "= the left 2 plates (2 apples on each)" are printed over the towers and plates | Put the answers below the pictures | cosmetic |
+| lessons/pk-represent-0-to-5/sheet.html | sheet Check A, Warm-up 4; slides 2-5 | 5 answer box | "Count the ducks." and "Show how many dots. Do not count." have no number cards or answer box, so there is nothing to circle on paper | Add number cards (2, 3, 4 and 4, 5, 6) to circle | cosmetic |
+| lessons/pk-represent-0-to-5/index.html | slide 11 (We Do 3) | 6 picture not matching words | "Show the monkeys on the five frame" but no monkeys are drawn, only frames of 5, 2 and 0 counters | Say "Show 5, then 2, then 0 on the five frame", or draw the monkeys | cosmetic |
+| lessons/pk-represent-0-to-5/sheet.html | sheet Warm-up 3; slides 2, 3 | 2 picture looks unfinished | Balance: the bricks sit on the low beam end above the pan and the leaf floats above the raised pan | Rest each object in its pan | cosmetic |
+|---|---|---|---|---|---|
 
 ## Hand locations
 
@@ -566,10 +654,20 @@ Every drawn hand found (finger-count hands, clapping or pointing hands). Emoji i
 | pk-doubles-to-10-make-a-double | sheet Warm-up 1; slides 2-3 (Warm-up 1) | hand showing 4 fingers (count the fingers) |
 | pk-explore-even-and-odd | sheet Warm-up 4; slides 2-3 (Warm-up 4) | two hands each showing 4 fingers (double 4) |
 | pk-explore-sorting-techniques | sheet Warm-up 2; slides 2-3 (Warm-up 2) | hand showing 2 fingers (count the fingers) |
+| pk-identify-more-complex-patterns | slides 6-11 (Let us learn, I Do, We Do); sheet Exit 1; slide 15 | clapping hands cards in clap and stamp action patterns |
+| pk-introduce-zero | sheet Warm-up 1; slides 2, 3 | open hand showing 5 (4 fingers and a stick thumb), count right (key 5) |
+| pk-introduce-zero | extra 2; slide 16 (Extra 2) | closed fist for 0 (thumb drawn as a small circle on the side), right as zero |
+| pk-make-pairs-odd-and-even | sheet Warm-up 1; slides 2, 3 | 2 hands: open hand (5) and a hand showing 1 (index up, 3 folded fingers, thumb circle); 6 is right |
+| pk-match-pictures-and-objects | sheet Warm-up 2; slides 2, 3 | hand showing 2 (index and middle up, 2 folded fingers, thumb circle); key 2 is right |
+| pk-represent-0-to-5 | slide 6 (Let's learn) | hand showing 3 (3 fingers up, little finger folded, thumb circle); matches the frame and the 3 card |
+| pk-represent-0-to-5 | slide 7 (I Do 1) | hand showing 4 (4 fingers up, thumb folded as a circle); right |
+| pk-represent-0-to-5 | slide 8 (I Do 2) | closed fist for 0; right |
+| pk-represent-0-to-5 | sheet You Do 2; slides 13, 14 | hand showing 1 (index up, 3 folded fingers, thumb circle) as a distractor for 0; right |
+| pk-represent-0-to-5 | extra 1; slide 16 | open hand showing 5 (4 fingers and a stick thumb) matched to 5; right |
 
 ## Lessons checked
 
-73 of 110 lessons checked by eye.
+91 of 110 lessons checked by eye.
 
 | Lesson | Images viewed | Faults |
 |---|---|---|
@@ -640,12 +738,30 @@ Every drawn hand found (finger-count hands, clapping or pointing hands). Emoji i
 | pk-find-4-and-5 | 15 | 2 |
 | pk-find-6-7-and-8 | 11 | 2 |
 | pk-find-9-and-10 | 11 | 3 |
+| pk-find-a-balance | 16 | 4 |
 | pk-give-instructions-to-build | 15 | 6 |
 | pk-grouping | 11 | 2 |
 | pk-how-many-did-i-add | 11 | 5 |
+| pk-how-many-did-i-take-away | 20 | 4 |
 | pk-identify-a-set | 15 | 3 |
+| pk-identify-and-name-circles-and-triangles | 20 | 3 |
 | pk-identify-and-name-shapes-with-4-sides | 11 | 5 |
+| pk-identify-more-complex-patterns | 20 | 3 |
 | pk-identify-units-of-repeating-patterns | 15 | 1 |
+| pk-introduce-zero | 19 | 3 |
+| pk-make-arrangements-of-10 | 20 | 3 |
+| pk-make-pairs-odd-and-even | 19 | 3 |
+| pk-manipulate-shapes | 17 | 2 |
+| pk-match-objects | 20 | 1 |
+| pk-match-pictures-and-objects | 20 | 2 |
+| pk-my-day-and-night | 19 | 3 |
+| pk-order-and-sequence-time | 20 | 3 |
+| pk-patterns-and-relationships | 19 | 2 |
+| pk-patterns-in-the-environment | 20 | 3 |
+| pk-play-with-and-build-doubles | 19 | 3 |
+| pk-recognise-and-name-3-d-shapes | 19 | 3 |
+| pk-replicate-and-build-scenes-and-constructions | 20 | 3 |
+| pk-represent-0-to-5 | 19 | 3 |
 
 ## Appendix: key labels over pictures
 
