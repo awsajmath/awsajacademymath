@@ -1,0 +1,70 @@
+{
+ "rules": [
+  {
+   "type": "tiny_moreless",
+   "grades": "K G1 G2 G3 G4 G5",
+   "match": "Tiny says:? “?(1|10|100|1,000|10,000|100,000) (more|less) than [\\d,]+ is [\\d,]+",
+   "exclude": "1 less than 1 is 0",
+   "number": "than ([\\d,]+) is",
+   "params": {
+    "delta": [
+     "Tiny says:? “?(1|10|100|1,000|10,000|100,000) (more|less) than",
+     1,
+     "int"
+    ],
+    "dir": [
+     "Tiny says:? “?(1|10|100|1,000|10,000|100,000) (more|less) than",
+     2,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "tiny_round",
+   "grades": "G2 G3 G4 G5",
+   "match": "Tiny says:? “?[\\d,]+ (rounded to the nearest [\\d,]+ is|rounds to) [\\d,]+",
+   "number": "Tiny says:? “?([\\d,]+) round",
+   "params": {
+    "place": [
+     "nearest ([\\d,]+)",
+     1,
+     "int"
+    ]
+   }
+  },
+  {
+   "type": "tiny_partition",
+   "grades": "K G1 G2 G3",
+   "match": "Tiny says:? “?The parts of \\d+ are \\d and \\d\\b|Tiny partitions \\d+ into \\d and \\d\\b|Tiny says:? “?\\d+ = (\\d0 \\+ [1-9]|\\d \\+ \\d( \\+ \\d)?)\\b",
+   "number": "(?:parts of|partitions|Tiny says:? “?)\\s*(\\d+)"
+  },
+  {
+   "type": "tiny_compare",
+   "grades": "G1 G2 G3 G4 G5",
+   "match": "Tiny says:? “?[\\d,]+ (>|<|is greater than|is less than) [\\d,]+,? because"
+  },
+  {
+   "type": "tiny_numberline",
+   "grades": "PK K G1 G2 G3 G4 G5",
+   "match": "Tiny says:? “?the arrow (points to|is on) [\\d,]+"
+  },
+  {
+   "type": "tiny_count",
+   "grades": "PK K G1 G2",
+   "match": "Tiny counts( back| from \\d+ to \\d+)?: “?\\d+, \\d+, \\d+",
+   "exclude": "Write the number after|Tiny says there are"
+  },
+  {
+   "type": "tiny_tensones",
+   "grades": "K G1 G2 G3 G4 G5",
+   "match": "Tiny says:? “?1 ten and \\d ones is \\d+",
+   "number": "It is (\\d+)"
+  },
+  {
+   "type": "tiny_tensones",
+   "grades": "K G1 G2 G3 G4 G5",
+   "match": "Tiny says:? “?(This shows|there are|My number is|the number is|That is) [\\d,]+( straws)?\\b",
+   "exclude": "Hamad|This shows (20|108)\\.|there are \\d+ (?!straws)"
+  }
+ ]
+}
