@@ -25,7 +25,7 @@
    "ask": "Which is greatest: 615, 651 or 156?",
    "look_for": {
     "right": "1: 40 · 2: 10 · 3: 651 · 4: 71",
-    "mistake": "Circling 615."
+    "mistake": "Circles 615: sees the same hundreds and stops before the tens."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many milliliters are in 1 liter?",
    "look_for": {
     "right": "A: 1,000 · B: 100 · C: b) 200",
-    "mistake": "Writing 100."
+    "mistake": "Writes 100 for A: thinks 1 liter is 100 mL, like 1 m = 100 cm."
    }
   },
   {
@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "10 parts make 1,000 mL, so each is 100 mL.",
+   "say": "Count the equal parts, then share 1,000 mL between them.",
    "ask": "What is the volume?",
    "look_for": {
     "right": "100 mL; 700 mL",
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "4 parts make 1,000 mL, so each is 250 mL.",
+   "say": "Count the 4 parts, then share 1,000 mL between them.",
    "ask": "What is the volume?",
    "look_for": {
     "right": "250 mL; 750 mL",
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "4 parts make 1,000 mL, so each is 250 mL.",
+   "say": "Count the parts first, then check Tiny's 100 mL.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "250 · False: each interval is 250 mL, so the volume is 500 mL",
-    "mistake": "Circling True."
+    "mistake": "Circles True: counts each mark as 100 mL without sharing 1,000."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "4 parts make 1,000 mL, so each is 250 mL.",
+   "say": "Count the parts first, then check Tiny's 100 mL.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "250 · False: each interval is 250 mL, so the volume is 500 mL",
-    "mistake": "Circling True."
+    "mistake": "Circles True: counts each mark as 100 mL without sharing 1,000."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is each interval worth?",
    "look_for": {
     "right": "200 mL",
-    "mistake": "Writing 5 or 100."
+    "mistake": "Writes 5: gives the number of parts, not the mL in each."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is the volume?",
    "look_for": {
     "right": "140 mL",
-    "mistake": "Writing 700."
+    "mistake": "Writes 700: counts the 7 marks in 100s and misses the 200 mL top."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What is the volume?",
    "look_for": {
     "right": "70 mL (halfway between 60 and 80)",
-    "mistake": "Writing 700 or 60."
+    "mistake": "Writes 60: reads the mark below, not halfway to 80."
    }
   }
  ]

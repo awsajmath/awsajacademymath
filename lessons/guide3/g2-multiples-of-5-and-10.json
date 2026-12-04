@@ -25,7 +25,7 @@
    "ask": "What is 17 − 8?",
    "look_for": {
     "right": "1: 9 · 2: 6 vertices · 3: cm · 4: 4",
-    "mistake": "Writing 11 or 25."
+    "mistake": "Writes 11 for box 1: subtracts 7 − 8 as 8 − 7, so 17 − 8 = 11."
    }
   },
   {
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Counting in 5s, 465 comes before 470.",
+   "say": "Count in 5s along the track to find the mistake.",
    "ask": "What should 469 be?",
    "look_for": {
     "right": "469 should be 470",
@@ -196,7 +196,7 @@
    "ask": "Which numbers are multiples of 5?",
    "look_for": {
     "right": "45 and 70",
-    "mistake": "Circling 52."
+    "mistake": "Circles 52: sees the 5 in the tens, not the ones."
    }
   }
  ]

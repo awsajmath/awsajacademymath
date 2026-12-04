@@ -25,7 +25,7 @@
    "ask": "How many minutes are in half an hour?",
    "look_for": {
     "right": "1: 53 · 2: 42 dirhams · 3: 12 · 4: 30",
-    "mistake": "Writing 50 or 15."
+    "mistake": "Writes 50 for box 4: halves 100, not 60 minutes."
    }
   },
   {
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "I count 2 whole cm, then 8 small mm.",
+   "say": "I count the whole cm first, then the small mm.",
    "ask": "How long is the crayon?",
    "look_for": {
     "right": "2 cm and 8 mm",
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "95 mm is 9 cm and 5 mm.",
+   "say": "Let's check Tiny by reading the ruler's units.",
    "ask": "How long is the straw?",
    "look_for": {
     "right": "95 mm = 9 cm and 5 mm (not 95 cm)",
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "60 mm is 6 cm, and 3 mm are left.",
+   "say": "Let's make 1 cm from each 10 mm.",
    "ask": "What is 63 mm in cm and mm?",
    "look_for": {
     "right": "6 cm and 3 mm",

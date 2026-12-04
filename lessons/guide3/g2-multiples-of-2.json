@@ -16,7 +16,7 @@
    "ask": "What is 60 + what = 100?",
    "look_for": {
     "right": "1: 15 · 2: 30 and 70 · 3: 40 · 4: 60 dirhams",
-    "mistake": "Writing 50 or 4."
+    "mistake": "Writes 4 for box 3: counts 4 jumps of 10 but writes 4."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "Which are multiples of 10: 30, 45 or 70?",
    "look_for": {
     "right": "1: 15 · 2: 30 and 70 · 3: 40 · 4: 60 dirhams",
-    "mistake": "Circling 45."
+    "mistake": "Circles 45: thinks any number with a 5 or 0 is a multiple of 10."
    }
   },
   {
@@ -85,10 +85,10 @@
   {
    "n": 10,
    "say": "Count on in 2s, then back in 2s.",
-   "ask": "What comes before 102 when counting back?",
+   "ask": "What comes after 102 when we count back in 2s?",
    "look_for": {
     "right": "74, 76, 78, 80 · 104, 102, 100",
-    "mistake": "Writing 105."
+    "mistake": "Writes 101: counts back in 1s, not 2s."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the next multiple of 2 after 30?",
    "look_for": {
     "right": "32 · 28",
-    "mistake": "Writing 31 and 29."
+    "mistake": "Writes 31 and 29: counts in 1s, not 2s."
    }
   },
   {
