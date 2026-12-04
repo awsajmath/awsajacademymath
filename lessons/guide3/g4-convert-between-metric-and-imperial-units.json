@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "10 lots of 2.2 is 22.",
+   "say": "Use the fact: 1 kg is about 2.2 lb.",
    "ask": "About how many pounds is 10 kg?",
    "look_for": {
     "right": "22 lb",

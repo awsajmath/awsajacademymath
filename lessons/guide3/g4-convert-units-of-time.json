@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Time does not use tens: 24, 12, 52 and 365.",
+   "say": "Time does not count in tens, so let's learn each fact.",
    "ask": "How many hours are in 1 day?",
    "look_for": {
     "right": "24 hours. 12 months. 52 weeks. 365 days (366 in a leap year).",

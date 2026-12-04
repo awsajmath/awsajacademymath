@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "1/2 is 4/8, so we add eighths.",
+   "say": "Let's change 1/2 into eighths first.",
    "ask": "What is 7/8 + 1/2?",
    "look_for": {
     "right": "1/2 = 4/8; 7/8 + 4/8 = 11/8 = 1 3/8",

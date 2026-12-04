@@ -19,5 +19,5 @@
   {"n": 17, "say": "The sides are 6 cm, 6 cm and 4 cm.", "ask": "How many sides are equal?", "look_for": {"right": "b) isosceles", "mistake": "Picks c) scalene: does not compare the lengths."}},
   {"n": 18, "say": "Look for exactly 2 equal sides.", "ask": "Which triangles have 2 equal sides?", "look_for": {"right": "A and C (D is equilateral)", "mistake": "Circles D: it has 3 equal sides."}},
   {"n": 19, "say": "A triangle is closed with 3 straight sides.", "ask": "Is the shape closed?", "look_for": {"right": "It is not closed.", "mistake": "Says it is a triangle: counts 3 sides."}},
-  {"n": 20, "say": "Draw a triangle with 2 equal sides.", "ask": "How do you show equal sides?", "look_for": {"right": "A triangle with 2 equal sides marked.", "mistake": "Draws 3 equal sides: makes it equilateral."}}
+  {"n": 20, "say": "Draw an isosceles triangle on the grid.", "ask": "How do you show equal sides?", "look_for": {"right": "A triangle with 2 equal sides marked.", "mistake": "Draws 3 equal sides: makes it equilateral."}}
  ]}
