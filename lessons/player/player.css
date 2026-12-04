@@ -484,3 +484,21 @@ html.aplus[data-theme="dark"] #fbm .fbscope button.on{background:#5b9be6;color:#
 html.aplus[data-theme="dark"] #fbm .row button{background:#2a3340;color:#e9eef4;border-color:#5d6d80}
 html.aplus[data-theme="dark"] #fbm .row button.go{background:#5b9be6;color:#0d1520;border-color:#5b9be6}
 html.aplus[data-theme="dark"] #fbm .msg.err{color:#ef8a7c}html.aplus[data-theme="dark"] #fbm .fbwait{color:#f2b36b}
+/* fill PILOT (?fill=1; player.js fillSlide): problems grow to the usable area and are centered; off unless body.fill */
+body.fill .fillarea{position:absolute;bottom:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:visible}
+body.fill .fillin{flex:none;text-align:center}
+body.fill .fillin > *:first-child{margin-top:0!important}body.fill .fillin > *:last-child{margin-bottom:0!important}
+body.fill .fillin .prompt{margin:0 0 18px;min-height:0}body.fill .fillin .pvis{margin-top:14px}
+body.fill .fillin .frame{margin-top:18px}body.fill .fillin .frame.huge{margin-top:30px}body.fill .fillin .bignum{margin-top:24px}
+body.fill .fillin .lead{text-align:left}body.fill .fillin .ylist{text-align:left}
+body.fill .fillin .tick{text-align:left}
+body.fill section.fillprompt .fillarea{justify-content:flex-start}
+body.fill .fillwork{flex:1;align-self:stretch;margin-top:22px;border:4px dashed #8A9BB0;border-radius:16px;position:relative;min-height:200px}
+body.fill .fillwork span{position:absolute;left:18px;top:10px;font:600 26px Lexend,sans-serif;color:#5A6B80}
+body.fill .fillcell{position:relative}
+body.fill .fillcell > .fillarea{left:16px;right:16px;top:64px;bottom:16px}
+body.fill .fillcell .fillin .ctxt,body.fill .fillcell .fillin .ctxt.huge{margin:0;text-align:center}
+body.fill .fillcell .fillin .etxt{margin:0 0 12px}body.fill .fillcell .fillin .atxt{margin:0}
+body.fill .fillcell .fillin .aval{position:static;margin-top:12px}
+body.fill .fillcell .fillin .wtxt{margin:0}
+body.fill .egrid .ecell{height:640px}body.fill .egrid.fillone{grid-template-columns:1fr}

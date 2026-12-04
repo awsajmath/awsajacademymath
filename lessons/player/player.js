@@ -236,8 +236,93 @@
       k *= Math.max(0.6, Math.min(maxH() / box.scrollHeight, maxW() / box.scrollWidth, 0.98)); w.style.zoom = k;
     }
   }
+  /* ---------- fill PILOT (Tim, 4 Dec, SPED_ELL_DECISIONS "Slide size fix"): OFF unless the page is opened with ?fill=1
+     (or #fill=1, or body.fill). The problem grows UP to the usable area under the bar (slide margins kept, at most 2x) and is
+     centered, the mirror of the shrink-to-fit below; on grid slides (warm-up, check, exit) each problem grows and is centered
+     in its own box; a prompt-only problem ("Draw ...", "Explain ...") shows its prompt large over a dashed, labeled work box.
+     It shrinks too (never below 0.35x), so nothing is cut off. Off: nothing here runs and the slides are as before. */
+  const FILL = /[?&#]fill=1\b/.test(location.search + location.hash) || document.body.classList.contains('fill');
+  if (FILL) document.body.classList.add('fill');
+  const FILL_MAX = 2, FILL_MIN = 0.35;
+  const FILL_CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
+  const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge';
+  // the content's own box (text lines, pictures, answer boxes, table cells), in slide px
+  function inkBox(root) {
+    const t = stage.getBoundingClientRect(), k = t.width / 1600 || 1; let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    const add = r => { if (r.width < 1 || r.height < 1) return; x0 = Math.min(x0, r.left); y0 = Math.min(y0, r.top); x1 = Math.max(x1, r.right); y1 = Math.max(y1, r.bottom); };
+    const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    for (let n = tw.nextNode(); n; n = tw.nextNode()) {
+      if (!n.nodeValue.trim()) continue; const p = n.parentElement; if (!p || p.closest(FILL_SKIP) || p.closest('svg')) continue;
+      const rg = document.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(add);
+    }
+    root.querySelectorAll('img, svg, canvas, .sbox, td, th').forEach(e => {
+      if (e.closest(FILL_SKIP) || (e.tagName.toLowerCase() === 'svg' && e.parentElement.closest('svg'))) return; add(e.getBoundingClientRect()); });
+    return x1 < x0 ? null : { x: (x0 - t.left) / k, y: (y0 - t.top) / k, w: (x1 - x0) / k, h: (y1 - y0) / k };
+  }
+  const slideRect = el => { const t = stage.getBoundingClientRect(), k = t.width / 1600 || 1, r = el.getBoundingClientRect();
+    return { x: (r.left - t.left) / k, y: (r.top - t.top) / k, w: r.width / k, h: r.height / k }; };
+  // move the flowing children of box into .fillarea > .fillin (once)
+  function fillWrap(box, keep) {
+    let area = box.querySelector(':scope > .fillarea');
+    if (area) return area;
+    const kids = [...box.childNodes].filter(n => n.nodeType === 3 ? n.nodeValue.trim() : n.nodeType === 1 && !n.matches(keep));
+    if (!kids.length) return null;
+    area = document.createElement('div'); area.className = 'fillarea';
+    const inn = document.createElement('div'); inn.className = 'fillin'; area.appendChild(inn);
+    kids[0].before(area); kids.forEach(n => inn.appendChild(n));
+    return area;
+  }
+  // scale .fillin so its content fills the area (k <= max), centered by the area's flex; then shrink until nothing sticks out
+  function fillScale(area, max, hShare) {
+    const inn = area.querySelector(':scope > .fillin');
+    inn.style.zoom = ''; inn.style.width = '';
+    const A = slideRect(area), W = A.w, H = A.h * (hShare || 1);
+    const b = inkBox(inn); if (!b || !W || !H) return;
+    let k = Math.max(FILL_MIN, Math.min(max, W / b.w, H / Math.max(b.h, slideRect(inn).h)));
+    const set = () => { inn.style.zoom = k; inn.style.width = (W / k) + 'px'; };
+    set();
+    for (let n = 0; n < 8 && k > FILL_MIN; n++) {   // nothing past the area: the box, the ink, a wide picture
+      const r = slideRect(inn), i = inkBox(inn) || r;
+      const over = Math.max(r.h / H, (Math.max(i.x + i.w, r.x + r.w) - Math.min(i.x, r.x)) / W, i.h / H, inn.scrollWidth > inn.clientWidth + 2 ? 1.05 : 0);
+      if (over <= 1.005) break;
+      k = Math.max(FILL_MIN, k * Math.min(0.97, 1 / over)); set();
+    }
+  }
+  function workLabel(t) {
+    return /\bdraw\b/i.test(t) ? 'Draw here' : /\b(explain|why)\b/i.test(t) ? 'Explain here' : /\bin words\b/i.test(t) ? 'Write here' : 'Work it out here';
+  }
+  function fillSlide(sec) {
+    if (sec.dataset.sec === 'Title') return;
+    const cells = [...sec.querySelectorAll(FILL_CELLS)];
+    if (cells.length) {
+      // grid slides: each problem grows in its own box; one exit problem gets the full width
+      const eg = sec.querySelector('.egrid'); if (eg) eg.classList.toggle('fillone', eg.querySelectorAll(':scope > .ecell').length === 1);
+      cells.forEach(c => { c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, template, style, script'); if (a) fillScale(a, FILL_MAX); });
+      return;
+    }
+    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge');
+    if (!area) return;
+    sec.classList.add('fillsec');
+    const bar = sec.querySelector(':scope > .bar');
+    const top = bar ? slideRect(bar).y + slideRect(bar).h + 14 : 40, side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
+    Object.assign(area.style, { top: top + 'px', left: side + 'px', right: side + 'px' });
+    const inn = area.querySelector(':scope > .fillin');
+    const onlyPrompt = inn.querySelector(':scope > .prompt') && !inn.querySelector(':scope > :not(.prompt)');
+    if (onlyPrompt) {               // prompt large, a labeled work box under it for the working out
+      sec.classList.add('fillprompt');
+      if (!area.querySelector('.fillwork')) { const w = document.createElement('div'); w.className = 'fillwork';
+        w.innerHTML = '<span>' + workLabel(inn.textContent) + '</span>'; area.appendChild(w); }
+      fillScale(area, FILL_MAX, 0.26);
+    } else fillScale(area, FILL_MAX);
+  }
+  function fillAgain(sec) {      // pictures and fonts that arrive late change the size: fill again
+    sec.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { if (sec.classList.contains('on')) fitSlide(sec); }, { once: true }); });
+  }
+  if (FILL && document.fonts && document.fonts.ready) document.fonts.ready.then(() => { const s = slides[cur]; if (s) fitSlide(s); });
+
   function fitSlide(sec) {
     if (!sec || !sec.classList.contains('on')) return;
+    if (FILL) { try { fillSlide(sec); fillAgain(sec); return; } catch (e) { } }
     try {
       sec.querySelectorAll(PROB_SEL).forEach(c => fitBox(c, () => c.clientHeight, () => c.clientWidth));
       // the slide itself: everything inside 1600 × 900
