@@ -76,7 +76,7 @@ def read_slides(slug):
         bar = re.search(r'class="bar"[^>]*><span>(.*?)</span>', body)
         bar = html.unescape(re.sub(r"<[^>]+>", "", bar.group(1))) if bar else ""
         answers, multi = [], False
-        m = re.search(r'class="answer"[^>]*>(.*?)</div>', body, re.S)
+        m = re.search(r'class="answer(?: [a-z]+)*"[^>]*>(.*?)</div>', body, re.S)
         if m:
             t = re.sub(r"^\s*Answer:\s*", "", frac_text(m.group(1)))
             ncell = body.count('class="ecell"')
