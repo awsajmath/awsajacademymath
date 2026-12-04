@@ -33,7 +33,10 @@ const PROB = {
   base10: { k: 'base10', a: 27, b: 15, op: '+' }, array: { k: 'array', rows: 3, cols: 7, split: 5 }, column: { k: 'column', a: 347, b: 285, op: '+' },
   partwhole: { k: 'partwhole', whole: '?', parts: [6, 4], answer: 10 }, equalgroups: { k: 'equalgroups', groups: 3, each: 4 }, multchart: { k: 'multchart', row: 6, col: 7 },
 };
-const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null;
+// TOOLS=key,key tests those tools (a tool being converted); PROB='{"key": {cfg}}' gives their problems
+if (process.env.TOOLS) process.env.TOOLS.split(',').forEach(k => { if (!TOOLS.includes(k)) TOOLS.push(k); });
+if (process.env.PROB) Object.assign(PROB, JSON.parse(process.env.PROB));
+const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : process.env.TOOLS ? process.env.TOOLS.split(',') : null;
 const KEYS = TOOLS.filter(k => !ONLY || ONLY.includes(k));
 const SHOTS = process.env.SHOTS || null;
 if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
