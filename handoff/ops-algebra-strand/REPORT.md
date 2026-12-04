@@ -485,3 +485,27 @@ Screenshots: `before/` and `after/`. Both hold the G2 to G5 lesson lists (OA blo
 1. Update home_test's dates by one week for G3.
 2. Do question 8: in `LL_PLAN`, a review copy (`st.rv`) is never a unit lesson, and the patch puts each core-week review copy last in its week. Then add the before/after totals table and G3 W12 to W15 screenshots.
 3. Rerun the page tests with a real server.
+
+## Update: question 8, review sheet (after the coordinator's go-ahead)
+
+**Done.**
+- **Question 8: review lessons go last in the week, labeled Review.** `patch_site_ops_algebra.py` does both halves and can be run again safely:
+  - `order_reviews`: every review copy goes after its week's new lessons. Each week is cut at its domain assessment first, so no lesson changes block.
+  - The lesson list's `maGradePlan` (`APP`): a review keeps its own slot, doesn't count toward a unit's home block, and is labeled Review.
+  - Lesson counts are unchanged. Reviews pulled into a unit's run went from 136 to 0; weeks reordered by the lesson list went from 170 to 69.
+  - See `review-order/TOTALS.md` (all grades and pacings) and `review-order/g3-w12-w15-before.png` / `-after.png`.
+- **Paperclips:** `clip_test.py`, 1485 passed, 0 failed, after question 8 too. The clip is drawn from the lesson entry's own grade, block and step, and those move with the lesson.
+- **Review sheet for Tim:** `review/` holds `review.pdf`, `review.html` and `page-<level>.png`. There is one page per level (PK4, Grade 2 to 5, plus the 2 Multiplication and Division replacements). Each item is drawn with its lesson's own picture, with the answer in red and OK / Change boxes.
+- **Screenshots for Tim:** `for-tim/`:
+  1. the G3 Operations and Algebra block;
+  2. G3 Weeks 12 to 15 with reviews last;
+  3. the Operations and Algebra intervention page.
+- Main merged again (clean merge).
+
+**Checks.**
+- menus_test: 106 passed, 0 failed.
+- lessonlist_test: 3057 passed, 0 failed.
+- clip_test: 1485 passed, 0 failed.
+- home_test: 98 passed, 6 failed. Same cause as before: its fixtures pin Grade 3 Standard Week 14 (15 Dec) as the Place Value post-assessment day, and that is now Week 13 (8 Dec). Its owner, simplify-home, needs to move those fixtures back one week.
+
+**Still open:** the home_test fixtures; the Sheet changes (`SHEET_CHANGES.md`); building the strand placement assessments after Tim reviews the items; the Google Forms; the "7 strands" wording in the PD guides.
