@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-represent-objects",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-represent-objects/warmup-core.json",
+    "support": "lessons/papers/k-represent-objects/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 12,
+   "levels": {
+    "core": "lessons/papers/k-represent-objects/homework-core.json",
+    "support": "lessons/papers/k-represent-objects/homework-support.json"
+   }
+  }
+ ]
+}

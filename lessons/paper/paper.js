@@ -268,7 +268,15 @@
       next: ['A problem most students missed: reteach it with its lesson (If stuck) before today\'s lesson.'],
       stuck: 'Say or show the first step. Reteach with its lesson if it is still hard.' },
     homework: { name: 'homework', col: '#6A4C93' },
-    review: { name: 'review lesson sheet', col: '#2E7D32' }
+    review: { name: 'review lesson sheet', col: '#2E7D32' },
+    // the lesson's Exit ticket as its own short paper (Tim, 4 Dec): half page, key, can feed a Form
+    'exit-ticket': { name: 'exit ticket', col: '#444444',
+      launch: ['Say: "Exit ticket. Show me what you learned today. Point, say or write."'],
+      routine: ['Students work alone, 3 to 5 minutes. Read each question aloud if needed.', 'Collect the tickets, or go over them on the board.'],
+      access: 'Point, say or write: every answer counts. The adult writes what the student says or shows.',
+      going_over: 'Go over each question with Show steps, then Show answer.',
+      next: ['Sort the tickets: got it, nearly, not yet. "Not yet": reteach with the lesson\'s I Do and We Do tomorrow (small group).'],
+      stuck: 'Say: "Show me with your finger." Note it; reteach tomorrow.' }
   };
   ['weekly-quiz', 'preskills', 'pre-assessment'].forEach(k => { KIND[k] = Object.assign({}, KIND.assessment, KIND[k]); });
   ['homework', 'review'].forEach(k => { KIND[k] = Object.assign({}, KIND['warm-up'], KIND[k]); });
@@ -308,7 +316,22 @@
   }
 
   /* ---------------------------------------------------------------- 5. build the lesson */
-  function build(d, F, isKey, srcPath, cells) {
+  /* the part bar (Tim's option B; the lesson player draws it): LESSON.partsNav = [{key, name, url, slides, level,
+     levels, current}] from lessons/papers/<lesson>/parts.json (format awsaj-parts/1, written by land_papers.py). The
+     lesson comes from &back=lessons/<slug>/ or the paper's own paper.lesson. "Lesson" leads back to the lesson. */
+  async function partsNav(d, srcPath, isKey) {
+    const back = String(Q.get('back') || (d.paper && d.paper.lesson) || '').replace(/^\/+/, '');
+    const m = back.match(/^lessons\/([a-z0-9-]+)\/?$/); if (!m) return null;
+    let P; try { P = await getJSON(site(`lessons/papers/${m[1]}/parts.json`)); } catch (e) { return null; }
+    const open = src => DIR + '?src=' + encodeURIComponent(src) + '&back=' + encodeURIComponent(`lessons/${m[1]}/`) + (isKey ? '&view=key' : '');
+    const me = srcPath.replace(/^\/+/, '');
+    return [{ key: 'lesson', name: 'Lesson', url: site(`lessons/${m[1]}/`), current: false }].concat((P.parts || []).map(pt => {
+      const lv = Object.keys(pt.levels || {}), cur = lv.find(k => pt.levels[k] === me);
+      const L = {}; lv.forEach(k => { L[k] = open(pt.levels[k]); });
+      return { key: pt.key, name: pt.name, slides: pt.slides, level: cur || lv[0], levels: L, url: L[cur || lv[0]], current: !!cur };
+    }));
+  }
+  function build(d, F, isKey, srcPath, cells, nav) {
     const A = about(d, F, isKey), K = kindOf(A.kind), col = K.col;
     const T = Object.assign({}, K, A.teacher || {});
     const items = F.items.map(it => pickItem(it, isKey));
@@ -347,6 +370,7 @@
       parts: [['Question', 'Questions', 'q']], onePerSlide: ['q'], paper: { kind: A.kind, key: isKey },
       studentIntro: ''
     };
+    if (nav) L.partsNav = nav;
     // the Sheet view and Print: the paper's PDF when it has one; otherwise the printable paper (or key) this player builds
     // from the same file (print view below; the URL ends in sheet.html so the player treats it as an HTML sheet)
     const pf = isKey ? F.key || F.paper : F.paper;
@@ -390,7 +414,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .sbox{display:inline-block;width:12mm;height:8mm;border:0.5mm solid #111;border-radius:1mm;vertical-align:middle;margin-right:1.5mm}
 .pbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly}
 .sbar{font:700 11pt Lexend,sans-serif;color:#fff;background:var(--sc);border-radius:1.5mm;padding:1mm 3mm;margin:1.5mm 0}.sbar span{font-weight:400;margin-left:3mm}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm}.grid.g3{grid-template-columns:repeat(3,1fr)}
 .pfoot{display:flex;justify-content:space-between;font:400 8pt Lexend,sans-serif;color:#555;border-top:0.3mm solid #bbb;padding-top:1mm;margin-top:1.5mm}
 .pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2.5mm 3.5mm;display:flex;flex-direction:column;gap:1.5mm;break-inside:avoid;min-width:0}
 .pp-card.full{grid-column:1 / -1}
@@ -463,7 +487,11 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     // a wide drawing, a long answer line or a long choice list takes the full width
     cards.forEach(c => { const f = c.querySelector('.pp-fig svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
       const line = [...c.querySelectorAll('.pp-aline')].reduce((m, x) => Math.max(m, x.textContent.length + 4 * x.querySelectorAll('.pp-box i').length), 0);
-      c.classList.toggle('full', ar > 2.6 || line > 34 || c.querySelectorAll('.pp-choices li').length > 3); });
+      c.classList.toggle('full', ar > 2.6 || line > 34 || c.querySelectorAll('.pp-choices li').length > 3); c.dataset.line = line; });
+    // a run of quick facts (no drawing, a short line): three to a row, like the paper's Quick facts row
+    first.querySelectorAll('.pbody > .grid').forEach(g => { const cs = [...g.children];
+      const quick = cs.length >= 3 && cs.every(c => !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline') && +c.dataset.line <= 18);
+      g.classList.toggle('g3', quick); if (quick) cs.forEach(c => c.classList.remove('full')); });
     const want = c => [...c.querySelectorAll('.pp-fig svg, .pp-pic img')].reduce((h, f) => {
       const ar = f.tagName === 'IMG' ? (f.naturalWidth / (f.naturalHeight || 1)) || 0.8 : (+f.getAttribute('width')) / (+f.getAttribute('height') || 1);
       return h + Math.min((c.clientWidth - 8 * PX) / (ar || 1), 75 * PX); }, 0);
@@ -471,7 +499,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       const pb = pg.querySelector('.pbody'), cs = [...pg.querySelectorAll('.pp-card')];
       cs.forEach(c => c.style.setProperty('--fh', '0px'));
       // a half-width card left alone on its row takes the full width (no empty half row)
-      pg.querySelectorAll('.grid').forEach(g => { let run = 0; [...g.children].forEach((c, i, a) => { if (c.classList.contains('full') && !c.dataset.alone) { if (run % 2) a[i - 1].classList.add('full'), a[i - 1].dataset.alone = 1; run = 0; } else run++; });
+      pg.querySelectorAll('.grid:not(.g3)').forEach(g => { let run = 0; [...g.children].forEach((c, i, a) => { if (c.classList.contains('full') && !c.dataset.alone) { if (run % 2) a[i - 1].classList.add('full'), a[i - 1].dataset.alone = 1; run = 0; } else run++; });
         const a = [...g.children]; if (run % 2) { a[a.length - 1].classList.add('full'); a[a.length - 1].dataset.alone = 1; } });
       const used = [...pb.children].reduce((h, x) => h + x.getBoundingClientRect().height, 0) + 3 * PX * pb.children.length;
       const rows = {};                                  // the cards that share a top edge make a row
@@ -479,22 +507,30 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       const tot = Object.values(rows).reduce((a, r) => a + Math.max(...r.map(want)), 0);
       const k = tot ? Math.min(1, Math.max(0, pb.clientHeight - used) / tot) : 1;
       cs.forEach(c => { const n = c.querySelectorAll('.pp-fig, .pp-pic').length || 1; c.style.setProperty('--fh', (want(c) * k / n) + 'px'); });
-      return pb.scrollHeight > pb.clientHeight + 2 || cs.some(c => want(c) > 0 && want(c) * k < 22 * PX);
+      const over = pb.scrollHeight > pb.clientHeight + 2;
+      return over ? 2 : cs.some(c => want(c) > 0 && want(c) * k < 15 * PX) ? 1 : 0;   // 2: cut off, 1: drawings too small
     };
-    if (fill(first) && cards.length > 2) {
-      // two pages: the second half of the questions (in order), under the title line; a section that goes on repeats its bar
-      const half = Math.ceil(cards.length / 2), pg2 = first.cloneNode(false);
-      pg2.innerHTML = `<div class="phead">${first.querySelector('.ttl').outerHTML}</div><div class="pbody"></div>${first.querySelector('.pfoot').outerHTML}`;
-      const pb2 = pg2.querySelector('.pbody');
-      [...first.querySelectorAll('.pbody > .grid')].forEach(g => {
-        const bar = g.previousElementSibling && g.previousElementSibling.matches('.sbar') ? g.previousElementSibling : null;
-        const move = [...g.children].filter(c => cards.indexOf(c) >= half); if (!move.length) return;
-        if (bar) pb2.appendChild(move.length === g.children.length ? bar : bar.cloneNode(true));
-        const g2 = document.createElement('div'); g2.className = 'grid'; move.forEach(c => g2.appendChild(c)); pb2.appendChild(g2);
-        if (!g.children.length) g.remove();
-      });
-      pagesEl.appendChild(pg2);
-      fill(first); fill(pg2);
+    // too little room: the questions go onto 2 pages, then 3 (in order; each later page has the title line and the
+    // footer; a section that goes on repeats its bar)
+    if (fill(first) && cards.length > 2) for (let np = 2; np <= 4 && np <= cards.length; np++) {
+      pagesEl.innerHTML = printOrig; const pg1 = pagesEl.querySelector('.page'), cs = [...pg1.querySelectorAll('.pp-card')];
+      cs.forEach((c, i) => c.classList.toggle('full', cards[i].classList.contains('full')));
+      const per = Math.ceil(cs.length / np), made = [];
+      for (let k = 1; k < np; k++) {
+        const pg = pg1.cloneNode(false);
+        pg.innerHTML = `<div class="phead">${pg1.querySelector('.ttl').outerHTML}</div><div class="pbody"></div>${pg1.querySelector('.pfoot').outerHTML}`;
+        const pb = pg.querySelector('.pbody');
+        [...pg1.querySelectorAll('.pbody > .grid')].forEach(g => {
+          const bar = g.previousElementSibling && g.previousElementSibling.matches('.sbar') ? g.previousElementSibling : null;
+          const move = [...g.children].filter(c => { const i = cs.indexOf(c); return i >= k * per && i < (k + 1) * per; }); if (!move.length) return;
+          if (bar) pb.appendChild(move.length === g.children.length ? bar : bar.cloneNode(true));
+          const g2 = document.createElement('div'); g2.className = 'grid'; move.forEach(c => g2.appendChild(c)); pb.appendChild(g2);
+          if (!g.children.length) g.remove();
+        });
+        made.push(pg);
+      }
+      made.forEach(pg => pagesEl.appendChild(pg));
+      if (Math.max(...[pg1, ...made].map(fill)) < 2) break;     // nothing cut off (small drawings only move a paper onto 2 pages)
     }
     const all = pagesEl.querySelectorAll('.page');
     all.forEach((pg, i) => { const pn = pg.querySelector('.pn'); if (pn) pn.textContent = `Page ${i + 1} of ${all.length}`; });
@@ -568,7 +604,8 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     if (!F) return fail('This paper has no question list yet, so it cannot be shown as slides. Open the PDF instead.');
     if (!F.items.length) return fail('This paper has no questions yet.');
     const cells = F.generic ? null : await paperCells(F, F.items.length, isKey);
-    const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells);
+    const nav = F.generic ? await partsNav(d, src, isKey) : null;
+    const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells, nav);
     document.open(); document.write(html); document.close();
   })();
 })();
