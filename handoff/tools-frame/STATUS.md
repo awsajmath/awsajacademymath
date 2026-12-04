@@ -47,6 +47,20 @@ again stops it).
 `handoff/tools-frame/screens/`: for each tool `<tool>_normal.png`, `<tool>_aplus.png` (A+ pressed twice) and
 `<tool>_gear.png` (the gear's panel open). Tools: fractionbar, numberline, pvchart, barmodel, tenframe, base10.
 
+## Tool window placement: 3 mockups for Tim (asked 4 Dec, not decided)
+1366 × 768, the Option 1 tool bar (chosen), the real base-ten blocks with problem A of Check A loaded (100 − 70); the
+red dashed box is problem A, which nothing covers (checked by measuring each mockup).
+- `handoff/tools-frame/tool-window-a.png`: the slide shrinks and moves left, the tool docks on the right, the teacher
+  wording is hidden (its tab stays on the right edge).
+- `handoff/tools-frame/tool-window-b.png`: the problem card moves up and gets smaller; the tool docks under it, the
+  teacher wording stays.
+- `handoff/tools-frame/tool-window-c.png`: the slide stays; a window opens in the space beside problem A (over B and C),
+  the teacher wording stays.
+Source: `handoff/tools-frame/mockups/tool-window.html?v=a|b|c` (mockup only, nothing wired into the player).
+Recommendation: **B** for the board (the problem stays big and on top, the tool gets the widest room, the wording stays);
+A when the whole slide must stay in view; C covers the other problems on the slide.
+In all three the base-ten picture is small for the room; that is the tool's own drawing (next after approval).
+
 ## Left (stopped here for Tim's approval, as the brief says)
 - Converting the other tools (79) waits for Tim's OK on these screenshots.
 - `LESSON.best` (the per-problem best tools data) is not in any lesson yet; the test puts the sample configs there.
