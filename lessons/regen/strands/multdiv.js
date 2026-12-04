@@ -121,7 +121,8 @@
     return svgWrap(8 + hw + colsParts.length * cw, 8 + (rowsParts.length + 1) * rh, body, 'area model');
   }
   // column multiplication layout: place value headers, the two numbers, the answer line
-  function columnPic(a, b, width) {
+  // key: the finished method, partial-product rows (2-digit multiplier) and the total in red (#d62828)
+  function columnPic(a, b, width, key) {
     var cw = 52, hh = 34, fs = 32, body = '', sa = String(a), sb = String(b), n = width;
     var x0 = 4 + cw; // one spare column on the left for the × sign
     for (var i = 0; i < n; i++) {
@@ -143,6 +144,11 @@
     for (i = 1; i < parts; i++) body += '<line x1="' + x0 + '" y1="' + (yl + rh * i) + '" x2="' + xr + '" y2="' + (yl + rh * i) + '" stroke="#ccc" stroke-width="1.2"/>';
     if (parts) body += T(4 + cw / 2, yl + rh * parts - 14, '+', fs) + '<line x1="4" y1="' + (yl + rh * parts) + '" x2="' + xr + '" y2="' + (yl + rh * parts) + '" stroke="#222" stroke-width="3"/>';
     body += '<line x1="4" y1="' + yb + '" x2="' + xr + '" y2="' + yb + '" stroke="#222" stroke-width="3"/>';
+    if (key) {
+      var KEY = 'fill="#d62828"', o = b % 10, tn = b - o;
+      if (parts) { body += row(String(a * o), yl + rh - 16, 'p1" ' + KEY + ' data-k="1') + row(String(a * tn), yl + 2 * rh - 16, 'p2" ' + KEY + ' data-k="1'); }
+      body += row(String(a * b), yb - 16, 't" ' + KEY + ' data-k="1');
+    }
     for (i = 0; i <= n; i++) body += '<line x1="' + (x0 + i * cw) + '" y1="' + (4 + hh) + '" x2="' + (x0 + i * cw) + '" y2="' + yb + '" stroke="#ccc" stroke-width="1.2"/>';
     return svgWrap(xr + 6, yb + 6, body, 'column multiplication');
   }
@@ -545,7 +551,7 @@
       return {
         prompt: 'Find ' + fmt(v.a) + ' × ' + v.b + '.', frame: fmt(v.a) + ' × ' + v.b + ' = []', picture: columnPic(v.a, v.b, width), ans: [fmt(p)], steps: steps,
         mistake: v.b < 10 ? fmt(noCarry(v.a, v.b)) + ' = forgot to add the carried digits.' : fmt(v.a * (v.b % 10) + v.a * Math.floor(v.b / 10)) + ' = forgot the 0 in the tens row.',
-        meta: { a: v.a, b: v.b }
+        meta: { a: v.a, b: v.b, keyPicture: columnPic(v.a, v.b, width, true) }
       };
     }
   };
@@ -845,6 +851,8 @@
   demo('multdiv_tens', 'G4, 12 × 20', 'G4', 3, { a: 12, b: 2, z: 1, op: '×' }, 'Grade 4 · Multiples of 10, 100 and 1,000 · We Do 1', { op: '×' });
   demo('multdiv_tens', 'G4, 6,400 ÷ 200', 'G4', 4, { a: 32, b: 2, z: 2, op: '÷' }, 'Grade 4 · Multiples of 10, 100 and 1,000 · We Do 3', { op: '÷' });
   demo('multdiv_column', 'G4, 4,132 × 6', 'G4', 3, { a: 4132, b: 6 }, 'Grade 4 · Multiply up to a 4-digit number by a 1-digit number · You Do 5');
+  demo('multdiv_column', 'G4, 35 × 23', 'G4', 4, { a: 35, b: 23 }, 'Grade 4 · Multiply 2-digit by 2-digit · We Do 1');
+  demo('multdiv_column', 'G5, 4,267 × 34', 'G5', 6, { a: 4267, b: 34 }, 'Grade 5 · Multiply up to a 4-digit number by a 2-digit number · I Do 2');
   demo('multdiv_area', 'G4, 42 × 32', 'G4', 2, { a: 42, b: 32 }, 'Grade 4 · Multiply 2-digit by 2-digit (area model) · We Do 1');
   demo('multdiv_divide', 'G4, 756 ÷ 6', 'G4', 2, { n: 756, d: 6 }, 'Grade 4 · Short division · We Do 2');
   demo('multdiv_remainder', 'G4, 27 ÷ 4', 'G4', 0, { n: 27, d: 4, pic: true }, 'Grade 4 · Divide with remainders · You Do 1');

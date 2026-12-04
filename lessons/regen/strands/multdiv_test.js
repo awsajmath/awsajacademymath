@@ -126,6 +126,26 @@ const raw = {
   multdiv_column(p) {
     const m = /^Find ([\d,]+) × (\d+)\.$/.exec(p.prompt), a = num(m[1]), b = +m[2];
     check(texts(p.picture, 'data-row="a"').join('') === String(a) && texts(p.picture, 'data-row="b"').join('') === String(b), 'multdiv_column: the columns show the numbers');
+    // the key picture: the finished column method, digits in their place-value columns; the partial
+    // products (2-digit multiplier) and the total in red, the given numbers in the normal color
+    const kp = p.meta && p.meta.keyPicture;
+    check(!!kp, 'multdiv_column: the key has a picture');
+    if (kp) {
+      const xO = +/<text x="([\d.]+)"[^>]*>O<\/text>/.exec(kp)[1], xT = +(/<text x="([\d.]+)"[^>]*>T<\/text>/.exec(kp) || [0, xO - 52])[1], cw = xO - xT;
+      const rowOf = (tag) => [...kp.matchAll(new RegExp('<text x="([\\d.]+)"[^>]*data-row="' + tag + '"([^>]*)>([^<]*)</text>', 'g'))].map((m) => ({ x: +m[1], attrs: m[0], d: m[3] }));
+      const readRow = (tag) => {
+        const cells = rowOf(tag);
+        check(cells.every((c, i) => Math.abs(c.x - (xO - (cells.length - 1 - i) * cw)) < 0.01), 'multdiv_column: key digits sit in their place-value columns');
+        return { n: Number(cells.map((c) => c.d).join('')), red: cells.length > 0 && cells.every((c) => /fill="#d62828"/.test(c.attrs)), len: cells.length };
+      };
+      const ga = readRow('a'), gb = readRow('b'), t = readRow('t');
+      check(ga.n === a && gb.n === b && !/fill="#d62828"/.test(rowOf('a').concat(rowOf('b')).map((c) => c.attrs).join('')), 'multdiv_column: the key shows the given numbers in the normal color');
+      check(t.n === a * b && t.red, 'multdiv_column: the key total is right and red');
+      if (b >= 10) {
+        const p1 = readRow('p1'), p2 = readRow('p2');
+        check(p1.n === a * (b % 10) && p2.n === a * (b - b % 10) && p1.red && p2.red && p1.n + p2.n === t.n, 'multdiv_column: the key shows both partial products in red, and they add to the total');
+      } else check(!rowOf('p1').length && !rowOf('p2').length, 'multdiv_column: no partial-product rows for a 1-digit multiplier');
+    }
     const carry = b < 10 && String(a).split('').some((d) => +d * b >= 10) ? 1 : 0;
     return { answer: [fmt(a * b)], score: [digits(b), digits(a), carry] };
   },
