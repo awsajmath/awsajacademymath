@@ -29,6 +29,12 @@ your own), never a copied White Rose or Corbett image, never K5 Learning art; fi
 handoff/mockups/hands/hands.js. Choice and circle options that are pictures of the same kind of thing (fraction bars,
 pencils, clocks) must be drawn at the SAME size and scale so they can be compared.
 
+Print sizes (Tim, 4 Dec): every paper fits ONE page at the minimum sizes (answer boxes 1.2 cm, text 14 pt, clocks 4.5 cm).
+  item['min_h_mm'] = the smallest height in mm the picture can print at and still be read (a clock 45, a number line
+  with 3.5 mm labels about 18, a bar chart about 40); the one-page fit in scheduler.py keeps every picture at least this
+  big and swaps the lowest-priority card when a page would not fit. Clocks: ONLY lessons/_kit/clock.py clock_svg(h, m,
+  key=...) (hour hand blue and short, minute hand red and long); key=True only on PK4 to G2 Support papers.
+
 A bank that has not been written yet falls back to the pilot's generic generators (items.other), marked
 item['fallback'] = True; verify.py counts these.
 """

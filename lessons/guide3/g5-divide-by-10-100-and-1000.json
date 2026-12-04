@@ -1,0 +1,176 @@
+{
+ "slug": "g5-divide-by-10-100-and-1000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we divide by 10, 100 and 1,000.",
+   "ask": "What happens to the digits when we divide by 10?",
+   "look_for": {
+    "right": "They move 1 place to the right.",
+    "mistake": "Moving the decimal point and the digits both, or the wrong way."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 34 × 100?",
+   "look_for": {
+    "right": "1: 8 · 2: 3,400 · 3: 632 · 4: right",
+    "mistake": "Writing 340."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 1,000 − 368?",
+   "look_for": {
+    "right": "1: 8 · 2: 3,400 · 3: 632 · 4: right",
+    "mistake": "Writing 742."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 4,200 ÷ 100?",
+   "look_for": {
+    "right": "A: 320 · B: 0.06 (6 hundredths) · C: 42",
+    "mistake": "Choosing 420."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the 6 worth in 5.06?",
+   "look_for": {
+    "right": "A: 320 · B: 0.06 (6 hundredths) · C: 42",
+    "mistake": "Choosing 0.6."
+   }
+  },
+  {
+   "n": 6,
+   "say": "÷ 10 moves 1 place, ÷ 100 moves 2, ÷ 1,000 moves 3.",
+   "ask": "What is 45 ÷ 10?",
+   "look_for": {
+    "right": "4.5",
+    "mistake": "Writing 450."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Move down 1 row for ÷ 10.",
+   "ask": "What is 3 ÷ 10?",
+   "look_for": {
+    "right": "0.3 and 0.8",
+    "mistake": "Writing 30."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The digits move 1 place to the right.",
+   "ask": "What is 210 ÷ 10?",
+   "look_for": {
+    "right": "21",
+    "mistake": "Writing 2.1 by moving 2 places."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The digits move 3 places to the right.",
+   "ask": "What is 210 ÷ 1,000?",
+   "look_for": {
+    "right": "0.21",
+    "mistake": "Writing 2.1."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The digits move 2 places to the right.",
+   "ask": "What is 43.4 ÷ 100?",
+   "look_for": {
+    "right": "0.434",
+    "mistake": "Writing 4.34."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Each time the digits move 1 more place.",
+   "ask": "What is 123 ÷ 100?",
+   "look_for": {
+    "right": "123, 12.3, 1.23, 0.123",
+    "mistake": "Writing 12.3."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Divide by 2, then by 10.",
+   "ask": "What is 40.8 ÷ 20?",
+   "look_for": {
+    "right": "20.4, then 2.04",
+    "mistake": "Writing 20.4 and stopping."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find each answer first.",
+   "ask": "Are 5.7 ÷ 10 and 57 ÷ 100 equal?",
+   "look_for": {
+    "right": "= (both are 0.57)",
+    "mistake": "Writing > because 5.7 > 57 ÷ 100 looks smaller."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 64 ÷ 10?",
+   "look_for": {
+    "right": "1: 6.4 · 2: b) 0.48 (the digits move 2 places to the right) · 3: 0.35 · 4: 2.9, 0.614, 0.075 · 5: True. False (5,400 ÷ 100 = 54). True.",
+    "mistake": "Writing 640."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 5,400 ÷ 100?",
+   "look_for": {
+    "right": "1: 6.4 · 2: b) 0.48 (the digits move 2 places to the right) · 3: 0.35 · 4: 2.9, 0.614, 0.075 · 5: True. False (5,400 ÷ 100 = 54). True.",
+    "mistake": "Writing 540."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 506 ÷ 100?",
+   "look_for": {
+    "right": "1: 5.06 and 0.024 · 2: No. 63 ÷ 100 = 0.63. Both digits move 2 places to the right; 63.00 is still 63.",
+    "mistake": "Writing 5.6 and losing the 0."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Work out each missing number.",
+   "ask": "What number ÷ 10 is 5.09?",
+   "look_for": {
+    "right": "1,000. 50.9. 0.207.",
+    "mistake": "Writing 0.509."
+   }
+  },
+  {
+   "n": 18,
+   "say": "÷ 10 three times is ÷ 1,000.",
+   "ask": "What is 586 ÷ 1,000?",
+   "look_for": {
+    "right": "58.6, 5.86, 0.586. 586 ÷ 1,000 = 0.586 (÷ 10 ÷ 10 ÷ 10 = ÷ 1,000).",
+    "mistake": "Writing 5.86."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The zeros move too.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. Every digit moves 2 places right, the 0s too: 3 thousands → 3 tens, 6 ones → 6 hundredths. 30.06.",
+    "mistake": "Agreeing with 3.6 and dropping the zeros."
+   }
+  }
+ ]
+}

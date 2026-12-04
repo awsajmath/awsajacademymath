@@ -1,0 +1,194 @@
+{
+ "slug": "g4-efficient-strategies-for-adding-and-subtracting-decimals",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to look at the numbers and choose a good way to add or subtract decimals.",
+    "mistake": "Takes the smaller digit from the bigger: writes 8 − 2.7 = 6.3."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 406 + 295?",
+   "look_for": {
+    "right": "1: 48 · 2: 524 · 3: 680 · 4: 701",
+    "mistake": "Writes 601: forgets the exchanged 1 hundred."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 406 + 295?",
+   "look_for": {
+    "right": "1: 48 · 2: 524 · 3: 680 · 4: 701",
+    "mistake": "Writes 601: forgets the exchanged 1 hundred."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 10 − 0.5?",
+   "look_for": {
+    "right": "A: 0.3 · B: 9.4 · C: 9.5",
+    "mistake": "Writes 5: takes 5 from 10."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 10 − 0.5?",
+   "look_for": {
+    "right": "A: 0.3 · B: 9.4 · C: 9.5",
+    "mistake": "Writes 5: takes 5 from 10."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "Look at the numbers, then choose: in my head, a number line or columns.",
+    "mistake": "Always uses columns, even for 6 + 3.4."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Jump the ones first, then the tenths, then the hundredths.",
+   "ask": "What is 3 + 1.76?",
+   "look_for": {
+    "right": "4.76",
+    "mistake": "Writes 1.79: adds 3 to the hundredths."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Subtract 6 first, then subtract 0.33.",
+   "ask": "What is 16 − 6.33?",
+   "look_for": {
+    "right": "10, then 9.67",
+    "mistake": "Writes 10.33: keeps the 0.33 instead of taking it away."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Start with the greater number and jump 3.1.",
+   "ask": "What is 3.1 + 8?",
+   "look_for": {
+    "right": "11, 11.1",
+    "mistake": "Writes 3.9: adds 8 to the tenths."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Take away 2, then take away 0.7.",
+   "ask": "What is 8 − 2.7?",
+   "look_for": {
+    "right": "No. 8 − 2 = 6, 6 − 0.7 = 5.3.",
+    "mistake": "Agrees with Tiny: writes 6.3."
+   }
+  },
+  {
+   "n": 11,
+   "say": "4.99 is close to 5, so add to 5, then take 0.01 away.",
+   "ask": "What is 4.99 + 2.3?",
+   "look_for": {
+    "right": "7.3. 7.3 − 0.01 = 7.29.",
+    "mistake": "Writes 7.31: adds the 0.01 instead of taking it away."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Many exchanges means the column method is best.",
+   "ask": "Which is the best way to find 18.02 + 34.19?",
+   "look_for": {
+    "right": "c) the column method (many exchanges).",
+    "mistake": "Picks d): counting in 0.1s takes too long."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 9, then 9.5 · 2: 9, then 8.4 · 3: QR 12.49 total; change QR 7.51",
+    "mistake": "Takes the smaller digit from the bigger: writes 8 − 2.7 = 6.3."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 9, then 9.5 · 2: 9, then 8.4 · 3: QR 12.49 total; change QR 7.51",
+    "mistake": "Takes the smaller digit from the bigger: writes 8 − 2.7 = 6.3."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 15 − 4.25?",
+   "look_for": {
+    "right": "10.75",
+    "mistake": "Writes 11.25: takes 4 from 15 and keeps the 0.25."
+   }
+  },
+  {
+   "n": 16,
+   "say": "0.5 is half of 1.",
+   "ask": "What is 7 − 0.5?",
+   "look_for": {
+    "right": "6.5",
+    "mistake": "Writes 7.5: adds instead of subtracting."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Jump the whole number first.",
+   "ask": "What is 4.2 + 3?",
+   "look_for": {
+    "right": "7.2",
+    "mistake": "Writes 4.5: adds 3 to the tenths."
+   }
+  },
+  {
+   "n": 18,
+   "say": "5.99 is close to 6, so take off the extra 0.01.",
+   "ask": "What is 5.99 + 3.2?",
+   "look_for": {
+    "right": "9.2. 9.19.",
+    "mistake": "Writes 9.21: adds the 0.01 instead of taking it away."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Line up the decimal points.",
+   "ask": "What is the total?",
+   "look_for": {
+    "right": "43.33",
+    "mistake": "Lines up the last digits, not the points."
+   }
+  },
+  {
+   "n": 20,
+   "say": "9.99 is 0.01 less than 10, so take 0.01 off.",
+   "ask": "Is Amir right?",
+   "look_for": {
+    "right": "Yes. 9.99 is 0.01 less than 10, so take 0.01 off: 14.49.",
+    "mistake": "Says Amir is wrong: thinks you must use columns."
+   }
+  },
+  {
+   "n": 21,
+   "say": "2.99 is close to 3, so take off the extra 0.01.",
+   "ask": "What is 2.99 + 1.4?",
+   "look_for": {
+    "right": "4.4. 4.39.",
+    "mistake": "Writes 4.41: adds the 0.01."
+   }
+  }
+ ]
+}

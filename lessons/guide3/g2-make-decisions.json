@@ -1,0 +1,212 @@
+{
+ "slug": "g2-make-decisions",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we choose to add or subtract and pick a quick way.",
+   "ask": "If we know both parts, do we add or subtract?",
+   "look_for": {
+    "right": "Add.",
+    "mistake": "Choosing subtract because one number is smaller."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is half of 18?",
+   "look_for": {
+    "right": "1: 15 · 2: 9 · 3: 490 · 4: 20",
+    "mistake": "Writing 36: doubling."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "Which is greater, 409 or 490?",
+   "look_for": {
+    "right": "1: 15 · 2: 9 · 3: 490 · 4: 20",
+    "mistake": "Circling 409 because of the 9 ones."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "Do we add or subtract to find how many altogether?",
+   "look_for": {
+    "right": "A: add · B: subtract · C: 8",
+    "mistake": "Circling subtract for altogether."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 52 + ___ = 60?",
+   "look_for": {
+    "right": "A: add · B: subtract · C: 8",
+    "mistake": "Writing 18 for 52 + ___ = 60."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Draw the bar: know the parts, add; know the whole, subtract.",
+   "ask": "Do we add or subtract to find what is left?",
+   "look_for": {
+    "right": "Subtract.",
+    "mistake": "Adding because the word problem has two numbers."
+   }
+  },
+  {
+   "n": 7,
+   "say": "67 and 28 are both parts, so I add.",
+   "ask": "What is Ron's total score?",
+   "look_for": {
+    "right": "Add: 67 + 28 = 95",
+    "mistake": "Subtracting because 28 is smaller."
+   }
+  },
+  {
+   "n": 8,
+   "say": "64 is the whole and 26 is a part, so I subtract.",
+   "ask": "How many cookies are left?",
+   "look_for": {
+    "right": "Subtract: 64 − 26 = 38",
+    "mistake": "Adding 64 + 26 = 90."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Filip has more, so Nijah has less: subtract.",
+   "ask": "How much does Nijah have?",
+   "look_for": {
+    "right": "Subtract: 56 − 18 = 38 dirhams",
+    "mistake": "Adding because of the word more."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Altogether means add; left and difference mean subtract.",
+   "ask": "Do we add or subtract for the difference?",
+   "look_for": {
+    "right": "add · subtract · subtract",
+    "mistake": "Choosing add for difference."
+   }
+  },
+  {
+   "n": 11,
+   "say": "All three numbers are parts, so we add all three.",
+   "ask": "How many boxes altogether?",
+   "look_for": {
+    "right": "Add: 81",
+    "mistake": "Adding only two numbers."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Add 30, then take away 1.",
+   "ask": "What is 62 + 29?",
+   "look_for": {
+    "right": "62 → 92 → 91. 62 + 29 = 91",
+    "mistake": "Adding 1 again and writing 93."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is Mo's total?",
+   "look_for": {
+    "right": "1: Add: 77 · 2: Add: 45 + 26 = 71 miles · 3: 74 · 74 − 15 = 59",
+    "mistake": "Circling subtract for a total."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "What number does Tommy end with?",
+   "look_for": {
+    "right": "1: Add: 77 · 2: Add: 45 + 26 = 71 miles · 3: 74 · 74 − 15 = 59",
+    "mistake": "Working out 24 − 15 and skipping the 50."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How many boxes does the machine pack?",
+   "look_for": {
+    "right": "Bar: whole ?, parts 46 and 37. Add: 46 + 37 = 83",
+    "mistake": "Subtracting."
+   }
+  },
+  {
+   "n": 16,
+   "say": "80 is the whole and 35 are eaten, so subtract.",
+   "ask": "How many cookies are left?",
+   "look_for": {
+    "right": "Subtract: 45",
+    "mistake": "Writing 115: adding."
+   }
+  },
+  {
+   "n": 17,
+   "say": "How much more means find the difference.",
+   "ask": "Which number sentence shows how much more?",
+   "look_for": {
+    "right": "52 − 24 (subtract: 28 dirhams more)",
+    "mistake": "Circling 52 + 24 because more means add."
+   }
+  },
+  {
+   "n": 18,
+   "say": "92 is the whole and 39 is spent, so subtract.",
+   "ask": "How much is left?",
+   "look_for": {
+    "right": "Subtract: 53 dirhams (92 − 40 = 52, + 1 = 53)",
+    "mistake": "Writing 131: adding."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Add green and blue first, then take away 20.",
+   "ask": "How many yellow marbles are there?",
+   "look_for": {
+    "right": "77 · 77 − 20 = 57 yellow",
+    "mistake": "Stopping at 77."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Take away 20, then add 1 back.",
+   "ask": "What is 65 − 19?",
+   "look_for": {
+    "right": "45 · 45 + 1 = 46",
+    "mistake": "Writing 44: taking away 1 again."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Add 30, then take away 1.",
+   "ask": "What is 62 + 29?",
+   "look_for": {
+    "right": "62 → 92 → 91. 62 + 29 = 91",
+    "mistake": "Adding 1 again and writing 93."
+   }
+  },
+  {
+   "n": 22,
+   "say": "All three numbers are parts, so we add all three.",
+   "ask": "How many boxes altogether?",
+   "look_for": {
+    "right": "Add: 81",
+    "mistake": "Adding only two numbers."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Add 20, then take away 1.",
+   "ask": "What is 58 + 19?",
+   "look_for": {
+    "right": "78 · 78 − 1 = 77",
+    "mistake": "Adding 1 and writing 79."
+   }
+  }
+ ]
+}

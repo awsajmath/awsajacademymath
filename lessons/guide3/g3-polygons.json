@@ -1,0 +1,21 @@
+{"slug": "g3-polygons",
+ "slides": [
+  {"n": 1, "say": "Today we name polygons and say if they are regular.", "ask": "What is a polygon?", "look_for": {"right": "A closed 2D shape with straight sides.", "mistake": "Calls a circle or an open shape a polygon."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 7?", "look_for": {"right": "1: 56 · 2: 4:30 · 3: 26 · 4: 92", "mistake": "Writes 82 for 63 + 29: forgets the new ten."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 20 minutes after 4:10?", "look_for": {"right": "1: 56 · 2: 4:30 · 3: 26 · 4: 92", "mistake": "Writes 6:10: adds 20 to the hour."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "How many sides does a hexagon have?", "look_for": {"right": "A: 6 · B: 14 · C: b) B", "mistake": "Writes 7 for B: adds 5 + 2 once."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "Why is the perimeter 14?", "look_for": {"right": "A: 6 · B: 14 · C: b) B", "mistake": "Says a hexagon has 8 sides: mixes it up with an octagon."}},
+  {"n": 6, "say": "A polygon is closed with straight sides; count the sides to name it.", "ask": "When is a polygon regular?", "look_for": {"right": "When all the sides and all the angles are equal.", "mistake": "Thinks equal sides alone make it regular."}},
+  {"n": 7, "say": "I check each shape: closed, with straight sides.", "ask": "Which shapes are polygons?", "look_for": {"right": "A, D and F", "mistake": "Circles a shape with a curved side or a gap."}},
+  {"n": 8, "say": "All the sides are equal; now I check the angles.", "ask": "Are all the angles equal?", "look_for": {"right": "Irregular: the sides are equal but the angles are not.", "mistake": "Says regular: checks only the sides."}},
+  {"n": 9, "say": "Let's count the sides, then name the shape.", "ask": "How many sides does it have?", "look_for": {"right": "8 sides: octagon", "mistake": "Says hexagon: miscounts the sides."}},
+  {"n": 10, "say": "Tiny says equal sides make the shape regular.", "ask": "Are the angles equal?", "look_for": {"right": "False: the sides are equal, but some angles point in.", "mistake": "Says true: checks only the sides."}},
+  {"n": 11, "say": "Let's check the sides and the angles of each shape.", "ask": "Which polygons are regular?", "look_for": {"right": "A, C and E (square, equal triangle, regular hexagon)", "mistake": "Circles a rectangle: its sides are not all equal."}},
+  {"n": 12, "say": "A regular hexagon has 6 equal sides.", "ask": "What is 6 × 4?", "look_for": {"right": "6 × 4 = 24 cm", "mistake": "Writes 10 cm: adds 6 + 4."}},
+  {"n": 13, "say": "Turn to page 4 and start at one star.", "ask": "How many sides does a pentagon have?", "look_for": {"right": "1: pentagon · 2: No, it has a curved side · 3: hexagon · 4: b) octagon · 5: any 2 polygons that do not have 4 sides", "mistake": "Says yes for 2: misses the curved side."}},
+  {"n": 14, "say": "Let's check your answers.", "ask": "Why is the shape in 2 not a polygon?", "look_for": {"right": "1: pentagon · 2: No, it has a curved side · 3: hexagon · 4: b) octagon · 5: any 2 polygons that do not have 4 sides", "mistake": "Draws a square for 5: a square is a quadrilateral."}},
+  {"n": 15, "say": "Do the exit ticket on your own.", "ask": "What is 5 × 5?", "look_for": {"right": "1: octagon; equal · 2: 25", "mistake": "Writes 10 cm for 2: adds 5 + 5."}},
+  {"n": 16, "say": "A rectangle has 4 right angles; now check the sides.", "ask": "Are all 4 sides equal?", "look_for": {"right": "Irregular: the angles are equal but the sides are not.", "mistake": "Says regular: checks only the angles."}},
+  {"n": 17, "say": "Draw 2 different shapes with 4 straight sides.", "ask": "How many sides does a quadrilateral have?", "look_for": {"right": "Any 2 different closed shapes with 4 straight sides.", "mistake": "Draws two squares of different sizes: they are the same shape."}},
+  {"n": 18, "say": "The octagon has 8 equal sides of 4 inches.", "ask": "What is 8 × 4?", "look_for": {"right": "8 × 4 = 32 inches", "mistake": "Writes 12 inches: adds 8 + 4."}}
+ ]}

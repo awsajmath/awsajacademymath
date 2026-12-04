@@ -1,0 +1,221 @@
+{
+ "slug": "g2-solve-one-step-word-problems-using-bar-models",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we draw a bar model to solve a word problem.",
+   "ask": "If the whole is missing, do we add or subtract?",
+   "look_for": {
+    "right": "Add.",
+    "mistake": "Choosing the operation from one word, not the bar."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 3 hundreds, 6 tens and 9 ones?",
+   "look_for": {
+    "right": "1: 15 · 2: 369 · 3: 65 dirhams · 4: 5",
+    "mistake": "Writing 30069."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "How many vertices does a pentagon have?",
+   "look_for": {
+    "right": "1: 15 · 2: 369 · 3: 65 dirhams · 4: 5",
+    "mistake": "Writing 6."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What part goes with 6 to make 10?",
+   "look_for": {
+    "right": "A: 4 · B: add · C: 20",
+    "mistake": "Writing 16: adding."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 35 + what = 55?",
+   "look_for": {
+    "right": "A: 4 · B: add · C: 20",
+    "mistake": "Writing 2."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Mark the unknown: whole missing, add; part missing, subtract.",
+   "ask": "If a part is missing, do we add or subtract?",
+   "look_for": {
+    "right": "Subtract.",
+    "mistake": "Choosing the operation from one word, not the bar."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Both parts are known, so add to find the whole.",
+   "ask": "How many apples are there altogether?",
+   "look_for": {
+    "right": "24 + 15 = ? · ? = 39 apples",
+    "mistake": "Writing 24 − 15."
+   }
+  },
+  {
+   "n": 8,
+   "say": "48 is the whole and 23 is a part.",
+   "ask": "How many balloons are left?",
+   "look_for": {
+    "right": "48 − 23 = ? · ? = 25 balloons",
+    "mistake": "Adding 48 + 23 = 71."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Ana's bar is longer; find the gap: 52 − 36.",
+   "ask": "How many more stickers does Ana have?",
+   "look_for": {
+    "right": "52 − 36 = ? · ? = 16 more stickers",
+    "mistake": "Adding 52 + 36 because of the word more."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Both parts are known, so add.",
+   "ask": "How many children are on the bus now?",
+   "look_for": {
+    "right": "27 + 18 = ? · ? = 45",
+    "mistake": "Subtracting."
+   }
+  },
+  {
+   "n": 11,
+   "say": "47 is the whole and 30 is a part.",
+   "ask": "How many cards did Jo get?",
+   "look_for": {
+    "right": "30 + ? = 47 · ? = 17",
+    "mistake": "Adding 30 + 47."
+   }
+  },
+  {
+   "n": 12,
+   "say": "65 is the whole and 40 is a part.",
+   "ask": "How many more dirhams does Lee need?",
+   "look_for": {
+    "right": "65 − 40 = ? · ? = 25 dirhams",
+    "mistake": "Adding 65 + 40."
+   }
+  },
+  {
+   "n": 13,
+   "say": "12 and 25 are the parts, so add for the whole.",
+   "ask": "How many birds were there at first?",
+   "look_for": {
+    "right": "? − 12 = 25 · ? = 37 birds",
+    "mistake": "Subtracting 25 − 12 = 13."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many animals are there altogether?",
+   "look_for": {
+    "right": "1: 34 + 25 = ? · ? = 59 · 2: 38 + ? = 60 and 60 − 38 = ? · ? = 22 · 3: Bar: ? on top, 26 and 48 below. ? = 74 dirhams",
+    "mistake": "Subtracting."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many dirhams did Pia have at first?",
+   "look_for": {
+    "right": "1: 34 + 25 = ? · ? = 59 · 2: 38 + ? = 60 and 60 − 38 = ? · ? = 22 · 3: Bar: ? on top, 26 and 48 below. ? = 74 dirhams",
+    "mistake": "Subtracting 48 − 26 = 22."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How many fish are left?",
+   "look_for": {
+    "right": "Bar: 63 on top, 28 and ? below. 63 − 28 = ? · ? = 35",
+    "mistake": "Adding 63 + 28."
+   }
+  },
+  {
+   "n": 17,
+   "say": "65 is the whole and 40 is a part.",
+   "ask": "How many more dirhams does Lee need?",
+   "look_for": {
+    "right": "65 − 40 = ? · ? = 25 dirhams",
+    "mistake": "Adding 65 + 40."
+   }
+  },
+  {
+   "n": 18,
+   "say": "56 is the whole and 31 is a part, so subtract.",
+   "ask": "Does 56 − 31 match the story?",
+   "look_for": {
+    "right": "True: 56 is the whole, 31 is a part, so subtract. 56 − 31 = ? · ? = 25",
+    "mistake": "Circling False because there is no take away word."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Both parts are known, so the whole goes on top.",
+   "ask": "How many children are there?",
+   "look_for": {
+    "right": "Bar: ? on top, 23 and 14 below. 23 + 14 = ? · ? = 37",
+    "mistake": "Putting 23 on top."
+   }
+  },
+  {
+   "n": 20,
+   "say": "72 is the whole and 35 is a part.",
+   "ask": "How many marbles are left?",
+   "look_for": {
+    "right": "72 − 35 = ? · ? = 37",
+    "mistake": "Circling 35 − 72."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the gap: 45 − 28.",
+   "ask": "How much longer is the red ribbon?",
+   "look_for": {
+    "right": "45 − 28 = ? · ? = 17 cm",
+    "mistake": "Adding 45 + 28."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Tom's bar is Kay's bar and 19 more.",
+   "ask": "How many books does Tom have?",
+   "look_for": {
+    "right": "44 + 19 = ? · ? = 63 books",
+    "mistake": "Subtracting 44 − 19."
+   }
+  },
+  {
+   "n": 23,
+   "say": "61 is the whole and 25 is a part.",
+   "ask": "How many apples were there at first?",
+   "look_for": {
+    "right": "? + 25 = 61 · ? = 36",
+    "mistake": "Adding 61 + 25."
+   }
+  },
+  {
+   "n": 24,
+   "say": "12 and 25 are the parts, so add for the whole.",
+   "ask": "How many birds were there at first?",
+   "look_for": {
+    "right": "? − 12 = 25 · ? = 37 birds",
+    "mistake": "Subtracting 25 − 12 = 13."
+   }
+  }
+ ]
+}

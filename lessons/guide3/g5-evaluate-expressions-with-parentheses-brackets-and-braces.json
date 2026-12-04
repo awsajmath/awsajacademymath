@@ -1,0 +1,140 @@
+{
+ "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we work out expressions with parentheses, brackets and braces.",
+   "ask": "Which layer do we work out first?",
+   "look_for": {
+    "right": "The parentheses ( ), then brackets [ ], then braces { }.",
+    "mistake": "Working left to right and ignoring the layers."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which is a common multiple of 4 and 6?",
+   "look_for": {
+    "right": "1: 72 · 2: 24 · 3: 2,456 · 4: 250,000",
+    "mistake": "Choosing 16 or 18."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 248,615 to the nearest 10,000?",
+   "look_for": {
+    "right": "1: 72 · 2: 24 · 3: 2,456 · 4: 250,000",
+    "mistake": "Writing 240,000."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 3 + 4 × 2?",
+   "look_for": {
+    "right": "A: 11 · B: 14 · C: 9",
+    "mistake": "Writing 14 by adding first."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 12 − 6 ÷ 2?",
+   "look_for": {
+    "right": "A: 11 · B: 14 · C: 9",
+    "mistake": "Writing 3 by subtracting first."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Work from the inside out: ( ), then [ ], then { }.",
+   "ask": "What is 3 + 1?",
+   "look_for": {
+    "right": "4, so 2 × 4 = 8, 20 − 8 = 12, 12 ÷ 4 = 3.",
+    "mistake": "Doing 20 − 2 first."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Rewrite the line after each step.",
+   "ask": "What is 10 − 4?",
+   "look_for": {
+    "right": "2 × [3 + 6] · 2 × 9 · 18",
+    "mistake": "Doing 2 × 3 first."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Three layers: ( ), then [ ], then { }.",
+   "ask": "What is the final answer?",
+   "look_for": {
+    "right": "{20 − [2 × 4]} ÷ 4 · {20 − 8} ÷ 4 · 12 ÷ 4 · 3",
+    "mistake": "Working left to right: 20 − 2 first."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Write the value of each layer.",
+   "ask": "What is ( 6 + 4 )?",
+   "look_for": {
+    "right": "( ) = 10 · [ ] = 30 · Answer 25",
+    "mistake": "Doing 4 × 3 first."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Work from the inside out.",
+   "ask": "What is 2 × 5?",
+   "look_for": {
+    "right": "( ) = 5 · [ ] = 10 · Answer 4",
+    "mistake": "Doing 40 ÷ 2 first."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Parentheses change the order.",
+   "ask": "Are the two answers equal?",
+   "look_for": {
+    "right": "16 and 4. ≠ (not equal)",
+    "mistake": "Thinking parentheses do not change the answer."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Tiny worked left to right.",
+   "ask": "Is Tiny correct?",
+   "look_for": {
+    "right": "No. ( ) = 2 · [ ] = 4 · Answer 12. Tiny did 3 × 2 + 2 (left to right).",
+    "mistake": "Agreeing with 8."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 3, start at ★, and go as far as you can.",
+   "ask": "Which layer do you work out first?",
+   "look_for": {
+    "right": "1: ( ) = 8 · Answer 16 · 2: ( ) = 5 · [ ] = 5 · Answer 20 · 3: ( ) = 9 · [ ] = 3 · Answer 6 · 4: ( ) = 6 · [ ] = 30 · Answer 10 · 5: ( ) = 5 · [ ] = 20 · { } = 30 · Answer 10 · 6: 4 and 4. = (equal) · 7: ( ) = 8 · [ ] = 16 · { } = 10 · Answer 50 · 8: 2 × [(3 + 4) − 1] = 2 × [7 − 1] = 2 × 6 = 12 (2 × (3 + 4 − 1) also works)",
+    "mistake": "Working left to right."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the value of each layer?",
+   "look_for": {
+    "right": "1: ( ) = 8 · Answer 16 · 2: ( ) = 5 · [ ] = 5 · Answer 20 · 3: ( ) = 9 · [ ] = 3 · Answer 6 · 4: ( ) = 6 · [ ] = 30 · Answer 10 · 5: ( ) = 5 · [ ] = 20 · { } = 30 · Answer 10 · 6: 4 and 4. = (equal) · 7: ( ) = 8 · [ ] = 16 · { } = 10 · Answer 50 · 8: 2 × [(3 + 4) − 1] = 2 × [7 − 1] = 2 × 6 = 12 (2 × (3 + 4 − 1) also works)",
+    "mistake": "Skipping a layer."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is ( 8 + 2 ) × 3?",
+   "look_for": {
+    "right": "1: ( ) = 10 · [ ] = 30 · Answer 26 · 2: ( ) = 3 · [ ] = 6 · { } = 4 · Answer 9",
+    "mistake": "Doing 2 × 3 first."
+   }
+  }
+ ]
+}

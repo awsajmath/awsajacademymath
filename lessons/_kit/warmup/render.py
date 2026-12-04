@@ -76,6 +76,9 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .circ>div.ok{border-color:RED}
 .circ.stack>div{border-radius:14px}
 .g3 .circ>div{padding:1mm .6mm}
+.g3 .ch{flex-direction:row;flex-wrap:wrap;justify-content:space-around;gap:1mm 2mm}
+.g3 .opt{font-size:19px;gap:1.5mm}
+.g3 .lt{width:7mm;height:7mm}
 .g3 .circ span{font-size:26px !important}
 .sign{font-size:30px;text-align:center;margin:auto 0;white-space:nowrap}
 .sign span{display:inline-flex;width:11mm;height:11mm;border:1.6px solid #222;border-radius:50%;vertical-align:middle;align-items:center;justify-content:center;color:RED}
@@ -101,6 +104,8 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .tw .lab{font-family:Lexend;font-weight:700;font-size:11px;letter-spacing:.03em;color:#333;margin-right:1.5mm}
 .tw table{border-collapse:collapse;width:100%;font-size:10.5px}
 .tw td,.tw th{border:1px solid #bbb;padding:1mm 1.6mm;vertical-align:top;text-align:left}
+.src table{font-size:9.6px}
+.src td,.src th{padding:.6mm 1.2mm}
 .tw th{background:#eef2f8;font-family:Lexend;font-size:11px}
 .opts{display:flex;flex-wrap:wrap;gap:1.5mm;margin:1mm 0 2mm}
 .opts span{border:1.3px solid BLUE;color:BLUE;border-radius:8px;padding:.4mm 2.4mm;font-size:11px}
@@ -110,6 +115,8 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .fillg .work .vis svg{height:100%;width:auto;max-width:100%;max-height:100%}
 .work p{margin:1mm 0;text-align:center}
 .work p.big{font-size:24px}
+.work [style*="font-size"]{font-size:inherit !important}
+.work p{overflow-wrap:anywhere}
 .work .box{display:inline-flex;min-width:13mm;height:11mm;border:2.5px solid #222;border-radius:3px;vertical-align:middle;margin:0 1mm;align-items:center;justify-content:center;color:RED;font-weight:700;padding:0 1.5mm}
 .work .choices{display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:3mm}
 .work .ch,.work .pick{display:inline-block;padding:.5mm 3mm;border:3px solid transparent;border-radius:40%}
@@ -393,15 +400,15 @@ def home_page(H, key):
     hp = 78 if g in ('PK', 'K') else (80 if H['level'] == 'Support' else 80)
     if any(f.get('form') in ('div-bar', 'div-bracket') for f in H['facts']): hp -= 14   # taller fact cards: smaller pictures below
     cols = nf if g in ('PK', 'K') else (4 if nf == 8 else 3)
-    body = (f'<div class="sec"><span class="t" style="background:{ORANGE}">1</span>Facts</div>' + facts_row(H['facts'], g, key, cols, 34))
+    body = (f'<div class="sec"><span class="t" style="background:{ORANGE}">1</span>Facts</div>' + facts_row(H['facts'], g, key, cols, 46 if H['level'] == 'Support' else 34))
     n0 = nf
     ty = H['this_year']; bf = H['before']
     body += f'<div class="sec"><span class="t" style="background:{GREEN}">2</span>This year</div>'
-    body += f'<div class="grid g3 fillg">' + ''.join(card_html(n0 + i + 1, c, size, key, 58, hp, 58 * 3.6 / hp) for i, c in enumerate(ty)) + '</div>'
+    body += f'<div class="grid g3 fillg">' + ''.join(card_html(n0 + i + 1, c, size, key, 58, hp, 1.15) for i, c in enumerate(ty)) + '</div>'
     body += f'<div class="sec"><span class="t" style="background:{PURPLE}">3</span>Before</div>'
     cls = 'g3' if len(bf) == 3 else ''
     w = 58 if len(bf) == 3 else 88
-    body += f'<div class="grid {cls} fillg">' + ''.join(card_html(n0 + len(ty) + i + 1, c, size, key, w, hp, w * 3.6 / hp) for i, c in enumerate(bf)) + '</div>'
+    body += f'<div class="grid {cls} fillg">' + ''.join(card_html(n0 + len(ty) + i + 1, c, size, key, w, hp, 1.15 if w < 70 else 1.75) for i, c in enumerate(bf)) + '</div>'
     answers = [f['answer'] for f in H['facts']] + [ans_text(c) for c in ty + bf]
     fold = '  '.join(f'{i + 1}: {a}' for i, a in enumerate(answers))
     body += (f'<div class="fam">{FAMILY}<span class="fold">{esc(fold)}</span></div>')
@@ -489,7 +496,7 @@ def sources(kind, P):
             src = c['source_title'] + (f' ({c["source_grade"]})' if c.get('source_step') else '')
             rows += f'<tr><td>{k}</td><td>{PART[c["part"]]}</td><td>{esc(src)}. Answer: {esc(ans_text(c))}. {esc(c["mistakes"])}</td></tr>'
         out += f'<h2>{lv}</h2><table><tr><th>#</th><th>Part</th><th>Source, answer, the mistake behind wrong answers</th></tr>{rows}</table>'
-    return page('Sources and mistakes', P['Core']['title'], None, f'<div class="tw">{out}</div>', False, 'teacher', tag='Teacher')
+    return page('Sources and mistakes', P['Core']['title'], None, f'<div class="tw src">{out}</div>', False, 'teacher', tag='Teacher')
 
 
 def _fact_item(n, f, slug, kind):

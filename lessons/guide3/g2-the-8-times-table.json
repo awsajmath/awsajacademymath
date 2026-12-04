@@ -1,0 +1,212 @@
+{
+ "slug": "g2-the-8-times-table",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we count in 8s and use the 8 times-table.",
+   "ask": "What comes after 8, 16, 24?",
+   "look_for": {
+    "right": "32",
+    "mistake": "Writes 31: loses count when adding 8."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 7 × 2?",
+   "look_for": {
+    "right": "1: 14 · 2: 4 · 3: 15 · 4: 37",
+    "mistake": "Writes 9 for 7 × 2: adds."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 83 − 46?",
+   "look_for": {
+    "right": "1: 14 · 2: 4 · 3: 15 · 4: 37",
+    "mistake": "Writes 43 for 83 − 46: does 6 − 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 2 × 8?",
+   "look_for": {
+    "right": "A: 16 · B: 2 · C: 16",
+    "mistake": "Writes 10 for 2 × 8: adds."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 16 ÷ 8?",
+   "look_for": {
+    "right": "A: 16 · B: 2 · C: 16",
+    "mistake": "Writes 8 for 16 ÷ 8: the size of each group."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Each 8s number is double the 4s number.",
+   "ask": "If 3 × 4 = 12, what is 3 × 8?",
+   "look_for": {
+    "right": "24, because double 12 is 24.",
+    "mistake": "Adds 4 instead of doubling: says 16."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Add 8 each time: add 10, then take 2.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "32, 40, 48, 56, 64",
+    "mistake": "Writes 31 after 24: loses count."
+   }
+  },
+  {
+   "n": 8,
+   "say": "3 rows of 8 make 24.",
+   "ask": "What is 24 ÷ 8?",
+   "look_for": {
+    "right": "24. 24. 3. 8.",
+    "mistake": "Writes 24 ÷ 8 = 8."
+   }
+  },
+  {
+   "n": 9,
+   "say": "7 × 8 is 2 more groups of 8 than 5 × 8.",
+   "ask": "What is 7 × 8?",
+   "look_for": {
+    "right": "56",
+    "mistake": "Writes 42: adds 2, not 2 eights."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Start at 0 and make 7 jumps of 8.",
+   "ask": "Where does Amir end?",
+   "look_for": {
+    "right": "56",
+    "mistake": "Writes 57: starts the jumps at 1."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Use the 8s facts you know.",
+   "ask": "What is 72 ÷ 8?",
+   "look_for": {
+    "right": "48. 7. 9.",
+    "mistake": "Writes 8 for 72 ÷ 8."
+   }
+  },
+  {
+   "n": 12,
+   "say": "5 boats with 8 people in each.",
+   "ask": "How many people are there?",
+   "look_for": {
+    "right": "40 people",
+    "mistake": "Writes 13: adds 5 + 8."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find 32 in the 4s and in the 8s.",
+   "ask": "Is Kim right?",
+   "look_for": {
+    "right": "Yes. 8 × 4 = 32 and 4 × 8 = 32.",
+    "mistake": "Says no: thinks a number is in one table only."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 80 − 8?",
+   "look_for": {
+    "right": "1: 72, 64, 56, 48 · 2: 40. 10. · 3: True. False. True.",
+    "mistake": "Writes 70 for 80 − 8: takes 10."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Is 64 ÷ 8 = 7 true?",
+   "look_for": {
+    "right": "1: 72, 64, 56, 48 · 2: 40. 10. · 3: True. False. True.",
+    "mistake": "Calls 64 ÷ 8 = 7 true."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How can 10 × 8 help find 9 × 8?",
+   "look_for": {
+    "right": "1: 48. 6. · 2: 72",
+    "mistake": "Writes 79 for 9 × 8: takes 1, not 8."
+   }
+  },
+  {
+   "n": 17,
+   "say": "5 boats with 8 people in each.",
+   "ask": "How many people are there?",
+   "look_for": {
+    "right": "40 people",
+    "mistake": "Writes 13: adds 5 + 8."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find 32 in the 4s and in the 8s.",
+   "ask": "Is Kim right?",
+   "look_for": {
+    "right": "Yes. 8 × 4 = 32 and 4 × 8 = 32.",
+    "mistake": "Says no: thinks a number is in one table only."
+   }
+  },
+  {
+   "n": 19,
+   "say": "4 × 8 = 32, so double 32 for 8 × 8.",
+   "ask": "What is 8 × 8?",
+   "look_for": {
+    "right": "32. 64.",
+    "mistake": "Writes 60 for 8 × 8."
+   }
+  },
+  {
+   "n": 20,
+   "say": "There are 4 groups of 8, so count in 8s.",
+   "ask": "How many are there?",
+   "look_for": {
+    "right": "32",
+    "mistake": "Writes 12: adds 4 + 8."
+   }
+  },
+  {
+   "n": 21,
+   "say": "8 rows with 4 seeds in each.",
+   "ask": "How many seeds does Ali plant?",
+   "look_for": {
+    "right": "32 seeds",
+    "mistake": "Writes 12: adds 8 + 4."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count in 8s to find the multiple.",
+   "ask": "Which number is in the 8 times-table?",
+   "look_for": {
+    "right": "b) 48",
+    "mistake": "Circles 36: it is in the 4s, not the 8s."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Find the big boats, then the small boats, then add.",
+   "ask": "How many people are there in all?",
+   "look_for": {
+    "right": "5 × 8 = 40; 8 × 4 = 32; 40 + 32 = 72 people",
+    "mistake": "Finds only the big boats: stops at 40."
+   }
+  }
+ ]
+}

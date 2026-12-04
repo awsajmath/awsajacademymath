@@ -44,7 +44,10 @@ def index():
 
 def _infer_strand(title, ccss, grade):
     t = title.lower()
-    rules = [(r'square number|cube number|prime|factor|multiple', 'Multiplication, Division, Operations'),
+    rules = [(r'mixed number|beyond 1\b|partition the whole|improper', 'Fractions, Decimals and Percentages'),
+             (r'horizontal|vertical', 'Geometry'), (r'odd and even|related calc', 'Multiplication, Division, Operations'),
+             (r'checking strateg|estimate answers', 'Addition and Subtraction'),
+             (r'square number|cube number|prime|factor|multiple', 'Multiplication, Division, Operations'),
              (r'money|coin|notes|\bchange\b|pound|pence|dollar|cent', 'Measurement'),
              (r'time|clock|o\'clock|minute|hour|day|month|calendar|duration', 'Measurement'),
              (r'length|height|mass|weigh|gram|kilo|capacity|volume|litre|liter|millilit|metre|meter|perimeter|area|'

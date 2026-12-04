@@ -1,0 +1,185 @@
+{
+ "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve a word problem in two steps and name each operation.",
+   "ask": "Which step do we do first?",
+   "look_for": {
+    "right": "Step 1, then use that answer in step 2.",
+    "mistake": "Stopping after step 1."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 10 more than 46?",
+   "look_for": {
+    "right": "1: 12 · 2: 56 · 3: 75 dirhams · 4: the second shape (4 equal parts)",
+    "mistake": "Writing 47: 1 more."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "How much money is there?",
+   "look_for": {
+    "right": "1: 12 · 2: 56 · 3: 75 dirhams · 4: the second shape (4 equal parts)",
+    "mistake": "Writing 4: counting the coins."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is the whole if the parts are 40 and 25?",
+   "look_for": {
+    "right": "A: 65 · B: subtract · C: 30",
+    "mistake": "Writing 15: subtracting."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 70 − what = 40?",
+   "look_for": {
+    "right": "A: 65 · B: subtract · C: 30",
+    "mistake": "Writing 3."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Find step 1 first, then use that answer in step 2.",
+   "ask": "What operations do we name?",
+   "look_for": {
+    "right": "Add or subtract for each step.",
+    "mistake": "Stopping after step 1."
+   }
+  },
+  {
+   "n": 7,
+   "say": "First add the 15 who get on, then take away 9.",
+   "ask": "How many children are on the bus now?",
+   "look_for": {
+    "right": "Step 1: add, 28 + 15 = 43. Step 2: subtract, 43 − 9 = 34",
+    "mistake": "Answering 43: stopping after step 1."
+   }
+  },
+  {
+   "n": 8,
+   "say": "First add what Mia spends, then take it from 50.",
+   "ask": "How many dirhams are left?",
+   "look_for": {
+    "right": "Step 1: add, 35 dirhams spent. Step 2: subtract, 50 − 35 = 15 dirhams",
+    "mistake": "Adding all three: 85."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Take away 18, then take away 12.",
+   "ask": "How many apples are left?",
+   "look_for": {
+    "right": "subtract, subtract · 27 · 15",
+    "mistake": "Stopping at 30."
+   }
+  },
+  {
+   "n": 10,
+   "say": "First add the beads, then take away 20.",
+   "ask": "How many beads are left?",
+   "look_for": {
+    "right": "+, − · 58 · 38",
+    "mistake": "Subtracting 26 − 20 first."
+   }
+  },
+  {
+   "n": 11,
+   "say": "First find Sam's cards: 24 + 13.",
+   "ask": "How many cards do they have altogether?",
+   "look_for": {
+    "right": "Step 1: add, Sam has 37. Step 2: add, 24 + 37 = 61",
+    "mistake": "Answering 37: only Sam's cards."
+   }
+  },
+  {
+   "n": 12,
+   "say": "First add the 17, then take away 20.",
+   "ask": "How many shells does Jo have now?",
+   "look_for": {
+    "right": "+, − · 36 + 17 = 53 · 53 − 20 = 33",
+    "mistake": "Putting 36 in step 2."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many children are left in problem 1?",
+   "look_for": {
+    "right": "1: 35 · 25 · 2: + then − (30 + 20 = 50, 50 − 15 = 35 hats) · 3: +, + · 18 + 9 = 27 · 18 + 27 = 45 · 4: +, − · 38 + 27 = 65 · 90 − 65 = 25",
+    "mistake": "Answering 35: stopping after step 1."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many seats are empty?",
+   "look_for": {
+    "right": "1: 35 · 25 · 2: + then − (30 + 20 = 50, 50 − 15 = 35 hats) · 3: +, + · 18 + 9 = 27 · 18 + 27 = 45 · 4: +, − · 38 + 27 = 65 · 90 − 65 = 25",
+    "mistake": "Answering 65: stopping after step 1."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How many books are on the shelf now?",
+   "look_for": {
+    "right": "−, + · 46 − 18 = 28 · 28 + 25 = 53",
+    "mistake": "Stopping at 28."
+   }
+  },
+  {
+   "n": 16,
+   "say": "First find Sam's cards: 24 + 13.",
+   "ask": "How many cards do they have altogether?",
+   "look_for": {
+    "right": "Step 1: add, Sam has 37. Step 2: add, 24 + 37 = 61",
+    "mistake": "Answering 37: only Sam's cards."
+   }
+  },
+  {
+   "n": 17,
+   "say": "First add the 17, then take away 20.",
+   "ask": "How many shells does Jo have now?",
+   "look_for": {
+    "right": "+, − · 36 + 17 = 53 · 53 − 20 = 33",
+    "mistake": "Putting 36 in step 2."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Take away 25, then add 14.",
+   "ask": "Is Sara right that 51 people are on the train?",
+   "look_for": {
+    "right": "True: 62 − 25 = 37, then 37 + 14 = 51",
+    "mistake": "Circling False without working."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Work back: add the 20, then take away the 16.",
+   "ask": "How many birds were there at first?",
+   "look_for": {
+    "right": "41 + 20 = 61 · 61 − 16 = 45 birds at first",
+    "mistake": "Doing 41 + 16 − 20."
+   }
+  },
+  {
+   "n": 20,
+   "say": "First find Amy's beads: 34 + 15.",
+   "ask": "How many beads do they have altogether?",
+   "look_for": {
+    "right": "+, + · 34 + 15 = 49 · 34 + 49 = 83",
+    "mistake": "Answering 49: only Amy's beads."
+   }
+  }
+ ]
+}
