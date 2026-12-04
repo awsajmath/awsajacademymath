@@ -10,8 +10,8 @@ Start here. `PLAN.md` is the full history (newest at the top); this page is what
 - **Live site:** https://awsaj-math.tjm-my-worker.workers.dev (Cloudflare Worker `awsaj-math`, version 2e37d8ef).
 - **GitHub `main`** (commit e9f5036b) holds exactly the files that are live. This branch (`handoff-4dec`) is `main` plus the unfinished work below plus this `handoff/` folder.
 - **Deploying:** the old `handoff/deploy.sh` assumed folders from the old container (`/home/user/main-wt`, `/home/user/rel2-wt`). From now on, deploy straight from a checkout of this repo:
-  1. Copy the checkout to a staging folder, leaving out `.git`, `.github`, `.gitignore`, `.assetsignore`, `node_modules`, `*.bundle`, `*.lock`, `handoff/` and `lessons/tests/*/img`. The Forms use `lessons/tests/*/paper` instead.
-  2. Stop if there are more than 19,000 files or any file is over 25 MB.
+  1. Run `python3 lessons/_kit/publish.py --check` (both hosts' limits), then `python3 lessons/_kit/publish.py --stage <staging>`. The one exclude list is in `publish.py` (it also writes `_config.yml` for GitHub Pages and `.assetsignore`). The Form cut-outs (`lessons/tests/*/paper`) are not deployed: the Forms load them from raw.githubusercontent.com.
+  2. `--check` stops at more than 19,000 files, any file over 25 MiB, or more than 1 GB for GitHub Pages.
   3. Run `npx -y wrangler@4.160.0 deploy --name awsaj-math --assets <staging> --compatibility-date 2026-11-01`. Cloudflare's token must be saved as a network secret for `api.cloudflare.com` in the new environment.
   4. Then check the tracker Worker is untouched: `npx -y wrangler@4.160.0 deployments list --name awsaj-math-tracker-api` must still show version 60932605.
   5. After each deploy, push the same commit to GitHub `main`, so GitHub always matches the live site.
