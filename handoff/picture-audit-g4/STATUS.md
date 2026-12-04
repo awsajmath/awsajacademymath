@@ -5,31 +5,31 @@ Branch `picture-audit-g4`. Report: `handoff/picture-audit/G4.md`. Report only: n
 ## Done
 
 - Assessments and keys: all done (earlier pass).
-- Lessons: 132 of 150 checked. Pass 2 (this agent) checked 54 lessons; the rest were covered by the earlier slices (listed in the report under "Lessons checked").
+- Lessons: 136 of 150 checked. Pass 2 (this agent) checked 58 lessons; the rest were covered by the earlier slices (listed in the report under "Lessons checked").
 
 ## Left
 
-- 18 lessons: g4-prime-numbers, g4-problem-solving-with-coordinates, g4-read-and-interpret-line-graphs, g4-read-and-interpret-tables, g4-read-and-interpret-timetables, g4-read-and-plot-coordinates, g4-read-and-write-numbers-to-1000000, g4-recognise-equivalent-fractions, g4-subtract-decimals-with-different-numbers-of-decimal-places, g4-subtract-from-a-mixed-number, g4-translation, g4-translation-with-coordinates, g4-two-way-tables, g4-understand-and-use-degrees, g4-understand-negative-numbers, g4-understand-percentages, g4-use-fractions-as-operators, g4-use-known-facts-to-add-and-subtract-decimals-within-1
+- 14 lessons: g4-read-and-interpret-timetables, g4-read-and-plot-coordinates, g4-read-and-write-numbers-to-1000000, g4-recognise-equivalent-fractions, g4-subtract-decimals-with-different-numbers-of-decimal-places, g4-subtract-from-a-mixed-number, g4-translation, g4-translation-with-coordinates, g4-two-way-tables, g4-understand-and-use-degrees, g4-understand-negative-numbers, g4-understand-percentages, g4-use-fractions-as-operators, g4-use-known-facts-to-add-and-subtract-decimals-within-1
 
 ## Counts
 
-- Whole grade: 366 rows: wrong 11, misleading 112, cosmetic 243.
-- Pass 2 rows: 85 of these rows: wrong 3, misleading 25, cosmetic 57.
+- Whole grade: 371 rows: wrong 11, misleading 113, cosmetic 247.
+- Pass 2 rows: 90 of these rows: wrong 3, misleading 26, cosmetic 61.
 
 | Fault type | Rows |
 |---|---|
-| answer box too small, missing or not matching the answer | 107 |
+| answer box too small, missing or not matching the answer | 109 |
 | cut off or overlapping | 78 |
-| picture looks unfinished or too small | 59 |
-| other | 56 |
+| picture looks unfinished or too small | 61 |
+| other | 57 |
 | picture not matching the words | 50 |
 | details that do not match (labels, arrowheads, scale) | 10 |
 | wrong or unclear count | 6 |
-| **Total** | 366 |
+| **Total** | 371 |
 
 ## Screenshots and examples
 
-- Example crops: `handoff/picture-audit/examples/g4/` (3 files, listed in its README.md).
+- Example crops: `handoff/picture-audit/examples/g4/` (4 files, listed in its README.md).
 - Earlier evidence screenshots: `handoff/picture-audit/g4/` (2 files).
 - Capture PNGs stay outside the repo (scratch only).
 
