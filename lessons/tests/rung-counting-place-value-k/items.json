@@ -537,7 +537,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -577,7 +577,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
@@ -617,7 +617,7 @@
        "answer_line": "4 ___ 8",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_numbers",
         "title": "Compare numbers",
@@ -660,7 +660,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-4.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -702,7 +702,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-5.png",
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -740,7 +740,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-6.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -780,7 +780,7 @@
        "answer_line": "20 is ___ tens and ___ ones.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-7.png",
        "source_lesson": {
         "id": "K_Understand_20",
         "title": "Understand 20",
@@ -818,7 +818,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-pre-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-pre-8.png",
        "source_lesson": {
         "id": "K_Sort_objects",
         "title": "Sort objects",
@@ -866,7 +866,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -906,7 +906,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
@@ -946,7 +946,7 @@
        "answer_line": "4 ___ 7",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Compare_numbers",
         "title": "Compare numbers",
@@ -989,7 +989,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-4.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-4.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -1031,7 +1031,7 @@
        "answer_line": "___ counters",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-5.png",
        "source_lesson": {
         "id": "K_Count_within_20",
         "title": "Count within 20",
@@ -1069,7 +1069,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-6.png",
        "source_lesson": {
         "id": "K_Order_numbers_to_20",
         "title": "Order numbers to 20",
@@ -1112,7 +1112,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-7.png",
        "source_lesson": {
         "id": "K_Understand_20",
         "title": "Understand 20",
@@ -1150,7 +1150,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-k/img/RUNG_counting-place-value_K-rung-post-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-k/paper/RUNG_counting-place-value_K-rung-post-8.png",
        "source_lesson": {
         "id": "K_Sort_objects",
         "title": "Sort objects",

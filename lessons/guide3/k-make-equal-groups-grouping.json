@@ -21,6 +21,5 @@
   {"n": 19, "say": "Let's circle groups of 10.", "ask": "How many groups of 10 are there?", "look_for": {"right": "2", "mistake": "Writes 20: counts the counters, not the groups."}},
   {"n": 20, "say": "Let's circle groups of 10.", "ask": "How many groups of 10 are there?", "look_for": {"right": "3", "mistake": "Writes 30: counts the counters, not the groups."}},
   {"n": 21, "say": "Let's circle groups of 5.", "ask": "How many groups of 5 are there?", "look_for": {"right": "4", "mistake": "Rings 10 as 1 group."}},
-  {"n": 22, "say": "Tiny says 12 counters make 6 groups of 2.", "ask": "Is Tiny right?", "look_for": {"right": "True. Count the rings: 6 groups of 2.", "mistake": "Circles False: thinks 12 counters means 12 groups."}},
-  {"n": 23, "say": "Tiny says 8 counters make 4 groups of 2.", "ask": "Is Tiny right?", "look_for": {"right": "True. Circle groups of 2: 4 groups.", "mistake": "Circles False without grouping."}}
+  {"n": 22, "say": "Tiny says 8 counters make 4 groups of 2.", "ask": "Is Tiny right?", "look_for": {"right": "True. Circle groups of 2: 4 groups.", "mistake": "Circles False without grouping."}}
  ]}

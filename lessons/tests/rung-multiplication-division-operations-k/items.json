@@ -115,7 +115,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -154,7 +154,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -193,7 +193,7 @@
        "answer_line": "There are ___ trays of 10. There are ___ muffins.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -241,7 +241,7 @@
        "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -280,7 +280,7 @@
        "answer_line": "I have ___ full ten frames. I have ___ in total.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -318,7 +318,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/paper/RUNG_multiplication-division-operations_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",

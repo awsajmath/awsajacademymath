@@ -234,7 +234,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-1.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -273,7 +273,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-2.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
@@ -312,7 +312,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-3.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -354,7 +354,7 @@
        "answer_line": "A triangle B square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-4.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -396,7 +396,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-5.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -434,7 +434,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-6.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-6.png",
        "source_lesson": {
         "id": "K_Patterns_with_2D_and_3D_shapes",
         "title": "Patterns with 2D and 3D shapes",
@@ -472,7 +472,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-7.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-7.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -513,7 +513,7 @@
        "answer_line": "A square B triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-8.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-8.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -557,7 +557,7 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-pre-9.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-pre-9.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -605,7 +605,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-1.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -644,7 +644,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-2.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
@@ -683,7 +683,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-3.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -725,7 +725,7 @@
        "answer_line": "triangles squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-4.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-4.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -766,7 +766,7 @@
        "answer_line": "square, square square, triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-5.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-5.png",
        "source_lesson": {
         "id": "K_Patterns_with_2D_and_3D_shapes",
         "title": "Patterns with 2D and 3D shapes",
@@ -804,7 +804,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-6.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -842,7 +842,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-standard-post-7.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-standard-post-7.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -1047,7 +1047,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-1.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -1086,7 +1086,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-2.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
@@ -1125,7 +1125,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-3.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1167,7 +1167,7 @@
        "answer_line": "A triangle B square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-4.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-4.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1209,7 +1209,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-5.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -1247,7 +1247,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-6.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -1288,7 +1288,7 @@
        "answer_line": "A square B triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-7.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-7.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -1332,7 +1332,7 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-pre-8.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-pre-8.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -1380,7 +1380,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-1.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -1419,7 +1419,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-2.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-2.png",
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
@@ -1458,7 +1458,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-3.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1500,7 +1500,7 @@
        "answer_line": "triangles squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-4.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-4.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -1538,7 +1538,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-5.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-5.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -1576,7 +1576,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-priority-post-6.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-priority-post-6.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -1785,7 +1785,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-1.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -1824,7 +1824,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-2.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -1863,7 +1863,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-3.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1905,7 +1905,7 @@
        "answer_line": "A triangle B square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-4.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-4.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1947,7 +1947,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-5.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -1985,7 +1985,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-6.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -2026,7 +2026,7 @@
        "answer_line": "A square B triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-7.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-7.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -2067,7 +2067,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-8.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-8.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -2108,7 +2108,7 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-9.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-9.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -2146,7 +2146,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-pre-10.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-pre-10.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -2194,7 +2194,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-1.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-1.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -2233,7 +2233,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-2.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-2.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
@@ -2275,7 +2275,7 @@
        "answer_line": "square circle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-3.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -2317,7 +2317,7 @@
        "answer_line": "triangle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-4.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-4.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -2355,7 +2355,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-5.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-5.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -2393,7 +2393,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-6.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -2434,7 +2434,7 @@
        "answer_line": "square circle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-7.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-7.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -2472,7 +2472,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-shape/img/K_G_1-essential-post-8.png",
+       "image": "/lessons/tests/k-shape/paper/K_G_1-essential-post-8.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",

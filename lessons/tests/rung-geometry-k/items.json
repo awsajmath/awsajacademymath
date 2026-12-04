@@ -290,7 +290,7 @@
        "answer_line": "a) quarter turn b) half turn c) full turn",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Describe_turns",
         "title": "Describe turns",
@@ -328,7 +328,7 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
@@ -366,7 +366,7 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
@@ -405,7 +405,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-pre-4.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-4.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -447,7 +447,7 @@
        "answer_line": "A triangle B square",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-pre-5.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-5.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -488,7 +488,7 @@
        "answer_line": "___ sides",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-pre-6.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-6.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -529,7 +529,7 @@
        "answer_line": "A square B triangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-pre-7.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-7.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -573,7 +573,7 @@
        "answer_line": "circle rectangle",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-pre-8.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-8.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -612,7 +612,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-pre-9.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-9.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -651,7 +651,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-pre-10.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-10.png",
        "source_lesson": {
         "id": "K_Sort_3_D_shapes",
         "title": "Sort 3-D shapes",
@@ -698,7 +698,7 @@
        "answer_line": "This is a quarter turn half turn .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-post-1.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Describe_turns",
         "title": "Describe turns",
@@ -736,7 +736,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
@@ -774,7 +774,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
@@ -813,7 +813,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-post-4.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-post-4.png",
        "source_lesson": {
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
@@ -851,7 +851,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-post-5.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-post-5.png",
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
@@ -889,7 +889,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-post-6.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-post-6.png",
        "source_lesson": {
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
@@ -931,7 +931,7 @@
        "answer_line": "triangles squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-post-7.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-post-7.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -975,7 +975,7 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/img/RUNG_geometry_K-rung-post-8.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-post-8.png",
        "source_lesson": {
         "id": "K_Sort_3_D_shapes",
         "title": "Sort 3-D shapes",

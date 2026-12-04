@@ -12,14 +12,12 @@
   {"n": 10, "say": "Let's find a bond to 9 in a ten frame.", "ask": "What is the number sentence?", "look_for": {"right": "8 + 1 = 9", "mistake": "Writes 8 + 2 = 10: thinks every ten frame is full."}},
   {"n": 11, "say": "Let's find 2 ways to make 4.", "ask": "What are 2 ways to make 4?", "look_for": {"right": "Any 2, e.g. 3 + 1 = 4 and 2 + 2 = 4", "mistake": "Stops after one bond."}},
   {"n": 12, "say": "Let's find the bonds to 5.", "ask": "Which ones are bonds to 5?", "look_for": {"right": "1 + 4 and 4 + 1", "mistake": "Circles 4 + 2 because it starts with 4."}},
-  {"n": 13, "say": "Turn to page 3 and start at the star.", "ask": "What is the number sentence?", "look_for": {"right": "1: 4 + 3 = 7 · 2: Any 2, e.g. 5 + 1, 4 + 2, 3 + 3, 6 + 0", "mistake": "Writes 4 + 3 = 8: counts a dot twice."}},
-  {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 + 3 = 7 · 2: Any 2, e.g. 5 + 1, 4 + 2, 3 + 3, 6 + 0", "mistake": "Writes 4 + 3 = 8: counts a dot twice."}},
+  {"n": 13, "say": "Turn to page 3 and start at the star.", "ask": "What is the number sentence?", "look_for": {"right": "1: 4 + 3 = 7 · 2: 4 + 2 = 6 · 3: Any 2, e.g.", "mistake": "Writes 4 + 3 = 8: counts a dot twice."}},
+  {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 + 3 = 7 · 2: 4 + 2 = 6 · 3: Any 2, e.g.", "mistake": "Writes 4 + 3 = 8: counts a dot twice."}},
   {"n": 15, "say": "Show me what you learned today.", "ask": "What is the other part?", "look_for": {"right": "2. 6 + 2 = 8", "mistake": "Writes 14 (adding the whole and part)."}},
-  {"n": 16, "say": "Let's find 2 ways to make 4.", "ask": "What are 2 ways to make 4?", "look_for": {"right": "Any 2, e.g. 3 + 1 = 4 and 2 + 2 = 4", "mistake": "Stops after one bond."}},
-  {"n": 17, "say": "Let's find the bonds to 5.", "ask": "Which ones are bonds to 5?", "look_for": {"right": "1 + 4 and 4 + 1", "mistake": "Circles 4 + 2 because it starts with 4."}},
-  {"n": 18, "say": "Let's look at 4 red cubes and 2 yellow cubes.", "ask": "What is the number sentence?", "look_for": {"right": "4 + 2 = 6", "mistake": "Writes 4 + 2 = 4: forgets the yellow part."}},
-  {"n": 19, "say": "Let's find the bonds to 6.", "ask": "Which ones are bonds to 6?", "look_for": {"right": "0 + 6 and 5 + 1", "mistake": "Misses 0 + 6: thinks 0 cannot be a part."}},
-  {"n": 20, "say": "Let's find the bonds to 9.", "ask": "Which ones are bonds to 9?", "look_for": {"right": "2 + 7, 7 + 2, 0 + 9, 9 + 0", "mistake": "Colors 8 + 2 (makes 10)."}},
-  {"n": 21, "say": "The whole is 7 and one part is 7.", "ask": "What is the other part?", "look_for": {"right": "0. 7 + 0 = 7", "mistake": "Writes 14: adds 7 and 7."}},
-  {"n": 22, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "No. 5 + 1 = 6, not 5.", "mistake": "Says Yes because 5 is in the sentence."}}
+  {"n": 16, "say": "Let's find the bonds to 5.", "ask": "Which ones are bonds to 5?", "look_for": {"right": "1 + 4 and 4 + 1", "mistake": "Circles 4 + 2 because it starts with 4."}},
+  {"n": 17, "say": "Let's find the bonds to 6.", "ask": "Which ones are bonds to 6?", "look_for": {"right": "0 + 6 and 5 + 1", "mistake": "Misses 0 + 6: thinks 0 cannot be a part."}},
+  {"n": 18, "say": "Let's find the bonds to 9.", "ask": "Which ones are bonds to 9?", "look_for": {"right": "2 + 7, 7 + 2, 0 + 9, 9 + 0", "mistake": "Colors 8 + 2 (makes 10)."}},
+  {"n": 19, "say": "The whole is 7 and one part is 7.", "ask": "What is the other part?", "look_for": {"right": "0. 7 + 0 = 7", "mistake": "Writes 14: adds 7 and 7."}},
+  {"n": 20, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "No. 5 + 1 = 6, not 5.", "mistake": "Says Yes because 5 is in the sentence."}}
  ]}

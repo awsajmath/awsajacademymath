@@ -116,7 +116,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-pre-1.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -159,7 +159,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-pre-2.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -201,7 +201,7 @@
        "answer_line": "short long heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-pre-3.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -243,7 +243,7 @@
        "answer_line": "shorter longer",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-pre-4.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -291,7 +291,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-post-1.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-standard-post-1.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -333,7 +333,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-post-2.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-standard-post-2.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -380,7 +380,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-post-3.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-standard-post-3.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -423,7 +423,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-standard-post-4.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-standard-post-4.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -531,7 +531,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-pre-1.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -574,7 +574,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-pre-2.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -616,7 +616,7 @@
        "answer_line": "short long heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-pre-3.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -658,7 +658,7 @@
        "answer_line": "shorter longer",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-pre-4.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-priority-pre-4.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -706,7 +706,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-post-1.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-priority-post-1.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -748,7 +748,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-post-2.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-priority-post-2.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -795,7 +795,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-post-3.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-priority-post-3.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -838,7 +838,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-priority-post-4.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-priority-post-4.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -946,7 +946,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-pre-1.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -989,7 +989,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-pre-2.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -1031,7 +1031,7 @@
        "answer_line": "short long heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-pre-3.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -1073,7 +1073,7 @@
        "answer_line": "shorter longer",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-pre-4.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-essential-pre-4.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -1121,7 +1121,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-post-1.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-essential-post-1.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -1163,7 +1163,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-post-2.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-essential-post-2.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -1210,7 +1210,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-post-3.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-essential-post-3.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -1253,7 +1253,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-length-and-height/img/K_MD_1-essential-post-4.png",
+       "image": "/lessons/tests/k-length-and-height/paper/K_MD_1-essential-post-4.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",

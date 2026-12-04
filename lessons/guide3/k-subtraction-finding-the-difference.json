@@ -11,15 +11,12 @@
   {"n": 9, "say": "Let's compare 2 towers.", "ask": "What is the difference?", "look_for": {"right": "3. 7 − 4 = 3.", "mistake": "Writes 11: adds 7 and 4."}},
   {"n": 10, "say": "Let's check a difference.", "ask": "Is it true or false?", "look_for": {"right": "True. 11 − 4 = 7.", "mistake": "Circles False: adds 11 and 4 and gets 15."}},
   {"n": 11, "say": "Tiny has 2 more than Kay.", "ask": "How many marbles does Kay have?", "look_for": {"right": "4. 6 − 2 = 4.", "mistake": "Writes 8: adds 2 because it says more."}},
-  {"n": 12, "say": "Turn to page 4 and start at the star.", "ask": "How many more stars are in row B?", "look_for": {"right": "1: B has 2 more. · 2: a) 4", "mistake": "Writes 6: counts all the stars in row B."}},
-  {"n": 13, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: B has 2 more. · 2: a) 4", "mistake": "Writes 6: counts all the stars in row B."}},
+  {"n": 12, "say": "Turn to page 4 and start at the star.", "ask": "How many more stars are in row B?", "look_for": {"right": "1: B has 2 more. · 2: B has 2 fewer. · 3: 3 · 4: a) 4 · 5: 3. 10 − 7 = 3.", "mistake": "Writes 6: counts all the stars in row B."}},
+  {"n": 13, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: B has 2 more. · 2: B has 2 fewer. · 3: 3 · 4: a) 4 · 5: 3. 10 − 7 = 3.", "mistake": "Writes 6: counts all the stars in row B."}},
   {"n": 14, "say": "Show me what you learned today.", "ask": "How many more does Ali have?", "look_for": {"right": "4", "mistake": "Writes 14: adds 5 and 9."}},
-  {"n": 15, "say": "Let's find how many fewer balls row B has.", "ask": "How many fewer balls are in row B?", "look_for": {"right": "B has 2 fewer.", "mistake": "Writes 3."}},
-  {"n": 16, "say": "Let's compare 2 towers.", "ask": "What is the difference between 6 and 3?", "look_for": {"right": "3", "mistake": "Writes 9: adds 6 and 3."}},
-  {"n": 17, "say": "Let's find the difference between 10 and 7.", "ask": "What is the difference?", "look_for": {"right": "3. 10 − 7 = 3.", "mistake": "Writes 17: adds 10 and 7."}},
-  {"n": 18, "say": "Tom has 12 crayons and Max has 15.", "ask": "What is the difference between 15 and 12?", "look_for": {"right": "3", "mistake": "Writes 27: adds 12 and 15."}},
-  {"n": 19, "say": "Tiny has 4 more than Kay.", "ask": "How many marbles does Kay have?", "look_for": {"right": "8. 12 − 4 = 8.", "mistake": "Writes 16: adds 4 because it says more."}},
-  {"n": 20, "say": "Let's check a difference.", "ask": "Is it true or false?", "look_for": {"right": "False. The difference is 4.", "mistake": "Circles True: adds 6 and 10."}},
-  {"n": 21, "say": "Let's check a difference.", "ask": "Is it true or false?", "look_for": {"right": "True. 8 − 3 = 5.", "mistake": "Circles False: adds 8 and 3 and gets 11."}},
-  {"n": 22, "say": "Tiny has 2 more than Kay.", "ask": "How many marbles does Kay have?", "look_for": {"right": "4. 6 − 2 = 4.", "mistake": "Writes 8: adds 2 because it says more."}}
+  {"n": 15, "say": "Tom has 12 crayons and Max has 15.", "ask": "What is the difference between 15 and 12?", "look_for": {"right": "3", "mistake": "Writes 27: adds 12 and 15."}},
+  {"n": 16, "say": "Tiny has 4 more than Kay.", "ask": "How many marbles does Kay have?", "look_for": {"right": "8. 12 − 4 = 8.", "mistake": "Writes 16: adds 4 because it says more."}},
+  {"n": 17, "say": "Let's check a difference.", "ask": "Is it true or false?", "look_for": {"right": "False. The difference is 4.", "mistake": "Circles True: adds 6 and 10."}},
+  {"n": 18, "say": "Let's check a difference.", "ask": "Is it true or false?", "look_for": {"right": "True. 8 − 3 = 5.", "mistake": "Circles False: adds 8 and 3 and gets 11."}},
+  {"n": 19, "say": "Tiny has 2 more than Kay.", "ask": "How many marbles does Kay have?", "look_for": {"right": "4. 6 − 2 = 4.", "mistake": "Writes 8: adds 2 because it says more."}}
  ]}

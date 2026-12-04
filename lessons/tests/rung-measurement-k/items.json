@@ -209,7 +209,7 @@
        "answer_line": "short long heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -248,7 +248,7 @@
        "answer_line": "The bucket is heavier lighter than the ball.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -287,7 +287,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Measure_mass",
         "title": "Measure mass",
@@ -329,7 +329,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-4.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-4.png",
        "source_lesson": {
         "id": "K_Full_and_empty",
         "title": "Full and empty",
@@ -367,7 +367,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-5.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-5.png",
        "source_lesson": {
         "id": "K_Compare_volume",
         "title": "Compare volume",
@@ -406,7 +406,7 @@
        "answer_line": "___ cups",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-6.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-pre-6.png",
        "source_lesson": {
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
@@ -457,7 +457,7 @@
        "answer_line": "shorter longer",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-1.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -496,7 +496,7 @@
        "answer_line": "heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -539,7 +539,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Measure_mass",
         "title": "Measure mass",
@@ -582,7 +582,7 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-4.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-4.png",
        "source_lesson": {
         "id": "K_Full_and_empty",
         "title": "Full and empty",
@@ -623,7 +623,7 @@
        "answer_line": "more less",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-5.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-5.png",
        "source_lesson": {
         "id": "K_Compare_volume",
         "title": "Compare volume",
@@ -666,7 +666,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-6.png",
+       "image": "/lessons/tests/rung-measurement-k/paper/RUNG_measurement_K-rung-post-6.png",
        "source_lesson": {
         "id": "K_Measure_capacity",
         "title": "Measure capacity",

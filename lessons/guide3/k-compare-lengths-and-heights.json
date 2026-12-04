@@ -15,12 +15,11 @@
   {"n": 13, "say": "Turn to your page and start at 1 star.", "ask": "Which flower is taller?", "look_for": {"right": "1: B · 2: B · 3: heavy, large, long", "mistake": "Circles A for 1: mixes up taller and shorter."}},
   {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: B · 2: B · 3: heavy, large, long", "mistake": "Circles A for 1: mixes up taller and shorter."}},
   {"n": 15, "say": "Show me what you learned today.", "ask": "Which words tell about the butterfly?", "look_for": {"right": "light, small, short", "mistake": "Circles only one word: stops after the first."}},
-  {"n": 16, "say": "The ribbons are not lined up.", "ask": "Is Tiny correct?", "look_for": {"right": "No.", "mistake": "Says Yes: A ends further, but it starts later."}},
-  {"n": 17, "say": "Let's say it both ways.", "ask": "Is A longer or shorter than B?", "look_for": {"right": "A is longer than B. (B is shorter than A.)", "mistake": "Circles shorter: mixes up longer and shorter."}},
-  {"n": 18, "say": "Let's find the longer ribbon.", "ask": "Which ribbon is longer?", "look_for": {"right": "B", "mistake": "Circles A: mixes up longer and shorter."}},
-  {"n": 19, "say": "Let's write longer or shorter.", "ask": "Is A longer or shorter than B?", "look_for": {"right": "A is shorter than B. (B is longer than A.)", "mistake": "Circles longer: looks at B, not A."}},
-  {"n": 20, "say": "Let's compare Ali and a tree.", "ask": "Who is taller: Ali or the tree?", "look_for": {"right": "the tree", "mistake": "Circles Ali (a person must be taller)."}},
-  {"n": 21, "say": "The pencils are not lined up.", "ask": "Which is longer?", "look_for": {"right": "A. Lined up, A is longer.", "mistake": "Circles B because its end sticks out."}},
-  {"n": 22, "say": "Let's draw a longer ribbon.", "ask": "Can you draw a longer ribbon?", "look_for": {"right": "A ribbon from the start line, longer than the first one.", "mistake": "Starts after the line, so the ends do not compare."}},
-  {"n": 23, "say": "Let's compare a crayon and a pencil.", "ask": "Is the crayon longer or shorter?", "look_for": {"right": "shorter", "mistake": "Circles longer: looks at the pencil, not the crayon."}}
+  {"n": 16, "say": "Let's say it both ways.", "ask": "Is A longer or shorter than B?", "look_for": {"right": "A is longer than B. (B is shorter than A.)", "mistake": "Circles shorter: mixes up longer and shorter."}},
+  {"n": 17, "say": "Let's find the longer ribbon.", "ask": "Which ribbon is longer?", "look_for": {"right": "B", "mistake": "Circles A: mixes up longer and shorter."}},
+  {"n": 18, "say": "Let's write longer or shorter.", "ask": "Is A longer or shorter than B?", "look_for": {"right": "A is shorter than B. (B is longer than A.)", "mistake": "Circles longer: looks at B, not A."}},
+  {"n": 19, "say": "Let's compare Ali and a tree.", "ask": "Who is taller: Ali or the tree?", "look_for": {"right": "the tree", "mistake": "Circles Ali (a person must be taller)."}},
+  {"n": 20, "say": "The pencils are not lined up.", "ask": "Which is longer?", "look_for": {"right": "A. Lined up, A is longer.", "mistake": "Circles B because its end sticks out."}},
+  {"n": 21, "say": "Let's draw a longer ribbon.", "ask": "Can you draw a longer ribbon?", "look_for": {"right": "A ribbon from the start line, longer than the first one.", "mistake": "Starts after the line, so the ends do not compare."}},
+  {"n": 22, "say": "Let's compare a crayon and a pencil.", "ask": "Is the crayon longer or shorter?", "look_for": {"right": "shorter", "mistake": "Circles longer: looks at the pencil, not the crayon."}}
  ]}

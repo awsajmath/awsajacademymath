@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "K.OA.3",
  "name": "Multiplication and Division",
  "grade": "K",
@@ -106,7 +106,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-multiplication-and-division/standard-pre.pdf",
      "key": "k-multiplication-and-division/standard-pre-key.pdf",
      "pages": 2,
@@ -138,7 +138,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -177,7 +177,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -215,7 +215,7 @@
        "answer_line": "Double 2 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
@@ -254,7 +254,7 @@
        "answer_line": "5 + 5 = ___ Double 5 is ___ .",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-4.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
@@ -269,7 +269,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-multiplication-and-division/standard-post.pdf",
      "key": "k-multiplication-and-division/standard-post-key.pdf",
      "pages": 3,
@@ -302,7 +302,7 @@
        "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -341,7 +341,7 @@
        "answer_line": "I have ___ full ten frames. I have ___ in total.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -379,7 +379,7 @@
        "answer_line": "Double 2 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-3.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
@@ -417,7 +417,7 @@
        "answer_line": "Double 4 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-4.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-4.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
@@ -493,7 +493,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-multiplication-and-division/priority-pre.pdf",
      "key": "k-multiplication-and-division/priority-pre-key.pdf",
      "pages": 2,
@@ -525,7 +525,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-pre-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -564,7 +564,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-pre-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -603,7 +603,7 @@
        "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-pre-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -618,7 +618,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-multiplication-and-division/priority-post.pdf",
      "key": "k-multiplication-and-division/priority-post-key.pdf",
      "pages": 2,
@@ -651,7 +651,7 @@
        "answer_line": "I have ___ full ten frames. I have ___ in total.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-post-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-post-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -689,7 +689,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-post-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-post-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -727,7 +727,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-post-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-post-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -803,7 +803,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "k-multiplication-and-division/essential-pre.pdf",
      "key": "k-multiplication-and-division/essential-pre-key.pdf",
      "pages": 2,
@@ -835,7 +835,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-pre-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -874,7 +874,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-pre-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -913,7 +913,7 @@
        "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-pre-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -928,7 +928,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "k-multiplication-and-division/essential-post.pdf",
      "key": "k-multiplication-and-division/essential-post-key.pdf",
      "pages": 2,
@@ -961,7 +961,7 @@
        "answer_line": "I have ___ full ten frames. I have ___ in total.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-post-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-post-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -999,7 +999,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-post-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-post-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -1037,7 +1037,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-post-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-post-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",

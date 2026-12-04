@@ -114,7 +114,7 @@ def parts_boxes(parts, r=22, gap=54, cols=4, col="#2f6fd1"):
     return svg._svg(x - 30 + 4, h + 8, b)
 
 
-def first_then(kind, a, b, s=52, per=4):
+def first_then(kind, a, b, s=52, per=6):
     """'First a birds. Then b more come.': the first group, a + sign, then the group that comes."""
     from defs._cc_b1 import obj
 
@@ -211,8 +211,11 @@ def kclk(h=None, m=0, r=92, hands=True, write=False, hdeg=None, **kw):
         from defs._yb43 import clk as _old
         return bigpic(_old(h, m, r=r, hands=hands, write=write, hdeg=hdeg, **kw))
     from clock import clock_svg
-    s = clock_svg(h if h is not None else 12, m, size=round(2 * r + 16), hands=bool(hands and h is not None),
-                  hour_hand=not kw.get("min_only"), minute_hand=not kw.get("hour_only"))
+    s = clock_svg(h if h is not None else 12, m, size=max(170, round(2 * r + 16)), hands=bool(hands and h is not None),
+                  hour_hand=not kw.get("min_only"), minute_hand=not kw.get("hour_only"), key=True)
+    import re
+    s = re.sub(r'(<svg[^>]*?\b(?:width|height)=")([\d.]+)px"', r'\1\2"', s, count=1)
+    s = re.sub(r'(<svg[^>]*?\b(?:width|height)=")([\d.]+)px"', r'\1\2"', s, count=1)   # plain numbers: helpers read them
     return bigpic(nc(s))
 
 

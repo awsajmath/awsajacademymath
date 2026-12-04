@@ -1,5 +1,5 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.addition-subtraction.K",
  "name": "Addition and Subtraction, Kindergarten",
  "grade": "K",
@@ -64,7 +64,7 @@
      "codes": [
       "K.OA.A.5"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "K_Add_or_subtract_1_or_2",
@@ -72,6 +72,17 @@
      "week": "W15",
      "codes": [
       "K.OA.A.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Add_by_counting_on_within_20",
+     "title": "Add by counting on within 10",
+     "week": "W15",
+     "codes": [
+      "K.OA.A.2",
+      "K.OA.A.1",
+      "K.CC.A.2"
      ],
      "tested": true
     },
@@ -108,7 +119,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 17,
     "findings": [
      {
       "level": "WARN",
@@ -132,13 +143,13 @@
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Rung pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Add_subtract_within_5_column as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Add_or_subtract_1_or_2 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Rung pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Add_or_subtract_1_or_2 as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Add_by_counting_on_within_20 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -180,13 +191,13 @@
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Rung post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Add_subtract_within_5_column as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Add_or_subtract_1_or_2 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.K Rung post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Add_or_subtract_1_or_2 as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Add_by_counting_on_within_20 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -205,12 +216,18 @@
       "where": "RUNG.addition-subtraction.K Rung post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of K_Missing_number_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.addition-subtraction.K Rung",
+      "rule": "sampled",
+      "msg": "\"Add and subtract within 5 written vertically (column form)\" (K_Add_subtract_within_5_column, W15) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-addition-subtraction-k/rung-pre.pdf",
      "key": "rung-addition-subtraction-k/rung-pre-key.pdf",
      "pages": 4,
@@ -242,7 +259,7 @@
        "answer_line": "3 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -280,7 +297,7 @@
        "answer_line": "7 − 2 = ___ 7 − 5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Fact_families_the_eight_facts",
         "title": "Fact families - the eight facts",
@@ -318,7 +335,7 @@
        "answer_line": "9 − 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Subtraction_on_a_number_line",
         "title": "Subtraction on a number line",
@@ -333,44 +350,6 @@
       {
        "id": "RUNG_addition-subtraction_K-rung-pre-4",
        "n": 4,
-       "ccss": [
-        "K.OA.A.5"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.5",
-       "prompt": "Count. Write the answer.",
-       "form_prompt": "Count. Write the answer.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"Count. Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count. Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-4.png",
-       "source_lesson": {
-        "id": "K_Add_subtract_within_5_column",
-        "title": "Add and subtract within 5 written vertically (column form)",
-        "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "week": "W15",
-        "problem": "Exit ticket 1",
-        "helper": "col"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_addition-subtraction_K-rung-pre-5",
-       "n": 5,
        "ccss": [
         "K.OA.A.5"
        ],
@@ -394,7 +373,7 @@
        "answer_line": "9 − 2 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-4.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
@@ -402,6 +381,45 @@
         "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "nlj"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.2",
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
+       "prompt": "Count on from 7. Find 7 + 3.",
+       "form_prompt": "Count on from 7. Find 7 + 3. 7 + 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10",
+       "points": 1,
+       "help": "Say: \"Count on from 7. Find 7 + 3.\" Point to the picture. Read the answer line: \"7 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count on from 7. Find 7 + 3.\" Point to the picture. Read the answer line: \"7 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "7 + 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-5.png",
+       "source_lesson": {
+        "id": "K_Add_by_counting_on_within_20",
+        "title": "Add by counting on within 10",
+        "url": "/lessons/k-add-by-counting-on-within-20/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "line"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -433,7 +451,7 @@
        "answer_line": "8 − ___ = 4",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-6.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-6.png",
        "source_lesson": {
         "id": "K_Subtraction_counting_back",
         "title": "Subtraction - counting back",
@@ -471,7 +489,7 @@
        "answer_line": "Ali has ___ more.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-7.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-7.png",
        "source_lesson": {
         "id": "K_Subtraction_finding_the_difference",
         "title": "Subtraction - finding the difference",
@@ -509,7 +527,7 @@
        "answer_line": "2 + ___ = 9",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-pre-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-8.png",
        "source_lesson": {
         "id": "K_Missing_number_problems",
         "title": "Missing number problems",
@@ -524,7 +542,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-addition-subtraction-k/rung-post.pdf",
      "key": "rung-addition-subtraction-k/rung-post-key.pdf",
      "pages": 4,
@@ -557,7 +575,7 @@
        "answer_line": "___ + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
@@ -596,7 +614,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Fact_families_the_eight_facts",
         "title": "Fact families - the eight facts",
@@ -634,7 +652,7 @@
        "answer_line": "6 − 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-3.png",
        "source_lesson": {
         "id": "K_Subtraction_on_a_number_line",
         "title": "Subtraction on a number line",
@@ -649,44 +667,6 @@
       {
        "id": "RUNG_addition-subtraction_K-rung-post-4",
        "n": 4,
-       "ccss": [
-        "K.OA.A.5"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.5",
-       "prompt": "Count. Write the answer.",
-       "form_prompt": "Count. Write the answer.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"Count. Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count. Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-4.png",
-       "source_lesson": {
-        "id": "K_Add_subtract_within_5_column",
-        "title": "Add and subtract within 5 written vertically (column form)",
-        "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "week": "W15",
-        "problem": "Exit ticket 2",
-        "helper": "col"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_addition-subtraction_K-rung-post-5",
-       "n": 5,
        "ccss": [
         "K.OA.A.5"
        ],
@@ -710,7 +690,7 @@
        "answer_line": "3 + 1 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-5.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-4.png",
        "source_lesson": {
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
@@ -718,6 +698,45 @@
         "week": "W15",
         "problem": "You Do 1",
         "helper": "nlj"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_addition-subtraction_K-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.2",
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.2 · K.OA.A.1",
+       "prompt": "First 6 children on the bus. Then 2 more get on. How many now?",
+       "form_prompt": "First 6 children on the bus. Then 2 more get on. How many now? 6 + 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"First 6 children on the bus. Then 2 more get on. How many now?\" Point to the picture. Read the answer line: \"6 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 6 children on the bus. Then 2 more get on. How many now?\" Point to the picture. Read the answer line: \"6 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "6 + 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-5.png",
+       "source_lesson": {
+        "id": "K_Add_by_counting_on_within_20",
+        "title": "Add by counting on within 10",
+        "url": "/lessons/k-add-by-counting-on-within-20/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "nc"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -749,7 +768,7 @@
        "answer_line": "I end on ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-6.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-6.png",
        "source_lesson": {
         "id": "K_Subtraction_counting_back",
         "title": "Subtraction - counting back",
@@ -788,7 +807,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-7.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-7.png",
        "source_lesson": {
         "id": "K_Subtraction_finding_the_difference",
         "title": "Subtraction - finding the difference",
@@ -826,7 +845,7 @@
        "answer_line": "3 + ___ = 5",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-k/img/RUNG_addition-subtraction_K-rung-post-8.png",
+       "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-post-8.png",
        "source_lesson": {
         "id": "K_Missing_number_problems",
         "title": "Missing number problems",
@@ -938,11 +957,5 @@
    ]
   }
  ],
- "left_out": [
-  {
-   "lesson": "K_Add_by_counting_on_within_20",
-   "step": "k-add-by-counting-on-within-20",
-   "why": "not published"
-  }
- ]
+ "left_out": []
 }

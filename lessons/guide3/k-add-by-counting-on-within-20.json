@@ -13,7 +13,7 @@
   {"n": 11, "say": "Let's draw the jumps.", "ask": "What is 3 + 4?", "look_for": {"right": "7", "mistake": "Gets 6 or 8: draws 3 or 5 jumps."}},
   {"n": 12, "say": "Jo and Kim start at different numbers.", "ask": "Who makes fewer jumps?", "look_for": {"right": "9. Kim (2 jumps, not 7).", "mistake": "Thinks the answers are different."}},
   {"n": 13, "say": "Mo and Ron count on.", "ask": "Who is correct?", "look_for": {"right": "Ron. 5 + 4 = 9.", "mistake": "Chooses Mo: Mo counts the 5 again."}},
-  {"n": 14, "say": "Turn to your page and start at 1 star.", "ask": "What is 6 + 2?", "look_for": {"right": "1: 8 · 2: 8", "mistake": "Counts all from 1."}},
+  {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 8 · 2: 8", "mistake": "Counts all from 1."}},
   {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 8 · 2: 8", "mistake": "Counts all from 1."}},
   {"n": 16, "say": "Show me what you learned today.", "ask": "What is 7 + 3?", "look_for": {"right": "10", "mistake": "Writes 9 (counted 7)."}},
   {"n": 17, "say": "Let's count on from 7.", "ask": "What is 7 + 2?", "look_for": {"right": "9", "mistake": "Writes 8 (counted 7)."}},
@@ -23,5 +23,6 @@
   {"n": 21, "say": "Let's check Ali's counting.", "ask": "Is Ali correct?", "look_for": {"right": "No. Start on 6, then say 7, 8, 9. 6 + 3 = 9.", "mistake": "Thinks 6 + 3 = 8."}},
   {"n": 22, "say": "Let's find the missing number.", "ask": "What number is missing?", "look_for": {"right": "3", "mistake": "Writes 8: copies the total."}},
   {"n": 23, "say": "First 2 birds, then 6 more come.", "ask": "Which number do you count on from?", "look_for": {"right": "6. 2 + 6 = 8.", "mistake": "Circles 2: starts at the first number, not the greater."}},
-  {"n": 24, "say": "Mo and Ron count on.", "ask": "Who is correct?", "look_for": {"right": "Ron. 5 + 4 = 9.", "mistake": "Chooses Mo: Mo counts the 5 again."}}
+  {"n": 24, "say": "Mo and Ron count on.", "ask": "Who is correct?", "look_for": {"right": "Ron. 5 + 4 = 9.", "mistake": "Chooses Mo: Mo counts the 5 again."}},
+  {"n": 25, "say": "Let's start at the greater number.", "ask": "Which number do you count on from?", "look_for": {"right": "9. Kim (2 jumps, not 7).", "mistake": "Circles 2: starts at the first number, not the greater."}}
  ]}

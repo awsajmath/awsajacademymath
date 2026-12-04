@@ -153,7 +153,7 @@
        "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-pre-1.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-standard-pre-1.png",
        "source_lesson": {
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
@@ -191,7 +191,7 @@
        "answer_line": "1 less: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-pre-2.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-standard-pre-2.png",
        "source_lesson": {
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
@@ -234,7 +234,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-pre-3.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
         "title": "Count from 50 to 100",
@@ -281,7 +281,7 @@
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -322,7 +322,7 @@
        "answer_line": "The arrow is at ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-pre-5.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-standard-pre-5.png",
        "source_lesson": {
         "id": "K_The_number_line_to_100",
         "title": "The number line to 100",
@@ -365,7 +365,7 @@
        "answer_line": "___ ten ___ ones",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-pre-6.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-standard-pre-6.png",
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
@@ -412,7 +412,7 @@
        "answer_line": "1 more than 13 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-post-1.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-standard-post-1.png",
        "source_lesson": {
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
@@ -450,7 +450,7 @@
        "answer_line": "1 less: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-post-2.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-standard-post-2.png",
        "source_lesson": {
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
@@ -493,7 +493,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-post-3.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-standard-post-3.png",
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
         "title": "Count from 50 to 100",
@@ -540,7 +540,7 @@
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-standard-post-4.png",
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -581,7 +581,7 @@
        "answer_line": "The arrow is at ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-post-5.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-standard-post-5.png",
        "source_lesson": {
         "id": "K_The_number_line_to_100",
         "title": "The number line to 100",
@@ -629,7 +629,7 @@
        "answer_line": "a) 3 and 6 b) 30 and 6 c) 60 and 3",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-standard-post-6.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-standard-post-6.png",
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
@@ -774,7 +774,7 @@
        "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-pre-1.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-priority-pre-1.png",
        "source_lesson": {
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
@@ -812,7 +812,7 @@
        "answer_line": "1 less: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-pre-2.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-priority-pre-2.png",
        "source_lesson": {
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
@@ -855,7 +855,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-pre-3.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
         "title": "Count from 50 to 100",
@@ -902,7 +902,7 @@
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-priority-pre-4.png",
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -943,7 +943,7 @@
        "answer_line": "The arrow is at ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-pre-5.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-priority-pre-5.png",
        "source_lesson": {
         "id": "K_The_number_line_to_100",
         "title": "The number line to 100",
@@ -986,7 +986,7 @@
        "answer_line": "___ ten ___ ones",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-pre-6.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-priority-pre-6.png",
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
@@ -1033,7 +1033,7 @@
        "answer_line": "1 more than 13 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-post-1.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-priority-post-1.png",
        "source_lesson": {
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
@@ -1071,7 +1071,7 @@
        "answer_line": "1 less: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-post-2.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-priority-post-2.png",
        "source_lesson": {
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
@@ -1114,7 +1114,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-post-3.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-priority-post-3.png",
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
         "title": "Count from 50 to 100",
@@ -1161,7 +1161,7 @@
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-priority-post-4.png",
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -1202,7 +1202,7 @@
        "answer_line": "The arrow is at ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-post-5.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-priority-post-5.png",
        "source_lesson": {
         "id": "K_The_number_line_to_100",
         "title": "The number line to 100",
@@ -1250,7 +1250,7 @@
        "answer_line": "a) 3 and 6 b) 30 and 6 c) 60 and 3",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-priority-post-6.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-priority-post-6.png",
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
@@ -1385,7 +1385,7 @@
        "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-essential-pre-1.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-essential-pre-1.png",
        "source_lesson": {
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
@@ -1423,7 +1423,7 @@
        "answer_line": "1 less: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-essential-pre-2.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-essential-pre-2.png",
        "source_lesson": {
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
@@ -1466,7 +1466,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-essential-pre-3.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
         "title": "Count from 50 to 100",
@@ -1513,7 +1513,7 @@
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-essential-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-essential-pre-4.png",
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -1555,7 +1555,7 @@
        "answer_line": "___ ten ___ ones",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-essential-pre-5.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
@@ -1602,7 +1602,7 @@
        "answer_line": "1 more than 13 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-essential-post-1.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-essential-post-1.png",
        "source_lesson": {
         "id": "K_1_more_and_1_less",
         "title": "1 more and 1 less",
@@ -1640,7 +1640,7 @@
        "answer_line": "1 less: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-essential-post-2.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-essential-post-2.png",
        "source_lesson": {
         "id": "K_1_more_1_less",
         "title": "1 more, 1 less",
@@ -1683,7 +1683,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-essential-post-3.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-essential-post-3.png",
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
         "title": "Count from 50 to 100",
@@ -1730,7 +1730,7 @@
        "answer_line": "There are ___ tens. This is equal to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-essential-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-essential-post-4.png",
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
@@ -1777,7 +1777,7 @@
        "answer_line": "a) 3 and 6 b) 30 and 6 c) 60 and 3",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/k-place-value-within-100/img/K_NBT_2-essential-post-5.png",
+       "image": "/lessons/tests/k-place-value-within-100/paper/K_NBT_2-essential-post-5.png",
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
         "title": "Partition into tens and ones",
