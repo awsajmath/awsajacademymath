@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "The 2 children left need a car too.",
+   "say": "I divide first, then I think about the children left over.",
    "ask": "How many cars are needed?",
    "look_for": {
     "right": "26 ÷ 4 = 6 r 2. Round up: 7 cars.",

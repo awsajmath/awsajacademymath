@@ -16,7 +16,7 @@
    "ask": "What is 3/10 as a decimal?",
    "look_for": {
     "right": "1: 9 · 2: 0.3 · 3: 246 · 4: 7",
-    "mistake": "Writes 3.10 or 0.03."
+    "mistake": "Writes 0.03 for box 2: reads 3 tenths as 3 hundredths."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 3/10 as a decimal?",
    "look_for": {
     "right": "1: 9 · 2: 0.3 · 3: 246 · 4: 7",
-    "mistake": "Writes 3.10 or 0.03."
+    "mistake": "Writes 0.03 for box 2: reads 3 tenths as 3 hundredths."
    }
   },
   {

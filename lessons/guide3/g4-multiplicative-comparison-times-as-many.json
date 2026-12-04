@@ -196,7 +196,7 @@
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "7 and 8, because 56 = 7 × 8.",
-    "mistake": "Writes 8 and 8."
+    "mistake": "Writes 8 and 8: copies the 8, not finding 56 ÷ 8."
    }
   }
  ]
