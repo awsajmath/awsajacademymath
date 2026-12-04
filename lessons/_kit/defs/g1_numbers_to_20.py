@@ -86,8 +86,8 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Count the tens and the ones.", svg=nc(b10(17, s=48)), work=big("10 + {B} = {B}"), a="10 + 7 = 17"),
-        dict(wide=True, prompt="Find the number on the rekenrek. Circle the word.", svg=rek20(19), work=mc(["ninety", "nineteen", "nine"]), a="b) nineteen (19)"),
-        dict(prompt="Sam has 1 bundle of 10 straws and 7 more. Tiny says: “That is ten seven.” Circle True or False. Explain.",
+        dict(wide=True, prompt="What number is on the rekenrek? Circle the word.", svg=rek20(19), work=mc(["ninety", "nineteen", "nine"]), a="b) nineteen (19)"),
+        dict(prompt="Omar has 1 bundle of 10 straws. Omar has 7 more straws. Tiny says: “That is ten seven.” Circle True or False. Explain.",
              svg=nc(bundles(1, 7, s=1.8)), work=TF + fr("The number is {B}."), a="False. 1 ten and 7 ones is seventeen: 17."),
         dict(prompt="Add. Write the answer in the column.", svg=colsum(10, 4, "+"), a="14 (1 ten and 4 ones)"),
     ],
@@ -99,11 +99,11 @@ L = dict(
         dict(stars=2, prompt="Count the tens and the ones.", svg=nc(b10(15, s=48)), work=big("10 + {B} = {B}"), a="10 + 5 = 15"),
         dict(stars=2, prompt="Circle all the ways to show 14.", work=choices(["1 ten and 4 ones", "fourteen", "41", "10 + 4"]),
              a="1 ten and 4 ones, fourteen, 10 + 4"),
-        dict(stars=2, prompt="Mo has 1 full ten frame. Mo has 2 more counters. Write Mo's number.",
-             work=fr("Mo's number is {B}."), a="12"),
+        dict(stars=2, prompt="Rami has 1 full ten frame. Rami has 2 more counters. What is Rami's number?",
+             work=fr("Rami's number is {B}."), a="12"),
         dict(stars=3, prompt="Tiny makes a number with 2 tens. Tiny says: “That is 2.” Circle True or False. Explain.", svg=nc(b10(20, s=48)),
              work=TF + fr("The number is {B}."), a="False. Each rod is 1 ten. 2 tens is 20."),
-        dict(stars=3, prompt="Amna has 10 dirhams. She gets 5 dirhams. Then she gets 3 dirhams. How many dirhams does she have now?",
+        dict(stars=3, prompt="Fatima has 10 dirhams. Fatima gets 5 dirhams. Then Fatima gets 3 dirhams. How many dirhams does Fatima have now?",
              work=fr("{B} dirhams"), a="18 dirhams (10 + 5 = 15; 15 + 3 = 18)", multistep=True),
     ],
     exit=[
@@ -199,13 +199,13 @@ attach(L, {
         N("In this problem we circle all the ways to show 14.", "1 ten and 4 ones, fourteen and 10 + 4 all name 14. 41 is 4 tens and 1 one.",
           ["Read each one.", "Is it 14?", "Circle every one that is."], "Read each choice aloud together.", "Build 14 on ten frames to check each one.",
           "Circling 41. Response: “41 has 4 tens. Is that 14?”", tell="“There is more than 1 answer.”", tools=[TF20(14)]),
-        N("In this problem we find Mo's number.", "1 full ten frame is 10. 2 more counters: 12.", ["Full frame: 10.", "2 more: 11, 12."], "Frame: “Mo's number is ___.”",
+        N("In this problem we find Rami's number.", "1 full ten frame is 10. 2 more counters: 12.", ["Full frame: 10.", "2 more: 11, 12."], "Frame: “Rami's number is ___.”",
           "Draw the 2 frames and the counters.", "Writing 2. Response: “Do not forget the full ten.”", tell="“A full ten frame is 10.”", tools=[TF20(12)]),
         N("In this problem we check Tiny's number.", "Each rod is 1 ten. 2 tens: 10, 20. Tiny counted the rods as ones.", ["Count in 10s: 10, 20.", "Circle False.", "Write 20."],
           "Frame: “Each rod is ___. The number is ___.”", "Lay 10 cubes by each rod.", "Agreeing with Tiny. Response: “Is a rod 1 or 10?”",
           tell="“A rod is worth 10.”", tools=[BUN(2, 0)], reveals="Knows 20 is 2 tens."),
         N("In this problem we add dirhams in 2 steps.", "10 + 5 = 15, then 15 + 3 = 18. Start from the 10 and count on.", ["10 + 5 = 15.", "15 + 3 = 18.", "18 dirhams."],
-          "Point to “then”: 2 steps. Frame: “She has ___ dirhams.”", "Plain coins: one 10 dh, one 5 dh, then 3 single dirhams.", "Stopping at 15. Response: “Then she gets 3 more.”",
+          "Point to “then”: 2 steps. Frame: “Fatima has ___ dirhams.”", "Plain coins: one 10 dh, one 5 dh, then 3 single dirhams.", "Stopping at 15. Response: “Then Fatima gets 3 more.”",
           tell="“2 steps: add, then add again.”", tools=[{"k": "coins", "coins": [10, 5, 1, 1, 1]}], reveals="Plans a 2-step problem."),
     ],
     "exit": [
@@ -276,7 +276,7 @@ SUPPORT = {
         S(["Take 2 ten rods.", "Lay 10 cubes by each rod.", "Count in 10s: 10, 20."], ["Draw 2 sticks.", "Write 10 under each stick.", "Write 20."],
           "“Each rod is worth 10, not 1. 2 tens is 20.”", [BUN(2, 0), TF20(20)]),
         S(["Use coins: one 10 dh and one 5 dh.", "Count: 10, 15 dirhams.", "Add 3 coins of 1 dh: 16, 17, 18."], ["Draw a number line 10 to 20.", "Jump 5 from 10 to 15.", "Jump 3 from 15 to 18."],
-          "“2 steps: add 5, then add 3. She has 18 dirhams.”",
+          "“2 steps: add 5, then add 3. Fatima has 18 dirhams.”",
           [{"k": "coins", "coins": [10, 5, 1, 1, 1]}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[10, 15, "+5"], [15, 18, "+3"]]}]),
     ],
     "exit": [
@@ -443,3 +443,56 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'fifteen = ___.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': 'eighteen = ___.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}], correct_when='Says 15 and 18 (or holds up the cards): 15; 18', tool={'k': 'bundles', 'tens': 1, 'ones': 5}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+
+
+def _tfp(n, sec, at, wedo=False):
+    """a teen on 2 ten frames (the I Do 3 type). wedo: partly worked, the full ten and the ones are counted; students write the number."""
+    o = n - 10
+    if wedo:
+        prob = dict(prompt="Count. Use the full ten frame first.", svg=nc(tfn(n, cell=80, per=1)),
+                    work=fr(f"Full frame: 10. {o} more ones.") + big(f"10 + {o} = {{B}}"), a=f"10 + {o} = {n}",
+                    notes=f"Partly worked: the full ten and the {o} ones are counted. Students write {n}.")
+        note = dict(intro="In this problem we finish the last step.", say=f"“The full frame is 10. {o} more ones. Count on from 10. What is the number?”",
+                    student=f"“There is 1 ten and {o} ones. The number is {n}.”")
+    else:
+        prob = dict(stars=1, prompt="Count. Write the number. Use the full ten frame first.", svg=nc(tfn(n, cell=80, per=1)), work=big("{B}"), a=f"{n}")
+        note = dict(intro=f"In this problem we count a teen.", tell="“Start at 10.”")
+    note.update(point=f"1 full frame is 10. {o} more ones: 1 ten and {o} ones is {n}.", steps=["Touch the full frame: 10.", f"Count on the ones: 11 ... {n}.", f"Write {n}."],
+                ell="Frame: “There is 1 ten and ___ ones. The number is ___.”", tier2="Real counters on 2 ten frames.",
+                watch=f"Writing {o}1 (the ones first). Response: “The ten comes first.”",
+                stuck="Reteach the prerequisite: a full ten frame is 10. Fill a frame with counters, count them once, then say “10” and count on.", tools=[TF20(n)])
+    sup = dict(concrete=["Fill a ten frame.", f"Put {o} counters on a second frame.", f"Say 10, then count on to {n}."],
+               visual=["Draw 2 ten frames.", f"Fill one. Draw {o} dots in the other.", f"Write {n}."],
+               say=f"“The full frame is 10, so count on: {n}.”", tools=[TF20(n), REK(n)])
+    add_problem(L, sec, prob, note, sup, best=[TF20(n), REK(n), BUN(1, o)], tools=(TF20(n), REK(n)),
+                nopencil=dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[n - 1, n, n + 1], answer=n,
+                              correct_when=f'Shows {n} (the number cards): {n}', tool=TF20(n)), at=at)
+
+
+_tfp(15, "wedo", 0, wedo=True)   # decision 7: a partly worked We Do 1 (the I Do 3 type)
+# decision 7: 3 ★ problems of one type in a row (count a teen on ten frames): 13, and new 16 and 19
+move(L, "youdo", 1, 0)
+_tfp(16, "youdo", 1)
+_tfp(19, "youdo", 2)
+_TF = "Reteach the prerequisite: a full ten frame is 10. Fill a frame with counters, count them once, then say “10” and count on."
+_C = "Reteach the prerequisite: count to 20 on a 0 to 20 number track. Touch each square and say the number."
+_R = "Reteach the prerequisite: a ten rod is 10 cubes. Lay 10 cubes next to the rod: the same length."
+fill_teacher(L, {
+    "prereq": [("“Say the numbers with me: 5, 6. What comes next?”", "Reteach the prerequisite: count to 10. Point to each square of a 0 to 10 track."),
+               ("“Find 14. What is 1 more?”", _C), ("“Read the word with me: seven. Show me 7 fingers.”", "Reteach the prerequisite: number words to 10. Match word cards to dot cards.")],
+    "ido": [(None, _C), ("“Count the dots. Write the numeral. Now write the word.”", "Reteach the prerequisite: count to 10 by touching each dot once."),
+            ("“The top frame is full: 10. Count on the ones.”", _TF)],
+    "wedo": [(None, None), ("“Touch the rod: 10. Count on the cubes.”", _R), ("“Top row: 10. Bottom row: how many? Say the number.”", _TF),
+             ("“Count the bundle: 10. Count on the straws. Is it ten seven?”", _R),
+             ("“Add the ones first. Then write the tens.”", "Reteach the prerequisite: 10 and some more. Put 1 full ten frame and 4 counters out, then count on from 10.")],
+    "youdo": [(None, _TF), (None, None), (None, None), (None, _C),
+              (None, "Reteach the prerequisite: take away ones. Build 16 with 1 rod and 6 cubes, then take the 6 cubes away."),
+              (None, _R), (None, "Reteach the prerequisite: teen words. Build 14 and say “fourteen”: 1 ten and 4 ones."), (None, _TF), (None, _R),
+              (None, "Reteach the prerequisite: count on from 10. Put out a 10 dh coin, say “10”, then count on each dirham.")],
+    "exit": [("“Read it yourself. Start at 10.”", _TF), ("“Read it yourself. Write the ten first.”", "Reteach the prerequisite: teen words. Build 15 and say “fifteen”: 1 ten and 5 ones.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "count a teen on ten frames" problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; off the main sheet, so the ★ block fits

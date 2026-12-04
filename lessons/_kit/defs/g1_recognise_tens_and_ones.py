@@ -63,13 +63,13 @@ L = dict(
         dict(stars=2, prompt="Draw tens and ones to show 42.", work=DRAW, a="4 rods and 2 cubes"),
         dict(stars=3, prompt="Tiny says there are 70 straws. Is Tiny right? Circle.", svg=bundles(2, loose=5, s=0.85), work=yes_no() + eq("The number is {B}."),
              a="No. 2 tens and 5 ones = 25 straws"),
-        dict(stars=3, wide=True, work_grid=True, prompt="Jo needs 68 candles. Jo has 4 boxes of 10 candles. How many more candles does Jo need?",
-             svg=bundles(4, loose=0, s=0.8), work=eq("Jo needs {B} more candles."),
+        dict(stars=3, wide=True, work_grid=True, prompt="Yousef needs 68 candles. Yousef has 4 boxes. Each box has 10 candles. How many more candles does Yousef need?",
+             svg=bundles(4, loose=0, s=0.8), work=eq("Yousef needs {B} more candles."),
              a="2 more tens and 8 more ones = 28 candles"),
     ],
     exit=[
         dict(wide=True, prompt="Write the number.", svg=B10(4, 5), work=TO, a="4 tens 5 ones · 45"),
-        dict(wide=True, prompt="Tiny says the number is 14. Find the number.", svg=B10(8, 6), work=eq("The number is {B}."), a="86 (8 tens and 6 ones)"),
+        dict(wide=True, prompt="Tiny says the number is 14. What is the number?", svg=B10(8, 6), work=eq("The number is {B}."), a="86 (8 tens and 6 ones)"),
     ],
 )
 
@@ -94,7 +94,7 @@ L["guide"]["Learn"] = """<h4>Teach 3 words only</h4><ul><li><b>ten</b> = 10 ones
 L["guide"]["We Do"] = """<h4>Bundles of 10</h4><p>“Each bundle has 10 straws. We do not untie it.” Count 10, 20, 30, then the loose ones.</p>
 <h4>Watch for</h4><ul><li><b>Counts each bundle as 1:</b> “A bundle is ten. Count in tens.”</li><li><b>Counts every straw one by one:</b> “Each bundle is a ten. 10, 20, 30, then the ones.”</li></ul>"""
 L["guide"]["You Do"] = """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods, cubes and straw bundles on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read a base 10 or bundle picture and say “___ tens ___ ones, the number is ___”. Leave Tiny and Jo's candles (★★★) until the tens are secure.</p>"""
+<h4>Skip if overloaded</h4><p>Protect: read a base 10 or bundle picture and say “___ tens ___ ones, the number is ___”. Leave Tiny and Yousef's candles (★★★) until the tens are secure.</p>"""
 L["guide"]["Exit"] = """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rods and 5 cubes: 4 tens, 5 ones, 45. Shows: counts value, writes in order.</li><li>Tiny says 14 for 8 tens and 6 ones: it is 86. Shows: value, not object count.</li></ul>
 <h4>Show call</h4><p>5 bundles of 10 and 3 loose straws: “How many? Did you count in tens or in ones?” (53)</p>"""
 L["guide"]["Sheet"] = """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -171,8 +171,8 @@ guides(L, "youdo", [
     _gd(intro="In this problem we check what Tiny says.", steps="1. Count the bundles: 10, 20. 2. Count on: 21 ... 25. 3. 25, not 70: No.",
         tools=[BU(2, 5)], point="★★★ Count the value, not the number of things.", tell="“Is each bundle worth 10?”", ell="Frame: “Tiny is wrong because ___.”",
         tier2="Use real bundles.", watch="Agreeing with Tiny. Response: “Count in tens: 10, 20, then the ones.”", reveals="Values tens and ones. Skip if overloaded."),
-    _gd(intro="In this problem Jo needs more candles.", steps="1. 68 is 6 tens and 8 ones. 2. Jo has 4 tens. 3. Jo needs 2 tens and 8 ones: 28.",
-        tools=[BU(4, 0), HS(68)], point="★★★ Find the missing tens and ones.", tell="“How many tens is 68?”", ell="Frame: “Jo needs ___ more.”",
+    _gd(intro="In this problem Yousef needs more candles.", steps="1. 68 is 6 tens and 8 ones. 2. Yousef has 4 tens. 3. Yousef needs 2 tens and 8 ones: 28.",
+        tools=[BU(4, 0), HS(68)], point="★★★ Find the missing tens and ones.", tell="“How many tens is 68?”", ell="Frame: “Yousef needs ___ more.”",
         tier2="Build 68, then cover 4 tens.", watch="Writing 64. Response: “The boxes are tens, not ones.”", reveals="Uses place value in a story. Skip if overloaded."),
 ])
 guides(L, "exit", [
@@ -216,8 +216,8 @@ SUPPORT = {
     "youdo": [S_to(6, 0, "straws"), S_to(7, 2), S_to(3, 4), S_to(8, 3), S_to(9, 4, "straws"), S_to(4, 2),
               S(["Build Tiny's picture: 2 bundles and 5 straws.", "Count the bundles in tens: 10, 20.", "Count on: 21 ... 25.", "25 is not 70."],
                 ["Draw 2 sticks and 5 dots.", "Write 20 + 5 = 25."], "“Each bundle is worth 10. 2 tens and 5 ones is 25.”", [BU(2, 5), {"k": "pvchart", "cols": ["T", "O"], "digits": 25}]),
-              S(["Build 68: 6 rods and 8 cubes.", "Cover 4 rods: Jo has these.", "Count what is left: 2 rods and 8 cubes, 28."],
-                ["Draw a bar of 68.", "Split it: 40 and ?.", "Count on from 40 to 68: 2 tens and 8 ones."], "“Jo has 4 tens. 68 needs 6 tens and 8 ones. 2 tens and 8 ones more.”",
+              S(["Build 68: 6 rods and 8 cubes.", "Cover 4 rods: Yousef has these.", "Count what is left: 2 rods and 8 cubes, 28."],
+                ["Draw a bar of 68.", "Split it: 40 and ?.", "Count on from 40 to 68: 2 tens and 8 ones."], "“Yousef has 4 tens. 68 needs 6 tens and 8 ones. 2 tens and 8 ones more.”",
                 [BU(6, 8), {"k": "barmodel", "mode": "partwhole", "whole": 68, "parts": [40, "?"], "answer": 28}, {"k": "numberline", "from": 40, "to": 70, "jumps": [[40, 60, "+20"], [60, 68, "+8"]]}])],
     "exit": [S_to(4, 5), S_to(8, 6)],
 }
@@ -372,3 +372,47 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[85, 86, 87], answer=86, correct_when='Shows 86 (the number cards): 86 (8 tens and 6 ones)', tool={'k': 'bundles', 'tens': 8, 'ones': 6}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+_PV = lambda n: {"k": "pvchart", "cols": ["T", "O"], "digits": n}
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the full ten frames are counted in tens; students count on the ones and write 26
+add_problem(L, "wedo", dict(prompt="Write the number.", svg=tfn(26, cell=30, per=4), work=eq("2 full ten frames: 10, 20.") + TO, a="2 tens 6 ones · 26",
+                            notes="Partly worked: the 2 full ten frames are counted in tens. Students count on the ones and write 26."),
+            dict(intro="In this problem we finish the last step.", point="The 2 full frames are 2 tens: 10, 20. Count on the ones: 21 ... 26. The number is 26.",
+                 steps=["Read the first line: 10, 20.", "Count on the ones: 21, 22 ... 26.", "Students write 26."],
+                 say="“The tens are counted: 10, 20. Count on the ones. What is the number?”", student="“There are 2 tens and 6 ones. The number is 26.”",
+                 ell="Frame: “There are ___ tens and ___ ones.”", tier2="Build 26 with 2 real ten frames and 6 counters.",
+                 watch="Writing 62. Response: “Tens digit first. How many tens?”",
+                 stuck="Reteach the prerequisite: a full ten frame is 1 ten. Fill a frame, count it once, then say “10” for each full frame.",
+                 tools=[{"k": "tenframe", "count": 26}, BU(2, 6)]),
+            S_to(2, 6, "frames"),
+            best=[{"k": "tenframe", "count": 26}, BU(2, 6), _PV(26)], tools=({"k": "tenframe", "count": 26}, BU(2, 6)),
+            nopencil=dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[25, 26, 62], answer=26,
+                          correct_when='Shows 26 (the number cards): 2 tens 6 ones · 26', tool=BU(2, 6)), at=0)
+# decision 7: 3 ★ problems of one type in a row (write the number from rods and cubes, the I Do 2 type): 72, 34 and a new 56
+move(L, "youdo", 0, 2)          # the bundles of 60 follow
+add_problem(L, "youdo", dict(stars=1, prompt="Write the number.", svg=B10(5, 6), work=TO, a="5 tens 6 ones · 56"),
+            dict(intro="In this problem we count rods and cubes.", steps="1. Count the rods: 10 ... 50. 2. Count on: 51 ... 56. 3. Write 56.",
+                 point="Tens, then ones.", tell="“Tens digit first.”", ell="Frame: “___ tens and ___ ones.”", tier2="Build it with base 10.",
+                 watch="Writing 65. Response: “How many tens? Write that digit first.”",
+                 stuck="Reteach the prerequisite: a rod is 10 cubes. Lay 10 cubes next to a rod, then count rods in tens: 10, 20, 30.", tools=[BU(5, 6)]),
+            S_to(5, 6), best=[BU(5, 6), _PV(56), HS(56)], tools=(BU(5, 6), _PV(56)),
+            nopencil=dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[55, 56, 65], answer=56,
+                          correct_when='Shows 56 (the number cards): 5 tens 6 ones · 56', tool=BU(5, 6)), at=2)
+_R = "Reteach the prerequisite: a rod is 10 cubes. Lay 10 cubes next to a rod, then count rods in tens: 10, 20, 30."
+_F = "Reteach the prerequisite: a full ten frame is 1 ten. Fill a frame, count it once, then say “10” for each full frame."
+_B = "Reteach the prerequisite: a bundle is 10 straws. Untie one bundle and count it, then tie it again and count bundles in tens."
+_D = "Reteach the prerequisite: the tens digit comes first. Put digit cards on a T | O chart: tens on the left."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: count in tens on a hundred square. Point down the last column: 10, 20, 30."),
+               (None, "Reteach the prerequisite: lay 10 cubes next to a rod. The same length: the rod is 10.")],
+    "ido": [(None, _F), (None, _D)],
+    "wedo": [(None, None), (None, _F), (None, _R), (None, _B), (None, _D)],
+    "youdo": [(None, _D), (None, _R), (None, None), (None, "Reteach the prerequisite: 0 ones. Build 60 with 6 bundles and no loose straws: 6 tens and 0 ones."),
+              (None, _R), (None, _B), (None, _R), (None, _B),
+              (None, "Reteach the prerequisite: count on in tens from 40 to 60, then count on the ones to 68.")],
+    "exit": [("“Read it yourself. Tens first, then ones.”", _D), ("“Read it yourself. Count the rods in tens.”", _R)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "write the number from rods and cubes" problems
+for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; off the main sheet, so the ★ block fits
