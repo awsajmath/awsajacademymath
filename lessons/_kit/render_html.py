@@ -51,15 +51,24 @@ def plain(s):
 # dashed dividers; a comma or decimal point sits on a divider. plain() turns a box that knows its number answer (data-an,
 # render_sheet2.annotate_answers) into a marker; slide() draws the marker. Size by grade, relative to the slide text.
 GRADE = None                                           # the lesson being built (set by build)
-# digit space: 1.35 x the text (G3 to G5), 1.6 (G1, G2), 1.9 (PK4, K), never smaller than 60, 75 or 90 px on the
+# digit space: 1.5 x the text (G3 to G5), 1.75 (G1, G2), 2 (PK4, K), never smaller than 70, 85 or 100 px on the
 # 1600 x 900 stage (the paper's 12 : 15 : 20 mm), never larger than 2 x that
-SLIDE_BOX = {"PK4": (1.9, 90), "Kindergarten": (1.9, 90), "Grade 1": (1.6, 75), "Grade 2": (1.6, 75)}   # G3 to G5: (1.35, 60)
+SLIDE_BOX = {"PK4": (2, 100), "Kindergarten": (2, 100), "Grade 1": (1.75, 85), "Grade 2": (1.75, 85)}   # G3 to G5: (1.5, 70)
 JBOX_CSS = (".jbox{display:inline-flex;vertical-align:middle;border:4px solid #111;border-radius:8px;background:#fff;"
-            "margin:0 .12em;white-space:nowrap;line-height:1}.jbox>.jd{display:inline-block;width:var(--js);height:var(--js);"
+            "margin:.14em .12em;white-space:nowrap;line-height:1}.jbox>.jd{display:inline-block;width:var(--js);height:var(--js);"
             "position:relative}.jbox>.jd+.jd,.jbox>.js+.jd{border-left:3px dashed #888}.jbox>.js{display:inline-block;"
             "width:0;position:relative;z-index:1}.jbox>.js::after{content:attr(data-c);position:absolute;left:-.16em;"
             "bottom:-.08em;font-weight:700;color:#111}.jbox .kd{position:absolute;inset:0;display:flex;align-items:center;"
             "justify-content:center;color:#c62828;font-weight:700}")
+# Slides: problems fill the space (DESIGN_RULES, Tim, 4 Dec): a problem's picture and answer lines sit in .pfit, which
+# the player page scales (FIT_JS, render_site) to fill the slide below the prompt, never past its edges.
+FIT_CSS = (".pfitw{text-align:center;width:100%}.pfit{display:inline-block;transform-origin:top center;text-align:center;"
+           "vertical-align:top}.pfit>.frame,.pfit>.pvis{margin-left:auto;margin-right:auto}")
+FIT_JS = ("(function(){function fit(){document.querySelectorAll('#stage .pfit').forEach(function(e){if(!e.offsetParent)return;"
+          "var s=e.closest('section');if(!s)return;e.style.transform='none';var r=e.getBoundingClientRect(),q=s.getBoundingClientRect();"
+          "if(!r.height||!r.width||!q.height)return;var k=Math.min((q.bottom-r.top-q.height*0.04)/r.height,(q.width*0.92)/r.width,1.9);"
+          "e.style.transform='scale('+Math.max(0.3,k).toFixed(3)+')';});}"
+          "setInterval(fit,300);addEventListener('resize',fit);addEventListener('load',fit);})();")
 MARK_RE = re.compile(r"\u27e6(!?)([\d,.:]+)\u27e7")          # "!": an answer slide, the digits in red
 
 
@@ -78,7 +87,12 @@ def jbox(an, key=False):
     """the slide's joined answer box for the number an (key: the digits in red)."""
     cells = "".join(f'<span class="js" data-c="{c}"></span>' if not c.isdigit() else
                     (f'<span class="jd"><span class="kd">{c}</span></span>' if key else '<span class="jd"></span>') for c in an)
-    return f'<span class="jbox" data-an="{an}" style="--js:clamp({SLIDE_BOX.get(GRADE, (1.35, 60))[1]}px, {SLIDE_BOX.get(GRADE, (1.35, 60))[0]}em, {2 * SLIDE_BOX.get(GRADE, (1.35, 60))[1]}px)">{cells}</span>'
+    return f'<span class="jbox" data-an="{an}" style="--js:clamp({SLIDE_BOX.get(GRADE, (1.5, 70))[1]}px, {SLIDE_BOX.get(GRADE, (1.5, 70))[0]}em, {2 * SLIDE_BOX.get(GRADE, (1.5, 70))[1]}px)">{cells}</span>'
+
+
+def fitwrap(body):
+    """a problem slide's body (picture and answer lines) in the box the player scales to fill the slide (FIT_JS)."""
+    return f'<div class="pfitw"><div class="pfit">{body}</div></div>' if body else ""
 
 
 def annotated(p):
@@ -352,6 +366,7 @@ def slide(sec, inner, notes="", answer=""):
         r"(<style>.*?</style>)|_{3,}", lambda m: m.group(1) or SBOX, inner, flags=re.S)
     inner = MARK_RE.sub(lambda m: jbox(m.group(2), key=bool(m.group(1))), inner)
     if 'class="jbox"' in inner: inner = f"<style>{JBOX_CSS}</style>" + inner
+    if 'class="pfit"' in inner: inner = f"<style>{FIT_CSS}</style>" + inner
     a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
     inner, a = stack_fracs(inner), stack_fracs(a)
     if "sfrac" in inner + a: inner = f"<style>{FRAC_CSS}</style>" + inner
@@ -444,7 +459,7 @@ def build(L, youdo=None, extra=None, exits=None):
         p = annotated(p)                      # number answers print as joined digit boxes, like the paper
         st = "★" * stars + " " if stars else ""
         body = pbody(p)
-        return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{body}',
+        return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{fitwrap(body)}',
                      teacher_notes(p), p["a"])
     for i, p in enumerate(L["ido"]): S.append(prob("I Do", i + 1, p))
     for i, p in enumerate(L["wedo"]): S.append(prob("We Do", i + 1, p))
@@ -474,7 +489,7 @@ def build(L, youdo=None, extra=None, exits=None):
     for n, x in enumerate(extra or []):
         kind, i = ("youdo", x) if isinstance(x, int) else x
         p = annotated(L[kind][i]); st = "★" * p.get("stars", 0) + " " if p.get("stars") and kind == "youdo" else ""
-        S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{pbody(p)}',
+        S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{fitwrap(pbody(p))}',
                        teacher_notes(p, "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day."), p["a"]))
     return S
 

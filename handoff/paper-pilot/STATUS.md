@@ -33,6 +33,18 @@
 6. Merge housekeeping: 30 assessment PDFs that conflicted between main and answer-boxes-joined were re-printed from the
    merged HTML; G3 place value, G4 statistics, perimeter and area, volume cut-outs re-cut.
 
+## Tim's review fixes (4 Dec, via the coordinator)
+- **Multi-box lines stay on ONE line** ("7,000 − [ ] = [ ]", "[ ] + [ ] = [ ]"): a number sentence with 2+ digit boxes
+  never wraps; when it does not fit a half card, the card takes the full row (G4 sheet p4 item 3 fixed). The layout test
+  now fails any such line split over lines.
+- **Slides: boxes bigger and nothing clipped.** Digit spaces 1.5 x the text (G3 to G5, at least 70 px), 1.75 (G1, G2,
+  85 px), 2 (PK4, K, 100 px) with vertical spacing; each problem slide's picture and answer lines are scaled to fill the
+  slide below the prompt and never pass its edges (DESIGN_RULES "Slides: problems fill the space"; `FIT_JS` in the
+  player page). Checked every slide of the 7 pilot decks at 1366 x 768: nothing clipped.
+- **lessons/tests/strand-measurement:** the only changes on this branch are the joined-box redraw from
+  `answer-boxes-joined` (one CSS line in A, A-key, B, B-key HTML, their re-printed PDFs and re-cut Form pictures). No
+  wording or content change, so it is kept.
+
 ## Tests (port 8977)
 - `menus_test.js`: 110 passed, 0 failed
 - `paper_pilot_test.py 8977` (static + layout in Chrome): 898 passed, 0 failed

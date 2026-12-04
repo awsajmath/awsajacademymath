@@ -1490,7 +1490,14 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             sumfirst = (bool(re.search(r'\s=\s*$', _nobox)) and u.strip().rstrip('.?! ').endswith('</span>')
                         and not re.search(r'[A-Za-z]{3,}', re.sub(UNIT_WORDS, ' ', _text(_nobox))))   # "□ × □ = □", "2 tens = □": "= □" may go under
             long_ = nb and ' ' in txt.strip() and (floor or avail >= 150 or sumfirst or len(re.findall(r'[A-Za-z]{2,}', txt)) >= 2) and (not re.search(r',\s', txt) or avail >= 150 or anf) and (1.2 * _em(txt) * FD + 1.06 * nb * (max(bw * FD, 1.5 * H_, anf) + .3 * FD)) > avail * .9
-            if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_:
+            # Tim, 4 Dec: a number sentence with 2+ digit boxes ("7,000 − [ ] = [ ]", "[ ] + [ ] = [ ]") stays on ONE
+            # line; when it does not fit its card, the card takes the whole row (fits = False below)
+            ans_u = re.findall(r'data-an="([^"]*)"', u)
+            multi = (len(ans_u) >= 2 and all(is_strip(x) for x in ans_u)
+                     and not re.search(r'[A-Za-z]{3,}', re.sub(UNIT_WORDS, ' ', txt)))
+            if multi:
+                anf = sum(an_mm(x, grade) for x in ans_u) / nb               # every box at its own width (average)
+            if not multi and (len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_):
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it;
                 # an amount never breaks ("QR 1.35")
                 u = re.sub(r'\bQR\s+(?=\d)', 'QR&nbsp;', u)

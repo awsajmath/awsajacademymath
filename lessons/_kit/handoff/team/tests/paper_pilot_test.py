@@ -154,6 +154,9 @@ const { chromium } = require(PW);
             if (d.length !== an.replace(/\D/g, '').length) bad.push(`${u} ${q}: ${d.length} boxes for ${an}`);
             if (new Set(d.map(x => Math.round(R(x).top))).size > 1) bad.push(`${u} ${q}: boxes for ${an} split over lines`);
           });
+          c.querySelectorAll('p.ans').forEach(a => { const st = [...a.querySelectorAll('.dstrip')];   // 2+ boxes: ONE line
+            if (st.length > 1 && /^[\d\s,.+\u2212\u00d7\u00f7=<>\u2192-]*$/.test(a.textContent.trim()) && new Set(st.map(x => Math.round(R(x).top + R(x).height / 2) )).size > 1)
+              bad.push(`${u} ${q}: a number sentence with ${st.length} boxes split over lines`); });
           const lc = [...c.querySelectorAll('.lch .lc')];
           for (let i = 0; i < lc.length; i++) for (let j = i + 1; j < lc.length; j++) { const a = R(lc[i]), z = R(lc[j]);
             if (a.left < z.right - 1 && z.left < a.right - 1 && a.top < z.bottom - 1 && z.top < a.bottom - 1) bad.push(`${u} ${q}: choices overlap`); }

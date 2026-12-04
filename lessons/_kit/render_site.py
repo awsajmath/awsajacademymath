@@ -120,6 +120,7 @@ def render(L):
 <script src="../player/toolscol.js"></script>
 <script src="../player/player.js"></script>
 <script src="../player/nav.js"></script>
+<script>{R.FIT_JS}</script>
 </body>
 </html>
 '''
