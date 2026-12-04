@@ -90,7 +90,7 @@ L = dict(
              notes="A child holds a real triangle with the point down. ASK: 'Will it fit? Try it.' The class says: 'Turn it!' The child turns it. "
                    "All say: 'I need to turn the shape to make it fit.'"),
         dict(prompt="Turn the sail to make it fit.", svg=side(pic(boat_gap(), u=80), loose(draw([P([(1.6, 0.1), (1.6, 1.8), (2.7, 1.8)], YEL, 180)], u=80)), gap=50),
-             a="turn the triangle until its long side faces the mast; it fits the sail space",
+             a="turn the triangle so its straight up side is on the mast (a half turn); it fits the sail space",
              notes="Children each hold a paper triangle. ASK: 'Will it fit like this?' Children turn it a little at a time and check. "
                    "ASK: 'How did you make it fit?' Frame: 'I turned it.'"),
         dict(prompt="Find my shape. It is turned.", svg=side(frame(shp("tri", 110, rot=90), pad=12, fill="#fff7d6"), opts(shp("square", 90), shp("tri", 100), shp("circle", 90), write=False), gap=40),
@@ -180,8 +180,8 @@ attach(L,
             watch="Flipping it over instead of turning. Response: “Keep it flat on the table. Spin it.”"),
         _gd(intro="We turn the sail to make it fit.", steps=["Look at the space for the sail.", "Hold the triangle.", "Turn it a little at a time.", "Stop when it fits."],
             tools=S(shapes=[{"name": "right triangle", "rotate": 180}]),
-            point="Some shapes need a bigger turn. Keep turning until the long side meets the long side.", say="“How did you make it fit?”", student="“I turned it.”",
-            ell="Frame: “I turned it.”", tier2="Mark the long side of the sail and the piece with the same color.",
+            point="Some shapes need a bigger turn. Keep turning until its straight up side is on the mast.", say="“How did you make it fit?”", student="“I turned it.”",
+            ell="Frame: “I turned it.”", tier2="Mark the straight up side of the sail space and of the piece with the same color.",
             watch="Giving up. Response: “Turn it again. Check.”"),
         _gd(intro="We find my shape. It is turned.", steps=["Look at my shape.", "Find the same shape.", "Turn the tile back to check."],
             tools=S(shapes=[{"name": "triangle", "rotate": 90}, "triangle"]),
@@ -259,7 +259,7 @@ _add26(L, {
     "wedo": [
         _S(["Hold the triangle roof point down.", "Turn it a half turn: point up.", "Put it on the house."], ["Point to the roof space: point up.", "Turn the triangle until its point is up."],
            "“A half turn makes the point go up.”", [S2({"name": "triangle", "rotate": 180}), TQ("half")]),
-        _S(["Hold a triangle block next to the mast.", "Turn it a little at a time.", "Stop when the long side matches the space."], ["Point to the space for the sail.", "Turn the triangle in small steps."],
+        _S(["Hold a triangle block next to the mast.", "Turn it a little at a time.", "Stop when its straight up side is on the mast."], ["Point to the space for the sail.", "Turn the triangle in small steps."],
            "“Turn a little, check, turn again.”", [S2({"name": "right triangle", "rotate": 180}), TQ("quarter")]),
         _S(["Hold a triangle tile.", "Turn it on its side, like my shape.", "Turn it back: the same triangle."], ["Count the sides of my shape: 3.", "Find the triangle. Turn it in your head."],
            "“It is a triangle. It is turned.”", [S2({"name": "triangle", "rotate": 90}, "triangle", show=["sides"])]),
@@ -355,7 +355,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to turn the triangle so its point is up', tool={'k': 'patternblocks', 'pieces': ['triangle', 'square']}),
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to turn the triangle until its long side faces the mast; it fits the sail space', tool={'k': 'tangram'}),
+        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to turn the triangle so its straight up side is on the mast (a half turn); it fits the sail space', tool={'k': 'tangram'}),
         dict(mode='point', prompt='Point to my shape.', correct_when='Points to the triangle: “It is a triangle. It is turned.”', tool={'k': 'shapes2d', 'shapes': [{'name': 'triangle', 'rotate': 90}, 'triangle']}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to turn the red shape so its long side is at the top', tool={'k': 'patternblocks', 'pieces': ['trapezoid'], 'outline': 'hexagon'}),
     ],

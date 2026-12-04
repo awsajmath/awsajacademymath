@@ -9,7 +9,7 @@
   {"n": 7, "say": "I choose 2 fruits.", "ask": "What comes after banana?", "look_for": {"right": "Strawberry, banana, strawberry, banana, strawberry, banana.", "mistake": "Adds a third fruit."}},
   {"n": 8, "say": "My pattern has a mistake.", "ask": "Where is the mistake?", "look_for": {"right": "The second car in a row (the 5th picture).", "mistake": "Does not see the mistake."}},
   {"n": 9, "say": "Choose 2 actions and make a pattern.", "ask": "What is your pattern?", "look_for": {"right": "Any action pattern, like clap, jump, clap, jump.", "mistake": "Does two claps together."}},
-  {"n": 10, "say": "This pattern has a mistake.", "ask": "What is missing?", "look_for": {"right": "A star between the 2 flowers (3rd and 4th pictures).", "mistake": "Takes a flower away."}},
+  {"n": 10, "say": "This pattern has a mistake.", "ask": "What is missing?", "look_for": {"right": "A star between the 2 flowers (5th and 6th pictures).", "mistake": "Takes a flower away."}},
   {"n": 11, "say": "Choose 2 colors for a cube pattern.", "ask": "What is your pattern?", "look_for": {"right": "Any color pattern, like red, green, red, green.", "mistake": "Builds all red, then all green."}},
   {"n": 12, "say": "Turn to page 2 and start at the star.", "ask": "What 2 colors will you use?", "look_for": {"right": "1: any 2-color pattern · 2: the second banana (5th picture) · 3: any 2-color pattern", "mistake": "Uses 3 colors."}},
   {"n": 13, "say": "Let's check our answers.", "ask": "Where is the mistake?", "look_for": {"right": "1: any 2-color pattern · 2: the second banana (5th picture) · 3: any 2-color pattern", "mistake": "Circles an apple."}},

@@ -13,9 +13,10 @@
   {"n": 11, "say": "I say 22; you say the next number.", "ask": "What comes after 22?", "look_for": {"right": "23 (the next number).", "mistake": "Says 21: counts back."}},
   {"n": 12, "say": "Start at 23 and keep counting.", "ask": "What comes after 29?", "look_for": {"right": "23, 24, 25, 26, 27, 28, 29, 30", "mistake": "Says twenty-ten after 29."}},
   {"n": 13, "say": "Count back from 25.", "ask": "What comes before 21?", "look_for": {"right": "25, 24, 23, 22, 21, 20", "mistake": "Counts forward: 25, 26, 27."}},
-  {"n": 14, "say": "Do the problems on page 2.", "ask": "How many fish are there?", "look_for": {"right": "1: 22 · 2: 25 · 3: 24", "mistake": "Stops at 20 and circles 20."}},
-  {"n": 15, "say": "Let's check our answers.", "ask": "How many shells are there?", "look_for": {"right": "1: 22 · 2: 25 · 3: 24", "mistake": "Circles 52 for 25: swaps the digits."}},
-  {"n": 16, "say": "Start at 18 and count on.", "ask": "What comes after 24?", "look_for": {"right": "18, 19, 20 ... 24, 25; 25 comes after 24.", "mistake": "Says 23 after 24: counts back."}},
-  {"n": 17, "say": "Say the numbers, then step forward.", "ask": "What comes after 26?", "look_for": {"right": "27 (the next number).", "mistake": "Circles 25: goes back one."}},
-  {"n": 18, "say": "Count along the track to the gap.", "ask": "What is the missing number?", "look_for": {"right": "25 (on the right).", "mistake": "Circles 52: swaps the digits."}}
+  {"n": 14, "say": "Do the problems on page 2.", "ask": "How many fish are there?", "look_for": {"right": "1: 22 · 2: 25", "mistake": "Stops at 20 and circles 20."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "How many shells are there?", "look_for": {"right": "1: 22 · 2: 25", "mistake": "Circles 52 for 25: swaps the digits."}},
+  {"n": 16, "say": "Start at 18 and count on.", "ask": "What comes after 24?", "look_for": {"right": "25. Then count on from 18 to 25.", "mistake": "Says 23 after 24: counts back."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "How many starfish?", "look_for": {"right": "24 (in the middle).", "mistake": "Says 23 or 25: loses track after 20."}},
+  {"n": 18, "say": "Say the numbers, then step forward.", "ask": "What comes after 26?", "look_for": {"right": "27.", "mistake": "Circles 25: goes back one."}},
+  {"n": 19, "say": "Count along the track to the gap.", "ask": "What is the missing number?", "look_for": {"right": "25 (on the right).", "mistake": "Circles 52: swaps the digits."}}
  ]}

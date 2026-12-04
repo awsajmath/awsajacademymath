@@ -13,10 +13,12 @@
   {"n": 11, "say": "Look fast, then show your fingers.", "ask": "What did you see?", "look_for": {"right": "5 dots: I can see 5.", "mistake": "Says 4: misses one dot."}},
   {"n": 12, "say": "See how many, then find the number.", "ask": "Which number shows how many?", "look_for": {"right": "Zigzag of 4 to 4; W of 5 to 5.", "mistake": "Matches the W to 4."}},
   {"n": 13, "say": "Throw the beanbag on the number you see.", "ask": "Which number do you see?", "look_for": {"right": "The beanbag lands on 4.", "mistake": "Throws to 5: counts one dot twice."}},
-  {"n": 14, "say": "Do the problems on page 2.", "ask": "Which plate has 4 dots?", "look_for": {"right": "1: the first plate · 2: the right plate · 3: the left plate", "mistake": "Colors the plate of 5 for 4."}},
-  {"n": 15, "say": "Let's check our answers.", "ask": "Which plate has 5 dots?", "look_for": {"right": "1: the first plate · 2: the right plate · 3: the left plate", "mistake": "Colors the plate of 4 for 5."}},
-  {"n": 16, "say": "Look at the dots, then show me.", "ask": "How many dots can you see?", "look_for": {"right": "4, then 5, shown on fingers.", "mistake": "Counts each dot with a finger before showing."}},
-  {"n": 17, "say": "Same number of dots and fingers.", "ask": "Which hand matches this plate?", "look_for": {"right": "Cross of 5 to 5 fingers; line of 3 to 3.", "mistake": "Matches the cross of 5 to 3 fingers."}},
-  {"n": 18, "say": "Different place, same number.", "ask": "Which 2 plates have 5 dots?", "look_for": {"right": "The ring of 5 and the 2 and 3 plate (both 5).", "mistake": "Circles only plates that look the same."}},
-  {"n": 19, "say": "Make 5 your way.", "ask": "Can your partner see 5?", "look_for": {"right": "5 dots in any arrangement.", "mistake": "Draws 4 or 6 dots."}}
+  {"n": 14, "say": "Do the problems on page 2.", "ask": "Which plate has 4 dots?", "look_for": {"right": "1: the first plate (4 dots)", "mistake": "Colors the plate of 5 for 4."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "Which plate has 5 dots?", "look_for": {"right": "1: the first plate (4 dots)", "mistake": "Colors the plate of 4 for 5."}},
+  {"n": 16, "say": "Look at the dots, then show me.", "ask": "How many dots can you see?", "look_for": {"right": "4, then 5, seen without counting. Then fingers.", "mistake": "Counts each dot with a finger before showing."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "Which plate has 5 dots?", "look_for": {"right": "The right plate (5 dots).", "mistake": "Colors the plate with 4 dots."}},
+  {"n": 18, "say": "Do the problems on page 2.", "ask": "Which plate has 4 dots?", "look_for": {"right": "The left plate (4 dots).", "mistake": "Colors the plate with 5 dots."}},
+  {"n": 19, "say": "Same number of dots and fingers.", "ask": "Which hand matches this plate?", "look_for": {"right": "Cross of 5 to 5 fingers; line of 3 to 3.", "mistake": "Matches the cross of 5 to 3 fingers."}},
+  {"n": 20, "say": "Different place, same number.", "ask": "Which 2 plates have 5 dots?", "look_for": {"right": "The ring of 5 and the 2 and 3 plate.", "mistake": "Circles only plates that look the same."}},
+  {"n": 21, "say": "Make 5 your way.", "ask": "Can your partner see 5?", "look_for": {"right": "5 dots in any arrangement.", "mistake": "Draws 4 or 6 dots."}}
  ]}

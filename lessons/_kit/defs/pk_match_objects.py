@@ -7,7 +7,7 @@ All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_b1 import (one, choose, frame, side, stack, caption, row, match, find_row, target, towers, drawbox, _w, V,
                          RED, BLU, YEL, GRN)
-from defs._pk_a import feely
+from defs._pk_a import feely, samediff
 
 L = dict(
     id="PK_Match_objects", warm_h=30, check_h=46,
@@ -25,8 +25,9 @@ L = dict(
              high=dict(q=f'Circle the circle.{V(choose(["triangle", "tile", "circle"], s=72, write=False))}', a="the circle (right)", slide="Circle the circle.")),
     ],
     prereq=[
-        dict(q=f'What is this? Say: “I can see a ___.”{V(one("cow", 170))}', a="“I can see a cow.”", slide="What is this? Say: “I can see a ___.”"),
-        dict(q=f'Show me: the same or different?{V(side(one("button", 100), one("button", 100), gap=60))}', a="the same", slide="Show me: the same or different?"),
+        # picture fixes (4 Dec): paper tasks to circle (they were oral: nothing to mark). The saying stays in the teacher note.
+        dict(q=f'Circle the cow.{V(choose(["sheep", "cow", "duck"], s=110, write=False))}', a="the cow (middle). Then say: “I can see a cow.”", slide="Circle the cow."),
+        dict(q=f'Same or different? Circle.{V(stack(side(one("button", 100), one("button", 100), gap=60), samediff(), gap=30))}', a="same", slide="Same or different? Circle."),
     ],
     intro=dict(
         vocab=[("match", "goes with the one that is the same"), ("same", "alike, looks the same"), ("different", "not alike")],
@@ -87,7 +88,7 @@ L["guide"] = {
 <h4>Key model</h4><p>One object on top, a line of objects below: hold the object next to each one, “Same?”</p>
 <h4>Avoid</h4><p>Counting, sorting into groups and number words. That comes later in the block.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes, both from before school (colors, shapes). Read each prompt aloud. Children point first, then circle. 3 minutes.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Name a cow: “I can see a cow.”</li><li>Same or different: two buttons.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Circle the cow, then name it: “I can see a cow.”</li><li>Same or different: two buttons. Circle <b>same</b>.</li></ul>
 <div class="dnm"><b>Gate:</b> if children cannot name the objects, they cannot match them. Name each object first: “I can see a ___.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>match</b> = goes with the one that is the same</li><li><b>same</b> = alike</li><li><b>different</b> = not alike</li></ul>
 <h4>Teacher words</h4><ul><li>“Can you find a match?”</li><li>“Why do they match?”</li><li>“What is the same? What is different?”</li></ul>
@@ -108,10 +109,10 @@ L["warm_guide"] = _gd(intro="We start with colors and shapes.", point="Warm-up i
                       ell="Say the color or shape word, children repeat, then point.", tier2="Hold up a real red ball and a real circle. Let children point before they circle.",
                       watch="Circling the first picture every time. Response: “Look at each one. Which is red?”")
 for p, g in zip(L["prereq"], [
-    _gd(intro="Look. What is this?", steps=["Look at the picture.", "Say: “I can see a cow.”"],
+    _gd(intro="Look. Which one is the cow?", steps=["Look at the 3 animals.", "Circle the cow.", "Say: “I can see a cow.”"],
         point="Name the object first. The name helps us look for the one that is the same.", say="“What is this?”", ell="Frame: “I can see a ___.” Choral, then on your own.",
         tier2="Show a toy cow. Children touch it and say “cow”.", watch="No word for the object. Response: say it, children echo: “cow”."),
-    _gd(intro="Look at the two buttons. Same or different?", steps=["Look at both buttons.", "Say: “They are the same.”"],
+    _gd(intro="Look at the two buttons. Same or different?", steps=["Look at both buttons.", "Circle same.", "Say: “They are the same.”"],
         point="Same means nothing has changed: the same color, the same shape. Different means something has changed.", say="“Are these the same or different? How do you know?”", ell="Teach a gesture: hands together for same, hands apart for different.",
         tier2="Give two real buttons to hold side by side.", watch="Saying “different” for two the same. Response: “Put them side by side. Look. Same?”",
         stuck="Gate: hold up two the same, then two different. Label each pair: “same”, “different”."),
@@ -303,7 +304,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the big teddy.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the big teddy (on the right)', tool={'k': 'objects', 'items': [{'kind': 'teddy', 'n': 1, 'size': 'small'}, {'kind': 'teddy', 'n': 1}]}),
     ],
     "prereq": [
-        dict(mode='say', prompt='Tell me your answer.', frame='I can see a ___.', correct_when='Says it (or points while the adult says it): “I can see a cow.”', tool={'k': 'objects', 'label': 'Picture counters: name it', 'items': [{'kind': 'teddy', 'n': 1, 'color': 'brown'}]}),
+        dict(mode='point', prompt='Point to the cow.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the cow (middle), then says: “I can see a cow.”', tool={'k': 'objects', 'label': 'Picture counters: name it', 'items': [{'kind': 'teddy', 'n': 1, 'color': 'brown'}]}),
         dict(mode='hold_up', card='word', prompt='Show the same card or the different card.', choices=['same', 'different'], answer='same', correct_when='Shows same: the same', tool={'k': 'objects', 'label': 'Picture counters: the same?', 'items': [{'kind': 'cube', 'n': 2, 'color': 'yellow'}]}),
     ],
     "ido": [

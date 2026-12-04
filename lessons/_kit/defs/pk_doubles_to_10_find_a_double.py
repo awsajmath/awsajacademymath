@@ -62,7 +62,7 @@ L = dict(
              a="3 and 3 is a double. 3 and 4 is not a double (the sides are different).",
              notes="Show the picture cards. Children show thumbs up for a double, thumbs down for not a double. "
                    "ASK: 'How do you know?' Count each side: 3 and 3 are the same; 3 and 4 are different. Sort more cards into 2 hoops."),
-        dict(prompt="Find a partner with the same number shape.", svg=side(F(card(4)), F(stack(side(card(3, 90), card(4, 90), card(5, 90), gap=20))), gap=60),
+        dict(prompt="Find a partner with the same number shape.", svg=side(card(4), side(F(card(3, 90)), F(card(4, 90)), F(card(5, 90)), gap=24), gap=80),
              a="the 4 card. “4 and 4 makes double 4. Double 4 is 8.”",
              notes="Give each child a number shape or card from 1 to 5. Children walk and find a partner with the same number. "
                    "Pairs say: '4 and 4 makes double 4.' Check: count both shapes, 8."),
@@ -371,7 +371,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Show double 3.', correct_when='Builds it: “I have found double 3. Double 3 is 6.”', tool={'k': 'cube', 'towers': [3, 3]}),
         dict(mode='point', prompt='Point to a double.', correct_when='Points to 2 spots and 2 spots. “Double 2 is 4.”', tool={'k': 'dotcards', 'n': 4, 'layout': 'domino', 'parts': [2, 2]}),
         dict(mode='say', prompt='Tell me: double or not?', frame='It is ___.', correct_when='Says it (or points while the adult says it): 3 and 3 is a double. 3 and 4 is not a double (the sides are different).', tool={'k': 'matchline', 'a': 3, 'b': 4, 'kind_a': 'spot', 'kind_b': 'spot'}),
-        dict(mode='point', prompt='Point to a partner with the same number shape.', correct_when='Points to the 4 card. “4 and 4 makes double 4. Double 4 is 8.”', tool={'k': 'dotcards', 'n': 4, 'layout': 'dice'}),
+        dict(mode='point', prompt='Point to a partner with the same number shape.', at=3, correct_when='Points to the 4 card. “4 and 4 makes double 4. Double 4 is 8.”', tool={'k': 'dotcards', 'n': 4, 'layout': 'dice'}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the double.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the ladybug with 3 and 3 (on the left)', tool={'k': 'dotcards', 'n': 6, 'layout': 'domino', 'parts': [3, 3]}),
