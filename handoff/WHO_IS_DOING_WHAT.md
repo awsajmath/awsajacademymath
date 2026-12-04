@@ -9,7 +9,13 @@ Session: claude/quirky-ptolemy-moam2v. Took over all unfinished branches from bo
 tools-frame, paper-pilot, audit-assessments, picture-audit-pk4/k/g1 to g5, warmup-audit, preskills-pilot,
 regenerate-mockups, answer-boxes-joined, audit-reports-4dec, assessment-player, weekly-quiz-pilot,
 cpv-lesson-fixes, fix-answer-choices. Tables above are history; this section is current.
-- In progress: Practice page mockup (5th part in the part switch, Recent practice pages).
+- In progress (coordinator): Practice page mockup (5th part in the part switch, Recent practice pages).
+- Sub-sessions started 4 Dec (briefs in handoff/subsessions/):
+  - paper-pilot (+ joined answer boxes, job 1): session_013pHDnLusWSzzEaBohieenV
+  - tools-frame: session_013pHDnPdFhyC1iDqyqTzWJi
+  - audit-assessments (+ fix-answer-choices, wording pass): session_013pHDnPiTVTyVbhd9C7Xnvb
+  - picture-audit-* (all 7 grades, then picture-audit-all summary): session_013pHDnM4DJcYiH5ifWqzeCt
+- Next wave (after one finishes): assessment-player, weekly-quiz-pilot, cpv-lesson-fixes, Regenerate pilot.
 
 ## First account (helpers, GitHub branches only, no Cloudflare)
 | Work | Branch | Notes |
