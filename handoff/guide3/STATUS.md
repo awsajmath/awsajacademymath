@@ -78,7 +78,7 @@ Notes:
 - g2-fractions-and-scales slide 14 (You Do answers), problem 3: the answer text ends with a stray "Choose liter." (looks like a leftover from the problem wording).
 
 ## G4
-50 / 150 lessons done, 991 slides. Checker: 1 failure (--grade g4), on purpose: a wrong lesson key, listed below.
+60 / 150 lessons done, 1183 slides. Checker: 1 failure (--grade g4), on purpose: a wrong lesson key, listed below.
 Method: lines written per slide from each lesson's slides, answers and notes (lessons/<slug>/index.html); multi-problem slides (Warm-up, Check, You Do, Exit) list every answer.
 Extra Practice slides that repeat a We Do problem reuse that We Do slide's lines word for word (coordinator rule).
 Lesson answers that look wrong (the guide line gives the right math, so the checker flags these on purpose):
