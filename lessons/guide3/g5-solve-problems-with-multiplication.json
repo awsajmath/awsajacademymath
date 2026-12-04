@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Split 32 into 8 × 4.",
+   "say": "Look for a factor of 32 that makes 100 with 25.",
    "ask": "What is 4 × 25?",
    "look_for": {
     "right": "4; 4; 800. 32 = 8 × 4 and 4 × 25 = 100, so 32 × 25 = 8 × 100 = 800.",

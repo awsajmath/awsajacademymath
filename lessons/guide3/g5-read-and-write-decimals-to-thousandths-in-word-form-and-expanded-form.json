@@ -7,7 +7,7 @@
    "ask": "What is 0.456 in words?",
    "look_for": {
     "right": "456 thousandths.",
-    "mistake": "Saying 456."
+    "mistake": "Says 456: reads the digits and forgets the place name, thousandths."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 7/10 as a decimal?",
    "look_for": {
     "right": "A: 0.7 · B: 0.4 · C: 0.06",
-    "mistake": "Writing 7.10 or 0.07."
+    "mistake": "Writes 0.07: puts the 7 in the hundredths, not the tenths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Which is 6 hundredths?",
    "look_for": {
     "right": "A: 0.7 · B: 0.4 · C: 0.06",
-    "mistake": "Choosing 0.6."
+    "mistake": "Chooses 0.6: puts the 6 in the tenths, not the hundredths."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 5 + 0.3 + 0.008?",
    "look_for": {
     "right": "5.308 (0 in the hundredths place)",
-    "mistake": "Writing 5.38."
+    "mistake": "Writes 5.38: leaves out the 0 hundredths, so the 8 moves into the hundredths."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is two and fifteen hundredths?",
    "look_for": {
     "right": "2.15",
-    "mistake": "Writing 2.015."
+    "mistake": "Writes 2.015: puts 15 in the thousandths, but hundredths need only 2 places."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 6 + 0.04 + 0.009?",
    "look_for": {
     "right": "6.049 (0 in the tenths place)",
-    "mistake": "Writing 6.49."
+    "mistake": "Writes 6.49: leaves out the 0 tenths, so the 4 moves into the tenths."
    }
   },
   {
@@ -187,12 +187,12 @@
    "ask": "What is 6 + 0.04 + 0.009?",
    "look_for": {
     "right": "6.049 (0 in the tenths place)",
-    "mistake": "Writing 6.49."
+    "mistake": "Writes 6.49: leaves out the 0 tenths, so the 4 moves into the tenths."
    }
   },
   {
    "n": 22,
-   "say": "The 9 is in the hundredths.",
+   "say": "Find the place of the last digit.",
    "ask": "What is 4.09 in words?",
    "look_for": {
     "right": "four and nine hundredths",
@@ -205,7 +205,7 @@
    "ask": "What is nine and forty-two thousandths?",
    "look_for": {
     "right": "9.042",
-    "mistake": "Writing 9.42."
+    "mistake": "Writes 9.42: leaves out the 0 tenths, but thousandths need 3 places."
    }
   },
   {
@@ -223,7 +223,7 @@
    "ask": "What is 3 + 0.4 + 0.06?",
    "look_for": {
     "right": "3.46",
-    "mistake": "Writing 3.406."
+    "mistake": "Writes 3.406: puts the 6 in the thousandths, but 0.06 is hundredths."
    }
   }
  ]

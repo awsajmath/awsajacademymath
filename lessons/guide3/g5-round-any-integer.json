@@ -169,7 +169,7 @@
    "ask": "What is 428,513 to the nearest 100,000?",
    "look_for": {
     "right": "False. 400,000. Rounding does not take away 100,000.",
-    "mistake": "Saying True."
+    "mistake": "Says True: thinks rounding to the nearest 100,000 means taking 100,000 away."
    }
   },
   {

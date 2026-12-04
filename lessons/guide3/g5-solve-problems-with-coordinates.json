@@ -106,7 +106,7 @@
    "ask": "What stays the same on a horizontal line?",
    "look_for": {
     "right": "False. On a horizontal line the y-coordinate stays the same.",
-    "mistake": "Saying True."
+    "mistake": "Says True: mixes up x and y; moving across changes x, so y stays the same."
    }
   },
   {

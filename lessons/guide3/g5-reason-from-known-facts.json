@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Use the inverse: 480 ÷ 8 is 10 times 6.",
+   "say": "Use the inverse and think in tens.",
    "ask": "What is 480 ÷ 8?",
    "look_for": {
     "right": "60; 80; 480",
-    "mistake": "Writing 6."
+    "mistake": "Writes 6: uses 48 ÷ 8 = 6 and forgets 480 is 10 times 48."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Both numbers are 1 less, so the difference stays the same.",
+   "say": "Look at how each number changes.",
    "ask": "Is 6,000 − 1,999 equal to 4,000?",
    "look_for": {
     "right": "True: both numbers are 1 less. False: 6,000 − 1,999 = 4,001.",
-    "mistake": "Saying true."
+    "mistake": "Says true: thinks the difference stays the same when only 1 number changes."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 720 ÷ 9?",
    "look_for": {
     "right": "1: 80; 90 · 2: 510",
-    "mistake": "Writing 8."
+    "mistake": "Writes 8: uses 72 ÷ 9 = 8 and forgets 720 is 10 times 72."
    }
   },
   {
