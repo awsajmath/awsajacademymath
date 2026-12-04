@@ -45,8 +45,8 @@ L = dict(
     wrm="WRM Reception · Summer Block 5 · Step 11",
     warm_domains=["Number", "Pattern"],
     prereq=[
-        dict(q=f'Find what you pass first on the way.{V(road([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")], W=420, H=280))}',
-             a="the shop", slide="Find what you pass first on the way."),
+        dict(q=f'Start at the house. Find what you pass first.{V(road([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")], W=420, H=280, start=True))}',
+             a="the shop", slide="Start at the house. Find what you pass first."),
         dict(q=f'Circle what comes first.{V(stack(F(land("egg", 120)), F(land("chick", 120)), gap=18))}',
              a="the egg, at the top (first the egg, then the chick)", slide="Circle what comes first: egg or chick."),
     ],
@@ -88,15 +88,15 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Draw the way to Grandma's house.", svg=story_map2(RRH, walker="girl", trace=True),
              a="a line traced along the path to Grandma's house"),
-        dict(stars=1, prompt="Circle where the map leads.", svg=stack(story_map2(["grass", "river", "mud", "forest", None], H=380, trace=True), opts(land("cave", 80), land("house", 80), land("tree", 80), gap=24), gap=16, write=True),
+        dict(stars=1, prompt="Circle where the map leads.", svg=stack(story_map2(["grass", "river", "mud", "forest", "cave"], H=380, trace=True, start=True), opts(land("cave", 80), land("house", 80), land("tree", 80), gap=24), gap=16, write=True),
              a="the cave"),
-        dict(stars=2, prompt="Circle what comes after the river.", svg=story_map2(HUNT, write=True),
+        dict(stars=2, prompt="Circle what comes after the river.", svg=story_map2(HUNT, write=True, start=True),
              a="the mud"),
         dict(stars=3, prompt="Draw where your route ends.", svg=story_map2(["house", "palms", "ducks", "gap"], walker="girl"),
              a="any place drawn at the end of the path; the child says “It led me to ___.”"),
     ],
     exit=[
-        dict(wide=True, prompt="Find the end of the map path.", svg=_sm(["school", "palms", "ducks", "shop", "park"], W=560, H=250), work="",
+        dict(wide=True, prompt="Find the end of the map path.", svg=_sm(["school", "palms", "ducks", "shop", "park"], W=560, H=250, start=True), work="",
              a="to the park. “I followed the map. It led me to the park.” “Next to the path is the shop.”"),
     ],
 )
@@ -395,7 +395,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='build', prompt="Use a counter on the map to show the way to Grandma's house.", correct_when="Builds it: a line traced along the path to Grandma's house", tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'house'], [2, 0, 'forest'], [4, 0, 'ducks'], [6, 0, 'wolf'], [8, 0, 'Grandma']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
-        dict(mode='point', prompt='Point to where the map leads.', correct_when='Points to the cave', tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'grass'], [2, 0, 'river'], [4, 0, 'mud'], [6, 0, 'forest']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
+        dict(mode='point', prompt='Point to where the map leads.', correct_when='Points to the cave', tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'grass'], [2, 0, 'river'], [4, 0, 'mud'], [6, 0, 'forest'], [8, 0, 'cave']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
         dict(mode='point', prompt='Point to what comes after the river.', correct_when='Points to the mud', tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'grass'], [2, 0, 'river'], [4, 0, 'mud'], [6, 0, 'forest'], [8, 0, 'cave']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
         dict(mode='build', prompt='Use a counter on the map to show where your route ends.', correct_when='Builds it: any place drawn at the end of the path; the child says “It led me to ___.”', tool={'k': 'gridmap', 'cols': 7, 'rows': 1, 'items': [[0, 0, 'house'], [2, 0, 'palms'], [4, 0, 'ducks']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
     ],

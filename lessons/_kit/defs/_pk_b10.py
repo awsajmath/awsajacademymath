@@ -210,7 +210,15 @@ def scene(items, W=420, H=280, style="map", fence=None, write=False):
     return _w(out) if write else out
 
 
-def road(stops, W=560, H=220, gap_at=(), write=False, path=False, trace=False, start_lbl=None):
+def start_mark(x, y, d=1):
+    """where a route starts (picture fixes, 4 Dec): a green dot and an arrow pointing the way to go (d=1 right, -1 left)."""
+    x2 = x + d * 46
+    return (f'<line x1="{x + d * 12}" y1="{y}" x2="{x2 - d * 12}" y2="{y}" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>'
+            f'<polygon points="{x2 - d * 16},{y - 10} {x2},{y} {x2 - d * 16},{y + 10}" fill="{INK}"/>'
+            f'<circle cx="{x}" cy="{y}" r="11" fill="{GRN}" stroke="{INK}" stroke-width="2"/>')
+
+
+def road(stops, W=560, H=220, gap_at=(), write=False, path=False, trace=False, start_lbl=None, start=False):
     """a straight road across the page (a route map) with landmarks along it, in order from left to right.
     stops: (kind, side) with side "up" or "down"; gap_at = indexes drawn as a dashed box (draw it here);
     trace = a dotted line along the road to trace with a finger or pencil."""
@@ -232,11 +240,13 @@ def road(stops, W=560, H=220, gap_at=(), write=False, path=False, trace=False, s
     if trace:
         body += (f'<line x1="26" y1="{ry}" x2="{W-26}" y2="{ry}" stroke="{INK}" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round"/>'
                  f'<circle cx="26" cy="{ry}" r="9" fill="{GRN}" stroke="{INK}" stroke-width="1.6"/>')
+    if start:
+        body += start_mark(26, ry)
     out = svg._svg(W, H, body)
     return _w(out) if (write or trace or gap_at) else out
 
 
-def story_map(stops, W=600, H=300, trace=False, walker=None, write=False):
+def story_map(stops, W=600, H=300, trace=False, walker=None, write=False, start=False):
     """a winding path across a page from the first stop to the last, with each stop beside the path
     (a story map: read it in order). walker = a picture (e.g. "girl") at the start."""
     n = len(stops)
@@ -257,6 +267,8 @@ def story_map(stops, W=600, H=300, trace=False, walker=None, write=False):
         body += draw(kind, cx, cy, s)
     if walker:
         body += draw(walker, xs[0] + s * 0.45, ys[0] + s * 0.1, s * 0.62)
+    if start:
+        body += start_mark(xs[0], ys[0])
     out = svg._svg(W, H, body)
     return _w(out) if (write or trace) else out
 
@@ -411,7 +423,7 @@ def rods(rows, u=40, gap=16, start=True, offsets=None):
     return svg._svg(W + 8, len(rows) * (h + gap) - gap + 8, body)
 
 
-def story_map2(stops, W=420, H=420, trace=False, walker=None, write=False):
+def story_map2(stops, W=420, H=420, trace=False, walker=None, write=False, start=False):
     """a story map whose path snakes in 2 rows (left to right, then down, then right to left), so the pictures can be
     big in a half-width cell. The first half of the stops sit above the top path, the rest below the bottom path."""
     n = len(stops)
@@ -433,6 +445,8 @@ def story_map2(stops, W=420, H=420, trace=False, walker=None, write=False):
             body += draw(kind, cx, cy, s)
     if walker:
         body += draw(walker, xl + 4, y1 + 2, s * 0.62)
+    if start:
+        body += start_mark(xl, y1)
     out = svg._svg(W, H, body)
     return _w(out) if (write or trace) else out
 
